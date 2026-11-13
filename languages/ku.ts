@@ -549,7 +549,10 @@ export const ku: TranslationSchema = {
     noSubtitlesFound: 'Ji bo vê zimanê jêrnivîs nehat dîtin',
     noSubtitlesForVideo: (originalLang, translationLang) => `Ji bo vê vîdyoyê jêrnivîs nehat dîtin (original=${originalLang}, translation=${translationLang})`,
     baseTranscriptNotFound: (translationLang) => `Transkrîpta bingehîn ji bo wergera bo "${translationLang}" nehat dîtin`,
-    loadSubtitlesFailed: 'Barkirina binnivîsan têk çû'
+    loadSubtitlesFailed: 'Barkirina binnivîsan têk çû',
+    offlineTranslateA11y: 'Wergera jêrnivîsan',
+    offlineTranslateClear: 'Hemû wergerên jêrnivîsên vê vîdyoyê ji bo hemû motoran dê ji databasê bên jêbirin. Ev kar nayê vegerandin.',
+    offlineTranslateNote: 'Heta wergera xweber peyda bibe, wergêra offline bi demkî vedikim.'
   },
   swipeUndo: {
     noLanguageSelected: 'Ziman nehatiye hilbijartin',
@@ -643,6 +646,7 @@ export const ku: TranslationSchema = {
       overlaySegmentTap: 'Peyvê lêxe: rawestîne, pelê wergerê, here vê gotinê. Dirêj lêxe an du caran lêxe: biwêjeyê hilbijêre',
       sheetHandle: 'Ji bo guhertina bilindahiya pelê, jor an jêr bikişîne. Ji bo girtinê heta binê wê bikişîne',
       sheetEngineTabs: 'Motora wergerê: eger werger ne li dilê te be, biguhezîne',
+      sheetContextToggle: 'Wergera bi çarçoveyê: pir caran çêtir e, lê dibe ku tiştan çêke an wateyeke pir taybet bide. Bi hişyarî bikar bîne',
       sheetLemaBadge: 'Şiklên din ên vê peyvê. Ji bo hilbijartina yên ku bêne tomarkirin lêxe',
       sheetEditTranslation: 'Li şûna wergera pêşniyarkirî, wergera xwe binivîse',
       tokProgress: 'Pêşveçûna desteyê. Ji bo çûna peyveke din, serê barê bikeve',
@@ -1508,7 +1512,9 @@ export const ku: TranslationSchema = {
       noModelVersion: (hop) => `Tu guhertoyek a modela ${hop} nehat barkirin`
     },
     tabPc: 'Wergêrê API ya taybet',
-    descriptionPc: 'Wergera li ser PC-ya te (Opus-MT an MADLAD-400) bi rêya UI offline support. Divê telefon û PC di heman Wi-Fi de bin.'
+    descriptionPc: 'Wergera li ser PC-ya te (Opus-MT an MADLAD-400) bi rêya UI offline support. Divê telefon û PC di heman Wi-Fi de bin.',
+    withContextLabel: 'Bi çarçoveyê wergerîne',
+    withContextHint: 'Peyv bi hevoka xwe re, hevok jî bi hevokên cîran re tê wergerandin. Werger rasttir e, lê hêdîtir e.'
   },
   timeOffsetPopup: {
     title: '⏱ Offset, s',
@@ -1793,6 +1799,8 @@ export const ku: TranslationSchema = {
       sentenceFailed: 'Wergerandina hevokê bi ser neket',
       skipped: (failed, error) => `Hevokên derbaskirî: ${failed}. ${error}`,
       bookFailed: 'Wergerandina pirtûkê bi ser neket',
+      engineSwitched: (failed, from, to, next) => `Motora ${failed} ${from}→${to} wernagerîne. Hat guhertin bo ${next}.`,
+      subtitlesFailed: 'Jêrnivîs nehatin wergerandin'
     },
     tokens: {
       parseFailed: 'Analîzkirina nivîsa pirtûkê bi ser neket',

@@ -555,7 +555,10 @@ export const te: TranslationSchema = {
     noSubtitlesFound: 'ఈ భాష కోసం సబ్‌టైటిల్స్ కనుగొనబడలేదు',
     noSubtitlesForVideo: (originalLang, translationLang) => `ఈ వీడియో కోసం సబ్‌టైటిల్స్ కనుగొనబడలేదు (original=${originalLang}, translation=${translationLang})`,
     baseTranscriptNotFound: (translationLang) => `"${translationLang}" కు అనువాదం కోసం ప్రాథమిక ట్రాన్స్‌క్రిప్ట్ కనుగొనబడలేదు`,
-    loadSubtitlesFailed: 'సబ్‌టైటిల్స్ లోడ్ చేయడం విఫలమైంది'
+    loadSubtitlesFailed: 'సబ్‌టైటిల్స్ లోడ్ చేయడం విఫలమైంది',
+    offlineTranslateA11y: 'ఉపశీర్షికల అనువాదం',
+    offlineTranslateClear: 'ఈ వీడియో యొక్క అన్ని ఉపశీర్షిక అనువాదాలు అన్ని ఇంజిన్‌ల కోసం డేటాబేస్ నుండి తొలగించబడతాయి. ఈ చర్యను రద్దు చేయలేరు.',
+    offlineTranslateNote: 'ఆటోమేటిక్ అనువాదం అందుబాటులోకి వచ్చే వరకు తాత్కాలికంగా ఆఫ్‌లైన్ అనువాదకాన్ని ఆన్ చేస్తున్నాను.'
   },
   swipeUndo: {
     noLanguageSelected: 'భాష ఎంపిక చేయలేదు',
@@ -649,6 +652,7 @@ export const te: TranslationSchema = {
       overlaySegmentTap: 'పదంపై ట్యాప్: ఆపు, అనువాద షీట్, ఈ వాక్యానికి వెనక్కి. లాంగ్ ట్యాప్ లేదా డబుల్ ట్యాప్: పదబంధం ఎంచుకోండి',
       sheetHandle: 'షీట్ ఎత్తు మార్చడానికి పైకి లేదా కిందికి లాగండి. మూసివేయడానికి పూర్తిగా కిందికి లాగండి',
       sheetEngineTabs: 'అనువాద ఇంజిన్: అనువాదం నచ్చకపోతే మార్చండి',
+      sheetContextToggle: 'సందర్భంతో అనువాదం: తరచుగా బాగుంటుంది, కానీ కల్పితాలు చేర్చవచ్చు లేదా చాలా నిర్దిష్టమైన అర్థం ఇవ్వవచ్చు. జాగ్రత్తగా వాడండి',
       sheetLemaBadge: 'ఈ పదం యొక్క ఇతర రూపాలు. ఏవి సేవ్ చేయాలో ఎంచుకోవడానికి ట్యాప్ చేయండి',
       sheetEditTranslation: 'సూచించిన అనువాదానికి బదులుగా మీ స్వంత అనువాదాన్ని నమోదు చేయండి',
       tokProgress: 'డెక్ పురోగతి. మరొక పదానికి వెళ్లడానికి బార్‌పై ట్యాప్ చేయండి',
@@ -1517,7 +1521,9 @@ export const te: TranslationSchema = {
       noModelVersion: (hop) => `${hop} మోడల్ యొక్క ఏ వెర్షన్ కూడా లోడ్ కాలేదు`
     },
     tabPc: 'కస్టమ్ API అనువాదకుడు',
-    descriptionPc: 'offline support ద్వారా మీ PCలో అనువాదం (Opus-MT లేదా MADLAD-400). ఫోన్ మరియు PC ఒకే Wi-Fi నెట్‌వర్క్‌లో ఉండాలి.'
+    descriptionPc: 'offline support ద్వారా మీ PCలో అనువాదం (Opus-MT లేదా MADLAD-400). ఫోన్ మరియు PC ఒకే Wi-Fi నెట్‌వర్క్‌లో ఉండాలి.',
+    withContextLabel: 'సందర్భంతో అనువదించు',
+    withContextHint: 'పదం దాని వాక్యంతో, వాక్యం పక్క వాక్యాలతో కలిసి అనువదించబడుతుంది. అనువాదం మరింత ఖచ్చితంగా ఉంటుంది, కానీ నెమ్మదిగా ఉంటుంది.'
   },
   timeOffsetPopup: {
     title: '⏱ ఆఫ్‌సెట్, సెకన్లు',
@@ -1802,6 +1808,8 @@ export const te: TranslationSchema = {
       sentenceFailed: 'వాక్యాన్ని అనువదించడంలో విఫలమైంది',
       skipped: (failed, error) => `దాటవేయబడిన వాక్యాలు: ${failed}. ${error}`,
       bookFailed: 'పుస్తకాన్ని అనువదించడంలో విఫలమైంది',
+      engineSwitched: (failed, from, to, next) => `${failed} ఇంజిన్ ${from}→${to} అనువదించదు. ${next}కి మార్చబడింది.`,
+      subtitlesFailed: 'ఉపశీర్షికలను అనువదించలేకపోయాం'
     },
     tokens: {
       parseFailed: 'పుస్తక టెక్స్ట్‌ను పార్స్ చేయడంలో విఫలమైంది',
