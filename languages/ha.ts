@@ -1483,6 +1483,15 @@ export const ha: TranslationSchema = {
       modelLoading: (percent) => `Ana loda samfurin: ${percent}%`,
       modelLoadingExtra: (percent, extra) => `Ana loda samfurin: ${percent}% — ${extra}`,
       offscreenJustification: 'Hangen LLM na gida (WASM/WebGPU) don alamomin AI',
+    },
+    analytics: {
+      consentTitle: 'A taimaka wajen inganta Slova?',
+      consentText: 'Aika ƙididdiga marasa suna: ƙasa, harsuna, sunan dandamali (misali YouTube), kurakuran rubutun fassara da fassara, da lokacin amfani. Ba tare da adiresoshin shafuka, taken bidiyo, kalmomi ko rubutun fassara ba. Za ka iya canza zaɓin a saitunan ƙari, sashen “Ƙididdiga marasa suna”.',
+      consentAllow: 'Ba da izini',
+      consentDeny: 'Kada a aika',
+      sectionTitle: 'Ƙididdiga marasa suna',
+      settingsLabel: 'Aika ƙididdiga marasa suna (ƙasa, harsuna, dandamali, kurakurai, lokacin amfani). Ba tare da adiresoshin shafuka, taken bidiyo, kalmomi ko rubutun fassara ba.',
+      settingsDetails: 'Abin da ake aikawa:\n• lambar shaidar shigarwa ta bazuwar da ba ta da suna (ba ta da alaƙa da kai)\n• ƙasa (Google na gano ta ta IP; ainihin adireshin IP ba ya samuwa a rahotanni)\n• harshen mu’amala, na koyo da na fassara\n• sigar ƙari da burauza\n• sunan dandamalin da aka buɗe rubutun fassara (YouTube, Netflix da sauransu ko “wani”), da ko an ɗora rubutun fassara ko dalilin gazawa\n• lokacin amfani da adadin kwanaki tun shigarwa\nBa a taɓa aikawa: adiresoshin shafuka ko shafukan yanar gizo, taken bidiyo, kalmomi, rubutun fassara, fassarori.'
     }
   },
   translateFontSizePopup: {

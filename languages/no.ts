@@ -1481,6 +1481,15 @@ export const no: TranslationSchema = {
       modelLoading: (percent) => `Laster inn modell: ${percent}%`,
       modelLoadingExtra: (percent, extra) => `Laster inn modell: ${percent}% — ${extra}`,
       offscreenJustification: 'Lokal LLM-inferens (WASM/WebGPU) for AI-tips',
+    },
+    analytics: {
+      consentTitle: 'Hjelpe til med å forbedre Slova?',
+      consentText: 'Send anonym statistikk: land, språk, plattformnavn (for eksempel YouTube), feil med undertekster og oversettelse og brukstid. Ingen sideadresser, videotitler, ord eller undertekster. Du kan endre valget i utvidelsens innstillinger, delen «Anonym statistikk».',
+      consentAllow: 'Tillat',
+      consentDeny: 'Ikke send',
+      sectionTitle: 'Anonym statistikk',
+      settingsLabel: 'Send anonym statistikk (land, språk, plattform, feil, brukstid). Ingen sideadresser, videotitler, ord eller undertekster.',
+      settingsDetails: 'Hva som sendes:\n• en tilfeldig anonym installasjons-ID (ikke knyttet til deg)\n• land (Google fastslår det ut fra IP; selve IP-adressen er ikke tilgjengelig i rapporter)\n• grensesnitt-, lærings- og oversettelsesspråk\n• utvidelsens versjon og nettleser\n• navnet på plattformen der undertekstene ble åpnet (YouTube, Netflix osv. eller «annen»), og om undertekstene ble lastet eller årsaken til feilen\n• brukstid og antall dager siden installasjon\nSendes aldri: side- eller nettstedsadresser, videotitler, ord, undertekster, oversettelser.'
     }
   },
   translateFontSizePopup: {

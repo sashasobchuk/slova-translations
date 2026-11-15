@@ -1487,6 +1487,15 @@ export const vi: TranslationSchema = {
       modelLoading: (percent) => `Đang tải mô hình: ${percent}%`,
       modelLoadingExtra: (percent, extra) => `Đang tải mô hình: ${percent}% — ${extra}`,
       offscreenJustification: 'Suy luận LLM cục bộ (WASM/WebGPU) cho gợi ý AI',
+    },
+    analytics: {
+      consentTitle: 'Giúp cải thiện Slova?',
+      consentText: 'Gửi thống kê ẩn danh: quốc gia, ngôn ngữ, tên nền tảng (ví dụ YouTube), lỗi phụ đề và dịch, cùng thời gian sử dụng. Không gửi địa chỉ trang, tiêu đề video, từ hay phụ đề. Bạn có thể thay đổi trong cài đặt tiện ích, mục “Thống kê ẩn danh”.',
+      consentAllow: 'Cho phép',
+      consentDeny: 'Không gửi',
+      sectionTitle: 'Thống kê ẩn danh',
+      settingsLabel: 'Gửi thống kê ẩn danh (quốc gia, ngôn ngữ, nền tảng, lỗi, thời gian sử dụng). Không gửi địa chỉ trang, tiêu đề video, từ hay phụ đề.',
+      settingsDetails: 'Dữ liệu được gửi:\n• mã cài đặt ẩn danh ngẫu nhiên (không liên kết với bạn)\n• quốc gia (Google xác định từ IP; bản thân địa chỉ IP không có trong báo cáo)\n• ngôn ngữ giao diện, ngôn ngữ học và ngôn ngữ dịch\n• phiên bản tiện ích và trình duyệt\n• tên nền tảng nơi phụ đề được mở (YouTube, Netflix, v.v. hoặc “khác”), và phụ đề đã tải được hay lý do thất bại\n• thời gian sử dụng và số ngày kể từ khi cài đặt\nKhông bao giờ gửi: địa chỉ trang hoặc trang web, tiêu đề video, từ, phụ đề, bản dịch.'
     }
   },
   translateFontSizePopup: {

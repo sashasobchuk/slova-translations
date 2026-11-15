@@ -1486,6 +1486,15 @@ export const en: TranslationSchema = {
       modelLoading: (percent) => `Loading model: ${percent}%`,
       modelLoadingExtra: (percent, extra) => `Loading model: ${percent}% — ${extra}`,
       offscreenJustification: 'Local LLM inference (WASM/WebGPU) for AI hints',
+    },
+    analytics: {
+      consentTitle: 'Help improve Slova?',
+      consentText: 'Send anonymous statistics: country, languages, platform name (e.g. YouTube), subtitle and translation errors, and usage time. No page addresses, video titles, words or subtitles. You can change this in the extension settings, section “Anonymous statistics”.',
+      consentAllow: 'Allow',
+      consentDeny: 'Don’t send',
+      sectionTitle: 'Anonymous statistics',
+      settingsLabel: 'Send anonymous statistics (country, languages, platform, errors, usage time). No page addresses, video titles, words or subtitles.',
+      settingsDetails: 'What is sent:\n• a random anonymous installation ID (not linked to you)\n• country (Google determines it from the IP; the IP address itself is not available in reports)\n• interface, learning and translation languages\n• extension version and browser\n• name of the platform where subtitles were opened (YouTube, Netflix, etc. or “other”), and whether subtitles loaded or why they failed\n• usage time and days since installation\nNever sent: page or site addresses, video titles, words, subtitles, translations.'
     }
   },
   t: {

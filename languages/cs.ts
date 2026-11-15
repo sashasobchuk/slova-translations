@@ -1482,6 +1482,15 @@ export const cs: TranslationSchema = {
       modelLoading: (percent) => `Načítání modelu: ${percent}%`,
       modelLoadingExtra: (percent, extra) => `Načítání modelu: ${percent}% — ${extra}`,
       offscreenJustification: 'Lokální LLM inference (WASM/WebGPU) pro AI nápovědy',
+    },
+    analytics: {
+      consentTitle: 'Pomoci vylepšit Slova?',
+      consentText: 'Odesílat anonymní statistiky: zemi, jazyky, název platformy (např. YouTube), chyby titulků a překladu a dobu používání. Bez adres stránek, názvů videí, slov a titulků. Volbu lze změnit v nastavení rozšíření v části „Anonymní statistiky“.',
+      consentAllow: 'Povolit',
+      consentDeny: 'Neodesílat',
+      sectionTitle: 'Anonymní statistiky',
+      settingsLabel: 'Odesílat anonymní statistiky (země, jazyky, platforma, chyby, doba používání). Bez adres stránek, názvů videí, slov a titulků.',
+      settingsDetails: 'Co se odesílá:\n• náhodný anonymní identifikátor instalace (nespojený s vámi)\n• země (určuje ji Google podle IP; samotná IP adresa není v reportech dostupná)\n• jazyk rozhraní, učení a překladu\n• verze rozšíření a prohlížeč\n• název platformy, kde byly titulky otevřeny (YouTube, Netflix atd. nebo „jiná“), a zda se titulky načetly, nebo důvod selhání\n• doba používání a počet dní od instalace\nNikdy se neodesílá: adresy stránek a webů, názvy videí, slova, titulky, překlady.'
     }
   },
   translateFontSizePopup: {

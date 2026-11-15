@@ -1491,6 +1491,15 @@ export const tr: TranslationSchema = {
       modelLoading: (percent) => `Model yükleniyor: ${percent}%`,
       modelLoadingExtra: (percent, extra) => `Model yükleniyor: ${percent}% — ${extra}`,
       offscreenJustification: 'AI ipuçları için yerel LLM çıkarımı (WASM/WebGPU)',
+    },
+    analytics: {
+      consentTitle: 'Slova’yı geliştirmeye yardımcı olun?',
+      consentText: 'Anonim istatistik gönder: ülke, diller, platform adı (örneğin YouTube), altyazı ve çeviri hataları ile kullanım süresi. Sayfa adresleri, video başlıkları, kelimeler ve altyazılar gönderilmez. Seçimi uzantı ayarlarındaki “Anonim istatistikler” bölümünden değiştirebilirsiniz.',
+      consentAllow: 'İzin ver',
+      consentDeny: 'Gönderme',
+      sectionTitle: 'Anonim istatistikler',
+      settingsLabel: 'Anonim istatistik gönder (ülke, diller, platform, hatalar, kullanım süresi). Sayfa adresleri, video başlıkları, kelimeler ve altyazılar gönderilmez.',
+      settingsDetails: 'Gönderilenler:\n• rastgele anonim bir kurulum kimliği (sizinle ilişkilendirilmez)\n• ülke (Google bunu IP’den belirler; IP adresinin kendisi raporlarda yer almaz)\n• arayüz, öğrenme ve çeviri dilleri\n• uzantı sürümü ve tarayıcı\n• altyazıların açıldığı platformun adı (YouTube, Netflix vb. veya “diğer”) ve altyazıların yüklenip yüklenmediği ya da hatanın nedeni\n• kullanım süresi ve kurulumdan bu yana geçen gün sayısı\nAsla gönderilmeyenler: sayfa veya site adresleri, video başlıkları, kelimeler, altyazılar, çeviriler.'
     }
   },
   translateFontSizePopup: {

@@ -1491,6 +1491,15 @@ export const nl: TranslationSchema = {
       modelLoading: (percent) => `Model laden: ${percent}%`,
       modelLoadingExtra: (percent, extra) => `Model laden: ${percent}% — ${extra}`,
       offscreenJustification: 'Lokale LLM-inferentie (WASM/WebGPU) voor AI-hints',
+    },
+    analytics: {
+      consentTitle: 'Help je mee Slova te verbeteren?',
+      consentText: 'Anonieme statistieken verzenden: land, talen, naam van het platform (bijvoorbeeld YouTube), fouten bij ondertitels en vertaling en gebruiksduur. Geen paginaadressen, videotitels, woorden of ondertitels. Je kunt dit wijzigen in de instellingen van de extensie, sectie “Anonieme statistieken”.',
+      consentAllow: 'Toestaan',
+      consentDeny: 'Niet verzenden',
+      sectionTitle: 'Anonieme statistieken',
+      settingsLabel: 'Anonieme statistieken verzenden (land, talen, platform, fouten, gebruiksduur). Geen paginaadressen, videotitels, woorden of ondertitels.',
+      settingsDetails: 'Wat wordt verzonden:\n• een willekeurige anonieme installatie-ID (niet aan jou gekoppeld)\n• het land (Google bepaalt dit via het IP; het IP-adres zelf is niet beschikbaar in rapporten)\n• de interface-, leer- en vertaaltaal\n• de versie van de extensie en de browser\n• de naam van het platform waar ondertitels zijn geopend (YouTube, Netflix enz. of “overig”) en of de ondertitels zijn geladen of waarom het mislukte\n• de gebruiksduur en het aantal dagen sinds installatie\nNooit verzonden: pagina- of site-adressen, videotitels, woorden, ondertitels, vertalingen.'
     }
   },
   translateFontSizePopup: {

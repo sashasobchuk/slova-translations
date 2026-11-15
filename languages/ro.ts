@@ -1481,6 +1481,15 @@ export const ro: TranslationSchema = {
       modelLoading: (percent) => `Se încarcă modelul: ${percent}%`,
       modelLoadingExtra: (percent, extra) => `Se încarcă modelul: ${percent}% — ${extra}`,
       offscreenJustification: 'Inferență LLM locală (WASM/WebGPU) pentru sugestii AI',
+    },
+    analytics: {
+      consentTitle: 'Ne ajuți să îmbunătățim Slova?',
+      consentText: 'Trimite statistici anonime: țara, limbile, numele platformei (de exemplu YouTube), erori de subtitrări și de traducere și timpul de utilizare. Fără adrese de pagini, titluri de videoclipuri, cuvinte sau subtitrări. Poți schimba alegerea în setările extensiei, secțiunea „Statistici anonime”.',
+      consentAllow: 'Permite',
+      consentDeny: 'Nu trimite',
+      sectionTitle: 'Statistici anonime',
+      settingsLabel: 'Trimite statistici anonime (țară, limbi, platformă, erori, timp de utilizare). Fără adrese de pagini, titluri de videoclipuri, cuvinte sau subtitrări.',
+      settingsDetails: 'Ce se trimite:\n• un ID de instalare anonim aleatoriu (neasociat cu tine)\n• țara (o stabilește Google după IP; adresa IP în sine nu este disponibilă în rapoarte)\n• limba interfeței, a învățării și a traducerii\n• versiunea extensiei și browserul\n• numele platformei unde au fost deschise subtitrările (YouTube, Netflix etc. sau „alta”) și dacă subtitrările s-au încărcat sau motivul eșecului\n• timpul de utilizare și numărul de zile de la instalare\nNu se trimit niciodată: adrese de pagini sau site-uri, titluri de videoclipuri, cuvinte, subtitrări, traduceri.'
     }
   },
   translateFontSizePopup: {

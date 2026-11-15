@@ -1481,6 +1481,15 @@ export const jv: TranslationSchema = {
       modelLoading: (percent) => `Muat model: ${percent}%`,
       modelLoadingExtra: (percent, extra) => `Muat model: ${percent}% — ${extra}`,
       offscreenJustification: 'Inferensi LLM lokal (WASM/WebGPU) kanggo petunjuk AI',
+    },
+    analytics: {
+      consentTitle: 'Mbantu nambah apik Slova?',
+      consentText: 'Kirim statistik anonim: negara, basa, jeneng platform (contone YouTube), kesalahan subtitle lan terjemahan, lan wektu panggunaan. Tanpa alamat kaca, judhul video, tembung utawa subtitle. Pilihan bisa diowahi ing setelan ekstensi, bagean “Statistik anonim”.',
+      consentAllow: 'Idini',
+      consentDeny: 'Aja dikirim',
+      sectionTitle: 'Statistik anonim',
+      settingsLabel: 'Kirim statistik anonim (negara, basa, platform, kesalahan, wektu panggunaan). Tanpa alamat kaca, judhul video, tembung utawa subtitle.',
+      settingsDetails: 'Sing dikirim:\n• ID instalasi anonim acak (ora disambungake karo sampeyan)\n• negara (Google nemtokake saka IP; alamat IP dhewe ora kasedhiya ing laporan)\n• basa antarmuka, basa sinau lan basa terjemahan\n• versi ekstensi lan browser\n• jeneng platform ing ngendi subtitle dibukak (YouTube, Netflix, lsp. utawa “liyane”), lan apa subtitle kasil dimuat utawa sebab gagal\n• wektu panggunaan lan cacahe dina wiwit instalasi\nOra tau dikirim: alamat kaca utawa situs, judhul video, tembung, subtitle, terjemahan.'
     }
   },
   translateFontSizePopup: {

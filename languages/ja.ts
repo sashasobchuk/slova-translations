@@ -1488,6 +1488,15 @@ export const ja: TranslationSchema = {
       modelLoading: (percent) => `モデルを読み込み中: ${percent}%`,
       modelLoadingExtra: (percent, extra) => `モデルを読み込み中: ${percent}% — ${extra}`,
       offscreenJustification: 'AIヒント用のローカルLLM推論（WASM/WebGPU）',
+    },
+    analytics: {
+      consentTitle: 'Slova の改善にご協力いただけますか？',
+      consentText: '匿名の統計を送信します：国、言語、プラットフォーム名（例：YouTube）、字幕と翻訳のエラー、使用時間。ページのアドレス、動画のタイトル、単語、字幕は含まれません。選択は拡張機能の設定の「匿名統計」セクションで変更できます。',
+      consentAllow: '許可する',
+      consentDeny: '送信しない',
+      sectionTitle: '匿名統計',
+      settingsLabel: '匿名の統計を送信する（国、言語、プラットフォーム、エラー、使用時間）。ページのアドレス、動画のタイトル、単語、字幕は含まれません。',
+      settingsDetails: '送信される内容：\n• ランダムな匿名のインストールID（あなたとは紐付きません）\n• 国（GoogleがIPから判定します。IPアドレス自体はレポートで確認できません）\n• インターフェース言語、学習言語、翻訳言語\n• 拡張機能のバージョンとブラウザ\n• 字幕を開いたプラットフォーム名（YouTube、Netflixなど、または「その他」）と、字幕が読み込まれたか、失敗の理由\n• 使用時間とインストールからの日数\n送信されないもの：ページやサイトのアドレス、動画のタイトル、単語、字幕、翻訳。'
     }
   },
   translateFontSizePopup: {

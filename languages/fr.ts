@@ -1488,6 +1488,15 @@ export const fr: TranslationSchema = {
       modelLoading: (percent) => `Chargement du modèle : ${percent}%`,
       modelLoadingExtra: (percent, extra) => `Chargement du modèle : ${percent}% — ${extra}`,
       offscreenJustification: 'Inférence LLM locale (WASM/WebGPU) pour les indices IA',
+    },
+    analytics: {
+      consentTitle: 'Aider à améliorer Slova ?',
+      consentText: 'Envoyer des statistiques anonymes : pays, langues, nom de la plateforme (par exemple YouTube), erreurs de sous-titres et de traduction, et durée d’utilisation. Sans adresses de pages, titres de vidéos, mots ni sous-titres. Vous pouvez modifier ce choix dans les paramètres de l’extension, section « Statistiques anonymes ».',
+      consentAllow: 'Autoriser',
+      consentDeny: 'Ne pas envoyer',
+      sectionTitle: 'Statistiques anonymes',
+      settingsLabel: 'Envoyer des statistiques anonymes (pays, langues, plateforme, erreurs, durée d’utilisation). Sans adresses de pages, titres de vidéos, mots ni sous-titres.',
+      settingsDetails: 'Ce qui est envoyé :\n• un identifiant d’installation anonyme aléatoire (non lié à vous)\n• le pays (Google le déduit de l’IP ; l’adresse IP elle-même n’est pas disponible dans les rapports)\n• les langues de l’interface, d’apprentissage et de traduction\n• la version de l’extension et le navigateur\n• le nom de la plateforme où les sous-titres ont été ouverts (YouTube, Netflix, etc. ou « autre »), et si les sous-titres se sont chargés ou la cause de l’échec\n• la durée d’utilisation et le nombre de jours depuis l’installation\nJamais envoyé : adresses de pages ou de sites, titres de vidéos, mots, sous-titres, traductions.'
     }
   },
   translateFontSizePopup: {

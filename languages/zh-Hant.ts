@@ -1490,6 +1490,15 @@ export const zhHant: TranslationSchema = {
       modelLoading: (percent) => `正在載入模型：${percent}%`,
       modelLoadingExtra: (percent, extra) => `正在載入模型：${percent}% — ${extra}`,
       offscreenJustification: '用於AI提示的本機LLM推論（WASM/WebGPU）',
+    },
+    analytics: {
+      consentTitle: '協助改進 Slova？',
+      consentText: '傳送匿名統計資料：國家、語言、平台名稱（例如 YouTube）、字幕和翻譯錯誤，以及使用時間。不包含頁面網址、影片標題、單字和字幕。你可以在擴充功能設定的「匿名統計」區段變更此選擇。',
+      consentAllow: '允許',
+      consentDeny: '不傳送',
+      sectionTitle: '匿名統計',
+      settingsLabel: '傳送匿名統計資料（國家、語言、平台、錯誤、使用時間）。不包含頁面網址、影片標題、單字和字幕。',
+      settingsDetails: '傳送的內容：\n• 隨機的匿名安裝 ID（與你無關聯）\n• 國家（由 Google 根據 IP 判斷，報告中無法看到 IP 位址本身）\n• 介面語言、學習語言和翻譯語言\n• 擴充功能版本和瀏覽器\n• 開啟字幕的平台名稱（YouTube、Netflix 等或「其他」），以及字幕是否載入成功或失敗原因\n• 使用時間和安裝後的天數\n絕不傳送：頁面或網站網址、影片標題、單字、字幕、翻譯。'
     }
   },
   translateFontSizePopup: {
