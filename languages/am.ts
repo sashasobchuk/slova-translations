@@ -489,7 +489,14 @@ export const am: TranslationSchema = {
         blur: 'ማደብዘዝ',
         boxShadow: 'ጥላ (Box-shadow)'
       }
-    }
+    },
+    subtitleBookView: 'የንዑስ ጽሑፍ/መጽሐፍ እይታ',
+    sectionsPopupView: 'የክፍሎች/የትርጉም ብቅ-ባይ እይታ',
+    linguistics: 'የቋንቋ ጥናት (ትርጉሞች)',
+    showOriginal: 'ዋናውን አሳይ (ጠፍቷል — ንዑስ ጽሑፎች አይጫኑም)',
+    blurOriginal: 'የክፍሉን ዋና ጽሑፍ ደብዛዛ አድርግ (ለመግለጥ ንካ)',
+    interactiveTranslation: 'በይነተገናኝ ትርጉም (አፈጻጸምን ይቀንሳል)',
+    blurTranslation: 'የክፍሉን ትርጉም ደብዛዛ አድርግ (ለመግለጥ ንካ)'
   },
 
   protectedLayout: {
@@ -517,7 +524,8 @@ export const am: TranslationSchema = {
     exercises: 'ልምምዶች',
     rules: 'ህጎች',
     about: 'ስለ መተግበሪያው',
-    devLanguages: 'ቋንቋዎች እና ቪዲዮዎች'
+    devLanguages: 'ቋንቋዎች እና ቪዲዮዎች',
+    bookTokens: 'ከመጽሐፉ የተወሰዱ ቃላት'
   },
 
   menuModal: {
@@ -943,19 +951,19 @@ export const am: TranslationSchema = {
       bookReader: 'የተከፈተ መጽሐፍ',
       exercises: 'ልምምዶች',
       offlineTranslator: 'ከመስመር ውጭ ተርጓሚ',
+      intro: 'መጀመሪያ'
     },
     texts: {
       profileInterfaceLanguage: 'የመተግበሪያው ምናሌ እና ቁልፎች ቋንቋ',
       profileLearningLanguage: 'የምትማሩት ቋንቋ፡ ንዑስ ርዕሶችና ቃላቶች በዚህ ቋንቋ ይሆናሉ',
       profileTranslationLanguage: 'ቃላት የሚተረጎሙበት ቋንቋ',
       footerSettings: 'የትርጉም፣ የድምፅ እና የገጽታ ቅንብሮች',
-      footerMenu: 'ምናሌ፡ ቪዲዮዎች፣ መጻሕፍት፣ ልምምዶች፣ ካርዶች፣ መዝገበ ቃላት፣ ስታቲስቲክስ፣ ተርጓሚ',
       overlayMoveHandle: 'የንዑስ ርዕሶችን ፓነል ለማንቀሳቀስ ይጎትቱ',
       overlayOpenInApp: 'ይህን ቪዲዮ በYouTube ወይም TikTok መተግበሪያ ክፈት',
       overlayResizeHandle: 'የንዑስ ርዕሶችን ከፍታ ለመቀየር አሞሌውን ወደ ላይ ወይም ወደ ታች ይጎትቱ',
       overlayCaptionsButton: 'ከትርጉም ጋር ንዑስ ርዕሶችን አሳይ',
       overlayClose: 'ንዑስ ርዕሶችን ዝጋ (በCC ቁልፍ መመለስ ይቻላል)',
-      overlayPlayPause: 'ቪዲዮውን ለአፍታ አቁም እና አጫውት',
+      overlayPlayPause: 'ከቪዲዮው አጠገብ ያሉ አዝራሮች፦\n⏸ / ▶ — ማቆምና መጫወት፤\nCC — ንዑስ ጽሑፎችን ከትርጉም ጋር አሳይ።',
       overlayRetry: 'ንዑስ ርዕሶችን እንደገና ለመጫን ሞክር',
       overlayRestoreScroll: 'ለአሁኑ ንግግር ራስ-ሰር ማሸብለል መልስ',
       overlayScrollDock: 'ጎትት፡ በራስ-ሰር ማሸብለል ጊዜ አሁን ያለው ንግግር የሚቆምበት ቦታ',
@@ -964,7 +972,7 @@ export const am: TranslationSchema = {
       overlayShareVideo: 'አዲስ ቪዲዮ በYouTube ወይም TikTok «አጋራ» በኩል ይከፈታል። ቀጥሎ እንዴት እንደሆነ አሳያችኋለሁ',
       overlaySegmentTap: 'ቃል ላይ ይጫኑ፡ ቆም፣ የትርጉም ሉህ፣ ወደዚህ ንግግር ይዝለሉ። ረጅም ይጫኑ ወይም ሁለቴ ይጫኑ፡ ሐረግ ምረጡ',
       sheetHandle: 'የሉሁን ከፍታ ለመቀየር ወደ ላይ ወይም ወደ ታች ይጎትቱ። ለመዝጋት እስከ መጨረሻ ወደ ታች ይጎትቱ',
-      sheetEngineTabs: 'የትርጉም ሞተር፡ ትርጉሙ ካልተስማማዎት ይቀይሩ',
+      sheetEngineTabs: 'የትርጉም ሞተር፦\nቃሉን በሌላ ሞተር ለመተርጎም ትርን ይንኩ፤\nየተለያዩ ሞተሮች የተለያየ ትርጉም ይሰጣሉ — አወዳድረው የተሻለውን ይምረጡ፤\n📄 — ከአውድ ጋር ትርጉም፦ ብዙ ጊዜ የተሻለ ነው፣ ግን ሊፈጥር ይችላል፤ በጥንቃቄ ይጠቀሙ።',
       sheetContextToggle: 'በዐውድ መተርጎም፡ ብዙ ጊዜ የተሻለ ነው፣ ነገር ግን ሊያሳስት ወይም ከመጠን በላይ ልዩ ትርጉም ሊሰጥ ይችላል። በጥንቃቄ ይጠቀሙ',
       sheetLemaBadge: 'የዚህ ቃል ሌሎች ቅርጾች። ለመምረጥ ይጫኑ፡ የትኞቹን ማስቀመጥ እንደሚፈልጉ',
       sheetEditTranslation: 'ከቀረበው ይልቅ የራስዎን ትርጉም ያስገቡ',
@@ -1029,6 +1037,16 @@ export const am: TranslationSchema = {
       offlineSpeakOriginal: 'የገባውን ጽሑፍ አሰማ',
       offlineTranslate: 'የገባውን ጽሑፍ ተርጉም',
       offlineSpeakResult: 'ትርጉሙን አሰማ። ዳግም ሲጫኑ ማሰማቱ ይቆማል',
+      introLearningLanguage: 'ነካ አድርገው የሚማሩትን ቋንቋ ይምረጡ፦ ንዑስ ጽሑፎችና ቃላት በዚያ ቋንቋ ይሆናሉ።',
+      introTranslationLanguage: 'ነካ አድርገው ትርጉም የሚታይበትን ቋንቋ ይምረጡ።',
+      tokTopBar: 'የላይኛው አሞሌ፦\nየሂደት አሞሌ — በካርዶቹ ውስጥ የት እንዳሉ (ወደ ቃል ለመዝለል ይንኩ)፤\n▼ — ማጣሪያዎች፣ ፍለጋና ድርደራ።',
+      tokBottomBar: 'የታችኛው አሞሌ፦\n🔁 — ቃላትን በራስ-ሰር ማጫወት፤\nየቋንቋ ኮድ 🔊 — ትርጉሙን / ዋናውን ማንበብ፤\n▶️ — ወደ ምንጩ ሂድ (ካለ)፤\n💬 — የTatoeba ምሳሌዎች፤\n📚 — የቃሉ ሌሎች አጠቃቀሞች፤\n⛶ / ↕️ — ማሸብለልን ቀይር፤\n↩️ — የመጨረሻውን ድርጊት ቀልብስ።',
+      bookHeaderButtons: 'የራስጌ አዝራሮች፦\n文A — መጽሐፉን ተርጉም፤\n⬍ — ወደ ንባብ ቦታ በራስ-ሰር አሸብልል፤\n⚙️ — የንባብ ቅንብሮች።',
+      bookSentenceActions: 'የዓረፍተ ነገር አዝራሮች፦\nትርጉም — የዓረፍተ ነገሩን ትርጉም አሳይ፤\nድምፅ — ዓረፍተ ነገሩን ያዳምጡ።',
+      bookCreateImport: 'የራስዎን መጽሐፍ ያክሉ፦\nመጽሐፍ ፍጠር — ጽሑፉን ይለጥፉ ወይም ራስዎ ይጻፉ፤\nከመሣሪያ ስቀል — የመጽሐፍ ፋይል ከስልክዎ።',
+      sheetTopControls: 'የሉሁ አናት፦\nመያዣ — ቁመቱን ለመቀየር ይጎትቱ፤\nትሮች — የትርጉም ሞተር፤\n📄 — ከአውድ ጋር ወይም ያለ አውድ ትርጉም።',
+      overlayControlsRow: 'የንዑስ ጽሑፍ ፓነል አዝራሮች፦\n⠿ — ፓነሉን ውሰድ\n⇱ — በመተግበሪያው ውስጥ ክፈት\n↻ — እንደገና ሞክር (ስህተት ሲኖር)\n⬍ — በራስ-ሰር ማሸብለልን መልስ\n↗ — ቪዲዮ እንዴት እንደሚጋራ\n✕ — ዝጋ\nበመሃል ያለው መስመር — ቁመቱን ቀይር።',
+      overlayScrollThresholds: '↓ — ሲያሸብልሉ ንቁው መስመር የሚቆምበት።\n↑ — መስመሩ ማሸብለል የሚጀምርበት።\nሁለቱንም ወደ ላይና ታች ይጎትቱ፤ ንካ — ቅንብሮች።'
     }
   },
   swiper: {
@@ -2111,11 +2129,16 @@ export const am: TranslationSchema = {
       close: 'Закрити',
       hint: 'YouTube тимчасово обмежив запити з твоєї мережі. Пройди перевірку — субтитри завантажаться самі.',
     },
+    originalOff: 'የንዑስ ጽሑፍ ዋና ጽሑፍ ጠፍቷል',
+    enableOriginal: 'አብራ',
+    enableOriginalA11y: 'የንዑስ ጽሑፍ ዋና ጽሑፍን አብራ',
+    showTextA11y: 'ጽሑፍ አሳይ'
   },
   intro: {
     welcome: 'Ласкаво просимо',
     pickLanguages: 'Оберіть мови, щоб почати',
     next: 'Далі',
+    headline: 'ቋንቋን በደስታ ይማሩ'
   },
   grammarRules: {
     statusNew: 'нове',
@@ -2742,6 +2765,7 @@ export const am: TranslationSchema = {
     explainTitle: 'Пояснення (AI)',
     explainReloadA11y: 'Перезапитати пояснення',
     explainEmpty: 'Поки порожньо',
+    seekToMomentA11y: 'በቪዲዮው ውስጥ ወደዚህ ቅጽበት ሂድ'
   },
   themeSwitcher: {
     dark: 'Темна тема',
@@ -2931,5 +2955,21 @@ export const am: TranslationSchema = {
       toggle: 'ስም-አልባ ስታቲስቲክስ ላክ',
       toggleA11y: 'ስም-አልባ ስታቲስቲክስ ላክ',
     },
+  },
+  translateEnginesPage: {
+    title: 'የትርጉም ቅንብሮች',
+    defaultTitle: 'ዋና ትርጉም',
+    fallbackTitle: 'የመጠባበቂያ ትርጉም',
+    fallbackSubtitle: 'ዋናው ሳይገኝ ሲቀር ቀጥሎ ይሠራል። በነባሪ — Firefox።',
+  },
+  engineContext: {
+    wordsTitle: 'ቃላት ከአውድ ጋር',
+    wordsDescription: 'ቃሉ ከዓረፍተ ነገሩ ጋር ይተረጎማል። ትርጉሙ የበለጠ ትክክለኛ ነው፣ ግን ቀርፋፋ።',
+    segmentsTitle: 'ክፍሎች ከአውድ ጋር',
+    segmentsDescription: 'ክፍሉ ከአጠገቡ ካሉ ክፍሎች ጋር ይተረጎማል። ትርጉሙ የበለጠ ትክክለኛ ነው፣ ግን ቀርፋፋ።',
+  },
+  swipeableCard: {
+    nudgeSide: '← ወደ ግራ ጠረግ፦ የሚማር ቃል',
+    nudgeUp: '↑ ወደ ላይ ጠረግ፦ ቀጣይ ቃል',
   }
 }

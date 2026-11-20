@@ -482,7 +482,14 @@ export const jv: TranslationSchema = {
         blur: 'Buram',
         boxShadow: 'Ayangan (Box-shadow)'
       }
-    }
+    },
+    subtitleBookView: 'Tampilan subtitle/buku',
+    sectionsPopupView: 'Tampilan bagean/popup terjemahan',
+    linguistics: 'Linguistik (terjemahan)',
+    showOriginal: 'Tuduhake asli (mati — subtitle ora dimuat)',
+    blurOriginal: 'Burami asli segmen (tutul — bukak)',
+    interactiveTranslation: 'Terjemahan interaktif (nyuda kinerja)',
+    blurTranslation: 'Burami terjemahan segmen (tutul — bukak)'
   },
   protectedLayout: {
     profile: 'Omah',
@@ -509,7 +516,8 @@ export const jv: TranslationSchema = {
     exercises: 'Latihan',
     rules: 'Aturan',
     about: 'Babagan aplikasi',
-    devLanguages: 'Basa lan video'
+    devLanguages: 'Basa lan video',
+    bookTokens: 'Tembung saka buku'
   },
   menuModal: {
     home: 'Omah',
@@ -586,7 +594,9 @@ export const jv: TranslationSchema = {
     know: 'NGERTI',
     superKnow: 'Kamus NGERTI',
     skip: 'LEWATI',
-    study: 'Kamus SINAU'
+    study: 'Kamus SINAU',
+    nudgeSide: '← Geser ngiwa: tembung kanggo disinaoni',
+    nudgeUp: '↑ Geser munggah: tembung sabanjure'
   },
   hint: {
     chooseLangOriginal: 'Tep ing kene kanggo milih basa sing disinaoni',
@@ -624,19 +634,19 @@ export const jv: TranslationSchema = {
       bookReader: 'Buku sing dibukak',
       exercises: 'Latihan',
       offlineTranslator: 'Penerjemah offline',
+      intro: 'Wiwitan'
     },
     texts: {
       profileInterfaceLanguage: 'Basa menu lan tombol aplikasi',
       profileLearningLanguage: 'Basa sing lagi sinau: subtitle lan tembung bakal nganggo basa iki',
       profileTranslationLanguage: 'Basa sing dadi tujuan terjemahan tembung',
       footerSettings: 'Setelan terjemahan, swara lan tema',
-      footerMenu: 'Menu: video, buku, latihan, kertu, kamus, statistik, penerjemah',
       overlayMoveHandle: 'Seret kanggo mindhah panel subtitle',
       overlayOpenInApp: 'Bukak video iki ing aplikasi YouTube utawa TikTok',
       overlayResizeHandle: 'Seret bilah munggah utawa mudhun kanggo ngganti dhuwure subtitle',
       overlayCaptionsButton: 'Tampilake subtitle kanthi terjemahan',
       overlayClose: 'Tutup subtitle (bisa dibalekake nganggo tombol CC)',
-      overlayPlayPause: 'Pause lan puter video',
+      overlayPlayPause: 'Tombol cedhak video:\n⏸ / ▶ — jeda lan muter;\nCC — tuduhake subtitle karo terjemahan.',
       overlayRetry: 'Coba muat subtitle maneh',
       overlayRestoreScroll: 'Balekake gulung otomatis menyang ukara saiki',
       overlayScrollDock: 'Seret: ing endi ukara saiki mandheg nalika gulung otomatis',
@@ -645,7 +655,7 @@ export const jv: TranslationSchema = {
       overlayShareVideo: 'Video anyar dibukak liwat «Bagi» ing YouTube utawa TikTok. Ing ngisor aku bakal nuduhake caranya',
       overlaySegmentTap: 'Tutul tembung: mandheg, lembar terjemahan, mlumpat menyang ukara iki. Tutul dawa utawa kaping pindho: pilih frasa',
       sheetHandle: 'Seret munggah utawa mudhun kanggo ngganti dhuwure lembar. Seret nganti ngisor kanggo nutup',
-      sheetEngineTabs: 'Mesin terjemahan: ganti yen terjemahan ora pas',
+      sheetEngineTabs: 'Mesin terjemahan:\ntutul tab kanggo nerjemahake tembung nganggo mesin liyane;\nmesin beda menehi terjemahan beda — bandhingna lan pilih sing luwih apik;\n📄 — terjemahan nganggo konteks: asring luwih apik, nanging bisa ngarang; gunakna kanthi ati-ati.',
       sheetContextToggle: 'Terjemahan nganggo konteks: asring luwih apik, nanging bisa ngarang utawa menehi teges sing kakehan spesifik. Gunakna kanthi ati-ati',
       sheetLemaBadge: 'Wujud liya saka tembung iki. Tutul kanggo milih sing arep disimpen',
       sheetEditTranslation: 'Ketik terjemahanmu dhewe tinimbang sing disaranake',
@@ -710,6 +720,16 @@ export const jv: TranslationSchema = {
       offlineSpeakOriginal: 'Maca kanthi banter teks sing wis dilebokake',
       offlineTranslate: 'Terjemahake teks sing wis dilebokake',
       offlineSpeakResult: 'Maca terjemahan kanthi banter. Tutul maneh kanggo mandheg',
+      introLearningLanguage: 'Tutul lan pilih basa sing sampeyan sinaoni: subtitle lan tembung bakal nganggo basa kuwi.',
+      introTranslationLanguage: 'Tutul lan pilih basa kanggo nuduhake terjemahan.',
+      tokTopBar: 'Bar ndhuwur:\nbar kemajuan — sampeyan ana ngendi ing dek (tutul kanggo menyang tembung);\n▼ — filter, panelusuran lan urutan.',
+      tokBottomBar: 'Panel ngisor:\n🔁 — muter tembung otomatis;\nkode basa 🔊 — maca terjemahan / asli;\n▶️ — menyang sumber (yen ana);\n💬 — conto Tatoeba;\n📚 — panggunaan liya saka tembung;\n⛶ / ↕️ — ngganti gulung;\n↩️ — mbatalake tumindak pungkasan.',
+      bookHeaderButtons: 'Tombol header:\n文A — nerjemahake buku;\n⬍ — gulung otomatis menyang panggonan maca;\n⚙️ — setelan maca.',
+      bookSentenceActions: 'Tombol ukara:\nterjemahan — tuduhake terjemahan ukara;\nswara — rungokake ukara.',
+      bookCreateImport: 'Tambah buku dhewe:\nGawe buku — tempel utawa tulis teks dhewe;\nUnggah saka piranti — berkas buku saka telpon.',
+      sheetTopControls: 'Ndhuwur lembar:\npegangan — seret kanggo ngganti dhuwur;\ntab — mesin terjemahan;\n📄 — terjemahan nganggo utawa tanpa konteks.',
+      overlayControlsRow: 'Tombol panel subtitle:\n⠿ — mindhah panel\n⇱ — bukak ing aplikasi\n↻ — nyoba maneh (yen ana kesalahan)\n⬍ — mbalekake gulung otomatis\n↗ — kaya nuduhake video\n✕ — nutup\nBar ing tengah — ngganti dhuwur.',
+      overlayScrollThresholds: '↓ — ing ngendi baris aktif mandheg nalika digulung.\n↑ — nalika baris wiwit digulung.\nSeret loro-lorone munggah-mudhun; tutul kanggo setelan.'
     }
   },
   swiper: {
@@ -2155,11 +2175,16 @@ export const jv: TranslationSchema = {
       close: 'Tutup',
       hint: 'YouTube sementara mbatasi panyuwunan saka jaringan sampeyan. Rampungake verifikasi — subjudul bakal diundhuh dhewe.',
     },
+    originalOff: 'Asli subtitle mati',
+    enableOriginal: 'Aktifake',
+    enableOriginalA11y: 'Aktifake asli subtitle',
+    showTextA11y: 'Tuduhake teks'
   },
   intro: {
     welcome: 'Sugeng rawuh',
     pickLanguages: 'Pilih basa kanggo miwiti',
     next: 'Sabanjure',
+    headline: 'Sinau basa kanthi seneng'
   },
   grammarRules: {
     statusNew: 'anyar',
@@ -2786,6 +2811,7 @@ export const jv: TranslationSchema = {
     explainTitle: 'Penjelasan (AI)',
     explainReloadA11y: 'Takon penjelasan maneh',
     explainEmpty: 'Durung ana apa-apa',
+    seekToMomentA11y: 'Menyang wektu iki ing video'
   },
   themeSwitcher: {
     dark: 'Tema peteng',
@@ -2975,5 +3001,17 @@ export const jv: TranslationSchema = {
       toggle: 'Kirim statistik anonim',
       toggleA11y: 'Kirim statistik anonim',
     },
+  },
+  translateEnginesPage: {
+    title: 'Setelan terjemahan',
+    defaultTitle: 'Terjemahan utama',
+    fallbackTitle: 'Terjemahan cadhangan',
+    fallbackSubtitle: 'Mlaku sabanjure yen sing utama ora kasedhiya. Standar — Firefox.',
+  },
+  engineContext: {
+    wordsTitle: 'Tembung nganggo konteks',
+    wordsDescription: 'Tembung diterjemahake bareng karo ukara. Terjemahane luwih akurat, nanging luwih alon.',
+    segmentsTitle: 'Segmen nganggo konteks',
+    segmentsDescription: 'Segmen diterjemahake bareng karo segmen sacedhake. Terjemahane luwih akurat, nanging luwih alon.',
   }
 }

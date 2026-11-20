@@ -487,7 +487,14 @@ export const bn: TranslationSchema = {
         blur: 'ঝাপসা',
         boxShadow: 'ছায়া (Box-shadow)'
       }
-    }
+    },
+    subtitleBookView: 'সাবটাইটেল/বইয়ের চেহারা',
+    sectionsPopupView: 'বিভাগ/অনুবাদ পপআপের চেহারা',
+    linguistics: 'ভাষাবিজ্ঞান (অনুবাদ)',
+    showOriginal: 'মূল দেখান (বন্ধ — সাবটাইটেল লোড হবে না)',
+    blurOriginal: 'অংশের মূল ঝাপসা করুন (ট্যাপ করে দেখুন)',
+    interactiveTranslation: 'ইন্টারঅ্যাক্টিভ অনুবাদ (পারফরম্যান্স কমায়)',
+    blurTranslation: 'অংশের অনুবাদ ঝাপসা করুন (ট্যাপ করে দেখুন)'
   },
   protectedLayout: {
     profile: 'হোম',
@@ -514,7 +521,8 @@ export const bn: TranslationSchema = {
     exercises: 'অনুশীলন',
     rules: 'নিয়মসমূহ',
     about: 'অ্যাপ সম্পর্কে',
-    devLanguages: 'ভাষা ও ভিডিও'
+    devLanguages: 'ভাষা ও ভিডিও',
+    bookTokens: 'বই থেকে শব্দ'
   },
   menuModal: {
     home: 'হোম',
@@ -591,7 +599,9 @@ export const bn: TranslationSchema = {
     know: 'জানি',
     superKnow: 'অভিধান জানি',
     skip: 'এড়িয়ে যান',
-    study: 'অভিধান অধ্যয়ন'
+    study: 'অভিধান অধ্যয়ন',
+    nudgeSide: '← বাঁয়ে সোয়াইপ: শেখার শব্দ',
+    nudgeUp: '↑ উপরে সোয়াইপ: পরের শব্দ'
   },
   hint: {
     chooseLangOriginal: 'শেখার ভাষা নির্বাচন করতে এখানে ট্যাপ করুন',
@@ -629,19 +639,19 @@ export const bn: TranslationSchema = {
       bookReader: 'খোলা বই',
       exercises: 'অনুশীলন',
       offlineTranslator: 'অফলাইন অনুবাদক',
+      intro: 'শুরু'
     },
     texts: {
       profileInterfaceLanguage: 'অ্যাপের মেনু ও বোতামের ভাষা',
       profileLearningLanguage: 'আপনি যে ভাষা শিখছেন: সাবটাইটেল ও শব্দ হবে সেই ভাষায়',
       profileTranslationLanguage: 'যে ভাষায় শব্দ অনুবাদ হবে',
       footerSettings: 'অনুবাদ, ভয়েস ও থিমের সেটিংস',
-      footerMenu: 'মেনু: ভিডিও, বই, অনুশীলন, কার্ড, অভিধান, পরিসংখ্যান, অনুবাদক',
       overlayMoveHandle: 'সাবটাইটেল প্যানেল সরাতে টেনে আনুন',
       overlayOpenInApp: 'এই ভিডিওটি YouTube বা TikTok অ্যাপে খুলুন',
       overlayResizeHandle: 'সাবটাইটেলের উচ্চতা বদলাতে বারটি উপরে বা নিচে টানুন',
       overlayCaptionsButton: 'অনুবাদসহ সাবটাইটেল দেখান',
       overlayClose: 'সাবটাইটেল বন্ধ করুন (CC বোতাম দিয়ে ফিরিয়ে আনা যায়)',
-      overlayPlayPause: 'ভিডিও থামান ও চালান',
+      overlayPlayPause: 'ভিডিওর পাশের বোতাম:\n⏸ / ▶ — বিরতি ও চালানো;\nCC — অনুবাদসহ সাবটাইটেল দেখান।',
       overlayRetry: 'সাবটাইটেল আবার লোড করে দেখুন',
       overlayRestoreScroll: 'বর্তমান বাক্যে স্বয়ংক্রিয় স্ক্রল ফিরিয়ে আনুন',
       overlayScrollDock: 'টেনে আনুন: স্বয়ংক্রিয় স্ক্রলে বর্তমান বাক্য কোথায় থামবে',
@@ -650,7 +660,7 @@ export const bn: TranslationSchema = {
       overlayShareVideo: 'নতুন ভিডিও YouTube বা TikTok-এর «শেয়ার» দিয়ে খোলে। এরপর কীভাবে তা দেখাব',
       overlaySegmentTap: 'শব্দে ট্যাপ: থামুন, অনুবাদ শিট, এই বাক্যে ফিরুন। দীর্ঘ ট্যাপ বা ডবল ট্যাপ: বাক্যাংশ নির্বাচন',
       sheetHandle: 'শিটের উচ্চতা বদলাতে উপরে বা নিচে টানুন। বন্ধ করতে একদম নিচে টানুন',
-      sheetEngineTabs: 'অনুবাদ ইঞ্জিন: অনুবাদ পছন্দ না হলে বদলান',
+      sheetEngineTabs: 'অনুবাদ ইঞ্জিন:\nঅন্য ইঞ্জিনে শব্দ অনুবাদ করতে ট্যাবে ট্যাপ করুন;\nভিন্ন ইঞ্জিন ভিন্ন অনুবাদ দেয় — তুলনা করে সেরাটি বেছে নিন;\n📄 — প্রসঙ্গসহ অনুবাদ: প্রায়ই ভালো, কিন্তু বানিয়ে ফেলতে পারে; সতর্কভাবে ব্যবহার করুন।',
       sheetContextToggle: 'প্রসঙ্গসহ অনুবাদ: প্রায়ই ভালো, তবে ভুল তথ্য বানাতে পারে বা অতিরিক্ত নির্দিষ্ট অর্থ দিতে পারে। সতর্কতার সাথে ব্যবহার করুন',
       sheetLemaBadge: 'এই শব্দের অন্য রূপ। ট্যাপ করে কোনগুলো সংরক্ষণ করবেন তা বেছে নিন',
       sheetEditTranslation: 'প্রস্তাবিত অনুবাদের বদলে নিজের অনুবাদ লিখুন',
@@ -715,6 +725,16 @@ export const bn: TranslationSchema = {
       offlineSpeakOriginal: 'লেখা টেক্সটটি পড়ে শোনান',
       offlineTranslate: 'লেখা টেক্সট অনুবাদ করুন',
       offlineSpeakResult: 'অনুবাদ পড়ে শোনান। আবার ট্যাপ করলে পড়া বন্ধ হবে',
+      introLearningLanguage: 'ট্যাপ করে আপনি যে ভাষা শিখছেন তা বেছে নিন: সাবটাইটেল ও শব্দ সেই ভাষায় হবে।',
+      introTranslationLanguage: 'ট্যাপ করে যে ভাষায় অনুবাদ দেখাবে তা বেছে নিন।',
+      tokTopBar: 'উপরের বার:\nপ্রগতি বার — ডেকে আপনি কোথায় (শব্দে যেতে ট্যাপ করুন);\n▼ — ফিল্টার, খোঁজা ও সাজানো।',
+      tokBottomBar: 'নিচের প্যানেল:\n🔁 — শব্দ স্বয়ংক্রিয় চালানো;\nভাষার কোড 🔊 — অনুবাদ / মূল পড়ে শোনান;\n▶️ — উৎসে যান (থাকলে);\n💬 — Tatoeba-র উদাহরণ;\n📚 — শব্দের অন্য ব্যবহার;\n⛶ / ↕️ — স্ক্রল বদলান;\n↩️ — শেষ কাজ বাতিল করুন।',
+      bookHeaderButtons: 'হেডারের বোতাম:\n文A — বই অনুবাদ করুন;\n⬍ — পড়ার জায়গায় স্বয়ংক্রিয় স্ক্রল;\n⚙️ — পড়ার সেটিংস।',
+      bookSentenceActions: 'বাক্যের বোতাম:\nঅনুবাদ — বাক্যের অনুবাদ দেখান;\nউচ্চারণ — বাক্যটি শুনুন।',
+      bookCreateImport: 'নিজের বই যোগ করুন:\nবই তৈরি করুন — লেখা পেস্ট করুন বা নিজে লিখুন;\nডিভাইস থেকে আপলোড — ফোন থেকে বইয়ের ফাইল।',
+      sheetTopControls: 'শিটের উপরের অংশ:\nহ্যান্ডেল — উচ্চতা বদলাতে টানুন;\nট্যাব — অনুবাদ ইঞ্জিন;\n📄 — প্রসঙ্গসহ বা প্রসঙ্গ ছাড়া অনুবাদ।',
+      overlayControlsRow: 'সাবটাইটেল প্যানেলের বোতাম:\n⠿ — প্যানেল সরান\n⇱ — অ্যাপে খুলুন\n↻ — আবার চেষ্টা করুন (ত্রুটি হলে)\n⬍ — স্বয়ংক্রিয় স্ক্রল ফিরিয়ে আনুন\n↗ — ভিডিও কীভাবে শেয়ার করবেন\n✕ — বন্ধ করুন\nমাঝের দাগ — উচ্চতা বদলান।',
+      overlayScrollThresholds: '↓ — স্ক্রলের সময় সক্রিয় লাইন কোথায় থামে।\n↑ — কখন লাইনটি স্ক্রল করতে শুরু করে।\nদুটোই উপর-নিচে টানুন; ট্যাপ — সেটিংস।'
     }
   },
   swiper: {
@@ -2162,11 +2182,16 @@ export const bn: TranslationSchema = {
       close: 'বন্ধ করুন',
       hint: 'YouTube আপনার নেটওয়ার্ক থেকে অনুরোধ সাময়িকভাবে সীমিত করেছে। যাচাইটি সম্পন্ন করুন — সাবটাইটেল নিজে থেকেই লোড হবে।',
     },
+    originalOff: 'সাবটাইটেলের মূল বন্ধ আছে',
+    enableOriginal: 'চালু করুন',
+    enableOriginalA11y: 'সাবটাইটেলের মূল চালু করুন',
+    showTextA11y: 'লেখা দেখান'
   },
   intro: {
     welcome: 'স্বাগতম',
     pickLanguages: 'শুরু করতে ভাষা নির্বাচন করুন',
     next: 'পরবর্তী',
+    headline: 'আনন্দে ভাষা শিখুন'
   },
   grammarRules: {
     statusNew: 'নতুন',
@@ -2793,6 +2818,7 @@ export const bn: TranslationSchema = {
     explainTitle: 'ব্যাখ্যা (AI)',
     explainReloadA11y: 'ব্যাখ্যা আবার জিজ্ঞাসা করুন',
     explainEmpty: 'এখনও খালি',
+    seekToMomentA11y: 'ভিডিওর এই মুহূর্তে যান'
   },
   themeSwitcher: {
     dark: 'গাঢ় থিম',
@@ -2982,5 +3008,17 @@ export const bn: TranslationSchema = {
       toggle: 'বেনামী পরিসংখ্যান পাঠান',
       toggleA11y: 'বেনামী পরিসংখ্যান পাঠান',
     },
+  },
+  translateEnginesPage: {
+    title: 'অনুবাদ সেটিংস',
+    defaultTitle: 'মূল অনুবাদ',
+    fallbackTitle: 'বিকল্প অনুবাদ',
+    fallbackSubtitle: 'মূলটি না পাওয়া গেলে পরেরটি কাজ করে। ডিফল্টে — Firefox।',
+  },
+  engineContext: {
+    wordsTitle: 'প্রসঙ্গসহ শব্দ',
+    wordsDescription: 'শব্দটি তার বাক্যসহ অনুবাদ হয়। অনুবাদ আরও নির্ভুল, কিন্তু ধীর।',
+    segmentsTitle: 'প্রসঙ্গসহ অংশ',
+    segmentsDescription: 'অংশটি পাশের অংশগুলোসহ অনুবাদ হয়। অনুবাদ আরও নির্ভুল, কিন্তু ধীর।',
   }
 }

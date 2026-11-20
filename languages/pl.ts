@@ -489,7 +489,14 @@ export const pl: TranslationSchema = {
         blur: 'Rozmycie',
         boxShadow: 'Cień (Box-shadow)'
       }
-    }
+    },
+    subtitleBookView: 'Wygląd napisów/książki',
+    sectionsPopupView: 'Wygląd sekcji/okna tłumaczenia',
+    linguistics: 'Lingwistyka (tłumaczenia)',
+    showOriginal: 'Pokazuj oryginał (wyłączone — napisy się nie wczytują)',
+    blurOriginal: 'Rozmywaj oryginał segmentu (dotknij — odsłoń)',
+    interactiveTranslation: 'Tłumaczenie interaktywne (obniża wydajność)',
+    blurTranslation: 'Rozmywaj tłumaczenie segmentu (dotknij — odsłoń)'
   },
 
   protectedLayout: {
@@ -517,7 +524,8 @@ export const pl: TranslationSchema = {
     exercises: 'Ćwiczenia',
     rules: 'Reguły',
     about: 'O aplikacji',
-    devLanguages: 'Języki i wideo'
+    devLanguages: 'Języki i wideo',
+    bookTokens: 'Słowa z książki'
   },
 
   menuModal: {
@@ -595,7 +603,9 @@ export const pl: TranslationSchema = {
     know: 'ZNAM',
     superKnow: 'Słownik ZNAM',
     skip: 'POMIŃ',
-    study: 'Słownik UCZĘ SIĘ'
+    study: 'Słownik UCZĘ SIĘ',
+    nudgeSide: '← Przesuń w lewo: słowo do nauki',
+    nudgeUp: '↑ Przesuń w górę: następne słowo'
   },
   hint: {
     chooseLangOriginal: 'Kliknij tutaj, aby wybrać język nauki',
@@ -633,19 +643,19 @@ export const pl: TranslationSchema = {
       bookReader: 'Otwarta książka',
       exercises: 'Ćwiczenia',
       offlineTranslator: 'Tłumacz offline',
+      intro: 'Początek'
     },
     texts: {
       profileInterfaceLanguage: 'Język menu i przycisków aplikacji',
       profileLearningLanguage: 'Język, którego się uczysz: napisy i słowa będą w tym języku',
       profileTranslationLanguage: 'Język, na który tłumaczone są słowa',
       footerSettings: 'Ustawienia tłumaczenia, głosu i motywu',
-      footerMenu: 'Menu: wideo, książki, ćwiczenia, karty, słownik, statystyka, tłumacz',
       overlayMoveHandle: 'Przeciągnij, aby przenieść panel napisów',
       overlayOpenInApp: 'Otwórz ten film w aplikacji YouTube lub TikTok',
       overlayResizeHandle: 'Przeciągnij pasek w górę lub w dół, aby zmienić wysokość napisów',
       overlayCaptionsButton: 'Pokaż napisy z tłumaczeniem',
       overlayClose: 'Zamknij napisy (przywrócisz je przyciskiem CC)',
-      overlayPlayPause: 'Wstrzymaj i odtwórz film',
+      overlayPlayPause: 'Przyciski przy wideo:\n⏸ / ▶ — pauza i odtwarzanie;\nCC — pokaż napisy z tłumaczeniem.',
       overlayRetry: 'Spróbuj ponownie wczytać napisy',
       overlayRestoreScroll: 'Przywróć automatyczne przewijanie do bieżącej kwestii',
       overlayScrollDock: 'Przeciągnij: miejsce, w którym bieżąca kwestia zatrzyma się podczas automatycznego przewijania',
@@ -654,7 +664,7 @@ export const pl: TranslationSchema = {
       overlayShareVideo: 'Nowe filmy otwierają się przez „Udostępnij” w YouTube lub TikTok. Zaraz pokażę, jak to zrobić',
       overlaySegmentTap: 'Stuknij słowo: zatrzymanie, arkusz tłumaczenia, przewinięcie do tej kwestii. Długie przytrzymanie lub dwukrotne stuknięcie: zaznacz frazę',
       sheetHandle: 'Przeciągnij w górę lub w dół, aby zmienić wysokość arkusza. Przeciągnij na sam dół, aby zamknąć',
-      sheetEngineTabs: 'Silnik tłumaczenia: przełącz, jeśli tłumaczenie Ci nie odpowiada',
+      sheetEngineTabs: 'Silnik tłumaczenia:\ndotknij zakładki, aby przetłumaczyć słowo innym silnikiem;\nróżne silniki dają różne tłumaczenia — porównaj i wybierz lepsze;\n📄 — tłumaczenie z kontekstem: często lepsze, ale może zmyślać; używaj ostrożnie.',
       sheetContextToggle: 'Tłumaczenie z kontekstem: często lepsze, ale może zmyślać lub podawać zbyt szczegółowe znaczenie. Używaj ostrożnie',
       sheetLemaBadge: 'Inne formy tego słowa. Stuknij, aby wybrać, które zapisać',
       sheetEditTranslation: 'Wpisz własne tłumaczenie zamiast zaproponowanego',
@@ -719,6 +729,16 @@ export const pl: TranslationSchema = {
       offlineSpeakOriginal: 'Odczytaj na głos wpisany tekst',
       offlineTranslate: 'Przetłumacz wpisany tekst',
       offlineSpeakResult: 'Odczytaj tłumaczenie na głos. Ponowne stuknięcie zatrzymuje czytanie',
+      introLearningLanguage: 'Dotknij i wybierz język, którego się uczysz: napisy i słowa będą w tym języku.',
+      introTranslationLanguage: 'Dotknij i wybierz język, w którym ma być pokazywane tłumaczenie.',
+      tokTopBar: 'Górny pasek:\npasek postępu — gdzie jesteś w talii (dotknij, by przejść do słowa);\n▼ — filtry, wyszukiwanie i sortowanie.',
+      tokBottomBar: 'Dolny panel:\n🔁 — autoodtwarzanie słów;\nkod języka 🔊 — odczytaj tłumaczenie / oryginał;\n▶️ — przejdź do źródła (jeśli jest);\n💬 — przykłady z Tatoeba;\n📚 — inne użycia słowa;\n⛶ / ↕️ — przełącz przewijanie;\n↩️ — cofnij ostatnią akcję.',
+      bookHeaderButtons: 'Przyciski nagłówka:\n文A — przetłumacz książkę;\n⬍ — autoprzewijanie do miejsca czytania;\n⚙️ — ustawienia czytania.',
+      bookSentenceActions: 'Przyciski zdania:\ntłumaczenie — pokaż tłumaczenie zdania;\nodczyt — posłuchaj zdania.',
+      bookCreateImport: 'Dodaj własną książkę:\nUtwórz książkę — wklej lub napisz tekst sam;\nPrzesłij z urządzenia — plik książki z telefonu.',
+      sheetTopControls: 'Góra panelu:\nuchwyt — przeciągnij, aby zmienić wysokość;\nzakładki — silnik tłumaczenia;\n📄 — tłumaczenie z kontekstem lub bez.',
+      overlayControlsRow: 'Przyciski panelu napisów:\n⠿ — przesuń panel\n⇱ — otwórz w aplikacji\n↻ — ponów (gdy jest błąd)\n⬍ — przywróć autoprzewijanie\n↗ — jak udostępnić wideo\n✕ — zamknij\nPasek pośrodku — zmień wysokość.',
+      overlayScrollThresholds: '↓ — gdzie zatrzymuje się aktywny wiersz podczas przewijania.\n↑ — kiedy wiersz zaczyna się dosuwać.\nPrzeciągaj oba w górę i w dół; dotknij — ustawienia.'
     }
   },
   swiper: {
@@ -2164,11 +2184,16 @@ export const pl: TranslationSchema = {
       close: 'Zamknij',
       hint: 'YouTube tymczasowo ograniczył liczbę zapytań z Twojej sieci. Przejdź weryfikację — napisy pobiorą się automatycznie.',
     },
+    originalOff: 'Oryginał napisów wyłączony',
+    enableOriginal: 'Włącz',
+    enableOriginalA11y: 'Włącz oryginał napisów',
+    showTextA11y: 'Pokaż tekst'
   },
   intro: {
     welcome: 'Witaj',
     pickLanguages: 'Wybierz języki, aby rozpocząć',
     next: 'Dalej',
+    headline: 'Ucz się języka z przyjemnością'
   },
   grammarRules: {
     statusNew: 'Nowa',
@@ -2795,6 +2820,7 @@ export const pl: TranslationSchema = {
     explainTitle: 'Wyjaśnienie (AI)',
     explainReloadA11y: 'Zapytaj o wyjaśnienie ponownie',
     explainEmpty: 'Na razie pusto',
+    seekToMomentA11y: 'Przejdź do tego momentu w wideo'
   },
   themeSwitcher: {
     dark: 'Ciemny motyw',
@@ -2984,5 +3010,17 @@ export const pl: TranslationSchema = {
       toggle: 'Wysyłaj anonimowe statystyki',
       toggleA11y: 'Wysyłaj anonimowe statystyki',
     },
+  },
+  translateEnginesPage: {
+    title: 'Ustawienia tłumaczenia',
+    defaultTitle: 'Główne tłumaczenie',
+    fallbackTitle: 'Zapasowe tłumaczenie',
+    fallbackSubtitle: 'Działa jako następne, gdy główne jest niedostępne. Domyślnie — Firefox.',
+  },
+  engineContext: {
+    wordsTitle: 'Słowa z kontekstem',
+    wordsDescription: 'Słowo jest tłumaczone razem ze zdaniem. Tłumaczenie dokładniejsze, ale wolniejsze.',
+    segmentsTitle: 'Segmenty z kontekstem',
+    segmentsDescription: 'Segment jest tłumaczony razem z sąsiednimi segmentami. Tłumaczenie dokładniejsze, ale wolniejsze.',
   }
 }

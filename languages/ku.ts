@@ -482,7 +482,14 @@ export const ku: TranslationSchema = {
         blur: 'Mijbar',
         boxShadow: 'Sîber (Box-shadow)'
       }
-    }
+    },
+    subtitleBookView: 'Xuyangê binnivîs/pirtûkê',
+    sectionsPopupView: 'Xuyangê beş/popupa wergerê',
+    linguistics: 'Zimanzanî (werger)',
+    showOriginal: 'Orîjînalê nîşan bide (girtî — binnivîs nayên barkirin)',
+    blurOriginal: 'Orîjînala beşê şêlû bike (bitikîne — veke)',
+    interactiveTranslation: 'Werger a înteraktîv (performansê kêm dike)',
+    blurTranslation: 'Wergera beşê şêlû bike (bitikîne — veke)'
   },
   protectedLayout: {
     profile: 'Destpêk',
@@ -509,7 +516,8 @@ export const ku: TranslationSchema = {
     exercises: 'Rahênan',
     rules: 'Rêzik',
     about: 'Derbarê sepanê de',
-    devLanguages: 'Ziman û vîdyo'
+    devLanguages: 'Ziman û vîdyo',
+    bookTokens: 'Peyvên ji pirtûkê'
   },
   menuModal: {
     home: 'Destpêk',
@@ -586,7 +594,9 @@ export const ku: TranslationSchema = {
     know: 'DIZANIM',
     superKnow: 'Ferheng DIZANIM',
     skip: 'DERBAS BIKE',
-    study: 'Ferheng XWENDIN'
+    study: 'Ferheng XWENDIN',
+    nudgeSide: '← Ber bi çepê ve bikişîne: peyv ji bo fêrbûnê',
+    nudgeUp: '↑ Ber bi jor ve bikişîne: peyva piştî vê'
   },
   hint: {
     chooseLangOriginal: 'Ji bo hilbijartina zimanê fêrbûnê li vir bitikîne',
@@ -624,19 +634,19 @@ export const ku: TranslationSchema = {
       bookReader: 'Pirtûka vekirî',
       exercises: 'Pratîk',
       offlineTranslator: 'Wergerê nefînî',
+      intro: 'Destpêk'
     },
     texts: {
       profileInterfaceLanguage: 'Zimanê menu û bişkojkên sepanê',
       profileLearningLanguage: 'Zimanê ku hûn fêr dibin: binnivîs û peyv dê bi wî bin',
       profileTranslationLanguage: 'Zimanê ku peyv lê werger dibin',
       footerSettings: 'Mîhengên wergerê, deng û mijar',
-      footerMenu: 'Menû: vîdyo, pirtûk, pratîk, kart, ferheng, statîstîk, wergerê',
       overlayMoveHandle: 'Bikişîne da ku panela binnivîsê biguhezînî',
       overlayOpenInApp: 'Vê vîdyoyê di sepana YouTube an TikTok de veke',
       overlayResizeHandle: 'Şeriteyê jor an jêr bikişîne da ku bilindahiya binnivîsê biguhezînî',
       overlayCaptionsButton: 'Binnivîsê bi wergerê nîşan bide',
       overlayClose: 'Binnivîsê bigire (bi bişkoja CC vedigere)',
-      overlayPlayPause: 'Vîdyoyê rawestîne û bilîze',
+      overlayPlayPause: 'Bişkojkên li kêleka vîdyoyê:\n⏸ / ▶ — rawestan û lêdan;\nCC — binnivîsan bi wergerê nîşan bide.',
       overlayRetry: 'Dîsa binnivîsê barkirinê biceribîne',
       overlayRestoreScroll: 'Gulîna otomatîk ji bo gotina niha vegerîne',
       overlayScrollDock: 'Bikişîne: gotina niha li kuderê di gulîna otomatîk de radiweste',
@@ -645,7 +655,7 @@ export const ku: TranslationSchema = {
       overlayShareVideo: 'Vîdyoyên nû bi «Parvekirin» di YouTube an TikTok de vedibin. Dûv re nîşanî we didim çawa',
       overlaySegmentTap: 'Peyvê lêxe: rawestîne, pelê wergerê, here vê gotinê. Dirêj lêxe an du caran lêxe: biwêjeyê hilbijêre',
       sheetHandle: 'Ji bo guhertina bilindahiya pelê, jor an jêr bikişîne. Ji bo girtinê heta binê wê bikişîne',
-      sheetEngineTabs: 'Motora wergerê: eger werger ne li dilê te be, biguhezîne',
+      sheetEngineTabs: 'Motora wergerê:\nli tabekê bitikîne da ku peyvê bi motoreke din wergerînî;\nmotorên cuda wergerên cuda didin — bide ber hev û ya çêtir hilbijêre;\n📄 — werger bi çarçoveyê: pir caran çêtir e, lê dibe ku çêbike; bi baldarî bikar bîne.',
       sheetContextToggle: 'Wergera bi çarçoveyê: pir caran çêtir e, lê dibe ku tiştan çêke an wateyeke pir taybet bide. Bi hişyarî bikar bîne',
       sheetLemaBadge: 'Şiklên din ên vê peyvê. Ji bo hilbijartina yên ku bêne tomarkirin lêxe',
       sheetEditTranslation: 'Li şûna wergera pêşniyarkirî, wergera xwe binivîse',
@@ -710,6 +720,16 @@ export const ku: TranslationSchema = {
       offlineSpeakOriginal: 'Nivîsa ku hatî nivîsandin bi deng bixwîne',
       offlineTranslate: 'Nivîsa ku hatî nivîsandin werger bike',
       offlineSpeakResult: 'Wergerê bi deng bixwîne. Ji bo rawestandinê dîsa lêxe',
+      introLearningLanguage: 'Bitikîne û zimanê ku hîn dibî hilbijêre: binnivîs û peyv dê bi wî zimanî bin.',
+      introTranslationLanguage: 'Bitikîne û zimanê ku wergerê pê nîşan bide hilbijêre.',
+      tokTopBar: 'Tabloya jorîn:\nxeta pêşketinê — tu li kû yî di desteyê de (bitikîne da ku biçî peyvekê);\n▼ — fîlter, lêgerîn û rêzkirin.',
+      tokBottomBar: 'Panela jêrîn:\n🔁 — lêdana otomatîk a peyvan;\nkoda zimên 🔊 — wergerê / orîjînalê bi deng bixwîne;\n▶️ — here çavkaniyê (ger hebe);\n💬 — mînakên Tatoeba;\n📚 — karanînên din ên peyvê;\n⛶ / ↕️ — gerandinê biguhere;\n↩️ — çalakiya dawîn betal bike.',
+      bookHeaderButtons: 'Bişkojkên sernivîsê:\n文A — pirtûkê wergerîne;\n⬍ — gerandina otomatîk bo cihê xwendinê;\n⚙️ — mîhengên xwendinê.',
+      bookSentenceActions: 'Bişkojkên hevokê:\nwerger — wergera hevokê nîşan bide;\ndengdan — hevokê bibihîse.',
+      bookCreateImport: 'Pirtûka xwe zêde bike:\nPirtûkê çêke — nivîsê bixwe bixê an binivîse;\nJi amûrê bar bike — pelê pirtûkê ji têlefonê.',
+      sheetTopControls: 'Serê panelê:\ndestik — bikişîne da ku bilindahiyê biguherî;\ntab — motora wergerê;\n📄 — werger bi çarçoveyê an bê çarçove.',
+      overlayControlsRow: 'Bişkojkên panela binnivîsan:\n⠿ — panelê bigerîne\n⇱ — di appê de veke\n↻ — dîsa biceribîne (gava çewtî hebe)\n⬍ — gerandina otomatîk vegerîne\n↗ — çawa vîdyoyê parve bikî\n✕ — bigire\nBandê li navendê — bilindahiyê biguherîne.',
+      overlayScrollThresholds: '↓ — rêzika çalak li kû disekine dema geranê.\n↑ — kengê rêzik dest pê dike bişopîne.\nHer duyan jor-jêr bikişîne; bitikîne — mîheng.'
     }
   },
   swiper: {
@@ -2152,11 +2172,16 @@ export const ku: TranslationSchema = {
       close: 'Bigire',
       hint: 'YouTube daxwazên ji tora te demkî sînordar kirine. Kontrolê derbas bike — jêrnivîs dê bi xwe bar bibin.',
     },
+    originalOff: 'Orîjînala binnivîsan girtî ye',
+    enableOriginal: 'Vekirin',
+    enableOriginalA11y: 'Orîjînala binnivîsan veke',
+    showTextA11y: 'Nivîsê nîşan bide'
   },
   intro: {
     welcome: 'Bi xêr hatî',
     pickLanguages: 'Ji bo destpêkirinê zimanan hilbijêre',
     next: 'Paşê',
+    headline: 'Zimanan bi kêf hîn bibe'
   },
   grammarRules: {
     statusNew: 'nû',
@@ -2783,6 +2808,7 @@ export const ku: TranslationSchema = {
     explainTitle: 'Şîrove (AI)',
     explainReloadA11y: 'Şîroveyê ji nû ve bipirse',
     explainEmpty: 'Hîn vala ye',
+    seekToMomentA11y: 'Biçe vê gavê ya vîdyoyê'
   },
   themeSwitcher: {
     dark: 'Moda tarî',
@@ -2972,5 +2998,17 @@ export const ku: TranslationSchema = {
       toggle: 'Statîstîkên bênav bişîne',
       toggleA11y: 'Statîstîkên bênav bişîne',
     },
+  },
+  translateEnginesPage: {
+    title: 'Mîhengên wergerê',
+    defaultTitle: 'Werger a sereke',
+    fallbackTitle: 'Werger a yedek',
+    fallbackSubtitle: 'Gava ya sereke nayê bikaranîn, ev dixebite. Bi default — Firefox.',
+  },
+  engineContext: {
+    wordsTitle: 'Peyv bi çarçoveyê',
+    wordsDescription: 'Peyv bi hevokê re tê wergerandin. Werger rasttir e, lê hêdîtir e.',
+    segmentsTitle: 'Beş bi çarçoveyê',
+    segmentsDescription: 'Beş bi beşên cîran re tê wergerandin. Werger rasttir e, lê hêdîtir e.',
   }
 }

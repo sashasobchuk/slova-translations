@@ -482,7 +482,14 @@ export const yo: TranslationSchema = {
         blur: 'Ìṣàfihàn aláìlèdá',
         boxShadow: 'Ojiji (Box-shadow)'
       }
-    }
+    },
+    subtitleBookView: 'Ìrísí àkọlé/ìwé',
+    sectionsPopupView: 'Ìrísí àwọn apá/àtẹ ìtumọ̀',
+    linguistics: 'Ìmọ̀ èdè (àwọn ìtumọ̀)',
+    showOriginal: 'Fi ẹ̀dà àkọ́kọ́ hàn (a pa — àkọlé kò ní wọlé)',
+    blurOriginal: 'Mú ẹ̀dà àkọ́kọ́ apá di bàìbàì (tẹ̀ — fi hàn)',
+    interactiveTranslation: 'Ìtumọ̀ onírànṣọ̀rọ̀ (ń dín iṣẹ́ kù)',
+    blurTranslation: 'Mú ìtumọ̀ apá di bàìbàì (tẹ̀ — fi hàn)'
   },
   protectedLayout: {
     profile: 'Ilé',
@@ -509,7 +516,8 @@ export const yo: TranslationSchema = {
     exercises: 'Àwọn Eré-ìdárayá',
     rules: 'Àwọn Ìlànà',
     about: 'Nípa Ohun elo',
-    devLanguages: 'Àwọn Èdè àti Fídíò'
+    devLanguages: 'Àwọn Èdè àti Fídíò',
+    bookTokens: 'Àwọn ọ̀rọ̀ láti inú ìwé'
   },
   menuModal: {
     home: 'Ilé',
@@ -586,7 +594,9 @@ export const yo: TranslationSchema = {
     know: 'MO MỌ̀',
     superKnow: 'Ìwé atúmọ̀ èdè MO MỌ̀',
     skip: 'FÒ',
-    study: 'Ìwé atúmọ̀ èdè Ẹ̀KỌ́'
+    study: 'Ìwé atúmọ̀ èdè Ẹ̀KỌ́',
+    nudgeSide: '← Fà sí òsì: ọ̀rọ̀ láti kọ́',
+    nudgeUp: '↑ Fà sókè: ọ̀rọ̀ tó kàn'
   },
   hint: {
     chooseLangOriginal: 'Tẹ ibí pẹ̀lú láti yan èdè kíkọ́',
@@ -624,19 +634,19 @@ export const yo: TranslationSchema = {
       bookReader: 'Ìwé tí a ṣí sílẹ̀',
       exercises: 'Àwọn eré ìdárayá',
       offlineTranslator: 'Olùtumọ̀ àìsí ayélujára',
+      intro: 'Ibẹ̀rẹ̀'
     },
     texts: {
       profileInterfaceLanguage: 'Èdè àkójọ àti bọ́tìnì ohun èlò náà',
       profileLearningLanguage: 'Èdè tí ẹ̀ ń kọ́: àwọn àkọlé àti ọ̀rọ̀ yóò wà ní èdè yẹn',
       profileTranslationLanguage: 'Èdè tí a ó tú àwọn ọ̀rọ̀ sí',
       footerSettings: 'Àwọn ètò ìtumọ̀, ohùn àti àwọ̀',
-      footerMenu: 'Àkójọ: fídíò, àwọn ìwé, àwọn eré ìdárayá, káàdì, ìwé atúmọ̀ èdè, àwọn ìṣirò, olùtumọ̀',
       overlayMoveHandle: 'Fà láti sún páànù àwọn àkọlé',
       overlayOpenInApp: 'Ṣí fídíò yìí ní ohun èlò YouTube tàbí TikTok',
       overlayResizeHandle: 'Fà ìdí sókè tàbí sísàlẹ̀ láti yí gíga àwọn àkọlé padà',
       overlayCaptionsButton: 'Fi àwọn àkọlé pẹ̀lú ìtumọ̀ hàn',
       overlayClose: 'Pa àwọn àkọlé (o lè dá wọn padà pẹ̀lú bọ́tìnì CC)',
-      overlayPlayPause: 'Dá fídíò dúró kí o sì tún bẹ̀rẹ̀ sí í ṣe é',
+      overlayPlayPause: 'Àwọn bọ́tìnnì lẹ́gbẹ̀ẹ́ fídíò:\n⏸ / ▶ — dúró àti ṣeré;\nCC — fi àkọlé hàn pẹ̀lú ìtumọ̀.',
       overlayRetry: 'Gbìyànjú láti tún gbé àwọn àkọlé wọlé',
       overlayRestoreScroll: 'Dá ìṣísẹ̀ àdáṣe padà sí ọ̀rọ̀ lọ́wọ́lọ́wọ́',
       overlayScrollDock: 'Fà: ibi tí ọ̀rọ̀ lọ́wọ́lọ́wọ́ yóò dúró sí nígbà ìṣísẹ̀ àdáṣe',
@@ -645,7 +655,7 @@ export const yo: TranslationSchema = {
       overlayShareVideo: 'Fídíò tuntun máa ń ṣí nípasẹ̀ «Pín» nínú YouTube tàbí TikTok. Àwọn ìgbésẹ̀ rẹ̀ ni èyí tó tẹ̀lé',
       overlaySegmentTap: 'Tẹ̀ ọ̀rọ̀ kan: dá dúró, ìwé ìtumọ̀, padà sí ọ̀rọ̀ yìí. Tẹ̀ gùn tàbí tẹ̀ lẹ́ẹ̀mejì: yan gbólóhùn',
       sheetHandle: 'Fà sókè tàbí sísàlẹ̀ láti yí gíga ìwé náà padà. Fà á lọ sí ìsàlẹ̀ pátápátá láti pa á',
-      sheetEngineTabs: 'Ẹ́ńjìnnì ìtumọ̀: yí padà tí ìtumọ̀ kò bá bá ọ mu',
+      sheetEngineTabs: 'Ẹ̀rọ ìtumọ̀:\ntẹ̀ táàbù kan láti túmọ̀ ọ̀rọ̀ pẹ̀lú ẹ̀rọ mìíràn;\nàwọn ẹ̀rọ yàtọ̀ ń fúnni ní ìtumọ̀ yàtọ̀ — fi wé ara wọn kí o yan èyí tó dára jù;\n📄 — ìtumọ̀ pẹ̀lú àyíká ọ̀rọ̀: ó máa ń dára jù, ṣùgbọ́n ó lè ṣe àdàpọ̀; lò ó pẹ̀lú ìṣọ́ra.',
       sheetContextToggle: 'Ìtúmọ̀ pẹ̀lú àyíká ọ̀rọ̀: nígbà púpọ̀ ó dára jù, ṣùgbọ́n ó lè pa irọ́ tàbí fúnni ní ìtumọ̀ tó pàtó jù. Lò ó pẹ̀lú ìṣọ́ra',
       sheetLemaBadge: 'Àwọn ìrísí mìíràn ti ọ̀rọ̀ yìí. Tẹ̀ láti yan èyí tí ó yẹ kí a pamọ́',
       sheetEditTranslation: 'Tẹ ìtumọ̀ tìrẹ sílẹ̀ dípò èyí tí a dábàá',
@@ -710,6 +720,16 @@ export const yo: TranslationSchema = {
       offlineSpeakOriginal: 'Ka ọ̀rọ̀ tí a tẹ̀ sókè',
       offlineTranslate: 'Tú ọ̀rọ̀ tí a tẹ̀ sí i',
       offlineSpeakResult: 'Ka ìtumọ̀ náà sókè. Tẹ̀ lẹ́ẹ̀kan sí i láti dá dúró',
+      introLearningLanguage: 'Tẹ̀ kí o sì yan èdè tí ò ń kọ́: àkọlé àti àwọn ọ̀rọ̀ yóò hàn ní èdè yẹn.',
+      introTranslationLanguage: 'Tẹ̀ kí o sì yan èdè tí a ó fi ìtumọ̀ hàn.',
+      tokTopBar: 'Ọpá òkè:\nọpá ìlọsíwájú — ibi tí o wà nínú àkójọ (tẹ̀ láti lọ sí ọ̀rọ̀ kan);\n▼ — àwọn àlẹ̀mọ́, ìwádìí àti ìtò.',
+      tokBottomBar: 'Pánẹ́ẹ̀lì ìsàlẹ̀:\n🔁 — ṣeré ọ̀rọ̀ fúnra rẹ̀;\nkóòdù èdè 🔊 — kà ìtumọ̀ / ẹ̀dà àkọ́kọ́;\n▶️ — lọ sí orísun (tí ó bá wà);\n💬 — àpẹẹrẹ Tatoeba;\n📚 — àwọn lílò mìíràn ti ọ̀rọ̀;\n⛶ / ↕️ — yí ìyílọ padà;\n↩️ — fagilé ìgbésẹ̀ ìkẹyìn.',
+      bookHeaderButtons: 'Àwọn bọ́tìnnì àkọlé orí:\n文A — túmọ̀ ìwé;\n⬍ — yílọ fúnra rẹ̀ sí ibi tí o ń kà;\n⚙️ — àwọn ètò ìkàwé.',
+      bookSentenceActions: 'Àwọn bọ́tìnnì gbólóhùn:\nìtumọ̀ — fi ìtumọ̀ gbólóhùn hàn;\nohùn — gbọ́ gbólóhùn náà.',
+      bookCreateImport: 'Fi ìwé tìrẹ kún:\nṣẹ̀dá ìwé — lẹ̀ ọ̀rọ̀ mọ́ tàbí kọ ọ́ fúnrarẹ;\nGbé wọlé láti ẹ̀rọ — fáìlì ìwé láti fóònù.',
+      sheetTopControls: 'Orí pánẹ́ẹ̀lì:\nọwọ́ ìdìmú — fà láti yí gíga padà;\nàwọn táàbù — ẹ̀rọ ìtumọ̀;\n📄 — ìtumọ̀ pẹ̀lú tàbí láìsí àyíká ọ̀rọ̀.',
+      overlayControlsRow: 'Àwọn bọ́tìnnì pánẹ́ẹ̀lì àkọlé:\n⠿ — gbé pánẹ́ẹ̀lì lọ\n⇱ — ṣí nínú ìṣàfilọ́lẹ̀\n↻ — gbìyànjú lẹ́ẹ̀kan sí i (nígbà àṣìṣe)\n⬍ — dá ìyílọ fúnra rẹ̀ padà\n↗ — pín fídíò\n✕ — pa\nÌlà àárín — yí gíga padà.',
+      overlayScrollThresholds: '↓ — ibi tí ìlà tó ń ṣiṣẹ́ yóò dúró nígbà ìyílọ.\n↑ — nígbà tí ìlà bẹ̀rẹ̀ sí í tẹ̀lé ìyílọ.\nFa méjèèjì sókè sísàlẹ̀; tẹ̀ — àwọn ètò.'
     }
   },
   swiper: {
@@ -2156,11 +2176,16 @@ export const yo: TranslationSchema = {
       close: 'Pa',
       hint: 'YouTube ń dènà àwọn ìbéèrè láti nẹ́twọ̀kì rẹ fún ìgbà díẹ̀. Pari ìjẹ́rìí — àwọn àkọlé yóò gba sílẹ̀ fúnra wọn.',
     },
+    originalOff: 'Ẹ̀dà àkọ́kọ́ àkọlé ti pa',
+    enableOriginal: 'Tan',
+    enableOriginalA11y: 'Tan ẹ̀dà àkọ́kọ́ àkọlé',
+    showTextA11y: 'Fi ọ̀rọ̀ hàn'
   },
   intro: {
     welcome: 'Ẹ káàbọ̀',
     pickLanguages: 'Yan èdè láti bẹ̀rẹ̀',
     next: 'Èyí tó kàn',
+    headline: 'Kọ́ èdè pẹ̀lú ayọ̀'
   },
   grammarRules: {
     statusNew: 'tuntun',
@@ -2787,6 +2812,7 @@ export const yo: TranslationSchema = {
     explainTitle: 'Àlàyé (AI)',
     explainReloadA11y: 'Tún àlàyé béèrè',
     explainEmpty: 'Ṣofo fún ìgbà díẹ̀',
+    seekToMomentA11y: 'Lọ sí àkókò yìí nínú fídíò'
   },
   themeSwitcher: {
     dark: 'Àwọ̀ Òkùnkùn (Dark)',
@@ -2976,5 +3002,17 @@ export const yo: TranslationSchema = {
       toggle: 'Fi ìṣirò àìlórúkọ ránṣẹ́',
       toggleA11y: 'Fi ìṣirò àìlórúkọ ránṣẹ́',
     },
+  },
+  translateEnginesPage: {
+    title: 'Àwọn ètò ìtumọ̀',
+    defaultTitle: 'Ìtumọ̀ pàtàkì',
+    fallbackTitle: 'Ìtumọ̀ àfikún',
+    fallbackSubtitle: 'Yóò ṣiṣẹ́ nígbà tí ìtumọ̀ pàtàkì kò bá sí. Ní àìyípadà — Firefox.',
+  },
+  engineContext: {
+    wordsTitle: 'Àwọn ọ̀rọ̀ pẹ̀lú àyíká ọ̀rọ̀',
+    wordsDescription: 'A túmọ̀ ọ̀rọ̀ náà pẹ̀lú gbólóhùn rẹ̀. Ìtumọ̀ péye jù, ṣùgbọ́n ó lọ́ra jù.',
+    segmentsTitle: 'Àwọn apá pẹ̀lú àyíká ọ̀rọ̀',
+    segmentsDescription: 'A túmọ̀ apá náà pẹ̀lú àwọn apá tó wà nítòsí. Ìtumọ̀ péye jù, ṣùgbọ́n ó lọ́ra jù.',
   }
 }

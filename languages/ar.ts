@@ -489,7 +489,14 @@ export const ar: TranslationSchema = {
         blur: 'ضبابية',
         boxShadow: 'ظل (Box-shadow)'
       }
-    }
+    },
+    subtitleBookView: 'عرض الترجمة النصية/الكتاب',
+    sectionsPopupView: 'عرض الأقسام/نافذة الترجمة',
+    linguistics: 'اللسانيات (الترجمات)',
+    showOriginal: 'إظهار الأصل (متوقف — لا تُحمَّل الترجمة النصية)',
+    blurOriginal: 'تمويه أصل المقطع (اضغط للإظهار)',
+    interactiveTranslation: 'ترجمة تفاعلية (تقلل الأداء)',
+    blurTranslation: 'تمويه ترجمة المقطع (اضغط للإظهار)'
   },
   protectedLayout: {
     profile: 'الرئيسية',
@@ -516,7 +523,8 @@ export const ar: TranslationSchema = {
     exercises: 'التمارين',
     rules: 'القواعد',
     about: 'حول التطبيق',
-    devLanguages: 'اللغات والفيديو'
+    devLanguages: 'اللغات والفيديو',
+    bookTokens: 'كلمات من الكتاب'
   },
   menuModal: {
     home: 'الرئيسية',
@@ -593,7 +601,9 @@ export const ar: TranslationSchema = {
     know: 'أعرف',
     superKnow: 'قاموس أعرف',
     skip: 'تخطي',
-    study: 'قاموس دراسة'
+    study: 'قاموس دراسة',
+    nudgeSide: '← اسحب لليسار: كلمة للتعلم',
+    nudgeUp: '↑ اسحب للأعلى: الكلمة التالية'
   },
   hint: {
     chooseLangOriginal: 'انقر هنا لاختيار لغة التعلم',
@@ -631,19 +641,19 @@ export const ar: TranslationSchema = {
       bookReader: 'الكتاب المفتوح',
       exercises: 'التمارين',
       offlineTranslator: 'المترجم بدون إنترنت',
+      intro: 'البداية'
     },
     texts: {
       profileInterfaceLanguage: 'لغة قائمة التطبيق وأزراره',
       profileLearningLanguage: 'اللغة التي تتعلمها: ستكون الترجمات والكلمات بها',
       profileTranslationLanguage: 'اللغة التي تُترجم إليها الكلمات',
       footerSettings: 'إعدادات الترجمة والصوت والسمة',
-      footerMenu: 'القائمة: الفيديوهات، الكتب، التمارين، البطاقات، القاموس، الإحصائيات، المترجم',
       overlayMoveHandle: 'اسحب لتحريك لوحة الترجمات',
       overlayOpenInApp: 'افتح هذا الفيديو في تطبيق YouTube أو TikTok',
       overlayResizeHandle: 'اسحب الشريط لأعلى أو لأسفل لتغيير ارتفاع الترجمات',
       overlayCaptionsButton: 'إظهار الترجمات مع الترجمة',
       overlayClose: 'إغلاق الترجمات (يمكن إعادتها بزر CC)',
-      overlayPlayPause: 'إيقاف الفيديو مؤقتاً واستئنافه',
+      overlayPlayPause: 'أزرار بجانب الفيديو:\n⏸ / ▶ — إيقاف مؤقت وتشغيل؛\nCC — إظهار الترجمة النصية مع الترجمة.',
       overlayRetry: 'حاول تحميل الترجمات مرة أخرى',
       overlayRestoreScroll: 'إعادة التمرير التلقائي إلى الجملة الحالية',
       overlayScrollDock: 'اسحب: مكان توقف الجملة الحالية أثناء التمرير التلقائي',
@@ -652,7 +662,7 @@ export const ar: TranslationSchema = {
       overlayShareVideo: 'تُفتح الفيديوهات الجديدة عبر «مشاركة» في YouTube أو TikTok. وسأوضح لك الخطوات التالية',
       overlaySegmentTap: 'اضغط على كلمة: إيقاف، لوحة الترجمة، والانتقال إلى هذه الجملة. الضغط المطوّل أو المزدوج: تحديد عبارة',
       sheetHandle: 'اسحب لأعلى أو لأسفل لتغيير ارتفاع اللوحة. اسحب إلى الأسفل حتى النهاية لإغلاقها',
-      sheetEngineTabs: 'محرك الترجمة: بدّله إذا لم تعجبك الترجمة',
+      sheetEngineTabs: 'محرك الترجمة:\nاضغط على تبويب لترجمة الكلمة بمحرك آخر؛\nالمحركات المختلفة تعطي ترجمات مختلفة — قارن واختر الأفضل؛\n📄 — ترجمة مع السياق: غالبًا أفضل لكنها قد تختلق؛ استخدمها بحذر.',
       sheetContextToggle: 'الترجمة مع السياق: غالبًا أفضل، لكنها قد تختلق معنى أو تعطي معنى محددًا أكثر من اللازم. استخدمها بحذر',
       sheetLemaBadge: 'أشكال أخرى لهذه الكلمة. اضغط لاختيار ما تريد حفظه منها',
       sheetEditTranslation: 'أدخل ترجمتك الخاصة بدلاً من المقترحة',
@@ -717,6 +727,16 @@ export const ar: TranslationSchema = {
       offlineSpeakOriginal: 'قراءة النص المُدخل بصوت عالٍ',
       offlineTranslate: 'ترجمة النص المُدخل',
       offlineSpeakResult: 'قراءة الترجمة بصوت عالٍ. اضغط مرة أخرى لإيقاف القراءة',
+      introLearningLanguage: 'اضغط واختر اللغة التي تتعلمها: ستكون الترجمات النصية والكلمات بها.',
+      introTranslationLanguage: 'اضغط واختر اللغة التي تُعرض بها الترجمة.',
+      tokTopBar: 'الشريط العلوي:\nشريط التقدم — موقعك في المجموعة (اضغط للانتقال إلى كلمة)؛\n▼ — المرشحات والبحث والترتيب.',
+      tokBottomBar: 'الشريط السفلي:\n🔁 — تشغيل الكلمات تلقائيًا؛\nرمز اللغة 🔊 — نطق الترجمة / الأصل؛\n▶️ — الانتقال إلى المصدر (إن وُجد)؛\n💬 — أمثلة Tatoeba؛\n📚 — استخدامات أخرى للكلمة؛\n⛶ / ↕️ — تبديل التمرير؛\n↩️ — التراجع عن آخر إجراء.',
+      bookHeaderButtons: 'أزرار الرأس:\n文A — ترجمة الكتاب؛\n⬍ — تمرير تلقائي إلى موضع القراءة؛\n⚙️ — إعدادات القراءة.',
+      bookSentenceActions: 'أزرار الجملة:\nالترجمة — إظهار ترجمة الجملة؛\nالصوت — الاستماع إلى الجملة.',
+      bookCreateImport: 'أضف كتابك الخاص:\nإنشاء كتاب — الصق النص أو اكتبه بنفسك؛\nرفع من الجهاز — ملف كتاب من هاتفك.',
+      sheetTopControls: 'أعلى اللوحة:\nالمقبض — اسحب لتغيير الارتفاع؛\nالتبويبات — محرك الترجمة؛\n📄 — ترجمة مع السياق أو بدونه.',
+      overlayControlsRow: 'أزرار لوحة الترجمة النصية:\n⠿ — نقل اللوحة\n⇱ — فتح في التطبيق\n↻ — إعادة المحاولة (عند وجود خطأ)\n⬍ — استعادة التمرير التلقائي\n↗ — كيفية مشاركة الفيديو\n✕ — إغلاق\nالشريط في الوسط — تغيير الارتفاع.',
+      overlayScrollThresholds: '↓ — أين يتوقف السطر النشط عند التمرير.\n↑ — متى يبدأ السطر بالتمرير إلى مكانه.\nاسحب كليهما للأعلى والأسفل؛ اضغط — الإعدادات.'
     }
   },
   swiper: {
@@ -2163,11 +2183,16 @@ export const ar: TranslationSchema = {
       close: 'إغلاق',
       hint: 'قيّد YouTube الطلبات من شبكتك مؤقتًا. أكمل التحقق — ستُحمَّل الترجمات تلقائيًا.',
     },
+    originalOff: 'أصل الترجمة النصية متوقف',
+    enableOriginal: 'تشغيل',
+    enableOriginalA11y: 'تشغيل أصل الترجمة النصية',
+    showTextA11y: 'إظهار النص'
   },
   intro: {
     welcome: 'مرحبًا بك',
     pickLanguages: 'اختر اللغات للبدء',
     next: 'التالي',
+    headline: 'تعلّم اللغة بمتعة'
   },
   grammarRules: {
     statusNew: 'جديدة',
@@ -2794,6 +2819,7 @@ export const ar: TranslationSchema = {
     explainTitle: 'الشرح (AI)',
     explainReloadA11y: 'إعادة طلب الشرح',
     explainEmpty: 'لا يوجد شيء بعد',
+    seekToMomentA11y: 'الانتقال إلى هذه اللحظة في الفيديو'
   },
   themeSwitcher: {
     dark: 'الوضع الداكن',
@@ -2983,5 +3009,17 @@ export const ar: TranslationSchema = {
       toggle: 'إرسال إحصاءات مجهولة الهوية',
       toggleA11y: 'إرسال إحصاءات مجهولة الهوية',
     },
+  },
+  translateEnginesPage: {
+    title: 'إعدادات الترجمة',
+    defaultTitle: 'الترجمة الأساسية',
+    fallbackTitle: 'الترجمة الاحتياطية',
+    fallbackSubtitle: 'تعمل تاليًا عندما لا تتوفر الأساسية. افتراضيًا — Firefox.',
+  },
+  engineContext: {
+    wordsTitle: 'كلمات مع السياق',
+    wordsDescription: 'تُترجم الكلمة مع جملتها. الترجمة أدق لكنها أبطأ.',
+    segmentsTitle: 'مقاطع مع السياق',
+    segmentsDescription: 'يُترجم المقطع مع المقاطع المجاورة. الترجمة أدق لكنها أبطأ.',
   }
 }

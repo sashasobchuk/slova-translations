@@ -481,7 +481,14 @@ export const cs: TranslationSchema = {
         blur: 'Rozostření',
         boxShadow: 'Stín (Box-shadow)'
       }
-    }
+    },
+    subtitleBookView: 'Vzhled titulků/knihy',
+    sectionsPopupView: 'Vzhled sekcí/okna překladu',
+    linguistics: 'Lingvistika (překlady)',
+    showOriginal: 'Zobrazit originál (vypnuto — titulky se nenačítají)',
+    blurOriginal: 'Rozmazat originál segmentu (klepnutím odkryješ)',
+    interactiveTranslation: 'Interaktivní překlad (snižuje výkon)',
+    blurTranslation: 'Rozmazat překlad segmentu (klepnutím odkryješ)'
   },
   protectedLayout: {
     profile: 'Domů',
@@ -508,7 +515,8 @@ export const cs: TranslationSchema = {
     exercises: 'Cvičení',
     rules: 'Pravidla',
     about: 'O aplikaci',
-    devLanguages: 'Jazyky a videa'
+    devLanguages: 'Jazyky a videa',
+    bookTokens: 'Slova z knihy'
   },
   menuModal: {
     home: 'Domů',
@@ -585,7 +593,9 @@ export const cs: TranslationSchema = {
     know: 'VÍM',
     superKnow: 'Slovník VÍM',
     skip: 'PŘESKOČIT',
-    study: 'Slovník STUDUJI'
+    study: 'Slovník STUDUJI',
+    nudgeSide: '← Swipe doleva: slovo k naučení',
+    nudgeUp: '↑ Swipe nahoru: další slovo'
   },
   hint: {
     chooseLangOriginal: 'Klepnutím sem vyberte jazyk výuky',
@@ -623,19 +633,19 @@ export const cs: TranslationSchema = {
       bookReader: 'Otevřená kniha',
       exercises: 'Cvičení',
       offlineTranslator: 'Offline překladač',
+      intro: 'Začínáme'
     },
     texts: {
       profileInterfaceLanguage: 'Jazyk nabídky a tlačítek aplikace',
       profileLearningLanguage: 'Jazyk, který se učíte: titulky a slova budou v něm',
       profileTranslationLanguage: 'Jazyk, do kterého se slova překládají',
       footerSettings: 'Nastavení překladu, hlasu a motivu',
-      footerMenu: 'Menu: videa, knihy, cvičení, karty, slovník, statistika, překladač',
       overlayMoveHandle: 'Přetažením přesunete panel titulků',
       overlayOpenInApp: 'Otevřít toto video v aplikaci YouTube nebo TikTok',
       overlayResizeHandle: 'Přetažením pruhu nahoru nebo dolů změníte výšku titulků',
       overlayCaptionsButton: 'Zobrazit titulky s překladem',
       overlayClose: 'Zavřít titulky (vrátíte je tlačítkem CC)',
-      overlayPlayPause: 'Pozastavit a přehrát video',
+      overlayPlayPause: 'Tlačítka u videa:\n⏸ / ▶ — pauza a přehrávání;\nCC — zobrazit titulky s překladem.',
       overlayRetry: 'Zkusit načíst titulky znovu',
       overlayRestoreScroll: 'Obnovit automatické posouvání k aktuální replice',
       overlayScrollDock: 'Přetáhněte: kde se aktuální replika zastaví při automatickém posouvání',
@@ -644,7 +654,7 @@ export const cs: TranslationSchema = {
       overlayShareVideo: 'Nová videa se otevírají přes „Sdílet“ v YouTube nebo TikTok. Hned vám ukážu, jak na to',
       overlaySegmentTap: 'Klepnutí na slovo: zastavit, panel překladu, přetočit na tuto repliku. Dlouhé klepnutí nebo dvojklik: označit frázi',
       sheetHandle: 'Přetažením nahoru nebo dolů změníte výšku panelu. Přetažením až dolů panel zavřete',
-      sheetEngineTabs: 'Překladový engine: přepněte, pokud se vám překlad nelíbí',
+      sheetEngineTabs: 'Překladový engine:\nklepni na záložku a přelož slovo jiným enginem;\nrůzné enginy dávají různé překlady — porovnej a vyber ten lepší;\n📄 — překlad s kontextem: často lepší, ale může si vymýšlet; používej opatrně.',
       sheetContextToggle: 'Překlad s kontextem: často lepší, ale může si vymýšlet nebo dávat příliš specifický význam. Používejte opatrně',
       sheetLemaBadge: 'Další tvary tohoto slova. Klepnutím vyberte, které uložit',
       sheetEditTranslation: 'Zadejte vlastní překlad místo navrhovaného',
@@ -709,6 +719,16 @@ export const cs: TranslationSchema = {
       offlineSpeakOriginal: 'Přečíst zadaný text nahlas',
       offlineTranslate: 'Přeložit zadaný text',
       offlineSpeakResult: 'Přečíst překlad nahlas. Dalším klepnutím čtení zastavíte',
+      introLearningLanguage: 'Klepni a vyber jazyk, který se učíš: titulky a slova budou v něm.',
+      introTranslationLanguage: 'Klepni a vyber jazyk, ve kterém se bude zobrazovat překlad.',
+      tokTopBar: 'Horní lišta:\nukazatel průběhu — kde jsi v balíčku (klepnutím přeskočíš na slovo);\n▼ — filtry, vyhledávání a řazení.',
+      tokBottomBar: 'Dolní panel:\n🔁 — automatické přehrávání slov;\nkód jazyka 🔊 — přečíst překlad / originál;\n▶️ — přejít ke zdroji (pokud existuje);\n💬 — příklady z Tatoeba;\n📚 — další použití slova;\n⛶ / ↕️ — přepnout posouvání;\n↩️ — vrátit poslední akci.',
+      bookHeaderButtons: 'Tlačítka v záhlaví:\n文A — přeložit knihu;\n⬍ — automaticky posunout na místo čtení;\n⚙️ — nastavení čtení.',
+      bookSentenceActions: 'Tlačítka věty:\npřeklad — zobrazit překlad věty;\nzvuk — poslechnout si větu.',
+      bookCreateImport: 'Přidat vlastní knihu:\nVytvořit knihu — vložit nebo napsat text sám;\nNahrát ze zařízení — soubor knihy z telefonu.',
+      sheetTopControls: 'Horní část panelu:\nuchopovací lišta — táhni pro změnu výšky;\nzáložky — překladový engine;\n📄 — překlad s kontextem nebo bez něj.',
+      overlayControlsRow: 'Tlačítka panelu titulků:\n⠿ — přesunout panel\n⇱ — otevřít v aplikaci\n↻ — zkusit znovu (při chybě)\n⬍ — vrátit automatické posouvání\n↗ — jak sdílet video\n✕ — zavřít\nProužek uprostřed — změnit výšku.',
+      overlayScrollThresholds: '↓ — kde se aktivní řádek zastaví při posouvání.\n↑ — kdy se řádek začne dosouvat.\nTáhni obojí nahoru a dolů; klepnutí — nastavení.'
     }
   },
   swiper: {
@@ -2156,11 +2176,16 @@ export const cs: TranslationSchema = {
       close: 'Zavřít',
       hint: 'YouTube dočasně omezil požadavky z vaší sítě. Projděte ověření — titulky se načtou samy.',
     },
+    originalOff: 'Originál titulků je vypnutý',
+    enableOriginal: 'Zapnout',
+    enableOriginalA11y: 'Zapnout originál titulků',
+    showTextA11y: 'Zobrazit text'
   },
   intro: {
     welcome: 'Vítejte',
     pickLanguages: 'Vyberte jazyky a začněte',
     next: 'Dál',
+    headline: 'Uč se jazyk s radostí'
   },
   grammarRules: {
     statusNew: 'nové',
@@ -2787,6 +2812,7 @@ export const cs: TranslationSchema = {
     explainTitle: 'Vysvětlení (AI)',
     explainReloadA11y: 'Znovu požádat o vysvětlení',
     explainEmpty: 'Zatím prázdné',
+    seekToMomentA11y: 'Přejít na tento okamžik ve videu'
   },
   themeSwitcher: {
     dark: 'Tmavý motiv',
@@ -2976,5 +3002,17 @@ export const cs: TranslationSchema = {
       toggle: 'Odesílat anonymní statistiky',
       toggleA11y: 'Odesílat anonymní statistiky',
     },
+  },
+  translateEnginesPage: {
+    title: 'Nastavení překladu',
+    defaultTitle: 'Hlavní překlad',
+    fallbackTitle: 'Záložní překlad',
+    fallbackSubtitle: 'Použije se jako další, když hlavní není dostupný. Ve výchozím nastavení Firefox.',
+  },
+  engineContext: {
+    wordsTitle: 'Slova s kontextem',
+    wordsDescription: 'Slovo se překládá spolu s větou. Překlad je přesnější, ale pomalejší.',
+    segmentsTitle: 'Segmenty s kontextem',
+    segmentsDescription: 'Segment se překládá spolu se sousedními segmenty. Překlad je přesnější, ale pomalejší.',
   }
 }

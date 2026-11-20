@@ -486,7 +486,14 @@ export const vi: TranslationSchema = {
         blur: 'Làm mờ',
         boxShadow: 'Bóng đổ (Box-shadow)'
       }
-    }
+    },
+    subtitleBookView: 'Giao diện phụ đề/sách',
+    sectionsPopupView: 'Giao diện mục/cửa sổ bản dịch',
+    linguistics: 'Ngôn ngữ học (bản dịch)',
+    showOriginal: 'Hiện bản gốc (tắt — phụ đề không tải)',
+    blurOriginal: 'Làm mờ bản gốc của đoạn (chạm — hiện)',
+    interactiveTranslation: 'Dịch tương tác (giảm hiệu năng)',
+    blurTranslation: 'Làm mờ bản dịch của đoạn (chạm — hiện)'
   },
 
   protectedLayout: {
@@ -514,7 +521,8 @@ export const vi: TranslationSchema = {
     exercises: 'Bài tập',
     rules: 'Quy tắc',
     about: 'Giới thiệu ứng dụng',
-    devLanguages: 'Ngôn ngữ và video'
+    devLanguages: 'Ngôn ngữ và video',
+    bookTokens: 'Từ trong sách'
   },
 
   menuModal: {
@@ -592,7 +600,9 @@ export const vi: TranslationSchema = {
     know: 'BIẾT',
     superKnow: 'Từ điển BIẾT',
     skip: 'BỎ QUA',
-    study: 'Từ điển HỌC'
+    study: 'Từ điển HỌC',
+    nudgeSide: '← Vuốt sang trái: từ cần học',
+    nudgeUp: '↑ Vuốt lên: từ tiếp theo'
   },
   hint: {
     chooseLangOriginal: 'Nhấn vào đây để chọn ngôn ngữ học',
@@ -630,19 +640,19 @@ export const vi: TranslationSchema = {
       bookReader: 'Sách đang mở',
       exercises: 'Bài tập',
       offlineTranslator: 'Dịch ngoại tuyến',
+      intro: 'Bắt đầu'
     },
     texts: {
       profileInterfaceLanguage: 'Ngôn ngữ của menu và nút trong ứng dụng',
       profileLearningLanguage: 'Ngôn ngữ bạn đang học: phụ đề và từ sẽ bằng ngôn ngữ này',
       profileTranslationLanguage: 'Ngôn ngữ mà các từ được dịch sang',
       footerSettings: 'Cài đặt dịch, giọng đọc và giao diện',
-      footerMenu: 'Menu: video, sách, bài tập, thẻ, từ điển, thống kê, dịch',
       overlayMoveHandle: 'Kéo để di chuyển bảng phụ đề',
       overlayOpenInApp: 'Mở video này trong ứng dụng YouTube hoặc TikTok',
       overlayResizeHandle: 'Kéo thanh lên hoặc xuống để thay đổi chiều cao phụ đề',
       overlayCaptionsButton: 'Hiển thị phụ đề kèm bản dịch',
       overlayClose: 'Đóng phụ đề (có thể bật lại bằng nút CC)',
-      overlayPlayPause: 'Tạm dừng và phát video',
+      overlayPlayPause: 'Các nút cạnh video:\n⏸ / ▶ — tạm dừng và phát;\nCC — hiện phụ đề kèm bản dịch.',
       overlayRetry: 'Thử tải lại phụ đề',
       overlayRestoreScroll: 'Bật lại tự động cuộn đến câu thoại hiện tại',
       overlayScrollDock: 'Kéo: vị trí câu thoại hiện tại dừng lại khi tự động cuộn',
@@ -651,7 +661,7 @@ export const vi: TranslationSchema = {
       overlayShareVideo: 'Video mới mở qua «Chia sẻ» trong YouTube hoặc TikTok. Tiếp theo tôi sẽ hướng dẫn cách làm',
       overlaySegmentTap: 'Chạm vào từ: tạm dừng, bảng dịch, tua về câu thoại này. Chạm giữ hoặc chạm đôi: chọn cụm từ',
       sheetHandle: 'Kéo lên hoặc xuống để thay đổi chiều cao bảng. Kéo hết xuống dưới để đóng',
-      sheetEngineTabs: 'Công cụ dịch: chuyển nếu bản dịch chưa phù hợp',
+      sheetEngineTabs: 'Công cụ dịch:\nchạm vào thẻ để dịch từ bằng công cụ khác;\ncác công cụ khác nhau cho bản dịch khác nhau — hãy so sánh và chọn bản tốt nhất;\n📄 — dịch kèm ngữ cảnh: thường tốt hơn nhưng có thể bịa; hãy dùng cẩn thận.',
       sheetContextToggle: 'Dịch theo ngữ cảnh: thường tốt hơn, nhưng có thể bịa ra hoặc đưa nghĩa quá cụ thể. Hãy dùng cẩn thận',
       sheetLemaBadge: 'Các dạng khác của từ này. Chạm để chọn những dạng cần lưu',
       sheetEditTranslation: 'Nhập bản dịch của bạn thay cho bản gợi ý',
@@ -716,6 +726,16 @@ export const vi: TranslationSchema = {
       offlineSpeakOriginal: 'Đọc to văn bản đã nhập',
       offlineTranslate: 'Dịch văn bản đã nhập',
       offlineSpeakResult: 'Đọc to bản dịch. Chạm lần nữa để dừng',
+      introLearningLanguage: 'Chạm và chọn ngôn ngữ bạn đang học: phụ đề và từ vựng sẽ hiển thị bằng ngôn ngữ đó.',
+      introTranslationLanguage: 'Chạm và chọn ngôn ngữ để hiển thị bản dịch.',
+      tokTopBar: 'Thanh trên cùng:\nthanh tiến trình — bạn đang ở đâu trong bộ thẻ (chạm để chuyển đến từ);\n▼ — bộ lọc, tìm kiếm và sắp xếp.',
+      tokBottomBar: 'Bảng dưới:\n🔁 — tự động phát các từ;\nmã ngôn ngữ 🔊 — đọc bản dịch / bản gốc;\n▶️ — đi tới nguồn (nếu có);\n💬 — ví dụ từ Tatoeba;\n📚 — các cách dùng khác của từ;\n⛶ / ↕️ — chuyển đổi cuộn;\n↩️ — hoàn tác thao tác cuối.',
+      bookHeaderButtons: 'Các nút tiêu đề:\n文A — dịch sách;\n⬍ — tự động cuộn đến chỗ đang đọc;\n⚙️ — cài đặt đọc.',
+      bookSentenceActions: 'Các nút của câu:\nbản dịch — hiện bản dịch của câu;\nphát âm — nghe câu.',
+      bookCreateImport: 'Thêm sách của riêng bạn:\nTạo sách — dán hoặc tự viết văn bản;\nTải lên từ thiết bị — tệp sách từ điện thoại.',
+      sheetTopControls: 'Phần trên của bảng:\ntay nắm — kéo để đổi chiều cao;\ncác thẻ — công cụ dịch;\n📄 — dịch có hoặc không có ngữ cảnh.',
+      overlayControlsRow: 'Các nút của bảng phụ đề:\n⠿ — di chuyển bảng\n⇱ — mở trong ứng dụng\n↻ — thử lại (khi có lỗi)\n⬍ — khôi phục tự động cuộn\n↗ — chia sẻ video\n✕ — đóng\nThanh ở giữa — đổi chiều cao.',
+      overlayScrollThresholds: '↓ — nơi dòng đang hoạt động dừng lại khi cuộn.\n↑ — lúc dòng bắt đầu cuộn theo.\nKéo cả hai lên xuống; chạm — cài đặt.'
     }
   },
   swiper: {
@@ -2161,11 +2181,16 @@ export const vi: TranslationSchema = {
       close: 'Đóng',
       hint: 'YouTube tạm thời hạn chế các yêu cầu từ mạng của bạn. Hoàn thành xác minh — phụ đề sẽ tự động tải xuống.',
     },
+    originalOff: 'Bản gốc phụ đề đang tắt',
+    enableOriginal: 'Bật',
+    enableOriginalA11y: 'Bật bản gốc phụ đề',
+    showTextA11y: 'Hiện văn bản'
   },
   intro: {
     welcome: 'Chào mừng bạn',
     pickLanguages: 'Chọn ngôn ngữ để bắt đầu',
     next: 'Tiếp theo',
+    headline: 'Học ngôn ngữ thật vui'
   },
   grammarRules: {
     statusNew: 'mới',
@@ -2792,6 +2817,7 @@ export const vi: TranslationSchema = {
     explainTitle: 'Giải thích (AI)',
     explainReloadA11y: 'Hỏi lại giải thích',
     explainEmpty: 'Tạm thời trống',
+    seekToMomentA11y: 'Chuyển đến khoảnh khắc này trong video'
   },
   themeSwitcher: {
     dark: 'Chủ đề tối',
@@ -2981,5 +3007,17 @@ export const vi: TranslationSchema = {
       toggle: 'Gửi thống kê ẩn danh',
       toggleA11y: 'Gửi thống kê ẩn danh',
     },
+  },
+  translateEnginesPage: {
+    title: 'Cài đặt dịch',
+    defaultTitle: 'Bản dịch chính',
+    fallbackTitle: 'Bản dịch dự phòng',
+    fallbackSubtitle: 'Chạy tiếp theo khi bản dịch chính không khả dụng. Mặc định — Firefox.',
+  },
+  engineContext: {
+    wordsTitle: 'Từ kèm ngữ cảnh',
+    wordsDescription: 'Từ được dịch cùng với câu. Bản dịch chính xác hơn nhưng chậm hơn.',
+    segmentsTitle: 'Đoạn kèm ngữ cảnh',
+    segmentsDescription: 'Đoạn được dịch cùng với các đoạn lân cận. Bản dịch chính xác hơn nhưng chậm hơn.',
   }
 }

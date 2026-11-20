@@ -489,7 +489,14 @@ export const tr: TranslationSchema = {
         blur: 'Bulanıklık',
         boxShadow: 'Gölge (Box-shadow)'
       }
-    }
+    },
+    subtitleBookView: 'Altyazı/kitap görünümü',
+    sectionsPopupView: 'Bölüm/çeviri açılır penceresi görünümü',
+    linguistics: 'Dilbilim (çeviriler)',
+    showOriginal: 'Orijinali göster (kapalı — altyazılar yüklenmez)',
+    blurOriginal: 'Bölümün orijinalini bulanıklaştır (dokun — göster)',
+    interactiveTranslation: 'Etkileşimli çeviri (performansı düşürür)',
+    blurTranslation: 'Bölümün çevirisini bulanıklaştır (dokun — göster)'
   },
 
   protectedLayout: {
@@ -517,7 +524,8 @@ export const tr: TranslationSchema = {
     exercises: 'Alıştırmalar',
     rules: 'Kurallar',
     about: 'Uygulama hakkında',
-    devLanguages: 'Diller ve videolar'
+    devLanguages: 'Diller ve videolar',
+    bookTokens: 'Kitaptan kelimeler'
   },
 
   menuModal: {
@@ -595,7 +603,9 @@ export const tr: TranslationSchema = {
     know: 'BİLİYORUM',
     superKnow: 'Sözlük BİLİYORUM',
     skip: 'GEÇ',
-    study: 'Sözlük ÇALIŞ'
+    study: 'Sözlük ÇALIŞ',
+    nudgeSide: '← Sola kaydır: öğrenilecek kelime',
+    nudgeUp: '↑ Yukarı kaydır: sonraki kelime'
   },
   hint: {
     chooseLangOriginal: 'Öğrenilen dili seçmek için buraya dokunun',
@@ -633,19 +643,19 @@ export const tr: TranslationSchema = {
       bookReader: 'Açık kitap',
       exercises: 'Alıştırmalar',
       offlineTranslator: 'Çevrimdışı çevirmen',
+      intro: 'Başlangıç'
     },
     texts: {
       profileInterfaceLanguage: 'Uygulama menüsü ve düğmelerinin dili',
       profileLearningLanguage: 'Öğrendiğiniz dil: altyazılar ve kelimeler bu dilde olacak',
       profileTranslationLanguage: 'Kelimelerin çevrildiği dil',
       footerSettings: 'Çeviri, ses ve tema ayarları',
-      footerMenu: 'Menü: videolar, kitaplar, alıştırmalar, kartlar, sözlük, istatistik, çevirmen',
       overlayMoveHandle: 'Altyazı panelini taşımak için sürükleyin',
       overlayOpenInApp: 'Bu videoyu YouTube veya TikTok uygulamasında aç',
       overlayResizeHandle: 'Altyazı yüksekliğini değiştirmek için çubuğu yukarı veya aşağı sürükleyin',
       overlayCaptionsButton: 'Çeviriyle birlikte altyazıları göster',
       overlayClose: 'Altyazıları kapat (CC düğmesiyle yeniden açabilirsiniz)',
-      overlayPlayPause: 'Videoyu duraklat ve oynat',
+      overlayPlayPause: 'Videonun yanındaki düğmeler:\n⏸ / ▶ — duraklat ve oynat;\nCC — altyazıları çeviriyle göster.',
       overlayRetry: 'Altyazıları yeniden yüklemeyi dene',
       overlayRestoreScroll: 'Otomatik kaydırmayı geçerli replik için yeniden etkinleştir',
       overlayScrollDock: 'Sürükle: otomatik kaydırma sırasında geçerli repliğin durduğu yer',
@@ -654,7 +664,7 @@ export const tr: TranslationSchema = {
       overlayShareVideo: 'Yeni videolar YouTube veya TikTok\'taki «Paylaş» ile açılır. Nasıl yapılacağını şimdi göstereceğim',
       overlaySegmentTap: 'Kelimeye dokun: duraklat, çeviri paneli, bu repliğe git. Uzun dokunma veya çift dokunma: cümleyi seç',
       sheetHandle: 'Panel yüksekliğini değiştirmek için yukarı veya aşağı sürükleyin. Kapatmak için en alta sürükleyin',
-      sheetEngineTabs: 'Çeviri motoru: çeviri uymuyorsa değiştirin',
+      sheetEngineTabs: 'Çeviri motoru:\nkelimeyi başka bir motorla çevirmek için sekmeye dokun;\nfarklı motorlar farklı çeviriler verir — karşılaştır ve en iyisini seç;\n📄 — bağlamlı çeviri: çoğu zaman daha iyi, ama uydurabilir; dikkatli kullan.',
       sheetContextToggle: 'Bağlamlı çeviri: çoğu zaman daha iyidir ama uydurabilir veya fazla spesifik bir anlam verebilir. Dikkatli kullanın',
       sheetLemaBadge: 'Bu kelimenin diğer biçimleri. Hangilerinin kaydedileceğini seçmek için dokunun',
       sheetEditTranslation: 'Önerilen çeviri yerine kendi çevirinizi yazın',
@@ -719,6 +729,16 @@ export const tr: TranslationSchema = {
       offlineSpeakOriginal: 'Girilen metni sesli oku',
       offlineTranslate: 'Girilen metni çevir',
       offlineSpeakResult: 'Çeviriyi sesli oku. Durdurmak için tekrar dokun',
+      introLearningLanguage: 'Dokun ve öğrendiğin dili seç: altyazılar ve kelimeler bu dilde olacak.',
+      introTranslationLanguage: 'Dokun ve çevirinin gösterileceği dili seç.',
+      tokTopBar: 'Üst çubuk:\nilerleme çubuğu — destede neredesin (dokununca kelimeye geçer);\n▼ — filtreler, arama ve sıralama.',
+      tokBottomBar: 'Alt panel:\n🔁 — kelimeleri otomatik oynat;\ndil kodu 🔊 — çeviriyi / orijinali seslendir;\n▶️ — kaynağa git (varsa);\n💬 — Tatoeba örnekleri;\n📚 — kelimenin diğer kullanımları;\n⛶ / ↕️ — kaydırmayı değiştir;\n↩️ — son eylemi geri al.',
+      bookHeaderButtons: 'Başlık düğmeleri:\n文A — kitabı çevir;\n⬍ — okuma yerine otomatik kaydır;\n⚙️ — okuma ayarları.',
+      bookSentenceActions: 'Cümle düğmeleri:\nçeviri — cümlenin çevirisini göster;\nseslendirme — cümleyi dinle.',
+      bookCreateImport: 'Kendi kitabını ekle:\nKitap oluştur — metni yapıştır ya da kendin yaz;\nCihazdan yükle — telefondan kitap dosyası.',
+      sheetTopControls: 'Panelin üstü:\ntutamaç — yüksekliği değiştirmek için sürükle;\nsekmeler — çeviri motoru;\n📄 — bağlamlı veya bağlamsız çeviri.',
+      overlayControlsRow: 'Altyazı paneli düğmeleri:\n⠿ — paneli taşı\n⇱ — uygulamada aç\n↻ — tekrar dene (hata olduğunda)\n⬍ — otomatik kaydırmayı geri getir\n↗ — videoyu paylaş\n✕ — kapat\nOrtadaki çizgi — yüksekliği değiştir.',
+      overlayScrollThresholds: '↓ — kaydırırken etkin satırın duracağı yer.\n↑ — satırın kaymaya başladığı an.\nİkisini de yukarı-aşağı sürükle; dokun — ayarlar.'
     }
   },
   swiper: {
@@ -2165,11 +2185,16 @@ export const tr: TranslationSchema = {
       close: 'Kapat',
       hint: 'YouTube ağından gelen istekleri geçici olarak kısıtladı. Doğrulamayı tamamla — altyazılar kendiliğinden yüklenecek.',
     },
+    originalOff: 'Altyazı orijinali kapalı',
+    enableOriginal: 'Aç',
+    enableOriginalA11y: 'Altyazı orijinalini aç',
+    showTextA11y: 'Metni göster'
   },
   intro: {
     welcome: 'Hoş geldiniz',
     pickLanguages: 'Başlamak için dilleri seçin',
     next: 'İleri',
+    headline: 'Dili keyifle öğren'
   },
   grammarRules: {
     statusNew: 'yeni',
@@ -2796,6 +2821,7 @@ export const tr: TranslationSchema = {
     explainTitle: 'Açıklama (AI)',
     explainReloadA11y: 'Açıklamayı yeniden iste',
     explainEmpty: 'Henüz boş',
+    seekToMomentA11y: 'Videoda bu ana git'
   },
   themeSwitcher: {
     dark: 'Koyu tema',
@@ -2985,5 +3011,17 @@ export const tr: TranslationSchema = {
       toggle: 'Anonim istatistik gönder',
       toggleA11y: 'Anonim istatistik gönder',
     },
+  },
+  translateEnginesPage: {
+    title: 'Çeviri ayarları',
+    defaultTitle: 'Ana çeviri',
+    fallbackTitle: 'Yedek çeviri',
+    fallbackSubtitle: 'Ana çeviri kullanılamadığında sıradaki çalışır. Varsayılan — Firefox.',
+  },
+  engineContext: {
+    wordsTitle: 'Bağlamlı kelimeler',
+    wordsDescription: 'Kelime cümleyle birlikte çevrilir. Çeviri daha doğru ama daha yavaştır.',
+    segmentsTitle: 'Bağlamlı bölümler',
+    segmentsDescription: 'Bölüm komşu bölümlerle birlikte çevrilir. Çeviri daha doğru ama daha yavaştır.',
   }
 }

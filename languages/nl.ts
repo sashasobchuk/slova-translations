@@ -489,7 +489,14 @@ export const nl: TranslationSchema = {
         blur: 'Vervaging',
         boxShadow: 'Schaduw (Box-shadow)'
       }
-    }
+    },
+    subtitleBookView: 'Weergave ondertitels/boek',
+    sectionsPopupView: 'Weergave secties/vertaalpopup',
+    linguistics: 'Taalkunde (vertalingen)',
+    showOriginal: 'Origineel tonen (uit — ondertitels worden niet geladen)',
+    blurOriginal: 'Origineel van segment vervagen (tik — onthullen)',
+    interactiveTranslation: 'Interactieve vertaling (verlaagt de prestaties)',
+    blurTranslation: 'Vertaling van segment vervagen (tik — onthullen)'
   },
 
   protectedLayout: {
@@ -517,7 +524,8 @@ export const nl: TranslationSchema = {
     exercises: 'Oefeningen',
     rules: 'Regels',
     about: 'Over de app',
-    devLanguages: 'Talen en video\'s'
+    devLanguages: 'Talen en video\'s',
+    bookTokens: 'Woorden uit het boek'
   },
 
   menuModal: {
@@ -595,7 +603,9 @@ export const nl: TranslationSchema = {
     know: 'KEN IK',
     superKnow: 'Woordenboek KEN IK',
     skip: 'OVERSLAAN',
-    study: 'Woordenboek STUDEREN'
+    study: 'Woordenboek STUDEREN',
+    nudgeSide: '← Veeg naar links: woord om te leren',
+    nudgeUp: '↑ Veeg omhoog: volgend woord'
   },
   hint: {
     chooseLangOriginal: 'Tik hier om de leertaal te kiezen',
@@ -633,19 +643,19 @@ export const nl: TranslationSchema = {
       bookReader: 'Geopend boek',
       exercises: 'Oefeningen',
       offlineTranslator: 'Offline vertaler',
+      intro: 'Begin'
     },
     texts: {
       profileInterfaceLanguage: 'Taal van het menu en de knoppen van de app',
       profileLearningLanguage: 'De taal die je leert: ondertitels en woorden worden in die taal weergegeven',
       profileTranslationLanguage: 'De taal waarnaar woorden worden vertaald',
       footerSettings: 'Instellingen voor vertaling, stem en thema',
-      footerMenu: 'Menu: video\'s, boeken, oefeningen, kaarten, woordenboek, statistieken, vertaler',
       overlayMoveHandle: 'Sleep om het ondertitelpaneel te verplaatsen',
       overlayOpenInApp: 'Open deze video in de YouTube- of TikTok-app',
       overlayResizeHandle: 'Sleep de balk omhoog of omlaag om de hoogte van de ondertitels te wijzigen',
       overlayCaptionsButton: 'Ondertitels met vertaling tonen',
       overlayClose: 'Ondertitels sluiten (met de CC-knop weer openen)',
-      overlayPlayPause: 'Video pauzeren en afspelen',
+      overlayPlayPause: 'Knoppen bij de video:\n⏸ / ▶ — pauze en afspelen;\nCC — toon ondertitels met vertaling.',
       overlayRetry: 'Probeer de ondertitels opnieuw te laden',
       overlayRestoreScroll: 'Automatisch scrollen naar de huidige regel weer inschakelen',
       overlayScrollDock: 'Slepen: waar de huidige regel stopt tijdens automatisch scrollen',
@@ -654,7 +664,7 @@ export const nl: TranslationSchema = {
       overlayShareVideo: 'Nieuwe video\'s openen via «Delen» in YouTube of TikTok. Hieronder laat ik zien hoe',
       overlaySegmentTap: 'Tik op een woord: pauzeren, vertaalpaneel, naar deze regel springen. Lang tikken of dubbel tikken: een zin selecteren',
       sheetHandle: 'Sleep omhoog of omlaag om de hoogte te wijzigen. Sleep helemaal omlaag om te sluiten',
-      sheetEngineTabs: 'Vertaalengine: wissel als de vertaling je niet bevalt',
+      sheetEngineTabs: 'Vertaalmotor:\ntik op een tab om het woord met een andere motor te vertalen;\nverschillende motoren geven verschillende vertalingen — vergelijk en kies de beste;\n📄 — vertaling met context: vaak beter, maar kan dingen verzinnen; gebruik met zorg.',
       sheetContextToggle: 'Vertaling met context: vaak beter, maar kan dingen verzinnen of een te specifieke betekenis geven. Gebruik met zorg',
       sheetLemaBadge: 'Andere vormen van dit woord. Tik om te kiezen welke je wilt opslaan',
       sheetEditTranslation: 'Vul je eigen vertaling in in plaats van de voorgestelde',
@@ -719,6 +729,16 @@ export const nl: TranslationSchema = {
       offlineSpeakOriginal: 'De ingevoerde tekst hardop voorlezen',
       offlineTranslate: 'De ingevoerde tekst vertalen',
       offlineSpeakResult: 'De vertaling hardop voorlezen. Tik nogmaals om te stoppen',
+      introLearningLanguage: 'Tik en kies de taal die je leert: ondertitels en woorden komen in die taal.',
+      introTranslationLanguage: 'Tik en kies de taal waarin de vertaling getoond wordt.',
+      tokTopBar: 'Bovenbalk:\nvoortgangsbalk — waar je bent in het stapeltje (tik om naar een woord te gaan);\n▼ — filters, zoeken en sorteren.',
+      tokBottomBar: 'Onderbalk:\n🔁 — woorden automatisch afspelen;\ntaalcode 🔊 — vertaling / origineel uitspreken;\n▶️ — naar de bron gaan (indien aanwezig);\n💬 — voorbeelden van Tatoeba;\n📚 — ander gebruik van het woord;\n⛶ / ↕️ — scrollen wisselen;\n↩️ — laatste actie ongedaan maken.',
+      bookHeaderButtons: 'Kopknoppen:\n文A — het boek vertalen;\n⬍ — automatisch scrollen naar je leesplek;\n⚙️ — leesinstellingen.',
+      bookSentenceActions: 'Zinsknoppen:\nvertaling — vertaling van de zin tonen;\nvoorlezen — de zin beluisteren.',
+      bookCreateImport: 'Eigen boek toevoegen:\nBoek maken — tekst plakken of zelf schrijven;\nUploaden vanaf apparaat — boekbestand van je telefoon.',
+      sheetTopControls: 'Bovenkant van het paneel:\nhandvat — sleep om de hoogte te wijzigen;\ntabs — vertaalmotor;\n📄 — vertaling met of zonder context.',
+      overlayControlsRow: 'Knoppen van het ondertitelpaneel:\n⠿ — paneel verplaatsen\n⇱ — openen in de app\n↻ — opnieuw proberen (bij een fout)\n⬍ — automatisch scrollen terugzetten\n↗ — hoe je de video deelt\n✕ — sluiten\nBalkje in het midden — hoogte wijzigen.',
+      overlayScrollThresholds: '↓ — waar de actieve regel stopt bij het scrollen.\n↑ — wanneer de regel begint bij te scrollen.\nSleep beide omhoog/omlaag; tik — instellingen.'
     }
   },
   swiper: {
@@ -2165,11 +2185,16 @@ export const nl: TranslationSchema = {
       close: 'Sluiten',
       hint: 'YouTube heeft tijdelijk aanvragen vanuit jouw netwerk beperkt. Voltooi de verificatie — ondertiteling laadt automatisch.',
     },
+    originalOff: 'Origineel van ondertitels uitgeschakeld',
+    enableOriginal: 'Inschakelen',
+    enableOriginalA11y: 'Origineel van ondertitels inschakelen',
+    showTextA11y: 'Tekst tonen'
   },
   intro: {
     welcome: 'Welkom',
     pickLanguages: 'Kies talen om te beginnen',
     next: 'Volgende',
+    headline: 'Leer een taal met plezier'
   },
   grammarRules: {
     statusNew: 'nieuw',
@@ -2796,6 +2821,7 @@ export const nl: TranslationSchema = {
     explainTitle: 'Uitleg (AI)',
     explainReloadA11y: 'Herlaad Uitleg',
     explainEmpty: 'Nu leeg',
+    seekToMomentA11y: 'Ga naar dit moment in de video'
   },
   themeSwitcher: {
     dark: 'Donker Thema',
@@ -2985,5 +3011,17 @@ export const nl: TranslationSchema = {
       toggle: 'Anonieme statistieken verzenden',
       toggleA11y: 'Anonieme statistieken verzenden',
     },
+  },
+  translateEnginesPage: {
+    title: 'Vertaalinstellingen',
+    defaultTitle: 'Hoofdvertaling',
+    fallbackTitle: 'Reservevertaling',
+    fallbackSubtitle: 'Werkt als volgende wanneer de hoofdvertaling niet beschikbaar is. Standaard — Firefox.',
+  },
+  engineContext: {
+    wordsTitle: 'Woorden met context',
+    wordsDescription: 'Het woord wordt samen met de zin vertaald. De vertaling is nauwkeuriger, maar trager.',
+    segmentsTitle: 'Segmenten met context',
+    segmentsDescription: 'Het segment wordt samen met de naburige segmenten vertaald. De vertaling is nauwkeuriger, maar trager.',
   }
 }

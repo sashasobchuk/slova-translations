@@ -489,7 +489,14 @@ export const th: TranslationSchema = {
         blur: 'เบลอ',
         boxShadow: 'เงา (Box-shadow)'
       }
-    }
+    },
+    subtitleBookView: 'มุมมองคำบรรยาย/หนังสือ',
+    sectionsPopupView: 'มุมมองส่วน/ป๊อปอัปคำแปล',
+    linguistics: 'ภาษาศาสตร์ (คำแปล)',
+    showOriginal: 'แสดงต้นฉบับ (ปิดอยู่ — คำบรรยายจะไม่โหลด)',
+    blurOriginal: 'เบลอต้นฉบับของส่วน (แตะ — เปิดเผย)',
+    interactiveTranslation: 'การแปลแบบโต้ตอบ (ลดประสิทธิภาพ)',
+    blurTranslation: 'เบลอคำแปลของส่วน (แตะ — เปิดเผย)'
   },
 
   protectedLayout: {
@@ -517,7 +524,8 @@ export const th: TranslationSchema = {
     exercises: 'แบบฝึกหัด',
     rules: 'กฎ',
     about: 'เกี่ยวกับแอป',
-    devLanguages: 'ภาษาและวิดีโอ'
+    devLanguages: 'ภาษาและวิดีโอ',
+    bookTokens: 'คำจากหนังสือ'
   },
 
   menuModal: {
@@ -595,7 +603,9 @@ export const th: TranslationSchema = {
     know: 'รู้',
     superKnow: 'พจนานุกรม รู้',
     skip: 'ข้าม',
-    study: 'พจนานุกรม การศึกษา'
+    study: 'พจนานุกรม การศึกษา',
+    nudgeSide: '← ปัดซ้าย: คำที่ต้องเรียน',
+    nudgeUp: '↑ ปัดขึ้น: คำถัดไป'
   },
   hint: {
     chooseLangOriginal: 'แตะที่นี่เพื่อเลือกภาษาที่เรียน',
@@ -633,19 +643,19 @@ export const th: TranslationSchema = {
       bookReader: 'หนังสือที่เปิดอยู่',
       exercises: 'แบบฝึกหัด',
       offlineTranslator: 'ตัวแปลออฟไลน์',
+      intro: 'เริ่มต้น'
     },
     texts: {
       profileInterfaceLanguage: 'ภาษาของเมนูและปุ่มในแอป',
       profileLearningLanguage: 'ภาษาที่คุณกำลังเรียน: คำบรรยายและคำศัพท์จะเป็นภาษานี้',
       profileTranslationLanguage: 'ภาษาที่คำศัพท์จะถูกแปล',
       footerSettings: 'การตั้งค่าการแปล เสียง และธีม',
-      footerMenu: 'เมนู: วิดีโอ หนังสือ แบบฝึกหัด การ์ด พจนานุกรม สถิติ ตัวแปล',
       overlayMoveHandle: 'ลากเพื่อย้ายแผงคำบรรยาย',
       overlayOpenInApp: 'เปิดวิดีโอนี้ในแอป YouTube หรือ TikTok',
       overlayResizeHandle: 'ลากแถบขึ้นหรือลงเพื่อเปลี่ยนความสูงของคำบรรยาย',
       overlayCaptionsButton: 'แสดงคำบรรยายพร้อมคำแปล',
       overlayClose: 'ปิดคำบรรยาย (เปิดกลับได้ด้วยปุ่ม CC)',
-      overlayPlayPause: 'หยุดและเล่นวิดีโอ',
+      overlayPlayPause: 'ปุ่มข้างวิดีโอ:\n⏸ / ▶ — หยุดชั่วคราวและเล่น;\nCC — แสดงคำบรรยายพร้อมคำแปล',
       overlayRetry: 'ลองโหลดคำบรรยายอีกครั้ง',
       overlayRestoreScroll: 'เปิดการเลื่อนอัตโนมัติไปยังประโยคปัจจุบันอีกครั้ง',
       overlayScrollDock: 'ลาก: จุดที่ประโยคปัจจุบันจะหยุดระหว่างการเลื่อนอัตโนมัติ',
@@ -654,7 +664,7 @@ export const th: TranslationSchema = {
       overlayShareVideo: 'วิดีโอใหม่จะเปิดผ่าน "แชร์" ใน YouTube หรือ TikTok ต่อไปจะแสดงวิธีทำ',
       overlaySegmentTap: 'แตะคำ: หยุด แผงแปล กรอกลับไปยังประโยคนี้ กดค้างหรือแตะสองครั้ง: เลือกวลี',
       sheetHandle: 'ลากขึ้นหรือลงเพื่อเปลี่ยนความสูงของแผง ลากลงจนสุดเพื่อปิด',
-      sheetEngineTabs: 'เอนจินการแปล: สลับหากคำแปลไม่เหมาะ',
+      sheetEngineTabs: 'เอนจินแปลภาษา:\nแตะแท็บเพื่อแปลคำด้วยเอนจินอื่น;\nแต่ละเอนจินให้คำแปลต่างกัน — เปรียบเทียบแล้วเลือกอันที่ดีที่สุด;\n📄 — แปลพร้อมบริบท: มักดีกว่า แต่อาจแต่งขึ้นเอง ใช้ด้วยความระมัดระวัง',
       sheetContextToggle: 'แปลโดยใช้บริบท: มักให้ผลดีกว่า แต่อาจแต่งขึ้นเองหรือให้ความหมายเฉพาะเจาะจงเกินไป ใช้อย่างระมัดระวัง',
       sheetLemaBadge: 'รูปแบบอื่นของคำนี้ แตะเพื่อเลือกรูปที่จะบันทึก',
       sheetEditTranslation: 'พิมพ์คำแปลของคุณเองแทนคำแปลที่แนะนำ',
@@ -719,6 +729,16 @@ export const th: TranslationSchema = {
       offlineSpeakOriginal: 'อ่านข้อความที่ป้อนออกเสียง',
       offlineTranslate: 'แปลข้อความที่ป้อน',
       offlineSpeakResult: 'อ่านคำแปลออกเสียง แตะอีกครั้งเพื่อหยุด',
+      introLearningLanguage: 'แตะแล้วเลือกภาษาที่คุณเรียน: คำบรรยายและคำศัพท์จะแสดงเป็นภาษานั้น',
+      introTranslationLanguage: 'แตะแล้วเลือกภาษาที่จะแสดงคำแปล',
+      tokTopBar: 'แถบด้านบน:\nแถบความคืบหน้า — คุณอยู่ตรงไหนของสำรับ (แตะเพื่อไปที่คำ);\n▼ — ตัวกรอง ค้นหา และเรียงลำดับ',
+      tokBottomBar: 'แผงด้านล่าง:\n🔁 — เล่นคำอัตโนมัติ;\nรหัสภาษา 🔊 — อ่านออกเสียงคำแปล / ต้นฉบับ;\n▶️ — ไปที่แหล่งที่มา (ถ้ามี);\n💬 — ตัวอย่างจาก Tatoeba;\n📚 — การใช้คำอื่น ๆ;\n⛶ / ↕️ — สลับการเลื่อน;\n↩️ — ยกเลิกการกระทำล่าสุด',
+      bookHeaderButtons: 'ปุ่มส่วนหัว:\n文A — แปลหนังสือ;\n⬍ — เลื่อนอัตโนมัติไปยังจุดที่อ่าน;\n⚙️ — การตั้งค่าการอ่าน',
+      bookSentenceActions: 'ปุ่มของประโยค:\nแปล — แสดงคำแปลของประโยค;\nเสียง — ฟังประโยค',
+      bookCreateImport: 'เพิ่มหนังสือของคุณเอง:\nสร้างหนังสือ — วางหรือพิมพ์ข้อความเอง;\nอัปโหลดจากอุปกรณ์ — ไฟล์หนังสือจากโทรศัพท์',
+      sheetTopControls: 'ด้านบนของแผง:\nที่จับ — ลากเพื่อเปลี่ยนความสูง;\nแท็บ — เอนจินแปลภาษา;\n📄 — แปลพร้อมหรือไม่พร้อมบริบท',
+      overlayControlsRow: 'ปุ่มของแผงคำบรรยาย:\n⠿ — ย้ายแผง\n⇱ — เปิดในแอป\n↻ — ลองอีกครั้ง (เมื่อมีข้อผิดพลาด)\n⬍ — คืนการเลื่อนอัตโนมัติ\n↗ — แชร์วิดีโอ\n✕ — ปิด\nแถบตรงกลาง — เปลี่ยนความสูง',
+      overlayScrollThresholds: '↓ — จุดที่แถวที่ใช้งานอยู่จะหยุดเมื่อเลื่อน\n↑ — เมื่อแถวเริ่มเลื่อนตาม\nลากทั้งสองขึ้นลง; แตะ — การตั้งค่า'
     }
   },
   swiper: {
@@ -2164,11 +2184,16 @@ export const th: TranslationSchema = {
       close: 'ปิด',
       hint: 'YouTube จำกัดคำขอจากเครือข่ายของคุณชั่วคราว ทำการตรวจสอบให้เสร็จ คำบรรยายจะโหลดขึ้นมาเอง',
     },
+    originalOff: 'ปิดต้นฉบับของคำบรรยายอยู่',
+    enableOriginal: 'เปิด',
+    enableOriginalA11y: 'เปิดต้นฉบับของคำบรรยาย',
+    showTextA11y: 'แสดงข้อความ'
   },
   intro: {
     welcome: 'ยินดีต้อนรับ',
     pickLanguages: 'เลือกภาษาเพื่อเริ่มต้น',
     next: 'ถัดไป',
+    headline: 'เรียนภาษาอย่างมีความสุข'
   },
   grammarRules: {
     statusNew: 'ใหม่',
@@ -2795,6 +2820,7 @@ export const th: TranslationSchema = {
     explainTitle: 'คำอธิบาย (AI)',
     explainReloadA11y: 'ขอคำอธิบายใหม่',
     explainEmpty: 'ยังว่างเปล่า',
+    seekToMomentA11y: 'ไปที่ช่วงเวลานี้ในวิดีโอ'
   },
   themeSwitcher: {
     dark: 'ธีมมืด',
@@ -2984,5 +3010,17 @@ export const th: TranslationSchema = {
       toggle: 'ส่งสถิติแบบไม่ระบุตัวตน',
       toggleA11y: 'ส่งสถิติแบบไม่ระบุตัวตน',
     },
+  },
+  translateEnginesPage: {
+    title: 'การตั้งค่าการแปล',
+    defaultTitle: 'การแปลหลัก',
+    fallbackTitle: 'การแปลสำรอง',
+    fallbackSubtitle: 'ทำงานต่อเมื่อการแปลหลักใช้ไม่ได้ ค่าเริ่มต้น — Firefox',
+  },
+  engineContext: {
+    wordsTitle: 'คำพร้อมบริบท',
+    wordsDescription: 'คำจะถูกแปลพร้อมกับประโยค คำแปลแม่นยำกว่าแต่ช้ากว่า',
+    segmentsTitle: 'ส่วนพร้อมบริบท',
+    segmentsDescription: 'ส่วนจะถูกแปลพร้อมกับส่วนข้างเคียง คำแปลแม่นยำกว่าแต่ช้ากว่า',
   }
 }

@@ -482,7 +482,14 @@ export const ro: TranslationSchema = {
         blur: 'Estompare',
         boxShadow: 'Umbră (Box-shadow)'
       }
-    }
+    },
+    subtitleBookView: 'Aspectul subtitrărilor/cărții',
+    sectionsPopupView: 'Aspectul secțiunilor/ferestrei de traducere',
+    linguistics: 'Lingvistică (traduceri)',
+    showOriginal: 'Arată originalul (dezactivat — subtitrările nu se încarcă)',
+    blurOriginal: 'Estompează originalul segmentului (atinge — dezvăluie)',
+    interactiveTranslation: 'Traducere interactivă (scade performanța)',
+    blurTranslation: 'Estompează traducerea segmentului (atinge — dezvăluie)'
   },
   protectedLayout: {
     profile: 'Acasă',
@@ -509,7 +516,8 @@ export const ro: TranslationSchema = {
     exercises: 'Exerciții',
     rules: 'Reguli',
     about: 'Despre aplicație',
-    devLanguages: 'Limbi și video'
+    devLanguages: 'Limbi și video',
+    bookTokens: 'Cuvinte din carte'
   },
   menuModal: {
     home: 'Acasă',
@@ -586,7 +594,9 @@ export const ro: TranslationSchema = {
     know: 'ȘTIU',
     superKnow: 'Dicționar ȘTIU',
     skip: 'SARI',
-    study: 'Dicționar STUDIU'
+    study: 'Dicționar STUDIU',
+    nudgeSide: '← Glisează la stânga: cuvânt de învățat',
+    nudgeUp: '↑ Glisează în sus: următorul cuvânt'
   },
   hint: {
     chooseLangOriginal: 'Apasă aici pentru a selecta limba studiată',
@@ -624,19 +634,19 @@ export const ro: TranslationSchema = {
       bookReader: 'Carte deschisă',
       exercises: 'Exerciții',
       offlineTranslator: 'Traducător offline',
+      intro: 'Început'
     },
     texts: {
       profileInterfaceLanguage: 'Limba meniului și a butoanelor aplicației',
       profileLearningLanguage: 'Limba pe care o înveți: subtitrările și cuvintele vor fi în ea',
       profileTranslationLanguage: 'Limba în care sunt traduse cuvintele',
       footerSettings: 'Setări de traducere, voce și temă',
-      footerMenu: 'Meniu: videoclipuri, cărți, exerciții, cartonașe, dicționar, statistici, traducător',
       overlayMoveHandle: 'Trageți pentru a muta panoul de subtitrări',
       overlayOpenInApp: 'Deschideți acest videoclip în aplicația YouTube sau TikTok',
       overlayResizeHandle: 'Trageți bara în sus sau în jos pentru a schimba înălțimea subtitrărilor',
       overlayCaptionsButton: 'Afișează subtitrările cu traducere',
       overlayClose: 'Închideți subtitrările (le puteți reafișa cu butonul CC)',
-      overlayPlayPause: 'Pauză și redare a videoclipului',
+      overlayPlayPause: 'Butoane lângă video:\n⏸ / ▶ — pauză și redare;\nCC — arată subtitrările cu traducere.',
       overlayRetry: 'Încercați să încărcați din nou subtitrările',
       overlayRestoreScroll: 'Reactivați derularea automată la replica curentă',
       overlayScrollDock: 'Trageți: unde se oprește replica curentă în timpul derulării automate',
@@ -645,7 +655,7 @@ export const ro: TranslationSchema = {
       overlayShareVideo: 'Videoclipurile noi se deschid prin „Partajează” în YouTube sau TikTok. Urmează să vă arăt cum',
       overlaySegmentTap: 'Atingeți un cuvânt: pauză, panoul de traducere, derulare la această replică. Atingere lungă sau dublă: selectați o frază',
       sheetHandle: 'Trageți în sus sau în jos pentru a schimba înălțimea panoului. Trageți până jos pentru a-l închide',
-      sheetEngineTabs: 'Motorul de traducere: schimbați-l dacă traducerea nu vă convine',
+      sheetEngineTabs: 'Motor de traducere:\natinge o filă ca să traduci cuvântul cu alt motor;\nmotoare diferite dau traduceri diferite — compară și alege-o pe cea mai bună;\n📄 — traducere cu context: adesea mai bună, dar poate inventa; folosește cu grijă.',
       sheetContextToggle: 'Traducere cu context: adesea mai bună, dar poate inventa sau oferi un sens prea specific. Folosiți cu grijă',
       sheetLemaBadge: 'Alte forme ale acestui cuvânt. Atingeți pentru a alege care să fie salvate',
       sheetEditTranslation: 'Introduceți propria traducere în locul celei sugerate',
@@ -710,6 +720,16 @@ export const ro: TranslationSchema = {
       offlineSpeakOriginal: 'Citiți cu voce tare textul introdus',
       offlineTranslate: 'Traduceți textul introdus',
       offlineSpeakResult: 'Citiți traducerea cu voce tare. Atingeți din nou pentru a opri',
+      introLearningLanguage: 'Atinge și alege limba pe care o înveți: subtitrările și cuvintele vor fi în ea.',
+      introTranslationLanguage: 'Atinge și alege limba în care se afișează traducerea.',
+      tokTopBar: 'Bara de sus:\nbara de progres — unde ești în pachet (atinge pentru a trece la un cuvânt);\n▼ — filtre, căutare și sortare.',
+      tokBottomBar: 'Panoul de jos:\n🔁 — redare automată a cuvintelor;\ncodul limbii 🔊 — citește traducerea / originalul;\n▶️ — mergi la sursă (dacă există);\n💬 — exemple de pe Tatoeba;\n📚 — alte utilizări ale cuvântului;\n⛶ / ↕️ — comută derularea;\n↩️ — anulează ultima acțiune.',
+      bookHeaderButtons: 'Butoanele din antet:\n文A — tradu cartea;\n⬍ — derulare automată la locul de citit;\n⚙️ — setări de citire.',
+      bookSentenceActions: 'Butoanele propoziției:\ntraducere — arată traducerea propoziției;\ncitire — ascultă propoziția.',
+      bookCreateImport: 'Adaugă propria carte:\nCreează carte — lipește sau scrie tu textul;\nÎncarcă de pe dispozitiv — fișierul cărții de pe telefon.',
+      sheetTopControls: 'Partea de sus a panoului:\nmâner — trage pentru a schimba înălțimea;\nfile — motorul de traducere;\n📄 — traducere cu sau fără context.',
+      overlayControlsRow: 'Butoanele panoului de subtitrări:\n⠿ — mută panoul\n⇱ — deschide în aplicație\n↻ — reîncearcă (când e o eroare)\n⬍ — readu derularea automată\n↗ — cum să distribui videoul\n✕ — închide\nBanda din mijloc — schimbă înălțimea.',
+      overlayScrollThresholds: '↓ — unde se oprește rândul activ la derulare.\n↑ — când rândul începe să se deruleze după.\nTrage-le pe amândouă sus-jos; atinge — setări.'
     }
   },
   swiper: {
@@ -2155,11 +2175,16 @@ export const ro: TranslationSchema = {
       close: 'Închide',
       hint: 'YouTube a limitat temporar cererile din rețeaua ta. Treci verificarea — subtitrările se vor descărca singure.',
     },
+    originalOff: 'Originalul subtitrărilor este dezactivat',
+    enableOriginal: 'Activează',
+    enableOriginalA11y: 'Activează originalul subtitrărilor',
+    showTextA11y: 'Arată textul'
   },
   intro: {
     welcome: 'Bun venit',
     pickLanguages: 'Alege limbi pentru a începe',
     next: 'Înainte',
+    headline: 'Învață limbi cu plăcere'
   },
   grammarRules: {
     statusNew: 'Nou',
@@ -2786,6 +2811,7 @@ export const ro: TranslationSchema = {
     explainTitle: 'Explicație (AI)',
     explainReloadA11y: 'Întreabă din nou despre explicație',
     explainEmpty: 'Gol încă',
+    seekToMomentA11y: 'Mergi la acest moment din video'
   },
   themeSwitcher: {
     dark: 'Temă întunecată',
@@ -2975,5 +3001,17 @@ export const ro: TranslationSchema = {
       toggle: 'Trimite statistici anonime',
       toggleA11y: 'Trimite statistici anonime',
     },
+  },
+  translateEnginesPage: {
+    title: 'Setări de traducere',
+    defaultTitle: 'Traducere principală',
+    fallbackTitle: 'Traducere de rezervă',
+    fallbackSubtitle: 'Intră în acțiune când cea principală nu e disponibilă. Implicit — Firefox.',
+  },
+  engineContext: {
+    wordsTitle: 'Cuvinte cu context',
+    wordsDescription: 'Cuvântul se traduce împreună cu propoziția. Traducerea e mai exactă, dar mai lentă.',
+    segmentsTitle: 'Segmente cu context',
+    segmentsDescription: 'Segmentul se traduce împreună cu segmentele vecine. Traducerea e mai exactă, dar mai lentă.',
   }
 }

@@ -488,7 +488,14 @@ export const hi: TranslationSchema = {
         blur: 'धुंधला',
         boxShadow: 'छाया (Box-shadow)'
       }
-    }
+    },
+    subtitleBookView: 'सबटाइटल/किताब का रूप',
+    sectionsPopupView: 'सेक्शन/अनुवाद पॉपअप का रूप',
+    linguistics: 'भाषाविज्ञान (अनुवाद)',
+    showOriginal: 'मूल दिखाएँ (बंद — सबटाइटल लोड नहीं होंगे)',
+    blurOriginal: 'खंड के मूल को धुंधला करें (टैप — खोलें)',
+    interactiveTranslation: 'इंटरैक्टिव अनुवाद (प्रदर्शन घटाता है)',
+    blurTranslation: 'खंड के अनुवाद को धुंधला करें (टैप — खोलें)'
   },
   protectedLayout: {
     profile: 'होम',
@@ -515,7 +522,8 @@ export const hi: TranslationSchema = {
     exercises: 'अभ्यास',
     rules: 'नियम',
     about: 'ऐप के बारे में',
-    devLanguages: 'भाषाएं और वीडियो'
+    devLanguages: 'भाषाएं और वीडियो',
+    bookTokens: 'किताब के शब्द'
   },
   menuModal: {
     home: 'होम',
@@ -592,7 +600,9 @@ export const hi: TranslationSchema = {
     know: 'जानता हूँ',
     superKnow: 'शब्दकोश जानता हूँ',
     skip: 'छोड़ें',
-    study: 'शब्दकोश अध्ययन'
+    study: 'शब्दकोश अध्ययन',
+    nudgeSide: '← बाएँ स्वाइप: सीखने के लिए शब्द',
+    nudgeUp: '↑ ऊपर स्वाइप: अगला शब्द'
   },
   hint: {
     chooseLangOriginal: 'सीखने की भाषा चुनने के लिए यहां टैप करें',
@@ -630,19 +640,19 @@ export const hi: TranslationSchema = {
       bookReader: 'खुली किताब',
       exercises: 'अभ्यास',
       offlineTranslator: 'ऑफ़लाइन अनुवादक',
+      intro: 'शुरुआत'
     },
     texts: {
       profileInterfaceLanguage: 'ऐप के मेनू और बटनों की भाषा',
       profileLearningLanguage: 'वह भाषा जो आप सीख रहे हैं: सबटाइटल और शब्द उसी में होंगे',
       profileTranslationLanguage: 'वह भाषा जिसमें शब्दों का अनुवाद होता है',
       footerSettings: 'अनुवाद, आवाज़ और थीम की सेटिंग्स',
-      footerMenu: 'मेनू: वीडियो, किताबें, अभ्यास, कार्ड, शब्दकोश, आँकड़े, अनुवादक',
       overlayMoveHandle: 'सबटाइटल पैनल को खिसकाने के लिए खींचें',
       overlayOpenInApp: 'इस वीडियो को YouTube या TikTok ऐप में खोलें',
       overlayResizeHandle: 'सबटाइटल की ऊँचाई बदलने के लिए पट्टी को ऊपर या नीचे खींचें',
       overlayCaptionsButton: 'अनुवाद के साथ सबटाइटल दिखाएँ',
       overlayClose: 'सबटाइटल बंद करें (CC बटन से वापस लाए जा सकते हैं)',
-      overlayPlayPause: 'वीडियो रोकें और चलाएँ',
+      overlayPlayPause: 'वीडियो के पास के बटन:\n⏸ / ▶ — रोकना और चलाना;\nCC — अनुवाद के साथ सबटाइटल दिखाना।',
       overlayRetry: 'सबटाइटल फिर से लोड करने की कोशिश करें',
       overlayRestoreScroll: 'मौजूदा वाक्य तक ऑटो-स्क्रॉल फिर से चालू करें',
       overlayScrollDock: 'खींचें: ऑटो-स्क्रॉल के दौरान मौजूदा वाक्य कहाँ रुकेगा',
@@ -651,7 +661,7 @@ export const hi: TranslationSchema = {
       overlayShareVideo: 'नया वीडियो YouTube या TikTok में «शेयर» के ज़रिए खुलता है। आगे मैं बताऊँगा कैसे',
       overlaySegmentTap: 'शब्द पर टैप करें: रोकें, अनुवाद शीट, इस वाक्य पर जाएँ। लंबा टैप या डबल टैप: वाक्यांश चुनें',
       sheetHandle: 'शीट की ऊँचाई बदलने के लिए ऊपर या नीचे खींचें। बंद करने के लिए पूरा नीचे खींचें',
-      sheetEngineTabs: 'अनुवाद इंजन: अगर अनुवाद पसंद न आए तो बदलें',
+      sheetEngineTabs: 'अनुवाद इंजन:\nकिसी दूसरे इंजन से शब्द का अनुवाद करने के लिए टैब पर टैप करो;\nअलग-अलग इंजन अलग अनुवाद देते हैं — तुलना करो और बेहतर चुनो;\n📄 — संदर्भ के साथ अनुवाद: अक्सर बेहतर, पर कभी गढ़ भी सकता है; सावधानी से इस्तेमाल करो।',
       sheetContextToggle: 'संदर्भ के साथ अनुवाद: अक्सर बेहतर होता है, लेकिन यह मनगढ़ंत बातें जोड़ सकता है या बहुत विशिष्ट अर्थ दे सकता है। सावधानी से उपयोग करें',
       sheetLemaBadge: 'इस शब्द के अन्य रूप। टैप करके चुनें कि कौन-से सेव करने हैं',
       sheetEditTranslation: 'सुझाए गए अनुवाद की जगह अपना अनुवाद लिखें',
@@ -716,6 +726,16 @@ export const hi: TranslationSchema = {
       offlineSpeakOriginal: 'दर्ज किया गया पाठ ज़ोर से पढ़कर सुनाएँ',
       offlineTranslate: 'दर्ज किया गया पाठ अनुवाद करें',
       offlineSpeakResult: 'अनुवाद ज़ोर से पढ़कर सुनाएँ। फिर से टैप करने पर रुक जाएगा',
+      introLearningLanguage: 'टैप करके वह भाषा चुनो जो तुम सीख रहे हो: सबटाइटल और शब्द उसी भाषा में होंगे।',
+      introTranslationLanguage: 'टैप करके वह भाषा चुनो जिसमें अनुवाद दिखाना है।',
+      tokTopBar: 'ऊपर की पट्टी:\nप्रगति पट्टी — तुम डेक में कहाँ हो (शब्द पर जाने के लिए टैप करो);\n▼ — फ़िल्टर, खोज और क्रम।',
+      tokBottomBar: 'नीचे का पैनल:\n🔁 — शब्दों का ऑटोप्ले;\nभाषा कोड 🔊 — अनुवाद / मूल पढ़कर सुनाना;\n▶️ — स्रोत पर जाना (अगर है);\n💬 — Tatoeba के उदाहरण;\n📚 — शब्द के अन्य प्रयोग;\n⛶ / ↕️ — स्क्रोल बदलना;\n↩️ — आख़िरी क्रिया वापस लेना।',
+      bookHeaderButtons: 'हेडर के बटन:\n文A — किताब का अनुवाद;\n⬍ — पढ़ने की जगह तक ऑटो-स्क्रोल;\n⚙️ — पढ़ने की सेटिंग।',
+      bookSentenceActions: 'वाक्य के बटन:\nअनुवाद — वाक्य का अनुवाद दिखाना;\nआवाज़ — वाक्य सुनना।',
+      bookCreateImport: 'अपनी किताब जोड़ो:\nकिताब बनाओ — टेक्स्ट चिपकाओ या खुद लिखो;\nडिवाइस से अपलोड — फ़ोन से किताब की फ़ाइल।',
+      sheetTopControls: 'शीट का ऊपरी हिस्सा:\nहैंडल — ऊँचाई बदलने के लिए खींचो;\nटैब — अनुवाद इंजन;\n📄 — संदर्भ के साथ या बिना अनुवाद।',
+      overlayControlsRow: 'सबटाइटल पैनल के बटन:\n⠿ — पैनल हिलाना\n⇱ — ऐप में खोलना\n↻ — दोबारा कोशिश (त्रुटि होने पर)\n⬍ — ऑटो-स्क्रोल वापस लाना\n↗ — वीडियो शेयर करने जैसा\n✕ — बंद करना\nबीच की पट्टी — ऊँचाई बदलना।',
+      overlayScrollThresholds: '↓ — स्क्रोल करते समय सक्रिय पंक्ति कहाँ रुकती है।\n↑ — पंक्ति कब स्क्रोल होना शुरू करती है।\nदोनों को ऊपर-नीचे खींचो; सेटिंग के लिए टैप करो।'
     }
   },
   swiper: {
@@ -2163,11 +2183,16 @@ export const hi: TranslationSchema = {
       close: 'बंद करें',
       hint: 'YouTube ने आपके नेटवर्क से अनुरोधों को अस्थायी रूप से सीमित कर दिया है। सत्यापन पूरा करें — सबटाइटल अपने आप लोड हो जाएंगे।',
     },
+    originalOff: 'सबटाइटल का मूल बंद है',
+    enableOriginal: 'चालू करें',
+    enableOriginalA11y: 'सबटाइटल का मूल चालू करें',
+    showTextA11y: 'टेक्स्ट दिखाएँ'
   },
   intro: {
     welcome: 'स्वागत है',
     pickLanguages: 'शुरू करने के लिए भाषाएं चुनें',
     next: 'आगे',
+    headline: 'आनंद के साथ भाषा सीखो'
   },
   grammarRules: {
     statusNew: 'नया',
@@ -2794,6 +2819,7 @@ export const hi: TranslationSchema = {
     explainTitle: 'व्याख्या (AI)',
     explainReloadA11y: 'व्याख्या फिर से पूछें',
     explainEmpty: 'अभी खाली है',
+    seekToMomentA11y: 'वीडियो में इस पल पर जाएँ'
   },
   themeSwitcher: {
     dark: 'डार्क थीम',
@@ -2983,5 +3009,17 @@ export const hi: TranslationSchema = {
       toggle: 'अनाम आँकड़े भेजें',
       toggleA11y: 'अनाम आँकड़े भेजें',
     },
+  },
+  translateEnginesPage: {
+    title: 'अनुवाद सेटिंग',
+    defaultTitle: 'मुख्य अनुवाद',
+    fallbackTitle: 'बैकअप अनुवाद',
+    fallbackSubtitle: 'मुख्य अनुवाद उपलब्ध न होने पर अगला चलता है। डिफ़ॉल्ट — Firefox।',
+  },
+  engineContext: {
+    wordsTitle: 'संदर्भ के साथ शब्द',
+    wordsDescription: 'शब्द का अनुवाद वाक्य के साथ होता है। अनुवाद ज़्यादा सटीक है, पर धीमा।',
+    segmentsTitle: 'संदर्भ के साथ खंड',
+    segmentsDescription: 'खंड का अनुवाद पास के खंडों के साथ होता है। अनुवाद ज़्यादा सटीक है, पर धीमा।',
   }
 }

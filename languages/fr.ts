@@ -488,7 +488,14 @@ export const fr: TranslationSchema = {
         blur: 'Flou',
         boxShadow: 'Ombre (Box-shadow)'
       }
-    }
+    },
+    subtitleBookView: 'Affichage des sous-titres/du livre',
+    sectionsPopupView: 'Affichage des sections/du popup de traduction',
+    linguistics: 'Linguistique (traductions)',
+    showOriginal: 'Afficher l\'original (désactivé — les sous-titres ne se chargent pas)',
+    blurOriginal: 'Flouter l\'original du segment (toucher — révéler)',
+    interactiveTranslation: 'Traduction interactive (réduit les performances)',
+    blurTranslation: 'Flouter la traduction du segment (toucher — révéler)'
   },
   protectedLayout: {
     profile: 'Accueil',
@@ -515,7 +522,8 @@ export const fr: TranslationSchema = {
     exercises: 'Exercices',
     rules: 'Règles',
     about: 'À propos',
-    devLanguages: 'Langues et vidéos'
+    devLanguages: 'Langues et vidéos',
+    bookTokens: 'Mots du livre'
   },
   menuModal: {
     home: 'Accueil',
@@ -592,7 +600,9 @@ export const fr: TranslationSchema = {
     know: 'JE CONNAIS',
     superKnow: 'Dictionnaire JE CONNAIS',
     skip: 'PASSER',
-    study: 'Dictionnaire ÉTUDIER'
+    study: 'Dictionnaire ÉTUDIER',
+    nudgeSide: '← Balaie vers la gauche : mot à apprendre',
+    nudgeUp: '↑ Balaie vers le haut : mot suivant'
   },
   hint: {
     chooseLangOriginal: 'Appuyez ici pour choisir la langue d\'apprentissage',
@@ -630,19 +640,19 @@ export const fr: TranslationSchema = {
       bookReader: 'Livre ouvert',
       exercises: 'Exercices',
       offlineTranslator: 'Traducteur hors ligne',
+      intro: 'Début'
     },
     texts: {
       profileInterfaceLanguage: 'Langue du menu et des boutons de l\'application',
       profileLearningLanguage: 'La langue que vous apprenez : les sous-titres et les mots seront dans cette langue',
       profileTranslationLanguage: 'La langue dans laquelle les mots sont traduits',
       footerSettings: 'Paramètres de traduction, de voix et de thème',
-      footerMenu: 'Menu : vidéos, livres, exercices, cartes, dictionnaire, statistiques, traducteur',
       overlayMoveHandle: 'Faites glisser pour déplacer le panneau des sous-titres',
       overlayOpenInApp: 'Ouvrir cette vidéo dans l\'application YouTube ou TikTok',
       overlayResizeHandle: 'Faites glisser la barre vers le haut ou le bas pour changer la hauteur des sous-titres',
       overlayCaptionsButton: 'Afficher les sous-titres avec la traduction',
       overlayClose: 'Fermer les sous-titres (rétablissez-les avec le bouton CC)',
-      overlayPlayPause: 'Mettre la vidéo en pause ou la lancer',
+      overlayPlayPause: 'Boutons près de la vidéo :\n⏸ / ▶ — pause et lecture ;\nCC — afficher les sous-titres avec traduction.',
       overlayRetry: 'Réessayer de charger les sous-titres',
       overlayRestoreScroll: 'Rétablir le défilement automatique vers la réplique en cours',
       overlayScrollDock: 'Faites glisser : l\'endroit où la réplique en cours s\'arrête pendant le défilement',
@@ -651,7 +661,7 @@ export const fr: TranslationSchema = {
       overlayShareVideo: 'Les nouvelles vidéos s\'ouvrent via « Partager » dans YouTube ou TikTok. Je vous montre comment',
       overlaySegmentTap: 'Appuyez sur un mot : pause, volet de traduction, retour à cette réplique. Appui long ou double appui : sélectionner une phrase',
       sheetHandle: 'Faites glisser vers le haut ou le bas pour changer la hauteur du volet. Faites-le glisser jusqu\'en bas pour le fermer',
-      sheetEngineTabs: 'Moteur de traduction : changez-le si la traduction ne vous convient pas',
+      sheetEngineTabs: 'Moteur de traduction :\ntouche un onglet pour traduire le mot avec un autre moteur ;\nchaque moteur donne une traduction différente — compare et choisis la meilleure ;\n📄 — traduction avec contexte : souvent meilleure, mais peut inventer ; à utiliser avec prudence.',
       sheetContextToggle: 'Traduction avec contexte : souvent meilleure, mais elle peut halluciner ou donner un sens trop spécifique. À utiliser avec prudence',
       sheetLemaBadge: 'Autres formes de ce mot. Appuyez pour choisir lesquelles enregistrer',
       sheetEditTranslation: 'Saisissez votre propre traduction à la place de celle proposée',
@@ -716,6 +726,16 @@ export const fr: TranslationSchema = {
       offlineSpeakOriginal: 'Lire le texte saisi à voix haute',
       offlineTranslate: 'Traduire le texte saisi',
       offlineSpeakResult: 'Lire la traduction à voix haute. Appuyer à nouveau pour arrêter',
+      introLearningLanguage: 'Touche et choisis la langue que tu apprends : les sous-titres et les mots seront dans cette langue.',
+      introTranslationLanguage: 'Touche et choisis la langue dans laquelle afficher la traduction.',
+      tokTopBar: 'Barre du haut :\nla barre de progression indique où tu en es dans le paquet (touche pour aller à un mot) ;\n▼ — filtres, recherche et tri.',
+      tokBottomBar: 'Barre du bas :\n🔁 — lecture automatique des mots ;\ncode de langue 🔊 — lire la traduction / l\'original ;\n▶️ — aller à la source (si disponible) ;\n💬 — exemples Tatoeba ;\n📚 — autres emplois du mot ;\n⛶ / ↕️ — changer le défilement ;\n↩️ — annuler la dernière action.',
+      bookHeaderButtons: 'Boutons de l\'en-tête :\n文A — traduire le livre ;\n⬍ — défilement automatique jusqu\'à l\'endroit de lecture ;\n⚙️ — paramètres de lecture.',
+      bookSentenceActions: 'Boutons de la phrase :\ntraduction — afficher la traduction de la phrase ;\nlecture audio — écouter la phrase.',
+      bookCreateImport: 'Ajouter ton livre :\nCréer un livre — coller ou écrire le texte toi-même ;\nImporter depuis l\'appareil — fichier de livre depuis le téléphone.',
+      sheetTopControls: 'Haut de la fenêtre :\npoignée — tire pour changer la hauteur ;\nonglets — moteur de traduction ;\n📄 — traduction avec ou sans contexte.',
+      overlayControlsRow: 'Boutons du panneau de sous-titres :\n⠿ — déplacer le panneau\n⇱ — ouvrir dans l\'application\n↻ — réessayer (en cas d\'erreur)\n⬍ — rétablir le défilement automatique\n↗ — comme partager la vidéo\n✕ — fermer\nLa barre au milieu — changer la hauteur.',
+      overlayScrollThresholds: '↓ — où s\'arrête la ligne active pendant le défilement.\n↑ — quand la ligne commence à défiler.\nTire les deux vers le haut ou le bas ; touche pour les réglages.'
     }
   },
   swiper: {
@@ -2162,11 +2182,16 @@ export const fr: TranslationSchema = {
       close: 'Fermer',
       hint: 'YouTube a temporairement limité les requêtes depuis votre réseau. Complétez la vérification — les sous-titres se chargeront automatiquement.',
     },
+    originalOff: 'L\'original des sous-titres est désactivé',
+    enableOriginal: 'Activer',
+    enableOriginalA11y: 'Activer l\'original des sous-titres',
+    showTextA11y: 'Afficher le texte'
   },
   intro: {
     welcome: 'Bienvenue',
     pickLanguages: 'Choisissez les langues pour commencer',
     next: 'Suivant',
+    headline: 'Apprends la langue avec plaisir'
   },
   grammarRules: {
     statusNew: 'nouveau',
@@ -2793,6 +2818,7 @@ export const fr: TranslationSchema = {
     explainTitle: 'Explication (IA)',
     explainReloadA11y: 'Redemander l\'Explication',
     explainEmpty: 'Vide pour l\'instant',
+    seekToMomentA11y: 'Aller à ce moment de la vidéo'
   },
   themeSwitcher: {
     dark: 'Thème Sombre',
@@ -2982,5 +3008,17 @@ export const fr: TranslationSchema = {
       toggle: 'Envoyer des statistiques anonymes',
       toggleA11y: 'Envoyer des statistiques anonymes',
     },
+  },
+  translateEnginesPage: {
+    title: 'Paramètres de traduction',
+    defaultTitle: 'Traduction principale',
+    fallbackTitle: 'Traduction de secours',
+    fallbackSubtitle: 'S\'applique ensuite quand la principale est indisponible. Par défaut : Firefox.',
+  },
+  engineContext: {
+    wordsTitle: 'Mots avec contexte',
+    wordsDescription: 'Le mot est traduit avec la phrase. La traduction est plus précise, mais plus lente.',
+    segmentsTitle: 'Segments avec contexte',
+    segmentsDescription: 'Le segment est traduit avec les segments voisins. La traduction est plus précise, mais plus lente.',
   }
 }

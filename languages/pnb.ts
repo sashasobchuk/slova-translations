@@ -482,7 +482,14 @@ export const pnb: TranslationSchema = {
         blur: 'دھندلا',
         boxShadow: 'چھاں (Box-shadow)'
       }
-    }
+    },
+    subtitleBookView: 'سب ٹائٹل/کتاب دی شکل',
+    sectionsPopupView: 'حصیاں/ترجمے پاپ اپ دی شکل',
+    linguistics: 'لسانیات (ترجمے)',
+    showOriginal: 'اصل دکھاؤ (بند — سب ٹائٹل لوڈ نہیں ہوندے)',
+    blurOriginal: 'حصے دا اصل دھندلا کرو (ٹیپ کرو — کھولو)',
+    interactiveTranslation: 'انٹرایکٹو ترجمہ (کارکردگی گھٹاندا اے)',
+    blurTranslation: 'حصے دا ترجمہ دھندلا کرو (ٹیپ کرو — کھولو)'
   },
   protectedLayout: {
     profile: 'گھر',
@@ -509,7 +516,8 @@ export const pnb: TranslationSchema = {
     exercises: 'مشقاں',
     rules: 'اصول',
     about: 'ایپ دے بارے',
-    devLanguages: 'زباناں تے ویڈیو'
+    devLanguages: 'زباناں تے ویڈیو',
+    bookTokens: 'کتاب دے لفظ'
   },
   menuModal: {
     home: 'گھر',
@@ -586,7 +594,9 @@ export const pnb: TranslationSchema = {
     know: 'جاندے آں',
     superKnow: 'ڈکشنری جاندے آں',
     skip: 'چھڈو',
-    study: 'ڈکشنری پڑھائی'
+    study: 'ڈکشنری پڑھائی',
+    nudgeSide: '← کھبے سوائپ کرو: سکھن لئی لفظ',
+    nudgeUp: '↑ اتے سوائپ کرو: اگلا لفظ'
   },
   hint: {
     chooseLangOriginal: 'سکھن دی بولی چُنن لئی ایتھے ٹیپ کرو',
@@ -624,19 +634,19 @@ export const pnb: TranslationSchema = {
       bookReader: 'کھلی کتاب',
       exercises: 'مشقیں',
       offlineTranslator: 'آف لائن مترجم',
+      intro: 'شروعات'
     },
     texts: {
       profileInterfaceLanguage: 'ایپ دے مینو تے بٹناں دی زبان',
       profileLearningLanguage: 'جہڑی زبان تسی سکھ رہے او: سب ٹائٹل تے لفظ اوہدے وچ ہون گے',
       profileTranslationLanguage: 'اوہ زبان جس وچ لفظ ترجمہ ہوندے نیں',
       footerSettings: 'ترجمے، آواز تے تھیم دیاں ترتیبات',
-      footerMenu: 'مینو: ویڈیوز، کتاباں، مشقاں، کارڈ، لغت، اعداد و شمار، مترجم',
       overlayMoveHandle: 'سب ٹائٹل پینل نوں تھاں بدلن لئی گھسیٹو',
       overlayOpenInApp: 'ایہ ویڈیو YouTube یا TikTok ایپ وچ کھولو',
       overlayResizeHandle: 'سب ٹائٹل دی اونچائی بدلن لئی پٹی نوں اوپر یا ہیٹھاں گھسیٹو',
       overlayCaptionsButton: 'ترجمے نال سب ٹائٹل دکھاؤ',
       overlayClose: 'سب ٹائٹل بند کرو (CC بٹن نال واپس لیا جا سکدا اے)',
-      overlayPlayPause: 'ویڈیو روکو تے چلاؤ',
+      overlayPlayPause: 'ویڈیو دے کول بٹن:\n⏸ / ▶ — روکو تے چلاؤ;\nCC — ترجمے والے سب ٹائٹل دکھاؤ۔',
       overlayRetry: 'سب ٹائٹل دوبارہ لوڈ کرن دی کوشش کرو',
       overlayRestoreScroll: 'موجودہ لائن تائیں آٹو سکرول واپس لاؤ',
       overlayScrollDock: 'گھسیٹو: آٹو سکرول دوران موجودہ لائن کتھے رکے گی',
@@ -645,7 +655,7 @@ export const pnb: TranslationSchema = {
       overlayShareVideo: 'نواں ویڈیو YouTube یا TikTok وچ «شیئر» راہیں کھلدا اے۔ اگے دسدا آں کس طرح',
       overlaySegmentTap: 'لفظ تے ٹیپ: روکو، ترجمے والی شیٹ، ایس لائن تے جاؤ۔ لمبی ٹیپ یا ڈبل ٹیپ: فقرہ چنو',
       sheetHandle: 'شیٹ دی اونچائی بدلن لئی اوپر یا ہیٹھاں گھسیٹو۔ بند کرن لئی پورا ہیٹھاں گھسیٹو',
-      sheetEngineTabs: 'ترجمے دا انجن: جے ترجمہ پسند نہ ہووے تے بدلو',
+      sheetEngineTabs: 'ترجمے دا انجن:\nلفظ نوں دوجے انجن نال ترجمہ کرن لئی ٹیب ٹیپ کرو;\nمختلف انجن مختلف ترجمہ دیندے نیں — موازنہ کرو تے بہترین چنو;\n📄 — سیاق نال ترجمہ: اکثر بہتر، پر گھڑ وی سکدا اے; احتیاط نال ورتو۔',
       sheetContextToggle: 'سیاق نال ترجمہ: اکثر بہتر ہوندا اے، پر اے گھڑ سکدا اے یا بہت خاص مطلب دے سکدا اے۔ احتیاط نال ورتو',
       sheetLemaBadge: 'ایس لفظ دیاں ہور شکلاں۔ ٹیپ کرو تے چنو کہڑیاں سیو کرنیاں نيں',
       sheetEditTranslation: 'تجویز کیتے ترجمے دی تھاں اپنا ترجمہ لکھو',
@@ -710,6 +720,16 @@ export const pnb: TranslationSchema = {
       offlineSpeakOriginal: 'جیڑا متن لکیا اے اوہنوں اچی آواز وچ پڑھو',
       offlineTranslate: 'جیڑا متن لکیا اے اوہدا ترجمہ کرو',
       offlineSpeakResult: 'ترجمہ اچی آواز وچ پڑھو۔ پڑھنا روکن لئی فیر ٹیپ کرو',
+      introLearningLanguage: 'ٹیپ کرو تے اوہ زبان چنو جیہڑی تسیں سکھ رہے او: سب ٹائٹل تے لفظ اوسے وچ ہون گے۔',
+      introTranslationLanguage: 'ٹیپ کرو تے اوہ زبان چنو جس وچ ترجمہ دکھانا اے۔',
+      tokTopBar: 'اوپری پٹی:\nترقی دی پٹی — تسیں ڈیک وچ کتھے او (لفظ تے جان لئی ٹیپ کرو);\n▼ — فلٹر، تلاش تے ترتیب۔',
+      tokBottomBar: 'تھلے والا پینل:\n🔁 — لفظاں دا آٹو پلے;\nزبان دا کوڈ 🔊 — ترجمہ / اصل پڑھ کے سناؤ;\n▶️ — ماخذ تے جاؤ (جے ہووے);\n💬 — Tatoeba دیاں مثالاں;\n📚 — لفظ دے ہور استعمال;\n⛶ / ↕️ — سکرول بدلو;\n↩️ — آخری عمل واپس کرو۔',
+      bookHeaderButtons: 'ہیڈر دے بٹن:\n文A — کتاب دا ترجمہ کرو;\n⬍ — پڑھن دی تھاں تک آٹو سکرول;\n⚙️ — پڑھن دیاں سیٹنگاں۔',
+      bookSentenceActions: 'جملے دے بٹن:\nترجمہ — جملے دا ترجمہ دکھاؤ;\nآواز — جملہ سنو۔',
+      bookCreateImport: 'اپنی کتاب شامل کرو:\nکتاب بناؤ — متن پیسٹ کرو یا آپ لکھو;\nڈیوائس توں اپ لوڈ کرو — فون وچوں کتاب دی فائل۔',
+      sheetTopControls: 'شیٹ دا اوپر:\nہینڈل — اُچائی بدلن لئی کھچو;\nٹیب — ترجمے دا انجن;\n📄 — سیاق نال یا بغیر ترجمہ۔',
+      overlayControlsRow: 'سب ٹائٹل پینل دے بٹن:\n⠿ — پینل ہلاؤ\n⇱ — ایپ وچ کھولو\n↻ — دوبارہ کوشش کرو (جدوں غلطی ہووے)\n⬍ — آٹو سکرول واپس لیاؤ\n↗ — ویڈیو کیویں شیئر کرنی اے\n✕ — بند کرو\nدرمیان والی پٹی — اُچائی بدلو۔',
+      overlayScrollThresholds: '↓ — سکرول ویلے فعال لائن کتھے رکدی اے۔\n↑ — لائن کدوں پچھے سکرول ہونا شروع کردی اے۔\nدوویں اتے تھلے کھچو; چھوہو — سیٹنگاں۔'
     }
   },
   swiper: {
@@ -2155,11 +2175,16 @@ export const pnb: TranslationSchema = {
       close: 'بند کرو',
       hint: 'YouTube نے عارضی طور اتے تہاڈے نیٹ ورک توں درخواستاں روک دتیاں نیں۔ جانچ پاس کرو — سب ٹائٹلز آپݨے آپ ڈاؤن لوڈ ہو جان گے۔',
     },
+    originalOff: 'سب ٹائٹل دا اصل بند اے',
+    enableOriginal: 'چالو کرو',
+    enableOriginalA11y: 'سب ٹائٹل دا اصل چالو کرو',
+    showTextA11y: 'متن دکھاؤ'
   },
   intro: {
     welcome: 'خوش آمدید',
     pickLanguages: 'شروع کرن لئی زباناں چُنو',
     next: 'اگلا',
+    headline: 'مزے نال زبان سکھو'
   },
   grammarRules: {
     statusNew: 'نواں',
@@ -2786,6 +2811,7 @@ export const pnb: TranslationSchema = {
     explainTitle: 'وضاحت (AI)',
     explainReloadA11y: 'وضاحت دوبارہ پُچھو',
     explainEmpty: 'فی الحال خالی',
+    seekToMomentA11y: 'ویڈیو دے اس لمحے تے جاؤ'
   },
   themeSwitcher: {
     dark: 'گہرا تھیم',
@@ -2975,5 +3001,17 @@ export const pnb: TranslationSchema = {
       toggle: 'گمنام اعداد و شمار گھلو',
       toggleA11y: 'گمنام اعداد و شمار گھلو',
     },
+  },
+  translateEnginesPage: {
+    title: 'ترجمے دیاں سیٹنگاں',
+    defaultTitle: 'مرکزی ترجمہ',
+    fallbackTitle: 'متبادل ترجمہ',
+    fallbackSubtitle: 'جدوں مرکزی دستیاب نہ ہووے تاں اگلا کم کردا اے۔ ڈیفالٹ — Firefox۔',
+  },
+  engineContext: {
+    wordsTitle: 'سیاق والے لفظ',
+    wordsDescription: 'لفظ دا ترجمہ جملے نال کیتا جاندا اے۔ ترجمہ زیادہ درست، پر سست۔',
+    segmentsTitle: 'سیاق والے حصے',
+    segmentsDescription: 'حصے دا ترجمہ نال دے حصیاں نال کیتا جاندا اے۔ ترجمہ زیادہ درست، پر سست۔',
   }
 }
