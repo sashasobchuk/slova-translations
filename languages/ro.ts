@@ -1079,6 +1079,10 @@ export const ro: TranslationSchema = {
         saved: 'Salvat',
         confirmRemove: 'Ștergi serviciul?',
         defaultName: 'Serviciul meu',
+      },
+      mobileAppPromo: {
+        ariaLabel: 'Aplicația mobilă Slova',
+        caption: 'Slova și pe telefon',
       }
     },
 

@@ -1085,6 +1085,10 @@ export const zhHans: TranslationSchema = {
         saved: '已保存',
         confirmRemove: '删除该服务？',
         defaultName: '我的服务',
+      },
+      mobileAppPromo: {
+        ariaLabel: 'Slova 移动应用',
+        caption: 'Slova 手机版也有',
       }
     },
     sidePopup: {

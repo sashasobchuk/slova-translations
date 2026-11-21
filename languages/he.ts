@@ -1080,6 +1080,10 @@ export const he: TranslationSchema = {
         saved: 'נשמר',
         confirmRemove: 'למחוק את השירות?',
         defaultName: 'השירות שלי',
+      },
+      mobileAppPromo: {
+        ariaLabel: 'אפליקציית Slova לנייד',
+        caption: 'Slova גם בטלפון',
       }
     },
     sidePopup: {

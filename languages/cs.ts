@@ -1079,6 +1079,10 @@ export const cs: TranslationSchema = {
         saved: 'Uloženo',
         confirmRemove: 'Smazat službu?',
         defaultName: 'Moje služba',
+      },
+      mobileAppPromo: {
+        ariaLabel: 'Mobilní aplikace Slova',
+        caption: 'Slova i v telefonu',
       }
     },
     sidePopup: {

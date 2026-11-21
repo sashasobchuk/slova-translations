@@ -1080,6 +1080,10 @@ export const jv: TranslationSchema = {
         saved: 'Wis disimpen',
         confirmRemove: 'Busak layanan?',
         defaultName: 'Layananku',
+      },
+      mobileAppPromo: {
+        ariaLabel: 'Aplikasi seluler Slova',
+        caption: 'Slova uga ing ponsel',
       }
     },
     sidePopup: {

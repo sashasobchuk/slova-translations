@@ -1088,6 +1088,10 @@ export const th: TranslationSchema = {
         saved: 'บันทึกแล้ว',
         confirmRemove: 'ลบบริการนี้หรือไม่?',
         defaultName: 'บริการของฉัน',
+      },
+      mobileAppPromo: {
+        ariaLabel: 'แอปมือถือ Slova',
+        caption: 'Slova บนโทรศัพท์ด้วย',
       }
     },
 

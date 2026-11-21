@@ -1089,6 +1089,10 @@ export const tr: TranslationSchema = {
         saved: 'Kaydedildi',
         confirmRemove: 'Hizmet silinsin mi?',
         defaultName: 'Hizmetim',
+      },
+      mobileAppPromo: {
+        ariaLabel: 'Slova mobil uygulaması',
+        caption: 'Slova telefonunuzda da',
       }
     },
 

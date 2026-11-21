@@ -1078,6 +1078,10 @@ export const kk: TranslationSchema = {
         saved: 'Сақталды',
         confirmRemove: 'Сервис жойылсын ба?',
         defaultName: 'Менің сервисім',
+      },
+      mobileAppPromo: {
+        ariaLabel: 'Slova мобильді қосымшасы',
+        caption: 'Slova телефонда да',
       }
     },
 

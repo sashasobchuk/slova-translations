@@ -1080,6 +1080,10 @@ export const yo: TranslationSchema = {
         saved: 'A ti fipamọ́',
         confirmRemove: 'Ṣé kí a pa iṣẹ́ náà rẹ́?',
         defaultName: 'Iṣẹ́ mi',
+      },
+      mobileAppPromo: {
+        ariaLabel: 'Ìṣàfilọ́lẹ̀ alágbèéká Slova',
+        caption: 'Slova lórí fóònù pẹ̀lú',
       }
     },
 

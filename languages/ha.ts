@@ -1080,6 +1080,10 @@ export const ha: TranslationSchema = {
         saved: 'An ajiye',
         confirmRemove: 'Share aikin?',
         defaultName: 'Aikina',
+      },
+      mobileAppPromo: {
+        ariaLabel: 'Manhajar wayar hannu ta Slova',
+        caption: 'Slova a wayarka ma',
       }
     },
 

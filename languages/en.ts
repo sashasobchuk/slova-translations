@@ -1084,6 +1084,10 @@ export const en: TranslationSchema = {
         saved: 'Saved',
         confirmRemove: 'Delete the service?',
         defaultName: 'My service',
+      },
+      mobileAppPromo: {
+        ariaLabel: 'Slova mobile app',
+        caption: 'Slova on your phone too',
       }
     },
     sidePopup: {

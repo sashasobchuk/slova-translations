@@ -1089,6 +1089,10 @@ export const nl: TranslationSchema = {
         saved: 'Opgeslagen',
         confirmRemove: 'Dienst verwijderen?',
         defaultName: 'Mijn dienst',
+      },
+      mobileAppPromo: {
+        ariaLabel: 'Slova mobiele app',
+        caption: 'Slova ook op je telefoon',
       }
     },
 

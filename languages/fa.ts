@@ -1089,6 +1089,10 @@ export const fa: TranslationSchema = {
         saved: 'ذخیره شد',
         confirmRemove: 'سرویس حذف شود؟',
         defaultName: 'سرویس من',
+      },
+      mobileAppPromo: {
+        ariaLabel: 'برنامه موبایل Slova',
+        caption: 'Slova روی گوشی هم',
       }
     },
     sidePopup: {

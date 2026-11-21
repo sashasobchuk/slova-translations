@@ -1080,6 +1080,10 @@ export const sv: TranslationSchema = {
         saved: 'Sparat',
         confirmRemove: 'Ta bort tjänsten?',
         defaultName: 'Min tjänst',
+      },
+      mobileAppPromo: {
+        ariaLabel: 'Slova mobilapp',
+        caption: 'Slova även i telefonen',
       }
     },
 

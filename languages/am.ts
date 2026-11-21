@@ -937,6 +937,10 @@ export const am: TranslationSchema = {
         added: (a) => `ተጨምሯል፦ ${a}`,
         interactions: (a) => `ግንኙነቶች (${a})`,
         alternativesAria: 'አማራጭ ትርጉሞች',
+      },
+      mobileAppPromo: {
+        ariaLabel: 'Slova የሞባይል መተግበሪያ',
+        caption: 'Slova በስልክዎም',
       }
     },
     popup: {

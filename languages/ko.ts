@@ -1067,6 +1067,10 @@ export const ko: TranslationSchema = {
         saved: '저장됨',
         confirmRemove: '서비스를 삭제할까요?',
         defaultName: '내 서비스',
+      },
+      mobileAppPromo: {
+        ariaLabel: 'Slova 모바일 앱',
+        caption: 'Slova를 휴대폰에서도',
       }
     },
 

@@ -1085,6 +1085,10 @@ export const vi: TranslationSchema = {
         saved: 'Đã lưu',
         confirmRemove: 'Xóa dịch vụ?',
         defaultName: 'Dịch vụ của tôi',
+      },
+      mobileAppPromo: {
+        ariaLabel: 'Ứng dụng di động Slova',
+        caption: 'Slova cả trên điện thoại',
       }
     },
 

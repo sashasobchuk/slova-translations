@@ -1086,6 +1086,10 @@ export const fr: TranslationSchema = {
         saved: 'Enregistré',
         confirmRemove: 'Supprimer le service ?',
         defaultName: 'Mon service',
+      },
+      mobileAppPromo: {
+        ariaLabel: 'Application mobile Slova',
+        caption: 'Slova aussi sur téléphone',
       }
     },
     sidePopup: {

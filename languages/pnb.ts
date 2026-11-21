@@ -1079,6 +1079,10 @@ export const pnb: TranslationSchema = {
         saved: 'محفوظ ہو گیا',
         confirmRemove: 'سروس مٹاؤ؟',
         defaultName: 'میری سروس',
+      },
+      mobileAppPromo: {
+        ariaLabel: 'Slova موبائل ایپ',
+        caption: 'Slova فون تے وی',
       }
     },
 

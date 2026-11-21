@@ -1085,6 +1085,10 @@ export const te: TranslationSchema = {
         saved: 'సేవ్ అయింది',
         confirmRemove: 'సేవను తొలగించాలా?',
         defaultName: 'నా సేవ',
+      },
+      mobileAppPromo: {
+        ariaLabel: 'Slova మొబైల్ యాప్',
+        caption: 'Slova ఫోన్‌లో కూడా',
       }
     },
 

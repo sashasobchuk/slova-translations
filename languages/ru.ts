@@ -1084,6 +1084,10 @@ export const ru: TranslationSchema = {
         saved: 'Сохранено',
         confirmRemove: 'Удалить сервис?',
         defaultName: 'Мой сервис',
+      },
+      mobileAppPromo: {
+        ariaLabel: 'Мобильное приложение Slova',
+        caption: 'Slova и на телефоне',
       }
     },
 

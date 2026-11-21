@@ -1085,6 +1085,10 @@ export const bn: TranslationSchema = {
         saved: 'সংরক্ষিত',
         confirmRemove: 'সার্ভিসটি মুছবেন?',
         defaultName: 'আমার সার্ভিস',
+      },
+      mobileAppPromo: {
+        ariaLabel: 'Slova মোবাইল অ্যাপ',
+        caption: 'Slova ফোনেও',
       }
     },
     sidePopup: {

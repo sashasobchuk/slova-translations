@@ -1089,6 +1089,10 @@ export const fil: TranslationSchema = {
         saved: 'Na-save',
         confirmRemove: 'Burahin ang serbisyo?',
         defaultName: 'Aking serbisyo',
+      },
+      mobileAppPromo: {
+        ariaLabel: 'Mobile app ng Slova',
+        caption: 'Slova sa telepono rin',
       }
     },
     sidePopup: {

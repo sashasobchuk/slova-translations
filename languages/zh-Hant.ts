@@ -1087,6 +1087,10 @@ export const zhHant: TranslationSchema = {
         saved: '已儲存',
         confirmRemove: '刪除該服務？',
         defaultName: '我的服務',
+      },
+      mobileAppPromo: {
+        ariaLabel: 'Slova 行動應用程式',
+        caption: 'Slova 手機版也有',
       }
     },
     sidePopup: {

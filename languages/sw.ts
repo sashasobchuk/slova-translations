@@ -1084,6 +1084,10 @@ export const sw: TranslationSchema = {
         saved: 'Imehifadhiwa',
         confirmRemove: 'Futa huduma?',
         defaultName: 'Huduma yangu',
+      },
+      mobileAppPromo: {
+        ariaLabel: 'Programu ya simu ya Slova',
+        caption: 'Slova kwenye simu pia',
       }
     },
 

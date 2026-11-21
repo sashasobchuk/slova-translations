@@ -1079,6 +1079,10 @@ export const no: TranslationSchema = {
         saved: 'Lagret',
         confirmRemove: 'Slette tjenesten?',
         defaultName: 'Min tjeneste',
+      },
+      mobileAppPromo: {
+        ariaLabel: 'Slova mobilapp',
+        caption: 'Slova også på mobilen',
       }
     },
 

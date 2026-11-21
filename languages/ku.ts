@@ -1068,6 +1068,10 @@ export const ku: TranslationSchema = {
         saved: 'Hate tomarkirin',
         confirmRemove: 'Karûbar jê bibe?',
         defaultName: 'Karûbarê min',
+      },
+      mobileAppPromo: {
+        ariaLabel: 'Sepana mobîl a Slova',
+        caption: 'Slova li ser telefonê jî',
       }
     },
 

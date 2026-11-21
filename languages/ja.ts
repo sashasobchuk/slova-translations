@@ -1085,6 +1085,10 @@ export const ja: TranslationSchema = {
         saved: '保存しました',
         confirmRemove: 'サービスを削除しますか？',
         defaultName: 'マイサービス',
+      },
+      mobileAppPromo: {
+        ariaLabel: 'Slova モバイルアプリ',
+        caption: 'Slova はスマホでも',
       }
     },
 

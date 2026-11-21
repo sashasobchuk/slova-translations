@@ -1132,6 +1132,10 @@ export const uk = {
         saved: 'Збережено',
         confirmRemove: 'Видалити сервіс?',
         defaultName: 'Мій сервіс',
+      },
+      mobileAppPromo: {
+        ariaLabel: 'Мобільний застосунок Slova',
+        caption: 'Slova і на телефоні',
       }
     },
     sidePopup: {

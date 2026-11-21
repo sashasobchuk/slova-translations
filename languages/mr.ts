@@ -1086,6 +1086,10 @@ export const mr: TranslationSchema = {
         saved: 'जतन केले',
         confirmRemove: 'सेवा हटवायची?',
         defaultName: 'माझी सेवा',
+      },
+      mobileAppPromo: {
+        ariaLabel: 'Slova मोबाइल अॅप',
+        caption: 'Slova फोनवरही',
       }
     },
 
