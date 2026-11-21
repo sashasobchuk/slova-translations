@@ -770,7 +770,12 @@ export const ja: TranslationSchema = {
         insertSubmit: '追加',
         insertCancel: 'キャンセル',
         emptySubtitlesDomainDisabled: 'このタブに字幕が見つかりませんでした。「字幕を表示」を有効にしてページを再読み込みし、もう一度字幕を開いてみてください',
-        emptySubtitles: 'このタブに字幕が見つかりませんでした'
+        emptySubtitles: 'このタブに字幕が見つかりませんでした',
+        sourceNative: '動画プレーヤー自体で検出（テキストトラック <track>）',
+        sourceNetwork: 'ページのネットワークリクエストから取得（.vtt / .srt / .ttml…）',
+        sourceManual: '手動で貼り付け',
+        roleAutoHint: '役割は字幕の言語から自動的に決定されました',
+        extraTitle: '追加の字幕'
       },
       translationPopup: {
         tatoeba: 'Tatoeba',
@@ -849,6 +854,15 @@ export const ja: TranslationSchema = {
         searchPlaceholder: '単語を検索...',
         filterStudy: '学習中',
         filterCompleted: '習得済み',
+        sortLabel: '単語の並べ替え',
+        sortNew: '新しい順',
+        sortOld: '古い順',
+        sortAz: 'A → Z',
+        sortZa: 'Z → A',
+        sortStudy: '「学習中」を先に',
+        sortCompleted: '「習得済み」を先に',
+        showSource: 'ソースを表示',
+        showSourceHint: '各単語の横に字幕の文脈と動画へのリンクを表示'
       },
       tokenList: {
         empty: '見つかりませんでした',
@@ -859,6 +873,9 @@ export const ja: TranslationSchema = {
           study: '学習中',
           completed: '習得済み',
         },
+        added: (a) => `追加: ${a}`,
+        interactions: (a) => `インタラクション (${a})`,
+        alternativesAria: '代替訳'
       },
       appDownloadQR: {
         title: 'Slovaをスマホにダウンロード',
@@ -934,7 +951,10 @@ export const ja: TranslationSchema = {
           aiHintsTitle: 'ホバー時のAIヒントを有効/無効にする',
           aiHints: 'AIヒント',
           gpuAvailable: 'GPU利用可能',
-          cpuMode: 'CPUモード'
+          cpuMode: 'CPUモード',
+          sourceLabel: 'AIの回答の取得元',
+          sourceLocal: 'ローカル',
+          sourceApi: 'インターネット経由（API）'
         },
         models: {
           label: 'モデル',
@@ -952,14 +972,16 @@ export const ja: TranslationSchema = {
           placeholder: 'モデルへの質問...'
         },
         promptTemplateLabel: 'プロンプトテンプレート:',
-        promptHint: '利用可能な変数: {word}, {context}, {language}'
+        promptHint: '利用可能な変数: {word}, {context}, {language}',
+        explainer: 'AIは単語を調べるたびにポップアップで使われ、文脈に合った訳と文中での意味の説明を表示します。端末上でローカルに、またはオンラインサービス（API）経由で動作します。'
       },
       translationSections: {
         alternatives: '代替案',
         groupedTokens: 'グループ化されたトークン',
         otherUsages: 'その他の用途',
         tatoeba: 'Tatoeba',
-        tatoebaCount: 'Tatoebaの例の数'
+        tatoebaCount: 'Tatoebaの例の数',
+        textExamplesCount: 'テキスト（字幕）からの例文の数'
       },
       appearance: {
         presets: {
@@ -995,7 +1017,12 @@ export const ja: TranslationSchema = {
           original: '原文',
           translation: '翻訳'
         },
-        preview: 'プレビュー'
+        preview: 'プレビュー',
+        ringLabel: 'アクティブ要素の周りのリング',
+        autoContrast: {
+          label: '背景の自動コントラスト',
+          hint: 'アクティブな行の背景の色と濃さを文字色に合わせて調整します',
+        }
       },
       tokenEdit: {
         save: '保存',
@@ -1024,7 +1051,40 @@ export const ja: TranslationSchema = {
         invertMouseWheel: {
           label: 'マウスホイールを反転',
           hint: 'オン — ホイールを手前に回すと単語ポップアップが開き、奥に回すと閉じます'
+        },
+        hideClippedRows: {
+          label: '途切れた行を隠す',
+          hint: 'リストの上端・下端から一部はみ出す行は、完全に収まるまで表示されません',
+        },
+        autoScrollResume: {
+          label: '自動スクロールの再開（秒）',
+          hint: 'リストをスクロールしない状態が何秒続いたら自動スクロールを再開するか。0 は再開しない',
+          aria: '自動スクロールの再開、秒',
         }
+      },
+      llmApi: {
+        services: 'サービス（インターネット経由）',
+        noKey: 'キーなし',
+        edit: '編集',
+        remove: '削除',
+        add: '+ サービスを追加',
+        presetLabel: 'サービスのテンプレート',
+        presetPlaceholder: 'テンプレート…',
+        presetLocal: (a) => `${a}（ローカル）`,
+        name: '名前',
+        url: 'エンドポイントURL',
+        needsKey: 'APIキーが必要',
+        key: 'APIキー',
+        keySaved: 'キーは保存済み（置き換えるには新しいキーを入力）',
+        extra: 'リクエストの追加フィールド（JSON）',
+        extraPlaceholder: 'リクエストの追加フィールド（JSON）例: {"think": false}',
+        test: 'リクエストをテスト',
+        testing: 'リクエストをテスト中…',
+        works: (a, b) => `✓ 動作しています（${a} ms）: ${b}`,
+        needUrlModel: 'URLとモデルを入力してください',
+        saved: '保存しました',
+        confirmRemove: 'サービスを削除しますか？',
+        defaultName: 'マイサービス',
       }
     },
 
@@ -1073,6 +1133,17 @@ export const ja: TranslationSchema = {
         knowDefault: '知っている',
         knowSaved: '✓ 知っている',
       },
+      engineTitle: '翻訳エンジンを変更（設定が開きます）',
+      engineOwn: 'カスタム',
+      loading: '読み込み中',
+      tabMeaning: '意味',
+      tabUsages: '用例',
+      noOtherMeanings: '他の意味はありません',
+      saveFailed: '単語を保存できませんでした',
+      aiTag: '✦ この文脈でのAI',
+      retryRequest: 'リクエストを再試行',
+      aiSettingsTitle: 'LLM設定',
+      aiSettingsAria: 'LLM設定を開く'
     },
     subtitleOverlay: {
       loading: '字幕を読み込み中…',
@@ -1086,7 +1157,15 @@ export const ja: TranslationSchema = {
       editTranslation: '翻訳を編集',
       showSubtitles: '字幕を表示',
       hideSubtitles: '字幕を非表示',
-      toggleClickMode: 'クリックモードを切り替え'
+      toggleClickMode: 'クリックモードを切り替え',
+      passHoverStopHint: 'クリック（またはShiftの2回押し）で切り替え：mixでは、最初に一時停止から抜けるまでホバーで一時停止しません',
+      thresholdDock: 'アクティブなセグメントが固定される位置。上下にドラッグ。クリックで作動しきい値と統合',
+      thresholdTrigger: '自動スクロールが作動するタイミング：アクティブなセグメントがここに達したとき。上下にドラッグ。クリックで固定位置と統合',
+      thresholdMerged: '固定位置と作動位置が同じ場所です。上下にドラッグ。クリックで分離',
+      resizeTitle: 'サイズ変更',
+      autoScrollOn: '自動スクロールはオン（クリックでオフ）',
+      autoScrollOff: '自動スクロールはオフ（クリックでオンにして現在のセグメントへ戻る）',
+      autoScrollCountdown: (a) => `自動スクロールは ${a} 秒後に再開します（クリックでカウントダウン停止）`
     },
     a11y: {
       popup: {
@@ -1497,6 +1576,52 @@ export const ja: TranslationSchema = {
       sectionTitle: '匿名統計',
       settingsLabel: '匿名の統計を送信する（国、言語、プラットフォーム、エラー、使用時間）。ページのアドレス、動画のタイトル、単語、字幕は含まれません。',
       settingsDetails: '送信される内容：\n• ランダムな匿名のインストールID（あなたとは紐付きません）\n• 国（GoogleがIPから判定します。IPアドレス自体はレポートで確認できません）\n• インターフェース言語、学習言語、翻訳言語\n• 拡張機能のバージョンとブラウザ\n• 字幕を開いたプラットフォーム名（YouTube、Netflixなど、または「その他」）と、字幕が読み込まれたか、失敗の理由\n• 使用時間とインストールからの日数\n送信されないもの：ページやサイトのアドレス、動画のタイトル、単語、字幕、翻訳。'
+    },
+    translateSettings: {
+      engineCustom: 'カスタム翻訳',
+      hintGoogle: 'ネット経由。代替訳と品詞あり。',
+      hintDevice: '端末上でネット不要（Chrome Translator）。代替訳・品詞なし。',
+      hintOpus: '選択した言語ペア用の高速なオンデバイスモデル（1ペアあたり約75〜300 MB。全ペアにあるわけではありません）。代替訳・品詞なし。M2M100より優先されます。',
+      hintM2m: '汎用のオンデバイスモデル（100言語。Chrome Translatorにない言語、例えばマレー語も対応）。代替訳・品詞なし。',
+      hintCustom: '自分の翻訳API（PC上またはネットワーク上）。APIのアドレスを設定してください。',
+      modeScreen: '画面に表示されているセグメントのみ（スクロールで続きも）',
+      modeAll: 'すべてのセグメント',
+      modeOff: '翻訳しない',
+      statusUnsupported: 'このブラウザはTranslator APIに対応していません（Chrome 138以降が必要）。',
+      statusUnavailable: 'この言語ペアはChrome Translatorに対応していません。',
+      statusDownloadable: 'このペアのモデルはまだダウンロードされていません。',
+      statusDownloading: 'ブラウザがモデルをダウンロード中…',
+      modelReady: 'モデルの準備ができました。翻訳はオフラインで動作します。',
+      pcConnectedNone: '接続しましたが、準備できたエンジンはまだありません',
+      reasonSegments: 'セグメントでは利用不可：オフラインエンジンのみが翻訳します。',
+      reasonDevice: '利用不可：Chrome Translatorはこの言語ペアに対応していません。opus-mtまたはM2M100をお試しください。',
+      reasonDownloadFirst: '先に下のモデルをダウンロードしてください。',
+      reasonOpusNone: '利用不可：このペアにはopus-mtモデルがありません。M2M100をお試しください。',
+      reasonM2mUnsupported: '利用不可：M2M100はこの言語ペアに対応していません。',
+      reasonAddApi: '先に下にAPIのアドレスを追加してください。',
+      mainEngineTitle: (a, b) => `メインエンジン · ${a} → ${b}`,
+      tabSegments: 'セグメント',
+      opusSameLang: '原文と翻訳で異なる言語を選んでください。',
+      opusChecking: 'このペアのモデルがあるか確認中…',
+      opusReady: (a) => `モデル ${a} の準備ができました。翻訳はオフラインで動作します。`,
+      opusNotDownloaded: (a) => `モデル ${a} はまだダウンロードされていません（ダウンロードは1回のみ）。`,
+      opusNoModel: 'このペアにはopus-mtモデルがありません。M2M100をお使いください。',
+      m2mUnsupportedPair: 'この言語ペアはM2M100に対応していません。',
+      m2mNotDownloaded: 'モデルはまだダウンロードされていません（約630 MB、ダウンロードは1回のみ）。',
+      downloadingPct: (a) => `ダウンロード中… ${a}%`,
+      deleteModel: 'モデルを削除',
+      apiAddress: 'APIアドレス',
+      apiAddressHint: '完全なURL（例: http://192.168.0.5:11435/translate）。拡張機能は POST {text, source, target} を送信し、{main} または {translation} を期待します。',
+      autoSwitched: 'エンジンを自動で切り替えました：Googleがエラーを返していました（ブロックの可能性）。',
+      restoreGoogle: 'Googleに戻す',
+      pairNote: '言語ペアは「言語設定」セクションで変更します。',
+      chromeModelTitle: (a, b) => `Chrome Translator モデル · ${a} → ${b}`,
+      contextTitle: 'コンテキスト',
+      contextToggle: '文脈つきで翻訳（単語を文ごと）',
+      contextToggleHint: '単語翻訳ウィンドウの「文脈つき」ボタンでも同じ切り替えができます。文脈を使うのはChrome Translatorで、Googleは単語を単独で翻訳します。',
+      neighbors: '文脈に使う前後のセグメント数',
+      neighborsHint: '前後それぞれ何個のセグメントを文脈として使うか（「文脈つきで翻訳」が必要）。0 は文脈なし。',
+      segmentsTitle: 'トラックに翻訳がない場合のセグメント翻訳',
     }
   },
   translateFontSizePopup: {

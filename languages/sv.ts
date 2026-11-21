@@ -765,7 +765,12 @@ export const sv: TranslationSchema = {
         insertSubmit: 'Lägg till',
         insertCancel: 'Avbryt',
         emptySubtitlesDomainDisabled: 'Inga undertexter hittades på den här fliken. Prova att aktivera \'visa undertexter\', ladda om sidan och öppna undertexterna igen',
-        emptySubtitles: 'Inga undertexter hittades på den här fliken'
+        emptySubtitles: 'Inga undertexter hittades på den här fliken',
+        sourceNative: 'Hittade i själva videospelaren (textspår <track>)',
+        sourceNetwork: 'Fångade från en nätverksbegäran på sidan (.vtt / .srt / .ttml…)',
+        sourceManual: 'Inklistrade manuellt',
+        roleAutoHint: 'Rollen bestämdes automatiskt utifrån undertextspråket',
+        extraTitle: 'Fler undertexter'
       },
       translationPopup: {
         tatoeba: 'Tatoeba',
@@ -844,6 +849,15 @@ export const sv: TranslationSchema = {
         searchPlaceholder: 'Sök ord...',
         filterStudy: 'Studeras',
         filterCompleted: 'Inlärda',
+        sortLabel: 'Sortera ord',
+        sortNew: 'Nyast först',
+        sortOld: 'Äldst först',
+        sortAz: 'A → Ö',
+        sortZa: 'Ö → A',
+        sortStudy: 'Först «under inlärning»',
+        sortCompleted: 'Först «inlärda»',
+        showSource: 'Visa källa',
+        showSourceHint: 'Undertextkontext och länk till videon bredvid varje ord'
       },
       tokenList: {
         empty: 'Inga resultat hittades',
@@ -854,6 +868,9 @@ export const sv: TranslationSchema = {
           study: 'pluggar',
           completed: 'inlärt',
         },
+        added: (a) => `Tillagd: ${a}`,
+        interactions: (a) => `Interaktioner (${a})`,
+        alternativesAria: 'Alternativa översättningar'
       },
       appDownloadQR: {
         title: 'Ladda ner Slova till mobilen',
@@ -929,7 +946,10 @@ export const sv: TranslationSchema = {
           aiHintsTitle: 'Aktivera/inaktivera AI-tips vid hovring',
           aiHints: 'AI-tips',
           gpuAvailable: 'GPU tillgänglig',
-          cpuMode: 'CPU-läge'
+          cpuMode: 'CPU-läge',
+          sourceLabel: 'Varifrån AI-svaren hämtas',
+          sourceLocal: 'Lokalt',
+          sourceApi: 'Via internet (API)'
         },
         models: {
           label: 'Modell',
@@ -947,14 +967,16 @@ export const sv: TranslationSchema = {
           placeholder: 'Fråga till modellen...'
         },
         promptTemplateLabel: 'Prompt-mall:',
-        promptHint: 'Tillgängliga variabler: {word}, {context}, {language}'
+        promptHint: 'Tillgängliga variabler: {word}, {context}, {language}',
+        explainer: 'AI används i popupen vid varje ordsökning: den ger en kontextuell översättning och en förklaring av ordet i meningen. Den fungerar lokalt på din enhet eller via en onlinetjänst (API).'
       },
       translationSections: {
         alternatives: 'Alternativ',
         groupedTokens: 'Grupperade tokens',
         otherUsages: 'Andra användningsområden',
         tatoeba: 'Tatoeba',
-        tatoebaCount: 'Antal Tatoeba-exempel'
+        tatoebaCount: 'Antal Tatoeba-exempel',
+        textExamplesCount: 'Antal exempel från texten (undertexter)'
       },
       appearance: {
         presets: {
@@ -990,7 +1012,12 @@ export const sv: TranslationSchema = {
           original: 'Original',
           translation: 'Översättning'
         },
-        preview: 'Förhandsvisning'
+        preview: 'Förhandsvisning',
+        ringLabel: 'Ring runt det aktiva',
+        autoContrast: {
+          label: 'Automatisk bakgrundskontrast',
+          hint: 'Anpassar färg och täthet på den aktiva radens bakgrund efter textfärgen',
+        }
       },
       tokenEdit: {
         save: 'Spara',
@@ -1019,7 +1046,40 @@ export const sv: TranslationSchema = {
         invertMouseWheel: {
           label: 'Invertera mushjulet',
           hint: 'På — hjulet mot dig öppnar ordfönstret, bort från dig stänger det'
+        },
+        hideClippedRows: {
+          label: 'Dölj avklippta rader',
+          hint: 'En rad som delvis går utanför listans topp eller botten visas inte förrän den ryms helt',
+        },
+        autoScrollResume: {
+          label: 'Återupptagning av autoscroll, s',
+          hint: 'Hur många sekunder utan scrollning i listan innan autoscroll slås på igen. 0 — slå inte på igen',
+          aria: 'Återupptagning av autoscroll, sekunder',
         }
+      },
+      llmApi: {
+        services: 'Tjänster (via internet)',
+        noKey: 'ingen nyckel',
+        edit: 'Redigera',
+        remove: 'Ta bort',
+        add: '+ Lägg till tjänst',
+        presetLabel: 'Tjänstmall',
+        presetPlaceholder: 'Mall …',
+        presetLocal: (a) => `${a} (lokalt)`,
+        name: 'Namn',
+        url: 'Endpoint-URL',
+        needsKey: 'API-nyckel krävs',
+        key: 'API-nyckel',
+        keySaved: 'Nyckeln sparad (ange en ny för att ersätta den)',
+        extra: 'Extra begärandefält (JSON)',
+        extraPlaceholder: 'Extra begärandefält (JSON), t.ex. {"think": false}',
+        test: 'Testa begäran',
+        testing: 'Testar begäran …',
+        works: (a, b) => `✓ Fungerar (${a} ms): ${b}`,
+        needUrlModel: 'Ange URL och modell',
+        saved: 'Sparat',
+        confirmRemove: 'Ta bort tjänsten?',
+        defaultName: 'Min tjänst',
       }
     },
 
@@ -1068,6 +1128,17 @@ export const sv: TranslationSchema = {
         knowDefault: 'Kan',
         knowSaved: '✓ Kan',
       },
+      engineTitle: 'Byt översättningsmotor (öppnar inställningarna)',
+      engineOwn: 'Egen',
+      loading: 'Laddar',
+      tabMeaning: 'Betydelse',
+      tabUsages: 'Användning',
+      noOtherMeanings: 'Inga andra betydelser',
+      saveFailed: 'Det gick inte att spara ordet',
+      aiTag: '✦ AI i det här sammanhanget',
+      retryRequest: 'Försök igen',
+      aiSettingsTitle: 'LLM-inställningar',
+      aiSettingsAria: 'Öppna LLM-inställningar'
     }, subtitleOverlay: {
       loading: 'Laddar undertexter…',
       errorPrefix: 'Fel',
@@ -1080,7 +1151,15 @@ export const sv: TranslationSchema = {
       editTranslation: 'Redigera översättning',
       showSubtitles: 'Visa undertexter',
       hideSubtitles: 'Dölj undertexter',
-      toggleClickMode: 'Slå på/av klickläge'
+      toggleClickMode: 'Slå på/av klickläge',
+      passHoverStopHint: 'Klick (eller dubbel Shift) slår på/av: mix pausar inte vid hovring förrän första gången man lämnar pausen',
+      thresholdDock: 'Var det aktiva segmentet dockas. Dra uppåt/nedåt; klicka för att slå ihop med utlösargränsen',
+      thresholdTrigger: 'När autoscroll utlöses: så snart det aktiva segmentet når hit. Dra uppåt/nedåt; klicka för att slå ihop med dockningen',
+      thresholdMerged: 'Dockning och utlösning är på samma plats. Dra uppåt/nedåt; klicka för att skilja',
+      resizeTitle: 'Ändra storlek',
+      autoScrollOn: 'Autoscroll är på (klicka för att stänga av)',
+      autoScrollOff: 'Autoscroll är av (klicka för att slå på och återgå till aktuellt segment)',
+      autoScrollCountdown: (a) => `Autoscroll återupptas om ${a} s (klicka för att stoppa nedräkningen)`
     },
     a11y: {
       popup: {
@@ -1491,6 +1570,52 @@ export const sv: TranslationSchema = {
       sectionTitle: 'Anonym statistik',
       settingsLabel: 'Skicka anonym statistik (land, språk, plattform, fel, användningstid). Inga sidadresser, videotitlar, ord eller undertexter.',
       settingsDetails: 'Vad som skickas:\n• ett slumpmässigt anonymt installations-ID (inte kopplat till dig)\n• land (Google fastställer det utifrån IP; själva IP-adressen finns inte i rapporterna)\n• gränssnitts-, inlärnings- och översättningsspråk\n• tilläggets version och webbläsare\n• namnet på plattformen där undertexter öppnades (YouTube, Netflix osv. eller ”annan”), och om undertexterna lästes in eller varför det misslyckades\n• användningstid och antal dagar sedan installationen\nSkickas aldrig: sid- eller webbplatsadresser, videotitlar, ord, undertexter, översättningar.'
+    },
+    translateSettings: {
+      engineCustom: 'Egen översättare',
+      hintGoogle: 'Via nätet; med alternativa översättningar och ordklasser.',
+      hintDevice: 'På enheten utan nät (Chrome Translator); utan alternativ och ordklasser.',
+      hintOpus: 'Snabb modell på enheten för det valda språkparet (≈ 75–300 MB per par; finns inte för alla par); utan alternativ och ordklasser. Har företräde framför M2M100.',
+      hintM2m: 'Universell modell på enheten (100 språk, även sådana som saknas i Chrome Translator, t.ex. malajiska); utan alternativ och ordklasser.',
+      hintCustom: 'Ditt eget översättnings-API (på datorn eller i nätverket): ange API-adressen.',
+      modeScreen: 'Bara segment som syns på skärmen (och fler när du scrollar)',
+      modeAll: 'Alla segment',
+      modeOff: 'Översätt inte',
+      statusUnsupported: 'Den här webbläsaren stöder inte Translator API (kräver Chrome 138+).',
+      statusUnavailable: 'Det här språkparet stöds inte av Chrome Translator.',
+      statusDownloadable: 'Modellen för det här paret är inte nedladdad ännu.',
+      statusDownloading: 'Webbläsaren laddar ner modellen …',
+      modelReady: 'Modellen är klar — översättningen fungerar offline.',
+      pcConnectedNone: 'Ansluten, men ingen motor är redo ännu',
+      reasonSegments: 'Inte tillgängligt för segment: bara offlinemotorer översätter dem.',
+      reasonDevice: 'Inte tillgängligt: Chrome Translator stöder inte det här språkparet. Prova opus-mt eller M2M100.',
+      reasonDownloadFirst: 'Ladda först ner modellen nedan.',
+      reasonOpusNone: 'Inte tillgängligt: det finns ingen opus-mt-modell för det här paret. Prova M2M100.',
+      reasonM2mUnsupported: 'Inte tillgängligt: M2M100 stöder inte det här språkparet.',
+      reasonAddApi: 'Lägg först till API-adressen nedan.',
+      mainEngineTitle: (a, b) => `Huvudmotor · ${a} → ${b}`,
+      tabSegments: 'Segment',
+      opusSameLang: 'Välj olika språk för original och översättning.',
+      opusChecking: 'Kontrollerar om det finns en modell för det här paret …',
+      opusReady: (a) => `Modellen ${a} är klar — översättningen fungerar offline.`,
+      opusNotDownloaded: (a) => `Modellen ${a} är inte nedladdad ännu (laddas ner en gång).`,
+      opusNoModel: 'Det finns ingen opus-mt-modell för det här paret — använd M2M100.',
+      m2mUnsupportedPair: 'Det här språkparet stöds inte av M2M100.',
+      m2mNotDownloaded: 'Modellen är inte nedladdad ännu (≈ 630 MB, laddas ner en gång).',
+      downloadingPct: (a) => `Laddar ner … ${a} %`,
+      deleteModel: 'Ta bort modell',
+      apiAddress: 'API-adress',
+      apiAddressHint: 'Fullständig URL, t.ex. http://192.168.0.5:11435/translate. Tillägget skickar en POST {text, source, target} och väntar sig {main} eller {translation}.',
+      autoSwitched: 'Motorn byttes automatiskt: Google gav fel (möjlig blockering).',
+      restoreGoogle: 'Tillbaka till Google',
+      pairNote: 'Språkparet ändras i avsnittet «Språkinställningar».',
+      chromeModelTitle: (a, b) => `Chrome Translator-modell · ${a} → ${b}`,
+      contextTitle: 'Kontext',
+      contextToggle: 'Översätt med kontext (ordet tillsammans med meningen)',
+      contextToggleHint: 'Samma sak växlas av knappen «Med kontext» i ordöversättningsfönstret. Kontexten används av Chrome Translator; Google översätter ordet för sig.',
+      neighbors: 'Närliggande segment för kontext',
+      neighborsHint: 'Hur många närliggande segment på varje sida som används som kontext (kräver «Översätt med kontext»). 0 — ingen kontext.',
+      segmentsTitle: 'Segmentöversättning om spåret saknar översättning',
     }
   },
   translateFontSizePopup: {

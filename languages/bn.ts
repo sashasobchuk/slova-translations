@@ -770,7 +770,12 @@ export const bn: TranslationSchema = {
         insertSubmit: 'যোগ করুন',
         insertCancel: 'বাতিল',
         emptySubtitlesDomainDisabled: 'এই ট্যাবে কোনো সাবটাইটেল পাওয়া যায়নি। \'সাবটাইটেল দেখান\' চালু করার চেষ্টা করুন, পৃষ্ঠাটি রিফ্রেশ করুন এবং আবার সাবটাইটেল খুলুন',
-        emptySubtitles: 'এই ট্যাবে কোনো সাবটাইটেল পাওয়া যায়নি'
+        emptySubtitles: 'এই ট্যাবে কোনো সাবটাইটেল পাওয়া যায়নি',
+        sourceNative: 'ভিডিও প্লেয়ারেই পাওয়া গেছে (টেক্সট ট্র্যাক <track>)',
+        sourceNetwork: 'পেজের নেটওয়ার্ক অনুরোধ থেকে ধরা হয়েছে (.vtt / .srt / .ttml…)',
+        sourceManual: 'ম্যানুয়ালি পেস্ট করা হয়েছে',
+        roleAutoHint: 'সাবটাইটেলের ভাষা অনুযায়ী ভূমিকা স্বয়ংক্রিয়ভাবে ঠিক হয়েছে',
+        extraTitle: 'অতিরিক্ত সাবটাইটেল'
       },
       translationPopup: {
         tatoeba: 'টাতোয়েবা (Tatoeba)',
@@ -849,6 +854,15 @@ export const bn: TranslationSchema = {
         searchPlaceholder: 'শব্দ খুঁজুন...',
         filterStudy: 'শেখা হচ্ছে',
         filterCompleted: 'শেখা সম্পন্ন',
+        sortLabel: 'শব্দ সাজান',
+        sortNew: 'নতুনগুলো আগে',
+        sortOld: 'পুরনোগুলো আগে',
+        sortAz: 'A → Z',
+        sortZa: 'Z → A',
+        sortStudy: '«শিখছি» আগে',
+        sortCompleted: '«শেখা হয়েছে» আগে',
+        showSource: 'উৎস দেখান',
+        showSourceHint: 'প্রতিটি শব্দের পাশে সাবটাইটেলের প্রসঙ্গ ও ভিডিওর লিংক'
       },
       tokenList: {
         empty: 'কিছু পাওয়া যায়নি',
@@ -859,6 +873,9 @@ export const bn: TranslationSchema = {
           study: 'শিখছি',
           completed: 'শেখা হয়েছে',
         },
+        added: (a) => `যোগ করা হয়েছে: ${a}`,
+        interactions: (a) => `ইন্টারঅ্যাকশন (${a})`,
+        alternativesAria: 'বিকল্প অনুবাদ'
       },
       appDownloadQR: {
         title: 'ফোনে Slova ডাউনলোড করুন',
@@ -934,7 +951,10 @@ export const bn: TranslationSchema = {
           aiHintsTitle: 'হোভার করার সময় এআই টিপস চালু/বন্ধ করুন',
           aiHints: 'এআই টিপস',
           gpuAvailable: 'GPU উপলব্ধ',
-          cpuMode: 'সিপিইউ মোড'
+          cpuMode: 'সিপিইউ মোড',
+          sourceLabel: 'AI-এর উত্তর কোথা থেকে নেওয়া হবে',
+          sourceLocal: 'লোকালি',
+          sourceApi: 'ইন্টারনেটে (API)'
         },
         models: {
           label: 'মডেল',
@@ -952,14 +972,16 @@ export const bn: TranslationSchema = {
           placeholder: 'মডেলের জন্য প্রশ্ন...'
         },
         promptTemplateLabel: 'প্রম্পট টেমপ্লেট:',
-        promptHint: 'উপলব্ধ ভেরিয়েবল: {word}, {context}, {language}'
+        promptHint: 'উপলব্ধ ভেরিয়েবল: {word}, {context}, {language}',
+        explainer: 'প্রতিটি শব্দ খোঁজার সময় পপআপে AI ব্যবহৃত হয়: বাক্যে শব্দের প্রাসঙ্গিক অনুবাদ ও ব্যাখ্যা দেয়। এটি তোমার ডিভাইসে লোকালি বা ইন্টারনেট সার্ভিসের (API) মাধ্যমে কাজ করে।'
       },
       translationSections: {
         alternatives: 'বিকল্পসমূহ',
         groupedTokens: 'গ্রুপ করা টোকেন',
         otherUsages: 'অন্যান্য ব্যবহার',
         tatoeba: 'Tatoeba',
-        tatoebaCount: 'Tatoeba উদাহরণ সংখ্যা'
+        tatoebaCount: 'Tatoeba উদাহরণ সংখ্যা',
+        textExamplesCount: 'টেক্সট (সাবটাইটেল) থেকে উদাহরণের সংখ্যা'
       },
       appearance: {
         presets: {
@@ -995,7 +1017,12 @@ export const bn: TranslationSchema = {
           original: 'মূল',
           translation: 'অনুবাদ'
         },
-        preview: 'প্রিভিউ'
+        preview: 'প্রিভিউ',
+        ringLabel: 'সক্রিয়টির চারপাশে রিং',
+        autoContrast: {
+          label: 'ব্যাকগ্রাউন্ডের অটো-কনট্রাস্ট',
+          hint: 'সক্রিয় সারির ব্যাকগ্রাউন্ডের রং ও ঘনত্ব টেক্সটের রঙের সাথে মানিয়ে নেয়',
+        }
       },
       tokenEdit: {
         save: 'সংরক্ষণ করুন',
@@ -1024,7 +1051,40 @@ export const bn: TranslationSchema = {
         invertMouseWheel: {
           label: 'মাউস হুইল উল্টান',
           hint: 'চালু — হুইল নিজের দিকে ঘোরালে শব্দের পপআপ খোলে, দূরে ঘোরালে বন্ধ হয়'
+        },
+        hideClippedRows: {
+          label: 'কাটা সারি লুকান',
+          hint: 'তালিকার উপর বা নিচ থেকে আংশিক বেরিয়ে যাওয়া সারি পুরোপুরি না ধরা পর্যন্ত দেখানো হয় না',
+        },
+        autoScrollResume: {
+          label: 'অটো-স্ক্রল ফিরে আসা, সে',
+          hint: 'তালিকা স্ক্রল না করে কত সেকেন্ড পরে অটো-স্ক্রল আবার চালু হবে। 0 — চালু হবে না',
+          aria: 'অটো-স্ক্রল ফিরে আসা, সেকেন্ড',
         }
+      },
+      llmApi: {
+        services: 'সার্ভিস (অনলাইনে)',
+        noKey: 'কী নেই',
+        edit: 'সম্পাদনা',
+        remove: 'মুছুন',
+        add: '+ সার্ভিস যোগ করুন',
+        presetLabel: 'সার্ভিস টেমপ্লেট',
+        presetPlaceholder: 'টেমপ্লেট…',
+        presetLocal: (a) => `${a} (লোকাল)`,
+        name: 'নাম',
+        url: 'এন্ডপয়েন্ট URL',
+        needsKey: 'API কী দরকার',
+        key: 'API কী',
+        keySaved: 'কী সংরক্ষিত (বদলাতে নতুন কী দাও)',
+        extra: 'অতিরিক্ত অনুরোধ ফিল্ড (JSON)',
+        extraPlaceholder: 'অতিরিক্ত অনুরোধ ফিল্ড (JSON), যেমন {"think": false}',
+        test: 'অনুরোধ পরীক্ষা',
+        testing: 'অনুরোধ পরীক্ষা চলছে…',
+        works: (a, b) => `✓ কাজ করছে (${a} ms): ${b}`,
+        needUrlModel: 'URL ও মডেল দাও',
+        saved: 'সংরক্ষিত',
+        confirmRemove: 'সার্ভিসটি মুছবেন?',
+        defaultName: 'আমার সার্ভিস',
       }
     },
     sidePopup: {
@@ -1073,6 +1133,17 @@ export const bn: TranslationSchema = {
         knowDefault: 'জানি',
         knowSaved: '✓ জানি',
       },
+      engineTitle: 'অনুবাদ ইঞ্জিন বদলান (সেটিংস খুলবে)',
+      engineOwn: 'কাস্টম',
+      loading: 'লোড হচ্ছে',
+      tabMeaning: 'অর্থ',
+      tabUsages: 'ব্যবহার',
+      noOtherMeanings: 'অন্য কোনো অর্থ নেই',
+      saveFailed: 'শব্দটি সংরক্ষণ করা যায়নি',
+      aiTag: '✦ এই প্রসঙ্গে AI',
+      retryRequest: 'অনুরোধ আবার পাঠান',
+      aiSettingsTitle: 'LLM সেটিংস',
+      aiSettingsAria: 'LLM সেটিংস খুলুন'
     },
     subtitleOverlay: {
       loading: 'সাবটাইটেল লোড হচ্ছে…',
@@ -1086,7 +1157,15 @@ export const bn: TranslationSchema = {
       editTranslation: 'অনুবাদ সম্পাদনা করুন',
       showSubtitles: 'সাবটাইটেল দেখান',
       hideSubtitles: 'সাবটাইটেল লুকান',
-      toggleClickMode: 'ক্লিক মোড টগল করুন'
+      toggleClickMode: 'ক্লিক মোড টগল করুন',
+      passHoverStopHint: 'ক্লিক (বা ডাবল Shift) চালু/বন্ধ করে: mix মোডে প্রথমবার বিরতি থেকে বের হওয়া পর্যন্ত হোভারে বিরতি হয় না',
+      thresholdDock: 'সক্রিয় অংশ কোথায় ডক হবে। উপরে/নিচে টানুন; ক্লিক করলে ট্রিগার সীমার সাথে মিলবে',
+      thresholdTrigger: 'অটো-স্ক্রল কখন চালু হয়: সক্রিয় অংশ এখানে পৌঁছালেই। উপরে/নিচে টানুন; ক্লিক করলে ডকের সাথে মিলবে',
+      thresholdMerged: 'ডকিং ও ট্রিগার একই জায়গায়। উপরে/নিচে টানুন; ক্লিক করলে আলাদা হবে',
+      resizeTitle: 'আকার পরিবর্তন',
+      autoScrollOn: 'অটো-স্ক্রল চালু (বন্ধ করতে ক্লিক করুন)',
+      autoScrollOff: 'অটো-স্ক্রল বন্ধ (চালু করে বর্তমান অংশে ফিরতে ক্লিক করুন)',
+      autoScrollCountdown: (a) => `অটো-স্ক্রল ${a} সে পরে ফিরবে (কাউন্টডাউন থামাতে ক্লিক করুন)`
     },
     a11y: {
       popup: {
@@ -1497,6 +1576,52 @@ export const bn: TranslationSchema = {
       sectionTitle: 'বেনামি পরিসংখ্যান',
       settingsLabel: 'বেনামি পরিসংখ্যান পাঠান (দেশ, ভাষা, প্ল্যাটফর্ম, ত্রুটি, ব্যবহারের সময়)। পৃষ্ঠার ঠিকানা, ভিডিওর শিরোনাম, শব্দ বা সাবটাইটেল পাঠানো হয় না।',
       settingsDetails: 'যা পাঠানো হয়:\n• একটি এলোমেলো বেনামি ইনস্টলেশন ID (আপনার সঙ্গে যুক্ত নয়)\n• দেশ (Google IP থেকে নির্ধারণ করে; IP ঠিকানা নিজে রিপোর্টে পাওয়া যায় না)\n• ইন্টারফেস, শেখার ও অনুবাদের ভাষা\n• এক্সটেনশনের সংস্করণ ও ব্রাউজার\n• যে প্ল্যাটফর্মে সাবটাইটেল খোলা হয়েছে তার নাম (YouTube, Netflix ইত্যাদি বা “অন্য”), এবং সাবটাইটেল লোড হয়েছে কি না বা ব্যর্থতার কারণ\n• ব্যবহারের সময় ও ইনস্টলের পর কত দিন\nকখনও পাঠানো হয় না: পৃষ্ঠা বা সাইটের ঠিকানা, ভিডিওর শিরোনাম, শব্দ, সাবটাইটেল, অনুবাদ।'
+    },
+    translateSettings: {
+      engineCustom: 'কাস্টম অনুবাদক',
+      hintGoogle: 'অনলাইনে; বিকল্প অনুবাদ ও পদ আছে।',
+      hintDevice: 'ডিভাইসে ইন্টারনেট ছাড়া (Chrome Translator); বিকল্প ও পদ নেই।',
+      hintOpus: 'নির্বাচিত ভাষা জোড়ার জন্য ডিভাইসে দ্রুত মডেল (প্রতি জোড়ায় ≈ 75–300 MB; সব জোড়ায় নেই); বিকল্প ও পদ নেই। M2M100-এর চেয়ে অগ্রাধিকার পায়।',
+      hintM2m: 'সার্বজনীন ডিভাইস মডেল (১০০ ভাষা, Chrome Translator-এ নেই এমন ভাষাসহ, যেমন মালয়); বিকল্প ও পদ নেই।',
+      hintCustom: 'তোমার নিজের অনুবাদ API (পিসি বা নেটওয়ার্কে): API ঠিকানা দাও।',
+      modeScreen: 'শুধু স্ক্রিনে দৃশ্যমান অংশ (স্ক্রল করলে পরেরগুলোও)',
+      modeAll: 'সব অংশ',
+      modeOff: 'অনুবাদ করবে না',
+      statusUnsupported: 'এই ব্রাউজার Translator API সমর্থন করে না (Chrome 138+ দরকার)।',
+      statusUnavailable: 'এই ভাষা জোড়া Chrome Translator সমর্থন করে না।',
+      statusDownloadable: 'এই জোড়ার মডেল এখনও ডাউনলোড হয়নি।',
+      statusDownloading: 'ব্রাউজার মডেল ডাউনলোড করছে…',
+      modelReady: 'মডেল প্রস্তুত — অনুবাদ অফলাইনে কাজ করে।',
+      pcConnectedNone: 'সংযুক্ত হয়েছে, কিন্তু কোনো ইঞ্জিন এখনও প্রস্তুত নয়',
+      reasonSegments: 'অংশের জন্য নেই: এগুলো শুধু অফলাইন ইঞ্জিন অনুবাদ করে।',
+      reasonDevice: 'নেই: Chrome Translator এই ভাষা জোড়া সমর্থন করে না। opus-mt বা M2M100 চেষ্টা করো।',
+      reasonDownloadFirst: 'আগে নিচের মডেলটি ডাউনলোড করো।',
+      reasonOpusNone: 'নেই: এই জোড়ার জন্য opus-mt মডেল নেই। M2M100 চেষ্টা করো।',
+      reasonM2mUnsupported: 'নেই: M2M100 এই ভাষা জোড়া সমর্থন করে না।',
+      reasonAddApi: 'আগে নিচে API ঠিকানা যোগ করো।',
+      mainEngineTitle: (a, b) => `প্রধান ইঞ্জিন · ${a} → ${b}`,
+      tabSegments: 'অংশ',
+      opusSameLang: 'মূল ও অনুবাদের জন্য ভিন্ন ভাষা বেছে নাও।',
+      opusChecking: 'এই জোড়ার জন্য মডেল আছে কিনা দেখা হচ্ছে…',
+      opusReady: (a) => `মডেল ${a} প্রস্তুত — অনুবাদ অফলাইনে কাজ করে।`,
+      opusNotDownloaded: (a) => `মডেল ${a} এখনও ডাউনলোড হয়নি (একবারই ডাউনলোড হয়)।`,
+      opusNoModel: 'এই জোড়ার জন্য opus-mt মডেল নেই — M2M100 ব্যবহার করো।',
+      m2mUnsupportedPair: 'এই ভাষা জোড়া M2M100 সমর্থন করে না।',
+      m2mNotDownloaded: 'মডেল এখনও ডাউনলোড হয়নি (≈ 630 MB, একবারই ডাউনলোড হয়)।',
+      downloadingPct: (a) => `ডাউনলোড হচ্ছে… ${a}%`,
+      deleteModel: 'মডেল মুছুন',
+      apiAddress: 'API ঠিকানা',
+      apiAddressHint: 'পূর্ণ URL, যেমন http://192.168.0.5:11435/translate। এক্সটেনশন POST {text, source, target} পাঠায় এবং {main} বা {translation} আশা করে।',
+      autoSwitched: 'ইঞ্জিন স্বয়ংক্রিয়ভাবে বদলানো হয়েছে: Google ত্রুটি দিচ্ছিল (ব্লক হতে পারে)।',
+      restoreGoogle: 'Google-এ ফিরে যান',
+      pairNote: 'ভাষা জোড়া «ভাষার সেটিংস» বিভাগে বদলানো হয়।',
+      chromeModelTitle: (a, b) => `Chrome Translator মডেল · ${a} → ${b}`,
+      contextTitle: 'প্রসঙ্গ',
+      contextToggle: 'প্রসঙ্গসহ অনুবাদ করুন (শব্দ বাক্যসহ)',
+      contextToggleHint: 'শব্দ অনুবাদের উইন্ডোর «প্রসঙ্গসহ» বোতামও একই জিনিস বদলায়। প্রসঙ্গ ব্যবহার করে Chrome Translator; Google শব্দটি আলাদাভাবে অনুবাদ করে।',
+      neighbors: 'প্রসঙ্গের জন্য পাশের অংশ',
+      neighborsHint: 'প্রতি পাশে কতগুলো পাশের অংশ প্রসঙ্গ হিসেবে যাবে («প্রসঙ্গসহ অনুবাদ করুন» দরকার)। 0 — প্রসঙ্গ নেই।',
+      segmentsTitle: 'ট্র্যাকে অনুবাদ না থাকলে অংশের অনুবাদ',
     }
   },
   translateFontSizePopup: {

@@ -765,7 +765,12 @@ export const yo: TranslationSchema = {
         insertSubmit: 'Fi kún',
         insertCancel: 'Fagilé',
         emptySubtitlesDomainDisabled: 'A kò rí àwọn àkọlé kankan lórí àwòrán yìí. Ìgbìyànjú láti mu \'fi àwọn àkọlé hàn\' ṣiṣẹ́, tun oju ewe naa gbe soke ki o si tun àwọn àkọlé ṣí nígbà mìíràn',
-        emptySubtitles: 'A kò rí àwọn àkọlé kankan lórí àwòrán yìí'
+        emptySubtitles: 'A kò rí àwọn àkọlé kankan lórí àwòrán yìí',
+        sourceNative: 'A rí i nínú ẹ̀rọ ìṣeré fídíò fúnra rẹ̀ (orin ọ̀rọ̀ <track>)',
+        sourceNetwork: 'A gbà á láti inú ìbéèrè nẹtiwọọ̀kì ojú-ìwé náà (.vtt / .srt / .ttml…)',
+        sourceManual: 'A fi ọwọ́ lẹ̀ ẹ́ mọ́',
+        roleAutoHint: 'A ti pinnu iṣẹ́ náà fúnra rẹ̀ nípasẹ̀ èdè àkọlé',
+        extraTitle: 'Àwọn àkọlé afikún'
       },
       translationPopup: {
         tatoeba: 'Tatoeba',
@@ -844,6 +849,15 @@ export const yo: TranslationSchema = {
         searchPlaceholder: 'Wá àwọn ọ̀rọ̀...',
         filterStudy: 'Ń kẹ́kọ̀ọ́',
         filterCompleted: 'Tí a ti kọ́',
+        sortLabel: 'Tò àwọn ọ̀rọ̀ lẹ́sẹẹsẹ',
+        sortNew: 'Tuntun ni àkọ́kọ́',
+        sortOld: 'Àtijọ́ ni àkọ́kọ́',
+        sortAz: 'A → Z',
+        sortZa: 'Z → A',
+        sortStudy: '«Ń kọ́» ní àkọ́kọ́',
+        sortCompleted: '«A ti kọ́» ní àkọ́kọ́',
+        showSource: 'Fi orísun hàn',
+        showSourceHint: 'Àyíká ọ̀rọ̀ láti àkọlé àti ọ̀nà asopọ̀ fídíò lẹ́bàá ọ̀rọ̀ kọ̀ọ̀kan'
       },
       tokenList: {
         empty: 'Kò sí nǹkan tí a rí',
@@ -854,6 +868,9 @@ export const yo: TranslationSchema = {
           study: 'n kọ́',
           completed: 'ti kọ́',
         },
+        added: (a) => `A ti fikún: ${a}`,
+        interactions: (a) => `Àwọn ìbáṣepọ̀ (${a})`,
+        alternativesAria: 'Àwọn ìtúmọ̀ mìíràn'
       },
       appDownloadQR: {
         title: 'Gba Slova si ori foonu',
@@ -929,7 +946,10 @@ export const yo: TranslationSchema = {
           aiHintsTitle: 'Muu ṣiṣẹ/mu kuro awọn imọran AI nigbati o ba rababa',
           aiHints: 'Awọn imọran AI',
           gpuAvailable: 'GPU wa',
-          cpuMode: 'Ipò CPU'
+          cpuMode: 'Ipò CPU',
+          sourceLabel: 'Ibi tí a ó ti gba ìdáhùn AI',
+          sourceLocal: 'Àdúgbò',
+          sourceApi: 'Nípasẹ̀ ayélujára (API)'
         },
         models: {
           label: 'Awoṣe',
@@ -947,14 +967,16 @@ export const yo: TranslationSchema = {
           placeholder: 'Ibeere fun awoṣe...'
         },
         promptTemplateLabel: 'Awoṣe ìbéèrè:',
-        promptHint: 'Awọn oniyipada to wa: {word}, {context}, {language}'
+        promptHint: 'Awọn oniyipada to wa: {word}, {context}, {language}',
+        explainer: 'A máa ń lo AI nínú àtẹ̀jáde nígbà tí a bá ń wá ọ̀rọ̀ kọ̀ọ̀kan: ó ń fúnni ní ìtúmọ̀ àyíká ọ̀rọ̀ àti àlàyé ọ̀rọ̀ náà nínú gbólóhùn. Ó ń ṣiṣẹ́ lórí ẹ̀rọ rẹ tàbí nípasẹ̀ iṣẹ́ orí ayélujára (API).'
       },
       translationSections: {
         alternatives: 'Awọn aṣayan miiran',
         groupedTokens: 'Aawọn ami ti a gbajọ',
         otherUsages: 'Awọn lilo miiran',
         tatoeba: 'Tatoeba',
-        tatoebaCount: 'Nọmba Awọn Apẹrẹ Tatoeba'
+        tatoebaCount: 'Nọmba Awọn Apẹrẹ Tatoeba',
+        textExamplesCount: 'Iye àpẹẹrẹ láti inú ọ̀rọ̀ (àkọlé)'
       },
       appearance: {
         presets: {
@@ -990,7 +1012,12 @@ export const yo: TranslationSchema = {
           original: 'Atilẹba',
           translation: 'Itumọ'
         },
-        preview: 'Akiyesi tẹlẹ'
+        preview: 'Akiyesi tẹlẹ',
+        ringLabel: 'Òrùka yí ohun tó ń ṣiṣẹ́ ká',
+        autoContrast: {
+          label: 'Ìyàtọ̀ ẹ̀yìn àdáṣe',
+          hint: 'Ó ń ṣe àtúnṣe àwọ̀ àti ìkún ẹ̀yìn ìlà tó ń ṣiṣẹ́ sí àwọ̀ ọ̀rọ̀',
+        }
       },
       tokenEdit: {
         save: 'Fipamọ',
@@ -1019,7 +1046,40 @@ export const yo: TranslationSchema = {
         invertMouseWheel: {
           label: 'Yí kẹ̀kẹ́ eku padà',
           hint: 'Tàn — yíyí kẹ̀kẹ́ sọ́dọ̀ rẹ ń ṣí fèrèsé ọ̀rọ̀, yíyí rẹ̀ kúrò ń tì í'
+        },
+        hideClippedRows: {
+          label: 'Fi àwọn ìlà tí a gé pamọ́',
+          hint: 'Ìlà tí ó jáde ní apá kan lókè tàbí nísàlẹ̀ àtòkọ kì í hàn títí yóò fi wọ inú rẹ̀ pátá',
+        },
+        autoScrollResume: {
+          label: 'Ìpadàbọ̀ yíyí aládàáṣe, ìṣ',
+          hint: 'Iye ìṣẹ́jú-àáyá tí a kò fi yí àtòkọ kí yíyí aládàáṣe tó tún tàn. 0 — má ṣe tún tàn án',
+          aria: 'Ìpadàbọ̀ yíyí aládàáṣe, ìṣẹ́jú-àáyá',
         }
+      },
+      llmApi: {
+        services: 'Àwọn iṣẹ́ (nípasẹ̀ ayélujára)',
+        noKey: 'kò sí kọ́kọ́rọ́',
+        edit: 'Ṣàtúnṣe',
+        remove: 'Parẹ́',
+        add: '+ Fi iṣẹ́ kún',
+        presetLabel: 'Àpẹẹrẹ iṣẹ́',
+        presetPlaceholder: 'Àpẹẹrẹ…',
+        presetLocal: (a) => `${a} (àdúgbò)`,
+        name: 'Orúkọ',
+        url: 'URL endpoint',
+        needsKey: 'A nílò kọ́kọ́rọ́ API',
+        key: 'Kọ́kọ́rọ́ API',
+        keySaved: 'A ti fi kọ́kọ́rọ́ pamọ́ (tẹ tuntun sí láti rọ́pò rẹ̀)',
+        extra: 'Àwọn pápá ìbéèrè afikún (JSON)',
+        extraPlaceholder: 'Àwọn pápá ìbéèrè afikún (JSON), bíi {"think": false}',
+        test: 'Dánwò ìbéèrè',
+        testing: 'Ń dánwò ìbéèrè…',
+        works: (a, b) => `✓ Ó ń ṣiṣẹ́ (${a} ms): ${b}`,
+        needUrlModel: 'Fi URL àti àwòṣe sí',
+        saved: 'A ti fipamọ́',
+        confirmRemove: 'Ṣé kí a pa iṣẹ́ náà rẹ́?',
+        defaultName: 'Iṣẹ́ mi',
       }
     },
 
@@ -1068,6 +1128,17 @@ export const yo: TranslationSchema = {
         knowDefault: 'Mo mọ̀',
         knowSaved: '✓ Mo mọ̀',
       },
+      engineTitle: 'Yí ẹ́ńjìnnì ìtúmọ̀ padà (yóò ṣí àwọn ètò)',
+      engineOwn: 'Tìrẹ',
+      loading: 'Ń gbé jáde',
+      tabMeaning: 'Ìtumọ̀',
+      tabUsages: 'Lílò',
+      noOtherMeanings: 'Kò sí ìtumọ̀ mìíràn',
+      saveFailed: 'A kò lè fi ọ̀rọ̀ náà pamọ́',
+      aiTag: '✦ AI nínú àyíká ọ̀rọ̀ yìí',
+      retryRequest: 'Tún ìbéèrè ṣe',
+      aiSettingsTitle: 'Àwọn ètò LLM',
+      aiSettingsAria: 'Ṣí àwọn ètò LLM'
     }, subtitleOverlay: {
       loading: 'N gbé àwọn ọ̀rọ̀ àkọlé wọlé…',
       errorPrefix: 'Àṣìṣe',
@@ -1080,7 +1151,15 @@ export const yo: TranslationSchema = {
       editTranslation: 'Gbekaleko Itumọ',
       showSubtitles: 'Fi Alakalesi Niye',
       hideSubtitles: 'Pariwo Alakalesi',
-      toggleClickMode: 'Yipada Ipo Sisọ'
+      toggleClickMode: 'Yipada Ipo Sisọ',
+      passHoverStopHint: 'Tẹ̀ (tàbí Shift lẹ́ẹ̀mejì) láti tàn/pa: mix kì í dúró nígbà tí a bá gbé ẹ̀kúnsẹ̀ lé e títí a ó fi jáde kúrò nínú ìdúró àkọ́kọ́',
+      thresholdDock: 'Ibi tí apá tó ń ṣiṣẹ́ máa ń dúró sí. Fà sókè/sísàlẹ̀; tẹ̀ láti dà pọ̀ mọ́ ìlà ìfàmọ́ra',
+      thresholdTrigger: 'Ìgbà tí yíyí aládàáṣe máa bẹ̀rẹ̀: ní kété tí apá tó ń ṣiṣẹ́ bá dé ibí. Fà sókè/sísàlẹ̀; tẹ̀ láti dà pọ̀ mọ́ ibi ìdúró',
+      thresholdMerged: 'Ibi ìdúró àti ìfàmọ́ra wà ní ibi kan náà. Fà sókè/sísàlẹ̀; tẹ̀ láti yà wọ́n sọ́tọ̀',
+      resizeTitle: 'Yí ìwọ̀n padà',
+      autoScrollOn: 'Yíyí aládàáṣe ti tàn (tẹ̀ láti pa á)',
+      autoScrollOff: 'Yíyí aládàáṣe ti pa (tẹ̀ láti tàn án kí o sì padà sí apá lọ́wọ́lọ́wọ́)',
+      autoScrollCountdown: (a) => `Yíyí aládàáṣe yóò padà ní ${a} ìṣ (tẹ̀ láti dá kíkà dúró)`
     },
     a11y: {
       popup: {
@@ -1491,6 +1570,52 @@ export const yo: TranslationSchema = {
       sectionTitle: 'Ìṣirò aláìdámọ̀',
       settingsLabel: 'Fi ìṣirò aláìdámọ̀ ránṣẹ́ (orílẹ̀-èdè, èdè, pẹpẹ, àṣìṣe, àkókò lílò). Láìsí àdírẹ́sì ojú-ewé, àkọlé fídíò, ọ̀rọ̀ tàbí àkọlé.',
       settingsDetails: 'Ohun tí a fi ránṣẹ́:\n• ID fífi sórí ẹ̀rọ aláìdámọ̀ àìròtẹ́lẹ̀ (kò ní í ṣe pẹ̀lú rẹ)\n• orílẹ̀-èdè (Google ló ń pinnu rẹ̀ láti IP; àdírẹ́sì IP fúnra rẹ̀ kò sí nínú àwọn ìròyìn)\n• èdè ìbáṣepọ̀, èdè ìkẹ́kọ̀ọ́ àti èdè ìtúmọ̀\n• ẹ̀yà ẹ̀yà àfikún àti aṣàwákiri\n• orúkọ pẹpẹ tí a ti ṣí àkọlé (YouTube, Netflix àti bẹ́ẹ̀ bẹ́ẹ̀ lọ tàbí “òmíràn”), àti bóyá àkọlé gbé tàbí ìdí tí ó fi kùnà\n• àkókò lílò àti iye ọjọ́ láti ìgbà tí a ti fi sórí ẹ̀rọ\nA kì í fi ránṣẹ́ láé: àdírẹ́sì ojú-ewé tàbí ojú-òpó, àkọlé fídíò, ọ̀rọ̀, àkọlé, ìtúmọ̀.'
+    },
+    translateSettings: {
+      engineCustom: 'Olùtúmọ̀ tirẹ̀',
+      hintGoogle: 'Nípasẹ̀ ayélujára; ó ní àwọn ìtúmọ̀ mìíràn àti ẹ̀ka ọ̀rọ̀.',
+      hintDevice: 'Lórí ẹ̀rọ láìsí ayélujára (Chrome Translator); kò ní àwọn ìtúmọ̀ mìíràn àti ẹ̀ka ọ̀rọ̀.',
+      hintOpus: 'Àwòṣe yíyára lórí ẹ̀rọ fún àwọn èdè méjì tí a yàn (≈ 75–300 MB fún méjì kọ̀ọ̀kan; kò sí fún gbogbo wọn); kò ní àwọn ìtúmọ̀ mìíràn àti ẹ̀ka ọ̀rọ̀. Ó ṣáájú M2M100.',
+      hintM2m: 'Àwòṣe gbogbogbò lórí ẹ̀rọ (èdè 100, pẹ̀lú àwọn tí kò sí nínú Chrome Translator, bíi Malay); kò ní àwọn ìtúmọ̀ mìíràn àti ẹ̀ka ọ̀rọ̀.',
+      hintCustom: 'API ìtúmọ̀ tìrẹ (lórí kọ̀ǹpútà tàbí lórí nẹtiwọọ̀kì): fi àdírẹ́sì API sí.',
+      modeScreen: 'Àwọn apá tí ó hàn lórí ìbòjú nìkan (àti àwọn tó kàn bí a ṣe ń yí i)',
+      modeAll: 'Gbogbo àwọn apá',
+      modeOff: 'Má ṣe túmọ̀',
+      statusUnsupported: 'Aṣàwárí yìí kò ṣe àtìlẹ́yìn Translator API (a nílò Chrome 138+).',
+      statusUnavailable: 'Chrome Translator kò ṣe àtìlẹ́yìn àwọn èdè méjì yìí.',
+      statusDownloadable: 'A kò tíì gba àwòṣe fún àwọn èdè méjì yìí.',
+      statusDownloading: 'Aṣàwárí ń gba àwòṣe náà…',
+      modelReady: 'Àwòṣe ti ṣetán — ìtúmọ̀ ń ṣiṣẹ́ láìsí ayélujára.',
+      pcConnectedNone: 'A ti sopọ̀, ṣùgbọ́n kò sí ẹ́ńjìnnì tó ṣetán síbẹ̀',
+      reasonSegments: 'Kò sí fún àwọn apá: àwọn ẹ́ńjìnnì aláìlórí-ayélujára nìkan ló ń túmọ̀ wọn.',
+      reasonDevice: 'Kò sí: Chrome Translator kò ṣe àtìlẹ́yìn àwọn èdè méjì yìí. Gbìyànjú opus-mt tàbí M2M100.',
+      reasonDownloadFirst: 'Kọ́kọ́ gba àwòṣe tó wà nísàlẹ̀.',
+      reasonOpusNone: 'Kò sí: kò sí àwòṣe opus-mt fún àwọn èdè méjì yìí. Gbìyànjú M2M100.',
+      reasonM2mUnsupported: 'Kò sí: M2M100 kò ṣe àtìlẹ́yìn àwọn èdè méjì yìí.',
+      reasonAddApi: 'Kọ́kọ́ fi àdírẹ́sì API kún nísàlẹ̀.',
+      mainEngineTitle: (a, b) => `Ẹ́ńjìnnì àkọ́kọ́ · ${a} → ${b}`,
+      tabSegments: 'Àwọn apá',
+      opusSameLang: 'Yan èdè ìpìlẹ̀ àti ti ìtúmọ̀ tó yàtọ̀ síra.',
+      opusChecking: 'Ń ṣàyẹ̀wò bóyá àwòṣe wà fún àwọn èdè méjì yìí…',
+      opusReady: (a) => `Àwòṣe ${a} ti ṣetán — ìtúmọ̀ ń ṣiṣẹ́ láìsí ayélujára.`,
+      opusNotDownloaded: (a) => `A kò tíì gba àwòṣe ${a} (a máa ń gbà á lẹ́ẹ̀kan).`,
+      opusNoModel: 'Kò sí àwòṣe opus-mt fún àwọn èdè méjì yìí — lo M2M100.',
+      m2mUnsupportedPair: 'M2M100 kò ṣe àtìlẹ́yìn àwọn èdè méjì yìí.',
+      m2mNotDownloaded: 'A kò tíì gba àwòṣe náà (≈ 630 MB, a máa ń gbà á lẹ́ẹ̀kan).',
+      downloadingPct: (a) => `Ń gbà… ${a}%`,
+      deleteModel: 'Pa àwòṣe rẹ́',
+      apiAddress: 'Àdírẹ́sì API',
+      apiAddressHint: 'URL kíkún, bíi http://192.168.0.5:11435/translate. Àfikún náà ń fi POST {text, source, target} ránṣẹ́, ó sì ń retí {main} tàbí {translation}.',
+      autoSwitched: 'A ti yí ẹ́ńjìnnì padà fúnra rẹ̀: Google ń da àṣìṣe padà (ó lè jẹ́ pé a dí i lọ́wọ́).',
+      restoreGoogle: 'Pa dà sí Google',
+      pairNote: 'A máa ń yí àwọn èdè méjì padà nínú apá «Ètò èdè».',
+      chromeModelTitle: (a, b) => `Àwòṣe Chrome Translator · ${a} → ${b}`,
+      contextTitle: 'Àyíká ọ̀rọ̀',
+      contextToggle: 'Túmọ̀ pẹ̀lú àyíká ọ̀rọ̀ (ọ̀rọ̀ pẹ̀lú gbólóhùn rẹ̀)',
+      contextToggleHint: 'Bọ́tìnnì «Pẹ̀lú àyíká ọ̀rọ̀» nínú fèrèsé ìtúmọ̀ ọ̀rọ̀ náà ń yí ohun kan náà. Chrome Translator ló ń lo àyíká ọ̀rọ̀; Google ń túmọ̀ ọ̀rọ̀ náà lọ́tọ̀.',
+      neighbors: 'Àwọn apá aládùúgbò fún àyíká ọ̀rọ̀',
+      neighborsHint: 'Iye àwọn apá aládùúgbò ní ẹ̀gbẹ́ kọ̀ọ̀kan tí a ó lò gẹ́gẹ́ bí àyíká ọ̀rọ̀ (ó nílò «Túmọ̀ pẹ̀lú àyíká ọ̀rọ̀»). 0 — kò sí àyíká ọ̀rọ̀.',
+      segmentsTitle: 'Ìtúmọ̀ àwọn apá bí orin kò bá ní ìtúmọ̀',
     }
   },
   translateFontSizePopup: {

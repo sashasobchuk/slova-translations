@@ -787,7 +787,10 @@ export const am: TranslationSchema = {
           aiHintsTitle: 'በሆቨር ላይ የAI ፍንጮችን አብራ/አጥፋ',
           aiHints: 'የAI ፍንጮች',
           gpuAvailable: 'GPU ይገኛል',
-          cpuMode: 'የCPU ሁነታ'
+          cpuMode: 'የCPU ሁነታ',
+          sourceLabel: 'የAI መልሶች ከየት ይምጡ',
+          sourceLocal: 'በአካባቢ',
+          sourceApi: 'በኢንተርኔት (API)'
         },
         models: {
           label: 'ሞዴል',
@@ -805,14 +808,16 @@ export const am: TranslationSchema = {
           placeholder: 'ለሞዴሉ ጥያቄ...'
         },
         promptTemplateLabel: 'የፕሮምፕት ቅንብር:',
-        promptHint: 'የሚገኙ ተለዋዋጮች: {word}, {context}, {language}'
+        promptHint: 'የሚገኙ ተለዋዋጮች: {word}, {context}, {language}',
+        explainer: 'AI እያንዳንዱን ቃል ሲፈልጉ በፖፕአፕ ውስጥ ይጠቀማል፡ በአረፍተ ነገሩ ውስጥ ያለውን የቃሉን አውዳዊ ትርጉምና ማብራሪያ ይሰጣል። በመሣሪያህ ላይ በአካባቢ ወይም በኢንተርኔት አገልግሎት (API) ይሰራል።'
       },
       translationSections: {
         alternatives: 'ተለዋጮች',
         groupedTokens: 'የተመደቡ ቶከኖች',
         otherUsages: 'ሌሎች አጠቃቀሞች',
         tatoeba: 'Tatoeba',
-        tatoebaCount: 'የTatoeba ምሳሌዎች ቁጥር'
+        tatoebaCount: 'የTatoeba ምሳሌዎች ቁጥር',
+        textExamplesCount: 'ከጽሑፍ (ከትርጉም ጽሑፍ) የምሳሌዎች ብዛት'
       },
       appearance: {
         presets: {
@@ -848,7 +853,12 @@ export const am: TranslationSchema = {
           original: 'ኦሪጅናል',
           translation: 'ትርጉም'
         },
-        preview: 'ቅድመ እይታ'
+        preview: 'ቅድመ እይታ',
+        ringLabel: 'በንቁው ዙሪያ ቀለበት',
+        autoContrast: {
+          label: 'የጀርባ ራስ-ሰር ንፅፅር',
+          hint: 'የገባሪው መስመር ጀርባ ቀለምና ድፍረት ከጽሑፍ ቀለም ጋር ያስማማል',
+        }
       },
       tokenEdit: {
         save: 'አስቀምጥ',
@@ -877,7 +887,56 @@ export const am: TranslationSchema = {
         invertMouseWheel: {
           label: 'የመዳፊት ጎማን ገልብጥ',
           hint: 'በርቷል — ጎማውን ወደ እርስዎ ማዞር የቃሉን መስኮት ይከፍታል፣ ወደ ውጭ ማዞር ይዘጋዋል'
+        },
+        hideClippedRows: {
+          label: 'የተቆረጡ መስመሮችን ደብቅ',
+          hint: 'ከዝርዝሩ ላይ ወይም ታች በከፊል የሚወጣ መስመር ሙሉ እስኪገባ ድረስ አይታይም',
+        },
+        autoScrollResume: {
+          label: 'የራስ-ሰር ማሸብለል መመለሻ፣ ሰ',
+          hint: 'ዝርዝሩን ሳያሸብልሉ ስንት ሰከንድ ካለፈ በኋላ ራስ-ሰር ማሸብለል እንደገና ይበራል። 0 — አያብራ',
+          aria: 'የራስ-ሰር ማሸብለል መመለሻ፣ ሰከንዶች',
         }
+      },
+      llmApi: {
+        services: 'አገልግሎቶች (በኢንተርኔት)',
+        noKey: 'ቁልፍ የለም',
+        edit: 'አርትዕ',
+        remove: 'ሰርዝ',
+        add: '+ አገልግሎት ጨምር',
+        presetLabel: 'የአገልግሎት አብነት',
+        presetPlaceholder: 'አብነት…',
+        presetLocal: (a) => `${a} (አካባቢያዊ)`,
+        name: 'ስም',
+        url: 'የመጨረሻ ነጥብ URL',
+        needsKey: 'የAPI ቁልፍ ያስፈልጋል',
+        key: 'የAPI ቁልፍ',
+        keySaved: 'ቁልፉ ተቀምጧል (ለመተካት አዲስ አስገባ)',
+        extra: 'ተጨማሪ የጥያቄ መስኮች (JSON)',
+        extraPlaceholder: 'ተጨማሪ የጥያቄ መስኮች (JSON)፣ ለምሳሌ {"think": false}',
+        test: 'ጥያቄ ሞክር',
+        testing: 'ጥያቄ በመሞከር ላይ…',
+        works: (a, b) => `✓ ይሰራል (${a} ሚሴ): ${b}`,
+        needUrlModel: 'URL እና ሞዴል አስገባ',
+        saved: 'ተቀምጧል',
+        confirmRemove: 'አገልግሎቱ ይሰረዝ?',
+        defaultName: 'የእኔ አገልግሎት',
+      },
+      controls: {
+        sortLabel: 'ቃላትን ደርድር',
+        sortNew: 'አዲሶቹ መጀመሪያ',
+        sortOld: 'አሮጌዎቹ መጀመሪያ',
+        sortAz: 'A → Z',
+        sortZa: 'Z → A',
+        sortStudy: '«በመማር ላይ» መጀመሪያ',
+        sortCompleted: '«ተምሯል» መጀመሪያ',
+        showSource: 'ምንጩን አሳይ',
+        showSourceHint: 'ከእያንዳንዱ ቃል አጠገብ የትርጉም ጽሑፍ አውድና የቪዲዮ አገናኝ',
+      },
+      tokenList: {
+        added: (a) => `ተጨምሯል፦ ${a}`,
+        interactions: (a) => `ግንኙነቶች (${a})`,
+        alternativesAria: 'አማራጭ ትርጉሞች',
       }
     },
     popup: {
@@ -905,7 +964,12 @@ export const am: TranslationSchema = {
         insertSubmit: 'አስገባ',
         insertCancel: 'ሰርዝ',
         emptySubtitlesDomainDisabled: 'በዚህ ትር ላይ ምንም የግርጌ ጽሑፎች አልተገኙም። እባክዎ \'የግርጌ ጽሑፎችን አሳይ\'ን ለማብራት ይሞክሩ፣ ገጹን ዳግም ይጫኑ እና የግርጌ ጽሑፎችን እንደገና ይክፈቱ',
-        emptySubtitles: 'በዚህ ትር ላይ ምንም የግርጌ ጽሑፎች አልተገኙም'
+        emptySubtitles: 'በዚህ ትር ላይ ምንም የግርጌ ጽሑፎች አልተገኙም',
+        sourceNative: 'በቪዲዮ ማጫወቻው ራሱ ውስጥ ተገኝቷል (የጽሑፍ ትራክ <track>)',
+        sourceNetwork: 'ከገጹ የአውታረ መረብ ጥያቄ ተጠልፏል (.vtt / .srt / .ttml…)',
+        sourceManual: 'በእጅ ተለጥፏል',
+        roleAutoHint: 'ሚናው በትርጉም ጽሑፉ ቋንቋ መሠረት በራስ-ሰር ተወስኗል',
+        extraTitle: 'ተጨማሪ የትርጉም ጽሑፎች'
       },
       translationPopup: {
         tatoeba: 'ታቶኤባ',
@@ -921,7 +985,15 @@ export const am: TranslationSchema = {
       editTranslation: 'ትርጉሙን አርም',
       showSubtitles: 'ንዑስ ሪርቷ ወደ ማሳየት',
       hideSubtitles: 'ንዑስ ሪርቷ መደበቅ',
-      toggleClickMode: 'ዲጅ ሞድ ቀያየር'
+      toggleClickMode: 'ዲጅ ሞድ ቀያየር',
+      passHoverStopHint: 'ጠቅታ (ወይም ሁለቴ Shift) ያበራል/ያጠፋል፡ mix እስከ መጀመሪያው ከቆመበት መውጣት ድረስ በማንዣበብ አያቆምም',
+      thresholdDock: 'ንቁው ክፍል የሚቆምበት ቦታ። ወደ ላይ/ታች ጎትት፤ ጠቅታ ከማስነሻ ገደቡ ጋር ያዋህዳል',
+      thresholdTrigger: 'ራስ-ሰር ማሸብለል መቼ ይነሳል፦ ንቁው ክፍል እዚህ እንደደረሰ። ወደ ላይ/ታች ጎትት፤ ጠቅታ ከማቆሚያው ጋር ያዋህዳል',
+      thresholdMerged: 'ማቆሚያውና ማስነሻው በአንድ ቦታ ናቸው። ወደ ላይ/ታች ጎትት፤ ጠቅታ ይለያያቸዋል',
+      resizeTitle: 'መጠን ቀይር',
+      autoScrollOn: 'ራስ-ሰር ማሸብለል በርቷል (ለማጥፋት ጠቅ አድርግ)',
+      autoScrollOff: 'ራስ-ሰር ማሸብለል ጠፍቷል (ለማብራትና ወደ አሁኑ ክፍል ለመመለስ ጠቅ አድርግ)',
+      autoScrollCountdown: (a) => `ራስ-ሰር ማሸብለል በ${a} ሰ ውስጥ ይመለሳል (ቆጠራውን ለማቆም ጠቅ አድርግ)`
     },
     a11y: {
       popup: {
@@ -1332,6 +1404,65 @@ export const am: TranslationSchema = {
       sectionTitle: 'ማንነት የማይታወቅ ስታቲስቲክስ',
       settingsLabel: 'ማንነት የማይታወቅ ስታቲስቲክስ ላክ (አገር፣ ቋንቋዎች፣ መድረክ፣ ስህተቶች፣ የአጠቃቀም ጊዜ)። የገጽ አድራሻዎች፣ የቪዲዮ ርዕሶች፣ ቃላት ወይም የትርጉም ጽሑፎች አይካተቱም።',
       settingsDetails: 'የሚላከው፦\n• በዘፈቀደ የተፈጠረ ማንነት የማይታወቅ የመጫኛ መታወቂያ (ከእርስዎ ጋር ያልተያያዘ)\n• አገር (Google ከIP ይወስናል፤ የIP አድራሻው ራሱ በሪፖርቶች ውስጥ አይገኝም)\n• የበይነገጽ፣ የመማሪያ እና የትርጉም ቋንቋዎች\n• የቅጥያው ስሪት እና አሳሽ\n• የትርጉም ጽሑፎች የተከፈቱበት የመድረክ ስም (YouTube፣ Netflix ወዘተ ወይም “ሌላ”) እና የትርጉም ጽሑፎች መጫናቸው ወይም የውድቀቱ ምክንያት\n• የአጠቃቀም ጊዜ እና ከመጫን ጀምሮ ያሉ ቀናት ብዛት\nበፍጹም አይላክም፦ የገጽ ወይም የጣቢያ አድራሻዎች፣ የቪዲዮ ርዕሶች፣ ቃላት፣ የትርጉም ጽሑፎች፣ ትርጉሞች።'
+    },
+    translateSettings: {
+      engineCustom: 'ብጁ ተርጓሚ',
+      hintGoogle: 'በኢንተርኔት; አማራጭ ትርጉሞችና የንግግር ክፍሎች አሉት።',
+      hintDevice: 'በመሣሪያው ላይ ያለ ኢንተርኔት (Chrome Translator); አማራጮችና የንግግር ክፍሎች የሉም።',
+      hintOpus: 'ለተመረጠው የቋንቋ ጥንድ ፈጣን በመሣሪያ ላይ ሞዴል (በጥንድ ≈ 75–300 ሜባ; ለሁሉም ጥንዶች አይገኝም); አማራጮችና የንግግር ክፍሎች የሉም። ከM2M100 ይቀድማል።',
+      hintM2m: 'ሁለንተናዊ በመሣሪያ ላይ ሞዴል (100 ቋንቋዎች፣ በChrome Translator ውስጥ የሌሉትን ጨምሮ፣ ለምሳሌ ማሌይኛ); አማራጮችና የንግግር ክፍሎች የሉም።',
+      hintCustom: 'የራስህ የትርጉም API (በኮምፒውተር ወይም በኢንተርኔት): የAPI አድራሻ አስገባ።',
+      modeScreen: 'በማያ ገጹ ላይ የሚታዩ ክፍሎች ብቻ (እና በማሸብለል ሲቀጥል)',
+      modeAll: 'ሁሉም ክፍሎች',
+      modeOff: 'አትተርጉም',
+      statusUnsupported: 'ይህ አሳሽ Translator API አይደግፍም (Chrome 138+ ያስፈልጋል)።',
+      statusUnavailable: 'ይህ የቋንቋ ጥንድ በChrome Translator አይደገፍም።',
+      statusDownloadable: 'ለዚህ ጥንድ ሞዴል ገና አልወረደም።',
+      statusDownloading: 'ሞዴሉ በአሳሹ እየወረደ ነው…',
+      modelReady: 'ሞዴሉ ዝግጁ ነው — ትርጉም ያለ ኢንተርኔት ይሰራል።',
+      pcConnectedNone: 'ተገናኝቷል፣ ግን ገና ምንም ሞተር ዝግጁ አይደለም',
+      reasonSegments: 'ለክፍሎች አይገኝም፦ በኦፍላይን ሞተሮች ብቻ ይተረጎማሉ።',
+      reasonDevice: 'አይገኝም፦ Chrome Translator ይህን የቋንቋ ጥንድ አይደግፍም። opus-mt ወይም M2M100 ሞክር።',
+      reasonDownloadFirst: 'መጀመሪያ ከታች ያለውን ሞዴል አውርድ።',
+      reasonOpusNone: 'አይገኝም፦ ለዚህ ጥንድ opus-mt ሞዴል የለም። M2M100 ሞክር።',
+      reasonM2mUnsupported: 'አይገኝም፦ M2M100 ይህን የቋንቋ ጥንድ አይደግፍም።',
+      reasonAddApi: 'መጀመሪያ ከታች የAPI አድራሻ ጨምር።',
+      mainEngineTitle: (a, b) => `ዋና ሞተር · ${a} → ${b}`,
+      tabSegments: 'ክፍሎች',
+      opusSameLang: 'የተለያዩ የዋናና የትርጉም ቋንቋዎች ምረጥ።',
+      opusChecking: 'ለዚህ ጥንድ ሞዴል መኖሩን እያረጋገጥኩ ነው…',
+      opusReady: (a) => `ሞዴል ${a} ዝግጁ ነው — ትርጉም ያለ ኢንተርኔት ይሰራል።`,
+      opusNotDownloaded: (a) => `ሞዴል ${a} ገና አልወረደም (አንድ ጊዜ ብቻ ይወርዳል)።`,
+      opusNoModel: 'ለዚህ ጥንድ opus-mt ሞዴል የለም — M2M100 ተጠቀም።',
+      m2mUnsupportedPair: 'ይህ የቋንቋ ጥንድ በM2M100 አይደገፍም።',
+      m2mNotDownloaded: 'ሞዴሉ ገና አልወረደም (≈ 630 ሜባ፣ አንድ ጊዜ ብቻ ይወርዳል)።',
+      downloadingPct: (a) => `በማውረድ ላይ… ${a}%`,
+      deleteModel: 'ሞዴሉን ሰርዝ',
+      apiAddress: 'የAPI አድራሻ',
+      apiAddressHint: 'ሙሉ URL፣ ለምሳሌ http://192.168.0.5:11435/translate። ቅጥያው POST {text, source, target} ይልካል እና {main} ወይም {translation} ይጠብቃል።',
+      autoSwitched: 'ሞተሩ በራስ-ሰር ተቀይሯል፦ Google ስህተት ይመልስ ነበር (ሊታገድ ይችላል)።',
+      restoreGoogle: 'ወደ Google መልስ',
+      pairNote: 'የቋንቋ ጥንድ የሚቀየረው በ«የቋንቋ ቅንብሮች» ክፍል ነው።',
+      chromeModelTitle: (a, b) => `የChrome Translator ሞዴል · ${a} → ${b}`,
+      contextTitle: 'አውድ',
+      contextToggle: 'ከአውድ ጋር ተርጉም (ቃል ከአረፍተ ነገሩ ጋር)',
+      contextToggleHint: 'ተመሳሳዩን በቃል ትርጉም መስኮት ውስጥ ያለው «ከአውድ ጋር» አዝራር ይቀያይረዋል። አውዱን Chrome Translator ይጠቀማል፤ Google ቃሉን ለብቻው ይተረጉማል።',
+      neighbors: 'ለአውድ የሚጠቀሙ ጎረቤት ክፍሎች',
+      neighborsHint: 'በእያንዳንዱ ጎን ስንት ጎረቤት ክፍሎች እንደ አውድ ይውላሉ («ከአውድ ጋር ተርጉም» ያስፈልጋል)። 0 — ያለ አውድ።',
+      segmentsTitle: 'ትራኩ ትርጉም ከሌለው የክፍሎች ትርጉም',
+    },
+    wordPopup: {
+      engineTitle: 'የትርጉም ሞተሩን ቀይር (ቅንብሮችን ይከፍታል)',
+      engineOwn: 'ብጁ',
+      loading: 'በመጫን ላይ',
+      tabMeaning: 'ትርጉም',
+      tabUsages: 'አጠቃቀም',
+      noOtherMeanings: 'ሌሎች ትርጉሞች የሉም',
+      saveFailed: 'ቃሉን ማስቀመጥ አልተቻለም',
+      aiTag: '✦ AI በዚህ አውድ',
+      retryRequest: 'ጥያቄውን ድገም',
+      aiSettingsTitle: 'የLLM ቅንብሮች',
+      aiSettingsAria: 'የLLM ቅንብሮችን ክፈት',
     }
   },
   t: {

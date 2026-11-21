@@ -764,7 +764,12 @@ export const ro: TranslationSchema = {
         insertSubmit: 'Adaugă',
         insertCancel: 'Anulează',
         emptySubtitlesDomainDisabled: 'Nu au fost găsite subtitrări în această filă. Încercați să activați \'afișează subtitrările\', reîncărcați pagina și deschideți din nou subtitrările',
-        emptySubtitles: 'Nu au fost găsite subtitrări în această filă'
+        emptySubtitles: 'Nu au fost găsite subtitrări în această filă',
+        sourceNative: 'Găsite în playerul video însuși (pistă de text <track>)',
+        sourceNetwork: 'Interceptate dintr-o cerere de rețea a paginii (.vtt / .srt / .ttml…)',
+        sourceManual: 'Lipite manual',
+        roleAutoHint: 'Rolul a fost stabilit automat după limba subtitrării',
+        extraTitle: 'Subtitrări suplimentare'
       },
       translationPopup: {
         tatoeba: 'Tatoeba',
@@ -843,6 +848,15 @@ export const ro: TranslationSchema = {
         searchPlaceholder: 'Căutare cuvinte...',
         filterStudy: 'În studiu',
         filterCompleted: 'Învățate',
+        sortLabel: 'Sortarea cuvintelor',
+        sortNew: 'Mai întâi cele noi',
+        sortOld: 'Mai întâi cele vechi',
+        sortAz: 'A → Z',
+        sortZa: 'Z → A',
+        sortStudy: 'Mai întâi «în studiu»',
+        sortCompleted: 'Mai întâi «învățate»',
+        showSource: 'Arată sursa',
+        showSourceHint: 'Contextul din subtitrări și linkul către video lângă fiecare cuvânt'
       },
       tokenList: {
         empty: 'Nu s-au găsit rezultate',
@@ -853,6 +867,9 @@ export const ro: TranslationSchema = {
           study: 'în învățare',
           completed: 'învățat',
         },
+        added: (a) => `Adăugat: ${a}`,
+        interactions: (a) => `Interacțiuni (${a})`,
+        alternativesAria: 'Traduceri alternative'
       },
       appDownloadQR: {
         title: 'Descărcați Slova pe telefon',
@@ -928,7 +945,10 @@ export const ro: TranslationSchema = {
           aiHintsTitle: 'Comutare indicii AI la trecerea cursorului',
           aiHints: 'Indicii AI',
           gpuAvailable: 'GPU disponibil',
-          cpuMode: 'Mod CPU'
+          cpuMode: 'Mod CPU',
+          sourceLabel: 'De unde să vină răspunsurile AI',
+          sourceLocal: 'Local',
+          sourceApi: 'Prin internet (API)'
         },
         models: {
           label: 'Model',
@@ -946,14 +966,16 @@ export const ro: TranslationSchema = {
           placeholder: 'Întrebare pentru model...'
         },
         promptTemplateLabel: 'Șablon prompt:',
-        promptHint: 'Variabile disponibile: {word}, {context}, {language}'
+        promptHint: 'Variabile disponibile: {word}, {context}, {language}',
+        explainer: 'AI-ul este folosit în fereastra pop-up la căutarea fiecărui cuvânt: oferă o traducere contextuală și o explicație a cuvântului în propoziție. Funcționează local pe dispozitivul tău sau printr-un serviciu online (API).'
       },
       translationSections: {
         alternatives: 'Alternative',
         groupedTokens: 'Jetoane grupate',
         otherUsages: 'Alte utilizări',
         tatoeba: 'Tatoeba',
-        tatoebaCount: 'Numărul de exemple Tatoeba'
+        tatoebaCount: 'Numărul de exemple Tatoeba',
+        textExamplesCount: 'Numărul de exemple din text (subtitrări)'
       },
       appearance: {
         presets: {
@@ -989,7 +1011,12 @@ export const ro: TranslationSchema = {
           original: 'Original',
           translation: 'Traducere'
         },
-        preview: 'Previzualizare'
+        preview: 'Previzualizare',
+        ringLabel: 'Inel în jurul celui activ',
+        autoContrast: {
+          label: 'Contrast automat al fundalului',
+          hint: 'Potrivește culoarea și densitatea fundalului rândului activ cu culoarea textului',
+        }
       },
       tokenEdit: {
         save: 'Salvează',
@@ -1018,7 +1045,40 @@ export const ro: TranslationSchema = {
         invertMouseWheel: {
           label: 'Inversează rotița mouse-ului',
           hint: 'Activat — rotița spre tine deschide fereastra cuvântului, dinspre tine o închide'
+        },
+        hideClippedRows: {
+          label: 'Ascunde rândurile tăiate',
+          hint: 'Un rând care depășește parțial partea de sus sau de jos a listei nu este afișat până nu încape complet',
+        },
+        autoScrollResume: {
+          label: 'Reluarea derulării automate, s',
+          hint: 'Câte secunde fără derularea listei până când derularea automată se reactivează. 0 — nu o reactiva',
+          aria: 'Reluarea derulării automate, secunde',
         }
+      },
+      llmApi: {
+        services: 'Servicii (prin internet)',
+        noKey: 'fără cheie',
+        edit: 'Editează',
+        remove: 'Șterge',
+        add: '+ Adaugă serviciu',
+        presetLabel: 'Șablon de serviciu',
+        presetPlaceholder: 'Șablon…',
+        presetLocal: (a) => `${a} (local)`,
+        name: 'Nume',
+        url: 'URL-ul endpointului',
+        needsKey: 'Necesită cheie API',
+        key: 'Cheie API',
+        keySaved: 'Cheie salvată (introdu una nouă pentru a o înlocui)',
+        extra: 'Câmpuri suplimentare ale cererii (JSON)',
+        extraPlaceholder: 'Câmpuri suplimentare ale cererii (JSON), de ex. {"think": false}',
+        test: 'Testează cererea',
+        testing: 'Se testează cererea…',
+        works: (a, b) => `✓ Funcționează (${a} ms): ${b}`,
+        needUrlModel: 'Indică URL-ul și modelul',
+        saved: 'Salvat',
+        confirmRemove: 'Ștergi serviciul?',
+        defaultName: 'Serviciul meu',
       }
     },
 
@@ -1067,6 +1127,17 @@ export const ro: TranslationSchema = {
         knowDefault: 'Știu',
         knowSaved: '✓ Știu',
       },
+      engineTitle: 'Schimbă motorul de traducere (deschide setările)',
+      engineOwn: 'Propriu',
+      loading: 'Se încarcă',
+      tabMeaning: 'Sens',
+      tabUsages: 'Utilizări',
+      noOtherMeanings: 'Nu există alte sensuri',
+      saveFailed: 'Nu s-a putut salva cuvântul',
+      aiTag: '✦ AI în acest context',
+      retryRequest: 'Reîncearcă cererea',
+      aiSettingsTitle: 'Setări LLM',
+      aiSettingsAria: 'Deschide setările LLM'
     }, subtitleOverlay: {
       loading: 'Se încarcă subtitrările…',
       errorPrefix: 'Eroare',
@@ -1079,7 +1150,15 @@ export const ro: TranslationSchema = {
       editTranslation: 'Editează traducerea',
       showSubtitles: 'Afișează subtitrări',
       hideSubtitles: 'Ascunde subtitrări',
-      toggleClickMode: 'Comutați modul clic'
+      toggleClickMode: 'Comutați modul clic',
+      passHoverStopHint: 'Clic (sau dublu Shift) activează/dezactivează: mix nu pune pauză la trecerea cursorului până la prima ieșire din pauză',
+      thresholdDock: 'Unde se fixează segmentul activ. Trage în sus/jos; clic pentru a uni cu pragul de declanșare',
+      thresholdTrigger: 'Când se declanșează derularea automată: imediat ce segmentul activ ajunge aici. Trage în sus/jos; clic pentru a uni cu fixarea',
+      thresholdMerged: 'Fixarea și declanșarea sunt în același loc. Trage în sus/jos; clic pentru a separa',
+      resizeTitle: 'Redimensionează',
+      autoScrollOn: 'Derularea automată este activată (clic pentru a opri)',
+      autoScrollOff: 'Derularea automată este oprită (clic pentru a porni și a reveni la segmentul curent)',
+      autoScrollCountdown: (a) => `Derularea automată revine în ${a} s (clic pentru a opri numărătoarea)`
     },
     a11y: {
       popup: {
@@ -1490,6 +1569,52 @@ export const ro: TranslationSchema = {
       sectionTitle: 'Statistici anonime',
       settingsLabel: 'Trimite statistici anonime (țară, limbi, platformă, erori, timp de utilizare). Fără adrese de pagini, titluri de videoclipuri, cuvinte sau subtitrări.',
       settingsDetails: 'Ce se trimite:\n• un ID de instalare anonim aleatoriu (neasociat cu tine)\n• țara (o stabilește Google după IP; adresa IP în sine nu este disponibilă în rapoarte)\n• limba interfeței, a învățării și a traducerii\n• versiunea extensiei și browserul\n• numele platformei unde au fost deschise subtitrările (YouTube, Netflix etc. sau „alta”) și dacă subtitrările s-au încărcat sau motivul eșecului\n• timpul de utilizare și numărul de zile de la instalare\nNu se trimit niciodată: adrese de pagini sau site-uri, titluri de videoclipuri, cuvinte, subtitrări, traduceri.'
+    },
+    translateSettings: {
+      engineCustom: 'Traducător personalizat',
+      hintGoogle: 'Prin rețea; are traduceri alternative și părți de vorbire.',
+      hintDevice: 'Pe dispozitiv, fără internet (Chrome Translator); fără alternative și părți de vorbire.',
+      hintOpus: 'Model rapid pe dispozitiv pentru perechea de limbi aleasă (≈ 75–300 MB per pereche; nu pentru toate perechile); fără alternative și părți de vorbire. Are prioritate față de M2M100.',
+      hintM2m: 'Model universal pe dispozitiv (100 de limbi, inclusiv unele care lipsesc din Chrome Translator, de ex. malaeza); fără alternative și părți de vorbire.',
+      hintCustom: 'API-ul tău de traducere (pe PC sau în rețea): setează adresa API.',
+      modeScreen: 'Doar segmentele vizibile pe ecran (și următoarele la derulare)',
+      modeAll: 'Toate segmentele',
+      modeOff: 'Nu traduce',
+      statusUnsupported: 'Acest browser nu acceptă Translator API (este necesar Chrome 138+).',
+      statusUnavailable: 'Această pereche de limbi nu este acceptată de Chrome Translator.',
+      statusDownloadable: 'Modelul pentru această pereche nu a fost încă descărcat.',
+      statusDownloading: 'Browserul descarcă modelul…',
+      modelReady: 'Modelul este gata — traducerea funcționează offline.',
+      pcConnectedNone: 'Conectat, dar niciun motor nu este încă gata',
+      reasonSegments: 'Indisponibil pentru segmente: le traduc doar motoarele offline.',
+      reasonDevice: 'Indisponibil: Chrome Translator nu acceptă această pereche de limbi. Încearcă opus-mt sau M2M100.',
+      reasonDownloadFirst: 'Mai întâi descarcă modelul de mai jos.',
+      reasonOpusNone: 'Indisponibil: nu există model opus-mt pentru această pereche. Încearcă M2M100.',
+      reasonM2mUnsupported: 'Indisponibil: M2M100 nu acceptă această pereche de limbi.',
+      reasonAddApi: 'Mai întâi adaugă mai jos adresa API.',
+      mainEngineTitle: (a, b) => `Motor principal · ${a} → ${b}`,
+      tabSegments: 'Segmente',
+      opusSameLang: 'Alege limbi diferite pentru original și traducere.',
+      opusChecking: 'Verific dacă există un model pentru această pereche…',
+      opusReady: (a) => `Modelul ${a} este gata — traducerea funcționează offline.`,
+      opusNotDownloaded: (a) => `Modelul ${a} nu a fost încă descărcat (se descarcă o singură dată).`,
+      opusNoModel: 'Nu există model opus-mt pentru această pereche — folosește M2M100.',
+      m2mUnsupportedPair: 'Această pereche de limbi nu este acceptată de M2M100.',
+      m2mNotDownloaded: 'Modelul nu a fost încă descărcat (≈ 630 MB, se descarcă o singură dată).',
+      downloadingPct: (a) => `Se descarcă… ${a}%`,
+      deleteModel: 'Șterge modelul',
+      apiAddress: 'Adresa API',
+      apiAddressHint: 'URL complet, de ex. http://192.168.0.5:11435/translate. Extensia trimite un POST {text, source, target} și așteaptă {main} sau {translation}.',
+      autoSwitched: 'Motorul a fost schimbat automat: Google returna erori (posibil blocaj).',
+      restoreGoogle: 'Revino la Google',
+      pairNote: 'Perechea de limbi se schimbă în secțiunea «Setări de limbă».',
+      chromeModelTitle: (a, b) => `Modelul Chrome Translator · ${a} → ${b}`,
+      contextTitle: 'Context',
+      contextToggle: 'Traduce cu context (cuvântul împreună cu propoziția)',
+      contextToggleHint: 'Același lucru îl comută butonul «Cu context» din fereastra de traducere a cuvântului. Contextul îl folosește Chrome Translator; Google traduce cuvântul separat.',
+      neighbors: 'Segmente vecine pentru context',
+      neighborsHint: 'Câte segmente vecine din fiecare parte servesc drept context (necesită «Traduce cu context»). 0 — fără context.',
+      segmentsTitle: 'Traducerea segmentelor dacă pista nu are traducere',
     }
   },
   translateFontSizePopup: {

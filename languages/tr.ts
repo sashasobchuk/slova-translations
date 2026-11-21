@@ -774,7 +774,12 @@ export const tr: TranslationSchema = {
         insertSubmit: 'Ekle',
         insertCancel: 'İptal',
         emptySubtitlesDomainDisabled: 'Bu sekmede altyazı bulunamadı. \'Altyazıları göster\' seçeneğini etkinleştirmeyi deneyin, sayfayı yenileyin ve altyazıları tekrar açın',
-        emptySubtitles: 'Bu sekmede altyazı bulunamadı'
+        emptySubtitles: 'Bu sekmede altyazı bulunamadı',
+        sourceNative: 'Video oynatıcının kendisinde bulundu (metin parçası <track>)',
+        sourceNetwork: 'Sayfanın ağ isteğinden yakalandı (.vtt / .srt / .ttml…)',
+        sourceManual: 'Elle yapıştırıldı',
+        roleAutoHint: 'Rol, altyazı diline göre otomatik belirlendi',
+        extraTitle: 'Ek altyazılar'
       },
       translationPopup: {
         tatoeba: 'Tatoeba',
@@ -853,6 +858,15 @@ export const tr: TranslationSchema = {
         searchPlaceholder: 'Kelime ara...',
         filterStudy: 'Öğreniliyor',
         filterCompleted: 'Öğrenildi',
+        sortLabel: 'Sözcükleri sırala',
+        sortNew: 'Önce yeniler',
+        sortOld: 'Önce eskiler',
+        sortAz: 'A → Z',
+        sortZa: 'Z → A',
+        sortStudy: 'Önce «öğreniliyor»',
+        sortCompleted: 'Önce «öğrenildi»',
+        showSource: 'Kaynağı göster',
+        showSourceHint: 'Her sözcüğün yanında altyazı bağlamı ve videoya bağlantı'
       },
       tokenList: {
         empty: 'Sonuç bulunamadı',
@@ -863,6 +877,9 @@ export const tr: TranslationSchema = {
           study: 'öğreniyorum',
           completed: 'öğrenildi',
         },
+        added: (a) => `Eklendi: ${a}`,
+        interactions: (a) => `Etkileşimler (${a})`,
+        alternativesAria: 'Alternatif çeviriler'
       },
       appDownloadQR: {
         title: 'Slova uygulamasını telefona indirin',
@@ -938,7 +955,10 @@ export const tr: TranslationSchema = {
           aiHintsTitle: 'Farenin üzerine gelindiğinde yapay zeka ipuçlarını etkinleştir/devre dışı bırak',
           aiHints: 'Yapay zeka ipuçları',
           gpuAvailable: 'GPU kullanılabilir',
-          cpuMode: 'CPU modu'
+          cpuMode: 'CPU modu',
+          sourceLabel: 'AI yanıtları nereden alınsın',
+          sourceLocal: 'Yerel',
+          sourceApi: 'İnternet üzerinden (API)'
         },
         models: {
           label: 'Model',
@@ -956,14 +976,16 @@ export const tr: TranslationSchema = {
           placeholder: 'Modele soru...'
         },
         promptTemplateLabel: 'İstem şablonu:',
-        promptHint: 'Kullanılabilir değişkenler: {word}, {context}, {language}'
+        promptHint: 'Kullanılabilir değişkenler: {word}, {context}, {language}',
+        explainer: 'AI, her sözcük aranırken açılır pencerede kullanılır: bağlama uygun çeviri ve sözcüğün cümledeki açıklamasını verir. Ya cihazında yerel olarak ya da bir internet hizmeti (API) üzerinden çalışır.'
       },
       translationSections: {
         alternatives: 'Alternatifler',
         groupedTokens: 'Gruplanmış jetonlar',
         otherUsages: 'Diğer kullanımlar',
         tatoeba: 'Tatoeba',
-        tatoebaCount: 'Tatoeba örnek sayısı'
+        tatoebaCount: 'Tatoeba örnek sayısı',
+        textExamplesCount: 'Metinden (altyazılardan) örnek sayısı'
       },
       appearance: {
         presets: {
@@ -999,7 +1021,12 @@ export const tr: TranslationSchema = {
           original: 'Orijinal',
           translation: 'Çeviri'
         },
-        preview: 'Önizleme'
+        preview: 'Önizleme',
+        ringLabel: 'Etkin olanın çevresinde halka',
+        autoContrast: {
+          label: 'Otomatik arka plan kontrastı',
+          hint: 'Etkin satırın arka plan rengini ve yoğunluğunu metin rengine göre ayarlar',
+        }
       },
       tokenEdit: {
         save: 'Kaydet',
@@ -1028,7 +1055,40 @@ export const tr: TranslationSchema = {
         invertMouseWheel: {
           label: 'Fare tekerleğini ters çevir',
           hint: 'Açık — tekerleği kendinize doğru çevirmek kelime penceresini açar, ileri çevirmek kapatır'
+        },
+        hideClippedRows: {
+          label: 'Kesilen satırları gizle',
+          hint: 'Listenin üstünden veya altından kısmen taşan satır, tamamen sığana kadar gösterilmez',
+        },
+        autoScrollResume: {
+          label: 'Otomatik kaydırmanın dönüşü, sn',
+          hint: 'Liste kaydırılmadan kaç saniye sonra otomatik kaydırma yeniden açılır. 0 — açma',
+          aria: 'Otomatik kaydırmanın dönüşü, saniye',
         }
+      },
+      llmApi: {
+        services: 'Hizmetler (internet üzerinden)',
+        noKey: 'anahtar yok',
+        edit: 'Düzenle',
+        remove: 'Sil',
+        add: '+ Hizmet ekle',
+        presetLabel: 'Hizmet şablonu',
+        presetPlaceholder: 'Şablon…',
+        presetLocal: (a) => `${a} (yerel)`,
+        name: 'Ad',
+        url: 'Uç nokta URL\'si',
+        needsKey: 'API anahtarı gerekli',
+        key: 'API anahtarı',
+        keySaved: 'Anahtar kaydedildi (değiştirmek için yenisini gir)',
+        extra: 'Ek istek alanları (JSON)',
+        extraPlaceholder: 'Ek istek alanları (JSON), ör. {"think": false}',
+        test: 'İsteği test et',
+        testing: 'İstek test ediliyor…',
+        works: (a, b) => `✓ Çalışıyor (${a} ms): ${b}`,
+        needUrlModel: 'URL ve modeli belirt',
+        saved: 'Kaydedildi',
+        confirmRemove: 'Hizmet silinsin mi?',
+        defaultName: 'Hizmetim',
       }
     },
 
@@ -1077,6 +1137,17 @@ export const tr: TranslationSchema = {
         knowDefault: 'Biliyorum',
         knowSaved: '✓ Biliyorum',
       },
+      engineTitle: 'Çeviri motorunu değiştir (ayarları açar)',
+      engineOwn: 'Özel',
+      loading: 'Yükleniyor',
+      tabMeaning: 'Anlam',
+      tabUsages: 'Kullanım',
+      noOtherMeanings: 'Başka anlam yok',
+      saveFailed: 'Sözcük kaydedilemedi',
+      aiTag: '✦ Bu bağlamda AI',
+      retryRequest: 'İsteği yeniden dene',
+      aiSettingsTitle: 'LLM ayarları',
+      aiSettingsAria: 'LLM ayarlarını aç'
     }, subtitleOverlay: {
       loading: 'Altyazılar yükleniyor…',
       errorPrefix: 'Hata',
@@ -1089,7 +1160,15 @@ export const tr: TranslationSchema = {
       editTranslation: 'Çeviriyi düzenle',
       showSubtitles: 'Alt yazıları göster',
       hideSubtitles: 'Alt yazıları gizle',
-      toggleClickMode: 'Tıklama modunu aç/kapat'
+      toggleClickMode: 'Tıklama modunu aç/kapat',
+      passHoverStopHint: 'Tıklama (veya çift Shift) açar/kapatır: mix, duraklatmadan ilk çıkışa kadar üzerine gelince duraklatmaz',
+      thresholdDock: 'Etkin bölümün yerleştiği yer. Yukarı/aşağı sürükle; tıklamak tetikleme eşiğiyle birleştirir',
+      thresholdTrigger: 'Otomatik kaydırma ne zaman tetiklenir: etkin bölüm buraya ulaşır ulaşmaz. Yukarı/aşağı sürükle; tıklamak yerleşimle birleştirir',
+      thresholdMerged: 'Yerleşim ve tetikleme aynı yerde. Yukarı/aşağı sürükle; tıklamak ayırır',
+      resizeTitle: 'Yeniden boyutlandır',
+      autoScrollOn: 'Otomatik kaydırma açık (kapatmak için tıkla)',
+      autoScrollOff: 'Otomatik kaydırma kapalı (açıp geçerli bölüme dönmek için tıkla)',
+      autoScrollCountdown: (a) => `Otomatik kaydırma ${a} sn içinde geri dönecek (geri sayımı durdurmak için tıkla)`
     },
     a11y: {
       popup: {
@@ -1500,6 +1579,52 @@ export const tr: TranslationSchema = {
       sectionTitle: 'Anonim istatistikler',
       settingsLabel: 'Anonim istatistik gönder (ülke, diller, platform, hatalar, kullanım süresi). Sayfa adresleri, video başlıkları, kelimeler ve altyazılar gönderilmez.',
       settingsDetails: 'Gönderilenler:\n• rastgele anonim bir kurulum kimliği (sizinle ilişkilendirilmez)\n• ülke (Google bunu IP’den belirler; IP adresinin kendisi raporlarda yer almaz)\n• arayüz, öğrenme ve çeviri dilleri\n• uzantı sürümü ve tarayıcı\n• altyazıların açıldığı platformun adı (YouTube, Netflix vb. veya “diğer”) ve altyazıların yüklenip yüklenmediği ya da hatanın nedeni\n• kullanım süresi ve kurulumdan bu yana geçen gün sayısı\nAsla gönderilmeyenler: sayfa veya site adresleri, video başlıkları, kelimeler, altyazılar, çeviriler.'
+    },
+    translateSettings: {
+      engineCustom: 'Özel çevirmen',
+      hintGoogle: 'Ağ üzerinden; alternatif çeviriler ve sözcük türleri var.',
+      hintDevice: 'Cihazda internetsiz (Chrome Translator); alternatif ve sözcük türü yok.',
+      hintOpus: 'Seçilen dil çifti için cihazda hızlı model (çift başına ≈ 75–300 MB; her çift için yok); alternatif ve sözcük türü yok. M2M100\'e göre önceliklidir.',
+      hintM2m: 'Cihazda evrensel model (100 dil, Chrome Translator\'da olmayanlar dahil, ör. Malayca); alternatif ve sözcük türü yok.',
+      hintCustom: 'Kendi çeviri API\'n (PC\'de veya ağda): API adresini gir.',
+      modeScreen: 'Yalnızca ekranda görünen bölümler (kaydırdıkça sonrakiler)',
+      modeAll: 'Tüm bölümler',
+      modeOff: 'Çevirme',
+      statusUnsupported: 'Bu tarayıcı Translator API\'yi desteklemiyor (Chrome 138+ gerekli).',
+      statusUnavailable: 'Bu dil çifti Chrome Translator tarafından desteklenmiyor.',
+      statusDownloadable: 'Bu çift için model henüz indirilmedi.',
+      statusDownloading: 'Model tarayıcı tarafından indiriliyor…',
+      modelReady: 'Model hazır — çeviri çevrimdışı çalışıyor.',
+      pcConnectedNone: 'Bağlandı, ancak henüz hazır motor yok',
+      reasonSegments: 'Bölümler için kullanılamaz: bunları yalnızca çevrimdışı motorlar çevirir.',
+      reasonDevice: 'Kullanılamıyor: Chrome Translator bu dil çiftini desteklemiyor. opus-mt veya M2M100\'ü dene.',
+      reasonDownloadFirst: 'Önce aşağıdaki modeli indir.',
+      reasonOpusNone: 'Kullanılamıyor: bu çift için opus-mt modeli yok. M2M100\'ü dene.',
+      reasonM2mUnsupported: 'Kullanılamıyor: M2M100 bu dil çiftini desteklemiyor.',
+      reasonAddApi: 'Önce aşağıya API adresini ekle.',
+      mainEngineTitle: (a, b) => `Ana motor · ${a} → ${b}`,
+      tabSegments: 'Bölümler',
+      opusSameLang: 'Orijinal ve çeviri için farklı diller seç.',
+      opusChecking: 'Bu çift için model olup olmadığı kontrol ediliyor…',
+      opusReady: (a) => `${a} modeli hazır — çeviri çevrimdışı çalışıyor.`,
+      opusNotDownloaded: (a) => `${a} modeli henüz indirilmedi (bir kez indirilir).`,
+      opusNoModel: 'Bu çift için opus-mt modeli yok — M2M100\'ü kullan.',
+      m2mUnsupportedPair: 'Bu dil çifti M2M100 tarafından desteklenmiyor.',
+      m2mNotDownloaded: 'Model henüz indirilmedi (≈ 630 MB, bir kez indirilir).',
+      downloadingPct: (a) => `İndiriliyor… %${a}`,
+      deleteModel: 'Modeli sil',
+      apiAddress: 'API adresi',
+      apiAddressHint: 'Tam URL, ör. http://192.168.0.5:11435/translate. Uzantı POST {text, source, target} gönderir ve {main} veya {translation} bekler.',
+      autoSwitched: 'Motor otomatik olarak değiştirildi: Google hata veriyordu (olası engel).',
+      restoreGoogle: 'Google\'a geri dön',
+      pairNote: 'Dil çifti «Dil ayarları» bölümünde değiştirilir.',
+      chromeModelTitle: (a, b) => `Chrome Translator modeli · ${a} → ${b}`,
+      contextTitle: 'Bağlam',
+      contextToggle: 'Bağlamla çevir (sözcük cümlesiyle birlikte)',
+      contextToggleHint: 'Sözcük çeviri penceresindeki «Bağlamla» düğmesi de aynısını değiştirir. Bağlamı Chrome Translator kullanır; Google sözcüğü tek başına çevirir.',
+      neighbors: 'Bağlam için komşu bölümler',
+      neighborsHint: 'Her iki yandan kaç komşu bölümün bağlam olarak kullanılacağı («Bağlamla çevir» gerekir). 0 — bağlam yok.',
+      segmentsTitle: 'Parçada çeviri yoksa bölüm çevirisi',
     }
   },
   translateFontSizePopup: {

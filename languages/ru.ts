@@ -769,7 +769,12 @@ export const ru: TranslationSchema = {
         insertSubmit: 'Добавить',
         insertCancel: 'Отмена',
         emptySubtitlesDomainDisabled: 'Субтитры на этой вкладке не найдены. Попробуйте включить \'показывать субтитры\', перезагрузите страницу и откройте субтитры снова',
-        emptySubtitles: 'Субтитры на этой вкладке не найдены'
+        emptySubtitles: 'Субтитры на этой вкладке не найдены',
+        sourceNative: 'Найдено в самом видеоплеере (текстовая дорожка <track>)',
+        sourceNetwork: 'Перехвачено из сетевого запроса страницы (.vtt / .srt / .ttml…)',
+        sourceManual: 'Вставлено вручную',
+        roleAutoHint: 'Роль определена автоматически по языку субтитров',
+        extraTitle: 'Дополнительные субтитры'
       },
       translationPopup: {
         tatoeba: 'Tatoeba',
@@ -848,6 +853,15 @@ export const ru: TranslationSchema = {
         searchPlaceholder: 'Поиск слов...',
         filterStudy: 'На изучении',
         filterCompleted: 'Изученные',
+        sortLabel: 'Сортировка слов',
+        sortNew: 'Сначала новые',
+        sortOld: 'Сначала старые',
+        sortAz: 'А → Я',
+        sortZa: 'Я → А',
+        sortStudy: 'Сначала «на изучении»',
+        sortCompleted: 'Сначала «выучено»',
+        showSource: 'Показывать источник',
+        showSourceHint: 'Контекст из субтитров и ссылка на видео рядом с каждым словом'
       },
       tokenList: {
         empty: 'Ничего не найдено',
@@ -858,6 +872,9 @@ export const ru: TranslationSchema = {
           study: 'изучаю',
           completed: 'изучено',
         },
+        added: (a) => `Добавлено: ${a}`,
+        interactions: (a) => `Взаимодействия (${a})`,
+        alternativesAria: 'Альтернативные переводы'
       },
       appDownloadQR: {
         title: 'Скачать Slova на телефон',
@@ -933,7 +950,10 @@ export const ru: TranslationSchema = {
           aiHintsTitle: 'Включить/выключить AI-подсказки при наведении',
           aiHints: 'AI-подсказки',
           gpuAvailable: 'GPU доступен',
-          cpuMode: 'CPU-режим'
+          cpuMode: 'CPU-режим',
+          sourceLabel: 'Откуда брать ответы AI',
+          sourceLocal: 'Локально',
+          sourceApi: 'Через интернет (API)'
         },
         models: {
           label: 'Модель',
@@ -951,14 +971,16 @@ export const ru: TranslationSchema = {
           placeholder: 'Вопрос к модели...'
         },
         promptTemplateLabel: 'Шаблон промпта:',
-        promptHint: 'Доступные переменные: {word}, {context}, {language}'
+        promptHint: 'Доступные переменные: {word}, {context}, {language}',
+        explainer: 'AI используется в попапе при поиске каждого слова: даёт контекстный перевод и пояснение слова в предложении. Работает либо локально на твоём устройстве, либо через интернет-сервис (API).'
       },
       translationSections: {
         alternatives: 'Альтернативы',
         groupedTokens: 'Сгруппированные токены',
         otherUsages: 'Другие использования',
         tatoeba: 'Tatoeba',
-        tatoebaCount: 'Количество примеров Tatoeba'
+        tatoebaCount: 'Количество примеров Tatoeba',
+        textExamplesCount: 'Количество примеров из текста (субтитров)'
       },
       appearance: {
         presets: {
@@ -994,7 +1016,12 @@ export const ru: TranslationSchema = {
           original: 'Оригинал',
           translation: 'Перевод'
         },
-        preview: 'Превью'
+        preview: 'Превью',
+        ringLabel: 'Кольцо вокруг активного',
+        autoContrast: {
+          label: 'Авто-контраст фона',
+          hint: 'Подбирает цвет и плотность фона активной строки под цвет текста',
+        }
       },
       tokenEdit: {
         save: 'Сохранить',
@@ -1023,7 +1050,40 @@ export const ru: TranslationSchema = {
         invertMouseWheel: {
           label: 'Инвертировать колесо мыши',
           hint: 'Включено — колесо к себе открывает окно слова, от себя закрывает'
+        },
+        hideClippedRows: {
+          label: 'Скрывать обрезанные строки',
+          hint: 'Строка, частично выходящая за верх или низ списка, не показывается, пока не поместится полностью',
+        },
+        autoScrollResume: {
+          label: 'Возврат автопрокрутки, с',
+          hint: 'Через сколько секунд без прокрутки списка автопрокрутка включается снова. 0 — не включать',
+          aria: 'Возврат автопрокрутки, секунд',
         }
+      },
+      llmApi: {
+        services: 'Сервисы (через интернет)',
+        noKey: 'нет ключа',
+        edit: 'Редактировать',
+        remove: 'Удалить',
+        add: '+ Добавить сервис',
+        presetLabel: 'Шаблон сервиса',
+        presetPlaceholder: 'Шаблон…',
+        presetLocal: (a) => `${a} (локально)`,
+        name: 'Название',
+        url: 'URL эндпоинта',
+        needsKey: 'Нужен ключ API',
+        key: 'Ключ API',
+        keySaved: 'Ключ сохранён (введи новый, чтобы заменить)',
+        extra: 'Дополнительные поля запроса (JSON)',
+        extraPlaceholder: 'Дополнительные поля запроса (JSON), напр. {"think": false}',
+        test: 'Тест запроса',
+        testing: 'Тест запроса…',
+        works: (a, b) => `✓ Работает (${a} мс): ${b}`,
+        needUrlModel: 'Укажи URL и модель',
+        saved: 'Сохранено',
+        confirmRemove: 'Удалить сервис?',
+        defaultName: 'Мой сервис',
       }
     },
 
@@ -1072,6 +1132,17 @@ export const ru: TranslationSchema = {
         knowDefault: 'Знаю',
         knowSaved: '✓ Знаю',
       },
+      engineTitle: 'Сменить движок перевода (откроет настройки)',
+      engineOwn: 'Свой',
+      loading: 'Загрузка',
+      tabMeaning: 'Значение',
+      tabUsages: 'Употребление',
+      noOtherMeanings: 'Других значений нет',
+      saveFailed: 'Не удалось сохранить слово',
+      aiTag: '✦ AI в этом контексте',
+      retryRequest: 'Повторить запрос',
+      aiSettingsTitle: 'Настройки LLM',
+      aiSettingsAria: 'Открыть настройки LLM'
     },
     subtitleOverlay: {
       loading: 'Загрузка субтитров…',
@@ -1085,7 +1156,15 @@ export const ru: TranslationSchema = {
       editTranslation: 'Редактировать перевод',
       showSubtitles: 'Показать субтитры',
       hideSubtitles: 'Скрыть субтитры',
-      toggleClickMode: 'Переключить режим клика'
+      toggleClickMode: 'Переключить режим клика',
+      passHoverStopHint: 'Клик (или двойной Shift) включает/выключает: mix не ставит паузу при наведении до первого выхода из паузы',
+      thresholdDock: 'Куда докуется активный сегмент. Тяни вверх/вниз; клик — объединить с порогом срабатывания',
+      thresholdTrigger: 'Когда срабатывает автопрокрутка: как только активный сегмент дошёл сюда. Тяни вверх/вниз; клик — объединить с докованием',
+      thresholdMerged: 'Докование и срабатывание в одном месте. Тяни вверх/вниз; клик — разъединить',
+      resizeTitle: 'Изменить размер',
+      autoScrollOn: 'Автопрокрутка включена (нажми — выключить)',
+      autoScrollOff: 'Автопрокрутка выключена (нажми — включить и вернуться к текущему сегменту)',
+      autoScrollCountdown: (a) => `Автопрокрутка вернётся через ${a} с (нажми — остановить отсчёт)`
     },
     a11y: {
       popup: {
@@ -1496,6 +1575,52 @@ export const ru: TranslationSchema = {
       sectionTitle: 'Анонимная статистика',
       settingsLabel: 'Отправлять анонимную статистику (страна, языки, платформа, сбои, время использования). Без адресов страниц, названий видео, слов и субтитров.',
       settingsDetails: 'Что отправляется:\n• случайный анонимный идентификатор установки (не связан с вами)\n• страна (её определяет Google по IP, сам IP-адрес в отчётах недоступен)\n• язык интерфейса, язык обучения и язык перевода\n• версия расширения и браузер\n• название платформы, где открыты субтитры (YouTube, Netflix и т. д. или «другая»), и загрузились ли субтитры или причина сбоя\n• время использования расширения и количество дней с установки\nНикогда не отправляется: адреса страниц и сайтов, названия видео, слова, субтитры, переводы.'
+    },
+    translateSettings: {
+      engineCustom: 'Свой переводчик',
+      hintGoogle: 'Через сеть; есть альтернативные переводы и части речи.',
+      hintDevice: 'На устройстве без интернета (Chrome Translator); без альтернатив и частей речи.',
+      hintOpus: 'Быстрая модель на устройстве для выбранной пары языков (≈ 75–300 МБ на пару; есть не для всех пар); без альтернатив и частей речи. Приоритетнее M2M100.',
+      hintM2m: 'Универсальная модель на устройстве (100 языков, в том числе тех, которых нет в Chrome Translator, напр. малайский); без альтернатив и частей речи.',
+      hintCustom: 'Твой API перевода (на ПК или в сети): задай адрес API.',
+      modeScreen: 'Только видимые на экране сегменты (и далее при прокрутке)',
+      modeAll: 'Все сегменты',
+      modeOff: 'Не переводить',
+      statusUnsupported: 'Этот браузер не поддерживает Translator API (нужен Chrome 138+).',
+      statusUnavailable: 'Эта пара языков не поддерживается Chrome Translator.',
+      statusDownloadable: 'Модель для этой пары ещё не загружена.',
+      statusDownloading: 'Модель загружается браузером…',
+      modelReady: 'Модель готова — перевод работает офлайн.',
+      pcConnectedNone: 'Соединено, но ни один движок ещё не готов',
+      reasonSegments: 'Недоступно для сегментов: их переводят только офлайн-движки.',
+      reasonDevice: 'Недоступно: Chrome Translator не поддерживает эту пару языков. Попробуй opus-mt или M2M100.',
+      reasonDownloadFirst: 'Сначала загрузи модель ниже.',
+      reasonOpusNone: 'Недоступно: для этой пары нет модели opus-mt. Попробуй M2M100.',
+      reasonM2mUnsupported: 'Недоступно: M2M100 не поддерживает эту пару языков.',
+      reasonAddApi: 'Сначала добавь адрес API ниже.',
+      mainEngineTitle: (a, b) => `Основной движок · ${a} → ${b}`,
+      tabSegments: 'Сегменты',
+      opusSameLang: 'Выбери разные языки оригинала и перевода.',
+      opusChecking: 'Проверяю, есть ли модель для этой пары…',
+      opusReady: (a) => `Модель ${a} готова — перевод работает офлайн.`,
+      opusNotDownloaded: (a) => `Модель ${a} ещё не загружена (загружается один раз).`,
+      opusNoModel: 'Для этой пары нет модели opus-mt — используй M2M100.',
+      m2mUnsupportedPair: 'Эта пара языков не поддерживается M2M100.',
+      m2mNotDownloaded: 'Модель ещё не загружена (≈ 630 МБ, загружается один раз).',
+      downloadingPct: (a) => `Загрузка… ${a}%`,
+      deleteModel: 'Удалить модель',
+      apiAddress: 'Адрес API',
+      apiAddressHint: 'Полный URL, например http://192.168.0.5:11435/translate. Расширение шлёт POST {text, source, target} и ждёт {main} или {translation}.',
+      autoSwitched: 'Движок переключён автоматически: Google отдавал ошибки (возможна блокировка).',
+      restoreGoogle: 'Вернуть Google',
+      pairNote: 'Пара языков меняется в разделе «Настройки языков».',
+      chromeModelTitle: (a, b) => `Модель Chrome Translator · ${a} → ${b}`,
+      contextTitle: 'Контекст',
+      contextToggle: 'Переводить с контекстом (слово — с предложением)',
+      contextToggleHint: 'То же самое переключает кнопка «С контекстом» в окне перевода слова. Контекст использует Chrome Translator; Google переводит слово отдельно.',
+      neighbors: 'Соседних сегментов для контекста',
+      neighborsHint: 'Сколько соседних сегментов с каждой стороны идёт как контекст (нужно «Переводить с контекстом»). 0 — без контекста.',
+      segmentsTitle: 'Перевод сегментов, если в треке нет перевода',
     }
   },
   translateFontSizePopup: {

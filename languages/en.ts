@@ -769,7 +769,12 @@ export const en: TranslationSchema = {
         insertSubmit: 'Add',
         insertCancel: 'Cancel',
         emptySubtitlesDomainDisabled: 'No subtitles found on this tab. Try enabling \'show subtitles\', reload the page and open subtitles again',
-        emptySubtitles: 'No subtitles found on this tab'
+        emptySubtitles: 'No subtitles found on this tab',
+        sourceNative: 'Found in the video player itself (text track <track>)',
+        sourceNetwork: 'Intercepted from a network request of the page (.vtt / .srt / .ttml…)',
+        sourceManual: 'Pasted manually',
+        roleAutoHint: 'The role was determined automatically by the subtitle language',
+        extraTitle: 'Additional subtitles'
       },
       translationPopup: {
         tatoeba: 'Tatoeba',
@@ -848,6 +853,15 @@ export const en: TranslationSchema = {
         searchPlaceholder: 'Search words...',
         filterStudy: 'Learning',
         filterCompleted: 'Learned',
+        sortLabel: 'Sort words',
+        sortNew: 'Newest first',
+        sortOld: 'Oldest first',
+        sortAz: 'A → Z',
+        sortZa: 'Z → A',
+        sortStudy: '"Studying" first',
+        sortCompleted: '"Learned" first',
+        showSource: 'Show source',
+        showSourceHint: 'Subtitle context and a link to the video next to each word'
       },
       tokenList: {
         empty: 'Nothing found',
@@ -858,6 +872,9 @@ export const en: TranslationSchema = {
           study: 'learning',
           completed: 'learned',
         },
+        added: (a) => `Added: ${a}`,
+        interactions: (a) => `Interactions (${a})`,
+        alternativesAria: 'Alternative translations'
       },
       appDownloadQR: {
         title: 'Download Slova to your phone',
@@ -933,7 +950,10 @@ export const en: TranslationSchema = {
           aiHintsTitle: 'Enable/disable AI hints on hover',
           aiHints: 'AI hints',
           gpuAvailable: 'GPU available',
-          cpuMode: 'CPU mode'
+          cpuMode: 'CPU mode',
+          sourceLabel: 'Where to get AI answers from',
+          sourceLocal: 'Locally',
+          sourceApi: 'Online (API)'
         },
         models: {
           label: 'Model',
@@ -951,14 +971,16 @@ export const en: TranslationSchema = {
           placeholder: 'Question for the model...'
         },
         promptTemplateLabel: 'Prompt template:',
-        promptHint: 'Available variables: {word}, {context}, {language}'
+        promptHint: 'Available variables: {word}, {context}, {language}',
+        explainer: 'AI is used in the popup when looking up each word: it gives a contextual translation and an explanation of the word in the sentence. It works either locally on your device or through an online service (API).'
       },
       translationSections: {
         alternatives: 'Alternatives',
         groupedTokens: 'Grouped tokens',
         otherUsages: 'Other usages',
         tatoeba: 'Tatoeba',
-        tatoebaCount: 'Number of Tatoeba examples'
+        tatoebaCount: 'Number of Tatoeba examples',
+        textExamplesCount: 'Number of examples from text (subtitles)'
       },
       appearance: {
         presets: {
@@ -994,7 +1016,12 @@ export const en: TranslationSchema = {
           original: 'Original',
           translation: 'Translation'
         },
-        preview: 'Preview'
+        preview: 'Preview',
+        ringLabel: 'Ring around the active one',
+        autoContrast: {
+          label: 'Auto background contrast',
+          hint: 'Adjusts the color and density of the active row\'s background to match the text color',
+        }
       },
       tokenEdit: {
         save: 'Save',
@@ -1023,7 +1050,40 @@ export const en: TranslationSchema = {
         invertMouseWheel: {
           label: 'Invert mouse wheel',
           hint: 'On — wheel toward you opens the word popup, away from you closes it'
+        },
+        hideClippedRows: {
+          label: 'Hide clipped rows',
+          hint: 'A row that partly goes beyond the top or bottom of the list is hidden until it fits completely',
+        },
+        autoScrollResume: {
+          label: 'Auto-scroll resume, s',
+          hint: 'How many seconds without scrolling the list before auto-scroll turns back on. 0 — don\'t turn it back on',
+          aria: 'Auto-scroll resume, seconds',
         }
+      },
+      llmApi: {
+        services: 'Services (online)',
+        noKey: 'no key',
+        edit: 'Edit',
+        remove: 'Delete',
+        add: '+ Add service',
+        presetLabel: 'Service template',
+        presetPlaceholder: 'Template…',
+        presetLocal: (a) => `${a} (local)`,
+        name: 'Name',
+        url: 'Endpoint URL',
+        needsKey: 'API key required',
+        key: 'API key',
+        keySaved: 'Key saved (enter a new one to replace it)',
+        extra: 'Extra request fields (JSON)',
+        extraPlaceholder: 'Extra request fields (JSON), e.g. {"think": false}',
+        test: 'Test request',
+        testing: 'Testing request…',
+        works: (a, b) => `✓ Works (${a} ms): ${b}`,
+        needUrlModel: 'Enter the URL and model',
+        saved: 'Saved',
+        confirmRemove: 'Delete the service?',
+        defaultName: 'My service',
       }
     },
     sidePopup: {
@@ -1071,6 +1131,17 @@ export const en: TranslationSchema = {
         knowDefault: 'Know',
         knowSaved: '✓ Know',
       },
+      engineTitle: 'Change the translation engine (opens settings)',
+      engineOwn: 'Custom',
+      loading: 'Loading',
+      tabMeaning: 'Meaning',
+      tabUsages: 'Usage',
+      noOtherMeanings: 'No other meanings',
+      saveFailed: 'Couldn\'t save the word',
+      aiTag: '✦ AI in this context',
+      retryRequest: 'Retry request',
+      aiSettingsTitle: 'LLM settings',
+      aiSettingsAria: 'Open LLM settings'
     },
     subtitleOverlay: {
       loading: 'Loading subtitles…',
@@ -1084,7 +1155,15 @@ export const en: TranslationSchema = {
       editTranslation: 'Edit translation',
       showSubtitles: 'Show subtitles',
       hideSubtitles: 'Hide subtitles',
-      toggleClickMode: 'Toggle click mode'
+      toggleClickMode: 'Toggle click mode',
+      passHoverStopHint: 'Click (or double Shift) toggles it: mix doesn\'t pause on hover until the first exit from pause',
+      thresholdDock: 'Where the active segment docks. Drag up/down; click to merge with the trigger threshold',
+      thresholdTrigger: 'When auto-scroll triggers: as soon as the active segment reaches here. Drag up/down; click to merge with the dock',
+      thresholdMerged: 'Docking and trigger are in one place. Drag up/down; click to separate',
+      resizeTitle: 'Resize',
+      autoScrollOn: 'Auto-scroll is on (click to turn off)',
+      autoScrollOff: 'Auto-scroll is off (click to turn on and return to the current segment)',
+      autoScrollCountdown: (a) => `Auto-scroll will resume in ${a} s (click to stop the countdown)`
     },
     a11y: {
       popup: {
@@ -1495,6 +1574,52 @@ export const en: TranslationSchema = {
       sectionTitle: 'Anonymous statistics',
       settingsLabel: 'Send anonymous statistics (country, languages, platform, errors, usage time). No page addresses, video titles, words or subtitles.',
       settingsDetails: 'What is sent:\n• a random anonymous installation ID (not linked to you)\n• country (Google determines it from the IP; the IP address itself is not available in reports)\n• interface, learning and translation languages\n• extension version and browser\n• name of the platform where subtitles were opened (YouTube, Netflix, etc. or “other”), and whether subtitles loaded or why they failed\n• usage time and days since installation\nNever sent: page or site addresses, video titles, words, subtitles, translations.'
+    },
+    translateSettings: {
+      engineCustom: 'Custom translator',
+      hintGoogle: 'Online; includes alternative translations and parts of speech.',
+      hintDevice: 'On the device, no internet needed (Chrome Translator); no alternatives or parts of speech.',
+      hintOpus: 'Fast on-device model for the selected language pair (≈ 75–300 MB per pair; not available for every pair); no alternatives or parts of speech. Takes priority over M2M100.',
+      hintM2m: 'Universal on-device model (100 languages, including ones missing from Chrome Translator, e.g. Malay); no alternatives or parts of speech.',
+      hintCustom: 'Your own translation API (on a PC or online): set the API address.',
+      modeScreen: 'Only segments visible on screen (and further as you scroll)',
+      modeAll: 'All segments',
+      modeOff: 'Don\'t translate',
+      statusUnsupported: 'This browser doesn\'t support the Translator API (Chrome 138+ required).',
+      statusUnavailable: 'This language pair isn\'t supported by Chrome Translator.',
+      statusDownloadable: 'The model for this pair hasn\'t been downloaded yet.',
+      statusDownloading: 'The browser is downloading the model…',
+      modelReady: 'The model is ready — translation works offline.',
+      pcConnectedNone: 'Connected, but no engine is ready yet',
+      reasonSegments: 'Unavailable for segments: only offline engines translate them.',
+      reasonDevice: 'Unavailable: Chrome Translator doesn\'t support this language pair. Try opus-mt or M2M100.',
+      reasonDownloadFirst: 'Download the model below first.',
+      reasonOpusNone: 'Unavailable: there is no opus-mt model for this pair. Try M2M100.',
+      reasonM2mUnsupported: 'Unavailable: M2M100 doesn\'t support this language pair.',
+      reasonAddApi: 'Add the API address below first.',
+      mainEngineTitle: (a, b) => `Main engine · ${a} → ${b}`,
+      tabSegments: 'Segments',
+      opusSameLang: 'Choose different original and translation languages.',
+      opusChecking: 'Checking whether a model exists for this pair…',
+      opusReady: (a) => `Model ${a} is ready — translation works offline.`,
+      opusNotDownloaded: (a) => `Model ${a} hasn't been downloaded yet (downloaded once).`,
+      opusNoModel: 'There is no opus-mt model for this pair — use M2M100.',
+      m2mUnsupportedPair: 'This language pair isn\'t supported by M2M100.',
+      m2mNotDownloaded: 'The model hasn\'t been downloaded yet (≈ 630 MB, downloaded once).',
+      downloadingPct: (a) => `Downloading… ${a}%`,
+      deleteModel: 'Delete model',
+      apiAddress: 'API address',
+      apiAddressHint: 'Full URL, e.g. http://192.168.0.5:11435/translate. The extension sends a POST {text, source, target} and expects {main} or {translation}.',
+      autoSwitched: 'The engine was switched automatically: Google was returning errors (possible block).',
+      restoreGoogle: 'Switch back to Google',
+      pairNote: 'The language pair is changed in the "Language settings" section.',
+      chromeModelTitle: (a, b) => `Chrome Translator model · ${a} → ${b}`,
+      contextTitle: 'Context',
+      contextToggle: 'Translate with context (a word together with its sentence)',
+      contextToggleHint: 'The same is toggled by the "With context" button in the word translation window. Context is used by Chrome Translator; Google translates the word on its own.',
+      neighbors: 'Neighboring segments for context',
+      neighborsHint: 'How many neighboring segments on each side are used as context (requires "Translate with context"). 0 — no context.',
+      segmentsTitle: 'Segment translation when the track has no translation',
     }
   },
   t: {

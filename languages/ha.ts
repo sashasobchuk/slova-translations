@@ -765,7 +765,12 @@ export const ha: TranslationSchema = {
         insertSubmit: 'Ƙara',
         insertCancel: 'Soke',
         emptySubtitlesDomainDisabled: 'Aina samu rubutun subtitles akan wannan shafin ba. Gwada kunna \'nuna subtitles\', sake loda shafin sannan ka sake buɗe subtitles',
-        emptySubtitles: 'Aina samu rubutun subtitles akan wannan shafin ba'
+        emptySubtitles: 'Aina samu rubutun subtitles akan wannan shafin ba',
+        sourceNative: 'An same shi a cikin na\'urar kunna bidiyo kanta (waƙar rubutu <track>)',
+        sourceNetwork: 'An kama daga buƙatar hanyar sadarwa ta shafin (.vtt / .srt / .ttml…)',
+        sourceManual: 'An liƙa da hannu',
+        roleAutoHint: 'An ƙayyade matsayin ta atomatik bisa harshen fassarar bidiyo',
+        extraTitle: 'Ƙarin fassarar bidiyo'
       },
       translationPopup: {
         tatoeba: 'Tatoeba',
@@ -844,6 +849,15 @@ export const ha: TranslationSchema = {
         searchPlaceholder: 'Bincika kalmomi...',
         filterStudy: 'Ana koya',
         filterCompleted: 'An koya',
+        sortLabel: 'Tsara kalmomi',
+        sortNew: 'Sababbi da farko',
+        sortOld: 'Tsofaffi da farko',
+        sortAz: 'A → Z',
+        sortZa: 'Z → A',
+        sortStudy: '«Ana koyo» da farko',
+        sortCompleted: '«An koya» da farko',
+        showSource: 'Nuna tushe',
+        showSourceHint: 'Mahallin rubutun fassara da mahaɗin bidiyo kusa da kowace kalma'
       },
       tokenList: {
         empty: 'Babu abin da aka samu',
@@ -854,6 +868,9 @@ export const ha: TranslationSchema = {
           study: 'ina koya',
           completed: 'koya',
         },
+        added: (a) => `An ƙara: ${a}`,
+        interactions: (a) => `Mu'amaloli (${a})`,
+        alternativesAria: 'Madadin fassara'
       },
       appDownloadQR: {
         title: 'Zazzage Slova zuwa wayar ku',
@@ -929,7 +946,10 @@ export const ha: TranslationSchema = {
           aiHintsTitle: 'Cire/kunna alamun AI lokacin yawo',
           aiHints: 'Alamun AI',
           gpuAvailable: 'GPU yana samuwa',
-          cpuMode: 'Maudin CPU'
+          cpuMode: 'Maudin CPU',
+          sourceLabel: 'Daga ina za a ɗauki amsoshin AI',
+          sourceLocal: 'A gida',
+          sourceApi: 'Ta intanet (API)'
         },
         models: {
           label: 'Samfuri',
@@ -947,14 +967,16 @@ export const ha: TranslationSchema = {
           placeholder: 'Tambaya ga samfuri...'
         },
         promptTemplateLabel: 'Tsarin tambaya:',
-        promptHint: 'Masu canji da ake iya amfani da su: {word}, {context}, {language}'
+        promptHint: 'Masu canji da ake iya amfani da su: {word}, {context}, {language}',
+        explainer: 'Ana amfani da AI a cikin popup yayin duba kowace kalma: yana ba da fassarar mahallin rubutu da bayanin kalmar a cikin jumla. Yana aiki a gida kan na\'urarka ko ta hanyar sabis na intanet (API).'
       },
       translationSections: {
         alternatives: 'Mabuɗa daban-daban',
         groupedTokens: 'Alamar da aka haɗa',
         otherUsages: 'Sauran amfani',
         tatoeba: 'Tatoeba',
-        tatoebaCount: 'Adadin Samplai Tatoeba'
+        tatoebaCount: 'Adadin Samplai Tatoeba',
+        textExamplesCount: 'Yawan misalai daga rubutu (fassarar bidiyo)'
       },
       appearance: {
         presets: {
@@ -990,7 +1012,12 @@ export const ha: TranslationSchema = {
           original: 'Na asali',
           translation: 'Fassara'
         },
-        preview: 'Gani kafin a aike'
+        preview: 'Gani kafin a aike',
+        ringLabel: 'Zobe kewaye mai aiki',
+        autoContrast: {
+          label: 'Bambancin bango ta atomatik',
+          hint: 'Yana daidaita launi da kauri na bangon layin mai aiki da launin rubutu',
+        }
       },
       tokenEdit: {
         save: 'Ajiye',
@@ -1019,7 +1046,40 @@ export const ha: TranslationSchema = {
         invertMouseWheel: {
           label: 'Juya ƙafar linzamin kwamfuta',
           hint: 'A kunne — juya ƙafar zuwa gare ka yana buɗe taga kalma, nesa da kai yana rufe ta'
+        },
+        hideClippedRows: {
+          label: 'Ɓoye layukan da aka yanke',
+          hint: 'Layin da ke wuce saman ko ƙasan jerin a wani ɓangare ba ya bayyana har sai ya shiga gaba ɗaya',
+        },
+        autoScrollResume: {
+          label: 'Komawar gungurawa ta atomatik, s',
+          hint: 'Daƙiƙa nawa ba tare da gungurawa jerin ba kafin gungurawa ta atomatik ta sake kunnawa. 0 — kada a sake kunnawa',
+          aria: 'Komawar gungurawa ta atomatik, daƙiƙa',
         }
+      },
+      llmApi: {
+        services: 'Ayyuka (ta intanet)',
+        noKey: 'babu maɓalli',
+        edit: 'Gyara',
+        remove: 'Share',
+        add: '+ Ƙara aiki',
+        presetLabel: 'Samfurin aiki',
+        presetPlaceholder: 'Samfuri…',
+        presetLocal: (a) => `${a} (na gida)`,
+        name: 'Suna',
+        url: 'URL na endpoint',
+        needsKey: 'Ana buƙatar maɓallin API',
+        key: 'Maɓallin API',
+        keySaved: 'An ajiye maɓallin (shigar da sabo don maye gurbinsa)',
+        extra: 'Ƙarin filayen buƙata (JSON)',
+        extraPlaceholder: 'Ƙarin filayen buƙata (JSON), misali {"think": false}',
+        test: 'Gwada buƙata',
+        testing: 'Ana gwada buƙata…',
+        works: (a, b) => `✓ Yana aiki (${a} ms): ${b}`,
+        needUrlModel: 'Shigar da URL da samfuri',
+        saved: 'An ajiye',
+        confirmRemove: 'Share aikin?',
+        defaultName: 'Aikina',
       }
     },
 
@@ -1068,6 +1128,17 @@ export const ha: TranslationSchema = {
         knowDefault: 'Na sani',
         knowSaved: '✓ Na sani',
       },
+      engineTitle: 'Canza injin fassara (yana buɗe saituna)',
+      engineOwn: 'Na kai',
+      loading: 'Ana lodawa',
+      tabMeaning: 'Ma\'ana',
+      tabUsages: 'Amfani',
+      noOtherMeanings: 'Babu wasu ma\'anoni',
+      saveFailed: 'Ba a iya ajiye kalmar ba',
+      aiTag: '✦ AI a wannan mahallin',
+      retryRequest: 'Sake buƙata',
+      aiSettingsTitle: 'Saitunan LLM',
+      aiSettingsAria: 'Buɗe saitunan LLM'
     },
     subtitleOverlay: {
       loading: 'Ana ɗora kalmomin ƙasa…',
@@ -1081,7 +1152,15 @@ export const ha: TranslationSchema = {
       editTranslation: 'Gyara Fassara',
       showSubtitles: 'Nuna Subtitle',
       hideSubtitles: 'Boye Subtitle',
-      toggleClickMode: 'Dandana Tsarin Diga'
+      toggleClickMode: 'Dandana Tsarin Diga',
+      passHoverStopHint: 'Danna (ko Shift sau biyu) yana kunnawa/kashewa: mix ba ya dakatarwa idan an ɗora siginan kwamfuta har sai an fita daga dakatarwa a karon farko',
+      thresholdDock: 'Inda ɓangaren mai aiki yake tsayawa. Ja sama/ƙasa; danna don haɗa da iyakar ƙaddamarwa',
+      thresholdTrigger: 'Lokacin da gungurawa ta atomatik ke farawa: da zarar ɓangaren mai aiki ya zo nan. Ja sama/ƙasa; danna don haɗa da wurin tsayawa',
+      thresholdMerged: 'Wurin tsayawa da ƙaddamarwa a wuri ɗaya suke. Ja sama/ƙasa; danna don raba',
+      resizeTitle: 'Canza girma',
+      autoScrollOn: 'Gungurawa ta atomatik tana kunne (danna don kashewa)',
+      autoScrollOff: 'Gungurawa ta atomatik tana kashe (danna don kunnawa da komawa ɓangaren yanzu)',
+      autoScrollCountdown: (a) => `Gungurawa ta atomatik za ta dawo cikin ${a} s (danna don dakatar da ƙirgawa)`
     },
     a11y: {
       popup: {
@@ -1492,6 +1571,52 @@ export const ha: TranslationSchema = {
       sectionTitle: 'Ƙididdiga marasa suna',
       settingsLabel: 'Aika ƙididdiga marasa suna (ƙasa, harsuna, dandamali, kurakurai, lokacin amfani). Ba tare da adiresoshin shafuka, taken bidiyo, kalmomi ko rubutun fassara ba.',
       settingsDetails: 'Abin da ake aikawa:\n• lambar shaidar shigarwa ta bazuwar da ba ta da suna (ba ta da alaƙa da kai)\n• ƙasa (Google na gano ta ta IP; ainihin adireshin IP ba ya samuwa a rahotanni)\n• harshen mu’amala, na koyo da na fassara\n• sigar ƙari da burauza\n• sunan dandamalin da aka buɗe rubutun fassara (YouTube, Netflix da sauransu ko “wani”), da ko an ɗora rubutun fassara ko dalilin gazawa\n• lokacin amfani da adadin kwanaki tun shigarwa\nBa a taɓa aikawa: adiresoshin shafuka ko shafukan yanar gizo, taken bidiyo, kalmomi, rubutun fassara, fassarori.'
+    },
+    translateSettings: {
+      engineCustom: 'Mai fassara na kanka',
+      hintGoogle: 'Ta hanyar intanet; akwai madadin fassara da sassan magana.',
+      hintDevice: 'A kan na\'ura ba tare da intanet ba (Chrome Translator); ba madadin ko sassan magana.',
+      hintOpus: 'Samfuri mai sauri a kan na\'ura don nau\'in harsunan da aka zaɓa (≈ 75–300 MB ga kowane nau\'i; babu wa kowane nau\'i); ba madadin ko sassan magana. Yana gaba da M2M100.',
+      hintM2m: 'Samfuri na kowa a kan na\'ura (harsuna 100, har da waɗanda babu a Chrome Translator, misali Malay); ba madadin ko sassan magana.',
+      hintCustom: 'API na fassararka naka (a kwamfuta ko a hanyar sadarwa): saka adireshin API.',
+      modeScreen: 'Sassan da ake gani a allo kawai (da na gaba yayin gungurawa)',
+      modeAll: 'Dukkan sassan',
+      modeOff: 'Kada a fassara',
+      statusUnsupported: 'Wannan burauzar ba ta goyon bayan Translator API (ana buƙatar Chrome 138+).',
+      statusUnavailable: 'Chrome Translator ba ya goyon bayan wannan nau\'in harsuna.',
+      statusDownloadable: 'Ba a riga an sauke samfurin wannan nau\'in ba.',
+      statusDownloading: 'Burauzar tana sauke samfurin…',
+      modelReady: 'Samfurin ya shirya — fassara tana aiki ba tare da intanet ba.',
+      pcConnectedNone: 'An haɗa, amma babu injin da ya shirya tukuna',
+      reasonSegments: 'Babu don sassa: injinan da ba sa buƙatar intanet ne kawai ke fassara su.',
+      reasonDevice: 'Babu: Chrome Translator ba ya goyon bayan wannan nau\'in harsuna. Gwada opus-mt ko M2M100.',
+      reasonDownloadFirst: 'Fara sauke samfurin da ke ƙasa.',
+      reasonOpusNone: 'Babu: babu samfurin opus-mt don wannan nau\'in. Gwada M2M100.',
+      reasonM2mUnsupported: 'Babu: M2M100 ba ya goyon bayan wannan nau\'in harsuna.',
+      reasonAddApi: 'Fara ƙara adireshin API a ƙasa.',
+      mainEngineTitle: (a, b) => `Babban injin · ${a} → ${b}`,
+      tabSegments: 'Sassa',
+      opusSameLang: 'Zaɓi harsuna daban-daban na asali da na fassara.',
+      opusChecking: 'Ina duba ko akwai samfuri na wannan nau\'in…',
+      opusReady: (a) => `Samfurin ${a} ya shirya — fassara tana aiki ba tare da intanet ba.`,
+      opusNotDownloaded: (a) => `Ba a riga an sauke samfurin ${a} ba (ana saukewa sau ɗaya).`,
+      opusNoModel: 'Babu samfurin opus-mt don wannan nau\'in — yi amfani da M2M100.',
+      m2mUnsupportedPair: 'M2M100 ba ya goyon bayan wannan nau\'in harsuna.',
+      m2mNotDownloaded: 'Ba a riga an sauke samfurin ba (≈ 630 MB, ana saukewa sau ɗaya).',
+      downloadingPct: (a) => `Ana saukewa… ${a}%`,
+      deleteModel: 'Share samfuri',
+      apiAddress: 'Adireshin API',
+      apiAddressHint: 'Cikakken URL, misali http://192.168.0.5:11435/translate. Tsawaitawar tana aika POST {text, source, target} kuma tana jiran {main} ko {translation}.',
+      autoSwitched: 'An canza injin ta atomatik: Google yana dawo da kurakurai (ana iya toshe shi).',
+      restoreGoogle: 'Koma kan Google',
+      pairNote: 'Ana canza nau\'in harsuna a sashen «Saitunan harshe».',
+      chromeModelTitle: (a, b) => `Samfurin Chrome Translator · ${a} → ${b}`,
+      contextTitle: 'Mahallin rubutu',
+      contextToggle: 'Fassara da mahallin rubutu (kalma tare da jumlarta)',
+      contextToggleHint: 'Maɓallin «Tare da mahallin rubutu» a taga fassarar kalma shi ma yana canza wannan. Chrome Translator yana amfani da mahallin; Google yana fassara kalmar ita kaɗai.',
+      neighbors: 'Sassa maƙwabta don mahallin rubutu',
+      neighborsHint: 'Sassa maƙwabta nawa a kowane gefe ake amfani da su a matsayin mahallin rubutu (yana buƙatar «Fassara da mahallin rubutu»). 0 — babu mahallin.',
+      segmentsTitle: 'Fassarar sassa idan waƙar ba ta da fassara',
     }
   },
   translateFontSizePopup: {

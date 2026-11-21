@@ -752,7 +752,12 @@ export const ko: TranslationSchema = {
         insertSubmit: '추가',
         insertCancel: '취소',
         emptySubtitlesDomainDisabled: '이 탭에서 자막을 찾을 수 없습니다. \'자막 표시\'를 활성화하고 페이지를 새로고침한 후 자막을 다시 열어보세요',
-        emptySubtitles: '이 탭에서 자막을 찾을 수 없습니다'
+        emptySubtitles: '이 탭에서 자막을 찾을 수 없습니다',
+        sourceNative: '비디오 플레이어 자체에서 발견(텍스트 트랙 <track>)',
+        sourceNetwork: '페이지의 네트워크 요청에서 가로챔(.vtt / .srt / .ttml…)',
+        sourceManual: '직접 붙여넣음',
+        roleAutoHint: '자막 언어에 따라 역할이 자동으로 정해졌습니다',
+        extraTitle: '추가 자막'
       },
       translationPopup: {
         tatoeba: '타토에바(Tatoeba)',
@@ -831,6 +836,15 @@ export const ko: TranslationSchema = {
         searchPlaceholder: '단어 검색...',
         filterStudy: '학습 중',
         filterCompleted: '학습 완료',
+        sortLabel: '단어 정렬',
+        sortNew: '최신순',
+        sortOld: '오래된순',
+        sortAz: 'ㄱ → ㅎ',
+        sortZa: 'ㅎ → ㄱ',
+        sortStudy: '«학습 중» 먼저',
+        sortCompleted: '«학습 완료» 먼저',
+        showSource: '출처 표시',
+        showSourceHint: '각 단어 옆에 자막 문맥과 영상 링크 표시'
       },
       tokenList: {
         empty: '검색 결과가 없습니다',
@@ -841,6 +855,9 @@ export const ko: TranslationSchema = {
           study: '학습 중',
           completed: '학습 완료',
         },
+        added: (a) => `추가됨: ${a}`,
+        interactions: (a) => `상호작용 (${a})`,
+        alternativesAria: '대체 번역'
       },
       appDownloadQR: {
         title: '휴대폰에 Slova 다운로드',
@@ -916,7 +933,10 @@ export const ko: TranslationSchema = {
           aiHintsTitle: '마우스 오버 시 AI 힌트 활성화/비활성화',
           aiHints: 'AI 힌트',
           gpuAvailable: 'GPU 사용 가능',
-          cpuMode: 'CPU 모드'
+          cpuMode: 'CPU 모드',
+          sourceLabel: 'AI 답변을 가져올 곳',
+          sourceLocal: '로컬',
+          sourceApi: '인터넷(API)'
         },
         models: {
           label: '모델',
@@ -934,14 +954,16 @@ export const ko: TranslationSchema = {
           placeholder: '모델에 질문하기...'
         },
         promptTemplateLabel: '프롬프트 템플릿:',
-        promptHint: '사용 가능한 변수: {word}, {context}, {language}'
+        promptHint: '사용 가능한 변수: {word}, {context}, {language}',
+        explainer: 'AI는 단어를 찾을 때마다 팝업에서 사용되며, 문맥에 맞는 번역과 문장 속 단어 설명을 제공합니다. 기기에서 로컬로 또는 온라인 서비스(API)로 작동합니다.'
       },
       translationSections: {
         alternatives: '대안',
         groupedTokens: '그룹화된 토큰',
         otherUsages: '기타 용도',
         tatoeba: 'Tatoeba',
-        tatoebaCount: 'Tatoeba 예제 수'
+        tatoebaCount: 'Tatoeba 예제 수',
+        textExamplesCount: '텍스트(자막)에서 가져올 예문 수'
       },
       appearance: {
         presets: {
@@ -977,7 +999,12 @@ export const ko: TranslationSchema = {
           original: '원본',
           translation: '번역'
         },
-        preview: '미리보기'
+        preview: '미리보기',
+        ringLabel: '활성 항목 주위의 링',
+        autoContrast: {
+          label: '배경 자동 대비',
+          hint: '활성 줄 배경의 색과 농도를 글자색에 맞춰 조정합니다',
+        }
       },
       tokenEdit: {
         save: '저장',
@@ -1006,7 +1033,40 @@ export const ko: TranslationSchema = {
         invertMouseWheel: {
           label: '마우스 휠 반전',
           hint: '켜짐 — 휠을 몸 쪽으로 굴리면 단어 팝업이 열리고, 바깥쪽으로 굴리면 닫힙니다'
+        },
+        hideClippedRows: {
+          label: '잘린 줄 숨기기',
+          hint: '목록 위나 아래로 일부 벗어난 줄은 완전히 들어올 때까지 표시되지 않습니다',
+        },
+        autoScrollResume: {
+          label: '자동 스크롤 재개(초)',
+          hint: '목록을 스크롤하지 않은 채 몇 초가 지나면 자동 스크롤을 다시 켤지 정합니다. 0은 다시 켜지 않음',
+          aria: '자동 스크롤 재개, 초',
         }
+      },
+      llmApi: {
+        services: '서비스(인터넷 연결)',
+        noKey: '키 없음',
+        edit: '편집',
+        remove: '삭제',
+        add: '+ 서비스 추가',
+        presetLabel: '서비스 템플릿',
+        presetPlaceholder: '템플릿…',
+        presetLocal: (a) => `${a} (로컬)`,
+        name: '이름',
+        url: '엔드포인트 URL',
+        needsKey: 'API 키 필요',
+        key: 'API 키',
+        keySaved: '키가 저장됨(바꾸려면 새 키 입력)',
+        extra: '요청 추가 필드(JSON)',
+        extraPlaceholder: '요청 추가 필드(JSON), 예: {"think": false}',
+        test: '요청 테스트',
+        testing: '요청 테스트 중…',
+        works: (a, b) => `✓ 작동함(${a}ms): ${b}`,
+        needUrlModel: 'URL과 모델을 입력하세요',
+        saved: '저장됨',
+        confirmRemove: '서비스를 삭제할까요?',
+        defaultName: '내 서비스',
       }
     },
 
@@ -1055,6 +1115,17 @@ export const ko: TranslationSchema = {
         knowDefault: '알음',
         knowSaved: '✓ 알음',
       },
+      engineTitle: '번역 엔진 변경(설정 열기)',
+      engineOwn: '사용자',
+      loading: '불러오는 중',
+      tabMeaning: '의미',
+      tabUsages: '쓰임',
+      noOtherMeanings: '다른 의미 없음',
+      saveFailed: '단어를 저장하지 못했습니다',
+      aiTag: '✦ 이 문맥에서의 AI',
+      retryRequest: '요청 다시 시도',
+      aiSettingsTitle: 'LLM 설정',
+      aiSettingsAria: 'LLM 설정 열기'
     }, subtitleOverlay: {
       loading: '자막 불러오는 중…',
       errorPrefix: '오류',
@@ -1067,7 +1138,15 @@ export const ko: TranslationSchema = {
       editTranslation: '번역 편집',
       showSubtitles: '자막 표시',
       hideSubtitles: '자막 숨기기',
-      toggleClickMode: '클릭 모드 전환'
+      toggleClickMode: '클릭 모드 전환',
+      passHoverStopHint: '클릭(또는 Shift 두 번)으로 켜기/끄기: mix는 처음 일시정지에서 벗어날 때까지 마우스를 올려도 일시정지하지 않습니다',
+      thresholdDock: '활성 세그먼트가 고정되는 위치. 위/아래로 드래그, 클릭하면 작동 임계값과 합쳐집니다',
+      thresholdTrigger: '자동 스크롤이 작동하는 시점: 활성 세그먼트가 여기에 닿는 즉시. 위/아래로 드래그, 클릭하면 고정 위치와 합쳐집니다',
+      thresholdMerged: '고정과 작동이 한 곳에 있습니다. 위/아래로 드래그, 클릭하면 분리됩니다',
+      resizeTitle: '크기 조절',
+      autoScrollOn: '자동 스크롤 켜짐(클릭하면 끔)',
+      autoScrollOff: '자동 스크롤 꺼짐(클릭하면 켜고 현재 세그먼트로 돌아감)',
+      autoScrollCountdown: (a) => `자동 스크롤이 ${a}초 후 재개됩니다(클릭하면 카운트다운 중지)`
     },
     a11y: {
       popup: {
@@ -1478,6 +1557,52 @@ export const ko: TranslationSchema = {
       sectionTitle: '익명 통계',
       settingsLabel: '익명 통계 보내기(국가, 언어, 플랫폼, 오류, 사용 시간). 페이지 주소, 동영상 제목, 단어, 자막은 포함되지 않습니다.',
       settingsDetails: '전송되는 내용:\n• 무작위 익명 설치 ID(사용자와 연결되지 않음)\n• 국가(Google이 IP로 판단하며, IP 주소 자체는 보고서에서 확인할 수 없음)\n• 인터페이스 언어, 학습 언어, 번역 언어\n• 확장 프로그램 버전과 브라우저\n• 자막을 연 플랫폼 이름(YouTube, Netflix 등 또는 ‘기타’), 자막 로드 성공 여부 또는 실패 원인\n• 사용 시간과 설치 후 경과 일수\n전송되지 않는 것: 페이지 및 사이트 주소, 동영상 제목, 단어, 자막, 번역.'
+    },
+    translateSettings: {
+      engineCustom: '사용자 지정 번역기',
+      hintGoogle: '온라인 방식. 대체 번역과 품사 제공.',
+      hintDevice: '기기에서 인터넷 없이 작동(Chrome Translator). 대체 번역·품사 없음.',
+      hintOpus: '선택한 언어 쌍용 기기 내 고속 모델(쌍당 약 75–300MB, 일부 쌍은 없음). 대체 번역·품사 없음. M2M100보다 우선합니다.',
+      hintM2m: '범용 기기 내 모델(100개 언어, Chrome Translator에 없는 말레이어 등 포함). 대체 번역·품사 없음.',
+      hintCustom: '직접 만든 번역 API(PC 또는 네트워크). API 주소를 입력하세요.',
+      modeScreen: '화면에 보이는 세그먼트만(스크롤하면 이어서)',
+      modeAll: '모든 세그먼트',
+      modeOff: '번역하지 않음',
+      statusUnsupported: '이 브라우저는 Translator API를 지원하지 않습니다(Chrome 138 이상 필요).',
+      statusUnavailable: '이 언어 쌍은 Chrome Translator에서 지원되지 않습니다.',
+      statusDownloadable: '이 쌍의 모델이 아직 다운로드되지 않았습니다.',
+      statusDownloading: '브라우저가 모델을 다운로드하는 중…',
+      modelReady: '모델이 준비되었습니다. 번역이 오프라인으로 작동합니다.',
+      pcConnectedNone: '연결됨, 하지만 준비된 엔진이 아직 없습니다',
+      reasonSegments: '세그먼트에는 사용할 수 없음: 오프라인 엔진만 번역합니다.',
+      reasonDevice: '사용할 수 없음: Chrome Translator가 이 언어 쌍을 지원하지 않습니다. opus-mt 또는 M2M100을 사용해 보세요.',
+      reasonDownloadFirst: '먼저 아래 모델을 다운로드하세요.',
+      reasonOpusNone: '사용할 수 없음: 이 쌍에는 opus-mt 모델이 없습니다. M2M100을 사용해 보세요.',
+      reasonM2mUnsupported: '사용할 수 없음: M2M100이 이 언어 쌍을 지원하지 않습니다.',
+      reasonAddApi: '먼저 아래에 API 주소를 추가하세요.',
+      mainEngineTitle: (a, b) => `기본 엔진 · ${a} → ${b}`,
+      tabSegments: '세그먼트',
+      opusSameLang: '원문과 번역에 서로 다른 언어를 선택하세요.',
+      opusChecking: '이 쌍의 모델이 있는지 확인하는 중…',
+      opusReady: (a) => `${a} 모델이 준비되었습니다. 번역이 오프라인으로 작동합니다.`,
+      opusNotDownloaded: (a) => `${a} 모델이 아직 다운로드되지 않았습니다(한 번만 다운로드).`,
+      opusNoModel: '이 쌍에는 opus-mt 모델이 없습니다. M2M100을 사용하세요.',
+      m2mUnsupportedPair: '이 언어 쌍은 M2M100에서 지원되지 않습니다.',
+      m2mNotDownloaded: '모델이 아직 다운로드되지 않았습니다(약 630MB, 한 번만 다운로드).',
+      downloadingPct: (a) => `다운로드 중… ${a}%`,
+      deleteModel: '모델 삭제',
+      apiAddress: 'API 주소',
+      apiAddressHint: '전체 URL(예: http://192.168.0.5:11435/translate). 확장 프로그램이 POST {text, source, target}를 보내고 {main} 또는 {translation}을 기대합니다.',
+      autoSwitched: '엔진이 자동으로 전환되었습니다. Google에서 오류가 발생했습니다(차단 가능성).',
+      restoreGoogle: 'Google로 되돌리기',
+      pairNote: '언어 쌍은 «언어 설정» 섹션에서 변경합니다.',
+      chromeModelTitle: (a, b) => `Chrome Translator 모델 · ${a} → ${b}`,
+      contextTitle: '문맥',
+      contextToggle: '문맥과 함께 번역(단어를 문장째로)',
+      contextToggleHint: '단어 번역 창의 «문맥 포함» 버튼도 같은 설정을 전환합니다. 문맥은 Chrome Translator가 사용하며, Google은 단어를 단독으로 번역합니다.',
+      neighbors: '문맥용 인접 세그먼트 수',
+      neighborsHint: '양쪽으로 몇 개의 인접 세그먼트를 문맥으로 쓸지 정합니다(«문맥과 함께 번역» 필요). 0은 문맥 없음.',
+      segmentsTitle: '트랙에 번역이 없을 때의 세그먼트 번역',
     }
   },
   t: {

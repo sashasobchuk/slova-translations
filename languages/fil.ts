@@ -774,7 +774,12 @@ export const fil: TranslationSchema = {
         insertSubmit: 'Idagdag',
         insertCancel: 'Kanselahin',
         emptySubtitlesDomainDisabled: 'Walang nahanap na mga subtitle sa tab na ito. Subukang i-enable ang \'ipakita ang mga subtitle\', i-reload ang pahina at buksan muli ang mga subtitle',
-        emptySubtitles: 'Walang nahanap na mga subtitle sa tab na ito'
+        emptySubtitles: 'Walang nahanap na mga subtitle sa tab na ito',
+        sourceNative: 'Nakita sa mismong video player (text track <track>)',
+        sourceNetwork: 'Na-intercept mula sa network request ng page (.vtt / .srt / .ttml…)',
+        sourceManual: 'Manu-manong na-paste',
+        roleAutoHint: 'Awtomatikong natukoy ang tungkulin batay sa wika ng subtitle',
+        extraTitle: 'Karagdagang subtitle'
       },
       translationPopup: {
         tatoeba: 'Tatoeba',
@@ -853,6 +858,15 @@ export const fil: TranslationSchema = {
         searchPlaceholder: 'Maghanap ng mga salita...',
         filterStudy: 'Pinag-aaralan',
         filterCompleted: 'Natutunan',
+        sortLabel: 'Pag-uuri ng mga salita',
+        sortNew: 'Pinakabago muna',
+        sortOld: 'Pinakaluma muna',
+        sortAz: 'A → Z',
+        sortZa: 'Z → A',
+        sortStudy: 'Unahin ang «pinag-aaralan»',
+        sortCompleted: 'Unahin ang «natutunan»',
+        showSource: 'Ipakita ang pinagmulan',
+        showSourceHint: 'Konteksto mula sa subtitle at link sa video sa tabi ng bawat salita'
       },
       tokenList: {
         empty: 'Walang nahanap',
@@ -863,6 +877,9 @@ export const fil: TranslationSchema = {
           study: 'pinag-aaralan',
           completed: 'natutunan',
         },
+        added: (a) => `Idinagdag: ${a}`,
+        interactions: (a) => `Mga interaksyon (${a})`,
+        alternativesAria: 'Mga alternatibong salin'
       },
       appDownloadQR: {
         title: 'I-download ang Slova sa telepono',
@@ -938,7 +955,10 @@ export const fil: TranslationSchema = {
           aiHintsTitle: 'I-enable/i-disable ang mga AI hint kapag nag-hover',
           aiHints: 'Mga AI hint',
           gpuAvailable: 'May available na GPU',
-          cpuMode: 'Modo ng CPU'
+          cpuMode: 'Modo ng CPU',
+          sourceLabel: 'Saan kukunin ang mga sagot ng AI',
+          sourceLocal: 'Lokal',
+          sourceApi: 'Online (API)'
         },
         models: {
           label: 'Modelo',
@@ -956,14 +976,16 @@ export const fil: TranslationSchema = {
           placeholder: 'Tanong para sa modelo...'
         },
         promptTemplateLabel: 'Template ng prompt:',
-        promptHint: 'Mga available na variable: {word}, {context}, {language}'
+        promptHint: 'Mga available na variable: {word}, {context}, {language}',
+        explainer: 'Ginagamit ang AI sa popup sa paghahanap ng bawat salita: nagbibigay ito ng salin ayon sa konteksto at paliwanag ng salita sa pangungusap. Gumagana ito nang lokal sa iyong device o sa pamamagitan ng online na serbisyo (API).'
       },
       translationSections: {
         alternatives: 'Mga alternatibo',
         groupedTokens: 'Naka-group na tokens',
         otherUsages: 'Iba pang paggamit',
         tatoeba: 'Tatoeba',
-        tatoebaCount: 'Bilang ng mga halimbawa ng Tatoeba'
+        tatoebaCount: 'Bilang ng mga halimbawa ng Tatoeba',
+        textExamplesCount: 'Bilang ng mga halimbawa mula sa teksto (subtitle)'
       },
       appearance: {
         presets: {
@@ -999,7 +1021,12 @@ export const fil: TranslationSchema = {
           original: 'Orihinal',
           translation: 'Pagsasalin'
         },
-        preview: 'Preview'
+        preview: 'Preview',
+        ringLabel: 'Singsing sa paligid ng aktibo',
+        autoContrast: {
+          label: 'Auto na contrast ng background',
+          hint: 'Inaayos ang kulay at density ng background ng aktibong hanay ayon sa kulay ng teksto',
+        }
       },
       tokenEdit: {
         save: 'I-save',
@@ -1028,7 +1055,40 @@ export const fil: TranslationSchema = {
         invertMouseWheel: {
           label: 'Baligtarin ang mouse wheel',
           hint: 'Naka-on — ang pag-ikot ng wheel papunta sa iyo ay nagbubukas ng popup ng salita, palayo ay nagsasara nito'
+        },
+        hideClippedRows: {
+          label: 'Itago ang mga naputol na hanay',
+          hint: 'Ang hanay na bahagyang lumalampas sa itaas o ibaba ng listahan ay hindi ipinapakita hangga\'t hindi ito kasya nang buo',
+        },
+        autoScrollResume: {
+          label: 'Pagbabalik ng auto-scroll, s',
+          hint: 'Ilang segundo na walang pag-scroll sa listahan bago bumalik ang auto-scroll. 0 — huwag ibalik',
+          aria: 'Pagbabalik ng auto-scroll, segundo',
         }
+      },
+      llmApi: {
+        services: 'Mga serbisyo (online)',
+        noKey: 'walang key',
+        edit: 'I-edit',
+        remove: 'Burahin',
+        add: '+ Magdagdag ng serbisyo',
+        presetLabel: 'Template ng serbisyo',
+        presetPlaceholder: 'Template…',
+        presetLocal: (a) => `${a} (lokal)`,
+        name: 'Pangalan',
+        url: 'URL ng endpoint',
+        needsKey: 'Kailangan ng API key',
+        key: 'API key',
+        keySaved: 'Naka-save ang key (maglagay ng bago para palitan)',
+        extra: 'Karagdagang field ng request (JSON)',
+        extraPlaceholder: 'Karagdagang field ng request (JSON), hal. {"think": false}',
+        test: 'Subukan ang request',
+        testing: 'Sinusubukan ang request…',
+        works: (a, b) => `✓ Gumagana (${a} ms): ${b}`,
+        needUrlModel: 'Ilagay ang URL at model',
+        saved: 'Na-save',
+        confirmRemove: 'Burahin ang serbisyo?',
+        defaultName: 'Aking serbisyo',
       }
     },
     sidePopup: {
@@ -1076,6 +1136,17 @@ export const fil: TranslationSchema = {
         knowDefault: 'Alam ko',
         knowSaved: '✓ Alam ko',
       },
+      engineTitle: 'Palitan ang translation engine (bubuksan ang mga setting)',
+      engineOwn: 'Custom',
+      loading: 'Naglo-load',
+      tabMeaning: 'Kahulugan',
+      tabUsages: 'Gamit',
+      noOtherMeanings: 'Walang ibang kahulugan',
+      saveFailed: 'Hindi na-save ang salita',
+      aiTag: '✦ AI sa kontekstong ito',
+      retryRequest: 'Ulitin ang request',
+      aiSettingsTitle: 'Mga setting ng LLM',
+      aiSettingsAria: 'Buksan ang mga setting ng LLM'
     },
     subtitleOverlay: {
       loading: 'Naglo-load ng mga subtitle…',
@@ -1089,7 +1160,15 @@ export const fil: TranslationSchema = {
       editTranslation: 'I-edit ang pagsasalin',
       showSubtitles: 'Ipakita ang mga subtitle',
       hideSubtitles: 'Itago ang mga subtitle',
-      toggleClickMode: 'I-toggle ang click mode'
+      toggleClickMode: 'I-toggle ang click mode',
+      passHoverStopHint: 'Ang click (o double Shift) ay nag-o-on/nag-o-off: hindi nagpo-pause ang mix sa hover hanggang sa unang paglabas sa pause',
+      thresholdDock: 'Kung saan nagdo-dock ang aktibong segment. I-drag pataas/pababa; i-click para pagsamahin sa trigger threshold',
+      thresholdTrigger: 'Kailan nagti-trigger ang auto-scroll: pagdating ng aktibong segment dito. I-drag pataas/pababa; i-click para pagsamahin sa dock',
+      thresholdMerged: 'Iisa ang lugar ng docking at trigger. I-drag pataas/pababa; i-click para paghiwalayin',
+      resizeTitle: 'Baguhin ang laki',
+      autoScrollOn: 'Naka-on ang auto-scroll (i-click para i-off)',
+      autoScrollOff: 'Naka-off ang auto-scroll (i-click para i-on at bumalik sa kasalukuyang segment)',
+      autoScrollCountdown: (a) => `Babalik ang auto-scroll sa ${a} s (i-click para ihinto ang countdown)`
     },
     a11y: {
       popup: {
@@ -1500,6 +1579,52 @@ export const fil: TranslationSchema = {
       sectionTitle: 'Anonymous na istatistika',
       settingsLabel: 'Magpadala ng anonymous na istatistika (bansa, mga wika, platform, mga error, oras ng paggamit). Walang address ng pahina, pamagat ng video, salita o subtitle.',
       settingsDetails: 'Ang ipinapadala:\n• isang random na anonymous na ID ng pag-install (hindi nakakabit sa iyo)\n• bansa (tinutukoy ito ng Google mula sa IP; hindi available sa mga ulat ang mismong IP address)\n• mga wika ng interface, pag-aaral at pagsasalin\n• bersyon ng extension at browser\n• pangalan ng platform kung saan binuksan ang mga subtitle (YouTube, Netflix, atbp. o “iba pa”), at kung nag-load ang mga subtitle o ang dahilan ng pagkabigo\n• oras ng paggamit at bilang ng araw mula nang mag-install\nHindi kailanman ipinapadala: mga address ng pahina o site, pamagat ng video, salita, subtitle, pagsasalin.'
+    },
+    translateSettings: {
+      engineCustom: 'Custom na tagapagsalin',
+      hintGoogle: 'Online; may mga alternatibong salin at bahagi ng pananalita.',
+      hintDevice: 'Sa device nang walang internet (Chrome Translator); walang alternatibo at bahagi ng pananalita.',
+      hintOpus: 'Mabilis na model sa device para sa napiling pares ng wika (≈ 75–300 MB bawat pares; hindi para sa lahat ng pares); walang alternatibo at bahagi ng pananalita. May priyoridad sa M2M100.',
+      hintM2m: 'Pangkalahatang model sa device (100 wika, kabilang ang wala sa Chrome Translator, hal. Malay); walang alternatibo at bahagi ng pananalita.',
+      hintCustom: 'Sarili mong translation API (sa PC o sa network): ilagay ang address ng API.',
+      modeScreen: 'Mga segment lang na nakikita sa screen (at susunod habang nag-i-scroll)',
+      modeAll: 'Lahat ng segment',
+      modeOff: 'Huwag isalin',
+      statusUnsupported: 'Hindi sinusuportahan ng browser na ito ang Translator API (kailangan ang Chrome 138+).',
+      statusUnavailable: 'Hindi sinusuportahan ng Chrome Translator ang pares ng wikang ito.',
+      statusDownloadable: 'Hindi pa na-download ang model para sa pares na ito.',
+      statusDownloading: 'Dina-download ng browser ang model…',
+      modelReady: 'Handa na ang model — gumagana ang pagsasalin offline.',
+      pcConnectedNone: 'Nakakonekta, pero wala pang handang engine',
+      reasonSegments: 'Hindi available para sa mga segment: mga offline engine lang ang nagsasalin sa kanila.',
+      reasonDevice: 'Hindi available: hindi sinusuportahan ng Chrome Translator ang pares ng wikang ito. Subukan ang opus-mt o M2M100.',
+      reasonDownloadFirst: 'I-download muna ang model sa ibaba.',
+      reasonOpusNone: 'Hindi available: walang opus-mt na model para sa pares na ito. Subukan ang M2M100.',
+      reasonM2mUnsupported: 'Hindi available: hindi sinusuportahan ng M2M100 ang pares ng wikang ito.',
+      reasonAddApi: 'Idagdag muna ang address ng API sa ibaba.',
+      mainEngineTitle: (a, b) => `Pangunahing engine · ${a} → ${b}`,
+      tabSegments: 'Mga segment',
+      opusSameLang: 'Pumili ng magkaibang wika para sa orihinal at salin.',
+      opusChecking: 'Sinusuri kung may model para sa pares na ito…',
+      opusReady: (a) => `Handa na ang model na ${a} — gumagana ang pagsasalin offline.`,
+      opusNotDownloaded: (a) => `Hindi pa na-download ang model na ${a} (isang beses lang dina-download).`,
+      opusNoModel: 'Walang opus-mt na model para sa pares na ito — gamitin ang M2M100.',
+      m2mUnsupportedPair: 'Hindi sinusuportahan ng M2M100 ang pares ng wikang ito.',
+      m2mNotDownloaded: 'Hindi pa na-download ang model (≈ 630 MB, isang beses lang dina-download).',
+      downloadingPct: (a) => `Dina-download… ${a}%`,
+      deleteModel: 'Burahin ang model',
+      apiAddress: 'Address ng API',
+      apiAddressHint: 'Buong URL, hal. http://192.168.0.5:11435/translate. Nagpapadala ang extension ng POST {text, source, target} at inaasahan ang {main} o {translation}.',
+      autoSwitched: 'Awtomatikong nalipat ang engine: nagbabalik ng mga error ang Google (posibleng na-block).',
+      restoreGoogle: 'Ibalik ang Google',
+      pairNote: 'Binabago ang pares ng wika sa seksyong «Mga setting ng wika».',
+      chromeModelTitle: (a, b) => `Model ng Chrome Translator · ${a} → ${b}`,
+      contextTitle: 'Konteksto',
+      contextToggle: 'Isalin na may konteksto (salita kasama ang pangungusap)',
+      contextToggleHint: 'Ito rin ang ino-toggle ng button na «May konteksto» sa window ng pagsasalin ng salita. Ginagamit ng Chrome Translator ang konteksto; hiwalay na isinasalin ng Google ang salita.',
+      neighbors: 'Mga katabing segment para sa konteksto',
+      neighborsHint: 'Ilang katabing segment sa bawat panig ang gagamiting konteksto (kailangan ang «Isalin na may konteksto»). 0 — walang konteksto.',
+      segmentsTitle: 'Pagsasalin ng mga segment kung walang salin ang track',
     }
   },
   translateFontSizePopup: {

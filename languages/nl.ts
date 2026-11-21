@@ -774,7 +774,12 @@ export const nl: TranslationSchema = {
         insertSubmit: 'Toevoegen',
         insertCancel: 'Annuleren',
         emptySubtitlesDomainDisabled: 'Geen ondertitels gevonden op dit tabblad. Probeer \'ondertitels tonen\' in te schakelen, herlaad de pagina en open de ondertitels opnieuw',
-        emptySubtitles: 'Geen ondertitels gevonden op dit tabblad'
+        emptySubtitles: 'Geen ondertitels gevonden op dit tabblad',
+        sourceNative: 'Gevonden in de videospeler zelf (teksttrack <track>)',
+        sourceNetwork: 'Onderschept uit een netwerkverzoek van de pagina (.vtt / .srt / .ttml…)',
+        sourceManual: 'Handmatig geplakt',
+        roleAutoHint: 'De rol is automatisch bepaald op basis van de ondertiteltaal',
+        extraTitle: 'Extra ondertitels'
       },
       translationPopup: {
         tatoeba: 'Tatoeba',
@@ -853,6 +858,15 @@ export const nl: TranslationSchema = {
         searchPlaceholder: 'Woorden zoeken...',
         filterStudy: 'Aan het leren',
         filterCompleted: 'Geleerd',
+        sortLabel: 'Woorden sorteren',
+        sortNew: 'Nieuwste eerst',
+        sortOld: 'Oudste eerst',
+        sortAz: 'A → Z',
+        sortZa: 'Z → A',
+        sortStudy: 'Eerst «in studie»',
+        sortCompleted: 'Eerst «geleerd»',
+        showSource: 'Bron tonen',
+        showSourceHint: 'Ondertitelcontext en link naar de video naast elk woord'
       },
       tokenList: {
         empty: 'Geen resultaten gevonden',
@@ -863,6 +877,9 @@ export const nl: TranslationSchema = {
           study: 'aan het leren',
           completed: 'geleerd',
         },
+        added: (a) => `Toegevoegd: ${a}`,
+        interactions: (a) => `Interacties (${a})`,
+        alternativesAria: 'Alternatieve vertalingen'
       },
       appDownloadQR: {
         title: 'Slova downloaden naar je telefoon',
@@ -938,7 +955,10 @@ export const nl: TranslationSchema = {
           aiHintsTitle: 'AI-hints bij zweven in-/uitschakelen',
           aiHints: 'AI-hints',
           gpuAvailable: 'GPU beschikbaar',
-          cpuMode: 'CPU-modus'
+          cpuMode: 'CPU-modus',
+          sourceLabel: 'Waar de AI-antwoorden vandaan komen',
+          sourceLocal: 'Lokaal',
+          sourceApi: 'Via internet (API)'
         },
         models: {
           label: 'Model',
@@ -956,14 +976,16 @@ export const nl: TranslationSchema = {
           placeholder: 'Vraag aan het model...'
         },
         promptTemplateLabel: 'Prompt-sjabloon:',
-        promptHint: 'Beschikbare variabelen: {word}, {context}, {language}'
+        promptHint: 'Beschikbare variabelen: {word}, {context}, {language}',
+        explainer: 'De AI wordt in de popup gebruikt bij elk opgezocht woord: ze geeft een contextuele vertaling en uitleg van het woord in de zin. Ze werkt lokaal op je apparaat of via een online dienst (API).'
       },
       translationSections: {
         alternatives: 'Alternatieven',
         groupedTokens: 'Gegroepeerde tokens',
         otherUsages: 'Ander gebruik',
         tatoeba: 'Tatoeba',
-        tatoebaCount: 'Aantal Tatoeba-voorbeelden'
+        tatoebaCount: 'Aantal Tatoeba-voorbeelden',
+        textExamplesCount: 'Aantal voorbeelden uit de tekst (ondertitels)'
       },
       appearance: {
         presets: {
@@ -999,7 +1021,12 @@ export const nl: TranslationSchema = {
           original: 'Origineel',
           translation: 'Vertaling'
         },
-        preview: 'Voorbeeld'
+        preview: 'Voorbeeld',
+        ringLabel: 'Ring rond het actieve',
+        autoContrast: {
+          label: 'Automatisch achtergrondcontrast',
+          hint: 'Past kleur en dichtheid van de achtergrond van de actieve regel aan op de tekstkleur',
+        }
       },
       tokenEdit: {
         save: 'Opslaan',
@@ -1028,7 +1055,40 @@ export const nl: TranslationSchema = {
         invertMouseWheel: {
           label: 'Muiswiel omkeren',
           hint: 'Aan — wiel naar je toe opent de woordpop-up, van je af sluit hem'
+        },
+        hideClippedRows: {
+          label: 'Afgesneden regels verbergen',
+          hint: 'Een regel die deels boven of onder de lijst uitsteekt, wordt pas getoond als hij volledig past',
+        },
+        autoScrollResume: {
+          label: 'Autoscroll hervatten, s',
+          hint: 'Na hoeveel seconden zonder scrollen in de lijst autoscroll weer aangaat. 0 — niet weer aanzetten',
+          aria: 'Autoscroll hervatten, seconden',
         }
+      },
+      llmApi: {
+        services: 'Diensten (via internet)',
+        noKey: 'geen sleutel',
+        edit: 'Bewerken',
+        remove: 'Verwijderen',
+        add: '+ Dienst toevoegen',
+        presetLabel: 'Dienstsjabloon',
+        presetPlaceholder: 'Sjabloon…',
+        presetLocal: (a) => `${a} (lokaal)`,
+        name: 'Naam',
+        url: 'Endpoint-URL',
+        needsKey: 'API-sleutel vereist',
+        key: 'API-sleutel',
+        keySaved: 'Sleutel opgeslagen (voer een nieuwe in om te vervangen)',
+        extra: 'Extra verzoekvelden (JSON)',
+        extraPlaceholder: 'Extra verzoekvelden (JSON), bijv. {"think": false}',
+        test: 'Verzoek testen',
+        testing: 'Verzoek wordt getest…',
+        works: (a, b) => `✓ Werkt (${a} ms): ${b}`,
+        needUrlModel: 'Geef URL en model op',
+        saved: 'Opgeslagen',
+        confirmRemove: 'Dienst verwijderen?',
+        defaultName: 'Mijn dienst',
       }
     },
 
@@ -1077,6 +1137,17 @@ export const nl: TranslationSchema = {
         knowDefault: 'Ken ik',
         knowSaved: '✓ Ken ik',
       },
+      engineTitle: 'Vertaal-engine wijzigen (opent de instellingen)',
+      engineOwn: 'Eigen',
+      loading: 'Laden',
+      tabMeaning: 'Betekenis',
+      tabUsages: 'Gebruik',
+      noOtherMeanings: 'Geen andere betekenissen',
+      saveFailed: 'Het woord kon niet worden opgeslagen',
+      aiTag: '✦ AI in deze context',
+      retryRequest: 'Verzoek herhalen',
+      aiSettingsTitle: 'LLM-instellingen',
+      aiSettingsAria: 'LLM-instellingen openen'
     }, subtitleOverlay: {
       loading: 'Ondertiteling laden…',
       errorPrefix: 'Fout',
@@ -1089,7 +1160,15 @@ export const nl: TranslationSchema = {
       editTranslation: 'Vertaling bewerken',
       showSubtitles: 'Ondertitels weergeven',
       hideSubtitles: 'Ondertitels verbergen',
-      toggleClickMode: 'Klikmodus omschakelen'
+      toggleClickMode: 'Klikmodus omschakelen',
+      passHoverStopHint: 'Klik (of dubbele Shift) schakelt het in/uit: mix pauzeert niet bij hoveren tot de eerste keer dat de pauze wordt verlaten',
+      thresholdDock: 'Waar het actieve segment vastklikt. Sleep omhoog/omlaag; klik om samen te voegen met de activeringsdrempel',
+      thresholdTrigger: 'Wanneer autoscroll start: zodra het actieve segment hier aankomt. Sleep omhoog/omlaag; klik om samen te voegen met het vastklikken',
+      thresholdMerged: 'Vastklikken en activeren zitten op één plek. Sleep omhoog/omlaag; klik om te scheiden',
+      resizeTitle: 'Formaat wijzigen',
+      autoScrollOn: 'Autoscroll staat aan (klik om uit te zetten)',
+      autoScrollOff: 'Autoscroll staat uit (klik om aan te zetten en terug te gaan naar het huidige segment)',
+      autoScrollCountdown: (a) => `Autoscroll hervat over ${a} s (klik om de afteller te stoppen)`
     },
     a11y: {
       popup: {
@@ -1500,6 +1579,52 @@ export const nl: TranslationSchema = {
       sectionTitle: 'Anonieme statistieken',
       settingsLabel: 'Anonieme statistieken verzenden (land, talen, platform, fouten, gebruiksduur). Geen paginaadressen, videotitels, woorden of ondertitels.',
       settingsDetails: 'Wat wordt verzonden:\n• een willekeurige anonieme installatie-ID (niet aan jou gekoppeld)\n• het land (Google bepaalt dit via het IP; het IP-adres zelf is niet beschikbaar in rapporten)\n• de interface-, leer- en vertaaltaal\n• de versie van de extensie en de browser\n• de naam van het platform waar ondertitels zijn geopend (YouTube, Netflix enz. of “overig”) en of de ondertitels zijn geladen of waarom het mislukte\n• de gebruiksduur en het aantal dagen sinds installatie\nNooit verzonden: pagina- of site-adressen, videotitels, woorden, ondertitels, vertalingen.'
+    },
+    translateSettings: {
+      engineCustom: 'Eigen vertaler',
+      hintGoogle: 'Via internet; met alternatieve vertalingen en woordsoorten.',
+      hintDevice: 'Op het apparaat zonder internet (Chrome Translator); zonder alternatieven en woordsoorten.',
+      hintOpus: 'Snel model op het apparaat voor het gekozen taalpaar (≈ 75–300 MB per paar; niet voor elk paar); zonder alternatieven en woordsoorten. Heeft voorrang op M2M100.',
+      hintM2m: 'Universeel model op het apparaat (100 talen, ook talen die Chrome Translator mist, bijv. Maleis); zonder alternatieven en woordsoorten.',
+      hintCustom: 'Je eigen vertaal-API (op de pc of in het netwerk): geef het API-adres op.',
+      modeScreen: 'Alleen segmenten zichtbaar op het scherm (en meer bij het scrollen)',
+      modeAll: 'Alle segmenten',
+      modeOff: 'Niet vertalen',
+      statusUnsupported: 'Deze browser ondersteunt de Translator API niet (Chrome 138+ vereist).',
+      statusUnavailable: 'Dit taalpaar wordt niet ondersteund door Chrome Translator.',
+      statusDownloadable: 'Het model voor dit paar is nog niet gedownload.',
+      statusDownloading: 'De browser downloadt het model…',
+      modelReady: 'Het model is klaar — vertalen werkt offline.',
+      pcConnectedNone: 'Verbonden, maar nog geen engine klaar',
+      reasonSegments: 'Niet beschikbaar voor segmenten: alleen offline-engines vertalen die.',
+      reasonDevice: 'Niet beschikbaar: Chrome Translator ondersteunt dit taalpaar niet. Probeer opus-mt of M2M100.',
+      reasonDownloadFirst: 'Download eerst het model hieronder.',
+      reasonOpusNone: 'Niet beschikbaar: voor dit paar is er geen opus-mt-model. Probeer M2M100.',
+      reasonM2mUnsupported: 'Niet beschikbaar: M2M100 ondersteunt dit taalpaar niet.',
+      reasonAddApi: 'Voeg eerst hieronder het API-adres toe.',
+      mainEngineTitle: (a, b) => `Hoofd-engine · ${a} → ${b}`,
+      tabSegments: 'Segmenten',
+      opusSameLang: 'Kies verschillende talen voor origineel en vertaling.',
+      opusChecking: 'Controleren of er een model is voor dit paar…',
+      opusReady: (a) => `Model ${a} is klaar — vertalen werkt offline.`,
+      opusNotDownloaded: (a) => `Model ${a} is nog niet gedownload (eenmalige download).`,
+      opusNoModel: 'Voor dit paar is er geen opus-mt-model — gebruik M2M100.',
+      m2mUnsupportedPair: 'Dit taalpaar wordt niet ondersteund door M2M100.',
+      m2mNotDownloaded: 'Het model is nog niet gedownload (≈ 630 MB, eenmalige download).',
+      downloadingPct: (a) => `Downloaden… ${a}%`,
+      deleteModel: 'Model verwijderen',
+      apiAddress: 'API-adres',
+      apiAddressHint: 'Volledige URL, bijv. http://192.168.0.5:11435/translate. De extensie stuurt een POST {text, source, target} en verwacht {main} of {translation}.',
+      autoSwitched: 'De engine is automatisch omgeschakeld: Google gaf fouten (mogelijk geblokkeerd).',
+      restoreGoogle: 'Terug naar Google',
+      pairNote: 'Het taalpaar wijzig je in het onderdeel «Taalinstellingen».',
+      chromeModelTitle: (a, b) => `Chrome Translator-model · ${a} → ${b}`,
+      contextTitle: 'Context',
+      contextToggle: 'Vertalen met context (woord samen met de zin)',
+      contextToggleHint: 'Dezelfde instelling schakelt de knop «Met context» in het woordvertaalvenster. De context wordt gebruikt door Chrome Translator; Google vertaalt het woord los.',
+      neighbors: 'Aangrenzende segmenten voor context',
+      neighborsHint: 'Hoeveel aangrenzende segmenten aan elke kant als context dienen (vereist «Vertalen met context»). 0 — geen context.',
+      segmentsTitle: 'Segmentvertaling als de track geen vertaling heeft',
     }
   },
   translateFontSizePopup: {

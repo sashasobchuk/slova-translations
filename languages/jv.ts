@@ -765,7 +765,12 @@ export const jv: TranslationSchema = {
         insertSubmit: 'Tambahake',
         insertCancel: 'Batalake',
         emptySubtitlesDomainDisabled: 'Ora ana subtitle sing ditemokake ing tab iki. Coba aktifake \'tampilkan subtitle\', muat ulang kaca lan bukak subtitle maneh',
-        emptySubtitles: 'Ora ana subtitle sing ditemokake ing tab iki'
+        emptySubtitles: 'Ora ana subtitle sing ditemokake ing tab iki',
+        sourceNative: 'Ditemokake ing pamuter video dhewe (trek teks <track>)',
+        sourceNetwork: 'Dicegat saka panyuwunan jaringan kaca (.vtt / .srt / .ttml…)',
+        sourceManual: 'Ditempel kanthi manual',
+        roleAutoHint: 'Peran ditemtokake otomatis saka basa subtitle',
+        extraTitle: 'Subtitle tambahan'
       },
       translationPopup: {
         tatoeba: 'Tatoeba',
@@ -844,6 +849,15 @@ export const jv: TranslationSchema = {
         searchPlaceholder: 'Goleki tembung...',
         filterStudy: 'Lagi disinaoni',
         filterCompleted: 'Wis disinaoni',
+        sortLabel: 'Urutake tembung',
+        sortNew: 'Sing anyar dhisik',
+        sortOld: 'Sing lawas dhisik',
+        sortAz: 'A → Z',
+        sortZa: 'Z → A',
+        sortStudy: '«Lagi sinau» dhisik',
+        sortCompleted: '«Wis disinaoni» dhisik',
+        showSource: 'Tampilake sumber',
+        showSourceHint: 'Konteks saka subtitle lan pranala video ing jejere saben tembung'
       },
       tokenList: {
         empty: 'Ora ana sing ditemokake',
@@ -854,6 +868,9 @@ export const jv: TranslationSchema = {
           study: 'sinau',
           completed: 'apal',
         },
+        added: (a) => `Ditambahake: ${a}`,
+        interactions: (a) => `Interaksi (${a})`,
+        alternativesAria: 'Terjemahan alternatif'
       },
       appDownloadQR: {
         title: 'Undhuh Slova menyang hp',
@@ -929,7 +946,10 @@ export const jv: TranslationSchema = {
           aiHintsTitle: 'Aktifake/nonaktifake petunjuk AI nalika hover',
           aiHints: 'Petunjuk AI',
           gpuAvailable: 'GPU tersedia',
-          cpuMode: 'Mode CPU'
+          cpuMode: 'Mode CPU',
+          sourceLabel: 'Wangsulan AI dijupuk saka ngendi',
+          sourceLocal: 'Lokal',
+          sourceApi: 'Liwat internet (API)'
         },
         models: {
           label: 'Model',
@@ -947,14 +967,16 @@ export const jv: TranslationSchema = {
           placeholder: 'Pitakon kanggo model...'
         },
         promptTemplateLabel: 'Cithakan prompt:',
-        promptHint: 'Variabel sing kasedhiya: {word}, {context}, {language}'
+        promptHint: 'Variabel sing kasedhiya: {word}, {context}, {language}',
+        explainer: 'AI dienggo ing popup nalika nggoleki saben tembung: menehi terjemahan miturut konteks lan katrangan tembung ing ukara. Mlaku lokal ing piranti utawa liwat layanan internet (API).'
       },
       translationSections: {
         alternatives: 'Alternatif',
         groupedTokens: 'Token sing digrupake',
         otherUsages: 'Panggunaan liyane',
         tatoeba: 'Tatoeba',
-        tatoebaCount: 'Jumlah conto Tatoeba'
+        tatoebaCount: 'Jumlah conto Tatoeba',
+        textExamplesCount: 'Cacahe conto saka teks (subtitle)'
       },
       appearance: {
         presets: {
@@ -990,7 +1012,12 @@ export const jv: TranslationSchema = {
           original: 'Asli',
           translation: 'Terjemahan'
         },
-        preview: 'Pratinjau'
+        preview: 'Pratinjau',
+        ringLabel: 'Ring ing sakubenge sing aktif',
+        autoContrast: {
+          label: 'Kontras latar otomatis',
+          hint: 'Nyetel warna lan kekentalan latar larik aktif miturut warna teks',
+        }
       },
       tokenEdit: {
         save: 'Simpen',
@@ -1019,7 +1046,40 @@ export const jv: TranslationSchema = {
         invertMouseWheel: {
           label: 'Walik roda mouse',
           hint: 'Urip — muter roda menyang awakmu mbukak popup tembung, adoh saka awakmu nutup'
+        },
+        hideClippedRows: {
+          label: 'Delikake larik sing kepotong',
+          hint: 'Larik sing sebagian metu saka ndhuwur utawa ngisor dhaftar ora katon nganti muat kabeh',
+        },
+        autoScrollResume: {
+          label: 'Bali maneh gulung otomatis, detik',
+          hint: 'Pira detik tanpa nggulung dhaftar sadurunge gulung otomatis urip maneh. 0 — aja diuripake',
+          aria: 'Bali maneh gulung otomatis, detik',
         }
+      },
+      llmApi: {
+        services: 'Layanan (liwat internet)',
+        noKey: 'ora ana kunci',
+        edit: 'Sunting',
+        remove: 'Busak',
+        add: '+ Tambah layanan',
+        presetLabel: 'Cithakan layanan',
+        presetPlaceholder: 'Cithakan…',
+        presetLocal: (a) => `${a} (lokal)`,
+        name: 'Jeneng',
+        url: 'URL endpoint',
+        needsKey: 'Butuh kunci API',
+        key: 'Kunci API',
+        keySaved: 'Kunci wis kasimpen (lebokna sing anyar kanggo ngganti)',
+        extra: 'Kolom panyuwunan tambahan (JSON)',
+        extraPlaceholder: 'Kolom panyuwunan tambahan (JSON), contone {"think": false}',
+        test: 'Tes panyuwunan',
+        testing: 'Nyoba panyuwunan…',
+        works: (a, b) => `✓ Mlaku (${a} ms): ${b}`,
+        needUrlModel: 'Lebokna URL lan model',
+        saved: 'Wis disimpen',
+        confirmRemove: 'Busak layanan?',
+        defaultName: 'Layananku',
       }
     },
     sidePopup: {
@@ -1067,6 +1127,17 @@ export const jv: TranslationSchema = {
         knowDefault: 'Ngerti',
         knowSaved: '✓ Ngerti',
       },
+      engineTitle: 'Ganti mesin terjemahan (mbukak setelan)',
+      engineOwn: 'Dhewe',
+      loading: 'Lagi ngunggah',
+      tabMeaning: 'Teges',
+      tabUsages: 'Panganggone',
+      noOtherMeanings: 'Ora ana teges liyane',
+      saveFailed: 'Tembung ora bisa disimpen',
+      aiTag: '✦ AI ing konteks iki',
+      retryRequest: 'Baleni panyuwunan',
+      aiSettingsTitle: 'Setelan LLM',
+      aiSettingsAria: 'Bukak setelan LLM'
     }, subtitleOverlay: {
       loading: 'Nggugah subtitel…',
       errorPrefix: 'Luput',
@@ -1079,7 +1150,15 @@ export const jv: TranslationSchema = {
       editTranslation: 'Besut Terjemahan',
       showSubtitles: 'Tampilake Subtitle',
       hideSubtitles: 'Sumurupi Subtitle',
-      toggleClickMode: 'Togol Mode Klik'
+      toggleClickMode: 'Togol Mode Klik',
+      passHoverStopHint: 'Klik (utawa Shift kaping pindho) nguripake/mateni: mix ora ngaso nalika dilewati nganti pisanan metu saka jeda',
+      thresholdDock: 'Panggonan segmen aktif nempel. Seret munggah/mudhun; klik kanggo nggabung karo ambang pemicu',
+      thresholdTrigger: 'Kapan gulung otomatis kerja: sanalika segmen aktif tekan kene. Seret munggah/mudhun; klik kanggo nggabung karo dock',
+      thresholdMerged: 'Dock lan pemicu ana ing siji panggonan. Seret munggah/mudhun; klik kanggo misahake',
+      resizeTitle: 'Owahi ukuran',
+      autoScrollOn: 'Gulung otomatis urip (klik kanggo mateni)',
+      autoScrollOff: 'Gulung otomatis mati (klik kanggo nguripake lan bali menyang segmen saiki)',
+      autoScrollCountdown: (a) => `Gulung otomatis bakal bali sajrone ${a} detik (klik kanggo mungkasi petungan)`
     },
     a11y: {
       popup: {
@@ -1490,6 +1569,52 @@ export const jv: TranslationSchema = {
       sectionTitle: 'Statistik anonim',
       settingsLabel: 'Kirim statistik anonim (negara, basa, platform, kesalahan, wektu panggunaan). Tanpa alamat kaca, judhul video, tembung utawa subtitle.',
       settingsDetails: 'Sing dikirim:\n• ID instalasi anonim acak (ora disambungake karo sampeyan)\n• negara (Google nemtokake saka IP; alamat IP dhewe ora kasedhiya ing laporan)\n• basa antarmuka, basa sinau lan basa terjemahan\n• versi ekstensi lan browser\n• jeneng platform ing ngendi subtitle dibukak (YouTube, Netflix, lsp. utawa “liyane”), lan apa subtitle kasil dimuat utawa sebab gagal\n• wektu panggunaan lan cacahe dina wiwit instalasi\nOra tau dikirim: alamat kaca utawa situs, judhul video, tembung, subtitle, terjemahan.'
+    },
+    translateSettings: {
+      engineCustom: 'Penerjemah khusus',
+      hintGoogle: 'Liwat internet; ana terjemahan alternatif lan jinis tembung.',
+      hintDevice: 'Ing piranti tanpa internet (Chrome Translator); tanpa alternatif lan jinis tembung.',
+      hintOpus: 'Model cepet ing piranti kanggo pasangan basa sing dipilih (≈ 75–300 MB saben pasangan; ora kanggo kabeh pasangan); tanpa alternatif lan jinis tembung. Luwih utama tinimbang M2M100.',
+      hintM2m: 'Model universal ing piranti (100 basa, kalebu sing ora ana ing Chrome Translator, contone Melayu); tanpa alternatif lan jinis tembung.',
+      hintCustom: 'API terjemahan dhewe (ing PC utawa jaringan): lebokna alamat API.',
+      modeScreen: 'Mung segmen sing katon ing layar (lan sabanjure nalika digulung)',
+      modeAll: 'Kabeh segmen',
+      modeOff: 'Aja nerjemahake',
+      statusUnsupported: 'Browser iki ora ndhukung Translator API (butuh Chrome 138+).',
+      statusUnavailable: 'Pasangan basa iki ora didhukung Chrome Translator.',
+      statusDownloadable: 'Model kanggo pasangan iki durung diundhuh.',
+      statusDownloading: 'Browser lagi ngundhuh model…',
+      modelReady: 'Model wis siap — terjemahan mlaku offline.',
+      pcConnectedNone: 'Wis nyambung, nanging durung ana mesin sing siap',
+      reasonSegments: 'Ora kasedhiya kanggo segmen: mung mesin offline sing nerjemahake.',
+      reasonDevice: 'Ora kasedhiya: Chrome Translator ora ndhukung pasangan basa iki. Coba opus-mt utawa M2M100.',
+      reasonDownloadFirst: 'Undhuh model ing ngisor dhisik.',
+      reasonOpusNone: 'Ora kasedhiya: ora ana model opus-mt kanggo pasangan iki. Coba M2M100.',
+      reasonM2mUnsupported: 'Ora kasedhiya: M2M100 ora ndhukung pasangan basa iki.',
+      reasonAddApi: 'Tambahna alamat API ing ngisor dhisik.',
+      mainEngineTitle: (a, b) => `Mesin utama · ${a} → ${b}`,
+      tabSegments: 'Segmen',
+      opusSameLang: 'Pilih basa asli lan terjemahan sing beda.',
+      opusChecking: 'Mriksa apa ana model kanggo pasangan iki…',
+      opusReady: (a) => `Model ${a} wis siap — terjemahan mlaku offline.`,
+      opusNotDownloaded: (a) => `Model ${a} durung diundhuh (diundhuh sepisan).`,
+      opusNoModel: 'Ora ana model opus-mt kanggo pasangan iki — gunakna M2M100.',
+      m2mUnsupportedPair: 'Pasangan basa iki ora didhukung M2M100.',
+      m2mNotDownloaded: 'Model durung diundhuh (≈ 630 MB, diundhuh sepisan).',
+      downloadingPct: (a) => `Ngundhuh… ${a}%`,
+      deleteModel: 'Busak model',
+      apiAddress: 'Alamat API',
+      apiAddressHint: 'URL lengkap, contone http://192.168.0.5:11435/translate. Ekstensi ngirim POST {text, source, target} lan ngarepake {main} utawa {translation}.',
+      autoSwitched: 'Mesin diganti otomatis: Google mbalekake kesalahan (bisa uga diblokir).',
+      restoreGoogle: 'Bali menyang Google',
+      pairNote: 'Pasangan basa diowahi ing bagean «Setelan basa».',
+      chromeModelTitle: (a, b) => `Model Chrome Translator · ${a} → ${b}`,
+      contextTitle: 'Konteks',
+      contextToggle: 'Terjemahake nganggo konteks (tembung bareng ukarane)',
+      contextToggleHint: 'Tombol «Nganggo konteks» ing jendhela terjemahan tembung uga ngowahi iki. Konteks dienggo Chrome Translator; Google nerjemahake tembung dhewe.',
+      neighbors: 'Segmen jejer kanggo konteks',
+      neighborsHint: 'Pira segmen jejer saben sisih sing dienggo konteks (butuh «Terjemahake nganggo konteks»). 0 — tanpa konteks.',
+      segmentsTitle: 'Terjemahan segmen yen trek ora duwe terjemahan',
     }
   },
   translateFontSizePopup: {

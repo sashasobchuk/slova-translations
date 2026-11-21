@@ -765,7 +765,12 @@ export const he: TranslationSchema = {
         insertSubmit: 'הוסף',
         insertCancel: 'ביטול',
         emptySubtitlesDomainDisabled: 'לא נמצאו כתוביות בלשונית זו. נסה להפעיל את \'הצג כתוביות\', רענן את הדף ופתח את הכתוביות שוב',
-        emptySubtitles: 'לא נמצאו כתוביות בלשונית זו'
+        emptySubtitles: 'לא נמצאו כתוביות בלשונית זו',
+        sourceNative: 'נמצא בנגן הווידאו עצמו (רצועת טקסט <track>)',
+        sourceNetwork: 'נתפס מבקשת רשת של הדף (.vtt / .srt / .ttml…)',
+        sourceManual: 'הודבק ידנית',
+        roleAutoHint: 'התפקיד נקבע אוטומטית לפי שפת הכתוביות',
+        extraTitle: 'כתוביות נוספות'
       },
       translationPopup: {
         tatoeba: 'Tatoeba',
@@ -844,6 +849,15 @@ export const he: TranslationSchema = {
         searchPlaceholder: 'חיפוש מילים...',
         filterStudy: 'בלמידה',
         filterCompleted: 'נלמדו',
+        sortLabel: 'מיון מילים',
+        sortNew: 'החדשים קודם',
+        sortOld: 'הישנים קודם',
+        sortAz: 'א → ת',
+        sortZa: 'ת → א',
+        sortStudy: 'קודם «בלימוד»',
+        sortCompleted: 'קודם «נלמד»',
+        showSource: 'הצג מקור',
+        showSourceHint: 'הקשר מהכתוביות וקישור לסרטון ליד כל מילה'
       },
       tokenList: {
         empty: 'לא נמצאו תוצאות',
@@ -854,6 +868,9 @@ export const he: TranslationSchema = {
           study: 'בלמידה',
           completed: 'נלמד',
         },
+        added: (a) => `נוסף: ${a}`,
+        interactions: (a) => `אינטראקציות (${a})`,
+        alternativesAria: 'תרגומים חלופיים'
       },
       appDownloadQR: {
         title: 'הורד את Slova לטלפון',
@@ -929,7 +946,10 @@ export const he: TranslationSchema = {
           aiHintsTitle: 'הפעל/השבת רמזי AI בעת העברת עכבר',
           aiHints: 'רמזי AI',
           gpuAvailable: 'GPU זמין',
-          cpuMode: 'מצב CPU'
+          cpuMode: 'מצב CPU',
+          sourceLabel: 'מאיפה להביא תשובות AI',
+          sourceLocal: 'מקומי',
+          sourceApi: 'דרך האינטרנט (API)'
         },
         models: {
           label: 'דגם',
@@ -947,14 +967,16 @@ export const he: TranslationSchema = {
           placeholder: 'שאלה לדגם...'
         },
         promptTemplateLabel: 'תבנית הנחיה:',
-        promptHint: 'משתנים זמינים: {word}, {context}, {language}'
+        promptHint: 'משתנים זמינים: {word}, {context}, {language}',
+        explainer: 'ה-AI משמש בחלון הקופץ בחיפוש כל מילה: הוא נותן תרגום לפי ההקשר והסבר של המילה במשפט. הוא פועל מקומית במכשיר שלך או דרך שירות מקוון (API).'
       },
       translationSections: {
         alternatives: 'חלופות',
         groupedTokens: 'אסימונים מקובצים',
         otherUsages: 'שימושים אחרים',
         tatoeba: 'Tatoeba',
-        tatoebaCount: 'מספר דוגמאות Tatoeba'
+        tatoebaCount: 'מספר דוגמאות Tatoeba',
+        textExamplesCount: 'מספר דוגמאות מהטקסט (כתוביות)'
       },
       appearance: {
         presets: {
@@ -990,7 +1012,12 @@ export const he: TranslationSchema = {
           original: 'מקור',
           translation: 'תרגום'
         },
-        preview: 'תצוגה מקדימה'
+        preview: 'תצוגה מקדימה',
+        ringLabel: 'טבעת סביב הפעיל',
+        autoContrast: {
+          label: 'ניגודיות רקע אוטומטית',
+          hint: 'מתאים את צבע וצפיפות הרקע של השורה הפעילה לצבע הטקסט',
+        }
       },
       tokenEdit: {
         save: 'שמור',
@@ -1019,7 +1046,40 @@ export const he: TranslationSchema = {
         invertMouseWheel: {
           label: 'היפוך גלגלת העכבר',
           hint: 'מופעל — גלילה לכיוונך פותחת את חלון המילה, הרחק ממך סוגרת אותו'
+        },
+        hideClippedRows: {
+          label: 'הסתר שורות חתוכות',
+          hint: 'שורה שחורגת חלקית מראש או מתחתית הרשימה אינה מוצגת עד שהיא נכנסת במלואה',
+        },
+        autoScrollResume: {
+          label: 'חזרת גלילה אוטומטית, שנ׳',
+          hint: 'כמה שניות בלי גלילת הרשימה עד שהגלילה האוטומטית תחזור. 0 — לא להחזיר',
+          aria: 'חזרת גלילה אוטומטית, שניות',
         }
+      },
+      llmApi: {
+        services: 'שירותים (דרך האינטרנט)',
+        noKey: 'אין מפתח',
+        edit: 'עריכה',
+        remove: 'מחק',
+        add: '+ הוסף שירות',
+        presetLabel: 'תבנית שירות',
+        presetPlaceholder: 'תבנית…',
+        presetLocal: (a) => `${a} (מקומי)`,
+        name: 'שם',
+        url: 'כתובת URL של נקודת הקצה',
+        needsKey: 'נדרש מפתח API',
+        key: 'מפתח API',
+        keySaved: 'המפתח נשמר (הזן חדש כדי להחליף)',
+        extra: 'שדות בקשה נוספים (JSON)',
+        extraPlaceholder: 'שדות בקשה נוספים (JSON), למשל {"think": false}',
+        test: 'בדיקת בקשה',
+        testing: 'בודק בקשה…',
+        works: (a, b) => `✓ עובד (${a} אלפיות שנייה): ${b}`,
+        needUrlModel: 'הזן URL ומודל',
+        saved: 'נשמר',
+        confirmRemove: 'למחוק את השירות?',
+        defaultName: 'השירות שלי',
       }
     },
     sidePopup: {
@@ -1067,6 +1127,17 @@ export const he: TranslationSchema = {
         knowDefault: 'מכיר',
         knowSaved: '✓ מכיר',
       },
+      engineTitle: 'החלפת מנוע התרגום (פותח את ההגדרות)',
+      engineOwn: 'מותאם',
+      loading: 'טוען',
+      tabMeaning: 'משמעות',
+      tabUsages: 'שימושים',
+      noOtherMeanings: 'אין משמעויות נוספות',
+      saveFailed: 'לא ניתן היה לשמור את המילה',
+      aiTag: '✦ AI בהקשר הזה',
+      retryRequest: 'נסה שוב',
+      aiSettingsTitle: 'הגדרות LLM',
+      aiSettingsAria: 'פתיחת הגדרות LLM'
     },
     subtitleOverlay: {
       loading: 'טוען כתוביות…',
@@ -1080,7 +1151,15 @@ export const he: TranslationSchema = {
       editTranslation: 'ערוך תרגום',
       showSubtitles: 'הצג כתוביות',
       hideSubtitles: 'הסתר כתוביות',
-      toggleClickMode: 'הפעל/כבה מצב לחיצה'
+      toggleClickMode: 'הפעל/כבה מצב לחיצה',
+      passHoverStopHint: 'לחיצה (או Shift כפול) מפעילה/מכבה: מצב mix לא משהה בריחוף עד היציאה הראשונה מההשהיה',
+      thresholdDock: 'לאן הקטע הפעיל מתעגן. גרור למעלה/למטה; לחיצה — מיזוג עם סף ההפעלה',
+      thresholdTrigger: 'מתי הגלילה האוטומטית מופעלת: ברגע שהקטע הפעיל מגיע לכאן. גרור למעלה/למטה; לחיצה — מיזוג עם העיגון',
+      thresholdMerged: 'העיגון וההפעלה באותו מקום. גרור למעלה/למטה; לחיצה — הפרדה',
+      resizeTitle: 'שינוי גודל',
+      autoScrollOn: 'הגלילה האוטומטית פועלת (לחץ לכיבוי)',
+      autoScrollOff: 'הגלילה האוטומטית כבויה (לחץ להפעלה וחזרה לקטע הנוכחי)',
+      autoScrollCountdown: (a) => `הגלילה האוטומטית תחזור בעוד ${a} שנ׳ (לחץ לעצירת הספירה)`
     },
     a11y: {
       popup: {
@@ -1491,6 +1570,52 @@ export const he: TranslationSchema = {
       sectionTitle: 'סטטיסטיקה אנונימית',
       settingsLabel: 'שליחת סטטיסטיקה אנונימית (מדינה, שפות, פלטפורמה, שגיאות, זמן שימוש). ללא כתובות דפים, כותרות סרטונים, מילים או כתוביות.',
       settingsDetails: 'מה נשלח:\n• מזהה התקנה אנונימי אקראי (לא קשור אליך)\n• מדינה (Google קובעת אותה לפי IP; כתובת ה-IP עצמה אינה זמינה בדוחות)\n• שפת הממשק, שפת הלימוד ושפת התרגום\n• גרסת התוסף והדפדפן\n• שם הפלטפורמה שבה נפתחו הכתוביות (YouTube, Netflix וכו׳ או “אחר”), והאם הכתוביות נטענו או סיבת הכישלון\n• זמן שימוש ומספר הימים מאז ההתקנה\nלעולם לא נשלח: כתובות דפים או אתרים, כותרות סרטונים, מילים, כתוביות, תרגומים.'
+    },
+    translateSettings: {
+      engineCustom: 'מתרגם מותאם אישית',
+      hintGoogle: 'דרך הרשת; כולל תרגומים חלופיים וחלקי דיבר.',
+      hintDevice: 'במכשיר ללא אינטרנט (Chrome Translator); ללא חלופות וחלקי דיבר.',
+      hintOpus: 'מודל מהיר במכשיר לזוג השפות שנבחר (≈ 75–300 MB לזוג; לא קיים לכל זוג); ללא חלופות וחלקי דיבר. קודם ל-M2M100.',
+      hintM2m: 'מודל אוניברסלי במכשיר (100 שפות, כולל כאלה שאין ב-Chrome Translator, למשל מלאית); ללא חלופות וחלקי דיבר.',
+      hintCustom: 'ה-API לתרגום שלך (במחשב או ברשת): הזן את כתובת ה-API.',
+      modeScreen: 'רק קטעים הנראים על המסך (ובהמשך תוך כדי גלילה)',
+      modeAll: 'כל הקטעים',
+      modeOff: 'לא לתרגם',
+      statusUnsupported: 'הדפדפן הזה לא תומך ב-Translator API (נדרש Chrome 138+).',
+      statusUnavailable: 'זוג השפות הזה אינו נתמך ב-Chrome Translator.',
+      statusDownloadable: 'המודל לזוג הזה עדיין לא הורד.',
+      statusDownloading: 'הדפדפן מוריד את המודל…',
+      modelReady: 'המודל מוכן — התרגום פועל במצב לא מקוון.',
+      pcConnectedNone: 'מחובר, אך אף מנוע עדיין לא מוכן',
+      reasonSegments: 'לא זמין לקטעים: רק מנועים לא מקוונים מתרגמים אותם.',
+      reasonDevice: 'לא זמין: Chrome Translator לא תומך בזוג השפות הזה. נסה opus-mt או M2M100.',
+      reasonDownloadFirst: 'קודם הורד את המודל שמטה.',
+      reasonOpusNone: 'לא זמין: אין מודל opus-mt לזוג הזה. נסה M2M100.',
+      reasonM2mUnsupported: 'לא זמין: M2M100 לא תומך בזוג השפות הזה.',
+      reasonAddApi: 'קודם הוסף את כתובת ה-API שמטה.',
+      mainEngineTitle: (a, b) => `מנוע ראשי · ${a} → ${b}`,
+      tabSegments: 'קטעים',
+      opusSameLang: 'בחר שפות שונות למקור ולתרגום.',
+      opusChecking: 'בודק אם קיים מודל לזוג הזה…',
+      opusReady: (a) => `המודל ${a} מוכן — התרגום פועל במצב לא מקוון.`,
+      opusNotDownloaded: (a) => `המודל ${a} עדיין לא הורד (מורד פעם אחת).`,
+      opusNoModel: 'אין מודל opus-mt לזוג הזה — השתמש ב-M2M100.',
+      m2mUnsupportedPair: 'זוג השפות הזה אינו נתמך ב-M2M100.',
+      m2mNotDownloaded: 'המודל עדיין לא הורד (≈ 630 MB, מורד פעם אחת).',
+      downloadingPct: (a) => `מוריד… ${a}%`,
+      deleteModel: 'מחק מודל',
+      apiAddress: 'כתובת API',
+      apiAddressHint: 'כתובת URL מלאה, למשל http://192.168.0.5:11435/translate. התוסף שולח POST {text, source, target} וממתין ל-{main} או ל-{translation}.',
+      autoSwitched: 'המנוע הוחלף אוטומטית: Google החזיר שגיאות (ייתכן חסימה).',
+      restoreGoogle: 'החזר ל-Google',
+      pairNote: 'זוג השפות משתנה בסעיף «הגדרות שפה».',
+      chromeModelTitle: (a, b) => `מודל Chrome Translator · ${a} → ${b}`,
+      contextTitle: 'הקשר',
+      contextToggle: 'תרגום עם הקשר (מילה יחד עם המשפט)',
+      contextToggleHint: 'אותה אפשרות מתחלפת גם בכפתור «עם הקשר» בחלון תרגום המילה. ההקשר משמש את Chrome Translator; Google מתרגם את המילה לבדה.',
+      neighbors: 'קטעים סמוכים להקשר',
+      neighborsHint: 'כמה קטעים סמוכים מכל צד משמשים כהקשר (דורש «תרגום עם הקשר»). 0 — בלי הקשר.',
+      segmentsTitle: 'תרגום קטעים אם אין תרגום ברצועה',
     }
   },
   translateFontSizePopup: {

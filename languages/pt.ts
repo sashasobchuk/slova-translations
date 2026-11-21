@@ -770,7 +770,12 @@ export const pt: TranslationSchema = {
         insertSubmit: 'Adicionar',
         insertCancel: 'Cancelar',
         emptySubtitlesDomainDisabled: 'Nenhuma legenda encontrada nesta aba. Tente ativar \'mostrar legendas\', recarregue a página e abra as legendas novamente',
-        emptySubtitles: 'Nenhuma legenda encontrada nesta aba'
+        emptySubtitles: 'Nenhuma legenda encontrada nesta aba',
+        sourceNative: 'Encontradas no próprio leitor de vídeo (faixa de texto <track>)',
+        sourceNetwork: 'Intercetadas de um pedido de rede da página (.vtt / .srt / .ttml…)',
+        sourceManual: 'Colados manualmente',
+        roleAutoHint: 'A função foi determinada automaticamente pelo idioma das legendas',
+        extraTitle: 'Legendas adicionais'
       },
       translationPopup: {
         tatoeba: 'Tatoeba',
@@ -849,6 +854,15 @@ export const pt: TranslationSchema = {
         searchPlaceholder: 'Pesquisar palavras...',
         filterStudy: 'Estudando',
         filterCompleted: 'Aprendidas',
+        sortLabel: 'Ordenar palavras',
+        sortNew: 'Mais recentes primeiro',
+        sortOld: 'Mais antigas primeiro',
+        sortAz: 'A → Z',
+        sortZa: 'Z → A',
+        sortStudy: 'Primeiro «em estudo»',
+        sortCompleted: 'Primeiro «aprendidas»',
+        showSource: 'Mostrar fonte',
+        showSourceHint: 'Contexto das legendas e ligação para o vídeo junto a cada palavra'
       },
       tokenList: {
         empty: 'Nenhum resultado encontrado',
@@ -859,6 +873,9 @@ export const pt: TranslationSchema = {
           study: 'estudando',
           completed: 'aprendido',
         },
+        added: (a) => `Adicionada: ${a}`,
+        interactions: (a) => `Interações (${a})`,
+        alternativesAria: 'Traduções alternativas'
       },
       appDownloadQR: {
         title: 'Baixar Slova no celular',
@@ -934,7 +951,10 @@ export const pt: TranslationSchema = {
           aiHintsTitle: 'Ativar/desativar dicas de IA ao passar o rato',
           aiHints: 'Dicas de IA',
           gpuAvailable: 'GPU disponível',
-          cpuMode: 'Modo CPU'
+          cpuMode: 'Modo CPU',
+          sourceLabel: 'De onde obter as respostas da IA',
+          sourceLocal: 'Localmente',
+          sourceApi: 'Pela internet (API)'
         },
         models: {
           label: 'Modelo',
@@ -952,14 +972,16 @@ export const pt: TranslationSchema = {
           placeholder: 'Pergunta para o modelo...'
         },
         promptTemplateLabel: 'Modelo de prompt:',
-        promptHint: 'Variáveis disponíveis: {word}, {context}, {language}'
+        promptHint: 'Variáveis disponíveis: {word}, {context}, {language}',
+        explainer: 'A IA é usada no popup ao pesquisar cada palavra: dá uma tradução contextual e uma explicação da palavra na frase. Funciona localmente no teu dispositivo ou através de um serviço na internet (API).'
       },
       translationSections: {
         alternatives: 'Alternativas',
         groupedTokens: 'Tokens agrupados',
         otherUsages: 'Outros usos',
         tatoeba: 'Tatoeba',
-        tatoebaCount: 'Número de exemplos de Tatoeba'
+        tatoebaCount: 'Número de exemplos de Tatoeba',
+        textExamplesCount: 'Número de exemplos do texto (legendas)'
       },
       appearance: {
         presets: {
@@ -995,7 +1017,12 @@ export const pt: TranslationSchema = {
           original: 'Original',
           translation: 'Tradução'
         },
-        preview: 'Pré-visualização'
+        preview: 'Pré-visualização',
+        ringLabel: 'Anel à volta do ativo',
+        autoContrast: {
+          label: 'Contraste automático do fundo',
+          hint: 'Ajusta a cor e a densidade do fundo da linha ativa à cor do texto',
+        }
       },
       tokenEdit: {
         save: 'Salvar',
@@ -1024,7 +1051,40 @@ export const pt: TranslationSchema = {
         invertMouseWheel: {
           label: 'Inverter a roda do rato',
           hint: 'Ativado — roda para si abre o pop-up da palavra; para longe fecha-o'
+        },
+        hideClippedRows: {
+          label: 'Ocultar linhas cortadas',
+          hint: 'Uma linha que ultrapassa em parte o topo ou o fundo da lista não é mostrada até caber por completo',
+        },
+        autoScrollResume: {
+          label: 'Retoma do deslocamento automático, s',
+          hint: 'Quantos segundos sem deslocar a lista antes de o deslocamento automático voltar a ligar. 0 — não voltar a ligar',
+          aria: 'Retoma do deslocamento automático, segundos',
         }
+      },
+      llmApi: {
+        services: 'Serviços (pela internet)',
+        noKey: 'sem chave',
+        edit: 'Editar',
+        remove: 'Eliminar',
+        add: '+ Adicionar serviço',
+        presetLabel: 'Modelo de serviço',
+        presetPlaceholder: 'Modelo…',
+        presetLocal: (a) => `${a} (local)`,
+        name: 'Nome',
+        url: 'URL do endpoint',
+        needsKey: 'Requer chave de API',
+        key: 'Chave de API',
+        keySaved: 'Chave guardada (introduz uma nova para a substituir)',
+        extra: 'Campos adicionais do pedido (JSON)',
+        extraPlaceholder: 'Campos adicionais do pedido (JSON), p. ex. {"think": false}',
+        test: 'Testar pedido',
+        testing: 'A testar o pedido…',
+        works: (a, b) => `✓ Funciona (${a} ms): ${b}`,
+        needUrlModel: 'Indica o URL e o modelo',
+        saved: 'Guardado',
+        confirmRemove: 'Eliminar o serviço?',
+        defaultName: 'O meu serviço',
       }
     },
 
@@ -1073,6 +1133,17 @@ export const pt: TranslationSchema = {
         knowDefault: 'Conheço',
         knowSaved: '✓ Conheço',
       },
+      engineTitle: 'Alterar o motor de tradução (abre as definições)',
+      engineOwn: 'Próprio',
+      loading: 'A carregar',
+      tabMeaning: 'Significado',
+      tabUsages: 'Usos',
+      noOtherMeanings: 'Sem outros significados',
+      saveFailed: 'Não foi possível guardar a palavra',
+      aiTag: '✦ IA neste contexto',
+      retryRequest: 'Repetir pedido',
+      aiSettingsTitle: 'Definições do LLM',
+      aiSettingsAria: 'Abrir as definições do LLM'
     }, subtitleOverlay: {
       loading: 'Carregando legendas…',
       errorPrefix: 'Erro',
@@ -1085,7 +1156,15 @@ export const pt: TranslationSchema = {
       editTranslation: 'Editar tradução',
       showSubtitles: 'Mostrar legendas',
       hideSubtitles: 'Ocultar legendas',
-      toggleClickMode: 'Alternar modo de clique'
+      toggleClickMode: 'Alternar modo de clique',
+      passHoverStopHint: 'Clique (ou Shift duplo) ativa/desativa: o mix não pausa ao passar o rato até à primeira saída da pausa',
+      thresholdDock: 'Onde o segmento ativo se fixa. Arrasta para cima/baixo; clica para unir ao limiar de disparo',
+      thresholdTrigger: 'Quando o deslocamento automático dispara: assim que o segmento ativo chega aqui. Arrasta para cima/baixo; clica para unir à fixação',
+      thresholdMerged: 'A fixação e o disparo estão no mesmo sítio. Arrasta para cima/baixo; clica para separar',
+      resizeTitle: 'Redimensionar',
+      autoScrollOn: 'Deslocamento automático ligado (clica para desligar)',
+      autoScrollOff: 'Deslocamento automático desligado (clica para ligar e voltar ao segmento atual)',
+      autoScrollCountdown: (a) => `O deslocamento automático retoma em ${a} s (clica para parar a contagem)`
     },
     a11y: {
       popup: {
@@ -1496,6 +1575,52 @@ export const pt: TranslationSchema = {
       sectionTitle: 'Estatísticas anônimas',
       settingsLabel: 'Enviar estatísticas anônimas (país, idiomas, plataforma, erros, tempo de uso). Sem endereços de páginas, títulos de vídeos, palavras nem legendas.',
       settingsDetails: 'O que é enviado:\n• um ID de instalação anônimo e aleatório (não vinculado a você)\n• o país (o Google o determina pelo IP; o endereço IP em si não fica disponível nos relatórios)\n• os idiomas da interface, de aprendizado e de tradução\n• a versão da extensão e o navegador\n• o nome da plataforma em que as legendas foram abertas (YouTube, Netflix etc. ou «outra») e se as legendas foram carregadas ou o motivo da falha\n• o tempo de uso e os dias desde a instalação\nNunca são enviados: endereços de páginas ou sites, títulos de vídeos, palavras, legendas e traduções.'
+    },
+    translateSettings: {
+      engineCustom: 'Tradutor personalizado',
+      hintGoogle: 'Pela internet; com traduções alternativas e classes gramaticais.',
+      hintDevice: 'No dispositivo, sem internet (Chrome Translator); sem alternativas nem classes gramaticais.',
+      hintOpus: 'Modelo rápido no dispositivo para o par de idiomas escolhido (≈ 75–300 MB por par; não existe para todos os pares); sem alternativas nem classes gramaticais. Tem prioridade sobre o M2M100.',
+      hintM2m: 'Modelo universal no dispositivo (100 idiomas, incluindo alguns que o Chrome Translator não tem, p. ex. malaio); sem alternativas nem classes gramaticais.',
+      hintCustom: 'A tua própria API de tradução (no PC ou na rede): indica o endereço da API.',
+      modeScreen: 'Apenas segmentos visíveis no ecrã (e os seguintes ao rolar)',
+      modeAll: 'Todos os segmentos',
+      modeOff: 'Não traduzir',
+      statusUnsupported: 'Este navegador não suporta a Translator API (é preciso o Chrome 138+).',
+      statusUnavailable: 'Este par de idiomas não é suportado pelo Chrome Translator.',
+      statusDownloadable: 'O modelo deste par ainda não foi transferido.',
+      statusDownloading: 'O navegador está a transferir o modelo…',
+      modelReady: 'O modelo está pronto — a tradução funciona offline.',
+      pcConnectedNone: 'Ligado, mas nenhum motor está pronto ainda',
+      reasonSegments: 'Indisponível para segmentos: só os motores offline os traduzem.',
+      reasonDevice: 'Indisponível: o Chrome Translator não suporta este par de idiomas. Experimenta o opus-mt ou o M2M100.',
+      reasonDownloadFirst: 'Primeiro transfere o modelo abaixo.',
+      reasonOpusNone: 'Indisponível: não há modelo opus-mt para este par. Experimenta o M2M100.',
+      reasonM2mUnsupported: 'Indisponível: o M2M100 não suporta este par de idiomas.',
+      reasonAddApi: 'Primeiro adiciona o endereço da API abaixo.',
+      mainEngineTitle: (a, b) => `Motor principal · ${a} → ${b}`,
+      tabSegments: 'Segmentos',
+      opusSameLang: 'Escolhe idiomas diferentes para o original e a tradução.',
+      opusChecking: 'A verificar se existe um modelo para este par…',
+      opusReady: (a) => `O modelo ${a} está pronto — a tradução funciona offline.`,
+      opusNotDownloaded: (a) => `O modelo ${a} ainda não foi transferido (é transferido uma só vez).`,
+      opusNoModel: 'Não há modelo opus-mt para este par — usa o M2M100.',
+      m2mUnsupportedPair: 'Este par de idiomas não é suportado pelo M2M100.',
+      m2mNotDownloaded: 'O modelo ainda não foi transferido (≈ 630 MB, é transferido uma só vez).',
+      downloadingPct: (a) => `A transferir… ${a}%`,
+      deleteModel: 'Eliminar modelo',
+      apiAddress: 'Endereço da API',
+      apiAddressHint: 'URL completo, p. ex. http://192.168.0.5:11435/translate. A extensão envia um POST {text, source, target} e espera {main} ou {translation}.',
+      autoSwitched: 'O motor foi mudado automaticamente: o Google devolvia erros (possível bloqueio).',
+      restoreGoogle: 'Voltar ao Google',
+      pairNote: 'O par de idiomas altera-se na secção «Definições de idioma».',
+      chromeModelTitle: (a, b) => `Modelo do Chrome Translator · ${a} → ${b}`,
+      contextTitle: 'Contexto',
+      contextToggle: 'Traduzir com contexto (a palavra com a frase)',
+      contextToggleHint: 'O botão «Com contexto» na janela de tradução da palavra alterna a mesma opção. O contexto é usado pelo Chrome Translator; o Google traduz a palavra isoladamente.',
+      neighbors: 'Segmentos vizinhos para contexto',
+      neighborsHint: 'Quantos segmentos vizinhos de cada lado servem de contexto (requer «Traduzir com contexto»). 0 — sem contexto.',
+      segmentsTitle: 'Tradução de segmentos se a faixa não tiver tradução',
     }
   },
   translateFontSizePopup: {

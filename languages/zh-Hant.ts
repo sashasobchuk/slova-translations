@@ -772,7 +772,12 @@ export const zhHant: TranslationSchema = {
         insertSubmit: '新增',
         insertCancel: '取消',
         emptySubtitlesDomainDisabled: '在此分頁中未找到字幕。請嘗試啟用「顯示字幕」，重新載入頁面並再次打開字幕',
-        emptySubtitles: '在此分頁中未找到字幕'
+        emptySubtitles: '在此分頁中未找到字幕',
+        sourceNative: '在影片播放器中直接找到（文字軌道 <track>）',
+        sourceNetwork: '從頁面的網路請求中截取（.vtt / .srt / .ttml…）',
+        sourceManual: '手動貼上',
+        roleAutoHint: '角色已根據字幕語言自動判定',
+        extraTitle: '其他字幕'
       },
       translationPopup: {
         tatoeba: 'Tatoeba',
@@ -851,6 +856,15 @@ export const zhHant: TranslationSchema = {
         searchPlaceholder: '搜尋單字...',
         filterStudy: '學習中',
         filterCompleted: '已掌握',
+        sortLabel: '單字排序',
+        sortNew: '最新優先',
+        sortOld: '最早優先',
+        sortAz: 'A → Z',
+        sortZa: 'Z → A',
+        sortStudy: '「學習中」優先',
+        sortCompleted: '「已學會」優先',
+        showSource: '顯示來源',
+        showSourceHint: '在每個單字旁顯示字幕語境與影片連結'
       },
       tokenList: {
         empty: '未找到結果',
@@ -861,7 +875,9 @@ export const zhHant: TranslationSchema = {
           study: '學習中',
           completed: '已掌握',
         },
-
+        added: (a) => `新增於：${a}`,
+        interactions: (a) => `互動記錄（${a}）`,
+        alternativesAria: '備選譯文'
       },
       appDownloadQR: {
         title: '下載 Slova 到手機',
@@ -937,7 +953,10 @@ export const zhHant: TranslationSchema = {
           aiHintsTitle: '懸停時啟用/停用 AI 提示',
           aiHints: 'AI 提示',
           gpuAvailable: 'GPU 可用',
-          cpuMode: 'CPU 模式'
+          cpuMode: 'CPU 模式',
+          sourceLabel: 'AI 回答的來源',
+          sourceLocal: '本機',
+          sourceApi: '透過網際網路（API）'
         },
         models: {
           label: '模型',
@@ -955,14 +974,16 @@ export const zhHant: TranslationSchema = {
           placeholder: '向模型提問...'
         },
         promptTemplateLabel: '提示詞模板:',
-        promptHint: '可用變數: {word}, {context}, {language}'
+        promptHint: '可用變數: {word}, {context}, {language}',
+        explainer: '每次查詞時，彈窗中會使用 AI：給出結合語境的翻譯與該詞在句中的解釋。可在你的裝置上本機執行，也可透過線上服務（API）執行。'
       },
       translationSections: {
         alternatives: '替代項',
         groupedTokens: '分組詞條',
         otherUsages: '其他用法',
         tatoeba: 'Tatoeba',
-        tatoebaCount: 'Tatoeba示例數'
+        tatoebaCount: 'Tatoeba示例數',
+        textExamplesCount: '來自文字（字幕）的例句數量'
       },
       appearance: {
         presets: {
@@ -998,7 +1019,12 @@ export const zhHant: TranslationSchema = {
           original: '原文',
           translation: '譯文'
         },
-        preview: '預覽'
+        preview: '預覽',
+        ringLabel: '使用中項目周圍的圓環',
+        autoContrast: {
+          label: '背景自動對比度',
+          hint: '依文字顏色調整使用中行背景的顏色與濃度',
+        }
       },
       tokenEdit: {
         save: '儲存',
@@ -1027,7 +1053,40 @@ export const zhHant: TranslationSchema = {
         invertMouseWheel: {
           label: '反轉滑鼠滾輪',
           hint: '開啟 — 滾輪向自己滾動開啟單字彈窗，向外滾動關閉'
+        },
+        hideClippedRows: {
+          label: '隱藏被截斷的行',
+          hint: '部分超出清單頂部或底部的行，在完全放得下之前不會顯示',
+        },
+        autoScrollResume: {
+          label: '自動捲動恢復（秒）',
+          hint: '清單多少秒未捲動後重新開啟自動捲動。0 表示不重新開啟',
+          aria: '自動捲動恢復，秒',
         }
+      },
+      llmApi: {
+        services: '服務（透過網際網路）',
+        noKey: '無金鑰',
+        edit: '編輯',
+        remove: '刪除',
+        add: '+ 新增服務',
+        presetLabel: '服務範本',
+        presetPlaceholder: '範本…',
+        presetLocal: (a) => `${a}（本機）`,
+        name: '名稱',
+        url: '端點 URL',
+        needsKey: '需要 API 金鑰',
+        key: 'API 金鑰',
+        keySaved: '金鑰已儲存（輸入新金鑰可取代）',
+        extra: '額外請求欄位（JSON）',
+        extraPlaceholder: '額外請求欄位（JSON），例如 {"think": false}',
+        test: '測試請求',
+        testing: '正在測試請求…',
+        works: (a, b) => `✓ 正常（${a} 毫秒）：${b}`,
+        needUrlModel: '請填寫 URL 和模型',
+        saved: '已儲存',
+        confirmRemove: '刪除該服務？',
+        defaultName: '我的服務',
       }
     },
     sidePopup: {
@@ -1075,6 +1134,17 @@ export const zhHant: TranslationSchema = {
         knowDefault: '認識',
         knowSaved: '✓ 認識',
       },
+      engineTitle: '更換翻譯引擎（將開啟設定）',
+      engineOwn: '自訂',
+      loading: '載入中',
+      tabMeaning: '釋義',
+      tabUsages: '用法',
+      noOtherMeanings: '沒有其他釋義',
+      saveFailed: '無法儲存單字',
+      aiTag: '✦ 此語境下的 AI',
+      retryRequest: '重試請求',
+      aiSettingsTitle: 'LLM 設定',
+      aiSettingsAria: '開啟 LLM 設定'
     },
     subtitleOverlay: {
       loading: '正在載入字幕…',
@@ -1088,7 +1158,15 @@ export const zhHant: TranslationSchema = {
       editTranslation: '編輯翻譯',
       showSubtitles: '顯示字幕',
       hideSubtitles: '隱藏字幕',
-      toggleClickMode: '切換點擊模式'
+      toggleClickMode: '切換點擊模式',
+      passHoverStopHint: '點一下（或雙擊 Shift）切換：mix 模式在首次退出暫停之前，懸停時不會暫停',
+      thresholdDock: '使用中片段停靠的位置。上下拖曳；點一下可與觸發門檻合併',
+      thresholdTrigger: '自動捲動何時觸發：使用中片段一到這裡就觸發。上下拖曳；點一下可與停靠位置合併',
+      thresholdMerged: '停靠與觸發在同一位置。上下拖曳；點一下可分開',
+      resizeTitle: '調整大小',
+      autoScrollOn: '自動捲動已開啟（點一下關閉）',
+      autoScrollOff: '自動捲動已關閉（點一下開啟並回到目前片段）',
+      autoScrollCountdown: (a) => `自動捲動將在 ${a} 秒後恢復（點一下停止倒數）`
     },
     a11y: {
       popup: {
@@ -1499,6 +1577,52 @@ export const zhHant: TranslationSchema = {
       sectionTitle: '匿名統計',
       settingsLabel: '傳送匿名統計資料（國家、語言、平台、錯誤、使用時間）。不包含頁面網址、影片標題、單字和字幕。',
       settingsDetails: '傳送的內容：\n• 隨機的匿名安裝 ID（與你無關聯）\n• 國家（由 Google 根據 IP 判斷，報告中無法看到 IP 位址本身）\n• 介面語言、學習語言和翻譯語言\n• 擴充功能版本和瀏覽器\n• 開啟字幕的平台名稱（YouTube、Netflix 等或「其他」），以及字幕是否載入成功或失敗原因\n• 使用時間和安裝後的天數\n絕不傳送：頁面或網站網址、影片標題、單字、字幕、翻譯。'
+    },
+    translateSettings: {
+      engineCustom: '自訂翻譯器',
+      hintGoogle: '透過網路；提供備選譯文與詞性。',
+      hintDevice: '在裝置上執行，無需網路（Chrome Translator）；無備選譯文與詞性。',
+      hintOpus: '針對所選語言對的快速裝置端模型（每對約 75–300 MB，並非所有語言對都有）；無備選譯文與詞性。優先於 M2M100。',
+      hintM2m: '通用裝置端模型（100 種語言，包括 Chrome Translator 沒有的語言，如馬來語）；無備選譯文與詞性。',
+      hintCustom: '你自己的翻譯 API（在電腦或網路上）：設定 API 位址。',
+      modeScreen: '僅螢幕上可見的片段（捲動時繼續翻譯後面的）',
+      modeAll: '所有片段',
+      modeOff: '不翻譯',
+      statusUnsupported: '此瀏覽器不支援 Translator API（需要 Chrome 138+）。',
+      statusUnavailable: 'Chrome Translator 不支援此語言對。',
+      statusDownloadable: '此語言對的模型尚未下載。',
+      statusDownloading: '瀏覽器正在下載模型…',
+      modelReady: '模型已就緒——翻譯可離線使用。',
+      pcConnectedNone: '已連線，但還沒有就緒的引擎',
+      reasonSegments: '不適用於片段：片段只由離線引擎翻譯。',
+      reasonDevice: '不可用：Chrome Translator 不支援此語言對。試試 opus-mt 或 M2M100。',
+      reasonDownloadFirst: '請先下載下方的模型。',
+      reasonOpusNone: '不可用：此語言對沒有 opus-mt 模型。試試 M2M100。',
+      reasonM2mUnsupported: '不可用：M2M100 不支援此語言對。',
+      reasonAddApi: '請先在下方新增 API 位址。',
+      mainEngineTitle: (a, b) => `主引擎 · ${a} → ${b}`,
+      tabSegments: '片段',
+      opusSameLang: '請為原文和譯文選擇不同的語言。',
+      opusChecking: '正在檢查此語言對是否有模型…',
+      opusReady: (a) => `模型 ${a} 已就緒——翻譯可離線使用。`,
+      opusNotDownloaded: (a) => `模型 ${a} 尚未下載（僅需下載一次）。`,
+      opusNoModel: '此語言對沒有 opus-mt 模型——請使用 M2M100。',
+      m2mUnsupportedPair: 'M2M100 不支援此語言對。',
+      m2mNotDownloaded: '模型尚未下載（約 630 MB，僅需下載一次）。',
+      downloadingPct: (a) => `下載中… ${a}%`,
+      deleteModel: '刪除模型',
+      apiAddress: 'API 位址',
+      apiAddressHint: '完整 URL，例如 http://192.168.0.5:11435/translate。擴充功能會傳送 POST {text, source, target}，並期望回傳 {main} 或 {translation}。',
+      autoSwitched: '已自動切換引擎：Google 回傳錯誤（可能被封鎖）。',
+      restoreGoogle: '切換回 Google',
+      pairNote: '語言對可在「語言設定」部分變更。',
+      chromeModelTitle: (a, b) => `Chrome Translator 模型 · ${a} → ${b}`,
+      contextTitle: '上下文',
+      contextToggle: '結合上下文翻譯（單字連同句子）',
+      contextToggleHint: '單字翻譯視窗中的「結合上下文」按鈕會切換同一設定。Chrome Translator 會使用上下文；Google 單獨翻譯單字。',
+      neighbors: '作為上下文的相鄰片段數',
+      neighborsHint: '每側使用多少個相鄰片段作為上下文（需要開啟「結合上下文翻譯」）。0 表示不使用上下文。',
+      segmentsTitle: '軌道沒有譯文時的片段翻譯',
     }
   },
   translateFontSizePopup: {

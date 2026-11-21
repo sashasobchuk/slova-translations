@@ -770,7 +770,12 @@ export const vi: TranslationSchema = {
         insertSubmit: 'Thêm',
         insertCancel: 'Hủy',
         emptySubtitlesDomainDisabled: 'Không tìm thấy phụ đề trên thẻ này. Hãy thử bật \'hiển thị phụ đề\', tải lại trang và mở lại phụ đề',
-        emptySubtitles: 'Không tìm thấy phụ đề trên thẻ này'
+        emptySubtitles: 'Không tìm thấy phụ đề trên thẻ này',
+        sourceNative: 'Tìm thấy ngay trong trình phát video (track văn bản <track>)',
+        sourceNetwork: 'Bắt được từ yêu cầu mạng của trang (.vtt / .srt / .ttml…)',
+        sourceManual: 'Dán thủ công',
+        roleAutoHint: 'Vai trò được xác định tự động theo ngôn ngữ phụ đề',
+        extraTitle: 'Phụ đề bổ sung'
       },
       translationPopup: {
         tatoeba: 'Tatoeba',
@@ -849,6 +854,15 @@ export const vi: TranslationSchema = {
         searchPlaceholder: 'Tìm kiếm từ...',
         filterStudy: 'Đang học',
         filterCompleted: 'Đã học',
+        sortLabel: 'Sắp xếp từ',
+        sortNew: 'Mới nhất trước',
+        sortOld: 'Cũ nhất trước',
+        sortAz: 'A → Z',
+        sortZa: 'Z → A',
+        sortStudy: '«Đang học» trước',
+        sortCompleted: '«Đã học» trước',
+        showSource: 'Hiện nguồn',
+        showSourceHint: 'Ngữ cảnh từ phụ đề và liên kết tới video bên cạnh mỗi từ'
       },
       tokenList: {
         empty: 'Không tìm thấy kết quả',
@@ -859,6 +873,9 @@ export const vi: TranslationSchema = {
           study: 'đang học',
           completed: 'đã học',
         },
+        added: (a) => `Đã thêm: ${a}`,
+        interactions: (a) => `Tương tác (${a})`,
+        alternativesAria: 'Bản dịch thay thế'
       },
       appDownloadQR: {
         title: 'Tải Slova về điện thoại',
@@ -934,7 +951,10 @@ export const vi: TranslationSchema = {
           aiHintsTitle: 'Bật/tắt gợi ý AI khi di chuột',
           aiHints: 'Gợi ý AI',
           gpuAvailable: 'GPU có sẵn',
-          cpuMode: 'Chế độ CPU'
+          cpuMode: 'Chế độ CPU',
+          sourceLabel: 'Lấy câu trả lời AI từ đâu',
+          sourceLocal: 'Cục bộ',
+          sourceApi: 'Qua internet (API)'
         },
         models: {
           label: 'Mô hình',
@@ -952,14 +972,16 @@ export const vi: TranslationSchema = {
           placeholder: 'Câu hỏi cho mô hình...'
         },
         promptTemplateLabel: 'Mẫu prompt:',
-        promptHint: 'Các biến có sẵn: {word}, {context}, {language}'
+        promptHint: 'Các biến có sẵn: {word}, {context}, {language}',
+        explainer: 'AI được dùng trong cửa sổ bật lên khi tra từng từ: cho bản dịch theo ngữ cảnh và giải thích từ trong câu. Hoạt động cục bộ trên thiết bị của bạn hoặc qua dịch vụ trực tuyến (API).'
       },
       translationSections: {
         alternatives: 'Các lựa chọn thay thế',
         groupedTokens: 'Các token được nhóm',
         otherUsages: 'Cách dùng khác',
         tatoeba: 'Tatoeba',
-        tatoebaCount: 'Số lượng ví dụ Tatoeba'
+        tatoebaCount: 'Số lượng ví dụ Tatoeba',
+        textExamplesCount: 'Số ví dụ từ văn bản (phụ đề)'
       },
       appearance: {
         presets: {
@@ -995,7 +1017,12 @@ export const vi: TranslationSchema = {
           original: 'Bản gốc',
           translation: 'Bản dịch'
         },
-        preview: 'Xem trước'
+        preview: 'Xem trước',
+        ringLabel: 'Vòng quanh mục đang hoạt động',
+        autoContrast: {
+          label: 'Tự động tương phản nền',
+          hint: 'Điều chỉnh màu và độ đậm nền của dòng đang hoạt động theo màu chữ',
+        }
       },
       tokenEdit: {
         save: 'Lưu',
@@ -1024,7 +1051,40 @@ export const vi: TranslationSchema = {
         invertMouseWheel: {
           label: 'Đảo ngược con lăn chuột',
           hint: 'Bật — lăn chuột về phía bạn để mở cửa sổ từ, lăn ra xa để đóng'
+        },
+        hideClippedRows: {
+          label: 'Ẩn các dòng bị cắt',
+          hint: 'Dòng bị tràn một phần ra khỏi đầu hoặc cuối danh sách sẽ không hiển thị cho đến khi vừa hoàn toàn',
+        },
+        autoScrollResume: {
+          label: 'Tự cuộn tiếp tục sau, giây',
+          hint: 'Sau bao nhiêu giây không cuộn danh sách thì tự cuộn bật lại. 0 — không bật lại',
+          aria: 'Tự cuộn tiếp tục sau, giây',
         }
+      },
+      llmApi: {
+        services: 'Dịch vụ (qua internet)',
+        noKey: 'chưa có khóa',
+        edit: 'Chỉnh sửa',
+        remove: 'Xóa',
+        add: '+ Thêm dịch vụ',
+        presetLabel: 'Mẫu dịch vụ',
+        presetPlaceholder: 'Mẫu…',
+        presetLocal: (a) => `${a} (cục bộ)`,
+        name: 'Tên',
+        url: 'URL điểm cuối',
+        needsKey: 'Cần khóa API',
+        key: 'Khóa API',
+        keySaved: 'Đã lưu khóa (nhập khóa mới để thay thế)',
+        extra: 'Trường yêu cầu bổ sung (JSON)',
+        extraPlaceholder: 'Trường yêu cầu bổ sung (JSON), ví dụ {"think": false}',
+        test: 'Kiểm tra yêu cầu',
+        testing: 'Đang kiểm tra yêu cầu…',
+        works: (a, b) => `✓ Hoạt động (${a} ms): ${b}`,
+        needUrlModel: 'Hãy nhập URL và mô hình',
+        saved: 'Đã lưu',
+        confirmRemove: 'Xóa dịch vụ?',
+        defaultName: 'Dịch vụ của tôi',
       }
     },
 
@@ -1073,6 +1133,17 @@ export const vi: TranslationSchema = {
         knowDefault: 'Đã biết',
         knowSaved: '✓ Đã biết',
       },
+      engineTitle: 'Đổi công cụ dịch (mở cài đặt)',
+      engineOwn: 'Tùy chỉnh',
+      loading: 'Đang tải',
+      tabMeaning: 'Nghĩa',
+      tabUsages: 'Cách dùng',
+      noOtherMeanings: 'Không có nghĩa khác',
+      saveFailed: 'Không thể lưu từ',
+      aiTag: '✦ AI trong ngữ cảnh này',
+      retryRequest: 'Thử lại yêu cầu',
+      aiSettingsTitle: 'Cài đặt LLM',
+      aiSettingsAria: 'Mở cài đặt LLM'
     }, subtitleOverlay: {
       loading: 'Đang tải phụ đề…',
       errorPrefix: 'Lỗi',
@@ -1085,7 +1156,15 @@ export const vi: TranslationSchema = {
       editTranslation: 'Chỉnh sửa bản dịch',
       showSubtitles: 'Hiển thị phụ đề',
       hideSubtitles: 'Ẩn phụ đề',
-      toggleClickMode: 'Chuyển đổi chế độ nhấp'
+      toggleClickMode: 'Chuyển đổi chế độ nhấp',
+      passHoverStopHint: 'Nhấp (hoặc nhấn đúp Shift) để bật/tắt: mix không tạm dừng khi rê chuột cho đến lần thoát khỏi tạm dừng đầu tiên',
+      thresholdDock: 'Nơi đoạn đang hoạt động được neo vào. Kéo lên/xuống; nhấp để gộp với ngưỡng kích hoạt',
+      thresholdTrigger: 'Khi nào tự cuộn kích hoạt: ngay khi đoạn đang hoạt động chạm tới đây. Kéo lên/xuống; nhấp để gộp với vị trí neo',
+      thresholdMerged: 'Vị trí neo và kích hoạt ở cùng một chỗ. Kéo lên/xuống; nhấp để tách ra',
+      resizeTitle: 'Đổi kích thước',
+      autoScrollOn: 'Tự cuộn đang bật (nhấp để tắt)',
+      autoScrollOff: 'Tự cuộn đang tắt (nhấp để bật và quay về đoạn hiện tại)',
+      autoScrollCountdown: (a) => `Tự cuộn sẽ tiếp tục sau ${a} giây (nhấp để dừng đếm ngược)`
     },
     a11y: {
       popup: {
@@ -1496,6 +1575,52 @@ export const vi: TranslationSchema = {
       sectionTitle: 'Thống kê ẩn danh',
       settingsLabel: 'Gửi thống kê ẩn danh (quốc gia, ngôn ngữ, nền tảng, lỗi, thời gian sử dụng). Không gửi địa chỉ trang, tiêu đề video, từ hay phụ đề.',
       settingsDetails: 'Dữ liệu được gửi:\n• mã cài đặt ẩn danh ngẫu nhiên (không liên kết với bạn)\n• quốc gia (Google xác định từ IP; bản thân địa chỉ IP không có trong báo cáo)\n• ngôn ngữ giao diện, ngôn ngữ học và ngôn ngữ dịch\n• phiên bản tiện ích và trình duyệt\n• tên nền tảng nơi phụ đề được mở (YouTube, Netflix, v.v. hoặc “khác”), và phụ đề đã tải được hay lý do thất bại\n• thời gian sử dụng và số ngày kể từ khi cài đặt\nKhông bao giờ gửi: địa chỉ trang hoặc trang web, tiêu đề video, từ, phụ đề, bản dịch.'
+    },
+    translateSettings: {
+      engineCustom: 'Trình dịch tùy chỉnh',
+      hintGoogle: 'Qua mạng; có bản dịch thay thế và từ loại.',
+      hintDevice: 'Trên thiết bị, không cần mạng (Chrome Translator); không có bản dịch thay thế và từ loại.',
+      hintOpus: 'Mô hình nhanh trên thiết bị cho cặp ngôn ngữ đã chọn (≈ 75–300 MB mỗi cặp; không có cho mọi cặp); không có bản dịch thay thế và từ loại. Ưu tiên hơn M2M100.',
+      hintM2m: 'Mô hình đa năng trên thiết bị (100 ngôn ngữ, gồm cả những ngôn ngữ Chrome Translator không có, vd. tiếng Mã Lai); không có bản dịch thay thế và từ loại.',
+      hintCustom: 'API dịch của riêng bạn (trên PC hoặc trong mạng): hãy nhập địa chỉ API.',
+      modeScreen: 'Chỉ các đoạn hiển thị trên màn hình (và các đoạn tiếp theo khi cuộn)',
+      modeAll: 'Tất cả các đoạn',
+      modeOff: 'Không dịch',
+      statusUnsupported: 'Trình duyệt này không hỗ trợ Translator API (cần Chrome 138+).',
+      statusUnavailable: 'Cặp ngôn ngữ này không được Chrome Translator hỗ trợ.',
+      statusDownloadable: 'Mô hình cho cặp này chưa được tải xuống.',
+      statusDownloading: 'Trình duyệt đang tải mô hình xuống…',
+      modelReady: 'Mô hình đã sẵn sàng — bản dịch hoạt động ngoại tuyến.',
+      pcConnectedNone: 'Đã kết nối, nhưng chưa có công cụ nào sẵn sàng',
+      reasonSegments: 'Không khả dụng cho các đoạn: chỉ công cụ ngoại tuyến mới dịch chúng.',
+      reasonDevice: 'Không khả dụng: Chrome Translator không hỗ trợ cặp ngôn ngữ này. Hãy thử opus-mt hoặc M2M100.',
+      reasonDownloadFirst: 'Hãy tải mô hình bên dưới xuống trước.',
+      reasonOpusNone: 'Không khả dụng: không có mô hình opus-mt cho cặp này. Hãy thử M2M100.',
+      reasonM2mUnsupported: 'Không khả dụng: M2M100 không hỗ trợ cặp ngôn ngữ này.',
+      reasonAddApi: 'Hãy thêm địa chỉ API bên dưới trước.',
+      mainEngineTitle: (a, b) => `Công cụ chính · ${a} → ${b}`,
+      tabSegments: 'Các đoạn',
+      opusSameLang: 'Hãy chọn ngôn ngữ gốc và ngôn ngữ dịch khác nhau.',
+      opusChecking: 'Đang kiểm tra xem có mô hình cho cặp này không…',
+      opusReady: (a) => `Mô hình ${a} đã sẵn sàng — bản dịch hoạt động ngoại tuyến.`,
+      opusNotDownloaded: (a) => `Mô hình ${a} chưa được tải xuống (chỉ tải một lần).`,
+      opusNoModel: 'Không có mô hình opus-mt cho cặp này — hãy dùng M2M100.',
+      m2mUnsupportedPair: 'Cặp ngôn ngữ này không được M2M100 hỗ trợ.',
+      m2mNotDownloaded: 'Mô hình chưa được tải xuống (≈ 630 MB, chỉ tải một lần).',
+      downloadingPct: (a) => `Đang tải xuống… ${a}%`,
+      deleteModel: 'Xóa mô hình',
+      apiAddress: 'Địa chỉ API',
+      apiAddressHint: 'URL đầy đủ, ví dụ http://192.168.0.5:11435/translate. Tiện ích gửi POST {text, source, target} và chờ {main} hoặc {translation}.',
+      autoSwitched: 'Công cụ đã được chuyển tự động: Google trả về lỗi (có thể bị chặn).',
+      restoreGoogle: 'Quay lại Google',
+      pairNote: 'Cặp ngôn ngữ được đổi trong mục «Cài đặt ngôn ngữ».',
+      chromeModelTitle: (a, b) => `Mô hình Chrome Translator · ${a} → ${b}`,
+      contextTitle: 'Ngữ cảnh',
+      contextToggle: 'Dịch kèm ngữ cảnh (từ cùng câu chứa nó)',
+      contextToggleHint: 'Nút «Kèm ngữ cảnh» trong cửa sổ dịch từ cũng bật/tắt mục này. Ngữ cảnh được Chrome Translator sử dụng; Google dịch từ riêng lẻ.',
+      neighbors: 'Số đoạn lân cận làm ngữ cảnh',
+      neighborsHint: 'Số đoạn lân cận ở mỗi phía được dùng làm ngữ cảnh (cần bật «Dịch kèm ngữ cảnh»). 0 — không dùng ngữ cảnh.',
+      segmentsTitle: 'Dịch các đoạn khi bản phụ đề không có bản dịch',
     }
   },
   translateFontSizePopup: {

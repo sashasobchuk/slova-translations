@@ -764,7 +764,12 @@ export const pnb: TranslationSchema = {
         insertSubmit: 'شامل کرو',
         insertCancel: 'منسوخ کرو',
         emptySubtitlesDomainDisabled: 'اس ٹیب تے کوئی سب ٹائٹل نہیں ملے۔ \'سب ٹائٹل دکھاؤ\' فعال کرن دی کوشش کرو، صفحہ ری لوڈ کرو تے دوبارہ سب ٹائٹل کھولو',
-        emptySubtitles: 'اس ٹیب تے کوئی سب ٹائٹل نہیں ملے۔'
+        emptySubtitles: 'اس ٹیب تے کوئی سب ٹائٹل نہیں ملے۔',
+        sourceNative: 'ویڈیو پلیئر وچ ای لبھیا (ٹیکسٹ ٹریک <track>)',
+        sourceNetwork: 'صفحے دی نیٹ ورک درخواست توں پھڑیا گیا (.vtt / .srt / .ttml…)',
+        sourceManual: 'ہتھ نال پیسٹ کیتا',
+        roleAutoHint: 'کردار سب ٹائٹل دی زبان مطابق آپے طے ہویا',
+        extraTitle: 'وادھو سب ٹائٹل'
       },
       translationPopup: {
         tatoeba: 'ٹیٹوبا (Tatoeba)',
@@ -843,6 +848,15 @@ export const pnb: TranslationSchema = {
         searchPlaceholder: 'لفظ کھوجو...',
         filterStudy: 'سکھ رہے آں',
         filterCompleted: 'سکھیا ہویا',
+        sortLabel: 'لفظاں دی ترتیب',
+        sortNew: 'نویں پہلاں',
+        sortOld: 'پرانے پہلاں',
+        sortAz: 'A → Z',
+        sortZa: 'Z → A',
+        sortStudy: 'پہلاں «سکھ رہیا»',
+        sortCompleted: 'پہلاں «سکھ لیا»',
+        showSource: 'ذریعہ وکھاؤ',
+        showSourceHint: 'ہر لفظ کول سب ٹائٹل دا سیاق تے ویڈیو دا لنک'
       },
       tokenList: {
         empty: 'کجھ نہیں ملیا',
@@ -853,6 +867,9 @@ export const pnb: TranslationSchema = {
           study: 'سکھ رہیا ہاں',
           completed: 'سکھ لیا',
         },
+        added: (a) => `شامل کیتا: ${a}`,
+        interactions: (a) => `تعاملات (${a})`,
+        alternativesAria: 'متبادل ترجمے'
       },
       appDownloadQR: {
         title: 'فون تے Slova ڈاؤن لوڈ کرو',
@@ -928,7 +945,10 @@ export const pnb: TranslationSchema = {
           aiHintsTitle: 'ਹੋਵਰ \'ਤੇ AI ਸੁਝਾਅ ਚਾਲੂ/ਬੰਦ ਕਰੋ',
           aiHints: 'AI ਸੁਝਾਅ',
           gpuAvailable: 'GPU ਉਪਲਬਧ ਹੈ',
-          cpuMode: 'ਸੀਪੀਯੂ ਮੋਡ'
+          cpuMode: 'ਸੀਪੀਯੂ ਮੋਡ',
+          sourceLabel: 'AI دے جواب کتھوں لینے نیں',
+          sourceLocal: 'مقامی',
+          sourceApi: 'نیٹ راہیں (API)'
         },
         models: {
           label: 'ਮਾਡਲ',
@@ -946,14 +966,16 @@ export const pnb: TranslationSchema = {
           placeholder: 'ਮਾਡਲ ਲਈ ਸਵਾਲ...'
         },
         promptTemplateLabel: 'پرامپٹ ٹیمپلیٹ:',
-        promptHint: 'دستیاب متغیرات: {word}, {context}, {language}'
+        promptHint: 'دستیاب متغیرات: {word}, {context}, {language}',
+        explainer: 'ہر لفظ لبھن ویلے پاپ اپ وچ AI ورتیا جاندا اے: جملے وچ لفظ دا سیاق والا ترجمہ تے وضاحت دیندا اے۔ ایہہ تہاڈی ڈیوائس تے مقامی یا نیٹ سروس (API) راہیں چلدا اے۔'
       },
       translationSections: {
         alternatives: 'متبادل',
         groupedTokens: 'گروپ کیتے گئے ٹوکن',
         otherUsages: 'ہور استعمال',
         tatoeba: 'Tatoeba',
-        tatoebaCount: 'Tatoeba مثالوں کی تعداد'
+        tatoebaCount: 'Tatoeba مثالوں کی تعداد',
+        textExamplesCount: 'ٹیکسٹ (سب ٹائٹل) وچوں مثالاں دی گنتی'
       },
       appearance: {
         presets: {
@@ -989,7 +1011,12 @@ export const pnb: TranslationSchema = {
           original: 'اصل',
           translation: 'ترجمہ'
         },
-        preview: 'پیش نظارہ'
+        preview: 'پیش نظارہ',
+        ringLabel: 'ایکٹو دے آل دوالے چھلا',
+        autoContrast: {
+          label: 'پس منظر دا آٹو کنٹراسٹ',
+          hint: 'ایکٹو لیک دے پس منظر دا رنگ تے گاڑھاپن ٹیکسٹ دے رنگ مطابق چنیندا اے',
+        }
       },
       tokenEdit: {
         save: 'محفوظ کرو',
@@ -1018,7 +1045,40 @@ export const pnb: TranslationSchema = {
         invertMouseWheel: {
           label: 'ماؤس وہیل الٹاؤ',
           hint: 'چالو — وہیل نوں اپنی ول گھمان نال لفظ دا پاپ اپ کھلدا اے، دور گھمان نال بند ہوندا اے'
+        },
+        hideClippedRows: {
+          label: 'کٹیاں لیکھاں لکاؤ',
+          hint: 'جیہڑی لیک لسٹ دے اتے یا تھلے توں تھوڑی باہر جاندی اے اوہ پوری پیندی تک نہیں دسدی',
+        },
+        autoScrollResume: {
+          label: 'آٹو سکرول واپسی، سیکنڈ',
+          hint: 'لسٹ سکرول کیتے بنا کنے سیکنڈ بعد آٹو سکرول فیر چالو ہووے۔ 0 — چالو نہ ہووے',
+          aria: 'آٹو سکرول واپسی، سیکنڈ',
         }
+      },
+      llmApi: {
+        services: 'سروساں (نیٹ راہیں)',
+        noKey: 'کنجی نہیں',
+        edit: 'ایڈٹ کرو',
+        remove: 'مٹاؤ',
+        add: '+ سروس شامل کرو',
+        presetLabel: 'سروس ٹیمپلیٹ',
+        presetPlaceholder: 'ٹیمپلیٹ…',
+        presetLocal: (a) => `${a} (مقامی)`,
+        name: 'ناں',
+        url: 'اینڈپوائنٹ URL',
+        needsKey: 'API کنجی لوڑیندی اے',
+        key: 'API کنجی',
+        keySaved: 'کنجی محفوظ ہو گئی (بدلن لئی نویں پاؤ)',
+        extra: 'درخواست دے وادھو خانے (JSON)',
+        extraPlaceholder: 'درخواست دے وادھو خانے (JSON)، جیویں {"think": false}',
+        test: 'درخواست ٹیسٹ کرو',
+        testing: 'درخواست ٹیسٹ ہو رہی اے…',
+        works: (a, b) => `✓ چلدا اے (${a} ms): ${b}`,
+        needUrlModel: 'URL تے ماڈل دسو',
+        saved: 'محفوظ ہو گیا',
+        confirmRemove: 'سروس مٹاؤ؟',
+        defaultName: 'میری سروس',
       }
     },
 
@@ -1067,6 +1127,17 @@ export const pnb: TranslationSchema = {
         knowDefault: 'پتہ ہے',
         knowSaved: '✓ پتہ ہے',
       },
+      engineTitle: 'ترجمے دا انجن بدلو (سیٹنگ کھولے گا)',
+      engineOwn: 'اپنا',
+      loading: 'لوڈ ہو رہیا اے',
+      tabMeaning: 'مطلب',
+      tabUsages: 'ورتوں',
+      noOtherMeanings: 'ہور کوئی مطلب نہیں',
+      saveFailed: 'لفظ محفوظ نہیں ہو سکیا',
+      aiTag: '✦ اس سیاق وچ AI',
+      retryRequest: 'درخواست دوبارہ کرو',
+      aiSettingsTitle: 'LLM سیٹنگ',
+      aiSettingsAria: 'LLM سیٹنگ کھولو'
     }, subtitleOverlay: {
       loading: 'سب ٹائٹل لوڈ ہو رہے نیں…',
       errorPrefix: 'غلطی',
@@ -1079,7 +1150,15 @@ export const pnb: TranslationSchema = {
       editTranslation: 'ترجمہ میں ترمیم',
       showSubtitles: 'سبٹائٹل دکھائیں',
       hideSubtitles: 'سبٹائٹل چھپائیں',
-      toggleClickMode: 'کلک موڈ ٹوگل کریں'
+      toggleClickMode: 'کلک موڈ ٹوگل کریں',
+      passHoverStopHint: 'کلک (یا دوہرا Shift) چالو/بند کردا اے: mix پہلی واری وقفے توں نکلن تیک ہور تے وقفہ نہیں کردا',
+      thresholdDock: 'ایکٹو حصہ کتھے ٹکدا اے۔ اُتے/تھلے کھچو؛ کلک نال ٹرگر حد نال رلدا اے',
+      thresholdTrigger: 'آٹو سکرول کدوں چلدا اے: جدوں ایکٹو حصہ ایتھے پجدا اے۔ اُتے/تھلے کھچو؛ کلک نال ڈاک نال رلدا اے',
+      thresholdMerged: 'ڈاک تے ٹرگر اکو تھاں تے نیں۔ اُتے/تھلے کھچو؛ کلک نال وکھ ہو جاندے نیں',
+      resizeTitle: 'سائز بدلو',
+      autoScrollOn: 'آٹو سکرول چالو اے (بند کرن لئی کلک کرو)',
+      autoScrollOff: 'آٹو سکرول بند اے (چالو کر کے موجودہ حصے تے پرتن لئی کلک کرو)',
+      autoScrollCountdown: (a) => `آٹو سکرول ${a} سیکنڈ بعد واپس آوے گا (گنتی روکن لئی کلک کرو)`
     },
     a11y: {
       popup: {
@@ -1490,6 +1569,52 @@ export const pnb: TranslationSchema = {
       sectionTitle: 'گمنام اعداد و شمار',
       settingsLabel: 'گمنام اعداد و شمار بھیجو (ملک، زباناں، پلیٹ فارم، غلطیاں، ورتوں دا ویلا)۔ صفحیاں دے پتے، ویڈیو دے عنوان، لفظ یا سب ٹائٹل نہیں بھیجے جاندے۔',
       settingsDetails: 'جو بھیجیا جاندا اے:\n• اک بے ترتیب گمنام انسٹالیشن آئی ڈی (تہاڈے نال جڑی نہیں)\n• ملک (Google اینوں IP توں طے کردا اے؛ IP پتہ آپ رپورٹاں وچ نہیں ہوندا)\n• انٹرفیس، سکھن تے ترجمے دیاں زباناں\n• ایکسٹینشن دا ورژن تے براؤزر\n• اوس پلیٹ فارم دا ناں جتھے سب ٹائٹل کھولے گئے (YouTube، Netflix وغیرہ یا “ہور”)، تے سب ٹائٹل لوڈ ہوئے یا ناکامی دی وجہ\n• ورتوں دا ویلا تے انسٹالیشن توں دناں دی گنتی\nکدی نہیں بھیجیا جاندا: صفحیاں یا سائٹاں دے پتے، ویڈیو دے عنوان، لفظ، سب ٹائٹل، ترجمے۔'
+    },
+    translateSettings: {
+      engineCustom: 'اپنا ترجمہ کار',
+      hintGoogle: 'نیٹ راہیں؛ متبادل ترجمے تے الفاظ دیاں قسماں ہین۔',
+      hintDevice: 'ڈیوائس تے بنا نیٹ (Chrome Translator)؛ متبادل تے الفاظ دیاں قسماں نہیں۔',
+      hintOpus: 'چنی ہوئی زباناں دی جوڑی لئی ڈیوائس تے تیز ماڈل (ہر جوڑی ≈ 75–300 MB؛ ہر جوڑی لئی نہیں)؛ متبادل تے الفاظ دیاں قسماں نہیں۔ M2M100 تے ترجیح رکھدا اے۔',
+      hintM2m: 'ڈیوائس تے عالمی ماڈل (100 زباناں، او وی جیہڑیاں Chrome Translator وچ نہیں، جیویں ملائی)؛ متبادل تے الفاظ دیاں قسماں نہیں۔',
+      hintCustom: 'تہاڈا اپنا ترجمے دا API (پی سی تے یا نیٹ ورک وچ): API دا پتہ دیو۔',
+      modeScreen: 'صرف سکرین تے دسدے حصے (تے سکرول کرن تے اگلے)',
+      modeAll: 'سارے حصے',
+      modeOff: 'ترجمہ نہ کرو',
+      statusUnsupported: 'ایہہ براؤزر Translator API نوں سپورٹ نہیں کردا (Chrome 138+ چاہیدا اے)۔',
+      statusUnavailable: 'ایہہ زباناں دی جوڑی Chrome Translator وچ سپورٹ نہیں ہندی۔',
+      statusDownloadable: 'اس جوڑی دا ماڈل ہالے ڈاؤنلوڈ نہیں ہویا۔',
+      statusDownloading: 'براؤزر ماڈل ڈاؤنلوڈ کر رہیا اے…',
+      modelReady: 'ماڈل تیار اے — ترجمہ آف لائن چلدا اے۔',
+      pcConnectedNone: 'جڑ گیا، پر کوئی انجن ہالے تیار نہیں',
+      reasonSegments: 'حصیاں لئی نہیں: ایہناں نوں صرف آف لائن انجن ترجمہ کردے نیں۔',
+      reasonDevice: 'نہیں اے: Chrome Translator ایہہ زباناں دی جوڑی سپورٹ نہیں کردا۔ opus-mt یا M2M100 آزماؤ۔',
+      reasonDownloadFirst: 'پہلاں تھلے والا ماڈل ڈاؤنلوڈ کرو۔',
+      reasonOpusNone: 'نہیں اے: اس جوڑی لئی opus-mt ماڈل نہیں۔ M2M100 آزماؤ۔',
+      reasonM2mUnsupported: 'نہیں اے: M2M100 ایہہ زباناں دی جوڑی سپورٹ نہیں کردا۔',
+      reasonAddApi: 'پہلاں تھلے API دا پتہ پاؤ۔',
+      mainEngineTitle: (a, b) => `مین انجن · ${a} → ${b}`,
+      tabSegments: 'حصے',
+      opusSameLang: 'اصل تے ترجمے لئی وکھو وکھ زباناں چنو۔',
+      opusChecking: 'چیک کر رہیا واں کہ اس جوڑی لئی ماڈل اے کہ نہیں…',
+      opusReady: (a) => `ماڈل ${a} تیار اے — ترجمہ آف لائن چلدا اے۔`,
+      opusNotDownloaded: (a) => `ماڈل ${a} ہالے ڈاؤنلوڈ نہیں ہویا (اک واری ڈاؤنلوڈ ہندا اے)۔`,
+      opusNoModel: 'اس جوڑی لئی opus-mt ماڈل نہیں — M2M100 ورتو۔',
+      m2mUnsupportedPair: 'ایہہ زباناں دی جوڑی M2M100 وچ سپورٹ نہیں ہندی۔',
+      m2mNotDownloaded: 'ماڈل ہالے ڈاؤنلوڈ نہیں ہویا (≈ 630 MB، اک واری ڈاؤنلوڈ ہندا اے)۔',
+      downloadingPct: (a) => `ڈاؤنلوڈ ہو رہیا اے… ${a}%`,
+      deleteModel: 'ماڈل مٹاؤ',
+      apiAddress: 'API دا پتہ',
+      apiAddressHint: 'پورا URL، جیویں http://192.168.0.5:11435/translate۔ ایکسٹینشن POST {text, source, target} گھلدا اے تے {main} یا {translation} دی اُمید رکھدا اے۔',
+      autoSwitched: 'انجن آپے بدل گیا: Google غلطیاں دے رہیا سی (بلاک ہو سکدا اے)۔',
+      restoreGoogle: 'Google تے واپس جاؤ',
+      pairNote: 'زباناں دی جوڑی «زباناں دی سیٹنگ» حصے وچ بدلی جاندی اے۔',
+      chromeModelTitle: (a, b) => `Chrome Translator ماڈل · ${a} → ${b}`,
+      contextTitle: 'سیاق',
+      contextToggle: 'سیاق نال ترجمہ کرو (لفظ جملے نال)',
+      contextToggleHint: 'لفظ دے ترجمے والی ونڈو دا «سیاق نال» بٹن وی ایہو بدلدا اے۔ سیاق Chrome Translator ورتدا اے؛ Google لفظ نوں وکھ ترجمہ کردا اے۔',
+      neighbors: 'سیاق لئی نال دے حصے',
+      neighborsHint: 'ہر پاسیوں کنے نال دے حصے سیاق وجوں ورتے جان («سیاق نال ترجمہ کرو» لوڑیندا اے)۔ 0 — سیاق نہیں۔',
+      segmentsTitle: 'جے ٹریک وچ ترجمہ نہ ہووے تے حصیاں دا ترجمہ',
     }
   },
   translateFontSizePopup: {

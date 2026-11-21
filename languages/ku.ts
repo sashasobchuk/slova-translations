@@ -753,7 +753,12 @@ export const ku: TranslationSchema = {
         insertSubmit: 'Zêde bike',
         insertCancel: 'Betal bike',
         emptySubtitlesDomainDisabled: 'Pênaseya jêran li ser vê tabê nehat dîtin. Hewl bidin ku \'jêran nîşan bide\' çalaki bikin, rûpelê ji nû ve bar bikin û dîsa jêran vekin',
-        emptySubtitles: 'Li ser vê tabê ti jêren nehatin dîtin'
+        emptySubtitles: 'Li ser vê tabê ti jêren nehatin dîtin',
+        sourceNative: 'Di lêdera vîdyoyê bi xwe de hat dîtin (traka nivîsê <track>)',
+        sourceNetwork: 'Ji daxwaza torê ya rûpelê hat girtin (.vtt / .srt / .ttml…)',
+        sourceManual: 'Bi destî hat pêvekirin',
+        roleAutoHint: 'Rol bi awayekî otomatîk li gorî zimanê jêrnivîsê hate diyar kirin',
+        extraTitle: 'Jêrnivîsên zêde'
       },
       translationPopup: {
         tatoeba: 'Tatoeba',
@@ -832,6 +837,15 @@ export const ku: TranslationSchema = {
         searchPlaceholder: 'Li peyvan bigere...',
         filterStudy: 'Di fêrbûnê de',
         filterCompleted: 'Fêrbûyî',
+        sortLabel: 'Rêzkirina peyvan',
+        sortNew: 'Yên nû pêşî',
+        sortOld: 'Yên kevn pêşî',
+        sortAz: 'A → Z',
+        sortZa: 'Z → A',
+        sortStudy: 'Pêşî «tê hînbûn»',
+        sortCompleted: 'Pêşî «hatiye hînbûn»',
+        showSource: 'Çavkaniyê nîşan bide',
+        showSourceHint: 'Çarçoveya jêrnivîsê û girêdana vîdyoyê li kêleka her peyvê'
       },
       tokenList: {
         empty: 'Tişt nehat dîtin',
@@ -842,6 +856,9 @@ export const ku: TranslationSchema = {
           study: 'di hînbûnê de',
           completed: 'fêrbûyî',
         },
+        added: (a) => `Hat zêdekirin: ${a}`,
+        interactions: (a) => `Têkilî (${a})`,
+        alternativesAria: 'Wergerên alternatîf'
       },
       appDownloadQR: {
         title: 'Slova daxîne ser telefonê',
@@ -917,7 +934,10 @@ export const ku: TranslationSchema = {
           aiHintsTitle: 'Tiştenên AI ên li ser hover çalakkirin/sazkirin',
           aiHints: 'Tiştenên AI',
           gpuAvailable: 'GPU berdest e',
-          cpuMode: 'Mada CPU'
+          cpuMode: 'Mada CPU',
+          sourceLabel: 'Bersivên AI ji ku werin girtin',
+          sourceLocal: 'Herêmî',
+          sourceApi: 'Bi înternetê (API)'
         },
         models: {
           label: 'Model',
@@ -935,14 +955,16 @@ export const ku: TranslationSchema = {
           placeholder: 'Pirsiyar ji bo modelê...'
         },
         promptTemplateLabel: 'Şablona daxwazê:',
-        promptHint: 'Guherbarên berdest: {word}, {context}, {language}'
+        promptHint: 'Guherbarên berdest: {word}, {context}, {language}',
+        explainer: 'AI di popupê de dema lêgerîna her peyvê tê bikaranîn: wergerek çarçoveyî û ravekirina peyvê di hevokê de dide. An li ser amûra te herêmî dixebite, an bi karûbarekî înternetê (API).'
       },
       translationSections: {
         alternatives: 'Alternatîf',
         groupedTokens: 'Nîşanên komkirî',
         otherUsages: 'Bikaranînên din',
         tatoeba: 'Tatoeba',
-        tatoebaCount: 'Hejmara Mînakên Tatoeba'
+        tatoebaCount: 'Hejmara Mînakên Tatoeba',
+        textExamplesCount: 'Hejmara mînakan ji nivîsê (jêrnivîs)'
       },
       appearance: {
         presets: {
@@ -978,7 +1000,12 @@ export const ku: TranslationSchema = {
           original: 'Orijînal',
           translation: 'Werger'
         },
-        preview: 'Pêşdîtin'
+        preview: 'Pêşdîtin',
+        ringLabel: 'Zengil li dora çalak',
+        autoContrast: {
+          label: 'Berevajiya paşxanê ya otomatîk',
+          hint: 'Rengê û qalindiya paşxana rêza çalak li gorî rengê nivîsê eyar dike',
+        }
       },
       tokenEdit: {
         save: 'Tomar bike',
@@ -1007,7 +1034,40 @@ export const ku: TranslationSchema = {
         invertMouseWheel: {
           label: 'Çerxa mişkê berevajî bike',
           hint: 'Vekirî — zivirandina çerxê ber bi xwe pencereya peyvê vedike, ber bi derve digire'
+        },
+        hideClippedRows: {
+          label: 'Rêzên birî veşêre',
+          hint: 'Rêzek ku bi qismî ji jor an jêrê lîsteyê derdikeve heta bi temamî nehêle nayê nîşandan',
+        },
+        autoScrollResume: {
+          label: 'Vegera gerandina otomatîk, çirk',
+          hint: 'Piştî çend çirkeyên bê gerandina lîsteyê gerandina otomatîk dîsa vedibe. 0 — venekin',
+          aria: 'Vegera gerandina otomatîk, çirke',
         }
+      },
+      llmApi: {
+        services: 'Karûbar (bi înternetê)',
+        noKey: 'bê kilît',
+        edit: 'Biguherîne',
+        remove: 'Jê bibe',
+        add: '+ Karûbar zêde bike',
+        presetLabel: 'Şablona karûbarê',
+        presetPlaceholder: 'Şablon…',
+        presetLocal: (a) => `${a} (herêmî)`,
+        name: 'Nav',
+        url: 'URL-ya endpointê',
+        needsKey: 'Kilîta API pêwîst e',
+        key: 'Kilîta API',
+        keySaved: 'Kilît hate tomarkirin (ji bo guhertinê yeka nû têkevîne)',
+        extra: 'Qadên daxwazê yên zêde (JSON)',
+        extraPlaceholder: 'Qadên daxwazê yên zêde (JSON), mînak {"think": false}',
+        test: 'Daxwazê test bike',
+        testing: 'Daxwaz tê test kirin…',
+        works: (a, b) => `✓ Dixebite (${a} ms): ${b}`,
+        needUrlModel: 'URL û modelê têkevîne',
+        saved: 'Hate tomarkirin',
+        confirmRemove: 'Karûbar jê bibe?',
+        defaultName: 'Karûbarê min',
       }
     },
 
@@ -1056,6 +1116,17 @@ export const ku: TranslationSchema = {
         knowDefault: 'Dizanim',
         knowSaved: '✓ Dizanim',
       },
+      engineTitle: 'Motora wergerê biguherîne (mîheng vedike)',
+      engineOwn: 'Taybet',
+      loading: 'Tê barkirin',
+      tabMeaning: 'Wate',
+      tabUsages: 'Bikaranîn',
+      noOtherMeanings: 'Wateyên din tune',
+      saveFailed: 'Peyv nehat tomarkirin',
+      aiTag: '✦ AI di vê çarçoveyê de',
+      retryRequest: 'Daxwazê dubare bike',
+      aiSettingsTitle: 'Mîhengên LLM',
+      aiSettingsAria: 'Mîhengên LLM veke'
     }, subtitleOverlay: {
       loading: 'Jêrnivîs tên barkirin…',
       errorPrefix: 'Şaşî',
@@ -1068,7 +1139,15 @@ export const ku: TranslationSchema = {
       editTranslation: 'Wergerandinê Nîşan Bike',
       showSubtitles: 'Sernivisê Nîşan Bike',
       hideSubtitles: 'Sernivisê Veşêre',
-      toggleClickMode: 'Moda Klik Veguherîne'
+      toggleClickMode: 'Moda Klik Veguherîne',
+      passHoverStopHint: 'Klîk (an du caran Shift) vedike/vedimirîne: mix heta yekem derketina ji rawestînê di dema li ser danîna nîşanderê de nawestîne',
+      thresholdDock: 'Beşa çalak li ku disekine. Ber bi jor/jêr kaş bike; klîk — bi sînorê destpêkirinê re bike yek',
+      thresholdTrigger: 'Gerandina otomatîk kengê dest pê dike: gava beşa çalak digihîje vir. Ber bi jor/jêr kaş bike; klîk — bi cihê sekinandinê re bike yek',
+      thresholdMerged: 'Sekinandin û destpêkirin li yek cihî ne. Ber bi jor/jêr kaş bike; klîk — ji hev veqetîne',
+      resizeTitle: 'Mezinahiyê biguherîne',
+      autoScrollOn: 'Gerandina otomatîk vekirî ye (ji bo vemirandinê klîk bike)',
+      autoScrollOff: 'Gerandina otomatîk vemirandî ye (ji bo vekirin û vegera beşa heyî klîk bike)',
+      autoScrollCountdown: (a) => `Gerandina otomatîk piştî ${a} çirkeyan vedigere (ji bo rawestandina jimartinê klîk bike)`
     },
     a11y: {
       popup: {
@@ -1479,6 +1558,52 @@ export const ku: TranslationSchema = {
       sectionTitle: 'Statîstîkên nenas',
       settingsLabel: 'Statîstîkên nenas bişîne (welat, ziman, platform, çewtî, dema bikaranînê). Bêyî navnîşanên rûpelan, sernavên vîdyoyan, peyv an jêrnivîsan.',
       settingsDetails: 'Çi tê şandin:\n• nasnameyeke sazkirinê ya nenas û rasthatî (bi te ve ne girêdayî)\n• welat (Google ji IP’yê diyar dike; navnîşana IP bi xwe di raporan de tune ye)\n• zimanên navrû, fêrbûn û wergerê\n• guhertoya pêvekê û gerokê\n• navê platforma ku jêrnivîs lê hatine vekirin (YouTube, Netflix hwd. an “yên din”), û gelo jêrnivîs hatine barkirin an sedema têkçûnê\n• dema bikaranînê û hejmara rojên ji sazkirinê\nTu carî nayê şandin: navnîşanên rûpel an malperan, sernavên vîdyoyan, peyv, jêrnivîs, werger.'
+    },
+    translateSettings: {
+      engineCustom: 'Wergêrê taybet',
+      hintGoogle: 'Bi înternetê; wergerên alternatîf û beşên axaftinê hene.',
+      hintDevice: 'Li ser amûrê bê înternet (Chrome Translator); bê alternatîf û beşên axaftinê.',
+      hintOpus: 'Modelek bilez li ser amûrê ji bo cota zimanan a hilbijartî (≈ 75–300 MB ji bo her cotê; ne ji bo hemû cotan heye); bê alternatîf û beşên axaftinê. Ji M2M100 pêşîntir e.',
+      hintM2m: 'Modelek gerdûnî li ser amûrê (100 ziman, yên ku di Chrome Translator de tune ne jî, wek malayî); bê alternatîf û beşên axaftinê.',
+      hintCustom: 'API-ya wergerê ya te (li ser PC an li torê): navnîşana API-yê diyar bike.',
+      modeScreen: 'Tenê beşên ku li ser ekranê têne dîtin (û yên din dema gerandinê)',
+      modeAll: 'Hemû beş',
+      modeOff: 'Wernegerîne',
+      statusUnsupported: 'Ev gerok Translator API piştgirî nake (Chrome 138+ pêwîst e).',
+      statusUnavailable: 'Ev cota zimanan ji hêla Chrome Translator ve nayê piştgirî kirin.',
+      statusDownloadable: 'Modela vê cotê hê nehatiye daxistin.',
+      statusDownloading: 'Gerok modelê dadixe…',
+      modelReady: 'Model amade ye — werger bê înternet dixebite.',
+      pcConnectedNone: 'Girêdayî ye, lê hêj tu motor amade nîne',
+      reasonSegments: 'Ji bo beşan peyda nabe: tenê motorên bê înternet wan werdigerînin.',
+      reasonDevice: 'Peyda nabe: Chrome Translator piştgiriya vê cotê zimanan nake. opus-mt an M2M100 biceribîne.',
+      reasonDownloadFirst: 'Pêşî modela jêrîn daxe.',
+      reasonOpusNone: 'Peyda nabe: ji bo vê cotê modela opus-mt tune. M2M100 biceribîne.',
+      reasonM2mUnsupported: 'Peyda nabe: M2M100 piştgiriya vê cotê zimanan nake.',
+      reasonAddApi: 'Pêşî navnîşana API-yê li jêr zêde bike.',
+      mainEngineTitle: (a, b) => `Motora sereke · ${a} → ${b}`,
+      tabSegments: 'Beş',
+      opusSameLang: 'Ji bo orîjînal û wergerê zimanên cuda hilbijêre.',
+      opusChecking: 'Tê kontrol kirin ka ji bo vê cotê model heye…',
+      opusReady: (a) => `Modela ${a} amade ye — werger bê înternet dixebite.`,
+      opusNotDownloaded: (a) => `Modela ${a} hê nehatiye daxistin (carekê tê daxistin).`,
+      opusNoModel: 'Ji bo vê cotê modela opus-mt tune — M2M100 bi kar bîne.',
+      m2mUnsupportedPair: 'Ev cota zimanan ji hêla M2M100 ve nayê piştgirî kirin.',
+      m2mNotDownloaded: 'Model hê nehatiye daxistin (≈ 630 MB, carekê tê daxistin).',
+      downloadingPct: (a) => `Tê daxistin… ${a}%`,
+      deleteModel: 'Modelê jê bibe',
+      apiAddress: 'Navnîşana API',
+      apiAddressHint: 'URL-ya tam, mînak http://192.168.0.5:11435/translate. Pêvek POST {text, source, target} dişîne û {main} an {translation} dipê.',
+      autoSwitched: 'Motor bi awayekî otomatîk hat guhertin: Google çewtî vedigerand (dibe ku hatibe bloke kirin).',
+      restoreGoogle: 'Vegere Google',
+      pairNote: 'Cota zimanan di beşa «Mîhengên ziman» de tê guhertin.',
+      chromeModelTitle: (a, b) => `Modela Chrome Translator · ${a} → ${b}`,
+      contextTitle: 'Çarçove',
+      contextToggle: 'Bi çarçoveyê werge (peyv bi hevokê re)',
+      contextToggleHint: 'Bişkojka «Bi çarçoveyê» di pencereya wergera peyvê de heman tiştî diguherîne. Çarçoveyê Chrome Translator bi kar tîne; Google peyvê bi tenê werdigerîne.',
+      neighbors: 'Beşên cîran ji bo çarçoveyê',
+      neighborsHint: 'Ji her aliyî çend beşên cîran wekî çarçove tên bikaranîn («Bi çarçoveyê werge» pêwîst e). 0 — bê çarçove.',
+      segmentsTitle: 'Wergera beşan heke di trekê de werger tune be',
     }
   },
   t: {

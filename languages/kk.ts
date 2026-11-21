@@ -763,7 +763,12 @@ export const kk: TranslationSchema = {
         insertSubmit: 'Қосу',
         insertCancel: 'Болдырмау',
         emptySubtitlesDomainDisabled: 'Бұл қойындыда субтитрлер табылмады. \'Субтитрлерді көрсету\' мүмкіндігін қосып, бетті қайта жүктеп, субтитрлерді қайта ашып көріңіз',
-        emptySubtitles: 'Бұл қойындыда субтитрлер табылмады'
+        emptySubtitles: 'Бұл қойындыда субтитрлер табылмады',
+        sourceNative: 'Бейне ойнатқыштың өзінен табылды (мәтіндік трек <track>)',
+        sourceNetwork: 'Беттің желілік сұрауынан ұсталды (.vtt / .srt / .ttml…)',
+        sourceManual: 'Қолмен қойылды',
+        roleAutoHint: 'Рөл субтитр тіліне қарай автоматты түрде анықталды',
+        extraTitle: 'Қосымша субтитрлер'
       },
       translationPopup: {
         tatoeba: 'Tatoeba',
@@ -842,6 +847,15 @@ export const kk: TranslationSchema = {
         searchPlaceholder: 'Сөздерді іздеу...',
         filterStudy: 'Оқуда',
         filterCompleted: 'Үйренілді',
+        sortLabel: 'Сөздерді сұрыптау',
+        sortNew: 'Алдымен жаңалары',
+        sortOld: 'Алдымен ескілері',
+        sortAz: 'А → Я',
+        sortZa: 'Я → А',
+        sortStudy: 'Алдымен «үйреніп жатқан»',
+        sortCompleted: 'Алдымен «үйренілген»',
+        showSource: 'Дереккөзді көрсету',
+        showSourceHint: 'Әр сөздің жанында субтитр контексі мен бейнеге сілтеме'
       },
       tokenList: {
         empty: 'Ештеңе табылмады',
@@ -852,6 +866,9 @@ export const kk: TranslationSchema = {
           study: 'үйренуде',
           completed: 'меңгерілді',
         },
+        added: (a) => `Қосылды: ${a}`,
+        interactions: (a) => `Әрекеттер (${a})`,
+        alternativesAria: 'Балама аудармалар'
       },
       appDownloadQR: {
         title: 'Slova қолданбасын телефонға жүктеу',
@@ -927,7 +944,10 @@ export const kk: TranslationSchema = {
           aiHintsTitle: 'Тінтуірді апарғанда AI кеңестерін қосу/өшіру',
           aiHints: 'AI кеңестері',
           gpuAvailable: 'GPU жетімді',
-          cpuMode: 'CPU режимі'
+          cpuMode: 'CPU режимі',
+          sourceLabel: 'AI жауаптарын қайдан алу керек',
+          sourceLocal: 'Жергілікті',
+          sourceApi: 'Интернет арқылы (API)'
         },
         models: {
           label: 'Модель',
@@ -945,14 +965,16 @@ export const kk: TranslationSchema = {
           placeholder: 'Модельге сұрақ...'
         },
         promptTemplateLabel: 'Промпт үлгісі:',
-        promptHint: 'Қолжетімді айнымалылар: {word}, {context}, {language}'
+        promptHint: 'Қолжетімді айнымалылар: {word}, {context}, {language}',
+        explainer: 'AI әр сөзді іздегенде попапта қолданылады: сөйлемдегі сөздің контекстік аудармасы мен түсіндірмесін береді. Ол құрылғыңда жергілікті немесе интернет-сервис (API) арқылы жұмыс істейді.'
       },
       translationSections: {
         alternatives: 'Баламалар',
         groupedTokens: 'Топталған токендер',
         otherUsages: 'Басқа қолданыстар',
         tatoeba: 'Tatoeba',
-        tatoebaCount: 'Tatoeba мысалдарының саны'
+        tatoebaCount: 'Tatoeba мысалдарының саны',
+        textExamplesCount: 'Мәтіннен (субтитрлерден) мысалдар саны'
       },
       appearance: {
         presets: {
@@ -988,7 +1010,12 @@ export const kk: TranslationSchema = {
           original: 'Түпнұсқа',
           translation: 'Аударма'
         },
-        preview: 'Алдын ала қарау'
+        preview: 'Алдын ала қарау',
+        ringLabel: 'Белсендінің айналасындағы сақина',
+        autoContrast: {
+          label: 'Фонның авто-контрасты',
+          hint: 'Белсенді жолдың фон түсі мен тығыздығын мәтін түсіне сай таңдайды',
+        }
       },
       tokenEdit: {
         save: 'Сақтау',
@@ -1017,7 +1044,40 @@ export const kk: TranslationSchema = {
         invertMouseWheel: {
           label: 'Тінтуір дөңгелегін кері бұру',
           hint: 'Қосулы — дөңгелекті өзіңізге қарай айналдыру сөз терезесін ашады, өзіңізден әрі айналдыру жабады'
+        },
+        hideClippedRows: {
+          label: 'Кесілген жолдарды жасыру',
+          hint: 'Тізімнің үстінен немесе астынан жартылай шығып тұрған жол толық сыйғанша көрсетілмейді',
+        },
+        autoScrollResume: {
+          label: 'Авто-айналдыруды қайтару, с',
+          hint: 'Тізім айналдырылмай қанша секундтан соң авто-айналдыру қайта қосылады. 0 — қоспау',
+          aria: 'Авто-айналдыруды қайтару, секунд',
         }
+      },
+      llmApi: {
+        services: 'Сервистер (интернет арқылы)',
+        noKey: 'кілт жоқ',
+        edit: 'Өңдеу',
+        remove: 'Жою',
+        add: '+ Сервис қосу',
+        presetLabel: 'Сервис үлгісі',
+        presetPlaceholder: 'Үлгі…',
+        presetLocal: (a) => `${a} (жергілікті)`,
+        name: 'Атауы',
+        url: 'Endpoint URL',
+        needsKey: 'API кілті керек',
+        key: 'API кілті',
+        keySaved: 'Кілт сақталды (ауыстыру үшін жаңасын енгіз)',
+        extra: 'Сұраудың қосымша өрістері (JSON)',
+        extraPlaceholder: 'Сұраудың қосымша өрістері (JSON), мысалы {"think": false}',
+        test: 'Сұрауды тексеру',
+        testing: 'Сұрау тексерілуде…',
+        works: (a, b) => `✓ Жұмыс істейді (${a} мс): ${b}`,
+        needUrlModel: 'URL мен модельді көрсет',
+        saved: 'Сақталды',
+        confirmRemove: 'Сервис жойылсын ба?',
+        defaultName: 'Менің сервисім',
       }
     },
 
@@ -1066,6 +1126,17 @@ export const kk: TranslationSchema = {
         knowDefault: 'Білемін',
         knowSaved: '✓ Білемін',
       },
+      engineTitle: 'Аударма қозғалтқышын өзгерту (параметрлерді ашады)',
+      engineOwn: 'Жеке',
+      loading: 'Жүктелуде',
+      tabMeaning: 'Мағынасы',
+      tabUsages: 'Қолданыс',
+      noOtherMeanings: 'Басқа мағыналар жоқ',
+      saveFailed: 'Сөзді сақтау мүмкін болмады',
+      aiTag: '✦ Осы контекстегі AI',
+      retryRequest: 'Сұрауды қайталау',
+      aiSettingsTitle: 'LLM параметрлері',
+      aiSettingsAria: 'LLM параметрлерін ашу'
     }, subtitleOverlay: {
       loading: 'Субтитрлер жүктелуде…',
       errorPrefix: 'Қате',
@@ -1078,7 +1149,15 @@ export const kk: TranslationSchema = {
       editTranslation: 'Аударманы түзету',
       showSubtitles: 'Субтитрлерді көрсету',
       hideSubtitles: 'Субтитрлерді жасыру',
-      toggleClickMode: 'Басу режимін ауыстыру'
+      toggleClickMode: 'Басу режимін ауыстыру',
+      passHoverStopHint: 'Басу (немесе қос Shift) қосады/өшіреді: mix режимі алғаш рет үзілістен шыққанға дейін меңзегенде үзіліс жасамайды',
+      thresholdDock: 'Белсенді сегмент қайда бекітіледі. Жоғары/төмен сүйре; басу — іске қосу шегімен біріктіру',
+      thresholdTrigger: 'Авто-айналдыру қашан іске қосылады: белсенді сегмент осы жерге жеткенде. Жоғары/төмен сүйре; басу — бекітумен біріктіру',
+      thresholdMerged: 'Бекіту мен іске қосу бір жерде. Жоғары/төмен сүйре; басу — бөлу',
+      resizeTitle: 'Өлшемін өзгерту',
+      autoScrollOn: 'Авто-айналдыру қосулы (өшіру үшін бас)',
+      autoScrollOff: 'Авто-айналдыру өшірулі (қосып, ағымдағы сегментке оралу үшін бас)',
+      autoScrollCountdown: (a) => `Авто-айналдыру ${a} с-тан кейін оралады (санауды тоқтату үшін бас)`
     },
     a11y: {
       popup: {
@@ -1489,6 +1568,52 @@ export const kk: TranslationSchema = {
       sectionTitle: 'Анонимді статистика',
       settingsLabel: 'Анонимді статистика жіберу (ел, тілдер, платформа, қателер, пайдалану уақыты). Бет мекенжайларынсыз, бейне атауларынсыз, сөздерсіз және субтитрлерсіз.',
       settingsDetails: 'Не жіберіледі:\n• кездейсоқ анонимді орнату идентификаторы (сізбен байланыспаған)\n• ел (оны Google IP бойынша анықтайды; IP мекенжайының өзі есептерде қолжетімсіз)\n• интерфейс, оқу және аударма тілдері\n• кеңейтім нұсқасы және браузер\n• субтитрлер ашылған платформа атауы (YouTube, Netflix және т.б. немесе «басқа»), субтитрлер жүктелді ме немесе қате себебі\n• пайдалану уақыты және орнатқаннан бергі күндер саны\nЕшқашан жіберілмейді: беттер мен сайттардың мекенжайлары, бейне атаулары, сөздер, субтитрлер, аудармалар.'
+    },
+    translateSettings: {
+      engineCustom: 'Жеке аудармашы',
+      hintGoogle: 'Желі арқылы; балама аудармалар мен сөз таптары бар.',
+      hintDevice: 'Құрылғыда интернетсіз (Chrome Translator); балама мен сөз таптары жоқ.',
+      hintOpus: 'Таңдалған тіл жұбына арналған құрылғыдағы жылдам модель (жұбына ≈ 75–300 МБ; барлық жұпқа жоқ); балама мен сөз таптары жоқ. M2M100-ден басым.',
+      hintM2m: 'Құрылғыдағы әмбебап модель (100 тіл, соның ішінде Chrome Translator-да жоқтары, мысалы малай тілі); балама мен сөз таптары жоқ.',
+      hintCustom: 'Өз аударма API-ың (компьютерде немесе желіде): API мекенжайын көрсет.',
+      modeScreen: 'Тек экранда көрінетін сегменттер (және айналдырғанда келесілері)',
+      modeAll: 'Барлық сегменттер',
+      modeOff: 'Аудармау',
+      statusUnsupported: 'Бұл браузер Translator API қолдамайды (Chrome 138+ керек).',
+      statusUnavailable: 'Бұл тіл жұбын Chrome Translator қолдамайды.',
+      statusDownloadable: 'Бұл жұптың моделі әлі жүктелмеген.',
+      statusDownloading: 'Модельді браузер жүктеп жатыр…',
+      modelReady: 'Модель дайын — аударма офлайн жұмыс істейді.',
+      pcConnectedNone: 'Қосылды, бірақ ешбір қозғалтқыш әлі дайын емес',
+      reasonSegments: 'Сегменттер үшін қолжетімсіз: оларды тек офлайн қозғалтқыштар аударады.',
+      reasonDevice: 'Қолжетімсіз: Chrome Translator бұл тіл жұбын қолдамайды. opus-mt немесе M2M100 байқап көр.',
+      reasonDownloadFirst: 'Алдымен төмендегі модельді жүктеп ал.',
+      reasonOpusNone: 'Қолжетімсіз: бұл жұпқа opus-mt моделі жоқ. M2M100 байқап көр.',
+      reasonM2mUnsupported: 'Қолжетімсіз: M2M100 бұл тіл жұбын қолдамайды.',
+      reasonAddApi: 'Алдымен төменге API мекенжайын қос.',
+      mainEngineTitle: (a, b) => `Негізгі қозғалтқыш · ${a} → ${b}`,
+      tabSegments: 'Сегменттер',
+      opusSameLang: 'Түпнұсқа мен аударма үшін әртүрлі тілдерді таңда.',
+      opusChecking: 'Бұл жұпқа модель бар-жоғы тексерілуде…',
+      opusReady: (a) => `${a} моделі дайын — аударма офлайн жұмыс істейді.`,
+      opusNotDownloaded: (a) => `${a} моделі әлі жүктелмеген (бір рет жүктеледі).`,
+      opusNoModel: 'Бұл жұпқа opus-mt моделі жоқ — M2M100 пайдалан.',
+      m2mUnsupportedPair: 'Бұл тіл жұбын M2M100 қолдамайды.',
+      m2mNotDownloaded: 'Модель әлі жүктелмеген (≈ 630 МБ, бір рет жүктеледі).',
+      downloadingPct: (a) => `Жүктелуде… ${a}%`,
+      deleteModel: 'Модельді жою',
+      apiAddress: 'API мекенжайы',
+      apiAddressHint: 'Толық URL, мысалы http://192.168.0.5:11435/translate. Кеңейтім POST {text, source, target} жібереді де, {main} немесе {translation} күтеді.',
+      autoSwitched: 'Қозғалтқыш автоматты түрде ауыстырылды: Google қате қайтарды (бұғатталуы мүмкін).',
+      restoreGoogle: 'Google-ға қайтару',
+      pairNote: 'Тіл жұбы «Тіл параметрлері» бөлімінде өзгертіледі.',
+      chromeModelTitle: (a, b) => `Chrome Translator моделі · ${a} → ${b}`,
+      contextTitle: 'Контекст',
+      contextToggle: 'Контекстпен аудару (сөз сөйлемімен бірге)',
+      contextToggleHint: 'Сөз аудармасы терезесіндегі «Контекстпен» түймесі де осыны ауыстырады. Контексті Chrome Translator пайдаланады; Google сөзді жеке аударады.',
+      neighbors: 'Контекстке көрші сегменттер',
+      neighborsHint: 'Әр жағынан қанша көрші сегмент контекст ретінде алынады («Контекстпен аудару» қажет). 0 — контекстсіз.',
+      segmentsTitle: 'Тректе аударма болмаса, сегменттерді аудару',
     }
   },
   translateFontSizePopup: {

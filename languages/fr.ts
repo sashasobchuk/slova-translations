@@ -771,7 +771,12 @@ export const fr: TranslationSchema = {
         insertSubmit: 'Ajouter',
         insertCancel: 'Annuler',
         emptySubtitlesDomainDisabled: 'Aucun sous-titre trouvé sur cet onglet. Essayez d\'activer \'afficher les sous-titres\', rechargez la page et rouvrez les sous-titres',
-        emptySubtitles: 'Aucun sous-titre trouvé sur cet onglet'
+        emptySubtitles: 'Aucun sous-titre trouvé sur cet onglet',
+        sourceNative: 'Trouvés dans le lecteur vidéo lui-même (piste de texte <track>)',
+        sourceNetwork: 'Interceptés depuis une requête réseau de la page (.vtt / .srt / .ttml…)',
+        sourceManual: 'Collés manuellement',
+        roleAutoHint: 'Le rôle a été déterminé automatiquement d’après la langue des sous-titres',
+        extraTitle: 'Sous-titres supplémentaires'
       },
       translationPopup: {
         tatoeba: 'Tatoeba',
@@ -850,6 +855,15 @@ export const fr: TranslationSchema = {
         searchPlaceholder: 'Rechercher des mots...',
         filterStudy: 'En cours d\'apprentissage',
         filterCompleted: 'Appris',
+        sortLabel: 'Trier les mots',
+        sortNew: 'Plus récents d’abord',
+        sortOld: 'Plus anciens d’abord',
+        sortAz: 'A → Z',
+        sortZa: 'Z → A',
+        sortStudy: 'D’abord « en cours d’étude »',
+        sortCompleted: 'D’abord « appris »',
+        showSource: 'Afficher la source',
+        showSourceHint: 'Contexte des sous-titres et lien vers la vidéo à côté de chaque mot'
       },
       tokenList: {
         empty: 'Aucun résultat trouvé',
@@ -860,6 +874,9 @@ export const fr: TranslationSchema = {
           study: 'en apprentissage',
           completed: 'appris',
         },
+        added: (a) => `Ajouté : ${a}`,
+        interactions: (a) => `Interactions (${a})`,
+        alternativesAria: 'Traductions alternatives'
       },
       appDownloadQR: {
         title: 'Télécharger Slova sur votre téléphone',
@@ -935,7 +952,10 @@ export const fr: TranslationSchema = {
           aiHintsTitle: 'Activer/désactiver les astuces IA au survol',
           aiHints: 'Astuces IA',
           gpuAvailable: 'GPU disponible',
-          cpuMode: 'Mode CPU'
+          cpuMode: 'Mode CPU',
+          sourceLabel: 'D’où viennent les réponses de l’IA',
+          sourceLocal: 'En local',
+          sourceApi: 'En ligne (API)'
         },
         models: {
           label: 'Modèle',
@@ -953,14 +973,16 @@ export const fr: TranslationSchema = {
           placeholder: 'Question pour le modèle...'
         },
         promptTemplateLabel: 'Modèle de prompt :',
-        promptHint: 'Variables disponibles : {word}, {context}, {language}'
+        promptHint: 'Variables disponibles : {word}, {context}, {language}',
+        explainer: 'L’IA est utilisée dans la fenêtre contextuelle à chaque recherche de mot : elle donne une traduction contextuelle et une explication du mot dans la phrase. Elle fonctionne soit en local sur votre appareil, soit via un service en ligne (API).'
       },
       translationSections: {
         alternatives: 'Alternatives',
         groupedTokens: 'Jetons groupés',
         otherUsages: 'Autres usages',
         tatoeba: 'Tatoeba',
-        tatoebaCount: 'Nombre d\'exemples Tatoeba'
+        tatoebaCount: 'Nombre d\'exemples Tatoeba',
+        textExamplesCount: 'Nombre d’exemples issus du texte (sous-titres)'
       },
       appearance: {
         presets: {
@@ -996,7 +1018,12 @@ export const fr: TranslationSchema = {
           original: 'Original',
           translation: 'Traduction'
         },
-        preview: 'Aperçu'
+        preview: 'Aperçu',
+        ringLabel: 'Anneau autour de l’élément actif',
+        autoContrast: {
+          label: 'Contraste automatique du fond',
+          hint: 'Ajuste la couleur et la densité du fond de la ligne active à la couleur du texte',
+        }
       },
       tokenEdit: {
         save: 'Enregistrer',
@@ -1025,7 +1052,40 @@ export const fr: TranslationSchema = {
         invertMouseWheel: {
           label: 'Inverser la molette de la souris',
           hint: 'Activé — molette vers soi : ouvre la fenêtre du mot ; vers l\'avant : la ferme'
+        },
+        hideClippedRows: {
+          label: 'Masquer les lignes tronquées',
+          hint: 'Une ligne qui dépasse en partie du haut ou du bas de la liste n’est pas affichée tant qu’elle ne tient pas entièrement',
+        },
+        autoScrollResume: {
+          label: 'Reprise du défilement auto, s',
+          hint: 'Nombre de secondes sans faire défiler la liste avant que le défilement auto se réactive. 0 — ne pas réactiver',
+          aria: 'Reprise du défilement auto, secondes',
         }
+      },
+      llmApi: {
+        services: 'Services (en ligne)',
+        noKey: 'pas de clé',
+        edit: 'Modifier',
+        remove: 'Supprimer',
+        add: '+ Ajouter un service',
+        presetLabel: 'Modèle de service',
+        presetPlaceholder: 'Modèle…',
+        presetLocal: (a) => `${a} (local)`,
+        name: 'Nom',
+        url: 'URL du point de terminaison',
+        needsKey: 'Clé API requise',
+        key: 'Clé API',
+        keySaved: 'Clé enregistrée (saisissez-en une nouvelle pour la remplacer)',
+        extra: 'Champs supplémentaires de la requête (JSON)',
+        extraPlaceholder: 'Champs supplémentaires de la requête (JSON), p. ex. {"think": false}',
+        test: 'Tester la requête',
+        testing: 'Test de la requête…',
+        works: (a, b) => `✓ Fonctionne (${a} ms) : ${b}`,
+        needUrlModel: 'Indiquez l’URL et le modèle',
+        saved: 'Enregistré',
+        confirmRemove: 'Supprimer le service ?',
+        defaultName: 'Mon service',
       }
     },
     sidePopup: {
@@ -1073,6 +1133,17 @@ export const fr: TranslationSchema = {
         knowDefault: 'Je connais',
         knowSaved: '✓ Je connais',
       },
+      engineTitle: 'Changer de moteur de traduction (ouvre les paramètres)',
+      engineOwn: 'Perso',
+      loading: 'Chargement',
+      tabMeaning: 'Sens',
+      tabUsages: 'Emplois',
+      noOtherMeanings: 'Pas d’autres sens',
+      saveFailed: 'Impossible d’enregistrer le mot',
+      aiTag: '✦ IA dans ce contexte',
+      retryRequest: 'Relancer la requête',
+      aiSettingsTitle: 'Paramètres du LLM',
+      aiSettingsAria: 'Ouvrir les paramètres du LLM'
     },
     subtitleOverlay: {
       loading: 'Chargement des sous-titres…',
@@ -1086,7 +1157,15 @@ export const fr: TranslationSchema = {
       editTranslation: 'Modifier la traduction',
       showSubtitles: 'Afficher les sous-titres',
       hideSubtitles: 'Masquer les sous-titres',
-      toggleClickMode: 'Basculer le mode clic'
+      toggleClickMode: 'Basculer le mode clic',
+      passHoverStopHint: 'Un clic (ou double Maj) l’active/désactive : le mode mix ne met pas en pause au survol avant la première sortie de pause',
+      thresholdDock: 'Où se place le segment actif. Glissez vers le haut/bas ; clic pour fusionner avec le seuil de déclenchement',
+      thresholdTrigger: 'Quand le défilement auto se déclenche : dès que le segment actif arrive ici. Glissez vers le haut/bas ; clic pour fusionner avec l’ancrage',
+      thresholdMerged: 'L’ancrage et le déclenchement sont au même endroit. Glissez vers le haut/bas ; clic pour séparer',
+      resizeTitle: 'Redimensionner',
+      autoScrollOn: 'Défilement auto activé (cliquez pour désactiver)',
+      autoScrollOff: 'Défilement auto désactivé (cliquez pour l’activer et revenir au segment actuel)',
+      autoScrollCountdown: (a) => `Le défilement auto reprendra dans ${a} s (cliquez pour arrêter le compte à rebours)`
     },
     a11y: {
       popup: {
@@ -1497,6 +1576,52 @@ export const fr: TranslationSchema = {
       sectionTitle: 'Statistiques anonymes',
       settingsLabel: 'Envoyer des statistiques anonymes (pays, langues, plateforme, erreurs, durée d’utilisation). Sans adresses de pages, titres de vidéos, mots ni sous-titres.',
       settingsDetails: 'Ce qui est envoyé :\n• un identifiant d’installation anonyme aléatoire (non lié à vous)\n• le pays (Google le déduit de l’IP ; l’adresse IP elle-même n’est pas disponible dans les rapports)\n• les langues de l’interface, d’apprentissage et de traduction\n• la version de l’extension et le navigateur\n• le nom de la plateforme où les sous-titres ont été ouverts (YouTube, Netflix, etc. ou « autre »), et si les sous-titres se sont chargés ou la cause de l’échec\n• la durée d’utilisation et le nombre de jours depuis l’installation\nJamais envoyé : adresses de pages ou de sites, titres de vidéos, mots, sous-titres, traductions.'
+    },
+    translateSettings: {
+      engineCustom: 'Traducteur personnalisé',
+      hintGoogle: 'En ligne ; avec traductions alternatives et classes grammaticales.',
+      hintDevice: 'Sur l’appareil sans internet (Chrome Translator) ; sans alternatives ni classes grammaticales.',
+      hintOpus: 'Modèle rapide sur l’appareil pour la paire de langues choisie (≈ 75–300 Mo par paire ; pas pour toutes les paires) ; sans alternatives ni classes grammaticales. Prioritaire sur M2M100.',
+      hintM2m: 'Modèle universel sur l’appareil (100 langues, dont certaines absentes de Chrome Translator, p. ex. le malais) ; sans alternatives ni classes grammaticales.',
+      hintCustom: 'Votre propre API de traduction (sur un PC ou en réseau) : indiquez l’adresse de l’API.',
+      modeScreen: 'Uniquement les segments visibles à l’écran (puis les suivants au défilement)',
+      modeAll: 'Tous les segments',
+      modeOff: 'Ne pas traduire',
+      statusUnsupported: 'Ce navigateur ne prend pas en charge la Translator API (Chrome 138+ requis).',
+      statusUnavailable: 'Cette paire de langues n’est pas prise en charge par Chrome Translator.',
+      statusDownloadable: 'Le modèle de cette paire n’est pas encore téléchargé.',
+      statusDownloading: 'Le navigateur télécharge le modèle…',
+      modelReady: 'Le modèle est prêt : la traduction fonctionne hors ligne.',
+      pcConnectedNone: 'Connecté, mais aucun moteur n’est encore prêt',
+      reasonSegments: 'Indisponible pour les segments : seuls les moteurs hors ligne les traduisent.',
+      reasonDevice: 'Indisponible : Chrome Translator ne prend pas en charge cette paire de langues. Essayez opus-mt ou M2M100.',
+      reasonDownloadFirst: 'Téléchargez d’abord le modèle ci-dessous.',
+      reasonOpusNone: 'Indisponible : il n’y a pas de modèle opus-mt pour cette paire. Essayez M2M100.',
+      reasonM2mUnsupported: 'Indisponible : M2M100 ne prend pas en charge cette paire de langues.',
+      reasonAddApi: 'Ajoutez d’abord l’adresse de l’API ci-dessous.',
+      mainEngineTitle: (a, b) => `Moteur principal · ${a} → ${b}`,
+      tabSegments: 'Segments',
+      opusSameLang: 'Choisissez des langues différentes pour l’original et la traduction.',
+      opusChecking: 'Vérification de l’existence d’un modèle pour cette paire…',
+      opusReady: (a) => `Le modèle ${a} est prêt : la traduction fonctionne hors ligne.`,
+      opusNotDownloaded: (a) => `Le modèle ${a} n’est pas encore téléchargé (téléchargement unique).`,
+      opusNoModel: 'Il n’y a pas de modèle opus-mt pour cette paire : utilisez M2M100.',
+      m2mUnsupportedPair: 'Cette paire de langues n’est pas prise en charge par M2M100.',
+      m2mNotDownloaded: 'Le modèle n’est pas encore téléchargé (≈ 630 Mo, téléchargement unique).',
+      downloadingPct: (a) => `Téléchargement… ${a} %`,
+      deleteModel: 'Supprimer le modèle',
+      apiAddress: 'Adresse de l’API',
+      apiAddressHint: 'URL complète, p. ex. http://192.168.0.5:11435/translate. L’extension envoie un POST {text, source, target} et attend {main} ou {translation}.',
+      autoSwitched: 'Le moteur a été changé automatiquement : Google renvoyait des erreurs (blocage possible).',
+      restoreGoogle: 'Revenir à Google',
+      pairNote: 'La paire de langues se modifie dans la section « Paramètres des langues ».',
+      chromeModelTitle: (a, b) => `Modèle Chrome Translator · ${a} → ${b}`,
+      contextTitle: 'Contexte',
+      contextToggle: 'Traduire avec le contexte (le mot avec sa phrase)',
+      contextToggleHint: 'Le bouton « Avec contexte » de la fenêtre de traduction du mot bascule la même option. Le contexte est utilisé par Chrome Translator ; Google traduit le mot seul.',
+      neighbors: 'Segments voisins pour le contexte',
+      neighborsHint: 'Combien de segments voisins de chaque côté servent de contexte (nécessite « Traduire avec le contexte »). 0 — sans contexte.',
+      segmentsTitle: 'Traduction des segments si la piste n’a pas de traduction',
     }
   },
   translateFontSizePopup: {

@@ -772,7 +772,12 @@ export const ar: TranslationSchema = {
         insertSubmit: 'إضافة',
         insertCancel: 'إلغاء',
         emptySubtitlesDomainDisabled: 'لم يتم العثور على ترجمات في علامة التبويب هذه. حاول تفعيل \'إظهار الترجمات\'، وأعد تحميل الصفحة وافتح الترجمات مرة أخرى',
-        emptySubtitles: 'لم يتم العثور على ترجمات في علامة التبويب هذه'
+        emptySubtitles: 'لم يتم العثور على ترجمات في علامة التبويب هذه',
+        sourceNative: 'عُثر عليها في مشغّل الفيديو نفسه (مسار نصي <track>)',
+        sourceNetwork: 'تم اعتراضها من طلب شبكة للصفحة (.vtt / .srt / .ttml…)',
+        sourceManual: 'تم لصقها يدويًا',
+        roleAutoHint: 'تم تحديد الدور تلقائيًا بحسب لغة الترجمة',
+        extraTitle: 'ترجمات إضافية'
       },
       translationPopup: {
         tatoeba: 'تاتويبا (Tatoeba)',
@@ -851,6 +856,15 @@ export const ar: TranslationSchema = {
         searchPlaceholder: 'البحث عن كلمات...',
         filterStudy: 'قيد التعلم',
         filterCompleted: 'تم تعلمها',
+        sortLabel: 'ترتيب الكلمات',
+        sortNew: 'الأحدث أولاً',
+        sortOld: 'الأقدم أولاً',
+        sortAz: 'أ → ي',
+        sortZa: 'ي → أ',
+        sortStudy: '«قيد التعلّم» أولاً',
+        sortCompleted: '«تم تعلّمها» أولاً',
+        showSource: 'إظهار المصدر',
+        showSourceHint: 'سياق الترجمة ورابط الفيديو بجانب كل كلمة'
       },
       tokenList: {
         empty: 'لم يتم العثور على شيء',
@@ -861,6 +875,9 @@ export const ar: TranslationSchema = {
           study: 'أتعلم',
           completed: 'تم التعلم',
         },
+        added: (a) => `أُضيفت: ${a}`,
+        interactions: (a) => `التفاعلات (${a})`,
+        alternativesAria: 'ترجمات بديلة'
       },
       appDownloadQR: {
         title: 'تحميل Slova على الهاتف',
@@ -936,7 +953,10 @@ export const ar: TranslationSchema = {
           aiHintsTitle: 'تمكين/تعطيل تلميحات الذكاء الاصطناعي عند التمرير',
           aiHints: 'تلميحات الذكاء الاصطناعي',
           gpuAvailable: 'معالج الرسومات متوفر',
-          cpuMode: 'وضع المعالج (CPU)'
+          cpuMode: 'وضع المعالج (CPU)',
+          sourceLabel: 'مصدر إجابات الذكاء الاصطناعي',
+          sourceLocal: 'محليًا',
+          sourceApi: 'عبر الإنترنت (API)'
         },
         models: {
           label: 'النموذج',
@@ -954,14 +974,16 @@ export const ar: TranslationSchema = {
           placeholder: 'سؤال للنموذج...'
         },
         promptTemplateLabel: 'قالب المطالبة:',
-        promptHint: 'المتغيرات المتاحة: {word}, {context}, {language}'
+        promptHint: 'المتغيرات المتاحة: {word}, {context}, {language}',
+        explainer: 'يُستخدم الذكاء الاصطناعي في النافذة المنبثقة عند البحث عن كل كلمة: يعطي ترجمة سياقية وشرحًا للكلمة في الجملة. يعمل محليًا على جهازك أو عبر خدمة على الإنترنت (API).'
       },
       translationSections: {
         alternatives: 'بدائل',
         groupedTokens: 'الرموز المجمعة',
         otherUsages: 'استخدامات أخرى',
         tatoeba: 'Tatoeba',
-        tatoebaCount: 'عدد أمثلة Tatoeba'
+        tatoebaCount: 'عدد أمثلة Tatoeba',
+        textExamplesCount: 'عدد الأمثلة من النص (الترجمة)'
       },
       appearance: {
         presets: {
@@ -997,7 +1019,12 @@ export const ar: TranslationSchema = {
           original: 'الأصل',
           translation: 'ترجمة'
         },
-        preview: 'معاينة'
+        preview: 'معاينة',
+        ringLabel: 'حلقة حول النشط',
+        autoContrast: {
+          label: 'تباين الخلفية التلقائي',
+          hint: 'يضبط لون وكثافة خلفية السطر النشط بما يناسب لون النص',
+        }
       },
       tokenEdit: {
         save: 'حفظ',
@@ -1026,7 +1053,40 @@ export const ar: TranslationSchema = {
         invertMouseWheel: {
           label: 'عكس اتجاه عجلة الفأرة',
           hint: 'مفعّل — تدوير العجلة نحوك يفتح نافذة الكلمة، وبعيدًا عنك يغلقها'
+        },
+        hideClippedRows: {
+          label: 'إخفاء الأسطر المقطوعة',
+          hint: 'لا يظهر السطر الذي يخرج جزئيًا عن أعلى القائمة أو أسفلها حتى يتسع بالكامل',
+        },
+        autoScrollResume: {
+          label: 'استئناف التمرير التلقائي، ث',
+          hint: 'عدد الثواني دون تمرير القائمة قبل أن يعود التمرير التلقائي للعمل. 0 — لا يعود',
+          aria: 'استئناف التمرير التلقائي، بالثواني',
         }
+      },
+      llmApi: {
+        services: 'الخدمات (عبر الإنترنت)',
+        noKey: 'لا يوجد مفتاح',
+        edit: 'تعديل',
+        remove: 'حذف',
+        add: '+ إضافة خدمة',
+        presetLabel: 'قالب الخدمة',
+        presetPlaceholder: 'قالب…',
+        presetLocal: (a) => `${a} (محلي)`,
+        name: 'الاسم',
+        url: 'عنوان URL لنقطة النهاية',
+        needsKey: 'مفتاح API مطلوب',
+        key: 'مفتاح API',
+        keySaved: 'تم حفظ المفتاح (أدخل مفتاحًا جديدًا لاستبداله)',
+        extra: 'حقول إضافية للطلب (JSON)',
+        extraPlaceholder: 'حقول إضافية للطلب (JSON)، مثل {"think": false}',
+        test: 'اختبار الطلب',
+        testing: 'جارٍ اختبار الطلب…',
+        works: (a, b) => `✓ يعمل (${a} مللي ثانية): ${b}`,
+        needUrlModel: 'أدخل عنوان URL والنموذج',
+        saved: 'تم الحفظ',
+        confirmRemove: 'حذف الخدمة؟',
+        defaultName: 'خدمتي',
       }
     },
     sidePopup: {
@@ -1074,6 +1134,17 @@ export const ar: TranslationSchema = {
         knowDefault: 'أعرف',
         knowSaved: '✓ أعرف',
       },
+      engineTitle: 'تغيير محرك الترجمة (يفتح الإعدادات)',
+      engineOwn: 'مخصص',
+      loading: 'جارٍ التحميل',
+      tabMeaning: 'المعنى',
+      tabUsages: 'الاستخدام',
+      noOtherMeanings: 'لا توجد معانٍ أخرى',
+      saveFailed: 'تعذّر حفظ الكلمة',
+      aiTag: '✦ الذكاء الاصطناعي في هذا السياق',
+      retryRequest: 'إعادة الطلب',
+      aiSettingsTitle: 'إعدادات LLM',
+      aiSettingsAria: 'فتح إعدادات LLM'
     },
     subtitleOverlay: {
       loading: 'جاري تحميل الترجمة…',
@@ -1087,7 +1158,15 @@ export const ar: TranslationSchema = {
       editTranslation: 'تحرير الترجمة',
       showSubtitles: 'عرض العناوين',
       hideSubtitles: 'إخفاء العناوين',
-      toggleClickMode: 'تبديل وضع النقر'
+      toggleClickMode: 'تبديل وضع النقر',
+      passHoverStopHint: 'النقر (أو Shift مرتين) يشغّله/يوقفه: وضع mix لا يوقف الفيديو مؤقتًا عند التمرير حتى أول خروج من الإيقاف المؤقت',
+      thresholdDock: 'أين يستقر المقطع النشط. اسحب لأعلى/لأسفل؛ انقر للدمج مع حدّ التشغيل',
+      thresholdTrigger: 'متى يبدأ التمرير التلقائي: بمجرد وصول المقطع النشط إلى هنا. اسحب لأعلى/لأسفل؛ انقر للدمج مع نقطة الاستقرار',
+      thresholdMerged: 'الاستقرار والتشغيل في مكان واحد. اسحب لأعلى/لأسفل؛ انقر للفصل',
+      resizeTitle: 'تغيير الحجم',
+      autoScrollOn: 'التمرير التلقائي مفعّل (انقر لإيقافه)',
+      autoScrollOff: 'التمرير التلقائي متوقف (انقر لتشغيله والعودة إلى المقطع الحالي)',
+      autoScrollCountdown: (a) => `سيعود التمرير التلقائي بعد ${a} ث (انقر لإيقاف العدّ التنازلي)`
     },
     a11y: {
       popup: {
@@ -1498,6 +1577,52 @@ export const ar: TranslationSchema = {
       sectionTitle: 'إحصاءات مجهولة',
       settingsLabel: 'إرسال إحصاءات مجهولة (الدولة واللغات والمنصة والأخطاء ومدة الاستخدام). دون عناوين الصفحات أو عناوين الفيديو أو الكلمات أو الترجمات النصية.',
       settingsDetails: 'ما الذي يُرسل:\n• معرّف تثبيت مجهول عشوائي (غير مرتبط بك)\n• الدولة (تحددها Google من عنوان IP؛ وعنوان IP نفسه غير متاح في التقارير)\n• لغة الواجهة ولغة التعلّم ولغة الترجمة\n• إصدار الإضافة والمتصفح\n• اسم المنصة التي فُتحت فيها الترجمات النصية (YouTube وNetflix وغيرها أو «أخرى»)، وهل تم تحميل الترجمات أو سبب الفشل\n• مدة الاستخدام وعدد الأيام منذ التثبيت\nلا يُرسل أبدًا: عناوين الصفحات أو المواقع، عناوين الفيديو، الكلمات، الترجمات النصية، الترجمات.'
+    },
+    translateSettings: {
+      engineCustom: 'مترجم مخصص',
+      hintGoogle: 'عبر الإنترنت؛ يتضمن ترجمات بديلة وأقسام الكلام.',
+      hintDevice: 'على الجهاز بدون إنترنت (Chrome Translator)؛ بدون بدائل أو أقسام الكلام.',
+      hintOpus: 'نموذج سريع على الجهاز لزوج اللغات المختار (≈ 75–300 ميغابايت لكل زوج؛ غير متوفر لكل الأزواج)؛ بدون بدائل أو أقسام الكلام. له أولوية على M2M100.',
+      hintM2m: 'نموذج شامل على الجهاز (100 لغة، منها لغات غير متوفرة في Chrome Translator مثل الملايو)؛ بدون بدائل أو أقسام الكلام.',
+      hintCustom: 'واجهة API للترجمة الخاصة بك (على الكمبيوتر أو عبر الشبكة): حدّد عنوان API.',
+      modeScreen: 'المقاطع الظاهرة على الشاشة فقط (ثم التالية عند التمرير)',
+      modeAll: 'كل المقاطع',
+      modeOff: 'عدم الترجمة',
+      statusUnsupported: 'هذا المتصفح لا يدعم Translator API (يتطلب Chrome 138+).',
+      statusUnavailable: 'زوج اللغات هذا غير مدعوم في Chrome Translator.',
+      statusDownloadable: 'لم يتم تنزيل نموذج هذا الزوج بعد.',
+      statusDownloading: 'المتصفح يقوم بتنزيل النموذج…',
+      modelReady: 'النموذج جاهز — الترجمة تعمل بدون إنترنت.',
+      pcConnectedNone: 'تم الاتصال، لكن لا يوجد محرك جاهز بعد',
+      reasonSegments: 'غير متاح للمقاطع: تترجمها المحركات غير المتصلة فقط.',
+      reasonDevice: 'غير متاح: لا يدعم Chrome Translator زوج اللغات هذا. جرّب opus-mt أو M2M100.',
+      reasonDownloadFirst: 'نزّل النموذج أدناه أولاً.',
+      reasonOpusNone: 'غير متاح: لا يوجد نموذج opus-mt لهذا الزوج. جرّب M2M100.',
+      reasonM2mUnsupported: 'غير متاح: لا يدعم M2M100 زوج اللغات هذا.',
+      reasonAddApi: 'أضف عنوان API أدناه أولاً.',
+      mainEngineTitle: (a, b) => `المحرك الرئيسي · ${a} → ${b}`,
+      tabSegments: 'المقاطع',
+      opusSameLang: 'اختر لغتين مختلفتين للأصل والترجمة.',
+      opusChecking: 'جارٍ التحقق من وجود نموذج لهذا الزوج…',
+      opusReady: (a) => `النموذج ${a} جاهز — الترجمة تعمل بدون إنترنت.`,
+      opusNotDownloaded: (a) => `لم يتم تنزيل النموذج ${a} بعد (يُنزَّل مرة واحدة).`,
+      opusNoModel: 'لا يوجد نموذج opus-mt لهذا الزوج — استخدم M2M100.',
+      m2mUnsupportedPair: 'زوج اللغات هذا غير مدعوم في M2M100.',
+      m2mNotDownloaded: 'لم يتم تنزيل النموذج بعد (≈ 630 ميغابايت، يُنزَّل مرة واحدة).',
+      downloadingPct: (a) => `جارٍ التنزيل… ${a}%`,
+      deleteModel: 'حذف النموذج',
+      apiAddress: 'عنوان API',
+      apiAddressHint: 'عنوان URL كامل، مثل http://192.168.0.5:11435/translate. يرسل الامتداد طلب POST {text, source, target} وينتظر {main} أو {translation}.',
+      autoSwitched: 'تم تبديل المحرك تلقائيًا: كان Google يعيد أخطاء (قد يكون هناك حظر).',
+      restoreGoogle: 'العودة إلى Google',
+      pairNote: 'يتم تغيير زوج اللغات في قسم «إعدادات اللغات».',
+      chromeModelTitle: (a, b) => `نموذج Chrome Translator · ${a} → ${b}`,
+      contextTitle: 'السياق',
+      contextToggle: 'الترجمة مع السياق (الكلمة مع جملتها)',
+      contextToggleHint: 'يبدّل الأمر نفسه زر «مع السياق» في نافذة ترجمة الكلمة. السياق يستخدمه Chrome Translator؛ أما Google فيترجم الكلمة بمفردها.',
+      neighbors: 'المقاطع المجاورة للسياق',
+      neighborsHint: 'عدد المقاطع المجاورة من كل جانب المستخدمة كسياق (يتطلب «الترجمة مع السياق»). 0 — بدون سياق.',
+      segmentsTitle: 'ترجمة المقاطع إذا لم يكن في المسار ترجمة',
     }
   },
   translateFontSizePopup: {

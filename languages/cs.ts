@@ -764,7 +764,12 @@ export const cs: TranslationSchema = {
         insertSubmit: 'Přidat',
         insertCancel: 'Zrušit',
         emptySubtitlesDomainDisabled: 'Na této kartě nebyly nalezeny žádné titulky. Zkuste zapnout \'zobrazit titulky\', obnovte stránku a znovu otevřete titulky',
-        emptySubtitles: 'Na této kartě nebyly nalezeny žádné titulky'
+        emptySubtitles: 'Na této kartě nebyly nalezeny žádné titulky',
+        sourceNative: 'Nalezeno přímo v přehrávači videa (textová stopa <track>)',
+        sourceNetwork: 'Zachyceno ze síťového požadavku stránky (.vtt / .srt / .ttml…)',
+        sourceManual: 'Vloženo ručně',
+        roleAutoHint: 'Role byla určena automaticky podle jazyka titulků',
+        extraTitle: 'Další titulky'
       },
       translationPopup: {
         tatoeba: 'Tatoeba',
@@ -843,6 +848,15 @@ export const cs: TranslationSchema = {
         searchPlaceholder: 'Hledat slova...',
         filterStudy: 'K učení',
         filterCompleted: 'Naučeno',
+        sortLabel: 'Řazení slov',
+        sortNew: 'Nejnovější první',
+        sortOld: 'Nejstarší první',
+        sortAz: 'A → Z',
+        sortZa: 'Z → A',
+        sortStudy: 'Nejdřív „učím se“',
+        sortCompleted: 'Nejdřív „naučeno“',
+        showSource: 'Zobrazit zdroj',
+        showSourceHint: 'Kontext z titulků a odkaz na video u každého slova'
       },
       tokenList: {
         empty: 'Nic nenalezeno',
@@ -853,7 +867,9 @@ export const cs: TranslationSchema = {
           study: 'učím se',
           completed: 'naučeno',
         },
-
+        added: (a) => `Přidáno: ${a}`,
+        interactions: (a) => `Interakce (${a})`,
+        alternativesAria: 'Alternativní překlady'
       },
       appDownloadQR: {
         title: 'Stáhnout Slova do telefonu',
@@ -929,7 +945,10 @@ export const cs: TranslationSchema = {
           aiHintsTitle: 'Zapnout/vypnout nápovědy AI při najetí myší',
           aiHints: 'Nápovědy AI',
           gpuAvailable: 'GPU je k dispozici',
-          cpuMode: 'Režim CPU'
+          cpuMode: 'Režim CPU',
+          sourceLabel: 'Odkud brát odpovědi AI',
+          sourceLocal: 'Lokálně',
+          sourceApi: 'Přes internet (API)'
         },
         models: {
           label: 'Model',
@@ -947,14 +966,16 @@ export const cs: TranslationSchema = {
           placeholder: 'Otázka pro model...'
         },
         promptTemplateLabel: 'Šablona promptu:',
-        promptHint: 'Dostupné proměnné: {word}, {context}, {language}'
+        promptHint: 'Dostupné proměnné: {word}, {context}, {language}',
+        explainer: 'AI se používá v popupu při vyhledávání každého slova: dává kontextový překlad a vysvětlení slova ve větě. Funguje buď lokálně na tvém zařízení, nebo přes online službu (API).'
       },
       translationSections: {
         alternatives: 'Alternativy',
         groupedTokens: 'Seskupené tokeny',
         otherUsages: 'Ostatní použití',
         tatoeba: 'Tatoeba',
-        tatoebaCount: 'Počet příkladů Tatoeba'
+        tatoebaCount: 'Počet příkladů Tatoeba',
+        textExamplesCount: 'Počet příkladů z textu (titulků)'
       },
       appearance: {
         presets: {
@@ -990,7 +1011,12 @@ export const cs: TranslationSchema = {
           original: 'Originál',
           translation: 'Překlad'
         },
-        preview: 'Náhled'
+        preview: 'Náhled',
+        ringLabel: 'Kroužek kolem aktivního',
+        autoContrast: {
+          label: 'Automatický kontrast pozadí',
+          hint: 'Přizpůsobí barvu a hustotu pozadí aktivního řádku barvě textu',
+        }
       },
       tokenEdit: {
         save: 'Uložit',
@@ -1019,7 +1045,40 @@ export const cs: TranslationSchema = {
         invertMouseWheel: {
           label: 'Obrátit kolečko myši',
           hint: 'Zapnuto — kolečko k sobě otevře okno slova, od sebe ho zavře'
+        },
+        hideClippedRows: {
+          label: 'Skrýt oříznuté řádky',
+          hint: 'Řádek, který částečně přesahuje horní či dolní okraj seznamu, se nezobrazí, dokud se nevejde celý',
+        },
+        autoScrollResume: {
+          label: 'Obnovení automatického posunu, s',
+          hint: 'Kolik sekund bez posouvání seznamu, než se automatický posun znovu zapne. 0 — nezapínat',
+          aria: 'Obnovení automatického posunu, sekundy',
         }
+      },
+      llmApi: {
+        services: 'Služby (přes internet)',
+        noKey: 'chybí klíč',
+        edit: 'Upravit',
+        remove: 'Smazat',
+        add: '+ Přidat službu',
+        presetLabel: 'Šablona služby',
+        presetPlaceholder: 'Šablona…',
+        presetLocal: (a) => `${a} (lokálně)`,
+        name: 'Název',
+        url: 'URL koncového bodu',
+        needsKey: 'Vyžaduje klíč API',
+        key: 'Klíč API',
+        keySaved: 'Klíč uložen (pro výměnu zadej nový)',
+        extra: 'Další pole požadavku (JSON)',
+        extraPlaceholder: 'Další pole požadavku (JSON), např. {"think": false}',
+        test: 'Otestovat požadavek',
+        testing: 'Testuji požadavek…',
+        works: (a, b) => `✓ Funguje (${a} ms): ${b}`,
+        needUrlModel: 'Zadej URL a model',
+        saved: 'Uloženo',
+        confirmRemove: 'Smazat službu?',
+        defaultName: 'Moje služba',
       }
     },
     sidePopup: {
@@ -1067,6 +1126,17 @@ export const cs: TranslationSchema = {
         knowDefault: 'Znám',
         knowSaved: '✓ Znám',
       },
+      engineTitle: 'Změnit překladový nástroj (otevře nastavení)',
+      engineOwn: 'Vlastní',
+      loading: 'Načítání',
+      tabMeaning: 'Význam',
+      tabUsages: 'Použití',
+      noOtherMeanings: 'Žádné další významy',
+      saveFailed: 'Slovo se nepodařilo uložit',
+      aiTag: '✦ AI v tomto kontextu',
+      retryRequest: 'Zopakovat požadavek',
+      aiSettingsTitle: 'Nastavení LLM',
+      aiSettingsAria: 'Otevřít nastavení LLM'
     },
     subtitleOverlay: {
       loading: 'Načítání titulků…',
@@ -1080,7 +1150,15 @@ export const cs: TranslationSchema = {
       editTranslation: 'Upravit překlad',
       showSubtitles: 'Zobrazit titulky',
       hideSubtitles: 'Skrýt titulky',
-      toggleClickMode: 'Přepnout režim kliknutí'
+      toggleClickMode: 'Přepnout režim kliknutí',
+      passHoverStopHint: 'Klik (nebo dvojitý Shift) zapíná/vypíná: režim mix nepozastaví při najetí, dokud se poprvé nevyjde z pauzy',
+      thresholdDock: 'Kam se ukotví aktivní segment. Táhni nahoru/dolů; klik — sloučit s prahem spuštění',
+      thresholdTrigger: 'Kdy se spustí automatický posun: jakmile aktivní segment sem dojde. Táhni nahoru/dolů; klik — sloučit s ukotvením',
+      thresholdMerged: 'Ukotvení a spuštění jsou na jednom místě. Táhni nahoru/dolů; klik — rozdělit',
+      resizeTitle: 'Změnit velikost',
+      autoScrollOn: 'Automatický posun je zapnutý (kliknutím vypneš)',
+      autoScrollOff: 'Automatický posun je vypnutý (kliknutím zapneš a vrátíš se k aktuálnímu segmentu)',
+      autoScrollCountdown: (a) => `Automatický posun se obnoví za ${a} s (kliknutím zastavíš odpočet)`
     },
     a11y: {
       popup: {
@@ -1491,6 +1569,52 @@ export const cs: TranslationSchema = {
       sectionTitle: 'Anonymní statistiky',
       settingsLabel: 'Odesílat anonymní statistiky (země, jazyky, platforma, chyby, doba používání). Bez adres stránek, názvů videí, slov a titulků.',
       settingsDetails: 'Co se odesílá:\n• náhodný anonymní identifikátor instalace (nespojený s vámi)\n• země (určuje ji Google podle IP; samotná IP adresa není v reportech dostupná)\n• jazyk rozhraní, učení a překladu\n• verze rozšíření a prohlížeč\n• název platformy, kde byly titulky otevřeny (YouTube, Netflix atd. nebo „jiná“), a zda se titulky načetly, nebo důvod selhání\n• doba používání a počet dní od instalace\nNikdy se neodesílá: adresy stránek a webů, názvy videí, slova, titulky, překlady.'
+    },
+    translateSettings: {
+      engineCustom: 'Vlastní překladač',
+      hintGoogle: 'Přes internet; nabízí alternativní překlady a slovní druhy.',
+      hintDevice: 'Na zařízení bez internetu (Chrome Translator); bez alternativ a slovních druhů.',
+      hintOpus: 'Rychlý model na zařízení pro zvolenou dvojici jazyků (≈ 75–300 MB na dvojici; není pro všechny dvojice); bez alternativ a slovních druhů. Má přednost před M2M100.',
+      hintM2m: 'Univerzální model na zařízení (100 jazyků, i takové, které Chrome Translator nemá, např. malajštinu); bez alternativ a slovních druhů.',
+      hintCustom: 'Tvé vlastní API překladu (na PC nebo v síti): zadej adresu API.',
+      modeScreen: 'Pouze segmenty viditelné na obrazovce (a další při posouvání)',
+      modeAll: 'Všechny segmenty',
+      modeOff: 'Nepřekládat',
+      statusUnsupported: 'Tento prohlížeč nepodporuje Translator API (je potřeba Chrome 138+).',
+      statusUnavailable: 'Tato dvojice jazyků není v Chrome Translator podporována.',
+      statusDownloadable: 'Model pro tuto dvojici zatím není stažen.',
+      statusDownloading: 'Prohlížeč stahuje model…',
+      modelReady: 'Model je připraven — překlad funguje offline.',
+      pcConnectedNone: 'Připojeno, ale žádný nástroj zatím není připraven',
+      reasonSegments: 'Pro segmenty nedostupné: překládají je jen offline nástroje.',
+      reasonDevice: 'Nedostupné: Chrome Translator tuto dvojici jazyků nepodporuje. Zkus opus-mt nebo M2M100.',
+      reasonDownloadFirst: 'Nejdřív stáhni model níže.',
+      reasonOpusNone: 'Nedostupné: pro tuto dvojici není model opus-mt. Zkus M2M100.',
+      reasonM2mUnsupported: 'Nedostupné: M2M100 tuto dvojici jazyků nepodporuje.',
+      reasonAddApi: 'Nejdřív níže přidej adresu API.',
+      mainEngineTitle: (a, b) => `Hlavní nástroj · ${a} → ${b}`,
+      tabSegments: 'Segmenty',
+      opusSameLang: 'Vyber různé jazyky originálu a překladu.',
+      opusChecking: 'Zjišťuji, zda pro tuto dvojici existuje model…',
+      opusReady: (a) => `Model ${a} je připraven — překlad funguje offline.`,
+      opusNotDownloaded: (a) => `Model ${a} zatím není stažen (stahuje se jednou).`,
+      opusNoModel: 'Pro tuto dvojici není model opus-mt — použij M2M100.',
+      m2mUnsupportedPair: 'Tato dvojice jazyků není v M2M100 podporována.',
+      m2mNotDownloaded: 'Model zatím není stažen (≈ 630 MB, stahuje se jednou).',
+      downloadingPct: (a) => `Stahování… ${a} %`,
+      deleteModel: 'Smazat model',
+      apiAddress: 'Adresa API',
+      apiAddressHint: 'Úplná URL, např. http://192.168.0.5:11435/translate. Rozšíření odešle POST {text, source, target} a očekává {main} nebo {translation}.',
+      autoSwitched: 'Nástroj byl přepnut automaticky: Google vracel chyby (možná blokace).',
+      restoreGoogle: 'Vrátit Google',
+      pairNote: 'Dvojice jazyků se mění v sekci „Nastavení jazyků“.',
+      chromeModelTitle: (a, b) => `Model Chrome Translator · ${a} → ${b}`,
+      contextTitle: 'Kontext',
+      contextToggle: 'Překládat s kontextem (slovo spolu s větou)',
+      contextToggleHint: 'Totéž přepíná tlačítko „S kontextem“ v okně překladu slova. Kontext využívá Chrome Translator; Google překládá slovo samostatně.',
+      neighbors: 'Sousední segmenty pro kontext',
+      neighborsHint: 'Kolik sousedních segmentů z každé strany jde jako kontext (vyžaduje „Překládat s kontextem“). 0 — bez kontextu.',
+      segmentsTitle: 'Překlad segmentů, pokud stopa nemá překlad',
     }
   },
   translateFontSizePopup: {

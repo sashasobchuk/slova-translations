@@ -774,7 +774,12 @@ export const fa: TranslationSchema = {
         insertSubmit: 'افزودن',
         insertCancel: 'لغو',
         emptySubtitlesDomainDisabled: 'هیچ زیرنویسی در این تب یافت نشد. سعی کنید \'نمایش زیرنویس\' را فعال کنید، صفحه را بازنشانی کنید و دوباره زیرنویس‌ها را باز کنید',
-        emptySubtitles: 'هیچ زیرنویسی در این تب یافت نشد'
+        emptySubtitles: 'هیچ زیرنویسی در این تب یافت نشد',
+        sourceNative: 'در خود پخش‌کننده‌ی ویدیو یافت شد (ترک متنی <track>)',
+        sourceNetwork: 'از درخواست شبکه‌ی صفحه رهگیری شد (.vtt / .srt / .ttml…)',
+        sourceManual: 'به‌صورت دستی چسبانده شد',
+        roleAutoHint: 'نقش به‌طور خودکار بر اساس زبان زیرنویس تعیین شد',
+        extraTitle: 'زیرنویس‌های اضافی'
       },
       translationPopup: {
         tatoeba: 'تاتوئبا (Tatoeba)',
@@ -853,6 +858,15 @@ export const fa: TranslationSchema = {
         searchPlaceholder: 'جستجوی واژه‌ها...',
         filterStudy: 'در حال یادگیری',
         filterCompleted: 'یادگرفته‌شده',
+        sortLabel: 'مرتب‌سازی واژه‌ها',
+        sortNew: 'جدیدترین‌ها اول',
+        sortOld: 'قدیمی‌ترین‌ها اول',
+        sortAz: 'الف → ی',
+        sortZa: 'ی → الف',
+        sortStudy: 'ابتدا «در حال یادگیری»',
+        sortCompleted: 'ابتدا «یادگرفته‌شده»',
+        showSource: 'نمایش منبع',
+        showSourceHint: 'بافت زیرنویس و پیوند ویدیو کنار هر واژه'
       },
       tokenList: {
         empty: 'چیزی یافت نشد',
@@ -863,6 +877,9 @@ export const fa: TranslationSchema = {
           study: 'در حال یادگیری',
           completed: 'یاد گرفته شده',
         },
+        added: (a) => `افزوده شد: ${a}`,
+        interactions: (a) => `تعامل‌ها (${a})`,
+        alternativesAria: 'ترجمه‌های جایگزین'
       },
       appDownloadQR: {
         title: 'دانلود Slova روی گوشی',
@@ -938,7 +955,10 @@ export const fa: TranslationSchema = {
           aiHintsTitle: 'فعال/غیرفعال کردن راهنماهای هوش مصنوعی هنگام شناور شدن',
           aiHints: 'راهنماهای هوش مصنوعی',
           gpuAvailable: 'پردازنده گرافیکی در دسترس است',
-          cpuMode: 'حالت پردازنده (CPU)'
+          cpuMode: 'حالت پردازنده (CPU)',
+          sourceLabel: 'پاسخ‌های هوش مصنوعی از کجا گرفته شوند',
+          sourceLocal: 'محلی',
+          sourceApi: 'از طریق اینترنت (API)'
         },
         models: {
           label: 'مدل',
@@ -956,14 +976,16 @@ export const fa: TranslationSchema = {
           placeholder: 'سوال از مدل...'
         },
         promptTemplateLabel: 'قالب پرامپت:',
-        promptHint: 'متغیرهای موجود: {word}, {context}, {language}'
+        promptHint: 'متغیرهای موجود: {word}, {context}, {language}',
+        explainer: 'هوش مصنوعی هنگام جست‌وجوی هر واژه در پنجره‌ی بازشو استفاده می‌شود: ترجمه‌ی بافتی و توضیح واژه در جمله را می‌دهد. یا محلی روی دستگاهت کار می‌کند یا از طریق یک سرویس اینترنتی (API).'
       },
       translationSections: {
         alternatives: 'جایگزین‌ها',
         groupedTokens: 'توکن‌های گروه‌بندی‌شده',
         otherUsages: 'مصارف دیگر',
         tatoeba: 'Tatoeba',
-        tatoebaCount: 'تعداد مثال‌های Tatoeba'
+        tatoebaCount: 'تعداد مثال‌های Tatoeba',
+        textExamplesCount: 'تعداد مثال‌ها از متن (زیرنویس)'
       },
       appearance: {
         presets: {
@@ -999,7 +1021,12 @@ export const fa: TranslationSchema = {
           original: 'اصلی',
           translation: 'ترجمه'
         },
-        preview: 'پیش‌نمایش'
+        preview: 'پیش‌نمایش',
+        ringLabel: 'حلقه دور مورد فعال',
+        autoContrast: {
+          label: 'کنتراست خودکار پس‌زمینه',
+          hint: 'رنگ و غلظت پس‌زمینه‌ی سطر فعال را با رنگ متن هماهنگ می‌کند',
+        }
       },
       tokenEdit: {
         save: 'ذخیره',
@@ -1028,7 +1055,40 @@ export const fa: TranslationSchema = {
         invertMouseWheel: {
           label: 'معکوس کردن چرخ ماوس',
           hint: 'روشن — چرخاندن چرخ به سمت خود پنجرهٔ واژه را باز و به سمت بیرون آن را می‌بندد'
+        },
+        hideClippedRows: {
+          label: 'پنهان کردن سطرهای بریده‌شده',
+          hint: 'سطری که بخشی از آن از بالا یا پایین فهرست بیرون می‌زند تا زمانی که کامل جا نشود نمایش داده نمی‌شود',
+        },
+        autoScrollResume: {
+          label: 'بازگشت پیمایش خودکار، ث',
+          hint: 'پس از چند ثانیه بدون پیمایش فهرست، پیمایش خودکار دوباره روشن شود. ۰ — روشن نشود',
+          aria: 'بازگشت پیمایش خودکار، ثانیه',
         }
+      },
+      llmApi: {
+        services: 'سرویس‌ها (از طریق اینترنت)',
+        noKey: 'کلید ندارد',
+        edit: 'ویرایش',
+        remove: 'حذف',
+        add: '+ افزودن سرویس',
+        presetLabel: 'الگوی سرویس',
+        presetPlaceholder: 'الگو…',
+        presetLocal: (a) => `${a} (محلی)`,
+        name: 'نام',
+        url: 'نشانی URL نقطه پایانی',
+        needsKey: 'به کلید API نیاز دارد',
+        key: 'کلید API',
+        keySaved: 'کلید ذخیره شد (برای جایگزینی، کلید جدید وارد کن)',
+        extra: 'فیلدهای اضافی درخواست (JSON)',
+        extraPlaceholder: 'فیلدهای اضافی درخواست (JSON)، مثلاً {"think": false}',
+        test: 'آزمایش درخواست',
+        testing: 'در حال آزمایش درخواست…',
+        works: (a, b) => `✓ کار می‌کند (${a} میلی‌ثانیه): ${b}`,
+        needUrlModel: 'URL و مدل را وارد کن',
+        saved: 'ذخیره شد',
+        confirmRemove: 'سرویس حذف شود؟',
+        defaultName: 'سرویس من',
       }
     },
     sidePopup: {
@@ -1076,6 +1136,17 @@ export const fa: TranslationSchema = {
         knowDefault: 'بلدم',
         knowSaved: '✓ بلدم',
       },
+      engineTitle: 'تغییر موتور ترجمه (تنظیمات را باز می‌کند)',
+      engineOwn: 'سفارشی',
+      loading: 'در حال بارگذاری',
+      tabMeaning: 'معنی',
+      tabUsages: 'کاربرد',
+      noOtherMeanings: 'معنی دیگری وجود ندارد',
+      saveFailed: 'ذخیره‌ی واژه ناموفق بود',
+      aiTag: '✦ هوش مصنوعی در این بافت',
+      retryRequest: 'تکرار درخواست',
+      aiSettingsTitle: 'تنظیمات LLM',
+      aiSettingsAria: 'باز کردن تنظیمات LLM'
     },
     subtitleOverlay: {
       loading: 'در حال بارگیری زیرنویس…',
@@ -1089,7 +1160,15 @@ export const fa: TranslationSchema = {
       editTranslation: 'ویرایش ترجمه',
       showSubtitles: 'نمایش زیرنویس',
       hideSubtitles: 'پنهان کردن زیرنویس',
-      toggleClickMode: 'تبدیل حالت کلیک'
+      toggleClickMode: 'تبدیل حالت کلیک',
+      passHoverStopHint: 'کلیک (یا دو بار Shift) روشن/خاموش می‌کند: حالت mix تا اولین خروج از مکث، هنگام قرار گرفتن نشانگر مکث نمی‌کند',
+      thresholdDock: 'محل قرارگیری بخش فعال. به بالا/پایین بکش؛ کلیک برای ادغام با آستانه‌ی فعال‌سازی',
+      thresholdTrigger: 'زمان فعال شدن پیمایش خودکار: به‌محض رسیدن بخش فعال به اینجا. به بالا/پایین بکش؛ کلیک برای ادغام با محل قرارگیری',
+      thresholdMerged: 'محل قرارگیری و فعال‌سازی یکی است. به بالا/پایین بکش؛ کلیک برای جدا کردن',
+      resizeTitle: 'تغییر اندازه',
+      autoScrollOn: 'پیمایش خودکار روشن است (برای خاموش کردن کلیک کن)',
+      autoScrollOff: 'پیمایش خودکار خاموش است (برای روشن کردن و بازگشت به بخش فعلی کلیک کن)',
+      autoScrollCountdown: (a) => `پیمایش خودکار تا ${a} ثانیه دیگر برمی‌گردد (برای توقف شمارش کلیک کن)`
     },
     a11y: {
       popup: {
@@ -1500,6 +1579,52 @@ export const fa: TranslationSchema = {
       sectionTitle: 'آمار ناشناس',
       settingsLabel: 'ارسال آمار ناشناس (کشور، زبان‌ها، پلتفرم، خطاها، مدت استفاده). بدون نشانی صفحه‌ها، عنوان ویدیوها، واژه‌ها و زیرنویس‌ها.',
       settingsDetails: 'آنچه ارسال می‌شود:\n• یک شناسهٔ نصب ناشناس تصادفی (بدون ارتباط با شما)\n• کشور (Google آن را از روی IP تعیین می‌کند؛ خود نشانی IP در گزارش‌ها در دسترس نیست)\n• زبان رابط، زبان یادگیری و زبان ترجمه\n• نسخهٔ افزونه و مرورگر\n• نام پلتفرمی که زیرنویس در آن باز شده (YouTube، Netflix و غیره یا «سایر»)، و اینکه زیرنویس بارگذاری شد یا دلیل خطا\n• مدت استفاده و تعداد روزهای گذشته از نصب\nهرگز ارسال نمی‌شود: نشانی صفحه‌ها یا سایت‌ها، عنوان ویدیوها، واژه‌ها، زیرنویس‌ها، ترجمه‌ها.'
+    },
+    translateSettings: {
+      engineCustom: 'مترجم سفارشی',
+      hintGoogle: 'از طریق اینترنت؛ ترجمه‌های جایگزین و اجزای کلام دارد.',
+      hintDevice: 'روی دستگاه و بدون اینترنت (Chrome Translator)؛ بدون جایگزین و اجزای کلام.',
+      hintOpus: 'مدل سریع روی دستگاه برای جفت زبان انتخاب‌شده (≈ ۷۵ تا ۳۰۰ مگابایت برای هر جفت؛ برای همه جفت‌ها موجود نیست)؛ بدون جایگزین و اجزای کلام. بر M2M100 اولویت دارد.',
+      hintM2m: 'مدل عمومی روی دستگاه (۱۰۰ زبان، از جمله زبان‌هایی که در Chrome Translator نیستند، مثل مالایی)؛ بدون جایگزین و اجزای کلام.',
+      hintCustom: 'API ترجمه‌ی خودت (روی رایانه یا در شبکه): نشانی API را وارد کن.',
+      modeScreen: 'فقط بخش‌های قابل‌مشاهده روی صفحه (و بعدی‌ها هنگام پیمایش)',
+      modeAll: 'همه بخش‌ها',
+      modeOff: 'ترجمه نشود',
+      statusUnsupported: 'این مرورگر از Translator API پشتیبانی نمی‌کند (Chrome 138+ لازم است).',
+      statusUnavailable: 'این جفت زبان در Chrome Translator پشتیبانی نمی‌شود.',
+      statusDownloadable: 'مدل این جفت هنوز دانلود نشده است.',
+      statusDownloading: 'مرورگر در حال دانلود مدل است…',
+      modelReady: 'مدل آماده است — ترجمه آفلاین کار می‌کند.',
+      pcConnectedNone: 'متصل شد، اما هنوز هیچ موتوری آماده نیست',
+      reasonSegments: 'برای بخش‌ها در دسترس نیست: فقط موتورهای آفلاین آن‌ها را ترجمه می‌کنند.',
+      reasonDevice: 'در دسترس نیست: Chrome Translator از این جفت زبان پشتیبانی نمی‌کند. opus-mt یا M2M100 را امتحان کن.',
+      reasonDownloadFirst: 'ابتدا مدل زیر را دانلود کن.',
+      reasonOpusNone: 'در دسترس نیست: برای این جفت مدل opus-mt وجود ندارد. M2M100 را امتحان کن.',
+      reasonM2mUnsupported: 'در دسترس نیست: M2M100 از این جفت زبان پشتیبانی نمی‌کند.',
+      reasonAddApi: 'ابتدا نشانی API را در پایین اضافه کن.',
+      mainEngineTitle: (a, b) => `موتور اصلی · ${a} → ${b}`,
+      tabSegments: 'بخش‌ها',
+      opusSameLang: 'زبان‌های متفاوتی برای متن اصلی و ترجمه انتخاب کن.',
+      opusChecking: 'در حال بررسی وجود مدل برای این جفت…',
+      opusReady: (a) => `مدل ${a} آماده است — ترجمه آفلاین کار می‌کند.`,
+      opusNotDownloaded: (a) => `مدل ${a} هنوز دانلود نشده است (فقط یک بار دانلود می‌شود).`,
+      opusNoModel: 'برای این جفت مدل opus-mt وجود ندارد — از M2M100 استفاده کن.',
+      m2mUnsupportedPair: 'این جفت زبان در M2M100 پشتیبانی نمی‌شود.',
+      m2mNotDownloaded: 'مدل هنوز دانلود نشده است (≈ ۶۳۰ مگابایت، فقط یک بار دانلود می‌شود).',
+      downloadingPct: (a) => `در حال دانلود… ${a}٪`,
+      deleteModel: 'حذف مدل',
+      apiAddress: 'نشانی API',
+      apiAddressHint: 'نشانی کامل URL، مثلاً http://192.168.0.5:11435/translate. افزونه یک POST با {text, source, target} می‌فرستد و {main} یا {translation} انتظار دارد.',
+      autoSwitched: 'موتور به‌طور خودکار تغییر کرد: Google خطا می‌داد (احتمال مسدود شدن).',
+      restoreGoogle: 'بازگشت به Google',
+      pairNote: 'جفت زبان در بخش «تنظیمات زبان» تغییر می‌کند.',
+      chromeModelTitle: (a, b) => `مدل Chrome Translator · ${a} → ${b}`,
+      contextTitle: 'بافت',
+      contextToggle: 'ترجمه با بافت (واژه همراه با جمله)',
+      contextToggleHint: 'دکمه‌ی «با بافت» در پنجره‌ی ترجمه‌ی واژه هم همین را تغییر می‌دهد. Chrome Translator از بافت استفاده می‌کند؛ Google واژه را جداگانه ترجمه می‌کند.',
+      neighbors: 'بخش‌های مجاور برای بافت',
+      neighborsHint: 'چند بخش مجاور از هر طرف به‌عنوان بافت استفاده شود (به «ترجمه با بافت» نیاز دارد). ۰ — بدون بافت.',
+      segmentsTitle: 'ترجمه‌ی بخش‌ها اگر ترک ترجمه نداشته باشد',
     }
   },
   translateFontSizePopup: {

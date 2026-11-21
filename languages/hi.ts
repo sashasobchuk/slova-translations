@@ -771,7 +771,12 @@ export const hi: TranslationSchema = {
         insertSubmit: 'जोड़ें',
         insertCancel: 'रद्द करें',
         emptySubtitlesDomainDisabled: 'इस टैब पर कोई उपशीर्षक नहीं मिला। \'उपशीर्षक दिखाएं\' को सक्षम करने का प्रयास करें, पृष्ठ को पुनः लोड करें और फिर से उपशीर्षक खोलें',
-        emptySubtitles: 'इस टैब पर कोई उपशीर्षक नहीं मिला'
+        emptySubtitles: 'इस टैब पर कोई उपशीर्षक नहीं मिला',
+        sourceNative: 'वीडियो प्लेयर में ही मिला (टेक्स्ट ट्रैक <track>)',
+        sourceNetwork: 'पेज के नेटवर्क अनुरोध से पकड़ा गया (.vtt / .srt / .ttml…)',
+        sourceManual: 'हाथ से चिपकाया गया',
+        roleAutoHint: 'भूमिका उपशीर्षक की भाषा के आधार पर अपने आप तय हुई',
+        extraTitle: 'अतिरिक्त उपशीर्षक'
       },
       translationPopup: {
         tatoeba: 'टाटोएबा (Tatoeba)',
@@ -850,6 +855,15 @@ export const hi: TranslationSchema = {
         searchPlaceholder: 'शब्द खोजें...',
         filterStudy: 'सीख रहे हैं',
         filterCompleted: 'सीखा हुआ',
+        sortLabel: 'शब्द क्रमबद्ध करें',
+        sortNew: 'नए पहले',
+        sortOld: 'पुराने पहले',
+        sortAz: 'अ → ह',
+        sortZa: 'ह → अ',
+        sortStudy: 'पहले «सीख रहा हूँ»',
+        sortCompleted: 'पहले «सीख लिया»',
+        showSource: 'स्रोत दिखाएँ',
+        showSourceHint: 'हर शब्द के पास उपशीर्षक का संदर्भ और वीडियो का लिंक'
       },
       tokenList: {
         empty: 'कुछ नहीं मिला',
@@ -860,6 +874,9 @@ export const hi: TranslationSchema = {
           study: 'सीख रहे हैं',
           completed: 'सीख लिया',
         },
+        added: (a) => `जोड़ा गया: ${a}`,
+        interactions: (a) => `इंटरैक्शन (${a})`,
+        alternativesAria: 'वैकल्पिक अनुवाद'
       },
       appDownloadQR: {
         title: 'फोन पर Slova डाउनलोड करें',
@@ -935,7 +952,10 @@ export const hi: TranslationSchema = {
           aiHintsTitle: 'होवर पर एआई संकेत सक्षम/अक्षम करें',
           aiHints: 'एआई संकेत',
           gpuAvailable: 'GPU उपलब्ध है',
-          cpuMode: 'सीपीयू मोड'
+          cpuMode: 'सीपीयू मोड',
+          sourceLabel: 'AI के जवाब कहाँ से लिए जाएँ',
+          sourceLocal: 'लोकल',
+          sourceApi: 'इंटरनेट से (API)'
         },
         models: {
           label: 'मॉडल',
@@ -953,14 +973,16 @@ export const hi: TranslationSchema = {
           placeholder: 'मॉडल के लिए प्रश्न...'
         },
         promptTemplateLabel: 'प्रॉम्प्ट टेम्पलेट:',
-        promptHint: 'उपलब्ध चर: {word}, {context}, {language}'
+        promptHint: 'उपलब्ध चर: {word}, {context}, {language}',
+        explainer: 'हर शब्द खोजते समय पॉपअप में AI का उपयोग होता है: यह वाक्य में शब्द का संदर्भ-आधारित अनुवाद और व्याख्या देता है। यह या तो तुम्हारे डिवाइस पर लोकल चलता है, या इंटरनेट सेवा (API) से।'
       },
       translationSections: {
         alternatives: 'विकल्प',
         groupedTokens: 'समूहीकृत टोकन',
         otherUsages: 'अन्य उपयोग',
         tatoeba: 'Tatoeba',
-        tatoebaCount: 'Tatoeba उदाहरणों की संख्या'
+        tatoebaCount: 'Tatoeba उदाहरणों की संख्या',
+        textExamplesCount: 'टेक्स्ट (उपशीर्षक) से उदाहरणों की संख्या'
       },
       appearance: {
         presets: {
@@ -996,7 +1018,12 @@ export const hi: TranslationSchema = {
           original: 'मूल',
           translation: 'अनुवाद'
         },
-        preview: 'पूर्वावलोकन'
+        preview: 'पूर्वावलोकन',
+        ringLabel: 'सक्रिय के चारों ओर रिंग',
+        autoContrast: {
+          label: 'बैकग्राउंड का ऑटो-कंट्रास्ट',
+          hint: 'सक्रिय पंक्ति के बैकग्राउंड का रंग और घनत्व टेक्स्ट के रंग के अनुसार चुनता है',
+        }
       },
       tokenEdit: {
         save: 'सहेजें',
@@ -1025,7 +1052,40 @@ export const hi: TranslationSchema = {
         invertMouseWheel: {
           label: 'माउस व्हील उलटें',
           hint: 'चालू — व्हील को अपनी ओर घुमाने पर शब्द पॉपअप खुलता है, दूर घुमाने पर बंद होता है'
+        },
+        hideClippedRows: {
+          label: 'कटी हुई पंक्तियाँ छिपाएँ',
+          hint: 'जो पंक्ति सूची के ऊपर या नीचे से आंशिक रूप से बाहर जाती है, वह पूरी तरह समाने तक नहीं दिखती',
+        },
+        autoScrollResume: {
+          label: 'ऑटो-स्क्रॉल वापसी, से',
+          hint: 'सूची स्क्रॉल किए बिना कितने सेकंड बाद ऑटो-स्क्रॉल फिर चालू हो। 0 — चालू न करें',
+          aria: 'ऑटो-स्क्रॉल वापसी, सेकंड',
         }
+      },
+      llmApi: {
+        services: 'सेवाएँ (इंटरनेट से)',
+        noKey: 'कुंजी नहीं है',
+        edit: 'संपादित करें',
+        remove: 'हटाएँ',
+        add: '+ सेवा जोड़ें',
+        presetLabel: 'सेवा टेम्पलेट',
+        presetPlaceholder: 'टेम्पलेट…',
+        presetLocal: (a) => `${a} (लोकल)`,
+        name: 'नाम',
+        url: 'एंडपॉइंट URL',
+        needsKey: 'API कुंजी ज़रूरी है',
+        key: 'API कुंजी',
+        keySaved: 'कुंजी सहेजी गई (बदलने के लिए नई डालो)',
+        extra: 'अनुरोध के अतिरिक्त फ़ील्ड (JSON)',
+        extraPlaceholder: 'अनुरोध के अतिरिक्त फ़ील्ड (JSON), जैसे {"think": false}',
+        test: 'अनुरोध जाँचें',
+        testing: 'अनुरोध जाँचा जा रहा है…',
+        works: (a, b) => `✓ काम कर रहा है (${a} ms): ${b}`,
+        needUrlModel: 'URL और मॉडल दो',
+        saved: 'सहेजा गया',
+        confirmRemove: 'सेवा हटाएँ?',
+        defaultName: 'मेरी सेवा',
       }
     },
 
@@ -1074,6 +1134,17 @@ export const hi: TranslationSchema = {
         knowDefault: 'पता है',
         knowSaved: '✓ पता है',
       },
+      engineTitle: 'अनुवाद इंजन बदलें (सेटिंग खुलेगी)',
+      engineOwn: 'कस्टम',
+      loading: 'लोड हो रहा है',
+      tabMeaning: 'अर्थ',
+      tabUsages: 'प्रयोग',
+      noOtherMeanings: 'कोई अन्य अर्थ नहीं',
+      saveFailed: 'शब्द सहेजा नहीं जा सका',
+      aiTag: '✦ इस संदर्भ में AI',
+      retryRequest: 'अनुरोध दोहराएँ',
+      aiSettingsTitle: 'LLM सेटिंग',
+      aiSettingsAria: 'LLM सेटिंग खोलें'
     },
     subtitleOverlay: {
       loading: 'सबटाइटल लोड हो रहे हैं…',
@@ -1087,7 +1158,15 @@ export const hi: TranslationSchema = {
       editTranslation: 'अनुवाद संपादित करें',
       showSubtitles: 'सबटाइटल दिखाएं',
       hideSubtitles: 'सबटाइटल छुपाएं',
-      toggleClickMode: 'क्लिक मोड टॉगल करें'
+      toggleClickMode: 'क्लिक मोड टॉगल करें',
+      passHoverStopHint: 'क्लिक (या डबल Shift) चालू/बंद करता है: mix मोड में पहली बार रुकने से बाहर आने तक होवर पर पॉज़ नहीं होता',
+      thresholdDock: 'सक्रिय खंड कहाँ टिकता है। ऊपर/नीचे खींचो; क्लिक से ट्रिगर सीमा के साथ मिलाओ',
+      thresholdTrigger: 'ऑटो-स्क्रॉल कब चालू होता है: जैसे ही सक्रिय खंड यहाँ पहुँचे। ऊपर/नीचे खींचो; क्लिक से डॉक के साथ मिलाओ',
+      thresholdMerged: 'डॉकिंग और ट्रिगर एक ही जगह हैं। ऊपर/नीचे खींचो; क्लिक से अलग करो',
+      resizeTitle: 'आकार बदलें',
+      autoScrollOn: 'ऑटो-स्क्रॉल चालू है (बंद करने के लिए क्लिक करो)',
+      autoScrollOff: 'ऑटो-स्क्रॉल बंद है (चालू करके मौजूदा खंड पर लौटने के लिए क्लिक करो)',
+      autoScrollCountdown: (a) => `ऑटो-स्क्रॉल ${a} से बाद लौटेगा (गिनती रोकने के लिए क्लिक करो)`
     },
     a11y: {
       popup: {
@@ -1498,6 +1577,52 @@ export const hi: TranslationSchema = {
       sectionTitle: 'गुमनाम आँकड़े',
       settingsLabel: 'गुमनाम आँकड़े भेजें (देश, भाषाएँ, प्लेटफ़ॉर्म, त्रुटियाँ, उपयोग का समय)। पेज के पते, वीडियो के शीर्षक, शब्द या सबटाइटल शामिल नहीं हैं।',
       settingsDetails: 'क्या भेजा जाता है:\n• एक यादृच्छिक गुमनाम इंस्टॉलेशन ID (आपसे जुड़ी नहीं)\n• देश (Google इसे IP से तय करता है; IP पता स्वयं रिपोर्ट में उपलब्ध नहीं होता)\n• इंटरफ़ेस, सीखने और अनुवाद की भाषाएँ\n• एक्सटेंशन का संस्करण और ब्राउज़र\n• उस प्लेटफ़ॉर्म का नाम जहाँ सबटाइटल खोले गए (YouTube, Netflix आदि या “अन्य”), और सबटाइटल लोड हुए या विफलता का कारण\n• उपयोग का समय और इंस्टॉल के बाद के दिनों की संख्या\nकभी नहीं भेजा जाता: पेज या साइट के पते, वीडियो के शीर्षक, शब्द, सबटाइटल, अनुवाद।'
+    },
+    translateSettings: {
+      engineCustom: 'कस्टम अनुवादक',
+      hintGoogle: 'इंटरनेट से; वैकल्पिक अनुवाद और शब्द-भेद उपलब्ध हैं।',
+      hintDevice: 'डिवाइस पर बिना इंटरनेट (Chrome Translator); वैकल्पिक अनुवाद और शब्द-भेद नहीं।',
+      hintOpus: 'चुनी गई भाषा-जोड़ी के लिए डिवाइस पर तेज़ मॉडल (प्रति जोड़ी ≈ 75–300 MB; सभी जोड़ियों के लिए नहीं); वैकल्पिक अनुवाद और शब्द-भेद नहीं। M2M100 पर प्राथमिकता।',
+      hintM2m: 'डिवाइस पर सार्वभौमिक मॉडल (100 भाषाएँ, जिनमें Chrome Translator में न मिलने वाली भी हैं, जैसे मलय); वैकल्पिक अनुवाद और शब्द-भेद नहीं।',
+      hintCustom: 'तुम्हारा अपना अनुवाद API (पीसी पर या नेटवर्क में): API का पता दो।',
+      modeScreen: 'केवल स्क्रीन पर दिखने वाले खंड (और स्क्रॉल करने पर आगे के)',
+      modeAll: 'सभी खंड',
+      modeOff: 'अनुवाद न करें',
+      statusUnsupported: 'यह ब्राउज़र Translator API का समर्थन नहीं करता (Chrome 138+ चाहिए)।',
+      statusUnavailable: 'यह भाषा-जोड़ी Chrome Translator में समर्थित नहीं है।',
+      statusDownloadable: 'इस जोड़ी का मॉडल अभी डाउनलोड नहीं हुआ है।',
+      statusDownloading: 'ब्राउज़र मॉडल डाउनलोड कर रहा है…',
+      modelReady: 'मॉडल तैयार है — अनुवाद ऑफ़लाइन काम करता है।',
+      pcConnectedNone: 'जुड़ गया, लेकिन कोई इंजन अभी तैयार नहीं है',
+      reasonSegments: 'खंडों के लिए उपलब्ध नहीं: इन्हें केवल ऑफ़लाइन इंजन अनुवादित करते हैं।',
+      reasonDevice: 'उपलब्ध नहीं: Chrome Translator इस भाषा-जोड़ी का समर्थन नहीं करता। opus-mt या M2M100 आज़माओ।',
+      reasonDownloadFirst: 'पहले नीचे दिया मॉडल डाउनलोड करो।',
+      reasonOpusNone: 'उपलब्ध नहीं: इस जोड़ी के लिए opus-mt मॉडल नहीं है। M2M100 आज़माओ।',
+      reasonM2mUnsupported: 'उपलब्ध नहीं: M2M100 इस भाषा-जोड़ी का समर्थन नहीं करता।',
+      reasonAddApi: 'पहले नीचे API का पता जोड़ो।',
+      mainEngineTitle: (a, b) => `मुख्य इंजन · ${a} → ${b}`,
+      tabSegments: 'खंड',
+      opusSameLang: 'मूल और अनुवाद के लिए अलग-अलग भाषाएँ चुनो।',
+      opusChecking: 'जाँच रहा हूँ कि इस जोड़ी के लिए मॉडल है या नहीं…',
+      opusReady: (a) => `मॉडल ${a} तैयार है — अनुवाद ऑफ़लाइन काम करता है।`,
+      opusNotDownloaded: (a) => `मॉडल ${a} अभी डाउनलोड नहीं हुआ है (एक बार ही डाउनलोड होता है)।`,
+      opusNoModel: 'इस जोड़ी के लिए opus-mt मॉडल नहीं है — M2M100 का उपयोग करो।',
+      m2mUnsupportedPair: 'यह भाषा-जोड़ी M2M100 में समर्थित नहीं है।',
+      m2mNotDownloaded: 'मॉडल अभी डाउनलोड नहीं हुआ है (≈ 630 MB, एक बार ही डाउनलोड होता है)।',
+      downloadingPct: (a) => `डाउनलोड हो रहा है… ${a}%`,
+      deleteModel: 'मॉडल हटाएँ',
+      apiAddress: 'API का पता',
+      apiAddressHint: 'पूरा URL, जैसे http://192.168.0.5:11435/translate। एक्सटेंशन POST {text, source, target} भेजता है और {main} या {translation} की अपेक्षा करता है।',
+      autoSwitched: 'इंजन अपने आप बदल दिया गया: Google त्रुटियाँ दे रहा था (संभावित ब्लॉक)।',
+      restoreGoogle: 'Google पर वापस जाएँ',
+      pairNote: 'भाषा-जोड़ी «भाषा सेटिंग» अनुभाग में बदली जाती है।',
+      chromeModelTitle: (a, b) => `Chrome Translator मॉडल · ${a} → ${b}`,
+      contextTitle: 'संदर्भ',
+      contextToggle: 'संदर्भ के साथ अनुवाद करें (शब्द वाक्य के साथ)',
+      contextToggleHint: 'शब्द-अनुवाद विंडो का «संदर्भ के साथ» बटन भी यही बदलता है। संदर्भ का उपयोग Chrome Translator करता है; Google शब्द को अकेले अनुवादित करता है।',
+      neighbors: 'संदर्भ के लिए पड़ोसी खंड',
+      neighborsHint: 'हर तरफ़ के कितने पड़ोसी खंड संदर्भ के रूप में जाते हैं («संदर्भ के साथ अनुवाद करें» ज़रूरी)। 0 — बिना संदर्भ।',
+      segmentsTitle: 'ट्रैक में अनुवाद न होने पर खंडों का अनुवाद',
     }
   },
   translateFontSizePopup: {

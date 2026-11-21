@@ -773,7 +773,12 @@ export const th: TranslationSchema = {
         insertSubmit: 'เพิ่ม',
         insertCancel: 'ยกเลิก',
         emptySubtitlesDomainDisabled: 'ไม่พบคำบรรยายในแท็บนี้ ลองเปิดใช้งาน \'แสดงคำบรรยาย\' รีโหลดหน้าเว็บ และเปิดคำบรรยายใหม่อีกครั้ง',
-        emptySubtitles: 'ไม่พบคำบรรยายในแท็บนี้'
+        emptySubtitles: 'ไม่พบคำบรรยายในแท็บนี้',
+        sourceNative: 'พบในเครื่องเล่นวิดีโอเอง (แทร็กข้อความ <track>)',
+        sourceNetwork: 'ดักจากคำขอเครือข่ายของหน้าเว็บ (.vtt / .srt / .ttml…)',
+        sourceManual: 'วางด้วยตนเอง',
+        roleAutoHint: 'กำหนดบทบาทโดยอัตโนมัติตามภาษาของคำบรรยาย',
+        extraTitle: 'คำบรรยายเพิ่มเติม'
       },
       translationPopup: {
         tatoeba: 'Tatoeba',
@@ -852,6 +857,15 @@ export const th: TranslationSchema = {
         searchPlaceholder: 'ค้นหาคำ...',
         filterStudy: 'กำลังเรียนรู้',
         filterCompleted: 'เรียนรู้แล้ว',
+        sortLabel: 'เรียงลำดับคำ',
+        sortNew: 'ใหม่สุดก่อน',
+        sortOld: 'เก่าสุดก่อน',
+        sortAz: 'ก → ฮ',
+        sortZa: 'ฮ → ก',
+        sortStudy: '«กำลังเรียน» ก่อน',
+        sortCompleted: '«เรียนรู้แล้ว» ก่อน',
+        showSource: 'แสดงแหล่งที่มา',
+        showSourceHint: 'บริบทจากคำบรรยายและลิงก์วิดีโอข้างแต่ละคำ'
       },
       tokenList: {
         empty: 'ไม่พบข้อมูล',
@@ -862,6 +876,9 @@ export const th: TranslationSchema = {
           study: 'กำลังเรียน',
           completed: 'เรียนแล้ว',
         },
+        added: (a) => `เพิ่มเมื่อ: ${a}`,
+        interactions: (a) => `การโต้ตอบ (${a})`,
+        alternativesAria: 'คำแปลทางเลือก'
       },
       appDownloadQR: {
         title: 'ดาวน์โหลด Slova ลงในโทรศัพท์',
@@ -937,7 +954,10 @@ export const th: TranslationSchema = {
           aiHintsTitle: 'เปิด/ปิดคำแนะนำ AI เมื่อชี้เมาส์',
           aiHints: 'คำแนะนำ AI',
           gpuAvailable: 'มี GPU พร้อมใช้งาน',
-          cpuMode: 'โหมด CPU'
+          cpuMode: 'โหมด CPU',
+          sourceLabel: 'แหล่งที่มาของคำตอบ AI',
+          sourceLocal: 'ในเครื่อง',
+          sourceApi: 'ผ่านอินเทอร์เน็ต (API)'
         },
         models: {
           label: 'โมเดล',
@@ -955,14 +975,16 @@ export const th: TranslationSchema = {
           placeholder: 'คำถามสำหรับโมเดล...'
         },
         promptTemplateLabel: 'เทมเพลตคำสั่ง:',
-        promptHint: 'ตัวแปรที่ใช้ได้: {word}, {context}, {language}'
+        promptHint: 'ตัวแปรที่ใช้ได้: {word}, {context}, {language}',
+        explainer: 'AI ถูกใช้ในป๊อปอัปเมื่อค้นหาแต่ละคำ: ให้คำแปลตามบริบทและคำอธิบายของคำในประโยค ทำงานได้ทั้งในเครื่องของคุณหรือผ่านบริการออนไลน์ (API)'
       },
       translationSections: {
         alternatives: 'ทางเลือก',
         groupedTokens: 'โทเค็นที่จัดกลุ่ม',
         otherUsages: 'การใช้งานอื่น ๆ',
         tatoeba: 'Tatoeba',
-        tatoebaCount: 'จำนวนตัวอย่าง Tatoeba'
+        tatoebaCount: 'จำนวนตัวอย่าง Tatoeba',
+        textExamplesCount: 'จำนวนตัวอย่างจากข้อความ (คำบรรยาย)'
       },
       appearance: {
         presets: {
@@ -998,7 +1020,12 @@ export const th: TranslationSchema = {
           original: 'ต้นฉบับ',
           translation: 'คำแปล'
         },
-        preview: 'แสดงตัวอย่าง'
+        preview: 'แสดงตัวอย่าง',
+        ringLabel: 'วงแหวนรอบรายการที่ใช้งาน',
+        autoContrast: {
+          label: 'คอนทราสต์พื้นหลังอัตโนมัติ',
+          hint: 'ปรับสีและความเข้มของพื้นหลังแถวที่ใช้งานให้เข้ากับสีข้อความ',
+        }
       },
       tokenEdit: {
         save: 'บันทึก',
@@ -1027,7 +1054,40 @@ export const th: TranslationSchema = {
         invertMouseWheel: {
           label: 'กลับทิศทางล้อเมาส์',
           hint: 'เปิด — หมุนล้อเข้าหาตัวเพื่อเปิดป๊อปอัปคำ หมุนออกเพื่อปิด'
+        },
+        hideClippedRows: {
+          label: 'ซ่อนแถวที่ถูกตัด',
+          hint: 'แถวที่เลยขอบบนหรือล่างของรายการบางส่วนจะไม่แสดงจนกว่าจะพอดีทั้งหมด',
+        },
+        autoScrollResume: {
+          label: 'กลับมาเลื่อนอัตโนมัติ (วินาที)',
+          hint: 'ไม่เลื่อนรายการกี่วินาทีจึงเปิดการเลื่อนอัตโนมัติอีกครั้ง 0 — ไม่เปิดอีก',
+          aria: 'กลับมาเลื่อนอัตโนมัติ วินาที',
         }
+      },
+      llmApi: {
+        services: 'บริการ (ผ่านอินเทอร์เน็ต)',
+        noKey: 'ไม่มีคีย์',
+        edit: 'แก้ไข',
+        remove: 'ลบ',
+        add: '+ เพิ่มบริการ',
+        presetLabel: 'เทมเพลตบริการ',
+        presetPlaceholder: 'เทมเพลต…',
+        presetLocal: (a) => `${a} (ในเครื่อง)`,
+        name: 'ชื่อ',
+        url: 'URL ของเอนด์พอยต์',
+        needsKey: 'ต้องใช้คีย์ API',
+        key: 'คีย์ API',
+        keySaved: 'บันทึกคีย์แล้ว (ใส่คีย์ใหม่เพื่อแทนที่)',
+        extra: 'ฟิลด์เพิ่มเติมของคำขอ (JSON)',
+        extraPlaceholder: 'ฟิลด์เพิ่มเติมของคำขอ (JSON) เช่น {"think": false}',
+        test: 'ทดสอบคำขอ',
+        testing: 'กำลังทดสอบคำขอ…',
+        works: (a, b) => `✓ ใช้งานได้ (${a} มิลลิวินาที): ${b}`,
+        needUrlModel: 'ระบุ URL และโมเดล',
+        saved: 'บันทึกแล้ว',
+        confirmRemove: 'ลบบริการนี้หรือไม่?',
+        defaultName: 'บริการของฉัน',
       }
     },
 
@@ -1076,6 +1136,17 @@ export const th: TranslationSchema = {
         knowDefault: 'รู้แล้ว',
         knowSaved: '✓ รู้แล้ว',
       },
+      engineTitle: 'เปลี่ยนเอนจินแปล (เปิดการตั้งค่า)',
+      engineOwn: 'กำหนดเอง',
+      loading: 'กำลังโหลด',
+      tabMeaning: 'ความหมาย',
+      tabUsages: 'การใช้งาน',
+      noOtherMeanings: 'ไม่มีความหมายอื่น',
+      saveFailed: 'บันทึกคำไม่สำเร็จ',
+      aiTag: '✦ AI ในบริบทนี้',
+      retryRequest: 'ลองส่งคำขอซ้ำ',
+      aiSettingsTitle: 'การตั้งค่า LLM',
+      aiSettingsAria: 'เปิดการตั้งค่า LLM'
     }, subtitleOverlay: {
       loading: 'กำลังโหลดคำบรรยาย…',
       errorPrefix: 'ข้อผิดพลาด',
@@ -1088,7 +1159,15 @@ export const th: TranslationSchema = {
       editTranslation: 'แก้ไขการแปล',
       showSubtitles: 'แสดงคำบรรยาย',
       hideSubtitles: 'ซ่อนคำบรรยาย',
-      toggleClickMode: 'สลับโหมดการคลิก'
+      toggleClickMode: 'สลับโหมดการคลิก',
+      passHoverStopHint: 'คลิก (หรือกด Shift สองครั้ง) เพื่อเปิด/ปิด: mix จะไม่หยุดเมื่อชี้เมาส์จนกว่าจะออกจากการหยุดครั้งแรก',
+      thresholdDock: 'ตำแหน่งที่ส่วนที่ใช้งานจะยึดอยู่ ลากขึ้น/ลง คลิกเพื่อรวมกับเกณฑ์การทำงาน',
+      thresholdTrigger: 'การเลื่อนอัตโนมัติจะทำงานเมื่อใด: ทันทีที่ส่วนที่ใช้งานมาถึงตรงนี้ ลากขึ้น/ลง คลิกเพื่อรวมกับตำแหน่งยึด',
+      thresholdMerged: 'ตำแหน่งยึดและตำแหน่งทำงานอยู่ที่เดียวกัน ลากขึ้น/ลง คลิกเพื่อแยกออก',
+      resizeTitle: 'ปรับขนาด',
+      autoScrollOn: 'เปิดการเลื่อนอัตโนมัติอยู่ (คลิกเพื่อปิด)',
+      autoScrollOff: 'ปิดการเลื่อนอัตโนมัติอยู่ (คลิกเพื่อเปิดและกลับไปยังส่วนปัจจุบัน)',
+      autoScrollCountdown: (a) => `การเลื่อนอัตโนมัติจะกลับมาใน ${a} วินาที (คลิกเพื่อหยุดการนับถอยหลัง)`
     },
     a11y: {
       popup: {
@@ -1499,6 +1578,52 @@ export const th: TranslationSchema = {
       sectionTitle: 'สถิติแบบไม่ระบุตัวตน',
       settingsLabel: 'ส่งสถิติแบบไม่ระบุตัวตน (ประเทศ ภาษา แพลตฟอร์ม ข้อผิดพลาด เวลาที่ใช้งาน) โดยไม่รวมที่อยู่หน้าเว็บ ชื่อวิดีโอ คำศัพท์ หรือคำบรรยาย',
       settingsDetails: 'ข้อมูลที่ส่ง:\n• รหัสการติดตั้งแบบไม่ระบุตัวตนที่สุ่มขึ้น (ไม่เชื่อมโยงกับคุณ)\n• ประเทศ (Google ระบุจาก IP ส่วนที่อยู่ IP เองจะไม่ปรากฏในรายงาน)\n• ภาษาของอินเทอร์เฟซ ภาษาที่เรียน และภาษาที่แปล\n• เวอร์ชันของส่วนขยายและเบราว์เซอร์\n• ชื่อแพลตฟอร์มที่เปิดคำบรรยาย (YouTube, Netflix ฯลฯ หรือ “อื่น ๆ”) และคำบรรยายโหลดสำเร็จหรือสาเหตุที่ล้มเหลว\n• เวลาที่ใช้งานและจำนวนวันนับจากติดตั้ง\nไม่ส่งเด็ดขาด: ที่อยู่หน้าเว็บหรือเว็บไซต์ ชื่อวิดีโอ คำศัพท์ คำบรรยาย คำแปล'
+    },
+    translateSettings: {
+      engineCustom: 'ตัวแปลแบบกำหนดเอง',
+      hintGoogle: 'ผ่านอินเทอร์เน็ต มีคำแปลทางเลือกและชนิดของคำ',
+      hintDevice: 'ในอุปกรณ์โดยไม่ต้องใช้อินเทอร์เน็ต (Chrome Translator) ไม่มีคำแปลทางเลือกและชนิดของคำ',
+      hintOpus: 'โมเดลเร็วในอุปกรณ์สำหรับคู่ภาษาที่เลือก (≈ 75–300 MB ต่อคู่ ไม่มีทุกคู่) ไม่มีคำแปลทางเลือกและชนิดของคำ มีลำดับความสำคัญเหนือ M2M100',
+      hintM2m: 'โมเดลสากลในอุปกรณ์ (100 ภาษา รวมถึงภาษาที่ Chrome Translator ไม่มี เช่น มลายู) ไม่มีคำแปลทางเลือกและชนิดของคำ',
+      hintCustom: 'API แปลภาษาของคุณเอง (บนพีซีหรือในเครือข่าย) ระบุที่อยู่ API',
+      modeScreen: 'เฉพาะส่วนที่มองเห็นบนหน้าจอ (และส่วนถัดไปเมื่อเลื่อน)',
+      modeAll: 'ทุกส่วน',
+      modeOff: 'ไม่ต้องแปล',
+      statusUnsupported: 'เบราว์เซอร์นี้ไม่รองรับ Translator API (ต้องใช้ Chrome 138 ขึ้นไป)',
+      statusUnavailable: 'Chrome Translator ไม่รองรับคู่ภาษานี้',
+      statusDownloadable: 'ยังไม่ได้ดาวน์โหลดโมเดลสำหรับคู่นี้',
+      statusDownloading: 'เบราว์เซอร์กำลังดาวน์โหลดโมเดล…',
+      modelReady: 'โมเดลพร้อมแล้ว — การแปลทำงานแบบออฟไลน์',
+      pcConnectedNone: 'เชื่อมต่อแล้ว แต่ยังไม่มีเอนจินที่พร้อม',
+      reasonSegments: 'ใช้กับส่วนไม่ได้: มีเพียงเอนจินออฟไลน์ที่แปลส่วนเหล่านี้',
+      reasonDevice: 'ใช้ไม่ได้: Chrome Translator ไม่รองรับคู่ภาษานี้ ลองใช้ opus-mt หรือ M2M100',
+      reasonDownloadFirst: 'ดาวน์โหลดโมเดลด้านล่างก่อน',
+      reasonOpusNone: 'ใช้ไม่ได้: ไม่มีโมเดล opus-mt สำหรับคู่นี้ ลองใช้ M2M100',
+      reasonM2mUnsupported: 'ใช้ไม่ได้: M2M100 ไม่รองรับคู่ภาษานี้',
+      reasonAddApi: 'เพิ่มที่อยู่ API ด้านล่างก่อน',
+      mainEngineTitle: (a, b) => `เอนจินหลัก · ${a} → ${b}`,
+      tabSegments: 'ส่วน',
+      opusSameLang: 'เลือกภาษาต้นฉบับและภาษาแปลที่ต่างกัน',
+      opusChecking: 'กำลังตรวจสอบว่ามีโมเดลสำหรับคู่นี้หรือไม่…',
+      opusReady: (a) => `โมเดล ${a} พร้อมแล้ว — การแปลทำงานแบบออฟไลน์`,
+      opusNotDownloaded: (a) => `ยังไม่ได้ดาวน์โหลดโมเดล ${a} (ดาวน์โหลดครั้งเดียว)`,
+      opusNoModel: 'ไม่มีโมเดล opus-mt สำหรับคู่นี้ — ใช้ M2M100',
+      m2mUnsupportedPair: 'M2M100 ไม่รองรับคู่ภาษานี้',
+      m2mNotDownloaded: 'ยังไม่ได้ดาวน์โหลดโมเดล (≈ 630 MB ดาวน์โหลดครั้งเดียว)',
+      downloadingPct: (a) => `กำลังดาวน์โหลด… ${a}%`,
+      deleteModel: 'ลบโมเดล',
+      apiAddress: 'ที่อยู่ API',
+      apiAddressHint: 'URL แบบเต็ม เช่น http://192.168.0.5:11435/translate ส่วนขยายจะส่ง POST {text, source, target} และคาดหวัง {main} หรือ {translation}',
+      autoSwitched: 'สลับเอนจินอัตโนมัติแล้ว: Google ส่งข้อผิดพลาดกลับมา (อาจถูกบล็อก)',
+      restoreGoogle: 'กลับไปใช้ Google',
+      pairNote: 'เปลี่ยนคู่ภาษาได้ในส่วน «การตั้งค่าภาษา»',
+      chromeModelTitle: (a, b) => `โมเดล Chrome Translator · ${a} → ${b}`,
+      contextTitle: 'บริบท',
+      contextToggle: 'แปลพร้อมบริบท (คำพร้อมประโยค)',
+      contextToggleHint: 'ปุ่ม «พร้อมบริบท» ในหน้าต่างแปลคำก็สลับค่าเดียวกัน บริบทใช้โดย Chrome Translator ส่วน Google แปลคำแยกต่างหาก',
+      neighbors: 'จำนวนส่วนข้างเคียงสำหรับบริบท',
+      neighborsHint: 'จำนวนส่วนข้างเคียงในแต่ละด้านที่ใช้เป็นบริบท (ต้องเปิด «แปลพร้อมบริบท») 0 — ไม่ใช้บริบท',
+      segmentsTitle: 'การแปลส่วนเมื่อแทร็กไม่มีคำแปล',
     }
   },
   translateFontSizePopup: {

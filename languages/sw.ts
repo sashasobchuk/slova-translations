@@ -769,7 +769,12 @@ export const sw: TranslationSchema = {
         insertSubmit: 'Ongeza',
         insertCancel: 'Ghairi',
         emptySubtitlesDomainDisabled: 'Hakuna manukuu yaliyopatikana kwenye kichupo hiki. Jaribu kuwasha \'onyesha manukuu\', pakia upya ukurasa na ufungue manukuu tena',
-        emptySubtitles: 'Hakuna manukuu yaliyopatikana kwenye kichupo hiki'
+        emptySubtitles: 'Hakuna manukuu yaliyopatikana kwenye kichupo hiki',
+        sourceNative: 'Imepatikana kwenye kicheza video chenyewe (wimbo wa maandishi <track>)',
+        sourceNetwork: 'Imenaswa kutoka kwa ombi la mtandao la ukurasa (.vtt / .srt / .ttml…)',
+        sourceManual: 'Imebandikwa kwa mkono',
+        roleAutoHint: 'Jukumu limebainishwa kiotomatiki kwa lugha ya manukuu',
+        extraTitle: 'Manukuu ya ziada'
       },
       translationPopup: {
         tatoeba: 'Tatoeba',
@@ -848,6 +853,15 @@ export const sw: TranslationSchema = {
         searchPlaceholder: 'Tafuta maneno...',
         filterStudy: 'Inajifunza',
         filterCompleted: 'Imejifunza',
+        sortLabel: 'Panga maneno',
+        sortNew: 'Mpya kwanza',
+        sortOld: 'Za zamani kwanza',
+        sortAz: 'A → Z',
+        sortZa: 'Z → A',
+        sortStudy: '«Inajifunzwa» kwanza',
+        sortCompleted: '«Imejifunzwa» kwanza',
+        showSource: 'Onyesha chanzo',
+        showSourceHint: 'Muktadha wa manukuu na kiungo cha video karibu na kila neno'
       },
       tokenList: {
         empty: 'Hakuna kilichopatikana',
@@ -858,6 +872,9 @@ export const sw: TranslationSchema = {
           study: 'ninajifunza',
           completed: 'nimejifunza',
         },
+        added: (a) => `Imeongezwa: ${a}`,
+        interactions: (a) => `Mwingiliano (${a})`,
+        alternativesAria: 'Tafsiri mbadala'
       },
       appDownloadQR: {
         title: 'Pakua Slova kwenye simu',
@@ -933,7 +950,10 @@ export const sw: TranslationSchema = {
           aiHintsTitle: 'Washa/zima vidokezo vya AI wakati wa hovering',
           aiHints: 'Vidokezo vya AI',
           gpuAvailable: 'GPU inapatikana',
-          cpuMode: 'Hali ya CPU'
+          cpuMode: 'Hali ya CPU',
+          sourceLabel: 'Mahali pa kupata majibu ya AI',
+          sourceLocal: 'Ndani ya kifaa',
+          sourceApi: 'Kupitia mtandao (API)'
         },
         models: {
           label: 'Mfano',
@@ -951,14 +971,16 @@ export const sw: TranslationSchema = {
           placeholder: 'Swali kwa mfano...'
         },
         promptTemplateLabel: 'Kiolezo cha prompt:',
-        promptHint: 'Vigezo vinavyopatikana: {word}, {context}, {language}'
+        promptHint: 'Vigezo vinavyopatikana: {word}, {context}, {language}',
+        explainer: 'AI hutumika kwenye dirisha ibukizi wakati wa kutafuta kila neno: hutoa tafsiri ya muktadha na maelezo ya neno ndani ya sentensi. Hufanya kazi ndani ya kifaa chako au kupitia huduma ya mtandaoni (API).'
       },
       translationSections: {
         alternatives: 'Mbadala',
         groupedTokens: 'Token zilizopangwa',
         otherUsages: 'Matumizi mengine',
         tatoeba: 'Tatoeba',
-        tatoebaCount: 'Idadi ya mifano ya Tatoeba'
+        tatoebaCount: 'Idadi ya mifano ya Tatoeba',
+        textExamplesCount: 'Idadi ya mifano kutoka kwenye maandishi (manukuu)'
       },
       appearance: {
         presets: {
@@ -994,7 +1016,12 @@ export const sw: TranslationSchema = {
           original: 'Asili',
           translation: 'Tafsiri'
         },
-        preview: 'Hakikisho'
+        preview: 'Hakikisho',
+        ringLabel: 'Pete kuzunguka kinachotumika',
+        autoContrast: {
+          label: 'Utofautishaji kiotomatiki wa mandharinyuma',
+          hint: 'Hurekebisha rangi na unene wa mandharinyuma ya mstari unaotumika kulingana na rangi ya maandishi',
+        }
       },
       tokenEdit: {
         save: 'Hifadhi',
@@ -1023,7 +1050,40 @@ export const sw: TranslationSchema = {
         invertMouseWheel: {
           label: 'Geuza gurudumu la kipanya',
           hint: 'Imewashwa — kuzungusha gurudumu kuelekea kwako hufungua dirisha la neno, mbali nawe hulifunga'
+        },
+        hideClippedRows: {
+          label: 'Ficha mistari iliyokatwa',
+          hint: 'Mstari unaotoka kwa sehemu juu au chini ya orodha hauonyeshwi hadi utoshe wote',
+        },
+        autoScrollResume: {
+          label: 'Kurudi kwa kuteremsha kiotomatiki, s',
+          hint: 'Sekunde ngapi bila kuteremsha orodha kabla ya kuteremsha kiotomatiki kuwashwa tena. 0 — usiwashe tena',
+          aria: 'Kurudi kwa kuteremsha kiotomatiki, sekunde',
         }
+      },
+      llmApi: {
+        services: 'Huduma (kupitia mtandao)',
+        noKey: 'hakuna ufunguo',
+        edit: 'Hariri',
+        remove: 'Futa',
+        add: '+ Ongeza huduma',
+        presetLabel: 'Kiolezo cha huduma',
+        presetPlaceholder: 'Kiolezo…',
+        presetLocal: (a) => `${a} (ya ndani)`,
+        name: 'Jina',
+        url: 'URL ya endpoint',
+        needsKey: 'Ufunguo wa API unahitajika',
+        key: 'Ufunguo wa API',
+        keySaved: 'Ufunguo umehifadhiwa (weka mpya ili kuubadilisha)',
+        extra: 'Sehemu za ziada za ombi (JSON)',
+        extraPlaceholder: 'Sehemu za ziada za ombi (JSON), mf. {"think": false}',
+        test: 'Jaribu ombi',
+        testing: 'Inajaribu ombi…',
+        works: (a, b) => `✓ Inafanya kazi (${a} ms): ${b}`,
+        needUrlModel: 'Weka URL na modeli',
+        saved: 'Imehifadhiwa',
+        confirmRemove: 'Futa huduma?',
+        defaultName: 'Huduma yangu',
       }
     },
 
@@ -1072,6 +1132,17 @@ export const sw: TranslationSchema = {
         knowDefault: 'Najua',
         knowSaved: '✓ Najua',
       },
+      engineTitle: 'Badilisha injini ya tafsiri (hufungua mipangilio)',
+      engineOwn: 'Maalum',
+      loading: 'Inapakia',
+      tabMeaning: 'Maana',
+      tabUsages: 'Matumizi',
+      noOtherMeanings: 'Hakuna maana nyingine',
+      saveFailed: 'Imeshindwa kuhifadhi neno',
+      aiTag: '✦ AI katika muktadha huu',
+      retryRequest: 'Jaribu ombi tena',
+      aiSettingsTitle: 'Mipangilio ya LLM',
+      aiSettingsAria: 'Fungua mipangilio ya LLM'
     }, subtitleOverlay: {
       loading: 'Inapakia manukuu…',
       errorPrefix: 'Hitilafu',
@@ -1084,7 +1155,15 @@ export const sw: TranslationSchema = {
       editTranslation: 'Hariri tafsiri',
       showSubtitles: 'Onyesha maneno',
       hideSubtitles: 'Ficha maneno',
-      toggleClickMode: 'Badili hali ya kubofya'
+      toggleClickMode: 'Badili hali ya kubofya',
+      passHoverStopHint: 'Bofya (au Shift mara mbili) huwasha/huzima: mix haisimamishi kwa kuelea hadi kutoka kwenye kusimama mara ya kwanza',
+      thresholdDock: 'Mahali ambapo sehemu inayotumika hutua. Buruta juu/chini; bofya kuunganisha na kizingiti cha kuanzisha',
+      thresholdTrigger: 'Wakati kuteremsha kiotomatiki kunapoanza: mara tu sehemu inayotumika inapofika hapa. Buruta juu/chini; bofya kuunganisha na mahali pa kutua',
+      thresholdMerged: 'Mahali pa kutua na kuanzisha ni pamoja. Buruta juu/chini; bofya kutenganisha',
+      resizeTitle: 'Badilisha ukubwa',
+      autoScrollOn: 'Kuteremsha kiotomatiki kumewashwa (bofya kuzima)',
+      autoScrollOff: 'Kuteremsha kiotomatiki kumezimwa (bofya kuwasha na kurudi kwenye sehemu ya sasa)',
+      autoScrollCountdown: (a) => `Kuteremsha kiotomatiki kutarudi baada ya sekunde ${a} (bofya kusimamisha hesabu)`
     },
     a11y: {
       popup: {
@@ -1495,6 +1574,52 @@ export const sw: TranslationSchema = {
       sectionTitle: 'Takwimu zisizo na utambulisho',
       settingsLabel: 'Tuma takwimu zisizo na utambulisho (nchi, lugha, jukwaa, hitilafu, muda wa matumizi). Bila anwani za kurasa, mada za video, maneno wala manukuu.',
       settingsDetails: 'Kinachotumwa:\n• kitambulisho cha usakinishaji kisicho na jina cha nasibu (hakihusiani nawe)\n• nchi (Google huitambua kupitia IP; anwani ya IP yenyewe haipatikani kwenye ripoti)\n• lugha za kiolesura, za kujifunza na za tafsiri\n• toleo la kiendelezi na kivinjari\n• jina la jukwaa ambako manukuu yalifunguliwa (YouTube, Netflix n.k. au “nyingine”), na kama manukuu yalipakiwa au sababu ya kushindwa\n• muda wa matumizi na idadi ya siku tangu usakinishaji\nHakitumwi kamwe: anwani za kurasa au tovuti, mada za video, maneno, manukuu, tafsiri.'
+    },
+    translateSettings: {
+      engineCustom: 'Mfasiri maalum',
+      hintGoogle: 'Kupitia mtandao; kuna tafsiri mbadala na aina za maneno.',
+      hintDevice: 'Kwenye kifaa bila mtandao (Chrome Translator); bila mbadala wala aina za maneno.',
+      hintOpus: 'Modeli ya haraka kwenye kifaa kwa jozi ya lugha iliyochaguliwa (≈ MB 75–300 kwa jozi; haipo kwa jozi zote); bila mbadala wala aina za maneno. Ina kipaumbele juu ya M2M100.',
+      hintM2m: 'Modeli ya jumla kwenye kifaa (lugha 100, ikiwemo zisizo kwenye Chrome Translator, mf. Kimalei); bila mbadala wala aina za maneno.',
+      hintCustom: 'API yako ya tafsiri (kwenye kompyuta au mtandaoni): weka anwani ya API.',
+      modeScreen: 'Sehemu zinazoonekana kwenye skrini pekee (na zinazofuata unapoteremsha)',
+      modeAll: 'Sehemu zote',
+      modeOff: 'Usitafsiri',
+      statusUnsupported: 'Kivinjari hiki hakiauni Translator API (Chrome 138+ kinahitajika).',
+      statusUnavailable: 'Jozi hii ya lugha haiungwi mkono na Chrome Translator.',
+      statusDownloadable: 'Modeli ya jozi hii bado haijapakuliwa.',
+      statusDownloading: 'Kivinjari kinapakua modeli…',
+      modelReady: 'Modeli iko tayari — tafsiri inafanya kazi nje ya mtandao.',
+      pcConnectedNone: 'Imeunganishwa, lakini hakuna injini iliyo tayari bado',
+      reasonSegments: 'Haipatikani kwa sehemu: ni injini za nje ya mtandao pekee huzitafsiri.',
+      reasonDevice: 'Haipatikani: Chrome Translator haiungi mkono jozi hii ya lugha. Jaribu opus-mt au M2M100.',
+      reasonDownloadFirst: 'Kwanza pakua modeli iliyo hapa chini.',
+      reasonOpusNone: 'Haipatikani: hakuna modeli ya opus-mt kwa jozi hii. Jaribu M2M100.',
+      reasonM2mUnsupported: 'Haipatikani: M2M100 haiungi mkono jozi hii ya lugha.',
+      reasonAddApi: 'Kwanza ongeza anwani ya API hapa chini.',
+      mainEngineTitle: (a, b) => `Injini kuu · ${a} → ${b}`,
+      tabSegments: 'Sehemu',
+      opusSameLang: 'Chagua lugha tofauti za asili na tafsiri.',
+      opusChecking: 'Inakagua kama kuna modeli ya jozi hii…',
+      opusReady: (a) => `Modeli ${a} iko tayari — tafsiri inafanya kazi nje ya mtandao.`,
+      opusNotDownloaded: (a) => `Modeli ${a} bado haijapakuliwa (hupakuliwa mara moja).`,
+      opusNoModel: 'Hakuna modeli ya opus-mt kwa jozi hii — tumia M2M100.',
+      m2mUnsupportedPair: 'Jozi hii ya lugha haiungwi mkono na M2M100.',
+      m2mNotDownloaded: 'Modeli bado haijapakuliwa (≈ MB 630, hupakuliwa mara moja).',
+      downloadingPct: (a) => `Inapakua… ${a}%`,
+      deleteModel: 'Futa modeli',
+      apiAddress: 'Anwani ya API',
+      apiAddressHint: 'URL kamili, mf. http://192.168.0.5:11435/translate. Kiendelezi hutuma POST {text, source, target} na kinatarajia {main} au {translation}.',
+      autoSwitched: 'Injini imebadilishwa kiotomatiki: Google ilikuwa ikirudisha makosa (huenda imezuiwa).',
+      restoreGoogle: 'Rudi kwa Google',
+      pairNote: 'Jozi ya lugha hubadilishwa katika sehemu ya «Mipangilio ya lugha».',
+      chromeModelTitle: (a, b) => `Modeli ya Chrome Translator · ${a} → ${b}`,
+      contextTitle: 'Muktadha',
+      contextToggle: 'Tafsiri kwa muktadha (neno pamoja na sentensi yake)',
+      contextToggleHint: 'Kitufe cha «Kwa muktadha» kwenye dirisha la tafsiri ya neno pia hubadilisha hili. Muktadha hutumiwa na Chrome Translator; Google hutafsiri neno peke yake.',
+      neighbors: 'Sehemu jirani kwa muktadha',
+      neighborsHint: 'Sehemu jirani ngapi kila upande hutumika kama muktadha (inahitaji «Tafsiri kwa muktadha»). 0 — bila muktadha.',
+      segmentsTitle: 'Tafsiri ya sehemu ikiwa wimbo hauna tafsiri',
     }
   },
   translateFontSizePopup: {
