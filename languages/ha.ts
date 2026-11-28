@@ -740,7 +740,26 @@ export const ha: TranslationSchema = {
     for_learning: 'Don koyo',
     learned: 'An koya',
     tap_to_start: 'Taba don farawa',
-    selectTranslationLanguage: 'Zaɓi yaren fassara'
+    selectTranslationLanguage: 'Zaɓi yaren fassara',
+    deckEnd: {
+      toBook: 'Komawa ga littafin',
+      toVideo: 'Komawa zuwa bidiyo',
+      openVideo: 'Bude wani bidiyo',
+      bookWords: 'Kalmomi daga littafin',
+      resetFilters: 'Sake saita matattara',
+      myWords: 'Kalmomi na',
+      books: 'Littattafai',
+      allDoneTitle: 'Dukkanin katunan an yi',
+      learnedA11y: (n) => `Koyi: ${n}`,
+      learnedLabel: 'koyi',
+      studyA11y: (n) => `Ƙara zuwa ƙamus: ${n}`,
+      studyLabel: 'zuwa ƙamus',
+      nothingFoundTitle: 'Babu wani abu da aka samu',
+      nothingFoundText: 'Babu katunan da suka dace da matattara na yanzu',
+      noSubtitlesTitle: 'Wannan bidiyo ba shi da subtitles',
+      noSubtitlesText: 'Don haka babu kalmomi daga gare ta don katunan',
+      bookNotFound: 'Ba a samo littafin ba  buɗe shi daga jerin littattafai',
+    }
   },
   t: {
     settings: {
@@ -1330,7 +1349,9 @@ export const ha: TranslationSchema = {
     tabPc: 'Mai fassara na API naka a kwamfuta',
     descriptionPc: 'Fassara a kwamfutarka (Opus-MT ko MADLAD-400) ta UI offline support. Waya da kwamfuta dole su kasance a Wi-Fi ɗaya.',
     withContextLabel: 'Fassara tare da mahallin magana',
-    withContextHint: 'Ana fassara kalma tare da jumlarta, jumla kuma tare da makwabtanta. Fassarar ta fi daidai, amma ta fi jinkiri.'
+    withContextHint: 'Ana fassara kalma tare da jumlarta, jumla kuma tare da makwabtanta. Fassarar ta fi daidai, amma ta fi jinkiri.',
+    tabOpusPivot: 'Opus EN (ba intanet)',
+    descriptionOpusPivot: 'Opus-MT ta Turanci: da farko fassara zuwa Turanci, sa\'an nan zuwa harshen fassararku (samfura biyu, ~ 140 MB kowannensu). Ga harsuna inda kai tsaye Opus model ne mai rauni ko bace. Sau biyu a hankali kamar Opus. Yana aiki ba tare da intanet ba.'
   },
   timeOffsetPopup: {
     title: '⏱ Pasa, s',
@@ -1647,6 +1668,7 @@ export const ha: TranslationSchema = {
       abort: 'Dakatar da buƙata',
       stopSpeech: 'Dakatar da murya',
       playMessage: 'Kunna saƙo',
+      giveMeSentence: 'Ba ni jumla'
     },
     grammarCheck: {
       proposal: {
@@ -3015,5 +3037,13 @@ export const ha: TranslationSchema = {
     wordsDescription: 'Ana fassara kalma tare da jumla. Fassarar ta fi daidai, amma ta fi jinkiri.',
     segmentsTitle: 'Sassa da mahalli',
     segmentsDescription: 'Ana fassara sashe tare da sassan da ke kusa. Fassarar ta fi daidai, amma ta fi jinkiri.',
+  },
+  reviewCard: {
+    title: 'Ra\'ayinku yana taimaka wa Slova ta girma',
+    body: 'Mai haɓakawa ɗaya daga Ukraine ne ke yin Slova. Idan manhajar tana da amfani a gare ku, ku bar ƙima da \'yan kalmomi a shagon manhajoji — haka sauran masu koyon harshe za su same ta. Idan kun riga kun bar ra\'ayi, mun gode!',
+    rate: 'Bayar da ƙima',
+    later: 'Daga baya',
+    laterA11y: 'Tunatar da ni daga baya',
+    never: 'Kada a sake nunawa',
   }
 }

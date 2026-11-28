@@ -740,7 +740,26 @@ export const yo: TranslationSchema = {
     for_learning: 'Lati kọ́',
     learned: 'Ti kọ́',
     tap_to_start: 'Tẹ́ ẹ lati bẹ̀rẹ̀',
-    selectTranslationLanguage: 'Yan ede itumọ'
+    selectTranslationLanguage: 'Yan ede itumọ',
+    deckEnd: {
+      toBook: 'Padà sí ìwé náà',
+      toVideo: 'Padà sí fídíò náà',
+      openVideo: 'Ṣii fidio kan',
+      bookWords: 'Àwọn ọ̀rọ̀ inú ìwé náà',
+      resetFilters: 'Ṣe àtúnṣe àwọn àlẹmọ̀',
+      myWords: 'Àwọn ọ̀rọ̀ mi',
+      books: 'Àwọn ìwé',
+      allDoneTitle: 'Gbogbo kaadi ni a ṣe',
+      learnedA11y: (n) => `Ó ti kọ́: ${n}`,
+      learnedLabel: 'ti kẹ́kọ̀ọ́',
+      studyA11y: (n) => `A fi kun si iwe-itumọ: ${n}`,
+      studyLabel: 'sí ọ̀rọ̀-ìwé',
+      nothingFoundTitle: 'A kò rí nǹkan kan',
+      nothingFoundText: 'Kò sí àwọn káàdì tó bá àwọn àlẹmọ tó wà nísinsìnyí mu',
+      noSubtitlesTitle: 'Fídíò yìí kò ní àkọlé',
+      noSubtitlesText: 'Nítorí náà kò sí ọ̀rọ̀ láti inú rẹ̀ fún káàdì',
+      bookNotFound: 'Ìwé tí a kò rí  ṣí i láti inú àkọsílẹ̀ ìwé',
+    }
   },
   t: {
     settings: {
@@ -1329,7 +1348,9 @@ export const yo: TranslationSchema = {
     tabPc: 'Olùtumọ̀ API tí a ṣe àtúnṣe (Custom)',
     descriptionPc: 'Túmọ̀ lórí PC rẹ (Opus-MT tàbí MADLAD-400) nípasẹ̀ àtìlẹyìn offline UI. Fóònù àti PC gbọdọ̀ wà lórí nẹ́twọ̀kì Wi-Fi kan náà.',
     withContextLabel: 'Túmọ̀ pẹ̀lú àyíká ọ̀rọ̀',
-    withContextHint: 'A ń túmọ̀ ọ̀rọ̀ pẹ̀lú gbólóhùn rẹ̀, àti gbólóhùn pẹ̀lú àwọn tí ó wà nítòsí. Ìtúmọ̀ náà péye jù, ṣùgbọ́n ó lọ́ra jù.'
+    withContextHint: 'A ń túmọ̀ ọ̀rọ̀ pẹ̀lú gbólóhùn rẹ̀, àti gbólóhùn pẹ̀lú àwọn tí ó wà nítòsí. Ìtúmọ̀ náà péye jù, ṣùgbọ́n ó lọ́ra jù.',
+    tabOpusPivot: 'Opus EN (láìsí íńtánẹ́ẹ̀tì)',
+    descriptionOpusPivot: 'Opus-MT nípasẹ̀ èdè Gẹ̀ẹ́sì: àkọ́kọ́ ìtumọ̀ sí èdè Gẹ̀ẹ́sì, lẹ́yìn náà sí èdè ìtumọ̀ rẹ (àpẹẹrẹ méjì, ~ 140 MB ọ̀kọ̀ọ̀kan). Fun awọn ede nibiti awoṣe taara Opus jẹ alailagbara tabi ti o sọnu. Ìlọ́po méjì ló ń lọra ju Opus. Ó máa ń ṣiṣẹ́ láìsí Íńtánẹ́ẹ̀tì.'
   },
   timeOffsetPopup: {
     title: '⏱ Àtúnṣe, s',
@@ -1646,6 +1667,7 @@ export const yo: TranslationSchema = {
       abort: 'Fagilé ìbéèrè',
       stopSpeech: 'Dá ìpè-èdè dúró',
       playMessage: 'Kpọ̀ ìhìn àránṣẹ lẹ́ẹ̀kan si',
+      giveMeSentence: 'Fún mi ní gbolohun kan'
     },
     grammarCheck: {
       proposal: {
@@ -3014,5 +3036,13 @@ export const yo: TranslationSchema = {
     wordsDescription: 'A túmọ̀ ọ̀rọ̀ náà pẹ̀lú gbólóhùn rẹ̀. Ìtumọ̀ péye jù, ṣùgbọ́n ó lọ́ra jù.',
     segmentsTitle: 'Àwọn apá pẹ̀lú àyíká ọ̀rọ̀',
     segmentsDescription: 'A túmọ̀ apá náà pẹ̀lú àwọn apá tó wà nítòsí. Ìtumọ̀ péye jù, ṣùgbọ́n ó lọ́ra jù.',
+  },
+  reviewCard: {
+    title: 'Àyẹ̀wò rẹ ń ran Slova lọ́wọ́ láti dàgbà',
+    body: 'Olùgbéejáde kan láti Ukraine ló ń ṣe Slova. Tí áàpù náà bá wúlò fún ọ, fi ìdíwọ̀n àti ọ̀rọ̀ díẹ̀ sílẹ̀ nínú ilé ìtajà áàpù — bẹ́ẹ̀ ni àwọn míì tí ń kọ́ èdè yóò ṣe rí i. Tí o bá ti fi àyẹ̀wò sílẹ̀ tẹ́lẹ̀, a dúpẹ́!',
+    rate: 'Fún un ní ìdíwọ̀n',
+    later: 'Nígbà míì',
+    laterA11y: 'Rán mi létí nígbà míì',
+    never: 'Má ṣe fihàn mọ́',
   }
 }

@@ -749,7 +749,26 @@ export const nl: TranslationSchema = {
     for_learning: 'Om te leren',
     learned: 'Geleerd',
     tap_to_start: 'Tik om te starten',
-    selectTranslationLanguage: 'Selecteer vertaaltaal'
+    selectTranslationLanguage: 'Selecteer vertaaltaal',
+    deckEnd: {
+      toBook: 'Terug naar het boek',
+      toVideo: 'Terug naar de video',
+      openVideo: 'Open een video',
+      bookWords: 'Woorden uit het boek',
+      resetFilters: 'Filters opnieuw instellen',
+      myWords: 'Mijn woorden',
+      books: 'Boeken',
+      allDoneTitle: 'Alle kaarten zijn klaar',
+      learnedA11y: (n) => `Geleerd: ${n}`,
+      learnedLabel: 'geleerd',
+      studyA11y: (n) => `Aan het woordenboek toegevoegd: ${n}`,
+      studyLabel: 'naar woordenboek',
+      nothingFoundTitle: 'Niets gevonden',
+      nothingFoundText: 'Geen kaarten die overeenkomen met de huidige filters',
+      noSubtitlesTitle: 'Deze video heeft geen ondertitels',
+      noSubtitlesText: 'Dus er zijn geen woorden voor kaarten',
+      bookNotFound: 'Boek niet gevonden  Open het uit de boekenlijst',
+    }
   },
   t: {
     settings: {
@@ -1338,7 +1357,9 @@ export const nl: TranslationSchema = {
     tabPc: 'Custom Vertaler API',
     descriptionPc: 'Vertalen op jouw PC (Opus-MT of MADLAD-400) via offline support UI. Telefoon en PC op dezelfde Wi-Fi.',
     withContextLabel: 'Vertalen met context',
-    withContextHint: 'Een woord wordt samen met de zin vertaald, een zin samen met de naburige zinnen. De vertaling is nauwkeuriger, maar trager.'
+    withContextHint: 'Een woord wordt samen met de zin vertaald, een zin samen met de naburige zinnen. De vertaling is nauwkeuriger, maar trager.',
+    tabOpusPivot: 'Opus EN (offline)',
+    descriptionOpusPivot: 'Opus-MT via het Engels: eerst een vertaling in het Engels, vervolgens in uw vertaaltaal (twee modellen, elk ~ 140 MB). Voor talen waar het directe model Opus zwak of ontbreekt. Twee keer zo langzaam als Opus. Werkt zonder internet.'
   },
   timeOffsetPopup: {
     title: '⏱ Verschuiving, s',
@@ -1655,6 +1676,7 @@ export const nl: TranslationSchema = {
       abort: 'Verzoek afbreken',
       stopSpeech: 'Audio stoppen',
       playMessage: 'Antwoord afspelen',
+      giveMeSentence: 'Geef me een zin'
     },
     grammarCheck: {
       proposal: {
@@ -3023,5 +3045,13 @@ export const nl: TranslationSchema = {
     wordsDescription: 'Het woord wordt samen met de zin vertaald. De vertaling is nauwkeuriger, maar trager.',
     segmentsTitle: 'Segmenten met context',
     segmentsDescription: 'Het segment wordt samen met de naburige segmenten vertaald. De vertaling is nauwkeuriger, maar trager.',
+  },
+  reviewCard: {
+    title: 'Je recensie helpt Slova groeien',
+    body: 'Slova wordt gemaakt door één ontwikkelaar uit Oekraïne. Heb je iets aan de app? Laat dan een beoordeling en een paar woorden achter in de app store — zo vinden andere taalleerders hem ook. Heb je al een recensie geschreven? Bedankt!',
+    rate: 'Beoordelen',
+    later: 'Later',
+    laterA11y: 'Herinner me later',
+    never: 'Niet meer tonen',
   }
 }

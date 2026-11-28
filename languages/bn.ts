@@ -745,7 +745,26 @@ export const bn: TranslationSchema = {
     for_learning: 'শেখার জন্য',
     learned: 'শিখেছি',
     tap_to_start: 'শুরু করতে আলতো চাপুন',
-    selectTranslationLanguage: 'অনুবাদের ভাষা নির্বাচন করুন'
+    selectTranslationLanguage: 'অনুবাদের ভাষা নির্বাচন করুন',
+    deckEnd: {
+      toBook: 'বইটিতে ফিরে যান',
+      toVideo: 'ভিডিওতে ফিরে যান',
+      openVideo: 'একটি ভিডিও খুলুন',
+      bookWords: 'বইয়ের কথা',
+      resetFilters: 'রিসেট ফিল্টার',
+      myWords: 'আমার কথা',
+      books: 'বই',
+      allDoneTitle: 'সব কার্ড শেষ',
+      learnedA11y: (n) => `শিখেছি: ${n}`,
+      learnedLabel: 'শিখেছে',
+      studyA11y: (n) => `অভিধানে যোগ করা হয়েছে: ${n}`,
+      studyLabel: 'অভিধান',
+      nothingFoundTitle: 'কিছুই পাওয়া যায়নি',
+      nothingFoundText: 'কোন কার্ড বর্তমান ফিল্টারের সাথে মেলে না',
+      noSubtitlesTitle: 'এই ভিডিওতে কোন সাবটাইটেল নেই',
+      noSubtitlesText: 'সুতরাং কার্ডের জন্য কোন শব্দ নেই',
+      bookNotFound: 'বই পাওয়া যায়নি  বইয়ের তালিকা থেকে এটি খুলুন',
+    }
   },
   t: {
     settings: {
@@ -1335,7 +1354,9 @@ export const bn: TranslationSchema = {
     tabPc: 'নিজস্ব API অনুবাদক',
     descriptionPc: 'আপনার কম্পিউটারে অনুবাদ (Opus-MT বা MADLAD-400), UI-এর offline সমর্থনের মাধ্যমে। ফোন ও কম্পিউটার একই Wi-Fi-তে থাকতে হবে।',
     withContextLabel: 'প্রসঙ্গসহ অনুবাদ',
-    withContextHint: 'শব্দ তার বাক্যের সঙ্গে, আর বাক্য পাশের বাক্যগুলোর সঙ্গে অনুবাদ হয়। অনুবাদ আরও নির্ভুল, তবে ধীর।'
+    withContextHint: 'শব্দ তার বাক্যের সঙ্গে, আর বাক্য পাশের বাক্যগুলোর সঙ্গে অনুবাদ হয়। অনুবাদ আরও নির্ভুল, তবে ধীর।',
+    tabOpusPivot: 'Opus EN (অফলাইন)',
+    descriptionOpusPivot: 'Opus-MT ইংরেজি মাধ্যমেঃ প্রথমে ইংরেজিতে অনুবাদ, তারপর আপনার অনুবাদ ভাষায় (দুটি মডেল, ~ 140 এমবি প্রতিটি) । এমন ভাষার জন্য যেখানে সরাসরি Opus মডেল দুর্বল বা অনুপস্থিত। Opus এর চেয়ে দ্বিগুণ ধীর। ইন্টারনেট ছাড়াই কাজ করে।'
   },
   timeOffsetPopup: {
     title: '⏱ অফসেট, সেকেন্ড',
@@ -1652,6 +1673,7 @@ export const bn: TranslationSchema = {
       abort: 'অনুরোধ বাতিল করুন',
       stopSpeech: 'ভয়েস বন্ধ করুন',
       playMessage: 'বার্তাটি শুনুন',
+      giveMeSentence: 'আমাকে একটি বাক্য দাও'
     },
     grammarCheck: {
       proposal: {
@@ -3020,5 +3042,13 @@ export const bn: TranslationSchema = {
     wordsDescription: 'শব্দটি তার বাক্যসহ অনুবাদ হয়। অনুবাদ আরও নির্ভুল, কিন্তু ধীর।',
     segmentsTitle: 'প্রসঙ্গসহ অংশ',
     segmentsDescription: 'অংশটি পাশের অংশগুলোসহ অনুবাদ হয়। অনুবাদ আরও নির্ভুল, কিন্তু ধীর।',
+  },
+  reviewCard: {
+    title: 'আপনার রিভিউ Slova-কে বড় হতে সাহায্য করে',
+    body: 'Slova তৈরি করেন ইউক্রেনের একজন ডেভেলপার। অ্যাপটি কাজে লাগলে অ্যাপ স্টোরে একটি রেটিং ও কয়েকটি কথা লিখুন — এতে অন্য ভাষা শিক্ষার্থীরা এটি খুঁজে পাবেন। আগেই রিভিউ দিয়ে থাকলে ধন্যবাদ!',
+    rate: 'রেটিং দিন',
+    later: 'পরে',
+    laterA11y: 'পরে মনে করিয়ে দিন',
+    never: 'আর দেখাবেন না',
   }
 }

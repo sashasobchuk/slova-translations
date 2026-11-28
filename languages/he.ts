@@ -740,7 +740,26 @@ export const he: TranslationSchema = {
     for_learning: 'ללמידה',
     learned: 'נלמד',
     tap_to_start: 'הקש כדי להתחיל',
-    selectTranslationLanguage: 'בחר שפת תרגום'
+    selectTranslationLanguage: 'בחר שפת תרגום',
+    deckEnd: {
+      toBook: 'בחזרה לספר',
+      toVideo: 'בחזרה לסרטון',
+      openVideo: 'פתח וידאו',
+      bookWords: 'מילים מהספר',
+      resetFilters: 'תכנת מחדש של מסננים',
+      myWords: 'המילים שלי',
+      books: 'ספרים',
+      allDoneTitle: 'כל הקלפים מוכנים',
+      learnedA11y: (n) => `למד: ${n}`,
+      learnedLabel: 'למדתי',
+      studyA11y: (n) => `הוסיף למילון: ${n}`,
+      studyLabel: 'למילון',
+      nothingFoundTitle: 'שום דבר לא נמצא',
+      nothingFoundText: 'אין כרטיסים מתאימים למסננים הנוכחיים',
+      noSubtitlesTitle: 'לסרטון הזה אין כתוביות',
+      noSubtitlesText: 'אז אין מילים מזה עבור קלפים',
+      bookNotFound: 'ספר לא נמצא  פתח אותו מרשימת הספרים',
+    }
   },
   t: {
     settings: {
@@ -1329,7 +1348,9 @@ export const he: TranslationSchema = {
     tabPc: 'מתרגם API משלי במחשב',
     descriptionPc: 'תרגום במחשב שלך (Opus-MT או MADLAD-400) דרך UI offline support. הטלפון והמחשב חייבים להיות באותה Wi-Fi.',
     withContextLabel: 'תרגום עם הקשר',
-    withContextHint: 'מילה מתורגמת יחד עם המשפט שלה, ומשפט יחד עם המשפטים הסמוכים. התרגום מדויק יותר, אך איטי יותר.'
+    withContextHint: 'מילה מתורגמת יחד עם המשפט שלה, ומשפט יחד עם המשפטים הסמוכים. התרגום מדויק יותר, אך איטי יותר.',
+    tabOpusPivot: 'Opus EN (אופליין)',
+    descriptionOpusPivot: 'Opus-MT דרך אנגלית: תחילה תרגום לאנגלית, ולאחר מכן לשפת התרגום שלך (שני מודלים, ~ 140 MB כל אחד). עבור שפות שבהן המודל Opus ישיר חלש או חסר. פעמיים איטי יותר מאשר Opus. עובד בלי אינטרנט.'
   },
   timeOffsetPopup: {
     title: '⏱ היסט, שניות',
@@ -1646,6 +1667,7 @@ export const he: TranslationSchema = {
       abort: 'בטל בקשה',
       stopSpeech: 'עצור הקראה',
       playMessage: 'נגן הודעה',
+      giveMeSentence: 'תן לי משפט'
     },
     grammarCheck: {
       proposal: {
@@ -3014,5 +3036,13 @@ export const he: TranslationSchema = {
     wordsDescription: 'המילה מתורגמת יחד עם המשפט. התרגום מדויק יותר אבל איטי יותר.',
     segmentsTitle: 'קטעים עם הקשר',
     segmentsDescription: 'הקטע מתורגם יחד עם הקטעים הסמוכים. התרגום מדויק יותר אבל איטי יותר.',
+  },
+  reviewCard: {
+    title: 'הביקורת שלך עוזרת ל-Slova לצמוח',
+    body: 'את Slova מפתח מפתח אחד מאוקראינה. אם האפליקציה מועילה לך, השאר דירוג וכמה מילים בחנות האפליקציות — כך גם לומדי שפות אחרים ימצאו אותה. אם כבר השארת ביקורת — תודה!',
+    rate: 'דרג',
+    later: 'אחר כך',
+    laterA11y: 'הזכר לי אחר כך',
+    never: 'אל תציג שוב',
   }
 }

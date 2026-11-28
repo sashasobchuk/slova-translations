@@ -756,7 +756,26 @@ export const en: TranslationSchema = {
     for_learning: 'To learn',
     learned: 'Learned',
     tap_to_start: 'Tap to start',
-    selectTranslationLanguage: 'Select translation language'
+    selectTranslationLanguage: 'Select translation language',
+    deckEnd: {
+      toBook: 'Back to the book',
+      toVideo: 'Back to the video',
+      openVideo: 'Open a video',
+      bookWords: 'Words from the book',
+      resetFilters: 'Reset filters',
+      myWords: 'My words',
+      books: 'Books',
+      allDoneTitle: 'All cards are done',
+      learnedA11y: (n) => `Learned: ${n}`,
+      learnedLabel: 'learned',
+      studyA11y: (n) => `Added to dictionary: ${n}`,
+      studyLabel: 'to dictionary',
+      nothingFoundTitle: 'Nothing found',
+      nothingFoundText: 'No cards match the current filters',
+      noSubtitlesTitle: 'This video has no subtitles',
+      noSubtitlesText: 'So there are no words from it for cards',
+      bookNotFound: 'Book not found — open it from the book list',
+    }
   },
 
   extension: {
@@ -1341,7 +1360,9 @@ export const en: TranslationSchema = {
     tabPc: 'Custom API translator',
     descriptionPc: 'Translation on your PC (Opus-MT or MADLAD-400) through UI offline support. The phone and the PC must be on the same Wi-Fi.',
     withContextLabel: 'Translate with context',
-    withContextHint: 'A word is translated together with its sentence, and a sentence with the neighboring ones. More accurate, but slower.'
+    withContextHint: 'A word is translated together with its sentence, and a sentence with the neighboring ones. More accurate, but slower.',
+    tabOpusPivot: 'Opus EN (offline)',
+    descriptionOpusPivot: 'Opus-MT via English: first a translation into English, then into your translation language (two models, ~140 MB each). For languages where the direct Opus model is weak or missing. Twice as slow as Opus. Works without internet.'
   },
   timeOffsetPopup: {
     title: '⏱ Offset, s',
@@ -1658,6 +1679,7 @@ export const en: TranslationSchema = {
       abort: 'Abort the request',
       stopSpeech: 'Stop reading aloud',
       playMessage: 'Play the message',
+      giveMeSentence: 'Give me a sentence'
     },
     grammarCheck: {
       proposal: {
@@ -3026,5 +3048,13 @@ export const en: TranslationSchema = {
     wordsDescription: 'The word is translated together with its sentence. The translation is more accurate, but slower.',
     segmentsTitle: 'Segments with context',
     segmentsDescription: 'The segment is translated together with neighboring segments. The translation is more accurate, but slower.',
+  },
+  reviewCard: {
+    title: 'Your review helps Slova grow',
+    body: 'Slova is made by one developer from Ukraine. If the app is useful to you, leave a rating and a few words in the app store — this helps other language learners find it. If you have already left a review, thank you!',
+    rate: 'Rate',
+    later: 'Later',
+    laterA11y: 'Remind me later',
+    never: 'Don\'t show again',
   }
 }

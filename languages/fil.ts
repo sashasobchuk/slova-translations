@@ -749,7 +749,26 @@ export const fil: TranslationSchema = {
     for_learning: 'Para matutunan',
     learned: 'Natutunan',
     tap_to_start: 'I-tap para magsimula',
-    selectTranslationLanguage: 'Piliin ang wika ng pagsasalin'
+    selectTranslationLanguage: 'Piliin ang wika ng pagsasalin',
+    deckEnd: {
+      toBook: 'Bumalik sa aklat',
+      toVideo: 'Bumalik sa video',
+      openVideo: 'Buksan ang isang video',
+      bookWords: 'Mga salita mula sa aklat',
+      resetFilters: 'I-reset ang mga filter',
+      myWords: 'Ang aking mga salita',
+      books: 'Mga Aklat',
+      allDoneTitle: 'Ang lahat ng mga kard ay tapos na',
+      learnedA11y: (n) => `Natutunan: ${n}`,
+      learnedLabel: 'natutunan',
+      studyA11y: (n) => `Idinagdag sa diksyunaryo: ${n}`,
+      studyLabel: 'sa diksyunaryo',
+      nothingFoundTitle: 'Walang natagpuan',
+      nothingFoundText: 'Walang mga kard na tumutugma sa kasalukuyang mga filter',
+      noSubtitlesTitle: 'Ang video na ito ay walang subtitles',
+      noSubtitlesText: 'Kaya walang mga salita mula dito para sa mga kard',
+      bookNotFound: 'Hindi natagpuan ang aklat  buksan ito mula sa listahan ng mga aklat',
+    }
   },
   t: {
     settings: {
@@ -1338,7 +1357,9 @@ export const fil: TranslationSchema = {
     tabPc: 'Custom Translator API',
     descriptionPc: 'Translation on your PC (Opus-MT or MADLAD-400) via offline support UI. Phone and PC on same Wi-Fi.',
     withContextLabel: 'Isalin nang may konteksto',
-    withContextHint: 'Isinasalin ang salita kasama ang pangungusap nito, at ang pangungusap kasama ang mga katabi nito. Mas tumpak ang salin, pero mas mabagal.'
+    withContextHint: 'Isinasalin ang salita kasama ang pangungusap nito, at ang pangungusap kasama ang mga katabi nito. Mas tumpak ang salin, pero mas mabagal.',
+    tabOpusPivot: 'Opus EN (offline)',
+    descriptionOpusPivot: 'Opus-MT sa pamamagitan ng Ingles: una isang pagsasalin sa Ingles, pagkatapos ay sa iyong wika ng pagsasalin (dalawang modelo, ~ 140 MB bawat isa). Para sa mga wika kung saan ang direktang Opus modelo ay mahina o nawawala. Dalawang beses na mas mabagal kaysa Opus. Gumagana nang walang internet.'
   },
   timeOffsetPopup: {
     title: '⏱ Offset, s',
@@ -1655,6 +1676,7 @@ export const fil: TranslationSchema = {
       abort: 'Itigil ang request',
       stopSpeech: 'Itigil ang audio',
       playMessage: 'I-play ang reply',
+      giveMeSentence: 'Bigyan mo ako ng pangungusap'
     },
     grammarCheck: {
       proposal: {
@@ -3023,5 +3045,13 @@ export const fil: TranslationSchema = {
     wordsDescription: 'Isinasalin ang salita kasama ang pangungusap nito. Mas tumpak ang salin, pero mas mabagal.',
     segmentsTitle: 'Mga segment na may konteksto',
     segmentsDescription: 'Isinasalin ang segment kasama ang mga katabing segment. Mas tumpak ang salin, pero mas mabagal.',
+  },
+  reviewCard: {
+    title: 'Tinutulungan ng review mo na lumago ang Slova',
+    body: 'Isang developer mula sa Ukraine ang gumagawa ng Slova. Kung nakakatulong sa iyo ang app, mag-iwan ng rating at ilang salita sa app store — para mahanap din ito ng ibang nag-aaral ng wika. Kung nag-review ka na, salamat!',
+    rate: 'I-rate',
+    later: 'Mamaya',
+    laterA11y: 'Ipaalala mamaya',
+    never: 'Huwag nang ipakita',
   }
 }

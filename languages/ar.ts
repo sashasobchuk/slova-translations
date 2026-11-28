@@ -747,7 +747,26 @@ export const ar: TranslationSchema = {
     for_learning: 'للتعلم',
     learned: 'تم التعلم',
     tap_to_start: 'انقر للبدء',
-    selectTranslationLanguage: 'حدد لغة الترجمة'
+    selectTranslationLanguage: 'حدد لغة الترجمة',
+    deckEnd: {
+      toBook: 'العودة إلى الكتاب',
+      toVideo: 'العودة إلى الفيديو',
+      openVideo: 'افتح الفيديو',
+      bookWords: 'كلمات من الكتاب',
+      resetFilters: 'إعادة تعيين المرشحات',
+      myWords: 'كلماتي',
+      books: 'الكتب',
+      allDoneTitle: 'كل البطاقات جاهزة',
+      learnedA11y: (n) => `تعلمت: ${n}`,
+      learnedLabel: 'تعلمت',
+      studyA11y: (n) => `إضافة إلى القاموس: ${n}`,
+      studyLabel: 'إلى القاموس',
+      nothingFoundTitle: 'لم أجد شيئاً',
+      nothingFoundText: 'لا توجد بطاقات تطابق المرشحات الحالية',
+      noSubtitlesTitle: 'هذا الفيديو ليس له ترجمة',
+      noSubtitlesText: 'لذلك لا توجد كلمات من ذلك لبطاقات',
+      bookNotFound: 'الكتاب غير موجود  افتحه من قائمة الكتب',
+    }
   },
   t: {
     settings: {
@@ -1336,7 +1355,9 @@ export const ar: TranslationSchema = {
     tabPc: 'مترجم API مخصّص',
     descriptionPc: 'ترجمة على جهاز الكمبيوتر الخاص بك (Opus-MT أو MADLAD-400) عبر دعم UI دون اتصال. يجب أن يكون الهاتف والكمبيوتر على الواي فاي نفسه.',
     withContextLabel: 'الترجمة مع السياق',
-    withContextHint: 'تُترجم الكلمة مع جملتها، والجملة مع الجمل المجاورة. الترجمة أدق لكنها أبطأ.'
+    withContextHint: 'تُترجم الكلمة مع جملتها، والجملة مع الجمل المجاورة. الترجمة أدق لكنها أبطأ.',
+    tabOpusPivot: 'Opus EN (بدون إنترنت)',
+    descriptionOpusPivot: 'Opus-MT عبر اللغة الإنجليزية: أولاً ترجمة إلى اللغة الإنجليزية، ثم إلى لغة الترجمة الخاصة بك (نموذجين، ~ 140 ميجابايت لكل منهما). لغات حيث نموذج Opus المباشر ضعيف أو مفقود. أبطأ مرتين من Opus. يعمل بدون إنترنت'
   },
   timeOffsetPopup: {
     title: '⏱ الإزاحة، ثانية',
@@ -1653,6 +1674,7 @@ export const ar: TranslationSchema = {
       abort: 'إيقاف الطلب',
       stopSpeech: 'إيقاف النطق',
       playMessage: 'تشغيل الرسالة',
+      giveMeSentence: 'أعطني جملة'
     },
     grammarCheck: {
       proposal: {
@@ -3021,5 +3043,13 @@ export const ar: TranslationSchema = {
     wordsDescription: 'تُترجم الكلمة مع جملتها. الترجمة أدق لكنها أبطأ.',
     segmentsTitle: 'مقاطع مع السياق',
     segmentsDescription: 'يُترجم المقطع مع المقاطع المجاورة. الترجمة أدق لكنها أبطأ.',
+  },
+  reviewCard: {
+    title: 'تقييمك يساعد Slova على النمو',
+    body: 'يطوّر Slova مطوّر واحد من أوكرانيا. إذا كان التطبيق مفيدًا لك، فاترك تقييمًا وبضع كلمات في متجر التطبيقات — هكذا يجده آخرون يتعلمون اللغات. إذا كنت قد تركت تقييمًا بالفعل، فشكرًا لك!',
+    rate: 'قيّم',
+    later: 'لاحقًا',
+    laterA11y: 'ذكّرني لاحقًا',
+    never: 'عدم الإظهار مرة أخرى',
   }
 }

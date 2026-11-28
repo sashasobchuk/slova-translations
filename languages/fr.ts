@@ -746,7 +746,26 @@ export const fr: TranslationSchema = {
     for_learning: 'À apprendre',
     learned: 'Appris',
     tap_to_start: 'Appuyez pour commencer',
-    selectTranslationLanguage: 'Sélectionner la langue de traduction'
+    selectTranslationLanguage: 'Sélectionner la langue de traduction',
+    deckEnd: {
+      toBook: 'Retour au livre',
+      toVideo: 'Retour à la vidéo',
+      openVideo: 'Ouvrez une vidéo',
+      bookWords: 'Paroles du livre',
+      resetFilters: 'Réinitialiser les filtres',
+      myWords: 'Ce sont mes mots',
+      books: 'Les livres',
+      allDoneTitle: 'Toutes les cartes sont faites',
+      learnedA11y: (n) => `Apprendre: ${n}`,
+      learnedLabel: 'appris',
+      studyA11y: (n) => `Ajouté au dictionnaire: ${n}`,
+      studyLabel: 'au dictionnaire',
+      nothingFoundTitle: 'Rien trouvé',
+      nothingFoundText: 'Aucune carte ne correspond aux filtres actuels',
+      noSubtitlesTitle: 'Cette vidéo n\'a pas de sous-titres',
+      noSubtitlesText: 'Donc il n\'y a pas de mots pour les cartes',
+      bookNotFound: 'Livre non trouvé  ouvrez-le à partir de la liste des livres',
+    }
   },
   t: {
     settings: {
@@ -1335,7 +1354,9 @@ export const fr: TranslationSchema = {
     tabPc: 'API Traducteur Personnalisé',
     descriptionPc: 'Traduction sur votre PC (Opus-MT ou MADLAD-400) via UI offline support. Téléphone et PC sur le même Wi-Fi.',
     withContextLabel: 'Traduire avec le contexte',
-    withContextHint: 'Le mot est traduit avec sa phrase, la phrase avec les phrases voisines. La traduction est plus précise, mais plus lente.'
+    withContextHint: 'Le mot est traduit avec sa phrase, la phrase avec les phrases voisines. La traduction est plus précise, mais plus lente.',
+    tabOpusPivot: 'Opus EN (hors ligne)',
+    descriptionOpusPivot: 'Opus-MT en anglais: d\'abord une traduction en anglais, puis dans votre langue de traduction (deux modèles, ~140 MB chacun). Pour les langues où le modèle direct Opus est faible ou manquant. Deux fois plus lent que Opus. Ça marche sans internet.'
   },
   timeOffsetPopup: {
     title: '⏱ Décalage, s',
@@ -1652,6 +1673,7 @@ export const fr: TranslationSchema = {
       abort: 'Interrompre la requête',
       stopSpeech: 'Arrêter l’audio',
       playMessage: 'Lire la réponse',
+      giveMeSentence: 'Donne-moi une phrase'
     },
     grammarCheck: {
       proposal: {
@@ -3020,5 +3042,13 @@ export const fr: TranslationSchema = {
     wordsDescription: 'Le mot est traduit avec la phrase. La traduction est plus précise, mais plus lente.',
     segmentsTitle: 'Segments avec contexte',
     segmentsDescription: 'Le segment est traduit avec les segments voisins. La traduction est plus précise, mais plus lente.',
+  },
+  reviewCard: {
+    title: 'Votre avis aide Slova à grandir',
+    body: 'Slova est développé par un seul développeur ukrainien. Si l\'application vous est utile, laissez une note et quelques mots dans la boutique d\'applications : d\'autres personnes qui apprennent des langues la trouveront ainsi. Si vous avez déjà laissé un avis, merci !',
+    rate: 'Noter',
+    later: 'Plus tard',
+    laterA11y: 'Me le rappeler plus tard',
+    never: 'Ne plus afficher',
   }
 }

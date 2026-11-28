@@ -739,7 +739,26 @@ export const cs: TranslationSchema = {
     for_learning: 'K naučení',
     learned: 'Naučeno',
     tap_to_start: 'Klepnutím spustíte',
-    selectTranslationLanguage: 'Vyberte jazyk překladu'
+    selectTranslationLanguage: 'Vyberte jazyk překladu',
+    deckEnd: {
+      toBook: 'Zpátky do knihy',
+      toVideo: 'Zpátky k videu',
+      openVideo: 'Otevřete video',
+      bookWords: 'Slova z knihy',
+      resetFilters: 'Resetování filtrů',
+      myWords: 'Moje slova',
+      books: 'Knihy',
+      allDoneTitle: 'Všechny karty jsou hotové',
+      learnedA11y: (n) => `Učené: ${n}`,
+      learnedLabel: 'naučil',
+      studyA11y: (n) => `Přidáno do slovníku: ${n}`,
+      studyLabel: 'do slovníku',
+      nothingFoundTitle: 'Nic jsme nenašli',
+      nothingFoundText: 'Žádné karty neodpovídají současným filtrům',
+      noSubtitlesTitle: 'Toto video nemá titulky',
+      noSubtitlesText: 'Takže tam nejsou slova pro karty',
+      bookNotFound: 'Kniha nebyla nalezena  otevřete ji ze seznamu knih',
+    }
   },
   t: {
     settings: {
@@ -1329,7 +1348,9 @@ export const cs: TranslationSchema = {
     tabPc: 'Vlastní API překladač',
     descriptionPc: 'Překlad na vašem PC (Opus-MT nebo MADLAD-400) přes UI s podporou offline. Telefon a PC musí být na stejné Wi-Fi.',
     withContextLabel: 'Překládat s kontextem',
-    withContextHint: 'Slovo se překládá spolu s větou, věta spolu se sousedními. Překlad je přesnější, ale pomalejší.'
+    withContextHint: 'Slovo se překládá spolu s větou, věta spolu se sousedními. Překlad je přesnější, ale pomalejší.',
+    tabOpusPivot: 'Opus EN (offline)',
+    descriptionOpusPivot: 'Opus-MT prostřednictvím angličtiny: nejprve překlad do angličtiny, poté do vašeho jazyka překladu (dva modely, každý ~ 140 MB). Pro jazyky, kde je přímý model Opus slabý nebo chybí. Dvakrát pomalejší než Opus. Funguje bez internetu.'
   },
   timeOffsetPopup: {
     title: '⏱ Posun, s',
@@ -1646,6 +1667,7 @@ export const cs: TranslationSchema = {
       abort: 'Přerušit požadavek',
       stopSpeech: 'Zastavit hlasový výstup',
       playMessage: 'Přehrát repliku',
+      giveMeSentence: 'Dej mi větu'
     },
     grammarCheck: {
       proposal: {
@@ -3014,5 +3036,13 @@ export const cs: TranslationSchema = {
     wordsDescription: 'Slovo se překládá spolu s větou. Překlad je přesnější, ale pomalejší.',
     segmentsTitle: 'Segmenty s kontextem',
     segmentsDescription: 'Segment se překládá spolu se sousedními segmenty. Překlad je přesnější, ale pomalejší.',
+  },
+  reviewCard: {
+    title: 'Vaše recenze pomůže Slova růst',
+    body: 'Slova vytváří jeden vývojář z Ukrajiny. Pokud je vám aplikace užitečná, zanechte hodnocení a pár slov v obchodě s aplikacemi — tak ji najdou i další, kdo se učí jazyky. Pokud jste recenzi už napsali, děkujeme!',
+    rate: 'Ohodnotit',
+    later: 'Později',
+    laterA11y: 'Připomenout později',
+    never: 'Už nezobrazovat',
   }
 }

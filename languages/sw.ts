@@ -745,7 +745,26 @@ export const sw: TranslationSchema = {
     for_learning: 'Za kujifunza',
     learned: 'Imejifunza',
     tap_to_start: 'Gusa ili kuanza',
-    selectTranslationLanguage: 'Chagua lugha ya kutafsiri'
+    selectTranslationLanguage: 'Chagua lugha ya kutafsiri',
+    deckEnd: {
+      toBook: 'Rudi kwenye kitabu',
+      toVideo: 'Rudi kwenye video',
+      openVideo: 'Fungua video',
+      bookWords: 'Maneno kutoka kitabu',
+      resetFilters: 'Kuweka upya filters',
+      myWords: 'Maneno yangu',
+      books: 'Vitabu',
+      allDoneTitle: 'Kadi zote ni kufanyika',
+      learnedA11y: (n) => `Kujifunza: ${n}`,
+      learnedLabel: 'wamejifunza',
+      studyA11y: (n) => `Aliongeza kwa kamusi: ${n}`,
+      studyLabel: 'kwa kamusi',
+      nothingFoundTitle: 'Hakuna kilichopatikana',
+      nothingFoundText: 'Hakuna kadi zinazolingana na vichungi vya sasa',
+      noSubtitlesTitle: 'Video hii haina subtitles',
+      noSubtitlesText: 'Kwa hiyo hakuna maneno kutoka kwa kadi',
+      bookNotFound: 'Kitabu haipatikani  kufungua kutoka orodha ya kitabu',
+    }
   },
   t: {
     settings: {
@@ -1333,7 +1352,9 @@ export const sw: TranslationSchema = {
     tabPc: 'Mtafsiri maalum wa API',
     descriptionPc: 'Tafsiri kwenye PC yako kupitia msaada wa nje ya mtandao (Opus-MT au MADLAD-400). Simu na PC ziko kwenye mtandao mmoja wa Wi-Fi.',
     withContextLabel: 'Tafsiri pamoja na muktadha',
-    withContextHint: 'Neno hutafsiriwa pamoja na sentensi yake, na sentensi pamoja na zile jirani. Tafsiri ni sahihi zaidi, lakini ni polepole zaidi.'
+    withContextHint: 'Neno hutafsiriwa pamoja na sentensi yake, na sentensi pamoja na zile jirani. Tafsiri ni sahihi zaidi, lakini ni polepole zaidi.',
+    tabOpusPivot: 'Opus EN (nje ya mtandao)',
+    descriptionOpusPivot: 'Opus-MT kupitia Kiingereza: kwanza tafsiri kwa Kiingereza, kisha katika lugha yako tafsiri (mifano mbili, ~ 140 MB kila mmoja). Kwa lugha ambapo moja kwa moja Opus mfano ni dhaifu au kukosa. Mara mbili kama polepole kama Opus. Inafanya kazi bila mtandao.'
   },
   timeOffsetPopup: {
     title: '⏱ Fidia, s',
@@ -1650,6 +1671,7 @@ export const sw: TranslationSchema = {
       abort: 'Simamisha ombi',
       stopSpeech: 'Zima sauti',
       playMessage: 'Soma mazungumzo',
+      giveMeSentence: 'Nipe sentensi'
     },
     grammarCheck: {
       proposal: {
@@ -3018,5 +3040,13 @@ export const sw: TranslationSchema = {
     wordsDescription: 'Neno hutafsiriwa pamoja na sentensi. Tafsiri ni sahihi zaidi, lakini polepole zaidi.',
     segmentsTitle: 'Sehemu zenye muktadha',
     segmentsDescription: 'Sehemu hutafsiriwa pamoja na sehemu jirani. Tafsiri ni sahihi zaidi, lakini polepole zaidi.',
+  },
+  reviewCard: {
+    title: 'Maoni yako yanasaidia Slova kukua',
+    body: 'Slova inatengenezwa na msanidi mmoja kutoka Ukraine. Ikiwa programu inakufaa, acha ukadiriaji na maneno machache kwenye duka la programu — hivyo wengine wanaojifunza lugha wataipata. Ikiwa tayari umeacha maoni, asante!',
+    rate: 'Kadiria',
+    later: 'Baadaye',
+    laterA11y: 'Nikumbushe baadaye',
+    never: 'Usionyeshe tena',
   }
 }

@@ -749,7 +749,26 @@ export const th: TranslationSchema = {
     for_learning: 'เพื่อการเรียนรู้',
     learned: 'เรียนรู้แล้ว',
     tap_to_start: 'แตะเพื่อเริ่มต้น',
-    selectTranslationLanguage: 'เลือกภาษาแปล'
+    selectTranslationLanguage: 'เลือกภาษาแปล',
+    deckEnd: {
+      toBook: 'กลับไปที่หนังสือ',
+      toVideo: 'กลับไปที่วิดีโอ',
+      openVideo: 'เปิดวิดีโอ',
+      bookWords: 'คําพูดจากหนังสือ',
+      resetFilters: 'กําหนดฟิลเตอร์ใหม่',
+      myWords: 'คําพูดของฉัน',
+      books: 'หนังสือ',
+      allDoneTitle: 'ทุกใบเสร็จแล้ว',
+      learnedA11y: (n) => `เรียน: ${n}`,
+      learnedLabel: 'เรียนรู้',
+      studyA11y: (n) => `เพิ่มในพจนานุกรม: ${n}`,
+      studyLabel: 'ที่พจนานุกรม',
+      nothingFoundTitle: 'ไม่พบอะไร',
+      nothingFoundText: 'ไม่มีการ์ดตรงกับฟิลเตอร์ปัจจุบัน',
+      noSubtitlesTitle: 'วิดีโอนี้ไม่มีคําบรรยาย',
+      noSubtitlesText: 'ดังนั้นไม่มีคําจากมันสําหรับการ์ด',
+      bookNotFound: 'หนังสือไม่พบ  เปิดจากรายการหนังสือ',
+    }
   },
   t: {
     settings: {
@@ -1337,7 +1356,9 @@ export const th: TranslationSchema = {
     tabPc: 'ตัวแปล API ของฉัน',
     descriptionPc: 'แปลบนพีซีของคุณ (Opus-MT หรือ MADLAD-400) ผ่าน UI offline support โทรศัพท์และพีซีต้องอยู่ใน Wi-Fi เดียวกัน',
     withContextLabel: 'แปลพร้อมบริบท',
-    withContextHint: 'คำจะถูกแปลพร้อมกับประโยค และประโยคจะถูกแปลพร้อมกับประโยคข้างเคียง แม่นยำขึ้นแต่ช้าลง'
+    withContextHint: 'คำจะถูกแปลพร้อมกับประโยค และประโยคจะถูกแปลพร้อมกับประโยคข้างเคียง แม่นยำขึ้นแต่ช้าลง',
+    tabOpusPivot: 'Opus EN (ออฟไลน์)',
+    descriptionOpusPivot: 'Opus-MT ผ่านภาษาอังกฤษ: แปลเป็นภาษาอังกฤษก่อน แล้วแปลเป็นภาษาที่คุณแปล (สองแบบละ ~ 140 MB) สําหรับภาษาที่รูปแบบ Opus โดยตรงอ่อนแอหรือหายไป มันช้ากว่า Opus สองเท่า ใช้ได้โดยไม่มีอินเตอร์เน็ต'
   },
   timeOffsetPopup: {
     title: '⏱ ออฟเซ็ต, วินาที',
@@ -1654,6 +1675,7 @@ export const th: TranslationSchema = {
       abort: 'หยุดคำขอ',
       stopSpeech: 'หยุดการอ่านออกเสียง',
       playMessage: 'เล่นข้อความนี้',
+      giveMeSentence: 'ขอประโยคหน่อย'
     },
     grammarCheck: {
       proposal: {
@@ -3022,5 +3044,13 @@ export const th: TranslationSchema = {
     wordsDescription: 'คำจะถูกแปลพร้อมกับประโยค คำแปลแม่นยำกว่าแต่ช้ากว่า',
     segmentsTitle: 'ส่วนพร้อมบริบท',
     segmentsDescription: 'ส่วนจะถูกแปลพร้อมกับส่วนข้างเคียง คำแปลแม่นยำกว่าแต่ช้ากว่า',
+  },
+  reviewCard: {
+    title: 'รีวิวของคุณช่วยให้ Slova เติบโต',
+    body: 'Slova สร้างโดยนักพัฒนาคนเดียวจากยูเครน หากแอปมีประโยชน์กับคุณ ช่วยให้คะแนนและเขียนรีวิวสั้น ๆ ในร้านแอป เพื่อให้ผู้เรียนภาษาคนอื่นค้นพบแอปนี้ หากคุณรีวิวไปแล้ว ขอบคุณมาก!',
+    rate: 'ให้คะแนน',
+    later: 'ภายหลัง',
+    laterA11y: 'เตือนภายหลัง',
+    never: 'ไม่ต้องแสดงอีก',
   }
 }

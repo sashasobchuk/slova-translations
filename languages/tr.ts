@@ -749,7 +749,26 @@ export const tr: TranslationSchema = {
     for_learning: 'Öğrenmek için',
     learned: 'Öğrenildi',
     tap_to_start: 'Başlamak için dokunun',
-    selectTranslationLanguage: 'Çeviri dilini seçin'
+    selectTranslationLanguage: 'Çeviri dilini seçin',
+    deckEnd: {
+      toBook: 'Kitaba geri dön',
+      toVideo: 'Videoya geri dönelim',
+      openVideo: 'Bir video aç',
+      bookWords: 'Kitaptan alıntı',
+      resetFilters: 'Filtreleri sıfırla',
+      myWords: 'Benim sözlerim',
+      books: 'Kitaplar',
+      allDoneTitle: 'Bütün kartlar hazır',
+      learnedA11y: (n) => `Öğrendi: ${n}`,
+      learnedLabel: 'öğrendim',
+      studyA11y: (n) => `Sözlüğe eklendi: ${n}`,
+      studyLabel: 'Sözlüğe',
+      nothingFoundTitle: 'Hiçbir şey bulunamadı',
+      nothingFoundText: 'Geçerli filtrelerle eşleşen kart yok',
+      noSubtitlesTitle: 'Bu videonun altyazıları yok',
+      noSubtitlesText: 'Yani kartlar için hiç kelime yok',
+      bookNotFound: 'Kitap bulunamadı  Kitap listesinden aç',
+    }
   },
   t: {
     settings: {
@@ -1338,7 +1357,9 @@ export const tr: TranslationSchema = {
     tabPc: 'Özel API çevirmeni',
     descriptionPc: 'UI offline support üzerinden bilgisayarınızda çeviri (Opus-MT veya MADLAD-400). Telefon ve PC aynı Wi-Fi ağında olmalıdır.',
     withContextLabel: 'Bağlamla çevir',
-    withContextHint: 'Kelime cümlesiyle, cümle de komşu cümlelerle birlikte çevrilir. Çeviri daha doğru ama daha yavaştır.'
+    withContextHint: 'Kelime cümlesiyle, cümle de komşu cümlelerle birlikte çevrilir. Çeviri daha doğru ama daha yavaştır.',
+    tabOpusPivot: 'Opus EN (çevrimdışı)',
+    descriptionOpusPivot: 'Opus-MT İngilizce yoluyla: önce İngilizceye çeviri, sonra çeviri dilinize (iki model, her biri ~ 140 MB). Doğrudan Opus modelinin zayıf olduğu veya eksik olduğu diller için. Opus\'den iki kat daha yavaş. İnternet olmadan çalışıyor.'
   },
   timeOffsetPopup: {
     title: '⏱ Zaman Kayması, sn',
@@ -1655,6 +1676,7 @@ export const tr: TranslationSchema = {
       abort: 'İsteği iptal et',
       stopSpeech: 'Seslendirmeyi durdur',
       playMessage: 'Mesajı seslendir',
+      giveMeSentence: 'Bana bir cümle ver'
     },
     grammarCheck: {
       proposal: {
@@ -3023,5 +3045,13 @@ export const tr: TranslationSchema = {
     wordsDescription: 'Kelime cümleyle birlikte çevrilir. Çeviri daha doğru ama daha yavaştır.',
     segmentsTitle: 'Bağlamlı bölümler',
     segmentsDescription: 'Bölüm komşu bölümlerle birlikte çevrilir. Çeviri daha doğru ama daha yavaştır.',
+  },
+  reviewCard: {
+    title: 'Yorumunuz Slova\'nın büyümesine yardımcı olur',
+    body: 'Slova, Ukraynalı tek bir geliştirici tarafından yapılıyor. Uygulama işinize yarıyorsa uygulama mağazasında bir puan ve birkaç kelime bırakın — böylece dil öğrenen başkaları da onu bulur. Zaten yorum bıraktıysanız teşekkürler!',
+    rate: 'Puan ver',
+    later: 'Daha sonra',
+    laterA11y: 'Daha sonra hatırlat',
+    never: 'Bir daha gösterme',
   }
 }

@@ -740,7 +740,26 @@ export const ko: TranslationSchema = {
     for_learning: '학습용',
     learned: '학습 완료',
     tap_to_start: '탭하여 시작',
-    selectTranslationLanguage: '번역 언어 선택'
+    selectTranslationLanguage: '번역 언어 선택',
+    deckEnd: {
+      toBook: '책으로 돌아가',
+      toVideo: '비디오로 돌아가',
+      openVideo: '동영상을 열기',
+      bookWords: '책에서 나온 말',
+      resetFilters: '필터 재설정',
+      myWords: '내 말',
+      books: '책',
+      allDoneTitle: '모든 카드는 다 끝났어',
+      learnedA11y: (n) => `배운: ${n}`,
+      learnedLabel: '배운 것',
+      studyA11y: (n) => `사전에 추가: ${n}`,
+      studyLabel: '사전에',
+      nothingFoundTitle: '아무것도 발견되지 않았습니다',
+      nothingFoundText: '현재 필터와 일치하는 카드가 없습니다',
+      noSubtitlesTitle: '이 비디오에는 자막이 없습니다',
+      noSubtitlesText: '그래서 카드에 대한 단어가 없습니다',
+      bookNotFound: '책이 발견되지 않았습니다. 책 목록에서 열립니다',
+    }
   },
   extension: {
     popup: {
@@ -1324,7 +1343,9 @@ export const ko: TranslationSchema = {
     tabPc: '커스텀 API 번역기',
     descriptionPc: 'UI offline support를 통한 PC에서의 번역 (Opus-MT 또는 MADLAD-400). 휴대폰과 PC는 동일한 Wi-Fi에 있어야 합니다.',
     withContextLabel: '문맥과 함께 번역',
-    withContextHint: '단어는 문장과 함께, 문장은 앞뒤 문장과 함께 번역됩니다. 더 정확하지만 더 느립니다.'
+    withContextHint: '단어는 문장과 함께, 문장은 앞뒤 문장과 함께 번역됩니다. 더 정확하지만 더 느립니다.',
+    tabOpusPivot: 'Opus EN (오프라인)',
+    descriptionOpusPivot: 'Opus-MT 영어로: 먼저 영어로 번역, 다음으로 번역 언어로 (두 가지 모델, 각각 ~ 140 MB). 직접 Opus 모델이 약하거나 없어지는 언어에 대한 것입니다. Opus보다 2배 느립니다. 인터넷 없이도 작동합니다.'
   },
   timeOffsetPopup: {
     title: '⏱ 오프셋, 초',
@@ -1641,6 +1662,7 @@ export const ko: TranslationSchema = {
       abort: '요청 중단',
       stopSpeech: '음성 중지',
       playMessage: '대사 재생',
+      giveMeSentence: '문장을 줘'
     },
     grammarCheck: {
       proposal: {
@@ -3009,5 +3031,13 @@ export const ko: TranslationSchema = {
     wordsDescription: '단어를 문장과 함께 번역합니다. 번역이 더 정확하지만 더 느립니다.',
     segmentsTitle: '문맥이 있는 세그먼트',
     segmentsDescription: '세그먼트를 이웃 세그먼트와 함께 번역합니다. 번역이 더 정확하지만 더 느립니다.',
+  },
+  reviewCard: {
+    title: '리뷰는 Slova가 성장하는 데 도움이 됩니다',
+    body: 'Slova는 우크라이나의 개발자 한 명이 만들고 있습니다. 앱이 도움이 되셨다면 앱 스토어에 평점과 짧은 후기를 남겨 주세요. 다른 언어 학습자들이 앱을 찾는 데 도움이 됩니다. 이미 리뷰를 남기셨다면 감사합니다!',
+    rate: '평가하기',
+    later: '나중에',
+    laterA11y: '나중에 알림',
+    never: '다시 보지 않기',
   }
 }

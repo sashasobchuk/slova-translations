@@ -740,7 +740,26 @@ export const pnb: TranslationSchema = {
     for_learning: 'سکھن لئی',
     learned: 'سکھ لیا',
     tap_to_start: 'شروع کرن لئی ٹیپ کرو',
-    selectTranslationLanguage: 'ترجمے دی زبان چنو'
+    selectTranslationLanguage: 'ترجمے دی زبان چنو',
+    deckEnd: {
+      toBook: 'کتاب پر واپس',
+      toVideo: 'ویڈیو پر واپس جائیں',
+      openVideo: 'ایک ویڈیو کھولیں',
+      bookWords: 'کتاب سے الفاظ',
+      resetFilters: 'فلٹرز کو دوبارہ ترتیب دیں',
+      myWords: 'میرے الفاظ',
+      books: 'کتابیں',
+      allDoneTitle: 'تمام کارڈ کیا کر رہے ہیں',
+      learnedA11y: (n) => `سیکھا: ${n}`,
+      learnedLabel: 'سیکھا ہوا',
+      studyA11y: (n) => `لغت میں شامل: ${n}`,
+      studyLabel: 'لغت میں',
+      nothingFoundTitle: 'کچھ نہیں ملا',
+      nothingFoundText: 'کوئی کارڈ موجودہ فلٹرز سے مماثل نہیں ہے',
+      noSubtitlesTitle: 'اس ویڈیو میں کوئی سب ٹائٹلز نہیں ہیں',
+      noSubtitlesText: 'لہذا کارڈ کے لئے اس سے کوئی الفاظ نہیں ہیں',
+      bookNotFound: 'کتاب نہیں ملی  اسے کتاب کی فہرست سے کھولیں',
+    }
   },
   t: {
     settings: {
@@ -1328,7 +1347,9 @@ export const pnb: TranslationSchema = {
     tabPc: 'کسٹম API ترجمہ کار',
     descriptionPc: 'UI offline support ਰਾਹੀਂ تہاڈے PC تے ترجمہ (Opus-MT یا MADLAD-400)۔ فون تے PC اکو Wi-Fi اتے ہونے چاہیدے نیں۔',
     withContextLabel: 'پرسنگ نال ترجمہ',
-    withContextHint: 'لفظ اپنے جملے نال، تے جملہ نیڑلے جملیاں نال ترجمہ ہوندا اے۔ ترجمہ ودھ درست پر ہولی ہوندا اے۔'
+    withContextHint: 'لفظ اپنے جملے نال، تے جملہ نیڑلے جملیاں نال ترجمہ ہوندا اے۔ ترجمہ ودھ درست پر ہولی ہوندا اے۔',
+    tabOpusPivot: 'Opus EN (آف لائن)',
+    descriptionOpusPivot: 'Opus-MT انگریزی کے ذریعہ: پہلے انگریزی میں ترجمہ ، پھر آپ کی ترجمہ زبان میں (دو ماڈل ، ~ 140 MB ہر ایک) ۔ زبانوں کے لئے جہاں براہ راست Opus ماڈل کمزور ہے یا غائب ہے. Opus سے دوگنا سست انٹرنیٹ کے بغیر کام کرتا ہے.'
   },
   timeOffsetPopup: {
     title: '⏱ آفسیٹ، سیکنڈ',
@@ -1645,6 +1666,7 @@ export const pnb: TranslationSchema = {
       abort: 'درخواست رُکو',
       stopSpeech: 'آواز بند کرو',
       playMessage: 'ڈائیلاگ چلاؤ',
+      giveMeSentence: 'مینوں اک جملہ دے'
     },
     grammarCheck: {
       proposal: {
@@ -3013,5 +3035,13 @@ export const pnb: TranslationSchema = {
     wordsDescription: 'لفظ دا ترجمہ جملے نال کیتا جاندا اے۔ ترجمہ زیادہ درست، پر سست۔',
     segmentsTitle: 'سیاق والے حصے',
     segmentsDescription: 'حصے دا ترجمہ نال دے حصیاں نال کیتا جاندا اے۔ ترجمہ زیادہ درست، پر سست۔',
+  },
+  reviewCard: {
+    title: 'تہاڈا ریویو Slova نوں ودھن وچ مدد دیندا اے',
+    body: 'Slova یوکرین دا اک ڈیولپر بناندا اے۔ جے ایپ تہاڈے لئی فیدے والی اے تاں ایپ سٹور وچ ریٹنگ تے کجھ لفظ لکھو — اینج ہور زباناں سکھن والے وی اینوں لبھ لین گے۔ جے تسیں پہلاں ای ریویو دے چکے او تاں شکریہ!',
+    rate: 'ریٹنگ دیو',
+    later: 'بعد وچ',
+    laterA11y: 'بعد وچ یاد کرانا',
+    never: 'مڑ نہ وکھاؤ',
   }
 }

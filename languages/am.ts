@@ -1050,7 +1050,26 @@ export const am: TranslationSchema = {
     }
   },
   swiper: {
-    selectTranslationLanguage: 'የትርጉም ቋንቋ ይምረጡ'
+    selectTranslationLanguage: 'የትርጉም ቋንቋ ይምረጡ',
+    deckEnd: {
+      toBook: 'ወደ መጽሐፉ መመለስ',
+      toVideo: 'ወደ ቪዲዮው ተመለስ',
+      openVideo: 'ቪዲዮውን ይክፈቱ',
+      bookWords: 'ከመጽሐፉ የተወሰዱ ቃላት',
+      resetFilters: 'ማጣሪያዎችን ዳግም አስጀምር',
+      myWords: 'ቃሌ',
+      books: 'መጽሐፍት',
+      allDoneTitle: 'ሁሉም ካርዶች ተሰርተዋል',
+      learnedA11y: (n) => `የተማሩ: ${n}`,
+      learnedLabel: 'የተማረ',
+      studyA11y: (n) => `ወደ መዝገበ ቃላት ታክሏል: ${n}`,
+      studyLabel: 'ወደ መዝገበ ቃላት',
+      nothingFoundTitle: 'ምንም አልተገኘም',
+      nothingFoundText: 'ምንም ካርዶች ከአሁኑ ማጣሪያዎች ጋር አይዛመዱም',
+      noSubtitlesTitle: 'ይህ ቪዲዮ ምንም ንዑስ ርዕስ የለውም',
+      noSubtitlesText: 'ስለዚህ ለካርዶች የሚሆኑ ቃላት የሉም',
+      bookNotFound: 'መጽሐፍ አልተገኘም  ከመጽሐፉ ዝርዝር ይክፈቱት',
+    }
   },
   translateFontSizePopup: {
     modalTitle: 'የቅርጸ-ቁምፊ መጠን',
@@ -1282,7 +1301,9 @@ export const am: TranslationSchema = {
     tabPc: 'Кастомний API перекладач',
     descriptionPc: 'Переклад на твоєму ПК (Opus-MT або MADLAD-400) через UI offline support. Телефон і ПК мають бути в одній Wi-Fi.',
     withContextLabel: 'ከአውድ ጋር መተርጎም',
-    withContextHint: 'ቃል ከዓረፍተ ነገሩ ጋር፣ ዓረፍተ ነገር ደግሞ ከአጎራባቾቹ ጋር ይተረጎማል። ትርጉሙ ይበልጥ ትክክለኛ ቢሆንም ቀርፋፋ ነው።'
+    withContextHint: 'ቃል ከዓረፍተ ነገሩ ጋር፣ ዓረፍተ ነገር ደግሞ ከአጎራባቾቹ ጋር ይተረጎማል። ትርጉሙ ይበልጥ ትክክለኛ ቢሆንም ቀርፋፋ ነው።',
+    tabOpusPivot: 'Opus EN (ከመስመር ውጭ)',
+    descriptionOpusPivot: 'Opus-MT በእንግሊዝኛ በኩል: በመጀመሪያ ወደ እንግሊዝኛ ፣ ከዚያ ወደ እርስዎ የትርጉም ቋንቋ (ሁለት ሞዴሎች ፣ እያንዳንዳቸው ~ 140 ሜባ) ። ቀጥተኛ Opus ሞዴል ደካማ ወይም የጎደለው ለሆኑ ቋንቋዎች ። ከ Opus እጥፍ ያነሰ ነው። ያለ ኢንተርኔት ይሰራል።'
   },
   timeOffsetPopup: {
     title: '⏱ ማካካሻ፣ ሴ',
@@ -1599,6 +1620,7 @@ export const am: TranslationSchema = {
       abort: 'Обірвати запит',
       stopSpeech: 'Зупинити озвучення',
       playMessage: 'Програти репліку',
+      giveMeSentence: 'ዓረፍተ ነገር ስጠኝ'
     },
     grammarCheck: {
       proposal: {
@@ -2971,5 +2993,13 @@ export const am: TranslationSchema = {
   swipeableCard: {
     nudgeSide: '← ወደ ግራ ጠረግ፦ የሚማር ቃል',
     nudgeUp: '↑ ወደ ላይ ጠረግ፦ ቀጣይ ቃል',
+  },
+  reviewCard: {
+    title: 'የእርስዎ ግምገማ Slova እንዲያድግ ይረዳል',
+    body: 'Slova በዩክሬን ባለ አንድ ገንቢ የተሰራ ነው። መተግበሪያው ጠቃሚ ከሆነልዎ በመተግበሪያ መደብሩ ውስጥ ደረጃ እና ጥቂት ቃላት ይተዉ — ሌሎች ቋንቋ ተማሪዎች እንዲያገኙት ይረዳል። አስቀድመው ግምገማ ከሰጡ እናመሰግናለን!',
+    rate: 'ደረጃ ይስጡ',
+    later: 'በኋላ',
+    laterA11y: 'በኋላ አስታውሰኝ',
+    never: 'ዳግም አታሳይ',
   }
 }

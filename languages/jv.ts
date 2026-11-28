@@ -740,7 +740,26 @@ export const jv: TranslationSchema = {
     for_learning: 'Kanggo disinaoni',
     learned: 'Wis disinaoni',
     tap_to_start: 'Tukul kanggo miwiti',
-    selectTranslationLanguage: 'Pilih basa terjemahan'
+    selectTranslationLanguage: 'Pilih basa terjemahan',
+    deckEnd: {
+      toBook: 'Bali menyang buku',
+      toVideo: 'Bali menyang video',
+      openVideo: 'Bukak video',
+      bookWords: 'Tembung saka buku',
+      resetFilters: 'Reset saringan',
+      myWords: 'Tembungku',
+      books: 'Buku-buku',
+      allDoneTitle: 'Kabeh kertu wis rampung',
+      learnedA11y: (n) => `Sinau: ${n}`,
+      learnedLabel: 'sinau',
+      studyA11y: (n) => `Ditambahaké menyang kamus: ${n}`,
+      studyLabel: 'kanggo kamus',
+      nothingFoundTitle: 'Ora ditemokaké',
+      nothingFoundText: 'Ora ana kertu sing cocog karo saringan saiki',
+      noSubtitlesTitle: 'Video iki ora duwe subtitle',
+      noSubtitlesText: 'Dadi ora ana tembung saka iku kanggo kertu',
+      bookNotFound: 'Buku ora ditemokake  Bukak saka dhaptar buku',
+    }
   },
   t: {
     settings: {
@@ -1328,7 +1347,9 @@ export const jv: TranslationSchema = {
     tabPc: 'Penerjemah API kustom',
     descriptionPc: 'Terjemahan ing PC sampeyan (Opus-MT utawa MADLAD-400) liwat UI offline support. Telpon lan PC kudu ing Wi-Fi sing padha.',
     withContextLabel: 'Terjemahake nganggo konteks',
-    withContextHint: 'Tembung diterjemahake bareng ukarane, ukara bareng ukara ing sacedhake. Terjemahan luwih akurat, nanging luwih alon.'
+    withContextHint: 'Tembung diterjemahake bareng ukarane, ukara bareng ukara ing sacedhake. Terjemahan luwih akurat, nanging luwih alon.',
+    tabOpusPivot: 'Opus EN (offline)',
+    descriptionOpusPivot: 'Opus-MT liwat basa Inggris: pisanan terjemahan menyang basa Inggris, banjur menyang basa terjemahan sampeyan (loro model, ~ 140 MB saben). Kanggo basa sing model langsung Opus ringkih utawa ilang. Kaping pindho luwih alon tinimbang Opus. Bisa digunakake tanpa internet.'
   },
   timeOffsetPopup: {
     title: '⏱ Offset, s',
@@ -1645,6 +1666,7 @@ export const jv: TranslationSchema = {
       abort: 'Pateni panyuwunan',
       stopSpeech: 'Pateni sulih swara',
       playMessage: 'Puter ukara',
+      giveMeSentence: 'Wenehana ukara'
     },
     grammarCheck: {
       proposal: {
@@ -3013,5 +3035,13 @@ export const jv: TranslationSchema = {
     wordsDescription: 'Tembung diterjemahake bareng karo ukara. Terjemahane luwih akurat, nanging luwih alon.',
     segmentsTitle: 'Segmen nganggo konteks',
     segmentsDescription: 'Segmen diterjemahake bareng karo segmen sacedhake. Terjemahane luwih akurat, nanging luwih alon.',
+  },
+  reviewCard: {
+    title: 'Ulasan sampeyan mbantu Slova tuwuh',
+    body: 'Slova digawe dening siji developer saka Ukraina. Yen aplikasi iki migunani kanggo sampeyan, wenehana rating lan sawetara tembung ing toko aplikasi — supaya wong liya sing sinau basa uga bisa nemokake. Yen sampeyan wis menehi ulasan, matur nuwun!',
+    rate: 'Wenehi rating',
+    later: 'Mengko',
+    laterA11y: 'Elingna mengko',
+    never: 'Aja ditampilake maneh',
   }
 }

@@ -749,7 +749,26 @@ export const fa: TranslationSchema = {
     for_learning: 'برای یادگیری',
     learned: 'یادگرفته‌شده',
     tap_to_start: 'برای شروع ضربه بزنید',
-    selectTranslationLanguage: 'انتخاب زبان ترجمه'
+    selectTranslationLanguage: 'انتخاب زبان ترجمه',
+    deckEnd: {
+      toBook: 'برگرديم به کتاب',
+      toVideo: 'برگرديم به ويديو',
+      openVideo: 'یه ویدیو باز کن',
+      bookWords: 'کلمات از کتاب',
+      resetFilters: 'فیلترها را از نو تنظیم کنید',
+      myWords: 'کلمات من',
+      books: 'کتاب ها',
+      allDoneTitle: 'همه کارت ها آماده اند',
+      learnedA11y: (n) => `آموخته: ${n}`,
+      learnedLabel: 'آموخته',
+      studyA11y: (n) => `به لغت اضافه شده: ${n}`,
+      studyLabel: 'به فرهنگ لغت',
+      nothingFoundTitle: 'چیزی پیدا نشد',
+      nothingFoundText: 'هیچ کارت با فیلترهای فعلی مطابقت ندارد',
+      noSubtitlesTitle: 'این ویدیو زیرنویس نداره',
+      noSubtitlesText: 'پس هیچ کلمه ای از اون برای کارت ها نیست',
+      bookNotFound: 'کتاب پیدا نشد  از لیست کتاب بازش کنید',
+    }
   },
   t: {
     settings: {
@@ -1338,7 +1357,9 @@ export const fa: TranslationSchema = {
     tabPc: 'مترجم API سفارشی',
     descriptionPc: 'ترجمه روی رایانهٔ شما (Opus-MT یا MADLAD-400) از طریق پشتیبانی آفلاین UI. تلفن و رایانه باید در یک Wi-Fi باشند.',
     withContextLabel: 'ترجمه با بافت',
-    withContextHint: 'واژه همراه با جمله‌اش و جمله همراه با جمله‌های مجاور ترجمه می‌شود. ترجمه دقیق‌تر اما کندتر است.'
+    withContextHint: 'واژه همراه با جمله‌اش و جمله همراه با جمله‌های مجاور ترجمه می‌شود. ترجمه دقیق‌تر اما کندتر است.',
+    tabOpusPivot: 'Opus EN (آفلاین)',
+    descriptionOpusPivot: 'Opus-MT از طریق انگلیسی: ابتدا ترجمه به انگلیسی، سپس به زبان ترجمه شما (دو مدل، هر کدام ~ 140 MB). برای زبان هایی که مدل مستقیم Opus ضعیف یا از دست رفته است. دو برابر آهسته تر از Opus. بدون اينترنت کار ميکنه'
   },
   timeOffsetPopup: {
     title: '⏱ جابجایی، ثانیه',
@@ -1655,6 +1676,7 @@ export const fa: TranslationSchema = {
       abort: 'لغو درخواست',
       stopSpeech: 'توقف گفتار',
       playMessage: 'پخش پیام',
+      giveMeSentence: 'یک جمله به من بده'
     },
     grammarCheck: {
       proposal: {
@@ -3023,5 +3045,13 @@ export const fa: TranslationSchema = {
     wordsDescription: 'کلمه همراه با جمله‌اش ترجمه می‌شود. ترجمه دقیق‌تر است اما کندتر.',
     segmentsTitle: 'بخش‌ها با بافتار',
     segmentsDescription: 'بخش همراه با بخش‌های مجاور ترجمه می‌شود. ترجمه دقیق‌تر است اما کندتر.',
+  },
+  reviewCard: {
+    title: 'نظر شما به رشد Slova کمک می‌کند',
+    body: 'Slova را یک توسعه‌دهنده از اوکراین می‌سازد. اگر این برنامه برایتان مفید است، در فروشگاه برنامه امتیاز و چند کلمه بنویسید — این‌طور دیگر زبان‌آموزان هم آن را پیدا می‌کنند. اگر قبلاً نظر داده‌اید، سپاسگزاریم!',
+    rate: 'امتیاز دهید',
+    later: 'بعداً',
+    laterA11y: 'بعداً یادآوری کن',
+    never: 'دیگر نشان نده',
   }
 }

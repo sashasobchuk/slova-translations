@@ -740,7 +740,26 @@ export const ro: TranslationSchema = {
     for_learning: 'De învățat',
     learned: 'Învățat',
     tap_to_start: 'Atinge pentru a începe',
-    selectTranslationLanguage: 'Selectează limba de traducere'
+    selectTranslationLanguage: 'Selectează limba de traducere',
+    deckEnd: {
+      toBook: 'Înapoi la carte',
+      toVideo: 'Înapoi la video',
+      openVideo: 'Deschide un video',
+      bookWords: 'Cuvinte din carte',
+      resetFilters: 'Resetarea filtrelor',
+      myWords: 'Cuvintele mele',
+      books: 'Cărți',
+      allDoneTitle: 'Toate cărţile sunt făcute',
+      learnedA11y: (n) => `Învățat: ${n}`,
+      learnedLabel: 'învăţat',
+      studyA11y: (n) => `Adăugat în dicţionar: ${n}`,
+      studyLabel: 'la dicţionar',
+      nothingFoundTitle: 'Nu s-a găsit nimic',
+      nothingFoundText: 'Nici o carte nu se potriveşte cu filtrele curente',
+      noSubtitlesTitle: 'Acest video nu are subtitrări',
+      noSubtitlesText: 'Deci, nu există cuvinte din ea pentru cărți',
+      bookNotFound: 'Cartea nu a fost găsită  deschide-o din lista cărţilor',
+    }
   },
   t: {
     settings: {
@@ -1328,7 +1347,9 @@ export const ro: TranslationSchema = {
     tabPc: 'Traducător API propriu',
     descriptionPc: 'Traducere pe PC-ul tău prin UI offline support (Opus-MT sau MADLAD-400). Telefonul și PC-ul trebuie să fie în același Wi-Fi.',
     withContextLabel: 'Tradu cu context',
-    withContextHint: 'Cuvântul se traduce împreună cu propoziția, iar propoziția împreună cu cele vecine. Traducerea e mai precisă, dar mai lentă.'
+    withContextHint: 'Cuvântul se traduce împreună cu propoziția, iar propoziția împreună cu cele vecine. Traducerea e mai precisă, dar mai lentă.',
+    tabOpusPivot: 'Opus EN (offline)',
+    descriptionOpusPivot: 'Opus-MT prin engleză: mai întâi o traducere în engleză, apoi în limba dvs. de traducere (două modele, ~ 140 MB fiecare). Pentru limbile în care modelul direct Opus este slab sau lipsă. De două ori mai lent decât Opus. Funcţionează fără internet.'
   },
   timeOffsetPopup: {
     title: '⏱ Decalaj, s',
@@ -1645,6 +1666,7 @@ export const ro: TranslationSchema = {
       abort: 'Anulează cererea',
       stopSpeech: 'Oprește vocea',
       playMessage: 'Ascultă mesajul',
+      giveMeSentence: 'Dă-mi o propoziție'
     },
     grammarCheck: {
       proposal: {
@@ -3013,5 +3035,13 @@ export const ro: TranslationSchema = {
     wordsDescription: 'Cuvântul se traduce împreună cu propoziția. Traducerea e mai exactă, dar mai lentă.',
     segmentsTitle: 'Segmente cu context',
     segmentsDescription: 'Segmentul se traduce împreună cu segmentele vecine. Traducerea e mai exactă, dar mai lentă.',
+  },
+  reviewCard: {
+    title: 'Recenzia dvs. ajută Slova să crească',
+    body: 'Slova este creată de un singur dezvoltator din Ucraina. Dacă aplicația vă este utilă, lăsați o notă și câteva cuvinte în magazinul de aplicații — așa o vor găsi și alții care învață limbi. Dacă ați lăsat deja o recenzie, vă mulțumim!',
+    rate: 'Evaluați',
+    later: 'Mai târziu',
+    laterA11y: 'Amintiți-mi mai târziu',
+    never: 'Nu mai afișa',
   }
 }

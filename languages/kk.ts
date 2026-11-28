@@ -739,7 +739,26 @@ export const kk: TranslationSchema = {
     for_learning: 'Үйренуге',
     learned: 'Үйренілді',
     tap_to_start: 'Бастау үшін түртіңіз',
-    selectTranslationLanguage: 'Аударма тілін таңдаңыз'
+    selectTranslationLanguage: 'Аударма тілін таңдаңыз',
+    deckEnd: {
+      toBook: 'Кітапқа қайта оралу',
+      toVideo: 'Видеоға қайта оралу',
+      openVideo: 'Видеоны ашу',
+      bookWords: 'Кітаптағы сөздер',
+      resetFilters: 'Сүзгілерді қалпына келтіру',
+      myWords: 'Менің сөздерім',
+      books: 'Кітаптар',
+      allDoneTitle: 'Барлық карталар орындалды',
+      learnedA11y: (n) => `Оқыған: ${n}`,
+      learnedLabel: 'үйренген',
+      studyA11y: (n) => `Сөздікке қосылды: ${n}`,
+      studyLabel: 'сөздікке',
+      nothingFoundTitle: 'Ештеңе табылмады',
+      nothingFoundText: 'Карталар қолданыстағы сүзгілерге сәйкес келмейді',
+      noSubtitlesTitle: 'Бұл бейнеде субтитр жоқ',
+      noSubtitlesText: 'Сонымен карталар үшін сөз жоқ',
+      bookNotFound: 'Кітап табылмады  Кітаптар тізімінен ашу',
+    }
   },
   t: {
     settings: {
@@ -1327,7 +1346,9 @@ export const kk: TranslationSchema = {
     tabPc: 'Арнайы API аудармашы',
     descriptionPc: 'UI offline support арқылы ДК-дегі аударма (Opus-MT немесе MADLAD-400). Телефон мен ДК бір Wi-Fi желісінде болуы тиіс.',
     withContextLabel: 'Мәтінмәнмен аудару',
-    withContextHint: 'Сөз сөйлеммен бірге, сөйлем көршілес сөйлемдермен бірге аударылады. Аударма дәлірек, бірақ баяуырақ.'
+    withContextHint: 'Сөз сөйлеммен бірге, сөйлем көршілес сөйлемдермен бірге аударылады. Аударма дәлірек, бірақ баяуырақ.',
+    tabOpusPivot: 'Opus EN (офлайн)',
+    descriptionOpusPivot: 'Opus-MT ағылшын тілі арқылы: алдымен ағылшын тіліне, содан кейін сіздің аударма тіліңізге аударма (екі модель, әрқайсысы ~ 140 МБ). Тікелей Opus үлгісі әлсіз немесе жоқ тілдер үшін. Opus -ден екі есе баяу. Интернетсіз жұмыс істейді.'
   },
   timeOffsetPopup: {
     title: '⏱ Ығысу, с',
@@ -1644,6 +1665,7 @@ export const kk: TranslationSchema = {
       abort: 'Сұранысты үздік',
       stopSpeech: 'Дыбыстауды тоқтату',
       playMessage: 'Репликаны ойнату',
+      giveMeSentence: 'Маған сөйлем бер'
     },
     grammarCheck: {
       proposal: {
@@ -3012,5 +3034,13 @@ export const kk: TranslationSchema = {
     wordsDescription: 'Сөз сөйлеммен бірге аударылады. Аударма дәлірек, бірақ баяуырақ.',
     segmentsTitle: 'Контексті сегменттер',
     segmentsDescription: 'Сегмент көрші сегменттермен бірге аударылады. Аударма дәлірек, бірақ баяуырақ.',
+  },
+  reviewCard: {
+    title: 'Сіздің пікіріңіз Slova-ның өсуіне көмектеседі',
+    body: 'Slova-ны Украинадағы бір әзірлеуші жасайды. Қолданба сізге пайдалы болса, қолданбалар дүкенінде баға мен бірнеше сөз қалдырыңыз — сонда оны тіл үйренетін басқалар да табады. Пікір қалдырып қойсаңыз — рақмет!',
+    rate: 'Бағалау',
+    later: 'Кейінірек',
+    laterA11y: 'Кейінірек еске салу',
+    never: 'Енді көрсетпеу',
   }
 }

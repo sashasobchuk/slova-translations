@@ -749,7 +749,26 @@ export const pl: TranslationSchema = {
     for_learning: 'Do nauki',
     learned: 'Wyuczone',
     tap_to_start: 'Dotknij, aby rozpocząć',
-    selectTranslationLanguage: 'Wybierz język tłumaczenia'
+    selectTranslationLanguage: 'Wybierz język tłumaczenia',
+    deckEnd: {
+      toBook: 'Wracamy do książki',
+      toVideo: 'Wracamy do filmu',
+      openVideo: 'Otwórz film',
+      bookWords: 'Słowa z książki',
+      resetFilters: 'Zresetowanie filtrów',
+      myWords: 'Moje słowa',
+      books: 'Książki',
+      allDoneTitle: 'Wszystkie karty są gotowe',
+      learnedA11y: (n) => `Nauczone: ${n}`,
+      learnedLabel: 'nauczyłem się',
+      studyA11y: (n) => `Dodane do słownika: ${n}`,
+      studyLabel: 'do słownika',
+      nothingFoundTitle: 'Nic nie znaleziono',
+      nothingFoundText: 'Żadna karta nie pasuje do obecnych filtrów',
+      noSubtitlesTitle: 'Ten film nie ma napisów',
+      noSubtitlesText: 'Więc nie ma w niej słów na karty',
+      bookNotFound: 'Książka nie została znaleziona  otwórz ją z listy książek',
+    }
   },
   t: {
     settings: {
@@ -1337,7 +1356,9 @@ export const pl: TranslationSchema = {
     tabPc: 'Własne API tłumacza',
     descriptionPc: 'Tłumaczenie na Twoim PC za pomocą UI offline support (Opus-MT lub MADLAD-400). Telefon i PC muszą być w tej samej sieci Wi-Fi.',
     withContextLabel: 'Tłumacz z kontekstem',
-    withContextHint: 'Słowo jest tłumaczone razem ze zdaniem, a zdanie razem z sąsiednimi. Tłumaczenie jest dokładniejsze, ale wolniejsze.'
+    withContextHint: 'Słowo jest tłumaczone razem ze zdaniem, a zdanie razem z sąsiednimi. Tłumaczenie jest dokładniejsze, ale wolniejsze.',
+    tabOpusPivot: 'Opus EN (offline)',
+    descriptionOpusPivot: 'Opus-MT za pośrednictwem języka angielskiego: najpierw tłumaczenie na język angielski, a następnie na język tłumaczenia (dwa modele, ~140 MB każdy). Dla języków, w których model bezpośredni Opus jest słaby lub brakuje. Dwa razy wolniej niż Opus. Działa bez Internetu.'
   },
   timeOffsetPopup: {
     title: '⏱ Przesunięcie, s',
@@ -1654,6 +1675,7 @@ export const pl: TranslationSchema = {
       abort: 'Przerwij zapytanie',
       stopSpeech: 'Zatrzymaj odtwarzanie',
       playMessage: 'Odsłuchaj wiadomość',
+      giveMeSentence: 'Daj mi zdanie'
     },
     grammarCheck: {
       proposal: {
@@ -3022,5 +3044,13 @@ export const pl: TranslationSchema = {
     wordsDescription: 'Słowo jest tłumaczone razem ze zdaniem. Tłumaczenie dokładniejsze, ale wolniejsze.',
     segmentsTitle: 'Segmenty z kontekstem',
     segmentsDescription: 'Segment jest tłumaczony razem z sąsiednimi segmentami. Tłumaczenie dokładniejsze, ale wolniejsze.',
+  },
+  reviewCard: {
+    title: 'Twoja opinia pomaga Slova się rozwijać',
+    body: 'Slova tworzy jeden programista z Ukrainy. Jeśli aplikacja jest dla ciebie przydatna, zostaw ocenę i kilka słów w sklepie z aplikacjami — dzięki temu znajdą ją inni, którzy uczą się języków. Jeśli już zostawiłeś opinię — dziękujemy!',
+    rate: 'Oceń',
+    later: 'Później',
+    laterA11y: 'Przypomnij później',
+    never: 'Nie pokazuj więcej',
   }
 }

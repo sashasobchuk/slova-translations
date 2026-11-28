@@ -745,7 +745,26 @@ export const ru: TranslationSchema = {
     for_learning: 'На изучение',
     learned: 'Изучено',
     tap_to_start: 'Нажмите, чтобы начать',
-    selectTranslationLanguage: 'Выберите язык перевода'
+    selectTranslationLanguage: 'Выберите язык перевода',
+    deckEnd: {
+      toBook: 'Возвращаемся к книге',
+      toVideo: 'Вернемся к видео',
+      openVideo: 'Открыть видео',
+      bookWords: 'Слова из книги',
+      resetFilters: 'Сбросить фильтры',
+      myWords: 'Мои слова',
+      books: 'Книги',
+      allDoneTitle: 'Все карты готовы',
+      learnedA11y: (n) => `Выученный: ${n}`,
+      learnedLabel: 'выучил',
+      studyA11y: (n) => `Добавлено в словарь: ${n}`,
+      studyLabel: 'в словарь',
+      nothingFoundTitle: 'Ничего не найдено',
+      nothingFoundText: 'Никакие карты не соответствуют текущим фильтрам',
+      noSubtitlesTitle: 'В этом видео нет субтитров',
+      noSubtitlesText: 'Так что там нет слов для карточек',
+      bookNotFound: 'Книга не найдена  открыть ее из списка книг',
+    }
   },
   t: {
     settings: {
@@ -1334,7 +1353,9 @@ export const ru: TranslationSchema = {
     tabPc: 'Кастомный API переводчик',
     descriptionPc: 'Перевод на вашем ПК через offline support (Opus-MT или MADLAD-400). Телефон и ПК в одной сети Wi-Fi.',
     withContextLabel: 'Переводить с контекстом',
-    withContextHint: 'Слово переводится вместе с предложением, предложение — вместе с соседними. Перевод точнее, но медленнее.'
+    withContextHint: 'Слово переводится вместе с предложением, предложение — вместе с соседними. Перевод точнее, но медленнее.',
+    tabOpusPivot: 'Opus EN (офлайн)',
+    descriptionOpusPivot: 'Opus-MT через английский: сначала перевод на английский, затем на язык перевода (две модели, ~140 МБ каждая). Для языков, где непосредственная модель Opus слаба или отсутствует. В два раза медленнее, чем Opus. Работает без интернета.'
   },
   timeOffsetPopup: {
     title: '⏱ Смещение, с',
@@ -1651,6 +1672,7 @@ export const ru: TranslationSchema = {
       abort: 'Остановить запрос',
       stopSpeech: 'Выключить голос',
       playMessage: 'Озвучить диалог',
+      giveMeSentence: 'Дай мне предложение'
     },
     grammarCheck: {
       proposal: {
@@ -3019,5 +3041,13 @@ export const ru: TranslationSchema = {
     wordsDescription: 'Слово переводится вместе с предложением. Перевод точнее, но медленнее.',
     segmentsTitle: 'Сегменты с контекстом',
     segmentsDescription: 'Сегмент переводится вместе с соседними сегментами. Перевод точнее, но медленнее.',
+  },
+  reviewCard: {
+    title: 'Ваш отзыв поможет Slova расти',
+    body: 'Slova делает один разработчик из Украины. Если приложение вам полезно, оставьте оценку и пару слов в магазине приложений — так его найдут другие, кто учит языки. Если вы уже оставили отзыв — спасибо!',
+    rate: 'Оценить',
+    later: 'Позже',
+    laterA11y: 'Напомнить позже',
+    never: 'Больше не показывать',
   }
 }

@@ -740,7 +740,26 @@ export const ku: TranslationSchema = {
     for_learning: 'Ji bo fêrbûnê',
     learned: 'Fêrbûyî',
     tap_to_start: 'Ji bo destpêkirinê bitikîne',
-    selectTranslationLanguage: 'Zimanê wergerê hilbijêre'
+    selectTranslationLanguage: 'Zimanê wergerê hilbijêre',
+    deckEnd: {
+      toBook: 'Vegerî pirtûkê',
+      toVideo: 'Vegerin ser vîdyoyê',
+      openVideo: 'Vîdeoyek vekin',
+      bookWords: 'Gotinên ji pirtûkê',
+      resetFilters: 'Filterên Reset',
+      myWords: 'Gotinên min',
+      books: 'Pirtûk',
+      allDoneTitle: 'Hemû kart hatine kirin',
+      learnedA11y: (n) => `Xwendin: ${n}`,
+      learnedLabel: 'fêrbû',
+      studyA11y: (n) => `Added to dictionary: ${n}`,
+      studyLabel: 'ji bo ferhengê',
+      nothingFoundTitle: 'Tiştek nehat dîtin',
+      nothingFoundText: 'Ti kart li ser filtrên heyî ne',
+      noSubtitlesTitle: 'Ev video no subtitles heye',
+      noSubtitlesText: 'Ji ber vê yekê ji bo kartan tu peyv tune ne',
+      bookNotFound: 'Pirtûk nehatiye dîtin  ji lîsteya pirtûkan vekin',
+    }
   },
 
   extension: {
@@ -1325,7 +1344,9 @@ export const ku: TranslationSchema = {
     tabPc: 'Wergêrê API ya taybet',
     descriptionPc: 'Wergera li ser PC-ya te (Opus-MT an MADLAD-400) bi rêya UI offline support. Divê telefon û PC di heman Wi-Fi de bin.',
     withContextLabel: 'Bi çarçoveyê wergerîne',
-    withContextHint: 'Peyv bi hevoka xwe re, hevok jî bi hevokên cîran re tê wergerandin. Werger rasttir e, lê hêdîtir e.'
+    withContextHint: 'Peyv bi hevoka xwe re, hevok jî bi hevokên cîran re tê wergerandin. Werger rasttir e, lê hêdîtir e.',
+    tabOpusPivot: 'Opus EN (bê înternet)',
+    descriptionOpusPivot: 'Opus-MT bi rêya îngilîzî: pêşî wergerek bo îngilîzî, paşê bo zimanê we yê wergerandinê (du model, ~ 140 MB her yek). Ji bo zimanên ku modela Opus ya rasterast lawaz e an winda ye. Du caran hêdîtir ji Opus. Bêyî înternetê dixebite.'
   },
   timeOffsetPopup: {
     title: '⏱ Offset, s',
@@ -1642,6 +1663,7 @@ export const ku: TranslationSchema = {
       abort: 'Daxwazê bibire',
       stopSpeech: 'Dengxwendinê rawestîne',
       playMessage: 'Gotinê lêde',
+      giveMeSentence: 'Hevokekê bide min'
     },
     grammarCheck: {
       proposal: {
@@ -3010,5 +3032,13 @@ export const ku: TranslationSchema = {
     wordsDescription: 'Peyv bi hevokê re tê wergerandin. Werger rasttir e, lê hêdîtir e.',
     segmentsTitle: 'Beş bi çarçoveyê',
     segmentsDescription: 'Beş bi beşên cîran re tê wergerandin. Werger rasttir e, lê hêdîtir e.',
+  },
+  reviewCard: {
+    title: 'Nirxandina te alîkariya mezinbûna Slova dike',
+    body: 'Slova ji aliyê pêşdebirekî ji Ukraynayê ve tê çêkirin. Heke sepan ji te re bikêr e, di firoşgeha sepanan de nirxandinek û çend peyvan bihêle — bi vî awayî kesên din ên ku zimanan hîn dibin jî wê dibînin. Heke te berê nirxandin nivîsandiye, spas!',
+    rate: 'Nirxîne',
+    later: 'Paşê',
+    laterA11y: 'Paşê bîne bîra min',
+    never: 'Êdî nîşan nede',
   }
 }

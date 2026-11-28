@@ -746,7 +746,26 @@ export const zhHans: TranslationSchema = {
     for_learning: '待学习',
     learned: '已掌握',
     tap_to_start: '轻按以开始',
-    selectTranslationLanguage: '选择翻译语言'
+    selectTranslationLanguage: '选择翻译语言',
+    deckEnd: {
+      toBook: '回到书中',
+      toVideo: '回到视频',
+      openVideo: '打开一个视频',
+      bookWords: '这本书的文字',
+      resetFilters: '重置过器',
+      myWords: '我的话',
+      books: '书籍',
+      allDoneTitle: '所有的卡都完成了',
+      learnedA11y: (n) => `学习: ${n}`,
+      learnedLabel: '学习的',
+      studyA11y: (n) => `加入字典: ${n}`,
+      studyLabel: '在字典里',
+      nothingFoundTitle: '没有发现',
+      nothingFoundText: '没有卡匹配当前过器',
+      noSubtitlesTitle: '这段视频没有字幕',
+      noSubtitlesText: '所以没有卡片的单词',
+      bookNotFound: '没有找到书籍 从书籍列表中打开',
+    }
   },
   t: {
     settings: {
@@ -1333,7 +1352,9 @@ export const zhHans: TranslationSchema = {
     tabPc: '自定义 API 翻译器',
     descriptionPc: '在您的电脑上翻译（Opus-MT 或 MADLAD-400），通过 UI offline support。手机和电脑需连接同一 Wi-Fi。',
     withContextLabel: '结合上下文翻译',
-    withContextHint: '单词会连同所在句子一起翻译，句子会连同前后句子一起翻译。翻译更准确，但更慢。'
+    withContextHint: '单词会连同所在句子一起翻译，句子会连同前后句子一起翻译。翻译更准确，但更慢。',
+    tabOpusPivot: 'Opus EN (离线)',
+    descriptionOpusPivot: 'Opus-MT 通过英语:首先翻译成英语,然后翻译成您的翻译语言 (两个模型,每一个约140 MB). 对于直接Opus模型较弱或缺失的语言. 比Opus慢两倍. 在没有互联网的情况下工作.'
   },
   timeOffsetPopup: {
     title: '⏱ 偏移量，秒',
@@ -1650,6 +1671,7 @@ export const zhHans: TranslationSchema = {
       abort: '中止请求',
       stopSpeech: '停止朗读',
       playMessage: '播放此句',
+      giveMeSentence: '给我一个句子'
     },
     grammarCheck: {
       proposal: {
@@ -3018,5 +3040,13 @@ export const zhHans: TranslationSchema = {
     wordsDescription: '单词会连同句子一起翻译。翻译更准确，但更慢。',
     segmentsTitle: '带上下文的片段',
     segmentsDescription: '片段会连同相邻片段一起翻译。翻译更准确，但更慢。',
+  },
+  reviewCard: {
+    title: '您的评价能帮助 Slova 成长',
+    body: 'Slova 由一位来自乌克兰的开发者独立制作。如果这个应用对您有帮助，请在应用商店留下评分和几句话——这样其他学语言的人也能找到它。如果您已经写过评价，谢谢您！',
+    rate: '去评分',
+    later: '以后再说',
+    laterA11y: '稍后提醒我',
+    never: '不再显示',
   }
 }

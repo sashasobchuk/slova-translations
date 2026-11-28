@@ -740,7 +740,26 @@ export const sv: TranslationSchema = {
     for_learning: 'Att lära sig',
     learned: 'Inlärt',
     tap_to_start: 'Tryck för att starta',
-    selectTranslationLanguage: 'Välj översättningsspråk'
+    selectTranslationLanguage: 'Välj översättningsspråk',
+    deckEnd: {
+      toBook: 'Tillbaka till boken',
+      toVideo: 'Tillbaka till videon',
+      openVideo: 'Öppna en video',
+      bookWords: 'Ord från boken',
+      resetFilters: 'Återställ filter',
+      myWords: 'Mina ord',
+      books: 'Böcker',
+      allDoneTitle: 'Alla kort är färdiga',
+      learnedA11y: (n) => `Inlärd: ${n}`,
+      learnedLabel: 'inlärd',
+      studyA11y: (n) => `Läggdes till i ordboken: ${n}`,
+      studyLabel: 'till ordbok',
+      nothingFoundTitle: 'Inget hittat',
+      nothingFoundText: 'Inga kort matchar de aktuella filtren',
+      noSubtitlesTitle: 'Den här videon har inga undertexter',
+      noSubtitlesText: 'Så det finns inga ord för kort',
+      bookNotFound: 'Bok inte hittad  Öppna den från boklistan',
+    }
   },
   t: {
     settings: {
@@ -1329,7 +1348,9 @@ export const sv: TranslationSchema = {
     tabPc: 'Custom Översättare API',
     descriptionPc: 'Översättning på din PC (Opus-MT eller MADLAD-400) via offline support UI. Telefon och PC på samma Wi-Fi.',
     withContextLabel: 'Översätt med kontext',
-    withContextHint: 'Ett ord översätts tillsammans med sin mening, en mening tillsammans med de intilliggande. Översättningen blir mer exakt, men långsammare.'
+    withContextHint: 'Ett ord översätts tillsammans med sin mening, en mening tillsammans med de intilliggande. Översättningen blir mer exakt, men långsammare.',
+    tabOpusPivot: 'Opus EN (offline)',
+    descriptionOpusPivot: 'Opus-MT via engelska: först en översättning till engelska, sedan till ditt översättningsspråk (två modeller, ~ 140 MB vardera). För språk där den direkta modellen Opus är svag eller saknas. Två gånger så långsam som Opus. Fungerar utan internet.'
   },
   timeOffsetPopup: {
     title: '⏱ Förskjutning, s',
@@ -1646,6 +1667,7 @@ export const sv: TranslationSchema = {
       abort: 'Avbryt begäran',
       stopSpeech: 'Stoppa ljudet',
       playMessage: 'Spela upp svaret',
+      giveMeSentence: 'Ge mig en mening'
     },
     grammarCheck: {
       proposal: {
@@ -3014,5 +3036,13 @@ export const sv: TranslationSchema = {
     wordsDescription: 'Ordet översätts tillsammans med meningen. Översättningen blir mer exakt men långsammare.',
     segmentsTitle: 'Segment med kontext',
     segmentsDescription: 'Segmentet översätts tillsammans med angränsande segment. Översättningen blir mer exakt men långsammare.',
+  },
+  reviewCard: {
+    title: 'Ditt omdöme hjälper Slova att växa',
+    body: 'Slova görs av en enda utvecklare från Ukraina. Om appen är till nytta för dig, lämna ett betyg och några ord i appbutiken — så hittar andra som lär sig språk den också. Har du redan skrivit ett omdöme: tack!',
+    rate: 'Betygsätt',
+    later: 'Senare',
+    laterA11y: 'Påminn mig senare',
+    never: 'Visa inte igen',
   }
 }

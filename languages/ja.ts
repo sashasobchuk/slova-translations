@@ -745,7 +745,26 @@ export const ja: TranslationSchema = {
     for_learning: '学習用',
     learned: '習得済み',
     tap_to_start: 'タップしてスタート',
-    selectTranslationLanguage: '翻訳言語を選択'
+    selectTranslationLanguage: '翻訳言語を選択',
+    deckEnd: {
+      toBook: '本に戻る',
+      toVideo: 'ビデオに戻る',
+      openVideo: 'ビデオを開く',
+      bookWords: '本からの言葉',
+      resetFilters: 'フィルターをリセットする',
+      myWords: '私の言葉',
+      books: '書籍',
+      allDoneTitle: 'カードが揃った',
+      learnedA11y: (n) => `学んだ: ${n}`,
+      learnedLabel: '学んだ',
+      studyA11y: (n) => `辞書に追加された: ${n}`,
+      studyLabel: '辞書に',
+      nothingFoundTitle: '何も見つかりませんでした',
+      nothingFoundText: '現在のフィルターにマッチするカードはありません',
+      noSubtitlesTitle: 'このビデオには字幕がありません',
+      noSubtitlesText: 'カードには言葉がない',
+      bookNotFound: '図書が見つかりませんでした 図書リストから開きます',
+    }
   },
   t: {
     settings: {
@@ -1335,7 +1354,9 @@ export const ja: TranslationSchema = {
     tabPc: 'カスタム翻訳API',
     descriptionPc: 'PC上の翻訳 (Opus-MT または MADLAD-400) をオフラインサポートUI経由。スマホとPCは同じWi-Fiにいる必要があります。',
     withContextLabel: '文脈を考慮して翻訳',
-    withContextHint: '単語は文と一緒に、文は前後の文と一緒に翻訳されます。より正確になりますが、時間がかかります。'
+    withContextHint: '単語は文と一緒に、文は前後の文と一緒に翻訳されます。より正確になりますが、時間がかかります。',
+    tabOpusPivot: 'Opus EN (オフライン)',
+    descriptionOpusPivot: 'Opus-MT英語で:まず英語への翻訳,次に翻訳言語への翻訳 (それぞれ約140MBの2つのモデル). 直接的な Opus モデルが弱いか欠けている言語の場合. Opusより2倍遅い インターネットなしで動きます.'
   },
   timeOffsetPopup: {
     title: '⏱ オフセット、秒',
@@ -1652,6 +1673,7 @@ export const ja: TranslationSchema = {
       abort: 'リクエストを中止',
       stopSpeech: '音声を停止',
       playMessage: '返信を再生',
+      giveMeSentence: '文を出して'
     },
     grammarCheck: {
       proposal: {
@@ -3020,5 +3042,13 @@ export const ja: TranslationSchema = {
     wordsDescription: '単語を文と一緒に翻訳します。訳は正確になりますが、遅くなります。',
     segmentsTitle: '文脈付きのセグメント',
     segmentsDescription: 'セグメントを隣のセグメントと一緒に翻訳します。訳は正確になりますが、遅くなります。',
+  },
+  reviewCard: {
+    title: 'あなたのレビューがSlovaの成長を支えます',
+    body: 'Slovaはウクライナの開発者が一人で作っています。アプリが役に立ったら、アプリストアで評価とひとことを残してください。ほかの語学学習者が見つけやすくなります。すでにレビューを書いてくださった方、ありがとうございます！',
+    rate: '評価する',
+    later: 'あとで',
+    laterA11y: 'あとで通知する',
+    never: '今後表示しない',
   }
 }

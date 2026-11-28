@@ -745,7 +745,26 @@ export const es: TranslationSchema = {
     for_learning: 'Para aprender',
     learned: 'Aprendido',
     tap_to_start: 'Toca para empezar',
-    selectTranslationLanguage: 'Selecciona el idioma de traducción'
+    selectTranslationLanguage: 'Selecciona el idioma de traducción',
+    deckEnd: {
+      toBook: 'De vuelta al libro',
+      toVideo: 'De vuelta al video',
+      openVideo: 'Abre un video',
+      bookWords: 'Palabras del libro',
+      resetFilters: 'Restablecimiento de los filtros',
+      myWords: 'Mis palabras',
+      books: 'Libros',
+      allDoneTitle: 'Todas las cartas están hechas',
+      learnedA11y: (n) => `Aprendió: ${n}`,
+      learnedLabel: 'aprendido',
+      studyA11y: (n) => `Añadido al diccionario: ${n}`,
+      studyLabel: 'en el diccionario',
+      nothingFoundTitle: 'No se encontró nada',
+      nothingFoundText: 'Ninguna tarjeta coincide con los filtros actuales',
+      noSubtitlesTitle: 'Este video no tiene subtítulos',
+      noSubtitlesText: 'Así que no hay palabras para tarjetas',
+      bookNotFound: 'Libro no encontrado  Abrirlo desde la lista de libros',
+    }
   },
   t: {
     settings: {
@@ -1336,7 +1355,9 @@ export const es: TranslationSchema = {
     tabPc: 'Traductor con API propia',
     descriptionPc: 'Traducción en tu PC (Opus-MT o MADLAD-400) mediante el soporte offline de la UI. El teléfono y la PC deben estar en la misma Wi-Fi.',
     withContextLabel: 'Traducir con contexto',
-    withContextHint: 'La palabra se traduce junto con su oración y la oración junto con las vecinas. La traducción es más precisa, pero más lenta.'
+    withContextHint: 'La palabra se traduce junto con su oración y la oración junto con las vecinas. La traducción es más precisa, pero más lenta.',
+    tabOpusPivot: 'Opus EN (sin conexión)',
+    descriptionOpusPivot: 'Opus-MT vía inglés: primero una traducción al inglés, luego a su idioma de traducción (dos modelos, ~140 MB cada uno). Para los idiomas en los que el modelo directo Opus es débil o falta. Dos veces más lento que Opus. Funciona sin Internet.'
   },
   timeOffsetPopup: {
     title: '⏱ Desfase, s',
@@ -1653,6 +1674,7 @@ export const es: TranslationSchema = {
       abort: 'Cancelar la solicitud',
       stopSpeech: 'Detener la lectura en voz alta',
       playMessage: 'Reproducir la réplica',
+      giveMeSentence: 'Dame una frase'
     },
     grammarCheck: {
       proposal: {
@@ -3021,5 +3043,13 @@ export const es: TranslationSchema = {
     wordsDescription: 'La palabra se traduce junto con la oración. La traducción es más precisa, pero más lenta.',
     segmentsTitle: 'Segmentos con contexto',
     segmentsDescription: 'El segmento se traduce junto con los segmentos vecinos. La traducción es más precisa, pero más lenta.',
+  },
+  reviewCard: {
+    title: 'Tu reseña ayuda a que Slova crezca',
+    body: 'Slova lo hace un solo desarrollador de Ucrania. Si la app te resulta útil, deja una valoración y unas palabras en la tienda de aplicaciones: así la encontrarán otras personas que aprenden idiomas. Si ya dejaste una reseña, ¡gracias!',
+    rate: 'Valorar',
+    later: 'Más tarde',
+    laterA11y: 'Recordármelo más tarde',
+    never: 'No volver a mostrar',
   }
 }

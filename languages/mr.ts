@@ -746,7 +746,26 @@ export const mr: TranslationSchema = {
     for_learning: 'शिकण्यासाठी',
     learned: 'शिकले',
     tap_to_start: 'शुरू करण्यासाठी टॅप करा',
-    selectTranslationLanguage: 'भाषांतर भाषा निवडा'
+    selectTranslationLanguage: 'भाषांतर भाषा निवडा',
+    deckEnd: {
+      toBook: 'पुस्तकाकडे परत',
+      toVideo: 'व्हिडिओवर परत',
+      openVideo: 'एक व्हिडिओ उघडा',
+      bookWords: 'पुस्तकातील शब्द',
+      resetFilters: 'फिल्टर रीसेट करा',
+      myWords: 'माझे शब्द',
+      books: 'पुस्तके',
+      allDoneTitle: 'सर्व कार्ड्स तयार आहेत',
+      learnedA11y: (n) => `शिकलेले: ${n}`,
+      learnedLabel: 'शिकले',
+      studyA11y: (n) => `शब्दकोषात जोडलेः ${n}`,
+      studyLabel: 'शब्दकोशाकडे',
+      nothingFoundTitle: 'काहीही सापडले नाही',
+      nothingFoundText: 'कोणतेही कार्ड वर्तमान फिल्टरशी जुळत नाही',
+      noSubtitlesTitle: 'या व्हिडिओला उपशीर्षके नाहीत',
+      noSubtitlesText: 'त्यामुळे कार्ड्ससाठी त्यात शब्द नाहीत',
+      bookNotFound: 'पुस्तक सापडले नाही  पुस्तक सूचीमधून ते उघडा',
+    }
   },
   t: {
     settings: {
@@ -1335,7 +1354,9 @@ export const mr: TranslationSchema = {
     tabPc: 'सानुकूल API भाषांतरकार',
     descriptionPc: 'UI offline support द्वारे तुमच्या PC वर भाषांतर (Opus-MT किंवा MADLAD-400). फोन आणि PC एकाच Wi-Fi मध्ये असले पाहिजेत.',
     withContextLabel: 'संदर्भासह भाषांतर',
-    withContextHint: 'शब्द त्याच्या वाक्यासह आणि वाक्य शेजारच्या वाक्यांसह भाषांतरित होते. भाषांतर अधिक अचूक, पण संथ असते.'
+    withContextHint: 'शब्द त्याच्या वाक्यासह आणि वाक्य शेजारच्या वाक्यांसह भाषांतरित होते. भाषांतर अधिक अचूक, पण संथ असते.',
+    tabOpusPivot: 'Opus EN (ऑफलाइन)',
+    descriptionOpusPivot: 'Opus-MT इंग्रजी माध्यमातून: प्रथम इंग्रजी मध्ये भाषांतर, नंतर आपल्या भाषांतर भाषेत (दोन मॉडेल, ~ 140 MB प्रत्येक). ज्या भाषांमध्ये थेट Opus मॉडेल कमकुवत किंवा गहाळ आहे. Opus पेक्षा दुप्पट हळू. इंटरनेटशिवाय काम करते.'
   },
   timeOffsetPopup: {
     title: '⏱ ऑफसेट, सेकंद',
@@ -1652,6 +1673,7 @@ export const mr: TranslationSchema = {
       abort: 'विनंती रद्द करा',
       stopSpeech: 'आवाज थांबवा',
       playMessage: 'संभाषण प्ले करा',
+      giveMeSentence: 'मला एक वाक्य दे'
     },
     grammarCheck: {
       proposal: {
@@ -3020,5 +3042,13 @@ export const mr: TranslationSchema = {
     wordsDescription: 'शब्दाचे भाषांतर वाक्यासह केले जाते. भाषांतर अधिक अचूक, पण हळू.',
     segmentsTitle: 'संदर्भासह विभाग',
     segmentsDescription: 'विभागाचे भाषांतर शेजारच्या विभागांसह केले जाते. भाषांतर अधिक अचूक, पण हळू.',
+  },
+  reviewCard: {
+    title: 'तुमचे पुनरावलोकन Slova ला वाढण्यास मदत करते',
+    body: 'Slova युक्रेनमधील एक डेव्हलपर बनवतो. ॲप उपयुक्त वाटत असेल तर ॲप स्टोअरमध्ये रेटिंग आणि काही शब्द लिहा — त्यामुळे भाषा शिकणाऱ्या इतरांनाही ते सापडेल. आधीच पुनरावलोकन दिले असेल तर धन्यवाद!',
+    rate: 'रेटिंग द्या',
+    later: 'नंतर',
+    laterA11y: 'नंतर आठवण करून द्या',
+    never: 'पुन्हा दाखवू नका',
   }
 }

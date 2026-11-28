@@ -746,7 +746,26 @@ export const vi: TranslationSchema = {
     for_learning: 'Cần học',
     learned: 'Đã học',
     tap_to_start: 'Nhấn để bắt đầu',
-    selectTranslationLanguage: 'Chọn ngôn ngữ dịch'
+    selectTranslationLanguage: 'Chọn ngôn ngữ dịch',
+    deckEnd: {
+      toBook: 'Quay lại cuốn sách',
+      toVideo: 'Quay lại video',
+      openVideo: 'Mở video',
+      bookWords: 'Những lời từ cuốn sách',
+      resetFilters: 'Cài đặt lại bộ lọc',
+      myWords: 'Những lời của tôi',
+      books: 'Sách',
+      allDoneTitle: 'Tất cả các thẻ đã được thực hiện',
+      learnedA11y: (n) => `Học được: ${n}`,
+      learnedLabel: 'học được',
+      studyA11y: (n) => `Thêm vào từ điển: ${n}`,
+      studyLabel: 'Từ điển',
+      nothingFoundTitle: 'Không thấy gì cả',
+      nothingFoundText: 'Không có thẻ phù hợp với bộ lọc hiện tại',
+      noSubtitlesTitle: 'Video này không có phụ đề',
+      noSubtitlesText: 'Vì vậy, không có từ từ đó cho thẻ',
+      bookNotFound: 'Không tìm thấy sách  Mở nó từ danh sách sách',
+    }
   },
   t: {
     settings: {
@@ -1334,7 +1353,9 @@ export const vi: TranslationSchema = {
     tabPc: 'Trình dịch API tùy chỉnh',
     descriptionPc: 'Dịch trên PC của bạn (Opus-MT hoặc MADLAD-400) qua UI offline support. Điện thoại và PC phải ở cùng mạng Wi-Fi.',
     withContextLabel: 'Dịch kèm ngữ cảnh',
-    withContextHint: 'Từ được dịch cùng với câu chứa nó, câu được dịch cùng với các câu lân cận. Bản dịch chính xác hơn nhưng chậm hơn.'
+    withContextHint: 'Từ được dịch cùng với câu chứa nó, câu được dịch cùng với các câu lân cận. Bản dịch chính xác hơn nhưng chậm hơn.',
+    tabOpusPivot: 'Opus EN (ngoại tuyến)',
+    descriptionOpusPivot: 'Opus-MT qua tiếng Anh: đầu tiên một bản dịch sang tiếng Anh, sau đó sang ngôn ngữ dịch của bạn (hai mô hình, ~ 140 MB mỗi). Đối với các ngôn ngữ mà mô hình Opus trực tiếp là yếu hoặc thiếu. Nhanh gấp đôi so với Opus. Làm việc mà không cần internet.'
   },
   timeOffsetPopup: {
     title: '⏱ Độ trễ, s',
@@ -1651,6 +1672,7 @@ export const vi: TranslationSchema = {
       abort: 'Hủy yêu cầu',
       stopSpeech: 'Dừng phát âm',
       playMessage: 'Phát lại câu thoại',
+      giveMeSentence: 'Cho tôi một câu'
     },
     grammarCheck: {
       proposal: {
@@ -3019,5 +3041,13 @@ export const vi: TranslationSchema = {
     wordsDescription: 'Từ được dịch cùng với câu. Bản dịch chính xác hơn nhưng chậm hơn.',
     segmentsTitle: 'Đoạn kèm ngữ cảnh',
     segmentsDescription: 'Đoạn được dịch cùng với các đoạn lân cận. Bản dịch chính xác hơn nhưng chậm hơn.',
+  },
+  reviewCard: {
+    title: 'Đánh giá của bạn giúp Slova phát triển',
+    body: 'Slova do một nhà phát triển từ Ukraina làm ra. Nếu ứng dụng hữu ích với bạn, hãy để lại đánh giá và vài lời trong cửa hàng ứng dụng — nhờ vậy những người học ngôn ngữ khác cũng tìm thấy nó. Nếu bạn đã đánh giá rồi, cảm ơn bạn!',
+    rate: 'Đánh giá',
+    later: 'Để sau',
+    laterA11y: 'Nhắc tôi sau',
+    never: 'Không hiển thị lại',
   }
 }
