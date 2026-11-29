@@ -1015,7 +1015,12 @@ export const sv: TranslationSchema = {
         otherUsages: 'Andra användningsområden',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Antal Tatoeba-exempel',
-        textExamplesCount: 'Antal exempel från texten (undertexter)'
+        textExamplesCount: 'Antal exempel från texten (undertexter)',
+        autoSpeakOriginal: 'Läs den ursprungliga högt automatiskt när popup-fönstret öppnas',
+        autoSpeakTranslation: 'Läs översättningen högt automatiskt efter det laddas',
+        autoSpeakAiHint: 'Läs AI hint högt automatiskt efter översättningen',
+        speechVolume: (percent: number) => `Talvolym: ${percent}%`,
+        speechVolumeA11y: 'Talvolym, %'
       },
       appearance: {
         presets: {
@@ -1094,6 +1099,25 @@ export const sv: TranslationSchema = {
           label: 'Återupptagning av autoscroll, s',
           hint: 'Hur många sekunder utan scrollning i listan innan autoscroll slås på igen. 0 — slå inte på igen',
           aria: 'Återupptagning av autoscroll, sekunder',
+        },
+        seekOnWordPopup: {
+          label: 'Flytta tillbaka videon när ett ord klickas',
+          hint: 'När ett klick öppnar den stora översättning popup: till början av ordet (utan ord timestamps — till början av sitt segment) eller till början av segmentet med ordet. Den dynamiska hint flyttar inte videon tillbaka',
+          off: 'Utan omrullning',
+          word: 'Till början av ordet',
+          segment: 'Till segmentets början'
+        },
+        interactiveTranslation: {
+          label: 'Interaktiv översättning',
+          hint: 'Orden i översättningen är markerade efter status. Om du klickar på ett ord öppnas en popup (ord på ditt modersmål → språk du lär dig)'
+        },
+        blurOriginal: {
+          label: 'Blur den ursprungliga undertexterna',
+          hint: 'Den ursprungliga texten är suddig tills du klickar på den'
+        },
+        blurTranslation: {
+          label: 'Blur översatta undertexter',
+          hint: 'Den översatta texten är suddig tills du klickar på den'
         }
       },
       llmApi: {
@@ -1105,6 +1129,21 @@ export const sv: TranslationSchema = {
         presetLabel: 'Tjänstmall',
         presetPlaceholder: 'Mall …',
         presetLocal: (a) => `${a} (lokalt)`,
+        advanced: (model: string) => `Avancerade inställningar — ${model}`,
+        presetHints: {
+          local: 'Servern måste köras på den här datorn. Ingen API-nyckel behövs.',
+          keyAt: (site: string) => `Få API-nyckeln på ${site}.`,
+          openrouter: 'En API-nyckel fungerar för modeller från olika företag.',
+          anthropic: 'Förfrågningar går via OpenAI-kompatibla API för Anthropic.',
+          github: (scope: string, site: string) => `API-nyckeln är Personal Access Token med ${scope} behörighet (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `I avancerade inställningar, ersätta ${placeholder} i URL med ditt konto ID (${site}). API-nyckeln är en API token med åtkomst till Workers AI.`,
+          runModel: (command: string) => `Starta modellen: ${command}`,
+          lmstudio: (port: number) => `Slå på Local Server (fliken Developer), port ${port}. Modellen är namnet på en nedladdad modell.`,
+          llamacpp: (command: string, port: number) => `Start ${command} (port ${port}). Vilket modellnamn som helst.`,
+          jan: (port: number) => `Slå på Local API Server i Jan (port ${port}). Modellen är namnet på en nedladdad modell.`,
+          customTitle: 'Manuell inställning',
+          custom: 'Tom förinställning: ange URL, modellnamnet och API-nyckeln själv.'
+        },
         name: 'Namn',
         url: 'Endpoint-URL',
         needsKey: 'API-nyckel krävs',
@@ -1181,7 +1220,13 @@ export const sv: TranslationSchema = {
       aiTag: '✦ AI i det här sammanhanget',
       retryRequest: 'Försök igen',
       aiSettingsTitle: 'LLM-inställningar',
-      aiSettingsAria: 'Öppna LLM-inställningar'
+      aiSettingsAria: 'Öppna LLM-inställningar',
+      speakOriginal: 'Läs originalet högt',
+      speakTranslation: 'Läs översättningen högt',
+      autoSpeakOriginalOn: 'Automatisk läsning av originalet är aktiverat',
+      autoSpeakOriginalOff: 'Automatisk läsning av originalet är inaktiverad',
+      autoSpeakTranslationOn: 'Automatisk läsning av översättningen är aktiverad',
+      autoSpeakTranslationOff: 'Automatisk läsning av översättningen är inaktiverad'
     }, subtitleOverlay: {
       loading: 'Laddar undertexter…',
       errorPrefix: 'Fel',
@@ -3579,6 +3624,21 @@ export const sv: TranslationSchema = {
     wordsDescription: 'Ordet översätts tillsammans med meningen. Översättningen blir mer exakt men långsammare.',
     segmentsTitle: 'Segment med kontext',
     segmentsDescription: 'Segmentet översätts tillsammans med angränsande segment. Översättningen blir mer exakt men långsammare.',
+  },
+  autoHint: {
+    title: 'Dynamisk ledtråd',
+    on: 'Dynamisk hint är aktiverad',
+    off: 'Dynamisk hint är avaktiverad',
+    description: 'När ett ord aktiveras i undertexterna öppnas översättningsbladet och ordet läses upp. Videon pausas medan ordet läses högt.',
+    enable: 'Aktivera (knappen 💡 i undertexterna gör också detta)',
+    disabledNote: 'Dynamisk hint är avaktiverad. Aktivera det med knappen i avsnittets rubrik eller med 💡-knappen i undertextrutan.',
+    study: 'Ord du lär dig',
+    new: 'Nya ord',
+    completed: 'Lärda ord',
+    speakOriginal: 'Läs originalet högt',
+    speakTranslation: 'Läs översättningen högt',
+    speakAiHint: 'Läs AI-hintet högt',
+    durationMs: 'Hint visningstid utan tal, ms'
   },
   reviewCard: {
     title: 'Ditt omdöme hjälper Slova att växa',

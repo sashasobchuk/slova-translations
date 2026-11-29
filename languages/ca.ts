@@ -1007,7 +1007,12 @@ export const ca: TranslationSchema = {
         otherUsages: 'Altres usos',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Nombre d\'exemples de Tatoeba',
-        textExamplesCount: 'Nombre d\'exemples del text (subtítols)'
+        textExamplesCount: 'Nombre d\'exemples del text (subtítols)',
+        autoSpeakOriginal: 'Llegeix l\'original en veu alta automàticament quan s\'obri la finestra pop-up',
+        autoSpeakTranslation: 'Llegeix la traducció en veu alta automàticament després de la càrrega',
+        autoSpeakAiHint: 'Llegeix el suggeriment AI en veu alta automàticament després de la traducció',
+        speechVolume: (percent: number) => `Volum del discurs: ${percent}%`,
+        speechVolumeA11y: 'Volum del discurs, %'
       },
       appearance: {
         presets: {
@@ -1086,6 +1091,25 @@ export const ca: TranslationSchema = {
           label: 'Represa del desplaçament automàtic, s',
           hint: 'Quants segons sense desplaçar la llista abans que es torni a activar el desplaçament automàtic. 0 — no el tornis a activar',
           aria: 'Represa del desplaçament automàtic, en segons',
+        },
+        seekOnWordPopup: {
+          label: 'Traslladar el vídeo enrere quan es fa clic en una paraula',
+          hint: 'Quan es fa clic s\'obre la gran finestra de traducció: a l\'inici de la paraula (sense marca de temps de la paraula — a l\'inici del seu segment) o al començament del segment amb la paraula. El suggeriment dinàmic no es mou el vídeo enrere',
+          off: 'Sense rebobinar',
+          word: 'Al principi de la paraula',
+          segment: 'Al començament del segment'
+        },
+        interactiveTranslation: {
+          label: 'Traducció interactiva',
+          hint: 'Les paraules en la traducció estan destacades per estatus. Clicant una paraula s\'obre una ventana emergent (paraula en la seva llengua materna → llengua que estàs aprenent)'
+        },
+        blurOriginal: {
+          label: 'Esborrar els subtítols originals',
+          hint: 'El text original és borrós fins que vostè fa clic en ell'
+        },
+        blurTranslation: {
+          label: 'Esborrar els subtítols traduïts',
+          hint: 'El text traduït és borrós fins que es fa clic en ell'
         }
       },
       llmApi: {
@@ -1097,6 +1121,21 @@ export const ca: TranslationSchema = {
         presetLabel: 'Plantilla de servei',
         presetPlaceholder: 'Plantilla…',
         presetLocal: (a) => `${a} (local)`,
+        advanced: (model: string) => `Ajustes avançats — ${model}`,
+        presetHints: {
+          local: 'El servidor ha de funcionar en aquest ordinador. No es necessita cap clau API.',
+          keyAt: (site: string) => `Obtenir la clau API a ${site}.`,
+          openrouter: 'Una clau d\'API funciona per a models de diferents empreses.',
+          anthropic: 'Les sol·licituds passen per l\'API compatible amb OpenAI de Anthropic.',
+          github: (scope: string, site: string) => `La clau d'API és una Personal Access Token amb el permís ${scope} (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `En la configuració avançada, substitueix ${placeholder} en el URL amb el teu compte ID (${site}). La clau d'API és un API token amb accés a Workers AI.`,
+          runModel: (command: string) => `Iniciar el model: ${command}`,
+          lmstudio: (port: number) => `Activar Local Server (la pestanya Developer), port ${port}. El model és el nom d'un model descarregat.`,
+          llamacpp: (command: string, port: number) => `Inici ${command} (port ${port}). Qualsevol nom de model funciona.`,
+          jan: (port: number) => `Activar Local API Server en Jan (port ${port}). El model és el nom d'un model descarregat.`,
+          customTitle: 'Configuració manual',
+          custom: 'Predefinició buida: introdueixi el URL, el nom del model i la clau de l\'API.'
+        },
         name: 'Nom',
         url: 'URL de l\'extrem',
         needsKey: 'Cal clau d\'API',
@@ -1172,7 +1211,13 @@ export const ca: TranslationSchema = {
       aiTag: '✦ IA en aquest context',
       retryRequest: 'Torna a provar la petició',
       aiSettingsTitle: 'Configuració de LLM',
-      aiSettingsAria: 'Obre la configuració de LLM'
+      aiSettingsAria: 'Obre la configuració de LLM',
+      speakOriginal: 'Llegeix en veu alta l\'original',
+      speakTranslation: 'Llegeix la traducció en veu alta',
+      autoSpeakOriginalOn: 'La lectura automàtica de l\'original està activada',
+      autoSpeakOriginalOff: 'La lectura automàtica de l\'original està desactivada',
+      autoSpeakTranslationOn: 'Llegir automàtic de la traducció està activat',
+      autoSpeakTranslationOff: 'La lectura automàtica de la traducció està desactivada'
     },
     subtitleOverlay: {
       loading: 'S\'estan carregant els subtítols…',
@@ -3579,6 +3624,21 @@ export const ca: TranslationSchema = {
     wordsDescription: 'La paraula es tradueix juntament amb la seva frase. La traducció és més precisa, però més lenta.',
     segmentsTitle: 'Segments amb context',
     segmentsDescription: 'El segment es tradueix juntament amb els segments veïns. La traducció és més precisa, però més lenta.'
+  },
+  autoHint: {
+    title: 'Suggeriment dinàmic',
+    on: 'El suggeriment dinàmic està activat',
+    off: 'El suggeriment dinàmic està desactivat',
+    description: 'Quan una paraula s\'activa en els subtítols, s\'obre el full de traducció i la paraula es llegeix en veu alta. El vídeo es posa en pausa mentre es llegeix la paraula en veu alta.',
+    enable: 'Activar (el botó 💡 en els subtítols també ho fa)',
+    disabledNote: 'La pista dinàmica està desactivada. Activar-lo amb l\'interruptor de l\'encapçalament de la secció o amb el botó 💡 al panell de subtítols.',
+    study: 'Les paraules que estàs aprenent',
+    new: 'Noves paraules',
+    completed: 'Mots apresos',
+    speakOriginal: 'Llegeix en veu alta l\'original',
+    speakTranslation: 'Llegeix la traducció en veu alta',
+    speakAiHint: 'Llegeix el suggeriment de la IA en veu alta',
+    durationMs: 'Temps de visualització d\'indicadors sense discurs, ms'
   },
   reviewCard: {
     title: 'La teva revisió ajuda a Slova a créixer',

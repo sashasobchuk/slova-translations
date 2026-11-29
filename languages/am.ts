@@ -825,7 +825,12 @@ export const am: TranslationSchema = {
         otherUsages: 'ሌሎች አጠቃቀሞች',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'የTatoeba ምሳሌዎች ቁጥር',
-        textExamplesCount: 'ከጽሑፍ (ከትርጉም ጽሑፍ) የምሳሌዎች ብዛት'
+        textExamplesCount: 'ከጽሑፍ (ከትርጉም ጽሑፍ) የምሳሌዎች ብዛት',
+        autoSpeakOriginal: 'ብቅ-ባይ ሲከፈት ኦሪጅናልን በራስ-ሰር ጮክ ብሎ ያንብቡ',
+        autoSpeakTranslation: 'ይህ ጭነት በኋላ በራስ-ሰር ጮክ ብሎ ትርጉም አንብብ',
+        autoSpeakAiHint: 'የትርጉም በኋላ በራስ ሰር ጮክ AI ፍንጭ አንብብ',
+        speechVolume: (percent: number) => `የንግግር መጠን: ${percent}%`,
+        speechVolumeA11y: 'የንግግር መጠን፣ %'
       },
       appearance: {
         presets: {
@@ -904,6 +909,25 @@ export const am: TranslationSchema = {
           label: 'የራስ-ሰር ማሸብለል መመለሻ፣ ሰ',
           hint: 'ዝርዝሩን ሳያሸብልሉ ስንት ሰከንድ ካለፈ በኋላ ራስ-ሰር ማሸብለል እንደገና ይበራል። 0 — አያብራ',
           aria: 'የራስ-ሰር ማሸብለል መመለሻ፣ ሰከንዶች',
+        },
+        seekOnWordPopup: {
+          label: 'አንድ ቃል ሲጫን ቪዲዮውን ወደ ኋላ ያዙ',
+          hint: 'አንድ ጠቅታ ትልቅ የትርጉም ብቅ-ባይ ሲከፍት: ወደ ቃል መጀመሪያ (የቃሉ የጊዜ ማኅተሞች ከሌሉ — ወደ ክፍሉ መጀመሪያ) ወይም ከቃሉ ጋር ወደ ክፍሉ መጀመሪያ ። ተለዋዋጭ ፍንጭ ቪዲዮውን ወደ ኋላ አይወስድም',
+          off: 'ያለ ዳግም ማዞሪያ',
+          word: 'ወደ ቃሉ መጀመሪያ',
+          segment: 'ወደ ክፍሉ መጀመሪያ'
+        },
+        interactiveTranslation: {
+          label: 'በይነተገናኝ ትርጉም',
+          hint: 'በትርጉሙ ውስጥ ያሉት ቃላት በደረጃ ተለይተው ተዘርዝረዋል። አንድ ቃል ላይ ጠቅ ማድረግ ብቅ ባይ መስኮት ይከፍታል (በአፍ መፍቻ ቋንቋዎ → እየተማሩበት ያለው ቋንቋ)'
+        },
+        blurOriginal: {
+          label: 'የመጀመሪያውን ንዑስ ርዕስ ያደበዝዙ',
+          hint: 'ጠቅ እስኪያደርጉት ድረስ የመጀመሪያው ጽሁፍ ደብዛዛ ነው'
+        },
+        blurTranslation: {
+          label: 'የተተረጎሙትን ንዑስ ርዕሶች ማደብዘዝ',
+          hint: 'እርስዎ ጠቅ ድረስ የተተረጎመው ጽሁፍ ደብዛዛ ነው'
         }
       },
       llmApi: {
@@ -915,6 +939,21 @@ export const am: TranslationSchema = {
         presetLabel: 'የአገልግሎት አብነት',
         presetPlaceholder: 'አብነት…',
         presetLocal: (a) => `${a} (አካባቢያዊ)`,
+        advanced: (model: string) => `የተራቀቁ ቅንጅቶች — ${model}`,
+        presetHints: {
+          local: 'አገልጋዩ በዚህ ኮምፒውተር ላይ መሮጥ አለበት። ምንም የኤፒአይ ቁልፍ አያስፈልግም።',
+          keyAt: (site: string) => `የኤፒአይ ቁልፉን በ ${site} ያግኙ።`,
+          openrouter: 'አንድ የኤፒአይ ቁልፍ ለተለያዩ ኩባንያዎች ሞዴሎች ይሠራል ።',
+          anthropic: 'ጥያቄዎች በ OpenAI-ተኳሃኝ ኤፒአይ በ Anthropic በኩል ያልፋሉ።',
+          github: (scope: string, site: string) => `የኤፒአይ ቁልፍ Personal Access Token ከ ${scope} ፍቃድ (${site}) ጋር ነው።`,
+          cloudflare: (placeholder: string, site: string) => `በተራቀቁ ቅንብሮች ውስጥ በ URL ውስጥ ${placeholder} ን በመለያዎ ID (${site}) ይተኩ ። የኤፒአይ ቁልፍ ወደ Workers AI መዳረሻ ያለው API token ነው።`,
+          runModel: (command: string) => `ሞዴሉን ጀምር: ${command}`,
+          lmstudio: (port: number) => `Local Server (የ Developer ትር) ፣ ወደብ ${port} ን ያብሩ። ሞዴሉ የወረደ ሞዴል ስም ነው።`,
+          llamacpp: (command: string, port: number) => `ጀምር ${command} (ወደብ ${port}) ። ማንኛውም ሞዴል ስም ይሰራል.`,
+          jan: (port: number) => `በ Jan ውስጥ Local API Server ን ያብሩ (ወደብ ${port}). ሞዴሉ የወረደ ሞዴል ስም ነው።`,
+          customTitle: 'በእጅ ማዋቀር',
+          custom: 'ባዶ ቅድመ ዝግጅት: የ URL ፣ የሞዴል ስም እና የኤፒአይ ቁልፍን እራስዎ ያስገቡ።'
+        },
         name: 'ስም',
         url: 'የመጨረሻ ነጥብ URL',
         needsKey: 'የAPI ቁልፍ ያስፈልጋል',
@@ -1475,6 +1514,12 @@ export const am: TranslationSchema = {
       retryRequest: 'ጥያቄውን ድገም',
       aiSettingsTitle: 'የLLM ቅንብሮች',
       aiSettingsAria: 'የLLM ቅንብሮችን ክፈት',
+      speakOriginal: 'የመጀመሪያውን ጽሑፍ ጮክ ብለህ አንብብ',
+      speakTranslation: 'ትርጉሙን ጮክ ብለህ አንብብ',
+      autoSpeakOriginalOn: 'የኦሪጂናል ራስ-ሰር ንባብ ነቅቷል',
+      autoSpeakOriginalOff: 'የኦሪጂናል ራስ-ሰር ንባብ ተሰናክሏል',
+      autoSpeakTranslationOn: 'በራስ-ሰር የትርጉም ማንበብ ነቅቷል',
+      autoSpeakTranslationOff: 'ራስ-ሰር የትርጉም ማንበብ ተሰናክሏል ነው'
     }
   },
   t: {
@@ -3538,6 +3583,21 @@ export const am: TranslationSchema = {
     wordsDescription: 'ቃሉ ከዓረፍተ ነገሩ ጋር ይተረጎማል። ትርጉሙ የበለጠ ትክክለኛ ነው፣ ግን ቀርፋፋ።',
     segmentsTitle: 'ክፍሎች ከአውድ ጋር',
     segmentsDescription: 'ክፍሉ ከአጠገቡ ካሉ ክፍሎች ጋር ይተረጎማል። ትርጉሙ የበለጠ ትክክለኛ ነው፣ ግን ቀርፋፋ።',
+  },
+  autoHint: {
+    title: 'ተለዋዋጭ ፍንጭ',
+    on: 'ተለዋዋጭ ፍንጭ ነቅቷል',
+    off: 'ተለዋዋጭ ፍንጭ ተሰናክሏል',
+    description: 'አንድ ቃል በንዑስ ርዕሶቹ ውስጥ ንቁ በሚሆንበት ጊዜ የትርጉም ወረቀቱ ይከፈታል እንዲሁም ቃሉ ጮክ ብሎ ይነበባል። የቪዲዮ ቀረጻው እንዲቆም ተደርጎ ቃሉ ጮክ ብሎ ሲነበብ።',
+    enable: 'ማንቃት (በአጻጻፍቱ ውስጥ ያለው 💡 አዝራር እንዲሁ ያደርገዋል)',
+    disabledNote: 'ተለዋዋጭ ፍንጭ ተሰናክሏል። በክፍል ራስጌው ውስጥ ባለው መቀየሪያ ወይም በንዑስ ርዕስ ፓነል ውስጥ ባለው የ 💡 አዝራር በኩል ያንቁ።',
+    study: 'እየተማሩ ያሉት ቃላት',
+    new: 'አዲስ ቃላት',
+    completed: 'የተማሩ ቃላት',
+    speakOriginal: 'የመጀመሪያውን ጽሑፍ ጮክ ብለህ አንብብ',
+    speakTranslation: 'ትርጉሙን ጮክ ብለህ አንብብ',
+    speakAiHint: 'የ AI ፍንጭን ጮክ ብለው ያንብቡ',
+    durationMs: 'ፍንጭ ያለ ንግግር ማሳያ ጊዜ ፣ ms'
   },
   swipeableCard: {
     nudgeSide: '← ወደ ግራ ጠረግ፦ የሚማር ቃል',

@@ -1008,7 +1008,12 @@ export const sq: TranslationSchema = {
         otherUsages: 'Përdorime të tjera',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Numri i shembujve të Tatoebës',
-        textExamplesCount: 'Numri i shembujve nga teksti (subtitrat)'
+        textExamplesCount: 'Numri i shembujve nga teksti (subtitrat)',
+        autoSpeakOriginal: 'Lexoni origjinalin me zë të lartë automatikisht kur hapet dritarja',
+        autoSpeakTranslation: 'Lexoni përkthimin me zë të lartë automatikisht pasi ajo ngarkohet',
+        autoSpeakAiHint: 'Lexoni këshillën AI me zë të lartë automatikisht pas përkthimit',
+        speechVolume: (percent: number) => `Vëllimi i fjalës: ${percent}%`,
+        speechVolumeA11y: 'Vëllimi i të folurit, %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const sq: TranslationSchema = {
           label: 'CV me rrotullim automatik, s',
           hint: 'Sa sekonda pa rrëshqitur listën para se rrëshqimi automatik të aktivizohet përsëri. 0  mos e ndez përsëri',
           aria: 'Përsëritja e rrotullimit automatik, sekonda',
+        },
+        seekOnWordPopup: {
+          label: 'Lëviz videon mbrapa kur një fjalë është klikuar',
+          hint: 'Kur një klik hap popup përkthim i madh: në fillim të fjalës (pa fjalë timestamps — në fillim të segmentit të saj) ose në fillim të segmentit me fjalën. Njoftimi dinamik nuk e kthen videon mbrapa',
+          off: 'Pa mbështjellë',
+          word: 'Në fillim të fjalës',
+          segment: 'Në fillim të segmentit'
+        },
+        interactiveTranslation: {
+          label: 'Përkthimi Interaktiv',
+          hint: 'Fjalët në përkthim janë të theksuara sipas statusit. Duke klikuar në një fjalë hapet një dritare (fjala në gjuhën tuaj amtare → gjuha që jeni duke mësuar)'
+        },
+        blurOriginal: {
+          label: 'Ndryshoni titrat origjinale',
+          hint: 'Teksti origjinal është i paqartë derisa ta klikoni atë'
+        },
+        blurTranslation: {
+          label: 'Ndryshoni titrat e përkthyera',
+          hint: 'Teksti i përkthyer është i paqartë deri sa ju klikoni atë'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const sq: TranslationSchema = {
         presetLabel: 'Modeli i shërbimit',
         presetPlaceholder: 'Templatë...',
         presetLocal: (a) => `${a} (lokal)`,
+        advanced: (model: string) => `Parametrat e avancuara — ${model}`,
+        presetHints: {
+          local: 'Serveri duhet të funksionojë në këtë kompjuter. Nuk nevojitet çelësi API.',
+          keyAt: (site: string) => `Merrni çelësin API në ${site}.`,
+          openrouter: 'Një çelës API funksionon për modele nga kompani të ndryshme.',
+          anthropic: 'Kërkesat kalojnë përmes API-së OpenAI-kompatibile të Anthropic.',
+          github: (scope: string, site: string) => `Çelësi API është një Personal Access Token me lejen ${scope} (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `Në cilësimet e avancuara, zëvendësoni ${placeholder} në URL me llogarinë tuaj ID (${site}). Çelësi API është një API token me qasje në Workers AI.`,
+          runModel: (command: string) => `Filloni modelin: ${command}`,
+          lmstudio: (port: number) => `Ndizni Local Server (tab Developer), port ${port}. Modeli është emri i një modeli të shkarkuar.`,
+          llamacpp: (command: string, port: number) => `Filloni ${command} (port ${port}). Çdo emër modeli funksionon.`,
+          jan: (port: number) => `Ndizni Local API Server në Jan (port ${port}). Modeli është emri i një modeli të shkarkuar.`,
+          customTitle: 'Vendosje manuale',
+          custom: 'Preset i zbrazët: futni vetë URL, emrin e modelit dhe çelësin e API.'
+        },
         name: 'Emri',
         url: 'URL e pikës përfundimtare',
         needsKey: 'Kërkohet çelësi API',
@@ -1173,7 +1212,13 @@ export const sq: TranslationSchema = {
       aiTag: ' AI në këtë kontekst',
       retryRequest: 'Kërkesa për riprovim',
       aiSettingsTitle: 'LLM cilësime',
-      aiSettingsAria: 'Zgjidhjet e hapura LLM'
+      aiSettingsAria: 'Zgjidhjet e hapura LLM',
+      speakOriginal: 'Lexoje me zë origjinalin',
+      speakTranslation: 'Lexoni përkthimin me zë të lartë',
+      autoSpeakOriginalOn: 'Leximi automatik i origjinalit është i aktivizuar',
+      autoSpeakOriginalOff: 'Leximi automatik i origjinës është i çaktivizuar',
+      autoSpeakTranslationOn: 'Leximi automatik i përkthimit është i aktivizuar',
+      autoSpeakTranslationOff: 'Leximi automatik i përkthimit është i çaktivizuar'
     },
     subtitleOverlay: {
       loading: 'Loading subtitles...',
@@ -3580,6 +3625,21 @@ export const sq: TranslationSchema = {
     wordsDescription: 'Fjala përkthehet së bashku me frazën e saj. Përkthimi është më i saktë, por më i ngadaltë.',
     segmentsTitle: 'Segmente me kontekst',
     segmentsDescription: 'Segmenti përkthehet së bashku me segmentet fqinje. Përkthimi është më i saktë, por më i ngadaltë.'
+  },
+  autoHint: {
+    title: 'Sugjerim dinamik',
+    on: 'Sugjerimi dinamik është i aktivizuar',
+    off: 'Sugjerimi dinamik është i çaktivizuar',
+    description: 'Kur një fjalë aktivizohet në titra, fletët e përkthimit hapen dhe fjala lexohet me zë të lartë. Video ndalet ndërsa lexohet me zë.',
+    enable: 'Enable (butoni 💡 në titra gjithashtu e bën këtë)',
+    disabledNote: 'Tregimi dinamik është i çaktivizuar. E aktivizoni me çelësin në kokën e seksionit ose me butonin 💡 në panelin e titrave.',
+    study: 'Fjalët që po mësoni',
+    new: 'Fjalë të reja',
+    completed: 'Fjalë të mësuara',
+    speakOriginal: 'Lexoje me zë origjinalin',
+    speakTranslation: 'Lexoni përkthimin me zë të lartë',
+    speakAiHint: 'Lexoni me zë të lartë sugjerimin AI',
+    durationMs: 'Koha e shfaqjes së sugjerimit pa fjalë, ms'
   },
   reviewCard: {
     title: 'Shqyrtimi yt ndihmon Slova të rritet',

@@ -1008,7 +1008,12 @@ export const lb: TranslationSchema = {
         otherUsages: 'Aner Gebrauch',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Zuel vu Tatoeba-Beispiller',
-        textExamplesCount: 'Zuel vu Beispiller aus dem Text (Ënnertitelen)'
+        textExamplesCount: 'Zuel vu Beispiller aus dem Text (Ënnertitelen)',
+        autoSpeakOriginal: 'Liest d\'Original haart automatesch wann de Popup opmécht',
+        autoSpeakTranslation: 'Liest d\'Iwwersetzung lues automatesch nodeems se geladen ass',
+        autoSpeakAiHint: 'Liest d\'AI Hint lues automatesch no der Iwwersetzung',
+        speechVolume: (percent: number) => `Volumen vun der Ried: ${percent}%`,
+        speechVolumeA11y: 'Sproochvolumen, %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const lb: TranslationSchema = {
           label: 'Auto-Scroll CV, s',
           hint: 'Wéi vill Sekonnen ouni d\'Lëscht ze scrollen ier d\'Auto-Scroll erëm aktivéiert gëtt. 0  ännert et net erëm un',
           aria: 'Auto-Scroll CV, Sekonnen',
+        },
+        seekOnWordPopup: {
+          label: 'Beweegt de Video zréck wann e Wuert geklickt gëtt',
+          hint: 'Wann e Klick op d\'grouss Iwwersetzung Popup opmécht: zum Ufank vum Wuert (ouni Wuert Timestamps — zum Ufank vu sengem Segment) oder zum Ufank vum Segment mat dem Wuert. D\'dynamesch Hint beweegt de Video net zréck',
+          off: 'Ouni Réckwiesselung',
+          word: 'Um Ufank vum Wuert',
+          segment: 'Bis zum Ufank vum Segment'
+        },
+        interactiveTranslation: {
+          label: 'Interaktiv Iwwersetzung',
+          hint: 'D\'Wierder an der Iwwersetzung ginn duerch de Status markéiert. Klickt op e Wuert fir e Popup opzemaachen (Wuert an Ärer Mammesprooch → Sprooch déi Dir léiert)'
+        },
+        blurOriginal: {
+          label: 'Blur d\'Original Ënnertitelen',
+          hint: 'Den originelle Text ass verschwommen bis Dir et klickt'
+        },
+        blurTranslation: {
+          label: 'Blur déi iwwersat Ënnertitelen',
+          hint: 'Den iwwersatene Text ass verschwommen bis Dir et klickt'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const lb: TranslationSchema = {
         presetLabel: 'Service Schabloun',
         presetPlaceholder: 'Schabloun ...',
         presetLocal: (a) => `${a} (lokal)`,
+        advanced: (model: string) => `Avancéiert Astellungen — ${model}`,
+        presetHints: {
+          local: 'De Server muss op dësem Computer lafen. Keen API Schlëssel ass néideg.',
+          keyAt: (site: string) => `Huelt den API Schlëssel bei ${site}.`,
+          openrouter: 'Ee API Schlëssel funktionnéiert fir Modeller vu verschiddene Firmen.',
+          anthropic: 'D\'Ufroen ginn duerch d\'OpenAI-kompatibel API vun Anthropic.',
+          github: (scope: string, site: string) => `Den API Schlëssel ass Personal Access Token mat der ${scope} Erlaabnes (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `An den erweiderten Astellungen, ersetzt ${placeholder} an der URL mat Ärem Kont ID (${site}). Den API Schlëssel ass eng API token mat Zougang zu Workers AI.`,
+          runModel: (command: string) => `Start vum Modell: ${command}`,
+          lmstudio: (port: number) => `Local Server (de Developer Tab) opmaachen, ${port} portéieren. De Modell ass den Numm vun engem erofgeluede Modell.`,
+          llamacpp: (command: string, port: number) => `Start ${command} (Port ${port}). All Modell Numm funktionnéiert.`,
+          jan: (port: number) => `Local API Server an Jan (Port ${port}) aktivéieren. De Modell ass den Numm vun engem erofgeluede Modell.`,
+          customTitle: 'Manuell Setup',
+          custom: 'Eidel Preset: gitt den URL, de Modellnumm an den API Schlëssel selwer an.'
+        },
         name: 'Numm',
         url: 'Endpunkt URL',
         needsKey: 'API Schlëssel erfuerderlech',
@@ -1173,7 +1212,13 @@ export const lb: TranslationSchema = {
       aiTag: ' AI an dësem Kontext',
       retryRequest: 'Ënnerschrëft',
       aiSettingsTitle: 'LLM Astellunge',
-      aiSettingsAria: 'Open LLM Astellunge'
+      aiSettingsAria: 'Open LLM Astellunge',
+      speakOriginal: 'Liest d\'Original laut',
+      speakTranslation: 'Liest d\'Iwwersetzung haart',
+      autoSpeakOriginalOn: 'Automatesch Liesen vum Original ass aktivéiert',
+      autoSpeakOriginalOff: 'Automatesch Liesen vum Original ass ausgeschalt',
+      autoSpeakTranslationOn: 'Automatesch Liesen vun der Iwwersetzung ass aktivéiert',
+      autoSpeakTranslationOff: 'Automatesch Liesen vun der Iwwersetzung ass deaktivéiert'
     },
     subtitleOverlay: {
       loading: 'Ënnertitelen laden...',
@@ -3580,6 +3625,21 @@ export const lb: TranslationSchema = {
     wordsDescription: 'D\'Wuert gëtt zesumme mat sengem Saz iwwersat. D\'Iwwersetzung ass méi präzis, awer méi lues.',
     segmentsTitle: 'Segmenter mat Kontext',
     segmentsDescription: 'De Segment gëtt zesumme mat den Nopeschsegmenter iwwersat. D\'Iwwersetzung ass méi präzis, awer méi lues.'
+  },
+  autoHint: {
+    title: 'Dynamesch Hinweis',
+    on: 'Den dynameschen Hint ass aktivéiert',
+    off: 'D\'dynamesch Hint ass ausgeschalt',
+    description: 'Wann e Wuert an den Ënnertitelen aktiv gëtt, gëtt d\'Iwwersetzungsblatt opgemaach an d\'Wuert gëtt haart gelies. De Video gëtt pauséiert, während d\'Wuert lues gelies gëtt.',
+    enable: 'Enable (de 💡 Knäppchen an den Ënnertitelen mécht dat och)',
+    disabledNote: 'Den dynameschen Hinweis ass ausgeschalt. Aktivéiert et mam Schalter an der Rubrik oder mam 💡 Knäppchen am Ënnertitelpanel.',
+    study: 'Wierder déi Dir léiert',
+    new: 'Nei Wierder',
+    completed: 'Léiert Wierder',
+    speakOriginal: 'Liest d\'Original laut',
+    speakTranslation: 'Liest d\'Iwwersetzung haart',
+    speakAiHint: 'Liest den AI Hint lues',
+    durationMs: 'Hint Affichagezäit ouni Sprooch, ms'
   },
   reviewCard: {
     title: 'Är Bewäertung hëlleft Slova ze wuessen',

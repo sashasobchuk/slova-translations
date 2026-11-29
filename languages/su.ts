@@ -1008,7 +1008,12 @@ export const su: TranslationSchema = {
         otherUsages: 'Pamakéan séjénna',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Jumlah conto Tatoeba',
-        textExamplesCount: 'Jumlah conto tina téks (subjudul)'
+        textExamplesCount: 'Jumlah conto tina téks (subjudul)',
+        autoSpeakOriginal: 'Baca aslina nyaring otomatis lamun popup muka',
+        autoSpeakTranslation: 'Baca tarjamahan nyaring otomatis sanggeus eta loads',
+        autoSpeakAiHint: 'Baca hint AI nyaring otomatis sanggeus tarjamahan',
+        speechVolume: (percent: number) => `Volume ucapan: ${percent}%`,
+        speechVolumeA11y: 'Volume ucapan, %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const su: TranslationSchema = {
           label: 'Otomatis ngagulung neruskeun, s',
           hint: 'Sabaraha detik tanpa ngagulung daptar saméméh otomatis ngagulung ngahurungkeun deui. 0  ulah ngahurungkeun deui',
           aria: 'Otomatis ngagulung neruskeun, detik',
+        },
+        seekOnWordPopup: {
+          label: 'Pindahkeun video deui lamun hiji kecap diklik',
+          hint: 'Lamun klik muka panarjamahan badag popup: ka awal kecap (tanpa kecap timestamps — ka awal segmen na) atawa ka awal segmen jeung kecap. Tanda dinamis teu mindahkeun video deui',
+          off: 'Tanpa ngagulung deui',
+          word: 'Pikeun awal kecap',
+          segment: 'Pikeun mimiti bagéan'
+        },
+        interactiveTranslation: {
+          label: 'Tarjamahan interaktif',
+          hint: 'Kecap-kecap dina tarjamahan disorot dumasar statusna. Klik hiji kecap muka popup a (kecap dina basa indung anjeun → basa anjeun diajar)'
+        },
+        blurOriginal: {
+          label: 'Blur subjudul aslina',
+          hint: 'Téks aslina kabur nepi ka anjeun klik eta'
+        },
+        blurTranslation: {
+          label: 'Blur tarjamah subjudul',
+          hint: 'Téks nu ditarjamahkeun blurred nepi ka anjeun klik eta'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const su: TranslationSchema = {
         presetLabel: 'Citakan jasa',
         presetPlaceholder: 'Citakan...',
         presetLocal: (a) => `${a} (lokal)`,
+        advanced: (model: string) => `setélan canggih — ${model}`,
+        presetHints: {
+          local: 'Server kudu dijalankeun dina komputer ieu. Taya konci API anu diperlukeun.',
+          keyAt: (site: string) => `Meunangkeun konci API di ${site}.`,
+          openrouter: 'Hiji konci API dianggo pikeun modél ti pausahaan nu béda.',
+          anthropic: 'Panjalukan ngaliwatan API OpenAI-kompatibel tina Anthropic.',
+          github: (scope: string, site: string) => `Konci API nyaéta Personal Access Token kalawan idin ${scope} (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `Dina setelan canggih, ngaganti ${placeholder} dina URL jeung akun Anjeun ID (${site}). Konci API nyaéta API token kalawan aksés ka Workers AI.`,
+          runModel: (command: string) => `Mimitian modél: ${command}`,
+          lmstudio: (port: number) => `Ngahurungkeun Local Server (tab Developer), port ${port}. Modél nyaéta ngaran modél anu diundeur.`,
+          llamacpp: (command: string, port: number) => `Mimitian ${command} (port ${port}). Naon waé ngaran modélna.`,
+          jan: (port: number) => `Ngahurungkeun Local API Server dina Jan (port ${port}). Modél nyaéta ngaran modél anu diundeur.`,
+          customTitle: 'Setup manual',
+          custom: 'Preset kosong: lebetkeun URL, nami modél sareng konci API nyalira.'
+        },
         name: 'Ngaran',
         url: 'URL titik tungtung',
         needsKey: 'Konci API diperlukeun',
@@ -1173,7 +1212,13 @@ export const su: TranslationSchema = {
       aiTag: ' AI dina konteks ieu',
       retryRequest: 'Nyuhunkeun usaha deui',
       aiSettingsTitle: 'LLM setélan',
-      aiSettingsAria: 'LLM setélan kabuka'
+      aiSettingsAria: 'LLM setélan kabuka',
+      speakOriginal: 'Baca aslina nyaring',
+      speakTranslation: 'Maca tarjamahanana nyaring',
+      autoSpeakOriginalOn: 'Bacaan otomatis tina aslina diaktipkeun',
+      autoSpeakOriginalOff: 'Bacaan otomatis tina aslina anu ditumpurkeun',
+      autoSpeakTranslationOn: 'Maca otomatis tina tarjamahan diaktipkeun',
+      autoSpeakTranslationOff: 'Maca otomatis tina panarjamahan anu ditumpurkeun'
     },
     subtitleOverlay: {
       loading: 'Loading subjudul ...',
@@ -3580,6 +3625,21 @@ export const su: TranslationSchema = {
     wordsDescription: 'Kecapna ditarjamahkeun babarengan jeung kalimahna. Tarjamahan leuwih akurat, tapi leuwih lambat.',
     segmentsTitle: 'Segmen jeung konteks',
     segmentsDescription: 'Segmen ditarjamahkeun babarengan jeung ségmen tatangga. Tarjamahan leuwih akurat, tapi leuwih lambat.'
+  },
+  autoHint: {
+    title: 'Pitunjuk anu dinamis',
+    on: 'Tanda dinamis diaktipkeun',
+    off: 'Tanda dinamis teu aktif',
+    description: 'Lamun aya kecap nu jadi aktif dina subtitle, kaca tarjamahan dibuka jeung éta kecap dibaca. Vidéo ditunda bari kecapna dibaca.',
+    enable: 'Aktipkeun (tombol 💡 dina subjudul ogé ngalakukeun ieu)',
+    disabledNote: 'Tanda dinamis anu ditumpurkeun. Aktipkeun ku saklar dina header bagian atawa ku tombol 💡 dina panel subjudul.',
+    study: 'Kecap nu keur diajar',
+    new: 'Kecap anyar',
+    completed: 'Kecap diajar',
+    speakOriginal: 'Baca aslina nyaring',
+    speakTranslation: 'Maca tarjamahanana nyaring',
+    speakAiHint: 'Baca petunjuk AI nyaring',
+    durationMs: 'waktu mintonkeun hint tanpa ucapan, ms'
   },
   reviewCard: {
     title: 'Ulasan Anjeun mantuan Slova tumuwuh',

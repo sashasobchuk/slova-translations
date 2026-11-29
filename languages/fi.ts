@@ -1008,7 +1008,12 @@ export const fi: TranslationSchema = {
         otherUsages: 'Muut käyttökerrat',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Tatoeba-esimerkkien määrä',
-        textExamplesCount: 'Tekstistä (tekstityksistä) otettujen esimerkkien määrä'
+        textExamplesCount: 'Tekstistä (tekstityksistä) otettujen esimerkkien määrä',
+        autoSpeakOriginal: 'Lue alkuperäinen ääneen automaattisesti kun ponnahdusikkunan avautuu',
+        autoSpeakTranslation: 'Lue käännös ääneen automaattisesti sen lataamisen jälkeen',
+        autoSpeakAiHint: 'Lue AI vihje ääneen automaattisesti käännöksen jälkeen',
+        speechVolume: (percent: number) => `Puhevoima: ${percent}%`,
+        speechVolumeA11y: 'Puhevoima, %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const fi: TranslationSchema = {
           label: 'Automaattivierityksen palautus, s',
           hint: 'Kuinka monta sekuntia ilman listan vierittämistä, ennen kuin automaattivieritys kytkeytyy takaisin päälle. 0 — ei kytketä takaisin',
           aria: 'Automaattivierityksen palautus, sekuntia',
+        },
+        seekOnWordPopup: {
+          label: 'Siirrä video taaksepäin , kun sana on napsautettu',
+          hint: 'Kun napsautus avaa suuren käännöksen popup: sanan alkuun (ilman sanan aikaleima — sen segmentin alkuun) tai segmentin alkuun sanalla. Dynamic vihje ei siirrä videota takaisin',
+          off: 'muut kuin nimikkeen 851 tuotteet',
+          word: 'Sanan alkuun',
+          segment: 'Segmentin alkuun'
+        },
+        interactiveTranslation: {
+          label: 'Interaktiivinen käännös',
+          hint: 'Käännöksen sanat on korostettu aseman mukaan. Sanan napsauttaminen avaa ponnahdusikkunan (sanat äidinkielelläsi → kieli, jota opit)'
+        },
+        blurOriginal: {
+          label: 'Sekoita alkuperäiset tekstitykset',
+          hint: 'Alkuperäinen teksti on hämärä, kunnes napsautat sitä'
+        },
+        blurTranslation: {
+          label: 'Käännetyt tekstitykset hämärtyvät',
+          hint: 'Käännetyn tekstin on hämärä, kunnes napsautat sitä'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const fi: TranslationSchema = {
         presetLabel: 'Palvelumalli',
         presetPlaceholder: 'Malli…',
         presetLocal: (a) => `${a} (paikallinen)`,
+        advanced: (model: string) => `Edistyneet asetukset — ${model}`,
+        presetHints: {
+          local: 'Palvelimen on oltava tässä tietokoneessa. API-avainta ei tarvita.',
+          keyAt: (site: string) => `Ota API-avain ${site}.`,
+          openrouter: 'Yksi API-avain toimii eri yritysten malleissa.',
+          anthropic: 'Pyynnöt kulkevat OpenAI-yhteensopivan API:n kautta Anthropic.',
+          github: (scope: string, site: string) => `API-avain on Personal Access Token, jolla on ${scope} käyttöoikeus (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `Kehittyneissä asetuksissa korvaa ${placeholder} URL-alueella tililläsi ID (${site}). API-avain on API token, jolla on pääsy Workers AI.`,
+          runModel: (command: string) => `Käynnistä malli: ${command}`,
+          lmstudio: (port: number) => `Käynnistä Local Server (Developer-välilehti), portti ${port}. Malli on ladatun mallin nimi.`,
+          llamacpp: (command: string, port: number) => `Käynnistä ${command} (portti ${port}). Mikä tahansa mallinimi kelpaa.`,
+          jan: (port: number) => `Laita Local API Server päälle Jan (portti ${port}). Malli on ladatun mallin nimi.`,
+          customTitle: 'Manuaalinen asennus',
+          custom: 'Tyhjä esiasetus: kirjoita itse URL, mallin nimi ja API-avain.'
+        },
         name: 'Nimi',
         url: 'Päätepisteen URL',
         needsKey: 'API-avain vaaditaan',
@@ -1173,7 +1212,13 @@ export const fi: TranslationSchema = {
       aiTag: '✦ AI tässä kontekstissa',
       retryRequest: 'Yritä pyyntöä uudelleen',
       aiSettingsTitle: 'LLM-asetukset',
-      aiSettingsAria: 'Avaa LLM-asetukset'
+      aiSettingsAria: 'Avaa LLM-asetukset',
+      speakOriginal: 'Lue alkuperäinen ääneen',
+      speakTranslation: 'Lue käännös ääneen',
+      autoSpeakOriginalOn: 'Automaattinen alkuperäisen lukeminen on käytössä',
+      autoSpeakOriginalOff: 'Alkuperäisen automaattinen lukeminen on poikki',
+      autoSpeakTranslationOn: 'Automaattinen käännöksen lukeminen on käytössä',
+      autoSpeakTranslationOff: 'Automaattinen käännöksen lukeminen on poikki'
     },
     subtitleOverlay: {
       loading: 'Ladataan tekstityksiä…',
@@ -3580,6 +3625,21 @@ export const fi: TranslationSchema = {
     wordsDescription: 'Sana on käännetty yhdessä lauseensa kanssa. Käännös on tarkempi, mutta hitaampi.',
     segmentsTitle: 'Segmentit, joissa on konteksti',
     segmentsDescription: 'Segmentti käännetään yhdessä viereisten segmenttien kanssa. Käännös on tarkempi, mutta hitaampi.'
+  },
+  autoHint: {
+    title: 'Dynaaminen vihje',
+    on: 'Dynaaminen vihje on käytössä',
+    off: 'Dynaaminen vihje on poikki',
+    description: 'Kun jokin sana aktivoituu tekstissä, käännöspaperit avautuvat ja sana luetaan ääneen. Video keskeytetään, kun sana luetaan ääneen.',
+    enable: 'Salli (tekstien alla oleva 💡 -painike toimii myös näin)',
+    disabledNote: 'Dynaaminen vihje on poikki. Käynnistä se jakson otsikon kytkimellä tai alaotsikoiden paneelin 💡 -painikkeella.',
+    study: 'Sanat, joita opit',
+    new: 'Uusia sanoja',
+    completed: 'Opetetut sanat',
+    speakOriginal: 'Lue alkuperäinen ääneen',
+    speakTranslation: 'Lue käännös ääneen',
+    speakAiHint: 'Lue tekoälyn vihje ääneen',
+    durationMs: 'Hint-näyttöaika ilman puhetta, ms'
   },
   reviewCard: {
     title: 'Arviosi auttaa Slova kasvaa',

@@ -1008,7 +1008,12 @@ export const ks: TranslationSchema = {
         otherUsages: 'باقٕے استعمال',
         tatoeba: 'تاتوےبا',
         tatoebaCount: 'Tatoeba مثالن ہٕنٛز تعداد',
-        textExamplesCount: 'متنہٕ پیٹھہٕ مثالن ہنز تعداد (ترجمہٕ)'
+        textExamplesCount: 'متنہٕ پیٹھہٕ مثالن ہنز تعداد (ترجمہٕ)',
+        autoSpeakOriginal: 'ییلہٕ پاپ اپ چُھ کھولنہٕ یوان تیلہٕ چُھ اصلی آوازٕ سۭتۍ خودکار پانٹھ پڑھان',
+        autoSpeakTranslation: 'ترجمہ لوڈ گژھنہٕ پتہٕ ییہِ خودکار طریقہٕ سان بۄنہٕ کَنہِ لَٹہٕ وُچھنہٕ',
+        autoSpeakAiHint: 'ترجمہٕ پتہٕ چُھ اے آۓ یک اشارہ بوزناوان',
+        speechVolume: (percent: number) => `تقریر حجم: ${percent}٪`,
+        speechVolumeA11y: 'تقریرچ مقدار، فیصد'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const ks: TranslationSchema = {
           label: 'آٹو سکرول ریزیومے، s',
           hint: 'آٹو سکرول گژھنہٕ برونٹھ کیتیاہ سیکنڈ چُھ فہرستس سکرول کرنہٕ بغٲر۔ 0  چُھ نْہ پَنُن پان پرزٔناوُن',
           aria: 'آٹو سکرول ریزیومے، سیکنڈ',
+        },
+        seekOnWordPopup: {
+          label: 'ییٛلہ اکھ لفظ چُھ کلک کرنہٕ یوان تیٛلہ چُھ ویڈیو واپس نوان',
+          hint: 'ییلہٕ اکھ کلک چُھ اکھ بوٛڑ ترجمہ پاپ اپ کھولان: لفظ کس شروعس پیٹھ (لفظ ٹائم اسٹیمپ — امہٕ کس سیگمنٹ کس شروعس پیٹھ) یا لفظس سۭتۍ سیگمنٹ کس شروعس پیٹھ۔ متحرک اشارہ چُھ نہٕ ویڈیوس برونٹھ کُن منتقل کران',
+          off: 'بۄنہٕ کَنہِ',
+          word: 'ابتدیت اقولھ یعني ایھ',
+          segment: 'سیگمنٹ کس شروعس تام'
+        },
+        interactiveTranslation: {
+          label: 'انٹرایکٹو ترجمہٕ',
+          hint: 'ترجمس منز چِھ لفظن ہنز ترتیب ترتیب دِنہٕ آمٕژ۔ کُنہِ لفظس پیٹھ کلک کرنہٕ سٕتۍ چُھ اکھ پاپ اپ کھولنہٕ یوان (تُہندِ مادری زبانُک لفظ → زبٲنۍ منز یوس تُہٕ ہیچھنہٕ چُھ یوان)'
+        },
+        blurOriginal: {
+          label: 'اصلی سب ٹائٹلز غٲر واضح',
+          hint: 'اصلی متن چُھ تیُتھ وقتس تام غٲر واضح گژھان یوتام نہٕ توہیہ یہٕ کٔرِتھ'
+        },
+        blurTranslation: {
+          label: 'ترجمہ ذیلی عنوان چُھ مسخ کران',
+          hint: 'ترجمہ کرنہٕ آمُت متن چُھ امہٕ وقتہٕ تام غٲر واضح گژھان یوتام نہٕ توہیہ یہٕ کٔرِتھ'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const ks: TranslationSchema = {
         presetLabel: 'سروس ٹیمپلیٹ',
         presetPlaceholder: 'سانچہٕ ...',
         presetLocal: (a) => `${a} (مقٲمی)`,
+        advanced: (model: string) => `ایڈوانسڈ سیٹنگز — ${model}`,
+        presetHints: {
+          local: 'سرور چُھ اتھ کمپیوٹرس پیٹھ چلاونہٕ یوان۔ کانہہ تہِ API کلید چُھ نہٕ درکار۔',
+          keyAt: (site: string) => `${site} پیٹھ اے پی آئی کیٖو حٲصل کٔرِو.`,
+          openrouter: 'اکھ API چُھ مختلف کمپنیو ہند ماڈلن خٲطرٕہ کٲم کران۔',
+          anthropic: 'درخواستہٕ چِھ OpenAI - ہم آہنگ API کہٕ ذریعہٕ Anthropic منتقل گژھان۔',
+          github: (scope: string, site: string) => `API چُھ اکھ Personal Access Token یمک اجازت چُھ ${scope} (${site}) ۔`,
+          cloudflare: (placeholder: string, site: string) => `ایڈوانسڈ سیٹنگس منز چُھ، ${placeholder} چُھ URL منز تُہندِس اکاونٹس ID (${site}) سٕتۍ بدلِتھ۔ اے پی آئی چُھ اکھ API token یُس Workers AI تام رسائی چُھ تھاوان۔`,
+          runModel: (command: string) => `ماڈل شروع کرو: ${command}`,
+          lmstudio: (port: number) => `Local Server (Developer ٹیب) ، پورٹ ${port} چُھ آن کران۔ ماڈل چُھ ڈاؤن لوڈ شدٕ ماڈلُک ناو۔`,
+          llamacpp: (command: string, port: number) => `شروع ${command} (پورٹ ${port}) ۔ کُنہٕ تہٕ ماڈلُک ناو ہیکہٕ آستھ۔`,
+          jan: (port: number) => `Local API Server چُھ Jan (پورٹ ${port}) منز آن تھاوان۔ ماڈل چُھ ڈاؤن لوڈ شدٕ ماڈلُک ناو۔`,
+          customTitle: 'دستی ترتیب',
+          custom: 'خالی پیش سیٹ: پانہٕ URL، ماڈلُک ناو تہٕ API چابی ییہٕ دٲخٕل کرنہٕ۔'
+        },
         name: 'ناوٕ',
         url: 'اختتام پوائنٹ یو آر ایل',
         needsKey: 'مطلوبہ API کلیدہٕ',
@@ -1173,7 +1212,13 @@ export const ks: TranslationSchema = {
       aiTag: ' اتھ تناظرس منز AI',
       retryRequest: 'دوبارٕ کَرُن درخواست',
       aiSettingsTitle: 'LLM سیٹنگز',
-      aiSettingsAria: 'LLM کھُلہٕ ترتیبات'
+      aiSettingsAria: 'LLM کھُلہٕ ترتیبات',
+      speakOriginal: 'اصلی متن بڑی آواز سے پڑھیے',
+      speakTranslation: 'ترجمہ کرُن لوٗکھ',
+      autoSpeakOriginalOn: 'اصلی ہند خودکار مطالعہ چُھ فعال',
+      autoSpeakOriginalOff: 'اصلی ہند خودکار مطالعہ چُھ غیر فعال',
+      autoSpeakTranslationOn: 'ترجمہ چُھ خودکار پؠٹھٕ آمُت',
+      autoSpeakTranslationOff: 'ترجمہ کس آٹومیٹک ریڈنگس چُھ بند کرنہٕ آمت'
     },
     subtitleOverlay: {
       loading: 'لوڈ کرُن ...',
@@ -3580,6 +3625,21 @@ export const ks: TranslationSchema = {
     wordsDescription: 'یہٕ لفظ چُھ کُنہٕ تہٕ وقتہٕ اِنتِظٲم کرنہٕ آمُت۔ ترجمہٕ چُھ زیادٕ درست مگر سُہٕ چُھ آہستہٕ۔',
     segmentsTitle: 'سیاق و سباقس سٔتی تعلق تھاوان',
     segmentsDescription: 'یہٕ طبقہٕ چُھ ملحقہٕ طبقو سۭتۍ ترجمہٕ یوان کرنہٕ۔ ترجمہٕ چُھ زیادٕ درست مگر سُہٕ چُھ آہستہٕ۔'
+  },
+  autoHint: {
+    title: 'متحرک اشارہ',
+    on: 'متحرک اشارہ چُھ فعال',
+    off: 'متحرک اشارہ چُھ غیر فعال',
+    description: 'ییلہٕ اکھ لفظ ذیلی عنوانس منٛز چُھ فعال گژان، ترجمہ شیٹ چُھ کھلان تہٕ لفظ چُھ باآوازٕ یوان پڑھنہٕ۔ یہٕ لفظ چُھ کُنہٕ ویڈیوس منٛز پرناونہٕ یوان ییلہٕ زن یہٕ چُھ لبنہٕ یوان۔',
+    enable: 'فعال کٔرِتھ (ذیلی عنوانس منز چُھ 💡 بٹن تہٕ یہٕ کران)',
+    disabledNote: 'متحرک اشارہ چُھ غیر فعال۔ یہٕ چُھ سیکشن ہیڈر کہِ سوئچ کہِ ذریعہٕ یا سب ٹائٹل پینلس منز 💡 بٹن کہِ ذریعہٕ چُھ فعال گژھان۔',
+    study: 'تم یم لفظ ہیچھان چِھ',
+    new: 'نٔو لفظ چِھ',
+    completed: 'یاد گٲمٕتۍ لفظ',
+    speakOriginal: 'اصلی متن بڑی آواز سے پڑھیے',
+    speakTranslation: 'ترجمہ کرُن لوٗکھ',
+    speakAiHint: 'اے آۓ یُک اشارہ بوزِتھ پڑھیو',
+    durationMs: 'Hint ڈسپلے وقت بغیر تقریر، ms'
   },
   reviewCard: {
     title: 'توہہ ہکو بَحَژ کَرنہٕ آمُت Slova',

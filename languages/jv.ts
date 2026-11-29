@@ -1015,7 +1015,12 @@ export const jv: TranslationSchema = {
         otherUsages: 'Panggunaan liyane',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Jumlah conto Tatoeba',
-        textExamplesCount: 'Cacahe conto saka teks (subtitle)'
+        textExamplesCount: 'Cacahe conto saka teks (subtitle)',
+        autoSpeakOriginal: 'Maca asli kanthi banter kanthi otomatis nalika popup mbukak',
+        autoSpeakTranslation: 'Maca terjemahan banter kanthi otomatis sawise iku loads',
+        autoSpeakAiHint: 'Maca AI saran banter kanthi otomatis sawise terjemahan',
+        speechVolume: (percent: number) => `Volume wicara: ${percent}%`,
+        speechVolumeA11y: 'Volume wicara, %'
       },
       appearance: {
         presets: {
@@ -1094,6 +1099,25 @@ export const jv: TranslationSchema = {
           label: 'Bali maneh gulung otomatis, detik',
           hint: 'Pira detik tanpa nggulung dhaftar sadurunge gulung otomatis urip maneh. 0 — aja diuripake',
           aria: 'Bali maneh gulung otomatis, detik',
+        },
+        seekOnWordPopup: {
+          label: 'Pindhah video bali nalika tembung diklik',
+          hint: 'Nalika klik mbukak terjemahan gedhe popup: kanggo wiwitan tembung (tanpa tembung timestamps — kanggo wiwitan saka sawijining bagean) utawa kanggo wiwitan saka bagean karo tembung. Petunjuk dinamis ora mindhah video bali',
+          off: 'Tanpa mbalèni',
+          word: 'Kanggo wiwitan tembung',
+          segment: 'Kanggo wiwitan segmen'
+        },
+        interactiveTranslation: {
+          label: 'Terjemahan interaktif',
+          hint: 'Tembung-tembung ing terjemahan disorot miturut status. Klik tembung mbukak popup (tembung ing basa native → basa sing lagi sinau)'
+        },
+        blurOriginal: {
+          label: 'Blur subtitle asli',
+          hint: 'Teks asli ora jelas nganti sampeyan ngeklik'
+        },
+        blurTranslation: {
+          label: 'Blur subtitles sing diterjemahaké',
+          hint: 'Tèks diterjemahaké wis kabur nganti sampeyan klik'
         }
       },
       llmApi: {
@@ -1105,6 +1129,21 @@ export const jv: TranslationSchema = {
         presetLabel: 'Cithakan layanan',
         presetPlaceholder: 'Cithakan…',
         presetLocal: (a) => `${a} (lokal)`,
+        advanced: (model: string) => `Setelan lanjutan — ${model}`,
+        presetHints: {
+          local: 'Server kudu mlaku ing komputer iki. Ora perlu kunci API.',
+          keyAt: (site: string) => `Entuk kunci API ing ${site}.`,
+          openrouter: 'Siji kunci API bisa digunakake kanggo model saka macem-macem perusahaan.',
+          anthropic: 'Panjaluk ngliwati API OpenAI sing kompatibel karo Anthropic.',
+          github: (scope: string, site: string) => `Tombol API yaiku Personal Access Token kanthi ijin ${scope} (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `Ing setelan majeng, ngganti ${placeholder} ing URL karo akun ID (${site}). Tombol API yaiku API token kanthi akses menyang Workers AI.`,
+          runModel: (command: string) => `Miwiti model: ${command}`,
+          lmstudio: (port: number) => `Nguripake Local Server (tab Developer), port ${port}. Model iku jeneng saka model diundhuh.`,
+          llamacpp: (command: string, port: number) => `Miwiti ${command} (port ${port}). Jeneng model apa wae bisa.`,
+          jan: (port: number) => `Nguripake Local API Server ing Jan (port ${port}). Model iku jeneng saka model diundhuh.`,
+          customTitle: 'Setelan manual',
+          custom: 'Preset kosong: ketik URL, jeneng model lan kunci API dhewe.'
+        },
         name: 'Jeneng',
         url: 'URL endpoint',
         needsKey: 'Butuh kunci API',
@@ -1180,7 +1219,13 @@ export const jv: TranslationSchema = {
       aiTag: '✦ AI ing konteks iki',
       retryRequest: 'Baleni panyuwunan',
       aiSettingsTitle: 'Setelan LLM',
-      aiSettingsAria: 'Bukak setelan LLM'
+      aiSettingsAria: 'Bukak setelan LLM',
+      speakOriginal: 'Wacanen asliné kanthi banter',
+      speakTranslation: 'Wacanen terjemahan kanthi banter',
+      autoSpeakOriginalOn: 'Maca asli kanthi otomatis diaktifake',
+      autoSpeakOriginalOff: 'Pembacaan asli kanthi otomatis ora aktif',
+      autoSpeakTranslationOn: 'Maca otomatis saka terjemahan diaktifake',
+      autoSpeakTranslationOff: 'Maca otomatis saka terjemahan wis dipatèni'
     }, subtitleOverlay: {
       loading: 'Nggugah subtitel…',
       errorPrefix: 'Luput',
@@ -3578,6 +3623,21 @@ export const jv: TranslationSchema = {
     wordsDescription: 'Tembung diterjemahake bareng karo ukara. Terjemahane luwih akurat, nanging luwih alon.',
     segmentsTitle: 'Segmen nganggo konteks',
     segmentsDescription: 'Segmen diterjemahake bareng karo segmen sacedhake. Terjemahane luwih akurat, nanging luwih alon.',
+  },
+  autoHint: {
+    title: 'Petunjuk dinamis',
+    on: 'Petunjuk dinamis diaktifake',
+    off: 'Petunjuk dinamis ora aktif',
+    description: 'Wektu ana tembung sing aktif ing subtitle, lembaran terjemahan dibukak lan tembung kasebut diwaca kanthi banter. Video kasebut ditundha nalika tembung kasebut diwaca kanthi banter.',
+    enable: 'Ngaktifake (tombol 💡 ing subtitle uga nindakake iki)',
+    disabledNote: 'Petunjuk dinamis dipateni. Aktifake nganggo saklar ing header bagean utawa nganggo tombol 💡 ing panel subtitle.',
+    study: 'Tembung-tembung sing lagi panjenengan sinau',
+    new: 'Tembung anyar',
+    completed: 'Tembung-tembung sing disinaoni',
+    speakOriginal: 'Wacanen asliné kanthi banter',
+    speakTranslation: 'Wacanen terjemahan kanthi banter',
+    speakAiHint: 'Waca tandha AI kanthi banter',
+    durationMs: 'Tampilan wektu tanpa wicara, ms'
   },
   reviewCard: {
     title: 'Ulasan sampeyan mbantu Slova tuwuh',

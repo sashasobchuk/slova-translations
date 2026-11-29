@@ -1020,7 +1020,12 @@ export const bn: TranslationSchema = {
         otherUsages: 'অন্যান্য ব্যবহার',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Tatoeba উদাহরণ সংখ্যা',
-        textExamplesCount: 'টেক্সট (সাবটাইটেল) থেকে উদাহরণের সংখ্যা'
+        textExamplesCount: 'টেক্সট (সাবটাইটেল) থেকে উদাহরণের সংখ্যা',
+        autoSpeakOriginal: 'পপআপ খোলার সময় মূল স্বয়ংক্রিয়ভাবে উচ্চস্বরে পড়ুন',
+        autoSpeakTranslation: 'এটি লোড পরে স্বয়ংক্রিয়ভাবে উচ্চস্বরে অনুবাদ পড়ুন',
+        autoSpeakAiHint: 'অনুবাদের পরে স্বয়ংক্রিয়ভাবে উচ্চস্বরে এআই ইঙ্গিত পড়ুন',
+        speechVolume: (percent: number) => `বক্তৃতা ভলিউম: ${percent}%`,
+        speechVolumeA11y: 'বক্তৃতার পরিমাণ, %'
       },
       appearance: {
         presets: {
@@ -1099,6 +1104,25 @@ export const bn: TranslationSchema = {
           label: 'অটো-স্ক্রল ফিরে আসা, সে',
           hint: 'তালিকা স্ক্রল না করে কত সেকেন্ড পরে অটো-স্ক্রল আবার চালু হবে। 0 — চালু হবে না',
           aria: 'অটো-স্ক্রল ফিরে আসা, সেকেন্ড',
+        },
+        seekOnWordPopup: {
+          label: 'একটি শব্দ ক্লিক করা হলে ভিডিওটি পিছনে সরান',
+          hint: 'যখন একটি ক্লিক বড় অনুবাদ পপআপ খোলেঃ শব্দের শুরুতে (শব্দ টাইমস্ট্যাম্প — ছাড়া তার সেগমেন্টের শুরুতে) বা শব্দ সহ সেগমেন্টের শুরুতে। ডায়নামিক ইঙ্গিতটি ভিডিওটিকে পিছনে সরায় না',
+          off: 'রিওয়াইন্ড ছাড়াই',
+          word: 'শব্দের শুরুতে',
+          segment: 'সেগমেন্টের শুরুতে'
+        },
+        interactiveTranslation: {
+          label: 'ইন্টারেক্টিভ অনুবাদ',
+          hint: 'অনুবাদের শব্দগুলি স্থিতি অনুসারে হাইলাইট করা হয়েছে। একটি শব্দ ক্লিক করলে একটি পপআপ খুলবে (আপনার মাতৃভাষার শব্দ → ভাষা যা আপনি শিখছেন)'
+        },
+        blurOriginal: {
+          label: 'মূল সাবটাইটেলগুলি অস্পষ্ট করুন',
+          hint: 'আপনি এটি ক্লিক না হওয়া পর্যন্ত মূল পাঠ্যটি অস্পষ্ট হয়'
+        },
+        blurTranslation: {
+          label: 'অনুবাদ সাবটাইটেল অস্পষ্ট করুন',
+          hint: 'আপনি এটি ক্লিক না হওয়া পর্যন্ত অনুবাদ টেক্সট অস্পষ্ট হয়'
         }
       },
       llmApi: {
@@ -1110,6 +1134,21 @@ export const bn: TranslationSchema = {
         presetLabel: 'সার্ভিস টেমপ্লেট',
         presetPlaceholder: 'টেমপ্লেট…',
         presetLocal: (a) => `${a} (লোকাল)`,
+        advanced: (model: string) => `উন্নত সেটিংস — ${model}`,
+        presetHints: {
+          local: 'সার্ভার অবশ্যই এই কম্পিউটারে চলবে। কোন এপিআই কী প্রয়োজন হয় না।',
+          keyAt: (site: string) => `${site} এ এপিআই কী পান।`,
+          openrouter: 'একটি এপিআই কী বিভিন্ন কোম্পানির মডেলের জন্য কাজ করে।',
+          anthropic: 'অনুরোধগুলি OpenAI এর Anthropic-সামঞ্জস্যপূর্ণ API এর মাধ্যমে যায়।',
+          github: (scope: string, site: string) => `এপিআই কী হল Personal Access Token যার ${scope} অনুমতি (${site}) রয়েছে।`,
+          cloudflare: (placeholder: string, site: string) => `উন্নত সেটিংসে, আপনার অ্যাকাউন্টে ${placeholder} URL ID (${site}) দিয়ে প্রতিস্থাপন করুন। এপিআই কী হল API token যা Workers AI এ অ্যাক্সেস করে।`,
+          runModel: (command: string) => `মডেল শুরু করুন: ${command}`,
+          lmstudio: (port: number) => `Local Server Developer ট্যাব, পোর্ট ${port} চালু করুন। মডেল হল ডাউনলোড করা মডেলের নাম।`,
+          llamacpp: (command: string, port: number) => `স্টার্ট ${command} (পোর্ট ${port}) । যে কোন মডেল নাম কাজ করে.`,
+          jan: (port: number) => `Local API Server Jan (পোর্ট ${port}) এ চালু করুন। মডেল হল ডাউনলোড করা মডেলের নাম।`,
+          customTitle: 'ম্যানুয়াল সেটআপ',
+          custom: 'খালি প্রিসেটঃ URL, মডেল নাম এবং API কী নিজে প্রবেশ করান।'
+        },
         name: 'নাম',
         url: 'এন্ডপয়েন্ট URL',
         needsKey: 'API কী দরকার',
@@ -1186,7 +1225,13 @@ export const bn: TranslationSchema = {
       aiTag: '✦ এই প্রসঙ্গে AI',
       retryRequest: 'অনুরোধ আবার পাঠান',
       aiSettingsTitle: 'LLM সেটিংস',
-      aiSettingsAria: 'LLM সেটিংস খুলুন'
+      aiSettingsAria: 'LLM সেটিংস খুলুন',
+      speakOriginal: 'মূলটি জোরে জোরে পড়ুন',
+      speakTranslation: 'উচ্চস্বরে অনুবাদটি পড়ুন',
+      autoSpeakOriginalOn: 'মূলটির স্বয়ংক্রিয় পাঠ সক্ষম করা হয়েছে',
+      autoSpeakOriginalOff: 'মূলের স্বয়ংক্রিয় পাঠ নিষ্ক্রিয় করা হয়েছে',
+      autoSpeakTranslationOn: 'স্বয়ংক্রিয় অনুবাদ পড়া সক্রিয় করা হয়',
+      autoSpeakTranslationOff: 'স্বয়ংক্রিয় অনুবাদ পড়া নিষ্ক্রিয় করা হয়'
     },
     subtitleOverlay: {
       loading: 'সাবটাইটেল লোড হচ্ছে…',
@@ -3585,6 +3630,21 @@ export const bn: TranslationSchema = {
     wordsDescription: 'শব্দটি তার বাক্যসহ অনুবাদ হয়। অনুবাদ আরও নির্ভুল, কিন্তু ধীর।',
     segmentsTitle: 'প্রসঙ্গসহ অংশ',
     segmentsDescription: 'অংশটি পাশের অংশগুলোসহ অনুবাদ হয়। অনুবাদ আরও নির্ভুল, কিন্তু ধীর।',
+  },
+  autoHint: {
+    title: 'ডায়নামিক ইঙ্গিত',
+    on: 'ডায়নামিক ইঙ্গিত সক্ষম করা হয়েছে',
+    off: 'ডায়নামিক ইঙ্গিত নিষ্ক্রিয়',
+    description: 'যখন একটি শব্দ সাবটাইটেলগুলিতে সক্রিয় হয়ে যায়, তখন অনুবাদ পত্রিকাটি খোলা হয় এবং শব্দটি উচ্চস্বরে পড়া হয়। শব্দটি উচ্চস্বরে পড়ার সময় ভিডিওটি স্থগিত করা হয়।',
+    enable: 'সক্ষম করুন (সাবটাইটেলের 💡 বোতামটিও এটি করে)',
+    disabledNote: 'ডায়নামিক ইঙ্গিত নিষ্ক্রিয়। বিভাগের শিরোনাম বা সাবটাইটেল প্যানেলে 💡 বোতাম দিয়ে এটি সক্ষম করুন।',
+    study: 'আপনি যে শব্দগুলো শিখছেন',
+    new: 'নতুন শব্দ',
+    completed: 'শিখে নেওয়া শব্দ',
+    speakOriginal: 'মূলটি জোরে জোরে পড়ুন',
+    speakTranslation: 'উচ্চস্বরে অনুবাদটি পড়ুন',
+    speakAiHint: 'এআই ইঙ্গিত উচ্চস্বরে পড়ুন',
+    durationMs: 'স্পিচ ছাড়াই ইঙ্গিত প্রদর্শনের সময়, ms'
   },
   reviewCard: {
     title: 'আপনার রিভিউ Slova-কে বড় হতে সাহায্য করে',

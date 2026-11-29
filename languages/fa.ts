@@ -1024,7 +1024,12 @@ export const fa: TranslationSchema = {
         otherUsages: 'مصارف دیگر',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'تعداد مثال‌های Tatoeba',
-        textExamplesCount: 'تعداد مثال‌ها از متن (زیرنویس)'
+        textExamplesCount: 'تعداد مثال‌ها از متن (زیرنویس)',
+        autoSpeakOriginal: 'با باز شدن پاپ آپ، متن اصلی را به طور خودکار بلند بخوانید',
+        autoSpeakTranslation: 'ترجمه را با صدای بلند به صورت خودکار بخوانید پس از آن بارگذاری',
+        autoSpeakAiHint: 'خواندن اشاره AI بلند به طور خودکار پس از ترجمه',
+        speechVolume: (percent: number) => `حجم گفتار: ${percent}٪`,
+        speechVolumeA11y: 'حجم گفتار، %'
       },
       appearance: {
         presets: {
@@ -1103,6 +1108,25 @@ export const fa: TranslationSchema = {
           label: 'بازگشت پیمایش خودکار، ث',
           hint: 'پس از چند ثانیه بدون پیمایش فهرست، پیمایش خودکار دوباره روشن شود. ۰ — روشن نشود',
           aria: 'بازگشت پیمایش خودکار، ثانیه',
+        },
+        seekOnWordPopup: {
+          label: 'وقتی روی یک کلمه کلیک می کنید، ویدیو را به عقب برگردانید',
+          hint: 'هنگامی که یک کلیک پاپ آپ ترجمه بزرگ را باز می کند: به شروع کلمه (بدون مهر زمان کلمه — به شروع بخش آن) یا به شروع بخش با کلمه. اشاره پویا ویدیو را به عقب نمی کشد',
+          off: 'بدون پیچ و تاب',
+          word: 'تا شروع کلمه',
+          segment: 'تا شروع بخش'
+        },
+        interactiveTranslation: {
+          label: 'ترجمه تعاملی',
+          hint: 'کلمات در ترجمه با توجه به موقعیت برجسته شده اند. کلیک کردن بر روی یک کلمه یک پنجره پاپ آپ را باز می کند (کلمه در زبان مادری شما → زبان شما در حال یادگیری است)'
+        },
+        blurOriginal: {
+          label: 'زیرنویس اصلی رو محو کن',
+          hint: 'متن اصلی تا زمانی که روی آن کلیک نکنید، مبهم می شود'
+        },
+        blurTranslation: {
+          label: 'زیرنویس های ترجمه شده را مبهم کنید',
+          hint: 'متن ترجمه شده تا زمانی که شما آن را کلیک کنید مبهم است'
         }
       },
       llmApi: {
@@ -1114,6 +1138,21 @@ export const fa: TranslationSchema = {
         presetLabel: 'الگوی سرویس',
         presetPlaceholder: 'الگو…',
         presetLocal: (a) => `${a} (محلی)`,
+        advanced: (model: string) => `تنظیمات پیشرفته — ${model}`,
+        presetHints: {
+          local: 'سرور بايد روي اين کامپيوتر اجرا بشه هیچ کلید API مورد نیاز نیست.',
+          keyAt: (site: string) => `کلید API را در ${site} دریافت کنید.`,
+          openrouter: 'یک کلید API برای مدل های شرکت های مختلف کار می کند.',
+          anthropic: 'درخواست ها از طریق API سازگار با OpenAI Anthropic انجام می شود.',
+          github: (scope: string, site: string) => `کلید API یک Personal Access Token با مجوز ${scope} (${site}) است.`,
+          cloudflare: (placeholder: string, site: string) => `در تنظیمات پیشرفته، ${placeholder} را در URL با حساب کاربری خود ID (${site}) جایگزین کنید. کلید API یک API token با دسترسی به Workers AI است.`,
+          runModel: (command: string) => `شروع مدل: ${command}`,
+          lmstudio: (port: number) => `Local Server (برگه Developer) ، پورت ${port} را روشن کنید. مدل نام یک مدل دانلود شده است.`,
+          llamacpp: (command: string, port: number) => `شروع ${command} (پورت ${port}). هر اسم مدل جواب ميده`,
+          jan: (port: number) => `Local API Server را در Jan (پورت ${port}) روشن کنید. مدل نام یک مدل دانلود شده است.`,
+          customTitle: 'تنظیم دستی',
+          custom: 'پیش تنظیم خالی: خودتان URL، نام مدل و کلید API را وارد کنید.'
+        },
         name: 'نام',
         url: 'نشانی URL نقطه پایانی',
         needsKey: 'به کلید API نیاز دارد',
@@ -1189,7 +1228,13 @@ export const fa: TranslationSchema = {
       aiTag: '✦ هوش مصنوعی در این بافت',
       retryRequest: 'تکرار درخواست',
       aiSettingsTitle: 'تنظیمات LLM',
-      aiSettingsAria: 'باز کردن تنظیمات LLM'
+      aiSettingsAria: 'باز کردن تنظیمات LLM',
+      speakOriginal: 'متن اصلی رو بلند بخون',
+      speakTranslation: 'ترجمه رو بلند بخون',
+      autoSpeakOriginalOn: 'خواندن خودکار اصل فعال شده است',
+      autoSpeakOriginalOff: 'خواندن خودکار اصل غیرفعال است',
+      autoSpeakTranslationOn: 'خواندن خودکار ترجمه فعال شده است',
+      autoSpeakTranslationOff: 'خواندن خودکار ترجمه غیرفعال است'
     },
     subtitleOverlay: {
       loading: 'در حال بارگیری زیرنویس…',
@@ -3588,6 +3633,21 @@ export const fa: TranslationSchema = {
     wordsDescription: 'کلمه همراه با جمله‌اش ترجمه می‌شود. ترجمه دقیق‌تر است اما کندتر.',
     segmentsTitle: 'بخش‌ها با بافتار',
     segmentsDescription: 'بخش همراه با بخش‌های مجاور ترجمه می‌شود. ترجمه دقیق‌تر است اما کندتر.',
+  },
+  autoHint: {
+    title: 'اشاره ی پویا',
+    on: 'اشاره پویا فعال شده است',
+    off: 'اشاره پویا غیرفعال شده',
+    description: 'وقتی یک کلمه در زیرنویس فعال می شود، صفحه ترجمه باز می شود و کلمه با صدای بلند خوانده می شود. ویدیو در حالی که این کلمه با صدای بلند خوانده می شود، متوقف می شود.',
+    enable: 'فعال کردن (دکمه 💡 در زیرنویس نیز این کار را انجام می دهد)',
+    disabledNote: 'اشاره پویا غیرفعال شده آن را با سوئیچ در عنوان بخش یا با دکمه 💡 در پانل زیرنویس فعال کنید.',
+    study: 'کلماتی که یاد میگیری',
+    new: 'کلمات جدید',
+    completed: 'کلمات آموخته شده',
+    speakOriginal: 'متن اصلی رو بلند بخون',
+    speakTranslation: 'ترجمه رو بلند بخون',
+    speakAiHint: 'اشاره هوش مصنوعی رو با صدای بلند بخون',
+    durationMs: 'زمان نمایش Hint بدون گفتار، ms'
   },
   reviewCard: {
     title: 'نظر شما به رشد Slova کمک می‌کند',

@@ -1003,7 +1003,12 @@ export const ku: TranslationSchema = {
         otherUsages: 'Bikaranînên din',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Hejmara Mînakên Tatoeba',
-        textExamplesCount: 'Hejmara mînakan ji nivîsê (jêrnivîs)'
+        textExamplesCount: 'Hejmara mînakan ji nivîsê (jêrnivîs)',
+        autoSpeakOriginal: 'Xwendina orjînal bi dengê bilind bixweber dema popup vedike',
+        autoSpeakTranslation: 'Xwendina wergerê bi dengê bilind bixweber piştî ku ew loads',
+        autoSpeakAiHint: 'Read AI hint bi dengê bilind bixweber piştî wergerandinê',
+        speechVolume: (percent: number) => `Volume axaftinê: ${percent}%`,
+        speechVolumeA11y: 'Volume axaftinê, %'
       },
       appearance: {
         presets: {
@@ -1082,6 +1087,25 @@ export const ku: TranslationSchema = {
           label: 'Vegera gerandina otomatîk, çirk',
           hint: 'Piştî çend çirkeyên bê gerandina lîsteyê gerandina otomatîk dîsa vedibe. 0 — venekin',
           aria: 'Vegera gerandina otomatîk, çirke',
+        },
+        seekOnWordPopup: {
+          label: 'Move video back gava ku peyvek tê klîkkirin',
+          hint: 'Dema ku click vekirina popup veguhastina mezin: ji bo destpêka peyva (bi bê timestamps peyva — ji bo destpêka beşa xwe) an jî ji bo destpêka beşa bi peyva. The hinceta dînamîk nayê video paşve diçe',
+          off: 'Bê rewind',
+          word: 'Ji bo destpêka peyvê',
+          segment: 'Ji bo destpêka beşa'
+        },
+        interactiveTranslation: {
+          label: 'Wergera Interaktîf',
+          hint: 'Gotinên di wergerandinê de bi rêya statuyê tên bal kişandin. Bi tikandina peyvekê dîmenek tê vekirin (peyva bi zimanê xwe yê dayikê → zimanê ku hûn hîn dibin)'
+        },
+        blurOriginal: {
+          label: 'Subtitles orjînalê Blur',
+          hint: 'The text original e blurred heta ku tu wê bitikîne'
+        },
+        blurTranslation: {
+          label: 'Subtitles wergerandî Blur',
+          hint: 'The text wergerandî ye blurred heta ku tu li ser wê bitikîne'
         }
       },
       llmApi: {
@@ -1093,6 +1117,21 @@ export const ku: TranslationSchema = {
         presetLabel: 'Şablona karûbarê',
         presetPlaceholder: 'Şablon…',
         presetLocal: (a) => `${a} (herêmî)`,
+        advanced: (model: string) => `settings pêşketî — ${model}`,
+        presetHints: {
+          local: 'Divê server li ser vê komputerê biçe. No key API pêwîst e.',
+          keyAt: (site: string) => `Key API li ${site} bistînin.`,
+          openrouter: 'Yek kilîta API ji bo modelên ji şîrketên cuda dixebite.',
+          anthropic: 'Daxwazên bi rêya API-ya hevgirtî ya OpenAI ya Anthropic re derbas dibin.',
+          github: (scope: string, site: string) => `The key API a Personal Access Token bi destûra ${scope} (${site}) e.`,
+          cloudflare: (placeholder: string, site: string) => `Di mîhengên pêşketî de, ${placeholder} li URL bi hesabê xwe ID (${site}) biguherîne. The key API a API token bi access to Workers AI e.`,
+          runModel: (command: string) => `Modelê dest pê bike: ${command}`,
+          lmstudio: (port: number) => `Turn li Local Server (li Developer tab), port ${port}. Model navê modelê daxistî ye.`,
+          llamacpp: (command: string, port: number) => `Destpêk ${command} (port ${port}). Her navê modelê kar dike.`,
+          jan: (port: number) => `Local API Server li Jan (port ${port}) vekin. Model navê modelê daxistî ye.`,
+          customTitle: 'Konfigurasyona destan',
+          custom: 'Preset vala: URL, navê modelê û API key bi xwe binivîse.'
+        },
         name: 'Nav',
         url: 'URL-ya endpointê',
         needsKey: 'Kilîta API pêwîst e',
@@ -1169,7 +1208,13 @@ export const ku: TranslationSchema = {
       aiTag: '✦ AI di vê çarçoveyê de',
       retryRequest: 'Daxwazê dubare bike',
       aiSettingsTitle: 'Mîhengên LLM',
-      aiSettingsAria: 'Mîhengên LLM veke'
+      aiSettingsAria: 'Mîhengên LLM veke',
+      speakOriginal: 'Destpêkê bi dengê bilind bixwîne',
+      speakTranslation: 'Wergerê bi dengê bilind bixwîne',
+      autoSpeakOriginalOn: 'Xwendina otomatîk a orjînalê veşartî ye',
+      autoSpeakOriginalOff: 'Xwendina otomatîk ya orjînalê hatîye astengkirin',
+      autoSpeakTranslationOn: 'Xwendina otomatîk ji wergerandinê de tê dabînkirin',
+      autoSpeakTranslationOff: 'Xwendina otomatîk ya wergerandinê tê astengkirin'
     }, subtitleOverlay: {
       loading: 'Jêrnivîs tên barkirin…',
       errorPrefix: 'Şaşî',
@@ -3575,6 +3620,21 @@ export const ku: TranslationSchema = {
     wordsDescription: 'Peyv bi hevokê re tê wergerandin. Werger rasttir e, lê hêdîtir e.',
     segmentsTitle: 'Beş bi çarçoveyê',
     segmentsDescription: 'Beş bi beşên cîran re tê wergerandin. Werger rasttir e, lê hêdîtir e.',
+  },
+  autoHint: {
+    title: 'Nîşaneke dînamîk',
+    on: 'Nîşanê dînamîk hatiye aktîvkirin',
+    off: 'Nîşanê dînamîk tê astengkirin',
+    description: 'Dema ku peyvek di binnivîsê de çalak dibe, rûpela wergerê vedike û peyv bi dengekî bilind tê xwendin. Dema ku peyv bi dengekî bilind tê xwendin, vîdyo tê rawestandin.',
+    enable: 'Enable (button 💡 di subtitles jî vê dike)',
+    disabledNote: 'Nîşanê dînamîk bêbandor e. Bi guhertina li sernavê beşa an bi bişkoka 💡 li panelê subtitle bikire.',
+    study: 'Gotinên ku hûn hîn dibin',
+    new: 'Gotinên nû',
+    completed: 'Gotinên hînkirî',
+    speakOriginal: 'Destpêkê bi dengê bilind bixwîne',
+    speakTranslation: 'Wergerê bi dengê bilind bixwîne',
+    speakAiHint: 'Pêşnîyara AI bi dengê bilind bixwîne',
+    durationMs: 'Hint display time bêyî axaftin, ms'
   },
   reviewCard: {
     title: 'Nirxandina te alîkariya mezinbûna Slova dike',

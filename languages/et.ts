@@ -1008,7 +1008,12 @@ export const et: TranslationSchema = {
         otherUsages: 'Muud kasutused',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Tatoeba näidete arv',
-        textExamplesCount: 'Tekstinäidete arv (subtiitritest)'
+        textExamplesCount: 'Tekstinäidete arv (subtiitritest)',
+        autoSpeakOriginal: 'Loe algupärane kõvasti automaatselt, kui pop-up avaneb',
+        autoSpeakTranslation: 'Loe tõlge valjusti automaatselt pärast seda laadida',
+        autoSpeakAiHint: 'Loe AI vihje kõvasti automaatselt pärast tõlkimist',
+        speechVolume: (percent: number) => `Kõne maht: ${percent}`,
+        speechVolumeA11y: 'Kõne maht, %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const et: TranslationSchema = {
           label: 'Automaatkerimise taastamine, s',
           hint: 'Mitu sekundit ilma loendit kerimata kulub automaatkerimise taastumiseni. 0 — ära lülita tagasi sisse',
           aria: 'Automaatkerimise taastamine, sekundid',
+        },
+        seekOnWordPopup: {
+          label: 'Liiguta video tagasi, kui sõna on klõpsatud',
+          hint: 'Kui klõpsatakse avaneb suur tõlke popup: sõna algus (ilma sõna ajamärgid — algus oma segmenti) või algus segmenti sõna. dünaamiline vihje ei liigu video tagasi',
+          off: 'ilma tagasivooluta',
+          word: 'Sõna algusele',
+          segment: 'Segmenti alguseni'
+        },
+        interactiveTranslation: {
+          label: 'Interaktiivne tõlge',
+          hint: 'Sõnad tõlkes on rõhutatud staatuse järgi. Sõna klõpsutamine avab popup-lehe (sõna oma emakeeles → keel, mida õpid)'
+        },
+        blurOriginal: {
+          label: 'Pealkirja subtiitrid',
+          hint: 'Esialgne tekst on hägune kuni sa klõpsad seda'
+        },
+        blurTranslation: {
+          label: 'Eemaldage tõlgitud subtiitrid',
+          hint: 'Tõlgitud tekst on hägune, kuni sa klõpsad seda'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const et: TranslationSchema = {
         presetLabel: 'Teenuse mall',
         presetPlaceholder: 'Mall…',
         presetLocal: (a) => `${a} (kohalik)`,
+        advanced: (model: string) => `Täiustatud seaded — ${model}`,
+        presetHints: {
+          local: 'Server peab jooksma sellel arvutil. API-ava ei ole vajalik.',
+          keyAt: (site: string) => `Võtke API võti ${site}.`,
+          openrouter: 'Üks API-ava töötab erinevate firmade mudelite jaoks.',
+          anthropic: 'Taotlused lähevad läbi OpenAI-ühilduva API-ga Anthropic.',
+          github: (scope: string, site: string) => `API võti on Personal Access Token, millel on ${scope} luba (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `Täiustatud seadistustes asendage ${placeholder} oma URL kontoga ID (${site}). API võti on API token, millel on juurdepääs Workers AI.`,
+          runModel: (command: string) => `Alustage mudel: ${command}`,
+          lmstudio: (port: number) => `Käivita Local Server (Developer nuppu), port ${port}. Moodel on allalaaditud mudeli nimi.`,
+          llamacpp: (command: string, port: number) => `Start ${command} (port ${port}). Kõik mudelid sobivad.`,
+          jan: (port: number) => `Lülita Local API Server sisse Jan (port ${port}). Moodel on allalaaditud mudeli nimi.`,
+          customTitle: 'Manuaalne seadistamine',
+          custom: 'Tühja eelseade: sisestage URL, mudeli nimi ja API-ava ise.'
+        },
         name: 'Nimi',
         url: 'Otspunkti URL',
         needsKey: 'API-võti on nõutav',
@@ -1173,7 +1212,13 @@ export const et: TranslationSchema = {
       aiTag: '✦ AI selles kontekstis',
       retryRequest: 'Korda päringut',
       aiSettingsTitle: 'LLM-i seaded',
-      aiSettingsAria: 'Ava LLM-i seaded'
+      aiSettingsAria: 'Ava LLM-i seaded',
+      speakOriginal: 'Loe esialgne tekst kõvasti ette',
+      speakTranslation: 'Loe tõlge kõvasti',
+      autoSpeakOriginalOn: 'Automaatne originaali lugemine on lubatud',
+      autoSpeakOriginalOff: 'Automaatne originaali lugemine on keelatud',
+      autoSpeakTranslationOn: 'Automaatne tõlke lugemine on aktiveeritud',
+      autoSpeakTranslationOff: 'Automaatne tõlke lugemine on keelatud'
     },
     subtitleOverlay: {
       loading: 'Subtiitrite laadimine…',
@@ -3580,6 +3625,21 @@ export const et: TranslationSchema = {
     wordsDescription: 'Sõna tõlgitakse koos lausega. Tõlge on täpsem, kuid aeglasem.',
     segmentsTitle: 'Segmendid koos kontekstiga',
     segmentsDescription: 'Segment tõlgitakse koos naabersegmentidega. Tõlge on täpsem, kuid aeglasem.'
+  },
+  autoHint: {
+    title: 'dünaamiline viide',
+    on: 'dünaamiline vihje on aktiveeritud',
+    off: 'Dynamic hint on välja lülitatud',
+    description: 'Kui subtiitrites tekib sõna, avaneb tõlkelehekülg ja sõna loetakse kõvasti ette. Video peatatakse, kui sõna häälega loetakse.',
+    enable: 'Enable (💡 nuppu subtitles teeb ka seda)',
+    disabledNote: 'Dynamic hint on välja lülitatud. Aktiveerige see jaotise pealkirja lüliti või pealkirja paneeli 💡 nuppu abil.',
+    study: 'Sõnad, mida õpid',
+    new: 'Uued sõnad',
+    completed: 'Õpitud sõnad',
+    speakOriginal: 'Loe esialgne tekst kõvasti ette',
+    speakTranslation: 'Loe tõlge kõvasti',
+    speakAiHint: 'Loe AI vihjet valjusti',
+    durationMs: 'Hint kõnevaba näitusaeg, ms'
   },
   reviewCard: {
     title: 'Teie ülevaade aitab Slova kasvada',

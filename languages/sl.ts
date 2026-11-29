@@ -1008,7 +1008,12 @@ export const sl: TranslationSchema = {
         otherUsages: 'Druge rabe',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Število primerov Tatoeba',
-        textExamplesCount: 'Število primerov iz besedila (podnapisov)'
+        textExamplesCount: 'Število primerov iz besedila (podnapisov)',
+        autoSpeakOriginal: 'Avtomatsko preberite izvirnik, ko se odpre pojavno okno',
+        autoSpeakTranslation: 'Preberite prevod na glas samodejno po tem, ko je naložena',
+        autoSpeakAiHint: 'Preberite AI namig na glas samodejno po prevajanju',
+        speechVolume: (percent: number) => `Glasnost govora: ${percent}%`,
+        speechVolumeA11y: 'Glasnost govora, %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const sl: TranslationSchema = {
           label: 'Nadaljevanje samodejnega drsenja, s',
           hint: 'Po koliko sekundah brez drsenja po seznamu se samodejno drsenje znova vklopi. 0 — ne vklopi znova',
           aria: 'Nadaljevanje samodejnega drsenja, sekunde',
+        },
+        seekOnWordPopup: {
+          label: 'Premaknite video nazaj, ko kliknete besedo',
+          hint: 'Ko kliknete, se odpre velik popup prevod: na začetek besede (brez časovnih žigov besede — na začetek njegovega segmenta) ali na začetek segmenta z besedo. Dinamični namig ne premakne video nazaj',
+          off: 'brez predelave',
+          word: 'Do začetka besede',
+          segment: 'Do začetka segmenta'
+        },
+        interactiveTranslation: {
+          label: 'Interaktivni prevod',
+          hint: 'Besede v prevodu so označene po položaju. Če kliknete na besedo, se odpre pojavno okno (beseda v maternem jeziku → jezik, ki ga učite)'
+        },
+        blurOriginal: {
+          label: 'Nejasni podnapisi',
+          hint: 'Izvirni tekst je zamegljen, dokler ga ne kliknete'
+        },
+        blurTranslation: {
+          label: 'Nejasni prevedeni podnapisi',
+          hint: 'Prevedeno besedilo je zamegljen, dokler ga kliknete'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const sl: TranslationSchema = {
         presetLabel: 'Predloga storitve',
         presetPlaceholder: 'Predloga …',
         presetLocal: (a) => `${a} (lokalno)`,
+        advanced: (model: string) => `Napredne nastavitve — ${model}`,
+        presetHints: {
+          local: 'Server mora delovati na tem računalniku. API ključ ni potreben.',
+          keyAt: (site: string) => `Pridobite ključ API na ${site}.`,
+          openrouter: 'En API ključ deluje za modele različnih podjetij.',
+          anthropic: 'Zahtevki gredo skozi OpenAI-kompatibilni API Anthropic.',
+          github: (scope: string, site: string) => `API ključ je Personal Access Token z dovoljenjem ${scope} (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `V naprednih nastavitvah zamenjajte ${placeholder} v URL z vašim računom ID (${site}). Ključ API je API token z dostopom do Workers AI.`,
+          runModel: (command: string) => `Začnite model: ${command}`,
+          lmstudio: (port: number) => `Vklopite Local Server (na Developer zavihek), pristanišče ${port}. Model je ime prenesenega modela.`,
+          llamacpp: (command: string, port: number) => `Začnite ${command} (pristanišče ${port}). Vsak model je dober.`,
+          jan: (port: number) => `Vklopite Local API Server v Jan (pristanišče ${port}). Model je ime prenesenega modela.`,
+          customTitle: 'Ročna nastavitev',
+          custom: 'Prazna prednastavitev: sam vnesite URL, ime modela in API ključ.'
+        },
         name: 'Ime',
         url: 'URL končne točke',
         needsKey: 'Potreben je ključ API',
@@ -1173,7 +1212,13 @@ export const sl: TranslationSchema = {
       aiTag: '✦ AI v tem kontekstu',
       retryRequest: 'Ponovi zahtevo',
       aiSettingsTitle: 'Nastavitve LLM',
-      aiSettingsAria: 'Odpri nastavitve LLM'
+      aiSettingsAria: 'Odpri nastavitve LLM',
+      speakOriginal: 'Preberi izvirnik naglas',
+      speakTranslation: 'Preberi prevod na glas',
+      autoSpeakOriginalOn: 'Avtomatsko branje izvirnika je omogočeno',
+      autoSpeakOriginalOff: 'Avtomatsko branje izvirnika je onemogočeno',
+      autoSpeakTranslationOn: 'Avtomatsko branje prevoda je omogočena',
+      autoSpeakTranslationOff: 'Avtomatsko branje prevoda je onemogočen'
     },
     subtitleOverlay: {
       loading: 'Nalaganje podnapisov …',
@@ -3580,6 +3625,21 @@ export const sl: TranslationSchema = {
     wordsDescription: 'Beseda je prevedena skupaj s stavkom. Prevod je bolj točen, vendar počasnejši.',
     segmentsTitle: 'Segmenti s kontekstom',
     segmentsDescription: 'Segment se prevaja skupaj s sosednjimi segmenti. Prevod je bolj točen, vendar počasnejši.'
+  },
+  autoHint: {
+    title: 'Dinamični namig',
+    on: 'Dinamični namig je omogočen',
+    off: 'Dinamični namig je onemogočen',
+    description: 'Ko se v podnapisih aktivira beseda, se odpre prevodni list in beseda se prebere na glas. Video se ustavi, medtem ko se beseda prebere naglas.',
+    enable: 'Omogoči (to počne tudi gumb 💡 v podnapisih)',
+    disabledNote: 'Dinamični namig je onemogočen. Omogoči ga prek preklopnika v naslovu razdelka ali z gumbom 💡 v podnaslovni plošči.',
+    study: 'Besede, ki se jih učite',
+    new: 'Nove besede',
+    completed: 'Naučene besede',
+    speakOriginal: 'Preberi izvirnik naglas',
+    speakTranslation: 'Preberi prevod na glas',
+    speakAiHint: 'Preberite namig AI na glas',
+    durationMs: 'Čas prikaza namigov brez govora, ms'
   },
   reviewCard: {
     title: 'Vaša ocena pomaga Slova rasti',

@@ -1008,7 +1008,12 @@ export const af: TranslationSchema = {
         otherUsages: 'Ander gebruike',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Aantal Tatoeba-voorbeelde',
-        textExamplesCount: 'Aantal voorbeelde uit teks (onderskrifte)'
+        textExamplesCount: 'Aantal voorbeelde uit teks (onderskrifte)',
+        autoSpeakOriginal: 'Lees die oorspronklike hardop outomaties wanneer die pop-up oopmaak',
+        autoSpeakTranslation: 'Lees die vertaling hardop outomaties nadat dit laai',
+        autoSpeakAiHint: 'Lees die AI wenk hardop outomaties na die vertaling',
+        speechVolume: (percent: number) => `Spraakvolume: ${percent}%`,
+        speechVolumeA11y: 'Spraakvolume, %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const af: TranslationSchema = {
           label: 'Outo-scroll hervat, s',
           hint: 'Hoeveel sekondes sonder om die lys te blaai voordat outomatiese blaai weer aan is. 0  nie draai dit terug op',
           aria: 'Auto-scroll hervat, sekondes',
+        },
+        seekOnWordPopup: {
+          label: 'Beweeg die video terug wanneer \'n woord geklik word',
+          hint: 'Wanneer \'n klik die groot vertaling pop-up oopmaak: aan die begin van die woord (sonder woord tydstempels — aan die begin van sy segment) of aan die begin van die segment met die woord. Die dinamiese wenk beweeg nie die video terug',
+          off: 'Sonder om terug te draai',
+          word: 'Aan die begin van die woord',
+          segment: 'Tot aan die begin van die segment'
+        },
+        interactiveTranslation: {
+          label: 'Interaktiewe vertaling',
+          hint: 'Woorde in die vertaling word deur status uitgelig. Kliek op \'n woord maak \'n pop-up oop (woord in jou moedertaal → taal wat jy leer)'
+        },
+        blurOriginal: {
+          label: 'Vervaag die oorspronklike onderskrifte',
+          hint: 'Die oorspronklike teks is vaag totdat jy kliek dit'
+        },
+        blurTranslation: {
+          label: 'Vervaag die vertaalde onderskrifte',
+          hint: 'Die vertaalde teks is vaag totdat jy daarop klik'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const af: TranslationSchema = {
         presetLabel: 'Voorbeeld van dienste',
         presetPlaceholder: 'Sjabloon...',
         presetLocal: (a) => `${a} (plaaslik)`,
+        advanced: (model: string) => `Gevorderde instelling — ${model}`,
+        presetHints: {
+          local: 'Die bediener moet op hierdie rekenaar loop. Geen API sleutel is nodig nie.',
+          keyAt: (site: string) => `Kry die API sleutel by ${site}.`,
+          openrouter: 'Een API sleutel werk vir modelle van verskillende maatskappye.',
+          anthropic: 'Versoeke gaan deur die OpenAI-versoenbare API van Anthropic.',
+          github: (scope: string, site: string) => `Die API sleutel is 'n Personal Access Token met die ${scope} toestemming (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `In die gevorderde instellings, vervang ${placeholder} in die URL met jou rekening ID (${site}). Die API sleutel is 'n API token met toegang tot Workers AI.`,
+          runModel: (command: string) => `Die model begin: ${command}`,
+          lmstudio: (port: number) => `Skakel op Local Server (die Developer oortjie), poort ${port}. Die model is die naam van 'n afgelaai model.`,
+          llamacpp: (command: string, port: number) => `Begin ${command} (poort ${port}). Enige model naam werk.`,
+          jan: (port: number) => `Skakel op Local API Server in Jan (poort ${port}). Die model is die naam van 'n afgelaai model.`,
+          customTitle: 'Handmatige opstel',
+          custom: 'Leë preset: voer die URL, die model naam en die API sleutel jouself.'
+        },
         name: 'Naam',
         url: 'Eindpunt URL',
         needsKey: 'API sleutel vereis',
@@ -1173,7 +1212,13 @@ export const af: TranslationSchema = {
       aiTag: ' AI in hierdie konteks',
       retryRequest: 'Versoek om herhaling',
       aiSettingsTitle: 'LLM instellings',
-      aiSettingsAria: 'Oop LLM instellings'
+      aiSettingsAria: 'Oop LLM instellings',
+      speakOriginal: 'Lees die oorspronklike hardop',
+      speakTranslation: 'Lees die vertaling hardop',
+      autoSpeakOriginalOn: 'Outomatiese lees van die oorspronklike is geaktiveer',
+      autoSpeakOriginalOff: 'Outomatiese lees van die oorspronklike is gedeaktiveer',
+      autoSpeakTranslationOn: 'Outomatiese lees van die vertaling is aangeskakel',
+      autoSpeakTranslationOff: 'Outomatiese lees van die vertaling is afgeskakel'
     },
     subtitleOverlay: {
       loading: 'Laai onderskrifte...',
@@ -3580,6 +3625,21 @@ export const af: TranslationSchema = {
     wordsDescription: 'Die woord word saam met sy sin vertaal. Die vertaling is akkurater, maar stadiger.',
     segmentsTitle: 'Segmente met konteks',
     segmentsDescription: 'Die segment word saam met naburige segmente vertaal. Die vertaling is akkurater, maar stadiger.'
+  },
+  autoHint: {
+    title: 'Dinamiese wenk',
+    on: 'Die dinamiese wenk is geaktiveer',
+    off: 'Die dinamiese wenk is uitgeskakel',
+    description: 'Wanneer \'n woord in die onderskrifte geaktiveer word, word die vertaalblad oopgemaak en word die woord hardop gelees. Die video word opgeskort terwyl die woord hardop gelees word.',
+    enable: 'Aktiveer (die 💡 knoppie in die onderskrifte doen dit ook)',
+    disabledNote: 'Die dinamiese wenk is uitgeskakel. Aktiveer dit met die skakelaar in die afdeling kop of met die 💡 knoppie in die subtitel paneel.',
+    study: 'Woorde wat jy leer',
+    new: 'Nuwe woorde',
+    completed: 'Geleerde woorde',
+    speakOriginal: 'Lees die oorspronklike hardop',
+    speakTranslation: 'Lees die vertaling hardop',
+    speakAiHint: 'Lees die AI wenk hardop',
+    durationMs: 'Hint vertoon tyd sonder spraak, ms'
   },
   reviewCard: {
     title: 'Jou resensie help Slova groei',

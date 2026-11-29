@@ -1008,7 +1008,12 @@ export const ti: TranslationSchema = {
         otherUsages: 'ካልኦት ኣጠቓቕማታት',
         tatoeba: 'ታቶይባ',
         tatoebaCount: 'ቊጽሪ ናይ Tatoeba ኣብነታት',
-        textExamplesCount: 'ቁጽሪ ኣብነታት ካብ ጽሑፍ (ትግርኛ)'
+        textExamplesCount: 'ቁጽሪ ኣብነታት ካብ ጽሑፍ (ትግርኛ)',
+        autoSpeakOriginal: 'እቲ መበገሲ ድምጹ ዓው ኢሉ ምስ ተኸፍተ ብኡ ንብኡ ኣንብቦ',
+        autoSpeakTranslation: 'እቲ ትርጉም ምስ ተለኣኸ ብኡ ንብኡ ኣንብቦ',
+        autoSpeakAiHint: 'ነቲ ናይ AI ፍንጭ ድሕሪ ምትርጓም ብኡ ንብኡ ብድምጺ ኣንብቦ',
+        speechVolume: (percent: number) => `መጠን ድምጺ: ${percent}%`,
+        speechVolumeA11y: 'መጠን ድምጺ፡ %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const ti: TranslationSchema = {
           label: 'Auto-scroll resume, s (ኣውቶማቲካዊ ምንቅስቓስ)',
           hint: 'ክንደይ ሰከንድ ብዘይ ምንቅስቓስ እቲ ዝርዝር ቅድሚ እቲ ኣውቶማቲክ ምንቅስቓስ ዳግማይ ምጅማሩ። 0  ኣይትምለሶ',
           aria: 'Auto-scroll resume, ሰከንድታት',
+        },
+        seekOnWordPopup: {
+          label: 'ሓንቲ ቃል ምስ ትጽዋዕ ነታ ቪድዮ ንድሕሪት ትመልሳ',
+          hint: 'ክሊክ ምስ እትገብር እቲ ዓቢ ናይ ትርጉም ፖፕ-ኣፕ ይኽፈት: ናብ መጀመርታ ናይቲ ቃል (ብዘይ ናይ ቃል ናይ ግዜ ማሕተም — ናብ መጀመርታ ናይቲ ክፋል) ወይ ድማ ናብ መጀመርታ ናይቲ ክፋል ምስ እቲ ቃል። እቲ ዳይናሚክ ፍንጭ ነቲ ቪድዮ ንድሕሪት ኣይወስዶን',
+          off: 'ብዘይ ምምላስ',
+          word: 'ኣብ መጀመርታ እታ ቓል',
+          segment: 'ክሳብ መጀመርያ እቲ ክፋል'
+        },
+        interactiveTranslation: {
+          label: 'ኢንተራክቲቭ ትርጉም',
+          hint: 'ኣብ ትርጕም ዝርከቡ ቃላት ብደረጃ ተጕሊሖም ኣለዉ። ሓደ ቃል ምስ እትጭብጥ ሓደ ብራና ይኽፈት (ቃል ብቛንቛኻ → እትመሃረሉ ቋንቋ)'
+        },
+        blurOriginal: {
+          label: 'ነቲ ናይ መጀመርታ ንኡስ ኣርእስቲ ኣጥፍኣዮ',
+          hint: 'እቲ መበቆላዊ ጽሑፍ ክሳብ ትጭብጥዎ ዝተደበደበ እዩ'
+        },
+        blurTranslation: {
+          label: 'ነቲ ዝተተርጎመ ንኡስ ኣርእስቲ ኣጥፍኦ',
+          hint: 'እቲ ዝተተርጎመ ጽሑፍ ክሳብ ትጭብጥዎ ዝተደበደበ እዩ'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const ti: TranslationSchema = {
         presetLabel: 'ናይ ኣገልግሎት ቅጥዒ',
         presetPlaceholder: 'ቅጥዒ...',
         presetLocal: (a) => `${a} (ከባቢያዊ)`,
+        advanced: (model: string) => `ዝተመሓየሸ ቅጥዕታት — ${model}`,
+        presetHints: {
+          local: 'እቲ ሰርቨር ኣብዚ ኮምፕዩተር ክሰርሕ ኣለዎ። ዝኾነ API ቁልፊ ኣየድልን እዩ።',
+          keyAt: (site: string) => `ኣብ ${site} ናይ ኤፒአይ ቁልፊ ውሰድ።`,
+          openrouter: 'ሓደ API ቁልፊ ካብ ዝተፈላለዩ ኩባንያታት ንዝኾኑ ሞዴላት ይሰርሕ።',
+          anthropic: 'ጠለባት በቲ OpenAI ዝሰማማዕ ናይ Anthropic ኤፒአይ ይሓልፉ።',
+          github: (scope: string, site: string) => `እቲ API ቁልፊ Personal Access Token ምስ ${scope} ፍቃድ (${site}) እዩ።`,
+          cloudflare: (placeholder: string, site: string) => `${placeholder} ኣብ URL ብ ID (${site}) ሕሳብካ ተክእ። እቲ ናይ ኤፒአይ ቁልፊ ናይ API token ምስ Workers AI እዩ።`,
+          runModel: (command: string) => `ሞዴል ጀምር: ${command}`,
+          lmstudio: (port: number) => `Local Server (ታብ Developer) ፡ ወደብ ${port} ኣበራብር። እቲ ሞዴል ናይ ዝተወረደ ሞዴል ስም እዩ።`,
+          llamacpp: (command: string, port: number) => `ምጅማር ${command} (ወደብ ${port}) ። ዝኾነ ናይ ሞዴል ስም ይሰርሕ።`,
+          jan: (port: number) => `Local API Server ኣብ Jan (ወደብ ${port}) ኣበራብር። እቲ ሞዴል ናይ ዝተወረደ ሞዴል ስም እዩ።`,
+          customTitle: 'ብኢድ ምትካል',
+          custom: 'ባዶ ቅድመ ምድላው: ነቲ URL፣ ስም ሞዴልን ቁልፊ ኤፒአይ ባዕልኻ ትእቶ።'
+        },
         name: 'ስም',
         url: 'ናይ መወዳእታ ነጥቢ URL',
         needsKey: 'API ቁልፊ የድሊ',
@@ -1173,7 +1212,13 @@ export const ti: TranslationSchema = {
       aiTag: ' AI ኣብዚ መዳይ\'ዚ',
       retryRequest: 'ናይ ዳግመ ፈተነ ሕቶ',
       aiSettingsTitle: 'LLM ቅጥዕታት',
-      aiSettingsAria: 'LLM ቅጥዕታት ክፉት'
+      aiSettingsAria: 'LLM ቅጥዕታት ክፉት',
+      speakOriginal: 'ነቲ ኦሪጅናል ዓው ኢልካ ኣንብቦ',
+      speakTranslation: 'ነቲ ትርጉም ዓው ኢልካ ኣንብቦ',
+      autoSpeakOriginalOn: 'እቲ ኦርጅናል ብኣውቶማቲክ ምንባብ ተኻይዱ ኣሎ',
+      autoSpeakOriginalOff: 'እቲ ኣውቶማቲካዊ ምንባብ ናይ ኦሪጅናል ተቛሪጹ ኣሎ',
+      autoSpeakTranslationOn: 'እቲ ትርጉም ብኡ ንብኡ ምንባቡ ተኽእሎ ኣሎዎ',
+      autoSpeakTranslationOff: 'ናይ ተርጎምቲ ኣውቶማቲክ ምንባብ ተቛሪጹ ኣሎ'
     },
     subtitleOverlay: {
       loading: 'ንኡስ ትሕዝቶታት ይስቀል...',
@@ -3580,6 +3625,21 @@ export const ti: TranslationSchema = {
     wordsDescription: 'እታ ቓል ምስ\'ታ ሓረግ ብሓባር ተተርጒማ ኣላ። እቲ ምትርጓም ዝያዳ ቅኑዕ እዩ ግን ከኣ ደንጓዪ እዩ።',
     segmentsTitle: 'ክፋላት ምስ ባይታ',
     segmentsDescription: 'እቲ ክፋል ምስ ጎረባብቲ ክፋላት ብሓባር ይትርጎም። እቲ ምትርጓም ዝያዳ ቅኑዕ እዩ ግን ከኣ ደንጓዪ እዩ።'
+  },
+  autoHint: {
+    title: 'ተለዋዋጢ መጠንቀቕታ',
+    on: 'ተለዋዋጢ መጠንቀቕታ ተኽእሎ ኣለዎ',
+    off: 'ተለዋዋጢ መጠንቀቕታ ተሰሪዙ ኣሎ',
+    description: 'ሓደ ቓል ኣብ ንኡስ ኣርእስቲ ንጡፍ ምስ ዚኸውን፡ እቲ ናይ ትርጕም ወረቐት ይኽፈት፡ እቲ ቓል ከኣ ዓው ኢሉ ይነበብ። እቲ ቪድዮ ደው ኢሉ እቲ ቃል ዓው ኢሉ ይነበብ።',
+    enable: 'ኣክቲቭ (እቲ ኣብ ንኡስ ኣርእስቲ ዘሎ 💡 ቁልፊ ውን ከምኡ እዩ ዝገብር)',
+    disabledNote: 'እቲ ዳይናሚክ ፍንጭ ተሰሪዙ ኣሎ። ኣብ ርእሲ ክፋል ወይ ድማ ኣብ ፓነል ንኡስ ኣርእስቲ 💡 ብምጥቃም ኣክብር።',
+    study: 'ትመሃሮም ዘለኻ ቃላት',
+    new: 'ሓደስቲ ቃላት',
+    completed: 'ዝተማህሩ ቃላት',
+    speakOriginal: 'ነቲ ኦሪጅናል ዓው ኢልካ ኣንብቦ',
+    speakTranslation: 'ነቲ ትርጉም ዓው ኢልካ ኣንብቦ',
+    speakAiHint: 'ነቲ ናይ AI መጠንቀቕታ ዓው ኢልካ ኣንብቦ',
+    durationMs: 'ብዘይ ዘረባ ዝረአ ግዜ፡ ms'
   },
   reviewCard: {
     title: 'ገምጋምካ Slova ንምዕባይ ይሕግዝ',

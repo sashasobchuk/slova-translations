@@ -1008,7 +1008,12 @@ export const tt: TranslationSchema = {
         otherUsages: 'Башка кулланылышлар',
         tatoeba: 'Татоэба',
         tatoebaCount: 'Tatoeba мисаллары саны',
-        textExamplesCount: 'Тексттан мисаллар саны (субтитрлар)'
+        textExamplesCount: 'Тексттан мисаллар саны (субтитрлар)',
+        autoSpeakOriginal: 'Күчереп чыгаруны ачканнан соң төп нөсхәне автомат рәвештә кычкырып укыгыз',
+        autoSpeakTranslation: 'Тәрҗемә йөкләнгәннән соң автомат рәвештә кычкырып укыла',
+        autoSpeakAiHint: 'Тәрҗемәдән соң ИИ искәрмәсен автомат рәвештә кычкырып уку',
+        speechVolume: (percent: number) => `Сөйләм тавышы: ${percent}%`,
+        speechVolumeA11y: 'Сөйләм күләме, %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const tt: TranslationSchema = {
           label: 'Автокатлау резюме, s',
           hint: 'Күпме секундлар исемлекне күчереп йөртмичә, автомат күчереп йөртү яңадан эшли башлый. 0  кабат кабызма',
           aria: 'Авто-йөгертү резюме, секундлар',
+        },
+        seekOnWordPopup: {
+          label: 'Сүз басылганда видеоны кирегә күчерегез',
+          hint: 'Бер чыкылдату зур тәрҗемәне ача: сүзнең башына (сүзнең вакыт тамгаларысыз — аның сегментының башына) яки сүз белән сегментның башына. Динамик сылтама видеоны артка күчерми',
+          off: 'Артка боралмыйча',
+          word: 'Сүзнең башы',
+          segment: 'Сегментның башына кадәр'
+        },
+        interactiveTranslation: {
+          label: 'Интерактив тәрҗемә',
+          hint: 'Тәрҗемәдәге сүзләр статусы буенча ассызыклана. Берәр сүзгә бассаң, ачыла торган өстәл (туган телеңдәге сүз → өйрәнгән телеңдәге сүз)'
+        },
+        blurOriginal: {
+          label: 'Төп сүзтезмәләрне томалау',
+          hint: 'Сез төймәгә басканчы, төп текст юешләнә'
+        },
+        blurTranslation: {
+          label: 'Тәрҗемә ителгән субтитрларны томалау',
+          hint: 'Тәрҗемә ителгән текст сизмичә томалана'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const tt: TranslationSchema = {
         presetLabel: 'Хезмәт өлгесе',
         presetPlaceholder: 'Калып...',
         presetLocal: (a) => `${a} (җирле)`,
+        advanced: (model: string) => `Алдынгы көйләүләр — ${model}`,
+        presetHints: {
+          local: 'Сервер бу компьютерда эшли. API ачкычы кирәкми.',
+          keyAt: (site: string) => `API ачкычын ${site} буенча алыгыз.`,
+          openrouter: 'Бер API төймәсе төрле компанияләр модельләре өчен эшли.',
+          anthropic: 'Запрослар OpenAI белән тәңгәл API аша Anthropic аша үтә.',
+          github: (scope: string, site: string) => `API ачкычы - Personal Access Token белән ${scope} рөхсәте (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `Алдынгы көйләүләрдә, ${placeholder} URL өлешен ID (${site}) хисабыгыз белән алыштырыгыз. API ачкычы - API token белән Workers AI.`,
+          runModel: (command: string) => `Модельне башлау: ${command}`,
+          lmstudio: (port: number) => `Local Server Developer төймәсен, ${port} портын кабызыгыз. Модель - йөкләп алынган модельнең исеме.`,
+          llamacpp: (command: string, port: number) => `${command} (порт ${port}) башлау. Теләсә нинди модель исеме яраклы.`,
+          jan: (port: number) => `Local API Serverне Jan (порт ${port}) эчендә кабызыгыз. Модель - йөкләп алынган модельнең исеме.`,
+          customTitle: 'Кул белән көйләү',
+          custom: 'Буш алдан билгеләнгән: URL, модель исеме һәм API ачкычын үзегез кертегез.'
+        },
         name: 'Исеме',
         url: 'Соңгы ноктаның URL адресы',
         needsKey: 'API ачкычы кирәк',
@@ -1173,7 +1212,13 @@ export const tt: TranslationSchema = {
       aiTag: ' AI бу контекстта',
       retryRequest: 'Яңадан сынау үтенече',
       aiSettingsTitle: 'LLM көйләүләр',
-      aiSettingsAria: 'Ачык LLM җайланмалар'
+      aiSettingsAria: 'Ачык LLM җайланмалар',
+      speakOriginal: 'Төп нөсхәне кычкырып укы',
+      speakTranslation: 'Тәрҗемәне кычкырып укы',
+      autoSpeakOriginalOn: 'Автомат рәвештә төп нөсхәне уку мөмкинлеге бар',
+      autoSpeakOriginalOff: 'Автомат рәвештә төп нөсхәне уку мөмкинлеге чикләнгән',
+      autoSpeakTranslationOn: 'Тәрҗемәне автомат рәвештә уку мөмкинлеге бар',
+      autoSpeakTranslationOff: 'Тәрҗемәне автомат рәвештә уку гамәлдән чыгарылган'
     },
     subtitleOverlay: {
       loading: 'Тәрҗемә итү:',
@@ -3580,6 +3625,21 @@ export const tt: TranslationSchema = {
     wordsDescription: 'Сүз аның җөмләсе белән бергә тәрҗемә ителә. Тәрҗемә төгәлрәк, әмма әкренрәк.',
     segmentsTitle: 'Контекстлы сегментлар',
     segmentsDescription: 'Сегмент күрше сегментлар белән бергә тәрҗемә ителә. Тәрҗемә төгәлрәк, әмма әкренрәк.'
+  },
+  autoHint: {
+    title: 'Динамик искәрмә',
+    on: 'Динамик искәрмә куелган',
+    off: 'Динамик искәрмә эшләми',
+    description: 'Берәр сүз субтитрларда активлаштырылганда, тәрҗемәнең бите ачыла һәм сүз кычкырып укыла. Бу сүзләрне кычкырып укыганда, видеоны паузага куялар.',
+    enable: 'Активлаштыру (субтитрлардагы 💡 төймәсе шулай ук эшли)',
+    disabledNote: 'Динамик искәрмә эшләми. Аны бүлек башлыгындагы яки субтитрлар панелендәге 💡 төймәсе аша эшләтеп була.',
+    study: 'Өйрәнгән сүзләр',
+    new: 'Яңа сүзләр',
+    completed: 'Өйрәнгән сүзләр',
+    speakOriginal: 'Төп нөсхәне кычкырып укы',
+    speakTranslation: 'Тәрҗемәне кычкырып укы',
+    speakAiHint: 'ИИ искәрмәсен кычкырып уку',
+    durationMs: 'Искәрмә сөйләмсез күрсәтү вакыты, ms'
   },
   reviewCard: {
     title: 'Сезнең рецензиягез Slova үсәргә ярдәм итә',

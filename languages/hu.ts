@@ -1008,7 +1008,12 @@ export const hu: TranslationSchema = {
         otherUsages: 'Egyéb előfordulások',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Tatoeba példák száma',
-        textExamplesCount: 'Szövegből (feliratokból) származó példák száma'
+        textExamplesCount: 'Szövegből (feliratokból) származó példák száma',
+        autoSpeakOriginal: 'Olvassa el az eredeti hangosan automatikusan, amikor a pop-up megnyit',
+        autoSpeakTranslation: 'Olvassa el a fordítást hangosan automatikusan, miután betölti',
+        autoSpeakAiHint: 'Olvassa el az AI hint hangosan automatikusan a fordítás után',
+        speechVolume: (percent: number) => `Beszédes hangerő: ${percent}%`,
+        speechVolumeA11y: 'Beszédmennyiség, %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const hu: TranslationSchema = {
           label: 'Automatikus görgetés folytatása, mp',
           hint: 'Hány másodperc görgetés nélküli idő után kapcsol vissza az automatikus görgetés. 0 — ne kapcsoljon vissza',
           aria: 'Automatikus görgetés folytatása, másodperc',
+        },
+        seekOnWordPopup: {
+          label: 'Húzza vissza a videót, ha rákattint egy szóra',
+          hint: 'Amikor egy kattintás megnyitja a nagy fordítás pop-up: a kezdetén a szó (a szó időbélyegzőket — a kezdetén a szegmens) vagy a kezdetén a szegmens a szó. A dinamikus hint nem mozgatja vissza a videót',
+          off: 'Nem visszapörgetve',
+          word: 'A szó elejére',
+          segment: 'A szakasz elejére'
+        },
+        interactiveTranslation: {
+          label: 'Interaktív fordítás',
+          hint: 'A fordításban a szavakat a státusz szerint hangsúlyozzák. Ha rákattint egy szóra, megjelenik egy felugró ablak (szó az anyanyelvén → nyelven, amit tanul)'
+        },
+        blurOriginal: {
+          label: 'Elmosni az eredeti feliratokat',
+          hint: 'Az eredeti szöveg elmosódott, amíg nem kattint rá'
+        },
+        blurTranslation: {
+          label: 'Elmosni a lefordított feliratokat',
+          hint: 'A lefordított szöveg homályos, amíg nem kattint rá'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const hu: TranslationSchema = {
         presetLabel: 'Szolgáltatássablon',
         presetPlaceholder: 'Sablon…',
         presetLocal: (a) => `${a} (helyi)`,
+        advanced: (model: string) => `Fejlett beállítások — ${model}`,
+        presetHints: {
+          local: 'A szervernek ezen a számítógépen kell futnia. Nem szükséges API-kulcs.',
+          keyAt: (site: string) => `Szerezd meg az API kulcsot ${site}.`,
+          openrouter: 'Egy API-kulcs működik a különböző cégek modelljein.',
+          anthropic: 'A kérelmek a OpenAI-kompatibilis API-n keresztül mennek Anthropic.',
+          github: (scope: string, site: string) => `Az API-kulcs Personal Access Token a ${scope} engedéllyel (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `A fejlett beállításokban helyettesítsd ${placeholder} a URL-ban a ID (${site}) fiókoddal. Az API-kulcs egy API token Workers AI hozzáféréssel.`,
+          runModel: (command: string) => `Indítsa el a modellt: ${command}`,
+          lmstudio: (port: number) => `Kapcsolja be a Local Server (a Developer lapot), a ${port} portot. A modell egy letöltött modell neve.`,
+          llamacpp: (command: string, port: number) => `Start ${command} (port ${port}). Bármelyik modell neve működik.`,
+          jan: (port: number) => `Kapcsolja be Local API Server Jan (port ${port}). A modell egy letöltött modell neve.`,
+          customTitle: 'Kézi beállítás',
+          custom: 'Üres előre beállítás: adja be a URL-ot, a modell nevet és az API-kulcsát.'
+        },
         name: 'Név',
         url: 'Végpont URL',
         needsKey: 'API-kulcs szükséges',
@@ -1173,7 +1212,13 @@ export const hu: TranslationSchema = {
       aiTag: '✦ AI ebben a kontextusban',
       retryRequest: 'Kérés újrapróbálása',
       aiSettingsTitle: 'LLM-beállítások',
-      aiSettingsAria: 'LLM-beállítások megnyitása'
+      aiSettingsAria: 'LLM-beállítások megnyitása',
+      speakOriginal: 'Olvasd fel hangosan az eredeti szöveget',
+      speakTranslation: 'Olvassa fel hangosan a fordítást',
+      autoSpeakOriginalOn: 'Az eredeti szöveg automatikus olvasása engedélyezett',
+      autoSpeakOriginalOff: 'Az eredeti automatikus olvasása le van tiltva',
+      autoSpeakTranslationOn: 'Automatikus olvasása a fordítás engedélyezett',
+      autoSpeakTranslationOff: 'Automatikus olvasása a fordítás le van tiltva'
     },
     subtitleOverlay: {
       loading: 'Feliratok betöltése…',
@@ -3580,6 +3625,21 @@ export const hu: TranslationSchema = {
     wordsDescription: 'A szót a mondatával együtt fordítják le. A fordítás pontosabb, de lassabb.',
     segmentsTitle: 'Kontextussal ellátott szegmensek',
     segmentsDescription: 'A szegmenset a szomszédos szegmensekkel együtt fordítják le. A fordítás pontosabb, de lassabb.'
+  },
+  autoHint: {
+    title: 'Dinamikus utalás',
+    on: 'A dinamikus hint engedélyezett',
+    off: 'A dinamikus hint le van tiltva',
+    description: 'Amikor egy szó aktívvá válik a feliratokban, a fordítási lap kinyílik, és a szót hangosan elolvassa. A videót megállítják, míg a szót hangosan olvassák.',
+    enable: 'Enable (a 💡 gomb a feliratokban is ezt teszi)',
+    disabledNote: 'A dinamikus jelzés le van kapcsolva. A fejezet fejlécében lévő kapcsolóval vagy a feliratpanel 💡 gombjával engedélyezheti.',
+    study: 'A szavak, amiket tanulsz',
+    new: 'Új szavak',
+    completed: 'Megtanult szavak',
+    speakOriginal: 'Olvasd fel hangosan az eredeti szöveget',
+    speakTranslation: 'Olvassa fel hangosan a fordítást',
+    speakAiHint: 'Olvasd el hangosan az AI jelet',
+    durationMs: 'Hint megjelenítési idő beszéd nélkül, ms'
   },
   reviewCard: {
     title: 'A véleményed segít Slova növekedni',

@@ -1008,7 +1008,12 @@ export const mg: TranslationSchema = {
         otherUsages: 'Fampiasana hafa',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Isan\'ny ohatra Tatoeba',
-        textExamplesCount: 'Isan\'ny ohatra avy amin\'ny lahatsoratra (subtitles)'
+        textExamplesCount: 'Isan\'ny ohatra avy amin\'ny lahatsoratra (subtitles)',
+        autoSpeakOriginal: 'Vakio amin\'ny feo avo ny tany am-boalohany rehefa misokatra ny popup',
+        autoSpeakTranslation: 'Vakio amin\'ny feo avo ny fandikan-teny rehefa avy nampidirina',
+        autoSpeakAiHint: 'Vakio amin\'ny feo avo ny soso-kevitry ny AI aorian\'ny fandikan-teny',
+        speechVolume: (percent: number) => `Fehezan-teny: ${percent}%`,
+        speechVolumeA11y: 'Fehezan-teny, %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const mg: TranslationSchema = {
           label: 'Fitohizan\'ny asa mandeha ho azy, s',
           hint: 'Firy segondra raha tsy mivezivezy ny lisitra alohan\'ny hiverenan\'ny mivezivezy mandeha ho azy. 0  aza mamerina azy io',
           aria: 'Resadresaka mandeha ho azy, segondra',
+        },
+        seekOnWordPopup: {
+          label: 'Miverena any aoriana rehefa tsindrio ny teny iray',
+          hint: 'Rehefa misy tsindry misokatra ny fandikan-teny lehibe popup: ny fiandohan\'ny ny teny (tsy misy teny timestamps — ny fiandohan\'ny ny fizarana) na ny fiandohan\'ny ny fizarana amin\'ny teny. Tsy mihemotra ny lahatsary ny fanoroana mavitrika',
+          off: 'Tsy misy miverina miverina',
+          word: 'Ho amin\'ny fiandohan\'ny teny',
+          segment: 'Hatramin\'ny fiandohan\'ny fizarana'
+        },
+        interactiveTranslation: {
+          label: 'Fandikan-teny ifanakalozan-kevitra',
+          hint: 'Ny teny ao amin\'ny fandikan-teny dia nasongadina araka ny toerana misy azy. Ny fanindriana teny iray dia manokatra varavarankely iray (teny amin\'ny fiteninao → fiteny ianaranao)'
+        },
+        blurOriginal: {
+          label: 'Hazavao ny dikanteny tany am-boalohany',
+          hint: 'Ny lahatsoratra tany am-boalohany dia manjavozavo mandra-pipipianao tsindrio izany'
+        },
+        blurTranslation: {
+          label: 'Hanamaivana ny dikanteny voadika',
+          hint: 'Ny lahatsoratra nadika dia manjavozavo mandra-tsindrio izany'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const mg: TranslationSchema = {
         presetLabel: 'Modely momba ny tolotra',
         presetPlaceholder: 'Modely ...',
         presetLocal: (a) => `${a} (eo an-toerana)`,
+        advanced: (model: string) => `Fikirana mandroso — ${model}`,
+        presetHints: {
+          local: 'Tsy maintsy mandeha amin\'ity solosaina ity ny mpizara. Tsy ilaina ny API key.',
+          keyAt: (site: string) => `Alao ny lakile API ao amin'ny ${site}.`,
+          openrouter: 'Ny lakile API iray dia miasa ho an\'ny maodely avy amin\'ny orinasa samihafa.',
+          anthropic: 'Ny fangatahana dia mandeha amin\'ny alalan\'ny API mifanentana amin\'ny OpenAI an\'ny Anthropic.',
+          github: (scope: string, site: string) => `Ny lakile API dia Personal Access Token miaraka amin'ny fahazoan-dàlana ${scope} (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `Ao amin'ny toe-javatra mandroso, soloy ny ${placeholder} ao amin'ny URL amin'ny kaontinao ID (${site}). Ny lakile API dia API token miaraka amin'ny fidirana amin'ny Workers AI.`,
+          runModel: (command: string) => `Atombohy ny modely: ${command}`,
+          lmstudio: (port: number) => `Alefaso ny Local Server (ny Developer takelaka), seranan-tsambo ${port}. Ny maodely dia ny anaran'ny maodely alaina.`,
+          llamacpp: (command: string, port: number) => `Atombohy ny ${command} (port ${port}). Mety ny anaran'ny modely rehetra.`,
+          jan: (port: number) => `Alefaso ny Local API Server ao amin'ny Jan (port ${port}). Ny maodely dia ny anaran'ny maodely alaina.`,
+          customTitle: 'Fametrahana tanana',
+          custom: 'Famaritana mialoha foana: ampidiro ny URL, ny anaran\'ny maodely ary ny lakile API.'
+        },
         name: 'Anarana',
         url: 'Adiresin\'ny toerana farany',
         needsKey: 'Ilaina ny lakile API',
@@ -1173,7 +1212,13 @@ export const mg: TranslationSchema = {
       aiTag: ' AI amin\'ity toe-javatra ity',
       retryRequest: 'Fangatahana famerenana',
       aiSettingsTitle: 'LLM toe-javatra',
-      aiSettingsAria: 'Fikirana LLM misokatra'
+      aiSettingsAria: 'Fikirana LLM misokatra',
+      speakOriginal: 'Vakio mafy ilay lahatsoratra tany am-boalohany',
+      speakTranslation: 'Vakio mafy ny fandikan-teny',
+      autoSpeakOriginalOn: 'Ny famakiana mandeha ho azy ny tany am-boalohany dia azo atao',
+      autoSpeakOriginalOff: 'Tsy mandeha ny famakiana mandeha ho azy ny tany am-boalohany',
+      autoSpeakTranslationOn: 'Automatic famakiana ny fandikan-teny dia afaka',
+      autoSpeakTranslationOff: 'Tsy mandeha ho azy ny famakiana ny fandikan-teny'
     },
     subtitleOverlay: {
       loading: 'Loading ny dikanteny...',
@@ -3580,6 +3625,21 @@ export const mg: TranslationSchema = {
     wordsDescription: 'Ny teny dia adika miaraka amin\'ny fehezanteny. Marina kokoa ny fandikan-teny, saingy miadana kokoa.',
     segmentsTitle: 'Fizarana miaraka amin\'ny teny manodidina',
     segmentsDescription: 'Ny fizarana dia nadika miaraka amin\'ireo fizarana mifanila aminy. Marina kokoa ny fandikan-teny, saingy miadana kokoa.'
+  },
+  autoHint: {
+    title: 'Soso-kevitra mavitrika',
+    on: 'Ny fanoroana mavitrika dia alefa',
+    off: 'Tsy mandeha ny fanoroana mavitrika',
+    description: 'Rehefa misy teny ao amin\'ny dikanteny, dia misokatra ilay pejy fandikan-teny, ary vakiana mafy ilay teny. Miato ny lahatsary raha vakiana mafy ilay teny.',
+    enable: 'Alefaso (ny bokotra 💡 ao amin\'ny dikanteny dia manao izany ihany koa)',
+    disabledNote: 'Nofoanana ny fanoroana mavitrika. Alefaso amin\'ny alàlan\'ny switch ao amin\'ny lohatenin\'ny fizarana na amin\'ny alàlan\'ny bokotra 💡 ao amin\'ny tontonana subtitle.',
+    study: 'Teny ianaranao',
+    new: 'Teny vaovao',
+    completed: 'Teny nianarana',
+    speakOriginal: 'Vakio mafy ilay lahatsoratra tany am-boalohany',
+    speakTranslation: 'Vakio mafy ny fandikan-teny',
+    speakAiHint: 'Vakio amin\'ny feo avo ny toro-hevitra AI',
+    durationMs: 'Fampisehoana fotoana tsy misy fitenenana, ms'
   },
   reviewCard: {
     title: 'Manampy ny Slova hitombo ny famerenanao',

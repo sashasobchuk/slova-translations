@@ -1008,7 +1008,12 @@ export const as: TranslationSchema = {
         otherUsages: 'অন্যান্য ব্যৱহাৰ',
         tatoeba: 'টাটুবা',
         tatoebaCount: 'Tatoeba-ৰ উদাহৰণ সংখ্যা',
-        textExamplesCount: 'পাঠৰ পৰা উদাহৰণসমূহৰ সংখ্যা (উপশব্দ)'
+        textExamplesCount: 'পাঠৰ পৰা উদাহৰণসমূহৰ সংখ্যা (উপশব্দ)',
+        autoSpeakOriginal: 'পপআপ খোলাৰ সময়ত স্বয়ংক্ৰিয়ভাৱে মূল উচ্চাৰণ কৰক',
+        autoSpeakTranslation: 'অনুবাদটো লোড হোৱাৰ পিছত স্বয়ংক্ৰিয়ভাৱে উচ্চস্বৰে পঢ়ক',
+        autoSpeakAiHint: 'অনুবাদৰ পিছত স্বয়ংক্ৰিয়ভাৱে উচ্চস্বৰে AI পৰামৰ্শটো পঢ়ক',
+        speechVolume: (percent: number) => `ভাষণৰ আয়তন: ${percent}%`,
+        speechVolumeA11y: 'কণ্ঠস্বৰৰ পৰিমাণ, %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const as: TranslationSchema = {
           label: 'স্বয়ংক্ৰিয়ভাৱে স্ক্ৰোল কৰা পুনৰাবৃত্তি, s',
           hint: 'স্বয়ংক্ৰিয় স্ক্ৰ\'ল পুনৰ আৰম্ভ হোৱাৰ আগতে তালিকাখন স্ক্ৰ\'ল নকৰাকৈ কিমান ছেকেণ্ড থাকে। 0  ইয়াক পুনৰ অন নকৰিব',
           aria: 'স্বয়ংক্ৰিয়ভাৱে স্ক্ৰোল কৰা পুনৰাবৃত্তি, ছেকেণ্ড',
+        },
+        seekOnWordPopup: {
+          label: 'এটা শব্দত ক্লিক কৰিলে ভিডিঅ\'টো পিছলৈ লৈ যাওক',
+          hint: 'এটা ক্লিক কৰিলে ডাঙৰ অনুবাদ পপআপ খুলিবঃ শব্দটোৰ আৰম্ভণিলৈ (শব্দ টাইমষ্টাম্প — অবিহনে ইয়াৰ খণ্ডটোৰ আৰম্ভণিলৈ) বা শব্দটোৰ সৈতে খণ্ডটোৰ আৰম্ভণিলৈ। গতিশীল ইঙ্গিতটোৱে ভিডিঅ\'টো পিছুৱাই নানে',
+          off: 'পিছলৈ ঘূৰাই নলোৱা',
+          word: 'শব্দৰ আৰম্ভণিলৈ',
+          segment: 'খণ্ডটোৰ আৰম্ভণিলৈ'
+        },
+        interactiveTranslation: {
+          label: 'ইণ্টাৰেক্টিভ অনুবাদ',
+          hint: 'অনুবাদত থকা শব্দসমূহ স্থিতি অনুসৰি উজ্জ্বল কৰা হৈছে। এটা শব্দত ক্লিক কৰিলে এটা পপআপ খুলিব (আপোনাৰ মাতৃভাষাৰ শব্দ → আপুনি শিকিবলৈ লোৱা ভাষা)'
+        },
+        blurOriginal: {
+          label: 'মূল ছাবটাইটলসমূহ অস্পষ্ট কৰক',
+          hint: 'আপুনি ক্লিক নকৰালৈকে মূল পাঠটো অস্পষ্ট হৈ থাকে'
+        },
+        blurTranslation: {
+          label: 'অনুবাদিত ছাবটাইটলসমূহ অস্পষ্ট কৰক',
+          hint: 'আপুনি ক্লিক নকৰা পৰ্যন্ত অনুবাদ কৰা পাঠটো অস্পষ্ট হৈ থাকে'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const as: TranslationSchema = {
         presetLabel: 'সেৱা টেমপ্লেট',
         presetPlaceholder: 'টেমপ্লেট ...',
         presetLocal: (a) => `${a} (স্থানীয়)`,
+        advanced: (model: string) => `উন্নত ছেটিংছ — ${model}`,
+        presetHints: {
+          local: 'চাৰ্ভাৰটো এই কম্পিউটাৰত চলিব লাগিব। কোনো API চাবিৰ প্ৰয়োজন নাই।',
+          keyAt: (site: string) => `${site} ৰ পৰা API চাবি লাভ কৰক।`,
+          openrouter: 'এটা এপিআই কী বিভিন্ন কোম্পানীৰ মডেলৰ বাবে কাম কৰে।',
+          anthropic: 'অনুৰোধবোৰ OpenAI-অনুমোদিত APIৰ Anthropicৰ মাজেৰে যায়।',
+          github: (scope: string, site: string) => `API চাবিটো হৈছে Personal Access Token যাৰ ${scope} অনুমতি (${site}) আছে।`,
+          cloudflare: (placeholder: string, site: string) => `উন্নত ছেটিংছত, আপোনাৰ একাউণ্ট ID (${site}) ৰ সৈতে URL ৰ ${placeholder} প্ৰতিস্থাপন কৰক। API চাবিটো হৈছে API token ৰ সৈতে Workers AI ৰ প্ৰৱেশাধিকাৰ।`,
+          runModel: (command: string) => `মডেল আৰম্ভ কৰকঃ ${command}`,
+          lmstudio: (port: number) => `Local Server (Developer টেব), পোৰ্ট ${port} অন কৰক। মডেল হৈছে ডাউনলোড কৰা মডেলৰ নাম।`,
+          llamacpp: (command: string, port: number) => `আৰম্ভ ${command} (পোৰ্ট ${port}) । যিকোনো মডেলৰ নামেই কাম কৰে।`,
+          jan: (port: number) => `Local API Server Jan (পোৰ্ট ${port}) ত অন কৰক। মডেল হৈছে ডাউনলোড কৰা মডেলৰ নাম।`,
+          customTitle: 'মেনুৱেল ছেটআপ',
+          custom: 'খালী প্ৰিছেটঃ নিজে URL, মডেল নাম আৰু API কী প্ৰবিষ্ট কৰক।'
+        },
         name: 'নাম',
         url: 'শেষ পইণ্ট URL',
         needsKey: 'API চাবিৰ প্ৰয়োজন',
@@ -1173,7 +1212,13 @@ export const as: TranslationSchema = {
       aiTag: ' এই প্ৰসংগত AI',
       retryRequest: 'পুনৰ চেষ্টা কৰাৰ অনুৰোধ',
       aiSettingsTitle: 'LLM পৰিবেশ',
-      aiSettingsAria: 'খোলা LLM সংহতিসমূহ'
+      aiSettingsAria: 'খোলা LLM সংহতিসমূহ',
+      speakOriginal: 'মূলটো উচ্চস্বৰে পঢ়ক',
+      speakTranslation: 'অনুবাদ উচ্চস্বৰে পঢ়ক',
+      autoSpeakOriginalOn: 'মূলৰ স্বয়ংক্ৰিয় পঠন সক্ষম কৰা হৈছে',
+      autoSpeakOriginalOff: 'মূলৰ স্বয়ংক্ৰিয় পঠন অক্ষম কৰা হৈছে',
+      autoSpeakTranslationOn: 'অনুবাদৰ স্বয়ংক্ৰিয় পঠন সক্ষম কৰা হৈছে',
+      autoSpeakTranslationOff: 'স্বয়ংক্ৰিয় অনুবাদ পঢ়া অক্ষম কৰা আছে'
     },
     subtitleOverlay: {
       loading: 'উপ-শীৰ্ষকসমূহ লোড হৈছে...',
@@ -3580,6 +3625,21 @@ export const as: TranslationSchema = {
     wordsDescription: 'শব্দটো তাৰ বাক্যটোৰ সৈতে অনুবাদ কৰা হয়। অনুবাদটো অধিক সঠিক, কিন্তু ধীৰ।',
     segmentsTitle: 'প্ৰসংগৰ সৈতে ছেগমেণ্ট',
     segmentsDescription: 'ছেগমেণ্টটো চুবুৰীয়া ছেগমেণ্টৰ সৈতে একেলগে অনুবাদ কৰা হয়। অনুবাদটো অধিক সঠিক, কিন্তু ধীৰ।'
+  },
+  autoHint: {
+    title: 'গতিশীল ইঙ্গিত',
+    on: 'গতিশীল ইঙ্গিত সক্ৰিয় কৰা হৈছে',
+    off: 'গতিশীল ইঙ্গিত নিষ্ক্ৰিয় কৰা হৈছে',
+    description: 'যেতিয়া কোনো শব্দ উপশীৰ্ষকত সক্ৰিয় হৈ পৰে, অনুবাদৰ পৃষ্ঠা খুলি শব্দটো উচ্চস্বৰে পঢ়া হয়। এই শব্দটো উচ্চস্বৰে পঢ়াৰ সময়ত ভিডিঅ\'টো থমকি ৰয়।',
+    enable: 'সক্ষম কৰক (উপশ্ৰেণীৰ 💡 বুটামটোৱেও এইটো কৰে)',
+    disabledNote: 'গতিশীল ইঙ্গিত নিষ্ক্ৰিয় কৰা হৈছে। শাখাৰ শিৰোনামৰ চুইচ বা উপশিৰোনাম পেনেলৰ 💡 বুটামৰ সহায়ত ইয়াক সক্ষম কৰক।',
+    study: 'আপুনি শিকিবলৈ লোৱা শব্দসমূহ',
+    new: 'নতুন শব্দ',
+    completed: 'শিকি লোৱা শব্দ',
+    speakOriginal: 'মূলটো উচ্চস্বৰে পঢ়ক',
+    speakTranslation: 'অনুবাদ উচ্চস্বৰে পঢ়ক',
+    speakAiHint: 'AI ইঙ্গিত উচ্চস্বৰে পঢ়ক',
+    durationMs: 'ভাষাৰ অবিহনে ইঙ্গিত প্ৰদৰ্শনৰ সময়, ms'
   },
   reviewCard: {
     title: 'আপোনাৰ সমীক্ষাই Slova বৃদ্ধি কৰাত সহায় কৰে',

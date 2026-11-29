@@ -1024,7 +1024,12 @@ export const tr: TranslationSchema = {
         otherUsages: 'Diğer kullanımlar',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Tatoeba örnek sayısı',
-        textExamplesCount: 'Metinden (altyazılardan) örnek sayısı'
+        textExamplesCount: 'Metinden (altyazılardan) örnek sayısı',
+        autoSpeakOriginal: 'Açılırken orijinalini otomatik olarak yüksek sesle oku',
+        autoSpeakTranslation: 'Çeviri yüklendikten sonra otomatik olarak yüksek sesle okuyun',
+        autoSpeakAiHint: 'Çeviri sonrası AI ipucunu otomatik olarak yüksek sesle oku',
+        speechVolume: (percent: number) => `Konuşma hacmi: ${percent}%`,
+        speechVolumeA11y: 'Konuşma hacmi, %'
       },
       appearance: {
         presets: {
@@ -1103,6 +1108,25 @@ export const tr: TranslationSchema = {
           label: 'Otomatik kaydırmanın dönüşü, sn',
           hint: 'Liste kaydırılmadan kaç saniye sonra otomatik kaydırma yeniden açılır. 0 — açma',
           aria: 'Otomatik kaydırmanın dönüşü, saniye',
+        },
+        seekOnWordPopup: {
+          label: 'Bir kelime tıklandığında videoyu geri taşı',
+          hint: 'Bir tıklama ile büyük çeviri açılır: kelimenin başlangıcına (kelimenin zaman damgaları olmadan — bölümünün başlangıcına) veya sözcüğü olan bölümün başlangıcına. Dinamik ipucu video geri taşımıyor',
+          off: 'Geri sarılmadan',
+          word: 'Kelimenin başlangıcına',
+          segment: 'Bölümün başlangıcına'
+        },
+        interactiveTranslation: {
+          label: 'Etkileşimli çeviri',
+          hint: 'Tercümedeki kelimeler statüye göre vurgulanmıştır. Bir kelimeyi tıklatmak bir açılır penceresi açar (ana dilinizdeki kelime → öğrendiğiniz dil)'
+        },
+        blurOriginal: {
+          label: 'Orijinal altyazıları bulanık',
+          hint: 'Orijinal metin onu tıklayana kadar bulanık'
+        },
+        blurTranslation: {
+          label: 'Çeviri altyazılarını bulanıklaştır',
+          hint: 'Tercüme metin siz onu tıklayıncaya kadar bulanık'
         }
       },
       llmApi: {
@@ -1114,6 +1138,21 @@ export const tr: TranslationSchema = {
         presetLabel: 'Hizmet şablonu',
         presetPlaceholder: 'Şablon…',
         presetLocal: (a) => `${a} (yerel)`,
+        advanced: (model: string) => `Gelişmiş ayarlar — ${model}`,
+        presetHints: {
+          local: 'Sunucu bu bilgisayarda çalışmalıdır. API anahtarına gerek yok.',
+          keyAt: (site: string) => `${site}'den API anahtarını alın.`,
+          openrouter: 'Bir API anahtarı farklı şirketlerden modeller için çalışır.',
+          anthropic: 'İstekler OpenAI uyumlu Anthropic API\'sinden geçer.',
+          github: (scope: string, site: string) => `API anahtarı Personal Access Token ile ${scope} iznidir (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `Gelişmiş ayarlarda, ${placeholder}'i URL'de ID (${site}) hesabınızla değiştirin. API anahtarı, Workers AI erişimi olan API token'dir.`,
+          runModel: (command: string) => `Modeli başlat: ${command}`,
+          lmstudio: (port: number) => `Local Server Developer sekmesini aç, ${port} portunu aç. Model indirilmiş bir modelin adıdır.`,
+          llamacpp: (command: string, port: number) => `Başlat ${command} (port ${port}). Herhangi bir model adı işe yarar.`,
+          jan: (port: number) => `Local API Server'i Jan'de (port ${port}) aç. Model indirilmiş bir modelin adıdır.`,
+          customTitle: 'El ile ayarlama',
+          custom: 'Boş ön ayar: URL, model adı ve API anahtarını kendiniz girin.'
+        },
         name: 'Ad',
         url: 'Uç nokta URL\'si',
         needsKey: 'API anahtarı gerekli',
@@ -1190,7 +1229,13 @@ export const tr: TranslationSchema = {
       aiTag: '✦ Bu bağlamda AI',
       retryRequest: 'İsteği yeniden dene',
       aiSettingsTitle: 'LLM ayarları',
-      aiSettingsAria: 'LLM ayarlarını aç'
+      aiSettingsAria: 'LLM ayarlarını aç',
+      speakOriginal: 'Orijinalini yüksek sesle oku',
+      speakTranslation: 'Çeviriyi yüksek sesle oku',
+      autoSpeakOriginalOn: 'Orijinalin otomatik olarak okunması etkinleştirildi',
+      autoSpeakOriginalOff: 'Orijinalin otomatik okunuşu devre dışı',
+      autoSpeakTranslationOn: 'Çevirinin otomatik okuma etkinleştirilmiştir',
+      autoSpeakTranslationOff: 'Çevirinin otomatik okunuşu devre dışı'
     }, subtitleOverlay: {
       loading: 'Altyazılar yükleniyor…',
       errorPrefix: 'Hata',
@@ -3588,6 +3633,21 @@ export const tr: TranslationSchema = {
     wordsDescription: 'Kelime cümleyle birlikte çevrilir. Çeviri daha doğru ama daha yavaştır.',
     segmentsTitle: 'Bağlamlı bölümler',
     segmentsDescription: 'Bölüm komşu bölümlerle birlikte çevrilir. Çeviri daha doğru ama daha yavaştır.',
+  },
+  autoHint: {
+    title: 'Dinamik ipucu',
+    on: 'Dinamik ipucu etkin',
+    off: 'Dinamik ipucu devre dışı',
+    description: 'Bir kelime altyazılarda aktif hale geldiğinde, çeviri sayfası açılır ve kelime yüksek sesle okunur. Video duraklatılırken kelime yüksek sesle okunuyor.',
+    enable: 'Etkinleştir (altyazılardaki 💡 düğmesi de bunu yapar)',
+    disabledNote: 'Dinamik ipucu devre dışı. Bölüm başlığındaki anahtarla veya altyazı panelindeki 💡 düğmesiyle etkinleştirin.',
+    study: 'Öğrendiğin kelimeler',
+    new: 'Yeni kelimeler',
+    completed: 'Öğrenilen kelimeler',
+    speakOriginal: 'Orijinalini yüksek sesle oku',
+    speakTranslation: 'Çeviriyi yüksek sesle oku',
+    speakAiHint: 'Yapay zeka ipucunu yüksek sesle oku',
+    durationMs: 'Konuşma olmadan ipucu görüntüleme süresi, ms'
   },
   reviewCard: {
     title: 'Yorumunuz Slova\'nın büyümesine yardımcı olur',

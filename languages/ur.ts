@@ -1008,7 +1008,12 @@ export const ur: TranslationSchema = {
         otherUsages: 'دیگر استعمالات',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Tatoeba مثالوں کی تعداد',
-        textExamplesCount: 'متن (سب ٹائٹلز) سے مثالوں کی تعداد'
+        textExamplesCount: 'متن (سب ٹائٹلز) سے مثالوں کی تعداد',
+        autoSpeakOriginal: 'جب پاپ اپ کھلتا ہے تو اصل کو خود بخود پڑھیں',
+        autoSpeakTranslation: 'یہ لوڈ ہونے کے بعد خود کار طریقے سے بلند آواز میں ترجمہ پڑھیں',
+        autoSpeakAiHint: 'ترجمہ کے بعد اے آئی اشارہ زور سے خود کار طریقے سے پڑھیں',
+        speechVolume: (percent: number) => `تقریر کا حجم: ${percent}٪`,
+        speechVolumeA11y: 'تقریر کا حجم،٪'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const ur: TranslationSchema = {
           label: 'آٹو اسکرول کی بحالی، سیکنڈ',
           hint: 'آٹو اسکرول کے دوبارہ آن ہونے سے پہلے فہرست کو اسکرول کیے بغیر کتنے سیکنڈ۔ 0 — اسے دوبارہ آن نہ کریں',
           aria: 'آٹو اسکرول کی بحالی، سیکنڈ',
+        },
+        seekOnWordPopup: {
+          label: 'جب ایک لفظ پر کلک کیا جاتا ہے تو ویڈیو کو واپس منتقل کریں',
+          hint: 'جب ایک کلک بڑے ترجمہ پاپ اپ کھولتا ہے: لفظ کے آغاز میں (اس کے حصے کے آغاز میں لفظ ٹائم اسٹیمپ — کے بغیر) یا لفظ کے ساتھ حصے کے آغاز میں. متحرک اشارہ ویڈیو واپس منتقل نہیں کرتا',
+          off: 'بغیر rewind کے',
+          word: 'لفظ کے آغاز پر',
+          segment: 'طبقہ کے آغاز کے لئے'
+        },
+        interactiveTranslation: {
+          label: 'انٹرایکٹو ترجمہ',
+          hint: 'ترجمہ میں الفاظ کی حیثیت کی طرف اشارہ کیا جاتا ہے. ایک لفظ پر کلک کریں ایک پاپ اپ کھولتا ہے (آپ کی مادری زبان میں لفظ → زبان آپ سیکھ رہے ہیں)'
+        },
+        blurOriginal: {
+          label: 'اصل سب ٹائٹلز دھندلا',
+          hint: 'اصل متن آپ اسے کلک کریں جب تک دھندلا ہے'
+        },
+        blurTranslation: {
+          label: 'ترجمہ سب ٹائٹلز دھندلا',
+          hint: 'آپ اس پر کلک کریں جب تک ترجمہ متن دھندلا ہے'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const ur: TranslationSchema = {
         presetLabel: 'سروس سانچہ',
         presetPlaceholder: 'سانچہ…',
         presetLocal: (a) => `${a} (مقامی)`,
+        advanced: (model: string) => `اعلی درجے کی ترتیبات — ${model}`,
+        presetHints: {
+          local: 'سرور اس کمپیوٹر پر چلنا چاہیے. کوئی API کلید کی ضرورت ہے.',
+          keyAt: (site: string) => `${site} میں API کلید حاصل کریں.`,
+          openrouter: 'ایک API کلید مختلف کمپنیوں سے ماڈل کے لئے کام کرتا ہے.',
+          anthropic: 'درخواستیں OpenAI کے Anthropic ہم آہنگ API کے ذریعے جاتے ہیں.',
+          github: (scope: string, site: string) => `${scope} اجازت (${site}) کے ساتھ API کلید Personal Access Token ہے.`,
+          cloudflare: (placeholder: string, site: string) => `اعلی درجے کی ترتیبات میں ، ${placeholder} کو URL میں اپنے اکاؤنٹ ID (${site}) کے ساتھ تبدیل کریں۔ API کلید Workers AI تک رسائی کے ساتھ API token ہے.`,
+          runModel: (command: string) => `ماڈل شروع کریں: ${command}`,
+          lmstudio: (port: number) => `Local Server (Developer ٹیب) ، پورٹ ${port} کو آن کریں۔ ماڈل ایک ڈاؤن لوڈ ماڈل کا نام ہے.`,
+          llamacpp: (command: string, port: number) => `شروع ${command} (پورٹ ${port}). کسی بھی ماڈل کا نام کام کرتا ہے.`,
+          jan: (port: number) => `Local API Server Jan (پورٹ ${port}) میں آن کریں. ماڈل ایک ڈاؤن لوڈ ماڈل کا نام ہے.`,
+          customTitle: 'دستی سیٹ اپ',
+          custom: 'خالی پیش سیٹ: URL ، ماڈل کا نام اور API کلید خود داخل کریں۔'
+        },
         name: 'نام',
         url: 'اینڈ پوائنٹ URL',
         needsKey: 'API کلید درکار ہے',
@@ -1173,7 +1212,13 @@ export const ur: TranslationSchema = {
       aiTag: '✦ اس سیاق و سباق میں AI',
       retryRequest: 'درخواست دوبارہ کریں',
       aiSettingsTitle: 'LLM ترتیبات',
-      aiSettingsAria: 'LLM ترتیبات کھولیں'
+      aiSettingsAria: 'LLM ترتیبات کھولیں',
+      speakOriginal: 'اصل کو بلند آواز سے پڑھیں',
+      speakTranslation: 'ترجمہ بلند آواز سے پڑھیں',
+      autoSpeakOriginalOn: 'اصل کے خود کار طریقے سے پڑھنے فعال ہے',
+      autoSpeakOriginalOff: 'اصل کے خود کار طریقے سے پڑھنے غیر فعال ہے',
+      autoSpeakTranslationOn: 'ترجمہ کے خود کار طریقے سے پڑھنے فعال ہے',
+      autoSpeakTranslationOff: 'ترجمہ کے خود کار طریقے سے پڑھنے غیر فعال ہے'
     },
     subtitleOverlay: {
       loading: 'سب ٹائٹلز لوڈ ہو رہے ہیں…',
@@ -3580,6 +3625,21 @@ export const ur: TranslationSchema = {
     wordsDescription: 'لفظ اس کے جملے کے ساتھ ساتھ ترجمہ کیا جاتا ہے. ترجمہ زیادہ درست ہے، لیکن سست.',
     segmentsTitle: 'سیاق و سباق کے ساتھ حصے',
     segmentsDescription: 'یہ طبقہ ہمسایہ طبقوں کے ساتھ مل کر ترجمہ کیا جاتا ہے۔ ترجمہ زیادہ درست ہے، لیکن سست.'
+  },
+  autoHint: {
+    title: 'متحرک اشارہ',
+    on: 'متحرک اشارہ فعال ہے',
+    off: 'متحرک اشارہ غیر فعال ہے',
+    description: 'جب کوئی لفظ سب ٹائٹلز میں فعال ہو جاتا ہے، تو ترجمہ کی شیٹ کھل جاتی ہے اور یہ لفظ بلند آواز میں پڑھا جاتا ہے۔ جب یہ لفظ بلند آواز میں پڑھا جاتا ہے تو ویڈیو کو روک دیا جاتا ہے۔',
+    enable: 'فعال کریں (سب ٹائٹلز میں 💡 بٹن بھی یہ کرتا ہے)',
+    disabledNote: 'متحرک اشارہ غیر فعال ہے. اسے سیکشن ہیڈر میں سوئچ کے ساتھ یا سب ٹائٹل پینل میں 💡 بٹن کے ساتھ فعال کریں۔',
+    study: 'وہ الفاظ جو آپ سیکھ رہے ہیں',
+    new: 'نئے الفاظ',
+    completed: 'سیکھے ہوئے الفاظ',
+    speakOriginal: 'اصل کو بلند آواز سے پڑھیں',
+    speakTranslation: 'ترجمہ بلند آواز سے پڑھیں',
+    speakAiHint: 'اے آئی اشارہ بلند آواز سے پڑھیں',
+    durationMs: 'اشارہ تقریر کے بغیر ڈسپلے وقت، ms'
   },
   reviewCard: {
     title: 'آپ کا جائزہ Slova بڑھنے میں مدد کرتا ہے',

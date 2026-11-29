@@ -1008,7 +1008,12 @@ export const si: TranslationSchema = {
         otherUsages: 'වෙනත් භාවිතයන්',
         tatoeba: 'ටටෝබා',
         tatoebaCount: 'ටැටෝබා උදාහරණ ගණන',
-        textExamplesCount: 'පෙළෙන් උදාහරණ ගණන (උපුටා දැක්වීම්)'
+        textExamplesCount: 'පෙළෙන් උදාහරණ ගණන (උපුටා දැක්වීම්)',
+        autoSpeakOriginal: 'මුල් පිටපත ස්වයංක් රීයව කියවනවා popup එක විවෘත වුනාම',
+        autoSpeakTranslation: 'පරිවර්තනය ස්වයංක් රීයව කියවන්න',
+        autoSpeakAiHint: 'පරිවර්තනය කිරීමෙන් පසු ස්වයංක් රීයව AI ඉඟිය හයියෙන් කියවන්න',
+        speechVolume: (percent: number) => `කථන පරිමාව: ${percent}%`,
+        speechVolumeA11y: 'කථන පරිමාව, %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const si: TranslationSchema = {
           label: 'ස්වයංක් රීය ස්ක් රෝල් කිරීමේ සාරාංශය',
           hint: 'ස්වයංක් රීය චලනය නැවත ක් රියාත්මක වීමට පෙර ලැයිස්තුව චලනය නොකර තත්පර කීයක් ගතවේද? 0  ඒක ආපහු දාන්න එපා',
           aria: 'ස්වයංක් රීය ස්ක් රෝල් කිරීමේ සාරාංශය, තත්පර',
+        },
+        seekOnWordPopup: {
+          label: 'වචනයක් ක්ලික් කළ විට වීඩියෝව ආපස්සට ගෙනයන්න',
+          hint: 'ක්ලික් කිරීමෙන් විශාල පරිවර්තන popup විවෘත වේ: වචනයේ ආරම්භයට (වචන කාල මුද්දර නොමැතිව — එහි කොටස ආරම්භ කිරීමට) හෝ වචනය සමඟ කොටස ආරම්භ කිරීමට. ඩයිනමික් ඉඟිය වීඩියෝව ආපස්සට ගෙනියන්නෙ නෑ',
+          off: 'ආපසු හැරවීමකින් තොරව',
+          word: 'වචනයේ ආරම්භයට',
+          segment: 'කොටසේ ආරම්භයට'
+        },
+        interactiveTranslation: {
+          label: 'අන්තර් ක් රියාකාරී පරිවර්තනය',
+          hint: 'පරිවර්තනයේ වචන අවධාරණය කර ඇත්තේ තත්වය අනුව ය. වචනයක් මත ක්ලික් කිරීමෙන් උත්පතන කවුළුවක් විවෘත වේ (ඔබේ මව් භාෂාවේ වචනය → ඔබ ඉගෙන ගන්නා භාෂාව)'
+        },
+        blurOriginal: {
+          label: 'මුල් උපසිරැසි අඳුරු කරන්න',
+          hint: 'ඔබ එය ක්ලික් කරන තුරු මුල් පෙළ නොපැහැදිලි වේ'
+        },
+        blurTranslation: {
+          label: 'පරිවර්තනය කළ උපසිරැසි අඳුරු කරන්න',
+          hint: 'ඔබ එය ක්ලික් කරන තුරු පරිවර්තනය පෙළ නොපැහැදිලි වේ'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const si: TranslationSchema = {
         presetLabel: 'සේවා සැකිල්ල',
         presetPlaceholder: 'ටෙම්ප්ලේට් එක',
         presetLocal: (a) => `${a} (දේශීය)`,
+        advanced: (model: string) => `උසස් සැකසුම් — ${model}`,
+        presetHints: {
+          local: 'සේවාදායකය මේ පරිගණකයේ ක් රියාත්මක විය යුතුයි. API යතුරක් අවශ් ය නැහැ.',
+          keyAt: (site: string) => `API යතුර ලබා ගන්න ${site}.`,
+          openrouter: 'එක API යතුරක් විවිධ සමාගම් වල ආකෘති වලට වැඩ කරනවා.',
+          anthropic: 'ඉල්ලීම් OpenAI අනුකූල API හරහා Anthropic හරහා යනවා.',
+          github: (scope: string, site: string) => `API යතුර Personal Access Token සමග ${scope} අවසරය (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `උසස් සැකසුම් වලදී, ${placeholder} වෙනුවට URL ඔබේ ගිණුම ID (${site}) කරන්න. API යතුර තමයි API token සහ Workers AI වලට පිවිසීම.`,
+          runModel: (command: string) => `ආකෘතිය ආරම්භ කරන්න: ${command}`,
+          lmstudio: (port: number) => `Local Server විවෘත කරන්න Developer ටැබ් එක, ${port} වරාය. ආකෘතිය කියන්නේ ඩවුන්ලෝඩ් කරපු ආකෘතියක නම.`,
+          llamacpp: (command: string, port: number) => `${command} ආරම්භ කරන්න (පෝට් ${port}). ඕනම මොඩල් නමක් වැඩ කරනවා.`,
+          jan: (port: number) => `Local API Server ක් රියාත්මක කරන්න Jan (පෝට් ${port}). ආකෘතිය කියන්නේ ඩවුන්ලෝඩ් කරපු ආකෘතියක නම.`,
+          customTitle: 'අතින් සකස් කිරීම',
+          custom: 'හිස් පෙර සැකසුම: URL, ආකෘති නාමය සහ API යතුර ඔබම ඇතුළත් කරන්න.'
+        },
         name: 'නම',
         url: 'අවසාන ස්ථානයේ URL එක',
         needsKey: 'API යතුර අවශ් යයි',
@@ -1173,7 +1212,13 @@ export const si: TranslationSchema = {
       aiTag: ' මෙම සන්දර්භය තුළ AI',
       retryRequest: 'නැවත උත්සාහ කිරීමේ ඉල්ලීම',
       aiSettingsTitle: 'LLM සැකසුම්',
-      aiSettingsAria: 'LLM විවෘත සැකසුම්'
+      aiSettingsAria: 'LLM විවෘත සැකසුම්',
+      speakOriginal: 'මුල් පිටපත ශබ්ද නගා කියවන්න',
+      speakTranslation: 'පරිවර්තනය ශබ්ද නගා කියවන්න',
+      autoSpeakOriginalOn: 'මුල් පිටපත ස්වයංක් රීයව කියවීම සක් රීයයි',
+      autoSpeakOriginalOff: 'මුල් පිටපත ස්වයංක් රීයව කියවීම අක් රීයයි',
+      autoSpeakTranslationOn: 'පරිවර්තනයේ ස්වයංක් රීය කියවීම සක් රීයයි',
+      autoSpeakTranslationOff: 'ස්වයංක් රීය පරිවර්තන කියවීම අක් රීයයි'
     },
     subtitleOverlay: {
       loading: 'උපසිරැසි පැටවීම...',
@@ -3580,6 +3625,21 @@ export const si: TranslationSchema = {
     wordsDescription: 'වචනය පරිවර්තනය කරන්නේ වාක් යය සමගයි. පරිවර්තනය වඩාත් නිවැරදි, නමුත් මන්දගාමී.',
     segmentsTitle: 'පසුබිම සහිත කොටස්',
     segmentsDescription: 'ඛණ්ඩය අසල්වැසි ඛණ්ඩ සමඟ පරිවර්තනය වේ. පරිවර්තනය වඩාත් නිවැරදි, නමුත් මන්දගාමී.'
+  },
+  autoHint: {
+    title: 'ක් රියාකාරී ඉඟිය',
+    on: 'ගතික ඉඟිය සක් රීයයි',
+    off: 'ඩයිනමික් ඉඟිය අක් රීයයි',
+    description: 'උපසිරැසිවල වචනයක් ක් රියාත්මක වන විට, පරිවර්තන පත් රය විවෘත වී එම වචනය ශබ්ද නගා කියවනු ලැබේ. මෙම වචනය ශබ්ද නගා කියවන අතරතුර වීඩියෝව නතර වේ.',
+    enable: 'සක් රීය කරන්න (උපුටා දැක්වීම්වල ඇති 💡 බොත්තමද මෙය කරයි)',
+    disabledNote: 'ඩයිනමික් ඉඟිය අක් රීයයි. කොටස් ශීර්ෂයේ ඇති ස්විචය හෝ උපසිරැසි පැනලයේ ඇති 💡 බොත්තම මගින් එය සක් රිය කරන්න.',
+    study: 'ඔබ ඉගෙන ගන්නා වචන',
+    new: 'නව වචන',
+    completed: 'ඉගෙන ගත් වචන',
+    speakOriginal: 'මුල් පිටපත ශබ්ද නගා කියවන්න',
+    speakTranslation: 'පරිවර්තනය ශබ්ද නගා කියවන්න',
+    speakAiHint: 'AI ඉඟිය හයියෙන් කියවන්න',
+    durationMs: 'ඉඟි දර්ශන කාලය කථනය නොමැතිව, ms'
   },
   reviewCard: {
     title: 'ඔබේ සමාලෝචනය Slova වර්ධනය කිරීමට උපකාරී වේ',

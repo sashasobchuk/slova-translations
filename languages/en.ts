@@ -1019,7 +1019,12 @@ export const en: TranslationSchema = {
         otherUsages: 'Other usages',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Number of Tatoeba examples',
-        textExamplesCount: 'Number of examples from text (subtitles)'
+        textExamplesCount: 'Number of examples from text (subtitles)',
+        autoSpeakOriginal: 'Read the original aloud automatically when the popup opens',
+        autoSpeakTranslation: 'Read the translation aloud automatically after it loads',
+        autoSpeakAiHint: 'Read the AI hint aloud automatically after the translation',
+        speechVolume: (percent: number) => `Speech volume: ${percent}%`,
+        speechVolumeA11y: 'Speech volume, %'
       },
       appearance: {
         presets: {
@@ -1098,6 +1103,25 @@ export const en: TranslationSchema = {
           label: 'Auto-scroll resume, s',
           hint: 'How many seconds without scrolling the list before auto-scroll turns back on. 0 — don\'t turn it back on',
           aria: 'Auto-scroll resume, seconds',
+        },
+        seekOnWordPopup: {
+          label: 'Move the video back when a word is clicked',
+          hint: 'When a click opens the large translation popup: to the start of the word (without word timestamps — to the start of its segment) or to the start of the segment with the word. The dynamic hint does not move the video back',
+          off: 'Without rewinding',
+          word: 'To the start of the word',
+          segment: 'To the start of the segment',
+        },
+        interactiveTranslation: {
+          label: 'Interactive translation',
+          hint: 'Words in the translation are highlighted by status. Clicking a word opens a popup (word in your native language → language you are learning)',
+        },
+        blurOriginal: {
+          label: 'Blur the original subtitles',
+          hint: 'The original text is blurred until you click it',
+        },
+        blurTranslation: {
+          label: 'Blur the translated subtitles',
+          hint: 'The translated text is blurred until you click it',
         }
       },
       llmApi: {
@@ -1109,6 +1133,21 @@ export const en: TranslationSchema = {
         presetLabel: 'Service template',
         presetPlaceholder: 'Template…',
         presetLocal: (a) => `${a} (local)`,
+        advanced: (model: string) => `Advanced settings — ${model}`,
+        presetHints: {
+          local: 'The server must run on this computer. No API key is needed.',
+          keyAt: (site: string) => `Get the API key at ${site}.`,
+          openrouter: 'One API key works for models from different companies.',
+          anthropic: 'Requests go through the OpenAI-compatible API of Anthropic.',
+          github: (scope: string, site: string) => `The API key is a Personal Access Token with the ${scope} permission (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `In the advanced settings, replace ${placeholder} in the URL with your account ID (${site}). The API key is an API token with access to Workers AI.`,
+          runModel: (command: string) => `Start the model: ${command}`,
+          lmstudio: (port: number) => `Turn on Local Server (the Developer tab), port ${port}. The model is the name of a downloaded model.`,
+          llamacpp: (command: string, port: number) => `Start ${command} (port ${port}). Any model name works.`,
+          jan: (port: number) => `Turn on Local API Server in Jan (port ${port}). The model is the name of a downloaded model.`,
+          customTitle: 'Manual setup',
+          custom: 'Empty preset: enter the URL, the model name and the API key yourself.',
+        },
         name: 'Name',
         url: 'Endpoint URL',
         needsKey: 'API key required',
@@ -1184,7 +1223,13 @@ export const en: TranslationSchema = {
       aiTag: '✦ AI in this context',
       retryRequest: 'Retry request',
       aiSettingsTitle: 'LLM settings',
-      aiSettingsAria: 'Open LLM settings'
+      aiSettingsAria: 'Open LLM settings',
+      speakOriginal: 'Read the original aloud',
+      speakTranslation: 'Read the translation aloud',
+      autoSpeakOriginalOn: 'Automatic reading of the original is enabled',
+      autoSpeakOriginalOff: 'Automatic reading of the original is disabled',
+      autoSpeakTranslationOn: 'Automatic reading of the translation is enabled',
+      autoSpeakTranslationOff: 'Automatic reading of the translation is disabled'
     },
     subtitleOverlay: {
       loading: 'Loading subtitles…',
@@ -3591,6 +3636,21 @@ export const en: TranslationSchema = {
     wordsDescription: 'The word is translated together with its sentence. The translation is more accurate, but slower.',
     segmentsTitle: 'Segments with context',
     segmentsDescription: 'The segment is translated together with neighboring segments. The translation is more accurate, but slower.',
+  },
+  autoHint: {
+    title: 'Dynamic hint',
+    on: 'The dynamic hint is enabled',
+    off: 'The dynamic hint is disabled',
+    description: 'When a word becomes active in the subtitles, the translation sheet opens and the word is read aloud. The video is paused while the word is read aloud.',
+    enable: 'Enable (the 💡 button in the subtitles also does this)',
+    disabledNote: 'The dynamic hint is disabled. Enable it with the switch in the section header or with the 💡 button in the subtitle panel.',
+    study: 'Words you are learning',
+    new: 'New words',
+    completed: 'Learned words',
+    speakOriginal: 'Read the original aloud',
+    speakTranslation: 'Read the translation aloud',
+    speakAiHint: 'Read the AI hint aloud',
+    durationMs: 'Hint display time without speech, ms',
   },
   reviewCard: {
     title: 'Your review helps Slova grow',

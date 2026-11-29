@@ -1024,7 +1024,12 @@ export const fil: TranslationSchema = {
         otherUsages: 'Iba pang paggamit',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Bilang ng mga halimbawa ng Tatoeba',
-        textExamplesCount: 'Bilang ng mga halimbawa mula sa teksto (subtitle)'
+        textExamplesCount: 'Bilang ng mga halimbawa mula sa teksto (subtitle)',
+        autoSpeakOriginal: 'Basahin ang orihinal na malakas na awtomatikong kapag ang popup ay bubukas',
+        autoSpeakTranslation: 'Basahin ang pagsasalin nang malakas na awtomatikong pagkatapos ito load',
+        autoSpeakAiHint: 'Basahin ang AI pahiwatig nang malakas na awtomatikong pagkatapos ng pagsasalin',
+        speechVolume: (percent: number) => `Volume ng pananalita: ${percent}%`,
+        speechVolumeA11y: 'Volume ng pananalita, %'
       },
       appearance: {
         presets: {
@@ -1103,6 +1108,25 @@ export const fil: TranslationSchema = {
           label: 'Pagbabalik ng auto-scroll, s',
           hint: 'Ilang segundo na walang pag-scroll sa listahan bago bumalik ang auto-scroll. 0 — huwag ibalik',
           aria: 'Pagbabalik ng auto-scroll, segundo',
+        },
+        seekOnWordPopup: {
+          label: 'Ilipat ang video pabalik kapag ang isang salita ay naka-click',
+          hint: 'Kapag ang isang pag-click ay nagbubukas ng malaking pagsasalin popup: sa simula ng salita (nang walang salita timestamps — sa simula ng segment nito) o sa simula ng segment na may salita. Ang dynamic hint ay hindi ilipat ang video pabalik',
+          off: 'Walang pag-rewind',
+          word: 'Sa simula ng salita',
+          segment: 'Sa simula ng segment'
+        },
+        interactiveTranslation: {
+          label: 'Interaktif na pagsasalin',
+          hint: 'Ang mga salita sa salin ay naka-highlight ayon sa katayuan. Ang pag-click sa isang salita ay magbubukas ng isang popup (salita sa iyong katutubong wika → wika na iyong natututo)'
+        },
+        blurOriginal: {
+          label: 'I-blur ang orihinal na mga subtitle',
+          hint: 'Ang orihinal na teksto ay blurred hanggang sa i-click mo ito'
+        },
+        blurTranslation: {
+          label: 'I-blur ang isinalin na mga subtitle',
+          hint: 'Ang isinalin na teksto ay blurred hanggang sa i-click mo ito'
         }
       },
       llmApi: {
@@ -1114,6 +1138,21 @@ export const fil: TranslationSchema = {
         presetLabel: 'Template ng serbisyo',
         presetPlaceholder: 'Template…',
         presetLocal: (a) => `${a} (lokal)`,
+        advanced: (model: string) => `Advanced na mga setting — ${model}`,
+        presetHints: {
+          local: 'Ang server ay dapat tumakbo sa computer na ito. Hindi kinakailangan ang API key.',
+          keyAt: (site: string) => `Kumuha ng API key sa ${site}.`,
+          openrouter: 'Ang isang API key ay gumagana para sa mga modelo mula sa iba\'t ibang mga kumpanya.',
+          anthropic: 'Ang mga kahilingan ay dumaan sa OpenAI-compatible API ng Anthropic.',
+          github: (scope: string, site: string) => `Ang API key ay isang Personal Access Token na may ${scope} pahintulot (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `Sa mga advanced na setting, palitan ang ${placeholder} sa URL sa iyong account ID (${site}). Ang API key ay isang API token na may access sa Workers AI.`,
+          runModel: (command: string) => `Simulan ang modelo: ${command}`,
+          lmstudio: (port: number) => `I-on ang Local Server (ang Developer tab), port ${port}. Ang modelo ay ang pangalan ng isang na-download na modelo.`,
+          llamacpp: (command: string, port: number) => `Magsimula ${command} (port ${port}). Anumang pangalan ng modelo ay gumagana.`,
+          jan: (port: number) => `I-on ang Local API Server sa Jan (port ${port}). Ang modelo ay ang pangalan ng isang na-download na modelo.`,
+          customTitle: 'Manual na pagsasaayos',
+          custom: 'Empty preset: ipasok ang URL, ang pangalan ng modelo at ang API key sa iyong sarili.'
+        },
         name: 'Pangalan',
         url: 'URL ng endpoint',
         needsKey: 'Kailangan ng API key',
@@ -1189,7 +1228,13 @@ export const fil: TranslationSchema = {
       aiTag: '✦ AI sa kontekstong ito',
       retryRequest: 'Ulitin ang request',
       aiSettingsTitle: 'Mga setting ng LLM',
-      aiSettingsAria: 'Buksan ang mga setting ng LLM'
+      aiSettingsAria: 'Buksan ang mga setting ng LLM',
+      speakOriginal: 'Basahin nang malakas ang orihinal',
+      speakTranslation: 'Basahin nang malakas ang salin',
+      autoSpeakOriginalOn: 'Awtomatikong pagbabasa ng orihinal ay pinagana',
+      autoSpeakOriginalOff: 'Ang awtomatikong pagbabasa ng orihinal ay hindi pinagana',
+      autoSpeakTranslationOn: 'Awtomatikong pagbabasa ng pagsasalin ay pinagana',
+      autoSpeakTranslationOff: 'Awtomatikong pagbabasa ng pagsasalin ay hindi pinagana'
     },
     subtitleOverlay: {
       loading: 'Naglo-load ng mga subtitle…',
@@ -3588,6 +3633,21 @@ export const fil: TranslationSchema = {
     wordsDescription: 'Isinasalin ang salita kasama ang pangungusap nito. Mas tumpak ang salin, pero mas mabagal.',
     segmentsTitle: 'Mga segment na may konteksto',
     segmentsDescription: 'Isinasalin ang segment kasama ang mga katabing segment. Mas tumpak ang salin, pero mas mabagal.',
+  },
+  autoHint: {
+    title: 'Dinamikong pahiwatig',
+    on: 'Pinapayagan ang dynamic hint',
+    off: 'Ang dynamic hint ay naka-disable',
+    description: 'Kapag active ang isang salita sa mga subtitle, bubuksan ang sheet ng pagsasalin at binabasa nang malakas ang salita. Ang video ay pinahinto habang binabasa nang malakas ang salita.',
+    enable: 'I-enable (ang 💡 na pindutan sa mga subtitle ay ginagawa din ito)',
+    disabledNote: 'Ang dinamikong pahiwatig ay naka-disable. I-enable ito sa pamamagitan ng switch sa header ng seksyon o sa pamamagitan ng 💡 na pindutan sa subtitle panel.',
+    study: 'Mga salita na iyong natutunan',
+    new: 'Mga bagong salita',
+    completed: 'Natutunan na mga salita',
+    speakOriginal: 'Basahin nang malakas ang orihinal',
+    speakTranslation: 'Basahin nang malakas ang salin',
+    speakAiHint: 'Basahin ang AI hint nang malakas',
+    durationMs: 'Hint oras ng pagpapakita nang walang pagsasalita, ms'
   },
   reviewCard: {
     title: 'Tinutulungan ng review mo na lumago ang Slova',

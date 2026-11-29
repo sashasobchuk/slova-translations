@@ -1008,7 +1008,12 @@ export const lv: TranslationSchema = {
         otherUsages: 'Citi lietojumi',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Tatoeba piemēru skaits',
-        textExamplesCount: 'Teksta piemēru skaits (subtitri)'
+        textExamplesCount: 'Teksta piemēru skaits (subtitri)',
+        autoSpeakOriginal: 'Lasīt oriģināls skaļi automātiski, kad popup atveras',
+        autoSpeakTranslation: 'Lasīt tulkojumu skaļi automātiski pēc tā uzlādē',
+        autoSpeakAiHint: 'Lasīt AI hint skaļi automātiski pēc tulkošanas',
+        speechVolume: (percent: number) => `Runāšanas apjoms: ${percent}%`,
+        speechVolumeA11y: 'Runāšanas apjoms, %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const lv: TranslationSchema = {
           label: 'Automātiski pārlūkojams CV, s',
           hint: 'Cik sekundes, nešķērsojot sarakstu, pirms atsāk automātiskā skrellēšana. 0  neizslēdzat to atpakaļ',
           aria: 'Automatiska pārlūkošana, sekundes',
+        },
+        seekOnWordPopup: {
+          label: 'Pārvietojiet video atpakaļ, kad ir klikšķis uz vārdu',
+          hint: 'Kad klikšķis atver lielu tulkojuma popup: uz vārda sākumu (bez vārda laika zīmogiem — uz tā segmenta sākumu) vai uz segmenta sākumu ar vārdu. Dinamiskā piezīme nenovērš video atpakaļ',
+          off: 'bez atpakaļsavienojuma',
+          word: 'Uz vārda sākumu',
+          segment: 'Līdz segmenta sākumam'
+        },
+        interactiveTranslation: {
+          label: 'Interaktīvs tulkojums',
+          hint: 'Vārdi tulkojumā ir uzsvērti pēc statusa. Klikšķinot uz vārdu, tiek atvērts izkliedētājs (vārds jūsu dzimtā valodā → valoda, ko jūs mācāties)'
+        },
+        blurOriginal: {
+          label: 'Nešķīst oriģinālo subtitrus',
+          hint: 'Oriģinālais teksts ir neskaidrs, kamēr jūs noklikšķiniet uz to'
+        },
+        blurTranslation: {
+          label: 'Neskaidri tulkoti subtitri',
+          hint: 'Tulkots teksts ir neskaidrs, kamēr jūs noklikšķiniet uz to'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const lv: TranslationSchema = {
         presetLabel: 'Pakalpojuma veidne',
         presetPlaceholder: 'Šablona...',
         presetLocal: (a) => `${a} (vietējais)`,
+        advanced: (model: string) => `Augstākās iestatījumi — ${model}`,
+        presetHints: {
+          local: 'Servers darbojas šajā datorā. Nav nepieciešama API atslēga.',
+          keyAt: (site: string) => `Sazinieties ar API atslēgu ${site}.`,
+          openrouter: 'Viena API atslēga darbojas dažādu uzņēmumu modeļiem.',
+          anthropic: 'Pieprasījumi tiek nosūtīti caur OpenAI-kompatibīgo Anthropic API.',
+          github: (scope: string, site: string) => `API atslēga ir Personal Access Token ar ${scope} atļauju (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `Uzlabojot iestatījumus, ${placeholder} URL ievietojiet savā kontā ID (${site}). API atslēga ir API token ar piekļuvi Workers AI.`,
+          runModel: (command: string) => `Sākt modeli: ${command}`,
+          lmstudio: (port: number) => `Izslēdz Local Server Developer kartes, ${port} ostas. Modelis ir lejupielādētā modeļa nosaukums.`,
+          llamacpp: (command: string, port: number) => `Starts ${command} (port ${port}). Izmantojiet jebkuru modeļa nosaukumu.`,
+          jan: (port: number) => `Local API Server ieslēgt Jan (port ${port}). Modelis ir lejupielādētā modeļa nosaukums.`,
+          customTitle: 'Manuāla uzstādīšana',
+          custom: 'Pilna priekšnosacījums: ievadiet URL, modeļa nosaukumu un API atslēgu pats.'
+        },
         name: 'Nosaukums',
         url: 'Galvenā punkta URL',
         needsKey: 'Vajadzīga API atslēga',
@@ -1173,7 +1212,13 @@ export const lv: TranslationSchema = {
       aiTag: ' AI šajā kontekstā',
       retryRequest: 'Atkārtošanas pieprasījums',
       aiSettingsTitle: 'LLM iestatījumi',
-      aiSettingsAria: 'LLM Atvērtas iestatījumi'
+      aiSettingsAria: 'LLM Atvērtas iestatījumi',
+      speakOriginal: 'Izlasīt oriģinālu skaļi',
+      speakTranslation: 'Lasīt tulkojumu skaļi',
+      autoSpeakOriginalOn: 'Automātiska oriģināla lasīšana ir aktivizēta',
+      autoSpeakOriginalOff: 'Automatiskais oriģināla lasīšana ir izslēgta',
+      autoSpeakTranslationOn: 'Automatiska tulkojuma lasīšana ir aktivizēta',
+      autoSpeakTranslationOff: 'Automatiskais tulkojuma lasīšana ir izslēgta'
     },
     subtitleOverlay: {
       loading: 'Atslēgas vārdi:',
@@ -3580,6 +3625,21 @@ export const lv: TranslationSchema = {
     wordsDescription: 'Šis vārds tiek tulkots kopā ar savu teikumu. Iztulkojums ir precīzāks, bet lēnāks.',
     segmentsTitle: 'Segmenti ar kontekstu',
     segmentsDescription: 'Segmentu pārtulko kopā ar kaimiņsegmentiem. Iztulkojums ir precīzāks, bet lēnāks.'
+  },
+  autoHint: {
+    title: 'Dinamiskais norādījums',
+    on: 'Dinamiskais norādījums ir aktivizēts',
+    off: 'Dinamiskais norādījums ir izslēgts',
+    description: 'Kad tekstā aktivizējas kāds vārds, tiek atvērta tulkojuma lapa, un tas tiek lasīts skaļi. Video tiek pausts, kamēr vārds tiek lasīts skaļi.',
+    enable: 'Aktivizēt (💡 nots subtitros arī to dara)',
+    disabledNote: 'Dinamiskais norādījums ir izslēgts. To aktivizē ar svītru iedaļas virsrakstā vai ar 💡 pogu teksta apakšnodaļā.',
+    study: 'Vārdi, ko mācījieties',
+    new: 'Jaunie vārdi',
+    completed: 'Apmācīti vārdi',
+    speakOriginal: 'Izlasīt oriģinālu skaļi',
+    speakTranslation: 'Lasīt tulkojumu skaļi',
+    speakAiHint: 'Lasīt AI piezīmi skaļi',
+    durationMs: 'Hint displeja laiks bez runas, ms'
   },
   reviewCard: {
     title: 'Jūsu pārskats palīdz Slova augt',

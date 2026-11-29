@@ -1008,7 +1008,12 @@ export const eu: TranslationSchema = {
         otherUsages: 'Beste erabilera batzuk',
         tatoeba: 'Tatoeba (euskaraz)',
         tatoebaCount: 'Tatoebako adibideen kopurua',
-        textExamplesCount: 'Testu bateko adibide kopurua (azpidatziak)'
+        textExamplesCount: 'Testu bateko adibide kopurua (azpidatziak)',
+        autoSpeakOriginal: 'Irakurri jatorrizko ozen automatikoki popup-a irekitzen denean',
+        autoSpeakTranslation: 'Irakurri berariaz itzulpena kargatzen ondoren automatikoki',
+        autoSpeakAiHint: 'Irakurri AI oihartzuna altuera automatikoki itzulpen ondoren',
+        speechVolume: (percent: number) => `Hizketaren bolumena: ${percent}%`,
+        speechVolumeA11y: 'Hizketaren bolumena, %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const eu: TranslationSchema = {
           label: 'Auto-gurutzaketa aurrerapena, s',
           hint: 'Zerrendan zenbat segundo jarraitu eta gero aktibatzen da? Ez piztu berriz',
           aria: 'Auto-gurutzaketa curriculuma, segundoak',
+        },
+        seekOnWordPopup: {
+          label: 'Bideoa atzerantz mugitu hitz bat sakatzean',
+          hint: 'Botoi batean klik eginez gero, itzulpen irekiera handiagoa irekiko da: hitzaren hasierara (hitz denbora-markarik gabe — bere segmentuaren hasierara) edo hitzarekin segmentuaren hasierara. Gako dinamikoak ez du atzera egiten bideoan',
+          off: 'Atzera bota gabe',
+          word: 'Hitzaren hasieran',
+          segment: 'Segmentuaren hasierara'
+        },
+        interactiveTranslation: {
+          label: 'Itzulpen interaktiboa',
+          hint: 'Itzulpenean hitzak egoeraren arabera nabarmentzen dira. Hitz bat sakatzean, pop-up bat irekitzen da (zure ama hizkuntzako hitz bat da → ikasten ari zaren hizkuntza)'
+        },
+        blurOriginal: {
+          label: 'Hasierako azpitituluak',
+          hint: 'Jatorrizko testua hautsita dago klik egin arte'
+        },
+        blurTranslation: {
+          label: 'Ezabatu hiztegia',
+          hint: 'Itzulpena tolestuta dago, klikatu arte'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const eu: TranslationSchema = {
         presetLabel: 'Zerbitzuaren txantiloi bat',
         presetPlaceholder: 'Txantiloiak',
         presetLocal: (a) => `${a} (ingelesez)`,
+        advanced: (model: string) => `Ezarpen aurreratuak — ${model}`,
+        presetHints: {
+          local: 'Zerbitzaria ordenagailu honetan egongo da. Ez da beharrezkoa API gakoa.',
+          keyAt: (site: string) => `Lortu API gakoa ${site}.`,
+          openrouter: 'API gako batek enpresa desberdinetako ereduentzat funtzionatzen du.',
+          anthropic: 'Eskaerak OpenAI-rekin bateragarri den Anthropic APItik igarotzen dira.',
+          github: (scope: string, site: string) => `API gakoa Personal Access Token da ${scope} baimenarekin (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `Ezarpen aurreratuetan, ${placeholder} ordeztu URL zure kontuarekin ID (${site}). API gakoa API token bat da Workers AIra sarbidea duena.`,
+          runModel: (command: string) => `Hasi ereduarekin: ${command}`,
+          lmstudio: (port: number) => `Piztu Local Server Developer fitxa, ${port} portuan. Ereduak deskargatutako eredu baten izena da.`,
+          llamacpp: (command: string, port: number) => `Hasi ${command} (jatorrizko ${port}). Modelo guztiek balio dute.`,
+          jan: (port: number) => `Piztu Local API Server Jan (port ${port}). Ereduak deskargatutako eredu baten izena da.`,
+          customTitle: 'Eskuko konfigurazioa',
+          custom: 'Hutsik aurrez ezarritakoa: sartu URL, ereduaren izena eta API gakoa zeuk.'
+        },
         name: 'Izena',
         url: 'Bukaeraren URLa',
         needsKey: 'API gakoa beharrezkoa da',
@@ -1173,7 +1212,13 @@ export const eu: TranslationSchema = {
       aiTag: ' IA testuinguru honetan',
       retryRequest: 'Berriz saiatzeko eskaera',
       aiSettingsTitle: 'LLM Doitzeak',
-      aiSettingsAria: 'LLM Ireki ezarpenak'
+      aiSettingsAria: 'LLM Ireki ezarpenak',
+      speakOriginal: 'Irakurri ozen',
+      speakTranslation: 'Irakurri ozen',
+      autoSpeakOriginalOn: 'Jatorrizkoaren irakurketa automatikoa aktibatua',
+      autoSpeakOriginalOff: 'Jatorrizkoaren irakurketa automatikoa desaktibatuta dago',
+      autoSpeakTranslationOn: 'Itzulpenaren irakurketa automatikoa aktibatzen da',
+      autoSpeakTranslationOff: 'Itzulpenaren irakurketa automatikoa desaktibatuta dago'
     },
     subtitleOverlay: {
       loading: 'Azpitituluak:',
@@ -3580,6 +3625,21 @@ export const eu: TranslationSchema = {
     wordsDescription: 'Hitza bere esaldiarekin batera itzuli behar da. Itzulpena zuzena da, baina motelagoa da.',
     segmentsTitle: 'Segmentuak testuinguruarekin',
     segmentsDescription: 'Segmentuak alboko segmentuekin batera itzultzen da. Itzulpena zuzena da, baina motelagoa da.'
+  },
+  autoHint: {
+    title: 'Iradokizun dinamikoa',
+    on: 'Iradokizun dinamikoa aktibatuta dago',
+    off: 'Ez dago iradokizun dinamikorik',
+    description: 'Hitz bat azpitituluetan aktibatzen denean, itzulpen orria irekitzen da eta hitz hori ozen irakurtzen da. Bideoa gelditzen da hitz hori ozen irakurtzen den bitartean.',
+    enable: 'Bultzatu (azpitituluetako 💡 botoiak ere hori egiten du)',
+    disabledNote: 'Argindar dinamika itzalita dago. Aktibatu atalburuan dagoen etengailuarekin edo azpitituluen panelaren 💡 botoiarekin.',
+    study: 'Ikasten ari zaren hitzak',
+    new: 'Hitz berriak',
+    completed: 'Ikasitako hitzak',
+    speakOriginal: 'Irakurri ozen',
+    speakTranslation: 'Irakurri ozen',
+    speakAiHint: 'Irakurri ozen',
+    durationMs: 'Hitzik gabeko iradokizun denbora, ms'
   },
   reviewCard: {
     title: 'Zure berrikuspena lagungarria da Slova',

@@ -1008,7 +1008,12 @@ export const yue: TranslationSchema = {
         otherUsages: '其他用途',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Tatoeba 範例數量',
-        textExamplesCount: '文字嘅例子數量 (字幕)'
+        textExamplesCount: '文字嘅例子數量 (字幕)',
+        autoSpeakOriginal: '當彈出窗口打開時,自動大聲讀出原件',
+        autoSpeakTranslation: '當程式加載之後,自動大聲閱讀翻譯',
+        autoSpeakAiHint: '譯完之後,自動讀出人工智能提示',
+        speechVolume: (percent: number) => `演講音量: ${percent}%`,
+        speechVolumeA11y: '發言量,百分比'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const yue: TranslationSchema = {
           label: '自动滚动简历,s',
           hint: '幾秒之後 自動覽器會重新啟動 0 唔好再開',
           aria: '自动滚动简历,秒',
+        },
+        seekOnWordPopup: {
+          label: '當你點擊某個詞語時,將影片移到後面',
+          hint: '點擊一下會打開大型翻譯彈出窗口:到單詞嘅開始 (無單詞時間—到段落嘅開始) 或者到包含單詞嘅段落嘅開始. 動態提示不會將影片移動回去',
+          off: '唔包括回',
+          word: '字嘅開始',
+          segment: '到段落嘅開始'
+        },
+        interactiveTranslation: {
+          label: '互動翻譯',
+          hint: '翻譯裡邊嘅詞語按地位被強調. 點擊一個字會打開一個彈出窗口 (你的母語單詞 → 你正在學習的語言)'
+        },
+        blurOriginal: {
+          label: '模糊原始字幕',
+          hint: '原文會變模糊,直到你點擊它'
+        },
+        blurTranslation: {
+          label: '模糊翻譯字幕',
+          hint: '文字會變模糊,直到你點擊它'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const yue: TranslationSchema = {
         presetLabel: '服務模板',
         presetPlaceholder: '模板...',
         presetLocal: (a) => `${a} (本地)`,
+        advanced: (model: string) => `進階設定 — ${model}`,
+        presetHints: {
+          local: '個伺服器必須喺呢台電腦上運行. 唔需要任何 API 密碼.',
+          keyAt: (site: string) => `喺 ${site} 获取 API 密钥`,
+          openrouter: '一個 API 密碼適用於不同公司嘅模型.',
+          anthropic: '要求通過OpenAI 同 Anthropic 相容嘅API.',
+          github: (scope: string, site: string) => `API 關鍵係 Personal Access Token 帶有 ${scope} 權限 (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `喺進階設定,將 ${placeholder} 替換為 URL 以你自己的帳號 ID (${site}). API 密钥是 API token 可以访问 Workers AI.`,
+          runModel: (command: string) => `開始模型:${command}`,
+          lmstudio: (port: number) => `Local Server 打開 Developer 標籤, ${port} 端口 模型系下載模型的名字.`,
+          llamacpp: (command: string, port: number) => `開始${command} (端口${port}). 任何一個模型都可以用.`,
+          jan: (port: number) => `喺 Local API Server 中開啟 Jan (端口 ${port}). 模型系下載模型的名字.`,
+          customTitle: '手動設定',
+          custom: '空預設:你自己輸入 URL,模型名稱同埋 API 密碼.'
+        },
         name: '姓名',
         url: '終端網址',
         needsKey: '需要API密碼',
@@ -1173,7 +1212,13 @@ export const yue: TranslationSchema = {
       aiTag: ' 呢個背景下,AI',
       retryRequest: '重試要求',
       aiSettingsTitle: 'LLM 設定',
-      aiSettingsAria: 'LLM 開啟設定'
+      aiSettingsAria: 'LLM 開啟設定',
+      speakOriginal: '請大聲讀出原文',
+      speakTranslation: '大聲讀出翻譯',
+      autoSpeakOriginalOn: '啟用自動閱讀原件',
+      autoSpeakOriginalOff: '已關閉自動閱讀原件',
+      autoSpeakTranslationOn: '啟用自動閱讀翻譯',
+      autoSpeakTranslationOff: '已關閉自動閱讀翻譯'
     },
     subtitleOverlay: {
       loading: '中文字幕加载...',
@@ -3580,6 +3625,21 @@ export const yue: TranslationSchema = {
     wordsDescription: '呢個詞同同一個句子一齊翻譯. 翻譯更加準確,但速度更慢.',
     segmentsTitle: '有上下文嘅段落',
     segmentsDescription: '個段同相連嘅段一齊被翻譯. 翻譯更加準確,但速度更慢.'
+  },
+  autoHint: {
+    title: '動態提示',
+    on: '動態提示已啟用',
+    off: '動態提示已關閉',
+    description: '當字母嘅字幕加咗一個詞語 翻译頁面會打開,個字母就會被大聲讀出 影片會暫停,而字母會被大聲讀出',
+    enable: '啟用 (字幕嘅 💡 按都會咁樣做)',
+    disabledNote: '動態提示已關閉. 請通過標題標籤嘅開關或者標題欄位嘅 💡 按啟動.',
+    study: '你學緊嘅詞語',
+    new: '新嘅文字',
+    completed: '學到嘅詞語',
+    speakOriginal: '請大聲讀出原文',
+    speakTranslation: '大聲讀出翻譯',
+    speakAiHint: '大聲讀出人工智能提示',
+    durationMs: '提示顯示時間無話語, ms'
   },
   reviewCard: {
     title: '你嘅評論有助於 Slova 成長',

@@ -1020,7 +1020,12 @@ export const vi: TranslationSchema = {
         otherUsages: 'Cách dùng khác',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Số lượng ví dụ Tatoeba',
-        textExamplesCount: 'Số ví dụ từ văn bản (phụ đề)'
+        textExamplesCount: 'Số ví dụ từ văn bản (phụ đề)',
+        autoSpeakOriginal: 'Đọc bản gốc một cách tự động khi cửa sổ bật lên mở',
+        autoSpeakTranslation: 'Đọc bản dịch to tự động sau khi tải',
+        autoSpeakAiHint: 'Đọc AI gợi ý to tự động sau khi dịch',
+        speechVolume: (percent: number) => `Tiếng nói: ${percent}%`,
+        speechVolumeA11y: 'Khối lượng giọng nói, %'
       },
       appearance: {
         presets: {
@@ -1099,6 +1104,25 @@ export const vi: TranslationSchema = {
           label: 'Tự cuộn tiếp tục sau, giây',
           hint: 'Sau bao nhiêu giây không cuộn danh sách thì tự cuộn bật lại. 0 — không bật lại',
           aria: 'Tự cuộn tiếp tục sau, giây',
+        },
+        seekOnWordPopup: {
+          label: 'Di chuyển video trở lại khi một từ được nhấp',
+          hint: 'Khi một cú nhấp chuột mở ra cửa sổ bật lên dịch lớn: đến đầu từ (không có dấu thời gian từ — đến đầu phân đoạn của nó) hoặc đến đầu phân đoạn với từ. Các gợi ý động không di chuyển video trở lại',
+          off: 'Không cuộn lại',
+          word: 'Để bắt đầu từ',
+          segment: 'Cho đến khi bắt đầu đoạn'
+        },
+        interactiveTranslation: {
+          label: 'Dịch tương tác',
+          hint: 'Các từ trong bản dịch được làm nổi bật theo vị trí. Nhấp vào một từ sẽ mở một cửa sổ bật lên (từ trong ngôn ngữ mẹ đẻ của bạn → ngôn ngữ bạn đang học)'
+        },
+        blurOriginal: {
+          label: 'Mờ các phụ đề gốc',
+          hint: 'Văn bản gốc bị mờ cho đến khi bạn nhấp vào nó'
+        },
+        blurTranslation: {
+          label: 'Mờ các phụ đề được dịch',
+          hint: 'Các văn bản được dịch là mờ cho đến khi bạn nhấp vào nó'
         }
       },
       llmApi: {
@@ -1110,6 +1134,21 @@ export const vi: TranslationSchema = {
         presetLabel: 'Mẫu dịch vụ',
         presetPlaceholder: 'Mẫu…',
         presetLocal: (a) => `${a} (cục bộ)`,
+        advanced: (model: string) => `Cài đặt nâng cao — ${model}`,
+        presetHints: {
+          local: 'Máy chủ phải chạy trên máy tính này. Không cần khóa API.',
+          keyAt: (site: string) => `Lấy khóa API tại ${site}.`,
+          openrouter: 'Một khóa API hoạt động cho các mô hình từ các công ty khác nhau.',
+          anthropic: 'Các yêu cầu đi qua API tương thích OpenAI của Anthropic.',
+          github: (scope: string, site: string) => `Khóa API là Personal Access Token với quyền ${scope} (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `Trong cài đặt nâng cao, thay thế ${placeholder} trong URL bằng tài khoản của bạn ID (${site}). Chìa khóa API là API token với quyền truy cập vào Workers AI.`,
+          runModel: (command: string) => `Bắt đầu mô hình: ${command}`,
+          lmstudio: (port: number) => `Bật Local Server (tab Developer), cổng ${port}. Mô hình là tên của một mô hình được tải xuống.`,
+          llamacpp: (command: string, port: number) => `Bắt đầu ${command} (port ${port}). Tên mẫu nào cũng được.`,
+          jan: (port: number) => `Bật Local API Server trong Jan (port ${port}). Mô hình là tên của một mô hình được tải xuống.`,
+          customTitle: 'Cài đặt thủ công',
+          custom: 'Đặt sẵn trống: tự nhập URL, tên mô hình và khóa API.'
+        },
         name: 'Tên',
         url: 'URL điểm cuối',
         needsKey: 'Cần khóa API',
@@ -1186,7 +1225,13 @@ export const vi: TranslationSchema = {
       aiTag: '✦ AI trong ngữ cảnh này',
       retryRequest: 'Thử lại yêu cầu',
       aiSettingsTitle: 'Cài đặt LLM',
-      aiSettingsAria: 'Mở cài đặt LLM'
+      aiSettingsAria: 'Mở cài đặt LLM',
+      speakOriginal: 'Đọc to bản gốc',
+      speakTranslation: 'Đọc bản dịch lên',
+      autoSpeakOriginalOn: 'Tự động đọc bản gốc được kích hoạt',
+      autoSpeakOriginalOff: 'Tự động đọc bản gốc bị vô hiệu hóa',
+      autoSpeakTranslationOn: 'Đọc tự động của bản dịch được kích hoạt',
+      autoSpeakTranslationOff: 'Tự động đọc của bản dịch bị vô hiệu hóa'
     }, subtitleOverlay: {
       loading: 'Đang tải phụ đề…',
       errorPrefix: 'Lỗi',
@@ -3584,6 +3629,21 @@ export const vi: TranslationSchema = {
     wordsDescription: 'Từ được dịch cùng với câu. Bản dịch chính xác hơn nhưng chậm hơn.',
     segmentsTitle: 'Đoạn kèm ngữ cảnh',
     segmentsDescription: 'Đoạn được dịch cùng với các đoạn lân cận. Bản dịch chính xác hơn nhưng chậm hơn.',
+  },
+  autoHint: {
+    title: 'Dấu hiệu động',
+    on: 'Đánh dấu động được kích hoạt',
+    off: 'Dấu hiệu động bị vô hiệu hóa',
+    description: 'Khi một từ hoạt động trong phụ đề, trang dịch sẽ mở ra và từ đó sẽ được đọc to. Video được tạm dừng trong khi từ được đọc to.',
+    enable: 'Kích hoạt (nút 💡 trong phụ đề cũng làm điều này)',
+    disabledNote: 'Dấu hiệu năng động bị vô hiệu hóa. Kích hoạt nó bằng công tắc trong tiêu đề phần hoặc bằng nút 💡 trong bảng phụ đề.',
+    study: 'Những từ bạn đang học',
+    new: 'Những từ mới',
+    completed: 'Những từ đã học',
+    speakOriginal: 'Đọc to bản gốc',
+    speakTranslation: 'Đọc bản dịch lên',
+    speakAiHint: 'Đọc ra lời gợi ý của AI',
+    durationMs: 'Thời gian hiển thị gợi ý mà không có lời nói, ms'
   },
   reviewCard: {
     title: 'Đánh giá của bạn giúp Slova phát triển',

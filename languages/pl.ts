@@ -1023,7 +1023,12 @@ export const pl: TranslationSchema = {
         otherUsages: 'Inne zastosowania',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Liczba przykładów Tatoeba',
-        textExamplesCount: 'Liczba przykładów z tekstu (napisów)'
+        textExamplesCount: 'Liczba przykładów z tekstu (napisów)',
+        autoSpeakOriginal: 'Przeczytaj oryginał głośno automatycznie po otwarciu okna wyskakującego',
+        autoSpeakTranslation: 'Przeczytaj tłumaczenie na głos automatycznie po załadowaniu',
+        autoSpeakAiHint: 'Czytaj AI wskazówkę głośno automatycznie po tłumaczeniu',
+        speechVolume: (percent: number) => `Objętość mowy: ${percent}%`,
+        speechVolumeA11y: 'Objętość mowy, %'
       },
       appearance: {
         presets: {
@@ -1102,6 +1107,25 @@ export const pl: TranslationSchema = {
           label: 'Wznowienie autoprzewijania, s',
           hint: 'Po ilu sekundach bez przewijania listy autoprzewijanie włącza się ponownie. 0 — nie włączaj',
           aria: 'Wznowienie autoprzewijania, sekundy',
+        },
+        seekOnWordPopup: {
+          label: 'Przenieś wideo do tyłu, gdy klikniesz słowo',
+          hint: 'Po kliknięciu otwiera się duża wyskakująca okienka tłumaczenia: na początek słowa (bez znaczników czasu słowa — na początek jego segmentu) lub na początek segmentu ze słowem. Dynamiczna wskazówka nie przesuwa wideo do tyłu',
+          off: 'Bez zwijania z powrotem',
+          word: 'Na początek słowa',
+          segment: 'Do początku segmentu'
+        },
+        interactiveTranslation: {
+          label: 'Tłumaczenie interaktywne',
+          hint: 'Słowa w tłumaczeniu są podkreślone według statusu. Kliknięcie słowa otwiera popup (słowo w języku ojczystym → język, który uczysz się)'
+        },
+        blurOriginal: {
+          label: 'Rozmyć oryginalne napisy',
+          hint: 'Oryginalny tekst jest niewyraźny, dopóki go nie klikniesz'
+        },
+        blurTranslation: {
+          label: 'Rozmyć tłumaczone napisy',
+          hint: 'Przetłumaczony tekst jest niewyraźny, dopóki nie klikniesz go'
         }
       },
       llmApi: {
@@ -1113,6 +1137,21 @@ export const pl: TranslationSchema = {
         presetLabel: 'Szablon usługi',
         presetPlaceholder: 'Szablon…',
         presetLocal: (a) => `${a} (lokalnie)`,
+        advanced: (model: string) => `Ustawienia zaawansowane — ${model}`,
+        presetHints: {
+          local: 'Serwer musi działać na tym komputerze. Klucz API nie jest potrzebny.',
+          keyAt: (site: string) => `Zdobądź klucz API w ${site}.`,
+          openrouter: 'Jeden klucz API działa dla modeli różnych firm.',
+          anthropic: 'Żądania przechodzą przez OpenAI-kompatybilny API Anthropic.',
+          github: (scope: string, site: string) => `Klucz API to Personal Access Token z uprawnieniem ${scope} (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `W ustawieniach zaawansowanych, zastąp ${placeholder} w URL swoim kontem ID (${site}). Klucz API to API token z dostępem do Workers AI.`,
+          runModel: (command: string) => `Rozpoczęcie modelu: ${command}`,
+          lmstudio: (port: number) => `Włącz Local Server (zakładkę Developer), port ${port}. Model to nazwa pobranego modelu.`,
+          llamacpp: (command: string, port: number) => `Start ${command} (port ${port}). Każda nazwa modelu działa.`,
+          jan: (port: number) => `Włącz Local API Server w Jan (port ${port}). Model to nazwa pobranego modelu.`,
+          customTitle: 'Ręczna konfiguracja',
+          custom: 'Puste ustawienie: samodzielnie wprowadź URL, nazwę modelu i klucz API.'
+        },
         name: 'Nazwa',
         url: 'URL punktu końcowego',
         needsKey: 'Wymagany klucz API',
@@ -1189,7 +1228,13 @@ export const pl: TranslationSchema = {
       aiTag: '✦ AI w tym kontekście',
       retryRequest: 'Ponów żądanie',
       aiSettingsTitle: 'Ustawienia LLM',
-      aiSettingsAria: 'Otwórz ustawienia LLM'
+      aiSettingsAria: 'Otwórz ustawienia LLM',
+      speakOriginal: 'Przeczytaj oryginał na głos',
+      speakTranslation: 'Przeczytaj tłumaczenie na głos',
+      autoSpeakOriginalOn: 'Automatyczne odczytywanie oryginału jest włączone',
+      autoSpeakOriginalOff: 'Automatyczne odczytywanie oryginału jest wyłączone',
+      autoSpeakTranslationOn: 'Automatyczne odczytywanie tłumaczenia jest włączone',
+      autoSpeakTranslationOff: 'Automatyczne odczytywanie tłumaczenia jest wyłączone'
     }, subtitleOverlay: {
       loading: 'Wczytywanie napisów…',
       errorPrefix: 'Błąd',
@@ -3587,6 +3632,21 @@ export const pl: TranslationSchema = {
     wordsDescription: 'Słowo jest tłumaczone razem ze zdaniem. Tłumaczenie dokładniejsze, ale wolniejsze.',
     segmentsTitle: 'Segmenty z kontekstem',
     segmentsDescription: 'Segment jest tłumaczony razem z sąsiednimi segmentami. Tłumaczenie dokładniejsze, ale wolniejsze.',
+  },
+  autoHint: {
+    title: 'Dynamiczna wskazówka',
+    on: 'Dynamiczna wskazówka jest włączona',
+    off: 'Dynamiczna wskazówka jest wyłączona',
+    description: 'Kiedy w napisanych tekstach pojawia się jakieś słowo, otwiera się arkusz tłumaczenia i słowo jest czytane na głos. Wideo jest wstrzymane, podczas gdy słowo jest czytane na głos.',
+    enable: 'Włącz (przycisk 💡 w napisach również to robi)',
+    disabledNote: 'Dynamiczna wskazówka jest wyłączona. Włącz go za pomocą przełącznika w nagłówku sekcji lub przycisku 💡 w panelu napisów.',
+    study: 'Słowa, których się uczysz',
+    new: 'Nowe słowa',
+    completed: 'Nauczone słowa',
+    speakOriginal: 'Przeczytaj oryginał na głos',
+    speakTranslation: 'Przeczytaj tłumaczenie na głos',
+    speakAiHint: 'Przeczytaj wskazówkę AI na głos',
+    durationMs: 'Czas wyświetlania wskazówek bez mowy, ms'
   },
   reviewCard: {
     title: 'Twoja opinia pomaga Slova się rozwijać',

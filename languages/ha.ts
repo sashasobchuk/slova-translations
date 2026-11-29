@@ -1015,7 +1015,12 @@ export const ha: TranslationSchema = {
         otherUsages: 'Sauran amfani',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Adadin Samplai Tatoeba',
-        textExamplesCount: 'Yawan misalai daga rubutu (fassarar bidiyo)'
+        textExamplesCount: 'Yawan misalai daga rubutu (fassarar bidiyo)',
+        autoSpeakOriginal: 'Karanta asali da ƙarfi ta atomatik lokacin da popup ya buɗe',
+        autoSpeakTranslation: 'Karanta fassarar da ƙarfi ta atomatik bayan ta loads',
+        autoSpeakAiHint: 'Karanta AI alama da ƙarfi ta atomatik bayan fassarar',
+        speechVolume: (percent: number) => `Ƙarar magana: ${percent}%`,
+        speechVolumeA11y: 'Ƙarar magana, %'
       },
       appearance: {
         presets: {
@@ -1094,6 +1099,25 @@ export const ha: TranslationSchema = {
           label: 'Komawar gungurawa ta atomatik, s',
           hint: 'Daƙiƙa nawa ba tare da gungurawa jerin ba kafin gungurawa ta atomatik ta sake kunnawa. 0 — kada a sake kunnawa',
           aria: 'Komawar gungurawa ta atomatik, daƙiƙa',
+        },
+        seekOnWordPopup: {
+          label: 'Koma bidiyon da baya lokacin da aka danna kalma',
+          hint: 'A lokacin da wani click ya buɗe babban translation popup: zuwa farkon kalmar (ba tare da kalmar timestamps — zuwa farkon ta kashi) ko zuwa farkon kashi da kalmar. Ƙaƙwalwar motsa jiki ba ta motsa bidiyon baya ba',
+          off: 'Ba tare da sake juyawa ba',
+          word: 'Zuwa farkon kalmar',
+          segment: 'Zuwa farkon ɓangaren'
+        },
+        interactiveTranslation: {
+          label: 'Fassarar hulɗa',
+          hint: 'Ana nuna kalmomin a cikin fassarar ta hanyar matsayi. Danna kalma yana buɗe popup (kalma a cikin harshenku → harshen da kuke koyo)'
+        },
+        blurOriginal: {
+          label: 'Rarraba ainihin subtitles',
+          hint: 'Rubutun asali ba shi da kyau har sai ka danna shi'
+        },
+        blurTranslation: {
+          label: 'Blur da aka fassara subtitles',
+          hint: 'Da aka fassara rubutu ne blurry har ka danna shi'
         }
       },
       llmApi: {
@@ -1105,6 +1129,21 @@ export const ha: TranslationSchema = {
         presetLabel: 'Samfurin aiki',
         presetPlaceholder: 'Samfuri…',
         presetLocal: (a) => `${a} (na gida)`,
+        advanced: (model: string) => `Saitunan ci gaba — ${model}`,
+        presetHints: {
+          local: 'Dole ne uwar garken ya yi aiki a wannan kwamfutar. Babu mabuɗin API da ake buƙata.',
+          keyAt: (site: string) => `Samu maɓallin API a ${site}.`,
+          openrouter: 'Maɓallin API ɗaya yana aiki don samfuran daga kamfanoni daban-daban.',
+          anthropic: 'Bukatun tafi ta hanyar OpenAI-dace API na Anthropic.',
+          github: (scope: string, site: string) => `Maɓallin API shine Personal Access Token tare da izinin ${scope} (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `A cikin saitunan ci gaba, maye gurbin ${placeholder} a cikin URL tare da asusunka ID (${site}). Maɓallin API shine API token tare da samun dama ga Workers AI.`,
+          runModel: (command: string) => `Fara samfurin: ${command}`,
+          lmstudio: (port: number) => `Kunna Local Server (tab Developer), tashar jiragen ruwa ${port}. Samfurin shine sunan samfurin da aka sauke.`,
+          llamacpp: (command: string, port: number) => `Fara ${command} (tashar ${port}). Duk wani sunan samfurin yana aiki.`,
+          jan: (port: number) => `Kunna Local API Server a cikin Jan (tashar ${port}). Samfurin shine sunan samfurin da aka sauke.`,
+          customTitle: 'Saitawa da hannu',
+          custom: 'Rashin tsari: shigar da URL, sunan samfurin da maɓallin API da kanka.'
+        },
         name: 'Suna',
         url: 'URL na endpoint',
         needsKey: 'Ana buƙatar maɓallin API',
@@ -1181,7 +1220,13 @@ export const ha: TranslationSchema = {
       aiTag: '✦ AI a wannan mahallin',
       retryRequest: 'Sake buƙata',
       aiSettingsTitle: 'Saitunan LLM',
-      aiSettingsAria: 'Buɗe saitunan LLM'
+      aiSettingsAria: 'Buɗe saitunan LLM',
+      speakOriginal: 'Karanta ainihinsa da ƙarfi',
+      speakTranslation: 'Karanta fassarar da ƙarfi',
+      autoSpeakOriginalOn: 'An kunna karatun ta atomatik na asali',
+      autoSpeakOriginalOff: 'An kashe karatun ta atomatik na asali',
+      autoSpeakTranslationOn: 'An kunna ta atomatik karatu na fassarar',
+      autoSpeakTranslationOff: 'Ana kashe ta atomatik karatu na fassarar'
     },
     subtitleOverlay: {
       loading: 'Ana ɗora kalmomin ƙasa…',
@@ -3580,6 +3625,21 @@ export const ha: TranslationSchema = {
     wordsDescription: 'Ana fassara kalma tare da jumla. Fassarar ta fi daidai, amma ta fi jinkiri.',
     segmentsTitle: 'Sassa da mahalli',
     segmentsDescription: 'Ana fassara sashe tare da sassan da ke kusa. Fassarar ta fi daidai, amma ta fi jinkiri.',
+  },
+  autoHint: {
+    title: 'Ƙararrawa mai ƙarfi',
+    on: 'Alamar alama ta kunna',
+    off: 'Ƙararrawa mai ƙarfi an kashe',
+    description: 'Sa\'ad da aka yi amfani da kalma a fassarar, sai a buɗe takardar fassarar kuma a karanta kalmar. An dakatar da bidiyon yayin da ake karanta kalmar da ƙarfi.',
+    enable: 'Enable (da 💡 button a cikin subtitles ma ya aikata wannan)',
+    disabledNote: 'Alamar motsi ba ta aiki. Enable shi tare da canji a cikin sashe header ko tare da 💡 button a cikin subtitle panel.',
+    study: 'Kalmomin da kake koyo',
+    new: 'Sabbin kalmomi',
+    completed: 'Kalmomin da aka koya',
+    speakOriginal: 'Karanta ainihinsa da ƙarfi',
+    speakTranslation: 'Karanta fassarar da ƙarfi',
+    speakAiHint: 'Karanta alamar AI da ƙarfi',
+    durationMs: 'Hint nuna lokaci ba tare da magana ba, ms'
   },
   reviewCard: {
     title: 'Ra\'ayinku yana taimaka wa Slova ta girma',

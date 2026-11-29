@@ -1008,7 +1008,12 @@ export const ps: TranslationSchema = {
         otherUsages: 'نورې کارونې',
         tatoeba: 'ټاټوبي',
         tatoebaCount: 'د ټاټوبي د مثالونو شمېر',
-        textExamplesCount: 'د متن څخه د مثالونو شمیر ( فرعي سرلیکونه)'
+        textExamplesCount: 'د متن څخه د مثالونو شمیر ( فرعي سرلیکونه)',
+        autoSpeakOriginal: 'اصلي په لوړ غږ کې په اتوماتيک ډول ولولئ کله چې پاپ اپ پرانیستل شي',
+        autoSpeakTranslation: 'ژباړه په لوړ غږ کې په اتوماتيک ډول ولولئ کله چې دا بار شي',
+        autoSpeakAiHint: 'د ژباړې وروسته په اتوماتيک ډول د AI لارښود لوستل',
+        speechVolume: (percent: number) => `د وینا حجم: ${percent}٪`,
+        speechVolumeA11y: 'د وینا حجم، په سلنه کې'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const ps: TranslationSchema = {
           label: 'د اتوماتيک سکرول د ژوند لیک، s',
           hint: 'څومره ثانیې پرته له دې چې لیست وګرځوئ مخکې له دې چې اتوماتیک سکرول بیرته فعال شي. 0  دا بېرته مه اخلئ',
           aria: 'د اتوماتيک سکرول بیا پیل، ثانیې',
+        },
+        seekOnWordPopup: {
+          label: 'ویډیو بیرته وګرځوئ کله چې یوه کلمه کلیک شي',
+          hint: 'کله چې یو کلیک د لوی ژباړې پاپ اپ پرانیزي: د کلمې پیل ته (د کلمې وخت ټیمپونه پرته — د هغې برخې پیل ته) یا د کلمې سره د برخې پیل ته. متحرک اشارې ویډیو بیرته نه لیږدوي',
+          off: 'د بیرته راګرځولو پرته',
+          word: 'د کلمې پیل ته',
+          segment: 'د برخې پیل ته'
+        },
+        interactiveTranslation: {
+          label: 'متقابل ژباړه',
+          hint: 'په ژباړه کې کلمې د حالت له مخې روښانه شوي دي. د یوې کلمې په کلیک کولو سره یو پاپ اپ خلاصیږي (د خپلې مورنۍ ژبې کلمه → هغه ژبه چې تاسو یې زده کوئ)'
+        },
+        blurOriginal: {
+          label: 'د اصلي فرعي سرلیکونه پټ کړئ',
+          hint: 'اصلي متن تر هغه وخته پورې مبهم دی چې تاسو یې کلیک وکړئ'
+        },
+        blurTranslation: {
+          label: 'د ژباړل شویو فرعي سرلیکونو پټول',
+          hint: 'ژباړل شوی متن تر هغه وخته پورې مبهم دی چې تاسو یې کلیک وکړئ'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const ps: TranslationSchema = {
         presetLabel: 'د خدمتونو نمونې',
         presetPlaceholder: 'ټیمپلیټ ...',
         presetLocal: (a) => `${a} (ځایی)`,
+        advanced: (model: string) => `پرمختللې ترتیبات — ${model}`,
+        presetHints: {
+          local: 'سرور بايد په دې کمپيوټر کې چلېږي. د API کیلي ته اړتیا نشته.',
+          keyAt: (site: string) => `په ${site} کې د API کیلي ترلاسه کړئ.`,
+          openrouter: 'یو API کیلي د مختلف شرکتونو ماډلونو لپاره کار کوي.',
+          anthropic: 'غوښتنې د OpenAI - مطابقت لرونکي API له لارې Anthropic ته ځي.',
+          github: (scope: string, site: string) => `د API کیلي Personal Access Token د ${scope} اجازې (${site}) سره ده.`,
+          cloudflare: (placeholder: string, site: string) => `په پرمختللو ترتیباتو کې، ${placeholder} په URL کې د خپل حساب ID (${site}) سره ځای په ځای کړئ. د API کیلي API token ده چې Workers AI ته لاسرسی لري.`,
+          runModel: (command: string) => `ماډل پیل کړئ: ${command}`,
+          lmstudio: (port: number) => `Local Server (د Developer ټب) په ${port} بندر کې واچوئ. ماډل د ډاونلوډ شوي ماډل نوم دی.`,
+          llamacpp: (command: string, port: number) => `${command} (د ${port} بندر) پیل کړئ. د هرې ماډل نوم کار کوي.`,
+          jan: (port: number) => `Local API Server په Jan (پورټ ${port}) کې چالان کړئ. ماډل د ډاونلوډ شوي ماډل نوم دی.`,
+          customTitle: 'د لاسي تنظیم کول',
+          custom: 'خالي پری سیټ: URL ، د ماډل نوم او د API کیلي پخپله دننه کړئ.'
+        },
         name: 'نوم یې',
         url: 'د پای ټکي URL',
         needsKey: 'د API کلیدي ته اړتیا ده',
@@ -1173,7 +1212,13 @@ export const ps: TranslationSchema = {
       aiTag: ' په دې شرایطو کې AI',
       retryRequest: 'د بیا هڅې غوښتنه',
       aiSettingsTitle: 'LLM تنظیمات',
-      aiSettingsAria: 'د LLM پرانیستې ترتیبات'
+      aiSettingsAria: 'د LLM پرانیستې ترتیبات',
+      speakOriginal: 'اصلي متن په لوړ غږ ولولئ',
+      speakTranslation: 'ژباړه په لوړ غږ ولولئ',
+      autoSpeakOriginalOn: 'د اصلي په اتوماتيک ډول لوستل فعال دي',
+      autoSpeakOriginalOff: 'د اصلي په اتومات ډول لوستل غیر فعال دي',
+      autoSpeakTranslationOn: 'د ژباړې اتومات لوستل فعال شوي دي',
+      autoSpeakTranslationOff: 'د ژباړې اتومات لوستل غیر فعال دي'
     },
     subtitleOverlay: {
       loading: 'د فرعي سرلیکونو بارول ...',
@@ -3580,6 +3625,21 @@ export const ps: TranslationSchema = {
     wordsDescription: 'کلمه د هغې جملې سره یوځای ژباړل شوې ده. ژباړه ډېره سمه ده، خو ورو ده.',
     segmentsTitle: 'د شرایطو سره برخې',
     segmentsDescription: 'برخه د ګاونډیو برخو سره یوځای ژباړل کیږي. ژباړه ډېره سمه ده، خو ورو ده.'
+  },
+  autoHint: {
+    title: 'متحرک اشارې',
+    on: 'متحرک اشارې فعالې دي',
+    off: 'متحرک اشارې غیر فعالې دي',
+    description: 'کله چې یوه کلمه په فرعي سرلیکونو کې فعاله شي، د ژباړې پاڼه پرانیستل کیږي او کلمه په لوړ غږ لوستل کیږي. ویډیو ځنډول کیږي پداسې حال کې چې دا کلمه په لوړ غږ لوستل کیږي.',
+    enable: 'فعال کړئ (د فرعي سرلیکونو کې 💡 تڼۍ هم دا کار کوي)',
+    disabledNote: 'متحرک اشاره غیر فعاله شوې ده. دا د برخې سرلیک کې د سویچ سره یا د فرعي سرلیک پینل کې د 💡 ت buttonۍ سره فعال کړئ.',
+    study: 'هغه کلمې چې تاسو یې زده کوئ',
+    new: 'نوې کلمې',
+    completed: 'زده شوي کلمې',
+    speakOriginal: 'اصلي متن په لوړ غږ ولولئ',
+    speakTranslation: 'ژباړه په لوړ غږ ولولئ',
+    speakAiHint: 'د AI لارښود په لوړ غږ ولولئ',
+    durationMs: 'د خبرو پرته د اشارې ښودلو وخت، ms'
   },
   reviewCard: {
     title: 'ستاسو بیاکتنه د Slova وده کې مرسته کوي',

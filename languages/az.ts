@@ -1008,7 +1008,12 @@ export const az: TranslationSchema = {
         otherUsages: 'Digər istifadələr',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Tatoeba nümunələrinin sayı',
-        textExamplesCount: 'Mətndən nümunələrin sayı (altyazılar)'
+        textExamplesCount: 'Mətndən nümunələrin sayı (altyazılar)',
+        autoSpeakOriginal: 'Orijinal səsli avtomatik olaraq oxunur',
+        autoSpeakTranslation: 'O yükləndikdən sonra avtomatik tərcümeyi-halda oxumaq',
+        autoSpeakAiHint: 'Tərcümədən sonra AI ipucunu avtomatik olaraq səsli oxuyun',
+        speechVolume: (percent: number) => `Danışıq həcmi: ${percent}%`,
+        speechVolumeA11y: 'Danışıq həcmi, %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const az: TranslationSchema = {
           label: 'Avtomatik sürüşmə CV, s',
           hint: 'Avtomatik sürüşmə yenidən işə salınana qədər siyahıda sürüşmədən neçə saniyə. 0  onu yenidən açmayın',
           aria: 'Avtomatik sürüşmə CV, saniyələr',
+        },
+        seekOnWordPopup: {
+          label: 'Bir söz vurulduqda videonu geriyə köçürün',
+          hint: 'Bir klik böyük tərcümə popup açır zaman: sözün başlanğıcına (söz timestamps olmadan — onun seqmentin başlanğıcına) və ya söz ilə seqmentin başlanğıcına. Dinamik göstəriş videonu geriyə çəkmir',
+          off: 'Geri sarılmadan',
+          word: 'Sözün başlanğıcına',
+          segment: 'Seqmentin başlanğıcına'
+        },
+        interactiveTranslation: {
+          label: 'İnteraktiv tərcümə',
+          hint: 'Tərcümədəki sözlər vəziyyətə görə vurğulanır. Bir sözü tıklayaraq bir açılır (ana dilinizdəki söz → öyrəndiyiniz dil)'
+        },
+        blurOriginal: {
+          label: 'Orijinal altyazıları bulanıqlaşdır',
+          hint: 'Orijinal mətn onu tıklayana qədər bulanıqdır'
+        },
+        blurTranslation: {
+          label: 'Tərcümə altyazıları blur',
+          hint: 'Siz onu tıklayın qədər tərcümə mətni bulanıqdır'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const az: TranslationSchema = {
         presetLabel: 'Xidmət şablonu',
         presetPlaceholder: 'Şablon...',
         presetLocal: (a) => `${a} (yerli)`,
+        advanced: (model: string) => `Gelişmiş parametrlər — ${model}`,
+        presetHints: {
+          local: 'Server bu kompüterdə işləməlidir. API açarına ehtiyac yoxdur.',
+          keyAt: (site: string) => `${site} -dən API açarını alın.`,
+          openrouter: 'Bir API açarı müxtəlif şirkətlərin modelləri üçün işləyir.',
+          anthropic: 'Tələblər OpenAI ilə uyğun olan Anthropic API-dən keçir.',
+          github: (scope: string, site: string) => `API açarı ${scope} icazəsi olan Personal Access Token (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `Gelişmiş parametrlərdə, ${placeholder} URL hesabınızı ID (${site}) ilə əvəz edin. API açarı API token ilə Workers AI girişidir.`,
+          runModel: (command: string) => `Modelə başlayın: ${command}`,
+          lmstudio: (port: number) => `Local Server Developer sekmesini aç, ${port} portunu aç. Model yüklənmiş modelin adıdır.`,
+          llamacpp: (command: string, port: number) => `Başlan ${command} (port ${port}). Hər hansı bir model adı işləyir.`,
+          jan: (port: number) => `Local API Server Jan (port ${port}) daxilində açın. Model yüklənmiş modelin adıdır.`,
+          customTitle: 'Əllə quraşdırma',
+          custom: 'Boş preset: URL, model adını və API açarını özünüz daxil edin.'
+        },
         name: 'Adı',
         url: 'Son nöqtə URL',
         needsKey: 'API açarı tələb olunur',
@@ -1173,7 +1212,13 @@ export const az: TranslationSchema = {
       aiTag: ' AI bu kontekstdə',
       retryRequest: 'Yenidən cəhd tələb',
       aiSettingsTitle: 'LLM parametrləri',
-      aiSettingsAria: 'LLM Açıq parametrlər'
+      aiSettingsAria: 'LLM Açıq parametrlər',
+      speakOriginal: 'Orijinalı səsli oxuyun',
+      speakTranslation: 'Tərcüməni səsli oxuyun',
+      autoSpeakOriginalOn: 'Orijinalın avtomatik oxunması aktivləşdirilmişdir',
+      autoSpeakOriginalOff: 'Orijinalın avtomatik oxunması söndürülüb',
+      autoSpeakTranslationOn: 'Tərcümə avtomatik oxumaq aktivləşdirilmişdir',
+      autoSpeakTranslationOff: 'Tərcümə avtomatik oxumaq deaktiv edilmişdir'
     },
     subtitleOverlay: {
       loading: 'Altyazılar yüklənir...',
@@ -3580,6 +3625,21 @@ export const az: TranslationSchema = {
     wordsDescription: 'Söz cümləsi ilə birlikdə tərcümə olunur. Tərcümə daha dəqiqdir, amma daha yavaş.',
     segmentsTitle: 'Kontekstli bölmələr',
     segmentsDescription: 'Segment qonşu seqmentlərlə birlikdə tərcümə olunur. Tərcümə daha dəqiqdir, amma daha yavaş.'
+  },
+  autoHint: {
+    title: 'Dinamik işarə',
+    on: 'Dinamik işarə aktivdir',
+    off: 'Dinamik işarə söndürülüb',
+    description: 'Bir söz altyazıda aktiv olduqda, tərcümə səhifəsi açılır və söz yüksək səslə oxunur. Video səslə oxunarkən dayandırılır.',
+    enable: 'Etkinləşdir (altyazılardakı 💡 düyməsi də bunu edir)',
+    disabledNote: 'Dinamik ipucu söndürülüb. Bölmə başlığındakı açar və ya alt başlıq paneldəki 💡 düyməsi ilə aktivləşdirin.',
+    study: 'Öyrəndiyiniz sözlər',
+    new: 'Yeni sözlər',
+    completed: 'Öyrənilmiş sözlər',
+    speakOriginal: 'Orijinalı səsli oxuyun',
+    speakTranslation: 'Tərcüməni səsli oxuyun',
+    speakAiHint: 'Süni intellekt göstərişini yüksək səslə oxuyun',
+    durationMs: 'Hint, danışıq olmadan göstərilən vaxt, ms'
   },
   reviewCard: {
     title: 'Baxışınız Slova böyüməyə kömək edir',

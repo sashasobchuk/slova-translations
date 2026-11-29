@@ -1008,7 +1008,12 @@ export const ts: TranslationSchema = {
         otherUsages: 'Matirhiselo man\'wana',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Nhlayo ya swikombiso swa Tatoeba',
-        textExamplesCount: 'Nhlayo ya swikombiso swo huma eka tsalwa (ti-subtitle)'
+        textExamplesCount: 'Nhlayo ya swikombiso swo huma eka tsalwa (ti-subtitle)',
+        autoSpeakOriginal: 'Hlaya tsalwa ro sungula hi rito leri twalaka loko ku pfuriwa mfungho',
+        autoSpeakTranslation: 'Hlaya vuhundzuluxeri hi rito leri twalaka endzhaku ka loko byi nghenisiwile',
+        autoSpeakAiHint: 'Hlaya xiringanyeto xa AI hi ku kongoma endzhaku ka ku hundzuluxela',
+        speechVolume: (percent: number) => `Mpimo wa rito: ${percent}%`,
+        speechVolumeA11y: 'Mpimo wa rito, %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const ts: TranslationSchema = {
           label: 'Rhekhodo ya vutomi, s',
           hint: 'Xana i tisekondi tingani leti u nga ti fambisangiki eka nxaxamelo ku nga si pfuriwa xiyimiso xo famba-famba? 0  u nga yi pfuli nakambe',
           aria: 'Xiphephana xo pfula hi xoxe, tisekoni',
+        },
+        seekOnWordPopup: {
+          label: 'Hundzuluxa vhidiyo loko u tshikilela rito',
+          hint: 'Loko u thayipa ku pfuriwa nkomiso lowukulu wa vuhundzuluxeri: eku sunguleni ka rito (handle ka timestamp ta rito — eku sunguleni ka xiyenge xa rona) kumbe eku sunguleni ka xiyenge lexi nga ni rito. Xitsundzuxo xa matimba a xi tlheriseli vhidiyo endzhaku',
+          off: 'Handle ko tlherisela endzhaku',
+          word: 'Eku sunguleni ka rito',
+          segment: 'Ku ya eku sunguleni ka xiyenge'
+        },
+        interactiveTranslation: {
+          label: 'Vuhundzuluxeri lebyi pfumelelanaka ni swiyimo',
+          hint: 'Marito lama nga eka vuhundzuluxeri ma xaxametiwe hi ku ya hi xiyimo xa wona. Ku thayipa rito swi pfula xibokisana (rito hi ririmi ra wena → ririmi leri u ri dyondzaka)'
+        },
+        blurOriginal: {
+          label: 'Pfuxeta marito yo sungula',
+          hint: 'Tsalwa ro sungula a ri vonaki kahle ku fikela loko u ri thayipa'
+        },
+        blurTranslation: {
+          label: 'Hundzuluxela swihlokwana hi ndlela leyi nga vonakiki',
+          hint: 'Tsalwa leri hundzuluxeriweke a ri vonaki kahle ku fikela loko u ri thayipa'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const ts: TranslationSchema = {
         presetLabel: 'Xitempe xa ntirho',
         presetPlaceholder: 'Xitempe...',
         presetLocal: (a) => `${a} (ekaya)`,
+        advanced: (model: string) => `Swiyimiso swa le henhla — ${model}`,
+        presetHints: {
+          local: 'Seva yi fanele ku tirha eka khompyutara leyi. A ku laveki khodi ya API.',
+          keyAt: (site: string) => `Kuma khodi ya API eka ${site}.`,
+          openrouter: 'Khodi yin\'we ya API yi tirha eka tikhampani to hambana-hambana.',
+          anthropic: 'Swikombelo swi hundza hi le ka API ya OpenAI ya Anthropic.',
+          github: (scope: string, site: string) => `Xilotlelo xa API i Personal Access Token na mpfumelelo wa ${scope} (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `Eka swivumbeko leswi antswisiweke, siva ${placeholder} eka URL hi akhawunti ya wena ID (${site}). Xilotlelo xa API i API token lexi nghenaka eka Workers AI.`,
+          runModel: (command: string) => `Sungula mfungho: ${command}`,
+          lmstudio: (port: number) => `Pfula Local Server (the Developer tab), rivala ra ${port}. Mfungho i vito ra mfungho lowu tekiweke.`,
+          llamacpp: (command: string, port: number) => `Sungula ${command} (port ${port}). Vito rin'wana ni rin'wana ra xikombiso ra tirha.`,
+          jan: (port: number) => `Pfula Local API Server eka Jan (port ${port}). Mfungho i vito ra mfungho lowu tekiweke.`,
+          customTitle: 'Ku veka hi voko',
+          custom: 'Leswi nga tsariwangiki nchumu: nghenisa URL, vito ra muxaka na khodi ya API hi wexe.'
+        },
         name: 'Vito',
         url: 'Endpoint URL',
         needsKey: 'Xilotlelo xa API xa laveka',
@@ -1173,7 +1212,13 @@ export const ts: TranslationSchema = {
       aiTag: ' AI eka xiyimo lexi',
       retryRequest: 'Xikombelo xo ringeta nakambe',
       aiSettingsTitle: 'LLM mindzulamiso',
-      aiSettingsAria: 'Swiyimiso swa LLM leswi pfuriweke'
+      aiSettingsAria: 'Swiyimiso swa LLM leswi pfuriweke',
+      speakOriginal: 'Hlaya tsalwa ra kona hi rito ra le henhla',
+      speakTranslation: 'Hlaya vuhundzuluxeri hi rito leri twalaka',
+      autoSpeakOriginalOn: 'Ku hlayiwa ka tsalwa ro sungula hi koxe ku pfumeleriwile',
+      autoSpeakOriginalOff: 'Ku hlaya hi koxe ka tsalwa ro sungula a ku tirhi',
+      autoSpeakTranslationOn: 'Vuhundzuluxeri lebyi hlayekaka hi byoxe byi pfuriwile',
+      autoSpeakTranslationOff: 'Ku hlaya ka vuhundzuluxeri hi koxe a ku tirhisiwi'
     },
     subtitleOverlay: {
       loading: 'Xitsonga Xitsonga',
@@ -3580,6 +3625,21 @@ export const ts: TranslationSchema = {
     wordsDescription: 'Rito leri ri hundzuluxeriwa ri fambisana ni xivulwa xa rona. Vuhundzuluxeri bya yona byi pakanisile, kambe bya nonoka.',
     segmentsTitle: 'Swiphemu leswi nga ni mongo',
     segmentsDescription: 'Xiyenge lexi xi hundzuluxeriwa swin\'we ni swiyenge leswi nga ekusuhi na xona. Vuhundzuluxeri bya yona byi pakanisile, kambe bya nonoka.'
+  },
+  autoHint: {
+    title: 'Xiringanyeto xa matimba',
+    on: 'Xitsundzuxo xa matimba xi pfumeleriwile',
+    off: 'Xitsundzuxo xa matimba a xi tirhi',
+    description: 'Loko rito ro karhi ri nghenisiwa eka swihlokwana, tluka ra vuhundzuluxeri ra pfuleka kutani rito rero ri hlayiwa. Vhidiyo ya yimanyana loko rito ri hlayiwa hi rito ra le henhla.',
+    enable: 'Pfumelela (bhatani ra 💡 eka swihlokwana na rona ri endla leswi)',
+    disabledNote: 'Xitsundzuxo xa matimba a xi tirhi. Endla leswaku yi tirha hi ku pfula eka nhloko-mhaka ya xiyenge kumbe hi ku tshikilela kunupu ya 💡 eka phanele ya swihlokwana.',
+    study: 'Marito lawa u ma dyondzaka',
+    new: 'Marito lamantshwa',
+    completed: 'Marito lama dyondziweke',
+    speakOriginal: 'Hlaya tsalwa ra kona hi rito ra le henhla',
+    speakTranslation: 'Hlaya vuhundzuluxeri hi rito leri twalaka',
+    speakAiHint: 'Hlayela ehenhla xitsundzuxo xa AI',
+    durationMs: 'Ku kombisa nkarhi handle ko vulavula, ms'
   },
   reviewCard: {
     title: 'Nkambisiso wa wena wu pfuna Slova ku kula',

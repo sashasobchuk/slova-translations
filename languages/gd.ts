@@ -1008,7 +1008,12 @@ export const gd: TranslationSchema = {
         otherUsages: 'Cleachdaidhean eile',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Àireamh de eisimpleirean Tatoeba',
-        textExamplesCount: 'Àireamh eisimpleirean bho theacsa (fo-thiotalan)'
+        textExamplesCount: 'Àireamh eisimpleirean bho theacsa (fo-thiotalan)',
+        autoSpeakOriginal: 'Leugh an tùsail gu h-àrd gu fèin-ghluasadach nuair a dh \' fhosglas an popup',
+        autoSpeakTranslation: 'Leugh an eadar-theangachadh gu h-àrd gu fèin-ghluasadach às deidh dha a luchdachadh',
+        autoSpeakAiHint: 'Leugh an AI moladh gu h-àrd gu fèin-ghluasadach an dèidh an eadar-theangachadh',
+        speechVolume: (percent: number) => `Guth na cainnt: ${percent}%`,
+        speechVolumeA11y: 'Àireamhachadh cainnt, %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const gd: TranslationSchema = {
           label: 'Ath-sgrìobhadh fèin-ghluasadach, s',
           hint: 'Cia mheud diogan gun a bhith a\' scrollachadh an liosta mus tèid an scrollachadh fèin-ghluasadach air ais. 0  na cuir air ais air',
           aria: 'Ath-thòiseachadh fèin-scrollaidh, diogan',
+        },
+        seekOnWordPopup: {
+          label: 'Gluais a \' bhideo air ais nuair a thèid facal a chlicadh',
+          hint: 'Nuair a bhios tu a \'cliogadh fosglaidh an eadar-theangachadh mòr popup: gu toiseach an fhacail (gun fhacal timestamps — gu toiseach an earrann) no gu toiseach an earrann leis an fhacal. Chan eil an t-snàthadh lùth-chleasachd a \' gluasad a \' bhidio air ais',
+          off: 'Gun ath-chraoladh',
+          word: 'Gu toiseach an fhacail',
+          segment: 'Gu toiseach an earrann'
+        },
+        interactiveTranslation: {
+          label: 'Eadar-theangachadh eadar-ghnìomhach',
+          hint: 'Tha faclan anns an eadar-theangachadh air an comharrachadh le inbhe. Le bhith a \'cliogadh air facal fosglaidh popup (fhacal san cànan dùthchasach agad → cànan a tha thu ag ionnsachadh)'
+        },
+        blurOriginal: {
+          label: 'Blur na fo-thiotalan tùsail',
+          hint: 'Tha an teacsa tùsail blurred gus am bi thu a \'briogadh air'
+        },
+        blurTranslation: {
+          label: 'Blur na fo-thiotalan eadar-theangaichte',
+          hint: 'Tha an eadar-theangachadh teacsa blurred gus an cliog thu e'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const gd: TranslationSchema = {
         presetLabel: 'Teamplaid seirbheis',
         presetPlaceholder: 'Teamplaid...',
         presetLocal: (a) => `${a} (àiteach)`,
+        advanced: (model: string) => `Suidheachaidhean adhartach — ${model}`,
+        presetHints: {
+          local: 'Feumaidh an frithealaiche a bhith a\' ruith air a\' choimpiutair seo. Chan eil iuchair API a dhìth.',
+          keyAt: (site: string) => `Faigh an iuchair API aig ${site}.`,
+          openrouter: 'Bidh aon iuchair API ag obair airson modalan bho dhiofar chompanaidhean.',
+          anthropic: 'Bidh iarrtasan a \'dol tro API OpenAI-co-chòrdail de Anthropic.',
+          github: (scope: string, site: string) => `Is e Personal Access Token an iuchair API le ${scope} cead (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `Anns na roghainnean adhartach, cuir ${placeholder} na àite URL le do chunntas ID (${site}). Tha an iuchair API na API token le cothrom air Workers AI.`,
+          runModel: (command: string) => `Tòisich am modail: ${command}`,
+          lmstudio: (port: number) => `Cuir air Local Server (an Developer tab), port ${port}. Is e am modail ainm modail air a luchdachadh sìos.`,
+          llamacpp: (command: string, port: number) => `Tòisich ${command} (port ${port}). Bidh ainm sam bith de mhodal ag obair.`,
+          jan: (port: number) => `Cuir air Local API Server ann an Jan (port ${port}). Is e am modail ainm modail air a luchdachadh sìos.`,
+          customTitle: 'Suidheachadh làimhe',
+          custom: 'Ro-shuidheachadh falamh: cuir a-steach URL, ainm a \'mhodail agus an iuchair API thu fhèin.'
+        },
         name: 'Ainm',
         url: 'URL na h-ionad deireannach',
         needsKey: 'Prìomh iuchair API a dhìth',
@@ -1173,7 +1212,13 @@ export const gd: TranslationSchema = {
       aiTag: ' AI ann an co-theacsa seo',
       retryRequest: 'Iarrtas ath-tharraing',
       aiSettingsTitle: 'LLM rèiteachadh',
-      aiSettingsAria: 'Suidheachaidhean LLM fosgailte'
+      aiSettingsAria: 'Suidheachaidhean LLM fosgailte',
+      speakOriginal: 'Leugh an tùsail gu h-àrd',
+      speakTranslation: 'Leugh an eadar-theangachadh gu h-àrd',
+      autoSpeakOriginalOn: 'Tha leughadh fèin-ghluasadach an tùsail air a chomasachadh',
+      autoSpeakOriginalOff: 'Tha leughadh fèin-ghluasadach an tùsail air a chuir dheth',
+      autoSpeakTranslationOn: 'Tha fèin-ghluasadach leughadh an eadar-theangachadh air a chomasachadh',
+      autoSpeakTranslationOff: 'Tha leughadh fèin-ghluasadach an eadar-theangachaidh air a chuir dheth'
     },
     subtitleOverlay: {
       loading: 'A\' luchdachadh fo-thiotalan...',
@@ -3580,6 +3625,21 @@ export const gd: TranslationSchema = {
     wordsDescription: 'Tha am facal air a eadar-theangachadh còmhla ris an abairt aige. Tha an eadar-theangachadh nas cruinne, ach nas slaodaiche.',
     segmentsTitle: 'Earrannan le co-theacsa',
     segmentsDescription: 'Tha an earrann air a eadar-theangachadh còmhla ri earrannan nàbaidh. Tha an eadar-theangachadh nas cruinne, ach nas slaodaiche.'
+  },
+  autoHint: {
+    title: 'Tuairisgeul Dynamic',
+    on: 'Tha an t-innleachd lùthmhor air a chomasachadh',
+    off: 'Tha an t-innleachd lùthmhor air a chuir dheth',
+    description: 'Nuair a bhios facal gnìomhach anns na fo-thiotalan, bidh an duilleag eadar-theangachaidh a\' fosgladh agus bidh am facal air a leughadh gu h-àrd. Tha am bhideo air a stad fhad \'s a tha am facal air a leughadh gu h-àrd.',
+    enable: 'Dèan comas air (tha am putan 💡 anns na fo-thiotalan a \'dèanamh seo cuideachd)',
+    disabledNote: 'Tha an t-sealladh daineamaigeach air a chuir dheth. Cuir e an gnìomh leis a\' ghluasad ann an ceann na h-earrann no leis a\' phutan 💡 anns a\' phannal fo-thiotalan.',
+    study: 'Facail a tha thu ag ionnsachadh',
+    new: 'Facail ùra',
+    completed: 'Facail ionnsaichte',
+    speakOriginal: 'Leugh an tùsail gu h-àrd',
+    speakTranslation: 'Leugh an eadar-theangachadh gu h-àrd',
+    speakAiHint: 'Leugh an AI hint gu h-àrd',
+    durationMs: 'Ùine taisbeanaidh fios gun òraid, ms'
   },
   reviewCard: {
     title: 'Tha an lèirmheas agad a \'cuideachadh Slova fàs',

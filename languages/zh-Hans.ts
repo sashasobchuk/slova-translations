@@ -1020,7 +1020,12 @@ export const zhHans: TranslationSchema = {
         otherUsages: '其他用法',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Tatoeba示例数',
-        textExamplesCount: '来自文本（字幕）的例句数量'
+        textExamplesCount: '来自文本（字幕）的例句数量',
+        autoSpeakOriginal: '当弹出窗口打开时自动大声读取原始文件',
+        autoSpeakTranslation: '在加载后自动大声阅读翻译',
+        autoSpeakAiHint: '在翻译后自动大声读取AI提示',
+        speechVolume: (percent: number) => `语音量: ${percent}%`,
+        speechVolumeA11y: '语音量,百分比'
       },
       appearance: {
         presets: {
@@ -1099,6 +1104,25 @@ export const zhHans: TranslationSchema = {
           label: '自动滚动恢复（秒）',
           hint: '列表多少秒未滚动后重新开启自动滚动。0 表示不重新开启',
           aria: '自动滚动恢复，秒',
+        },
+        seekOnWordPopup: {
+          label: '当单词被点击时将视频移动回去',
+          hint: '当点击打开大翻译弹出窗口时:到单词的开始 (没有单词时间—到其段的开始) 或到带有单词的段的开始. 动态提示不会将视频移动回来',
+          off: '没有回卷',
+          word: '在这个词的开始',
+          segment: '在段落的开始'
+        },
+        interactiveTranslation: {
+          label: '互动翻译',
+          hint: '翻译中的单词按地位突出显示. 点击一个单词打开一个弹出窗口 (你的母语单词 → 你正在学习的语言)'
+        },
+        blurOriginal: {
+          label: '模糊原始字幕',
+          hint: '原文是模糊的,直到你点击它'
+        },
+        blurTranslation: {
+          label: '模糊翻译的字幕',
+          hint: '翻译文本是模糊的,直到你点击它'
         }
       },
       llmApi: {
@@ -1110,6 +1134,21 @@ export const zhHans: TranslationSchema = {
         presetLabel: '服务模板',
         presetPlaceholder: '模板…',
         presetLocal: (a) => `${a}（本地）`,
+        advanced: (model: string) => `高级设置 — ${model}`,
+        presetHints: {
+          local: '服务器必须在这个计算机上运行. 不需要任何API密钥.',
+          keyAt: (site: string) => `在 ${site} 获取 API 密钥.`,
+          openrouter: '一个API密钥适用于不同公司的模型.',
+          anthropic: '请求通过OpenAI兼容的Anthropic的API.',
+          github: (scope: string, site: string) => `API 密钥是一个 Personal Access Token 具有 ${scope} 权限 (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `在高级设置中,用您的帐户ID (${site}) 替换${placeholder}在URL中. API 密钥是 API token,可以访问 Workers AI.`,
+          runModel: (command: string) => `启动模型: ${command}`,
+          lmstudio: (port: number) => `打开Local Server (Developer选项卡),接入端口${port}. 模型是下载模型的名称.`,
+          llamacpp: (command: string, port: number) => `开始${command} (端口${port}). 任何名字都可以.`,
+          jan: (port: number) => `在 Local API Server 中打开 Jan (端口 ${port}). 模型是下载模型的名称.`,
+          customTitle: '手动设置',
+          custom: '空的预设:自己输入 URL,模型名称和 API 密钥.'
+        },
         name: '名称',
         url: '端点 URL',
         needsKey: '需要 API 密钥',
@@ -1185,7 +1224,13 @@ export const zhHans: TranslationSchema = {
       aiTag: '✦ 此语境下的 AI',
       retryRequest: '重试请求',
       aiSettingsTitle: 'LLM 设置',
-      aiSettingsAria: '打开 LLM 设置'
+      aiSettingsAria: '打开 LLM 设置',
+      speakOriginal: '大声阅读原文',
+      speakTranslation: '大声阅读翻译',
+      autoSpeakOriginalOn: '自动读取原始已启用',
+      autoSpeakOriginalOff: '自动阅读原始已关闭',
+      autoSpeakTranslationOn: '已启用自动阅读翻译',
+      autoSpeakTranslationOff: '自动阅读的翻译被禁用'
     }, subtitleOverlay: {
       loading: '正在加载字幕…',
       errorPrefix: '错误',
@@ -3583,6 +3628,21 @@ export const zhHans: TranslationSchema = {
     wordsDescription: '单词会连同句子一起翻译。翻译更准确，但更慢。',
     segmentsTitle: '带上下文的片段',
     segmentsDescription: '片段会连同相邻片段一起翻译。翻译更准确，但更慢。',
+  },
+  autoHint: {
+    title: '动态提示',
+    on: '已启用动态提示',
+    off: '动态提示已被禁用',
+    description: '当字幕中出现一个单词时, 翻译页面会打开, 单词会被大声阅读. 视频被暂停,而这句话被大声朗读.',
+    enable: '启用 (字幕中的 💡 按也可以这样做)',
+    disabledNote: '动态提示已被禁用. 通过部分标题中的开关或字幕面板中的 💡 按启用.',
+    study: '你正在学习的单词',
+    new: '新词',
+    completed: '学习的单词',
+    speakOriginal: '大声阅读原文',
+    speakTranslation: '大声阅读翻译',
+    speakAiHint: '大声阅读人工智能提示',
+    durationMs: '提示显示时间没有语音,ms'
   },
   reviewCard: {
     title: '您的评价能帮助 Slova 成长',

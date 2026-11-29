@@ -1008,7 +1008,12 @@ export const bg: TranslationSchema = {
         otherUsages: 'Други употреби',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Брой примери от Tatoeba',
-        textExamplesCount: 'Брой примери от текста (субтитри)'
+        textExamplesCount: 'Брой примери от текста (субтитри)',
+        autoSpeakOriginal: 'Прочетете оригинала на глас автоматично, когато се отвори изскачащия прозорец',
+        autoSpeakTranslation: 'Прочетете превода на глас автоматично след това се зарежда',
+        autoSpeakAiHint: 'Прочетете AI подсказка на глас автоматично след превод',
+        speechVolume: (percent: number) => `Гласност на речта: ${percent}%`,
+        speechVolumeA11y: 'Обем на речта, %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const bg: TranslationSchema = {
           label: 'Възобновяване на автопревъртането, сек',
           hint: 'Колко секунди без превъртане на списъка да минат, преди автопревъртането да се включи отново. 0 — не се включва отново',
           aria: 'Възобновяване на автопревъртането, секунди',
+        },
+        seekOnWordPopup: {
+          label: 'Преместване на видеото назад, когато е щракнато на дума',
+          hint: 'Когато кликнете, се отваря голям изскачащ прозорец за превод: до началото на думата (без времеви печати на думата — до началото на нейния сегмент) или до началото на сегмента със думата. Динамичният намек не премества видеото назад',
+          off: 'Без превъртане',
+          word: 'Към началото на думата',
+          segment: 'До началото на сегмента'
+        },
+        interactiveTranslation: {
+          label: 'Интерактивен превод',
+          hint: 'Думите в превод са подчертани по статут. Кликвайки върху дума се отваря изскачащ прозорец (слово на родния ви език → език, който учите)'
+        },
+        blurOriginal: {
+          label: 'Размазване на субтитрите',
+          hint: 'Оригиналният текст е замъглен, докато не го кликнете'
+        },
+        blurTranslation: {
+          label: 'Изтриване на преведени субтитри',
+          hint: 'Преведен текстът е замъглен, докато не го кликнете'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const bg: TranslationSchema = {
         presetLabel: 'Шаблон на услуга',
         presetPlaceholder: 'Шаблон…',
         presetLocal: (a) => `${a} (локално)`,
+        advanced: (model: string) => `Разширени настройки — ${model}`,
+        presetHints: {
+          local: 'Сервърът трябва да работи на този компютър. Не е необходим API ключ.',
+          keyAt: (site: string) => `Вземете API ключ от ${site}.`,
+          openrouter: 'Един API ключ работи за модели от различни компании.',
+          anthropic: 'Исканията минават през OpenAI-съвместимия API на Anthropic.',
+          github: (scope: string, site: string) => `API ключът е Personal Access Token с разрешение ${scope} (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `В разширените настройки, заменете ${placeholder} в URL с вашия акаунт ID (${site}). Ключът на API е API token с достъп до Workers AI.`,
+          runModel: (command: string) => `Започнете модела: ${command}`,
+          lmstudio: (port: number) => `Включете Local Server (вкладката Developer), порт ${port}. Моделът е името на изтеглен модел.`,
+          llamacpp: (command: string, port: number) => `Старт ${command} (порт ${port}). Всяко име е подходящо.`,
+          jan: (port: number) => `Включете Local API Server в Jan (порт ${port}). Моделът е името на изтеглен модел.`,
+          customTitle: 'Ръчна настройка',
+          custom: 'Пуста предварителна настройка: въведете URL, името на модела и API ключа сами.'
+        },
         name: 'Име',
         url: 'Адрес на крайната точка (URL)',
         needsKey: 'Изисква се API ключ',
@@ -1173,7 +1212,13 @@ export const bg: TranslationSchema = {
       aiTag: '✦ AI в този контекст',
       retryRequest: 'Повторен опит на заявката',
       aiSettingsTitle: 'Настройки на LLM',
-      aiSettingsAria: 'Отваряне на настройките на LLM'
+      aiSettingsAria: 'Отваряне на настройките на LLM',
+      speakOriginal: 'Прочети оригинала на глас',
+      speakTranslation: 'Прочети превода на глас',
+      autoSpeakOriginalOn: 'Автоматично четене на оригинала е включено',
+      autoSpeakOriginalOff: 'Автоматичното четене на оригинала е изключено',
+      autoSpeakTranslationOn: 'Автоматично четене на превода е включен',
+      autoSpeakTranslationOff: 'Автоматично четене на превода е деактивиран'
     },
     subtitleOverlay: {
       loading: 'Зареждане на субтитри…',
@@ -3580,6 +3625,21 @@ export const bg: TranslationSchema = {
     wordsDescription: 'Думата се превежда заедно със съответното изречение. Преводът е по-точен, но по-бавен.',
     segmentsTitle: 'Сегменти с контекст',
     segmentsDescription: 'Сегментът се превежда заедно със съседните сегменти. Преводът е по-точен, но по-бавен.'
+  },
+  autoHint: {
+    title: 'Динамичен намек',
+    on: 'Динамичният намек е включен',
+    off: 'Динамичната намека е изключена',
+    description: 'Когато думата стане активна в субтитрите, преводният лист се отваря и думата се чете на глас. Видеото е спряно, докато думата се чете на глас.',
+    enable: 'Enable (бутонът 💡 в субтитрите също прави това)',
+    disabledNote: 'Динамичната намека е изключена. Включете го с превключвателя в заглавието на раздела или с бутона 💡 в панела за субтитри.',
+    study: 'Думи, които учиш',
+    new: 'Нови думи',
+    completed: 'Научени думи',
+    speakOriginal: 'Прочети оригинала на глас',
+    speakTranslation: 'Прочети превода на глас',
+    speakAiHint: 'Прочети на глас намека на изкуствения интелект',
+    durationMs: 'Времето за показване на подсказки без говор, ms'
   },
   reviewCard: {
     title: 'Рецензията ти помага на Slova да расте',

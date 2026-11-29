@@ -1008,7 +1008,12 @@ export const xh: TranslationSchema = {
         otherUsages: 'Olunye usetyenziso',
         tatoeba: 'I-Tatoeba',
         tatoebaCount: 'Inani lemizekelo yeTatoeba',
-        textExamplesCount: 'Inani lemizekelo evela kumbhalo (imibhalo engezantsi)'
+        textExamplesCount: 'Inani lemizekelo evela kumbhalo (imibhalo engezantsi)',
+        autoSpeakOriginal: 'Funda umbhalo wokuqala ngokuvakalayo ngokuzenzekelayo xa kuvulwa i popup',
+        autoSpeakTranslation: 'Funda inguqulelo ngokuvakalayo ngokuzenzekelayo emva kokuba ulayishe',
+        autoSpeakAiHint: 'Funda isalathiso se-AI ngokuzenzekelayo emva kokuguqulelwa',
+        speechVolume: (percent: number) => `Umthamo wentetho: ${percent}%`,
+        speechVolumeA11y: 'Umthamo wentetho, %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const xh: TranslationSchema = {
           label: 'I-auto-scroll resume, s',
           hint: 'Imizuzwana emingaphi ngaphandle kokukrola uluhlu phambi kokuba i-auto-scroll ivule kwakhona. 0  musa ukuyivula kwakhona',
           aria: 'I-auto-scroll resume, imizuzwana',
+        },
+        seekOnWordPopup: {
+          label: 'Hambisa ividiyo umva xa ucofa igama',
+          hint: 'Xa unqakraza ivula enkulu inguqulelo popup: ukuya ekuqaleni kwelizwi (ngaphandle ilizwi timestamps — ukuya ekuqaleni yayo icandelo) okanye ukuya ekuqaleni icandelo kunye ilizwi. Isikhombisi esiguqukayo asiyibuyiseli umva ividiyo',
+          off: 'Ngaphandle kokuphinda ubeke',
+          word: 'Ekuqaleni kwegama',
+          segment: 'Ukuya ekuqaleni kwecandelo'
+        },
+        interactiveTranslation: {
+          label: 'Iinguqulelo ezisebenzisanayo',
+          hint: 'Amagama aguqulelweyo aphawulwa ngokwemeko yawo. Ukucofa igama kuvula i-popup (igama ngolwimi lwakho lweenkobe → ulwimi olufundayo)'
+        },
+        blurOriginal: {
+          label: 'Ukucima imibhalo engezantsi yoqobo',
+          hint: 'Umbhalo wokuqala uyafiphala de ube ucofa kuwo'
+        },
+        blurTranslation: {
+          label: 'Sithintela imibhalo engezantsi eguqulelweyo',
+          hint: 'Isicatshulwa esiguqulelweyo siyafiphala de ucofe kuso'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const xh: TranslationSchema = {
         presetLabel: 'Itemplate yenkonzo',
         presetPlaceholder: 'Itemplate...',
         presetLocal: (a) => `${a} (ekuhlaleni)`,
+        advanced: (model: string) => `Izicwangciso eziphambili — ${model}`,
+        presetHints: {
+          local: 'Umncedisi kufuneka asebenze kule khompyutha. Akukho sitshixo se-API esifunekayo.',
+          keyAt: (site: string) => `Fumana isitshixo se-API kwi ${site}.`,
+          openrouter: 'Isitshixo esinye se-API sisebenza kwiimodeli ezivela kwiinkampani ezahlukeneyo.',
+          anthropic: 'Izicelo zidlula kwi-API ehambelana ne-OpenAI ye-Anthropic.',
+          github: (scope: string, site: string) => `Isitshixo se-API yi Personal Access Token kunye nemvume ${scope} (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `Kwiisetingi eziphambili, buyisela ${placeholder} kwi URL ngeakhawunti yakho ID (${site}). Isitshixo se-API sisitshixo API token esinokufikelela Workers AI.`,
+          runModel: (command: string) => `Qalisa imodeli: ${command}`,
+          lmstudio: (port: number) => `Vula Local Server (iphetshana Developer), izibuko ${port}. Imodeli ligama lemodeli ekhutshelweyo.`,
+          llamacpp: (command: string, port: number) => `Qalisa ${command} (isikhululo ${port}). Naliphi na igama lemodeli liyasebenza.`,
+          jan: (port: number) => `Qalisa Local API Server kwi Jan (port ${port}). Imodeli ligama lemodeli ekhutshelweyo.`,
+          customTitle: 'Ukuseta ngesandla',
+          custom: 'I-preset engenanto: faka URL, igama lemodeli kunye nesitshixo se-API ngokwakho.'
+        },
         name: 'Igama',
         url: 'I-URL yenqaku lokugqibela',
         needsKey: 'Isitshixo se-API esifunekayo',
@@ -1173,7 +1212,13 @@ export const xh: TranslationSchema = {
       aiTag: ' I-AI kule meko',
       retryRequest: 'Isicelo sokuzama kwakhona',
       aiSettingsTitle: 'LLM izicwangciso',
-      aiSettingsAria: 'Ukuvula LLM izicwangciso'
+      aiSettingsAria: 'Ukuvula LLM izicwangciso',
+      speakOriginal: 'Funda umbhalo wokuqala ngokuvakalayo',
+      speakTranslation: 'Funda inguqulelo ngokuvakalayo',
+      autoSpeakOriginalOn: 'Ukufundwa okuzenzekelayo kwemvelaphi kunikwe amandla',
+      autoSpeakOriginalOff: 'Ukufundwa okuzenzekelayo kwemvelaphi kukhubazekile',
+      autoSpeakTranslationOn: 'Ukufundwa ngokuzenzekelayo kwenguqulelo kuvunyelwe',
+      autoSpeakTranslationOff: 'Ukufundwa ngokuzenzekelayo kokuguqulelwa kukhubazekile'
     },
     subtitleOverlay: {
       loading: 'Ukulayisha imibhalo engezantsi...',
@@ -3580,6 +3625,21 @@ export const xh: TranslationSchema = {
     wordsDescription: 'Eli gama liguqulelwa kunye nesivakalisi salo. Le nguqulelo ichanile, kodwa iyacotha.',
     segmentsTitle: 'Amacandelo anomxholo',
     segmentsDescription: 'Icandelo liguqulelwa kunye namacandelo angabamelwane. Le nguqulelo ichanile, kodwa iyacotha.'
+  },
+  autoHint: {
+    title: 'Isikhokelo esinamandla',
+    on: 'Isikhombisi esinamandla senziwe sasebenza',
+    off: 'Isalathiso esinamandla sivaliwe',
+    description: 'Xa kukho igama eliguqulelwayo, eli phepha liyavulwa lize lifundwe ngokuvakalayo. Ividiyo iyanqunyanyiswa ngoxa eli gama lifundwa ngokuvakalayo.',
+    enable: 'Vumela (iqhosha 💡 kwiimibhalo engezantsi likwenza oku)',
+    disabledNote: 'Isikhokelo esinamandla sivaliwe. Yenze isebenze ngesitshixo esikwintloko yecandelo okanye ngeqhosha 💡 kwipaneli yamagama angaphantsi.',
+    study: 'Amagama eniwafundayo',
+    new: 'Amagama amatsha',
+    completed: 'Amagama afundwayo',
+    speakOriginal: 'Funda umbhalo wokuqala ngokuvakalayo',
+    speakTranslation: 'Funda inguqulelo ngokuvakalayo',
+    speakAiHint: 'Funda isalathiso se-AI ngokuvakalayo',
+    durationMs: 'Ixesha lokubonisa isalathiso ngaphandle kwentetho, ms'
   },
   reviewCard: {
     title: 'Uhlalutyo lwakho lunceda Slova ukukhula',

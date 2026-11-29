@@ -1008,7 +1008,12 @@ export const uz: TranslationSchema = {
         otherUsages: 'Boshqa foydalanish',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Tatoeba namunalari soni',
-        textExamplesCount: 'Matndan namunalar soni (subtitrlar)'
+        textExamplesCount: 'Matndan namunalar soni (subtitrlar)',
+        autoSpeakOriginal: 'Ochiq koʻrinishda asl nusxani avtomatik ravishda ovoz chiqarib oʻqish',
+        autoSpeakTranslation: 'Tarjima yuklangandan soʻng uni avtomatik ravishda ovoz chiqarib oʻqing',
+        autoSpeakAiHint: 'Tarjima qilgandan soʻng AI maslahatini avtomatik ravishda ovoz chiqarib oʻqing',
+        speechVolume: (percent: number) => `Nutq tovushi: ${percent}%`,
+        speechVolumeA11y: 'Nutq hajmi, %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const uz: TranslationSchema = {
           label: 'Avto-scroll rezyume, s',
           hint: 'Ro\'yxatni o\'zgartirmasdan necha soniya o\'tgach, avtomatik o\'zgartirish qayta ishga tushadi. 0  uni qayta yoqmang',
           aria: 'Avtomatik roʻyxatga olish, soniyalar',
+        },
+        seekOnWordPopup: {
+          label: 'Soʻz bosilganda videoni orqaga koʻchirish',
+          hint: 'Bir marta bosish katta tarjima popup ochadi: so\'z boshida (so\'z timestamps — uning segmenti boshida) yoki so\'z bilan segment boshida. Dinamik ishora videoni orqaga siljitmaydi',
+          off: 'Qayta tiklanmagan',
+          word: 'Soʻzning boshiga',
+          segment: 'Segmentning boshigacha'
+        },
+        interactiveTranslation: {
+          label: 'Interaktiv tarjima',
+          hint: 'Tarjimadagi so\'zlar mavqega ko\'ra ta\'kidlangan. Soʻzni bosish pop-up oynasini ochadi (ona tilingizdagi soʻz → siz oʻrganayotgan til)'
+        },
+        blurOriginal: {
+          label: 'Asl soʻzma-soʻzlarni oʻchirish',
+          hint: 'Bosib oʻtmaguningizcha asl matn koʻrinmaydi'
+        },
+        blurTranslation: {
+          label: 'Tarjima qilingan soʻzma-soʻzlarni koʻrsatish',
+          hint: 'Tarjima qilingan matn siz uni bosguncha noaniq'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const uz: TranslationSchema = {
         presetLabel: 'Xizmatlar shabloni',
         presetPlaceholder: 'Namunalar ...',
         presetLocal: (a) => `${a} (mahalliy)`,
+        advanced: (model: string) => `Ilgʻor sozlamalar — ${model}`,
+        presetHints: {
+          local: 'Server shu kompyuterda ishga tushirilishi kerak. API kaliti talab qilinmaydi.',
+          keyAt: (site: string) => `${site} da API kalitini oling.`,
+          openrouter: 'Bir API kaliti turli kompaniyalarning modellari uchun ishlaydi.',
+          anthropic: 'So\'rovlar OpenAI bilan mos keladigan Anthropic API orqali o\'tadi.',
+          github: (scope: string, site: string) => `API kaliti Personal Access Token bilan ${scope} ruxsat (${site}) ga ega.`,
+          cloudflare: (placeholder: string, site: string) => `Ilg'or sozlamalarda ${placeholder} ni URL da ID (${site}) hisob qaydnomangiz bilan almashtiring. API kaliti API token bilan Workers AI ga kirish huquqiga ega.`,
+          runModel: (command: string) => `Modelni ishga tushiring: ${command}`,
+          lmstudio: (port: number) => `Local Server (Developer yorlig'ini), ${port} portini yoqing. Model - yuklab olingan modelning nomi.`,
+          llamacpp: (command: string, port: number) => `${command} (port ${port}) ni ishga tushiring. Har qanday model nomi ishlaydi.`,
+          jan: (port: number) => `Local API Server ni Jan da (port ${port}) yoqing. Model - yuklab olingan modelning nomi.`,
+          customTitle: 'Qoʻl bilan sozlash',
+          custom: 'Bo\'sh oldindan o\'rnatilgan: URL, model nomi va API kalitini o\'zingiz kiriting.'
+        },
         name: 'Ism',
         url: 'Oxirgi nuqta URL',
         needsKey: 'API kaliti talab qilinadi',
@@ -1173,7 +1212,13 @@ export const uz: TranslationSchema = {
       aiTag: ' AI ushbu kontekstda',
       retryRequest: 'Qayta urinish soʻrovi',
       aiSettingsTitle: 'LLM sozlamalar',
-      aiSettingsAria: 'LLM ochish moslamalari'
+      aiSettingsAria: 'LLM ochish moslamalari',
+      speakOriginal: 'Asl nusxasini ovoz chiqarib oʻqing',
+      speakTranslation: 'Tarjimani ovoz chiqarib oʻqing',
+      autoSpeakOriginalOn: 'Originalni avtomatik oʻqish yoqilgan',
+      autoSpeakOriginalOff: 'Asl nusxani avtomatik oʻqish oʻchirilgan',
+      autoSpeakTranslationOn: 'Tarjimani avtomatik oʻqish yoqilgan',
+      autoSpeakTranslationOff: 'Avtomatik tarjima oʻqish oʻchirilgan'
     },
     subtitleOverlay: {
       loading: 'Subtitrlar yuklanmoqda...',
@@ -3580,6 +3625,21 @@ export const uz: TranslationSchema = {
     wordsDescription: 'So\'z uning jumlasi bilan birga tarjima qilinadi. Tarjima aniqroq, lekin sekinroq.',
     segmentsTitle: 'Kontekstli segmentlar',
     segmentsDescription: 'Segment qo\'shni segmentlar bilan birga tarjima qilinadi. Tarjima aniqroq, lekin sekinroq.'
+  },
+  autoHint: {
+    title: 'Dinamik koʻrsatma',
+    on: 'Dinamik ishora yoqilgan',
+    off: 'Dinamik maslahat oʻchirilgan',
+    description: 'Subtitrlarda so\'z faollashganda, tarjima varaqasi ochiladi va so\'z ovoz chiqarib o\'qiladi. Ushbu so\'z ovoz chiqarib o\'qilayotganda video to\'xtatiladi.',
+    enable: 'Aktivlashtirish (subtitrlardagi 💡 tugmasi ham buni amalga oshiradi)',
+    disabledNote: 'Dinamik koʻrsatgich oʻchirilgan. Uni boʻlim sarlavhasidagi yoki subtitrlar panelidagi 💡 tugmasi yordamida yoqing.',
+    study: 'Oʻrganayotgan soʻzlar',
+    new: 'Yangi soʻzlar',
+    completed: 'Oʻrgangan soʻzlar',
+    speakOriginal: 'Asl nusxasini ovoz chiqarib oʻqing',
+    speakTranslation: 'Tarjimani ovoz chiqarib oʻqing',
+    speakAiHint: 'AI maslahatini ovoz chiqarib oʻqing',
+    durationMs: 'Nutqsiz koʻrsatma koʻrsatish vaqti, ms'
   },
   reviewCard: {
     title: 'Sizning sharhingiz Slova oʻsishiga yordam beradi',

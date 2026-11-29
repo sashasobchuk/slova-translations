@@ -1008,7 +1008,12 @@ export const ny: TranslationSchema = {
         otherUsages: 'Zogwiritsa ntchito zina',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Chiwerengero cha zitsanzo za Tatoeba',
-        textExamplesCount: 'Chiŵerengero cha zitsanzo kuchokera m\'malemba (mawu am\'munsi)'
+        textExamplesCount: 'Chiŵerengero cha zitsanzo kuchokera m\'malemba (mawu am\'munsi)',
+        autoSpeakOriginal: 'Werengani choyambirira mokweza pamene popup atsegula',
+        autoSpeakTranslation: 'Werengani kumasulira mokweza basi pambuyo loads',
+        autoSpeakAiHint: 'Werengani AI chenjezo mokweza basi pambuyo yomasulira',
+        speechVolume: (percent: number) => `Kuchuluka kwa mawu: ${percent}%`,
+        speechVolumeA11y: 'Kuchuluka kwa mawu, %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const ny: TranslationSchema = {
           label: 'Kuyambiranso kwa Auto-scroll, s',
           hint: 'Kodi ndi masekondi angati osatembenuza mndandanda asanabwezeretse auto-scroll. 0  musayambitsenso',
           aria: 'Auto-mpukutu pitilizani, masekondi',
+        },
+        seekOnWordPopup: {
+          label: 'Kusuntha kanema mmbuyo pamene mawu ndi adadina',
+          hint: 'Pamene pitani chimatsegula lalikulu yomasulira mphukira: kumayambiriro kwa mawu (popanda mawu timestamps — kumayambiriro kwa gawo lake) kapena kumayambiriro kwa gawo ndi mawu. Mphamvu chisonyezero si kusuntha kanema mmbuyo',
+          off: 'Popanda kumangidwanso',
+          word: 'Kumayambiriro kwa mawu',
+          segment: 'Kumayambiriro kwa gawo'
+        },
+        interactiveTranslation: {
+          label: 'Kutembenuza kophatikizana',
+          hint: 'Mawu omasuliridwa m\'Baibuloli amalembedwa motsatira mmene mawuwo alili. Kukhudza liwu kumatsegula popup (liwu m\'chinenero chanu → chinenero chimene mukuphunzira)'
+        },
+        blurOriginal: {
+          label: 'Kusokoneza mawu am\'munsi oyambirira',
+          hint: 'Zolemba zoyambirira zimasokonezeka mpaka mutadina'
+        },
+        blurTranslation: {
+          label: 'Kusokoneza omasulira omasuliridwa',
+          hint: 'The anawamasulira lemba blurred mpaka inu dinani izo'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const ny: TranslationSchema = {
         presetLabel: 'Chitsanzo cha utumiki',
         presetPlaceholder: 'Chitsanzo...',
         presetLocal: (a) => `${a} (komweko)`,
+        advanced: (model: string) => `Zosintha zapamwamba — ${model}`,
+        presetHints: {
+          local: 'Seva iyenera kuyendetsedwa pa kompyuta imeneyi. Palibe chinsinsi cha API chofunikira.',
+          keyAt: (site: string) => `Pezani chinsinsi API pa ${site}.`,
+          openrouter: 'Chinsinsi chimodzi cha API chimagwira ntchito kwa zitsanzo kuchokera ku makampani osiyanasiyana.',
+          anthropic: 'Zopempha zimadutsa mu OpenAI-compatible API ya Anthropic.',
+          github: (scope: string, site: string) => `Mfungulo API ndi Personal Access Token ndi ${scope} chilolezo (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `Mu zoikamo zapamwamba, m'malo ${placeholder} mu URL ndi akaunti yanu ID (${site}). The API kiyi ndi API token ndi mwayi kwa Workers AI.`,
+          runModel: (command: string) => `Yambani chitsanzo: ${command}`,
+          lmstudio: (port: number) => `Yatsani Local Server (tsamba la Developer), doko ${port}. Chitsanzo ndi dzina la chitsanzo dawunilodi.`,
+          llamacpp: (command: string, port: number) => `Yambani ${command} (doko ${port}). Dzina la chitsanzo lirilonse limagwira ntchito.`,
+          jan: (port: number) => `Yatsani Local API Server mu Jan (doko ${port}). Chitsanzo ndi dzina la chitsanzo dawunilodi.`,
+          customTitle: 'Kukhazikitsa pamanja',
+          custom: 'Chopanda kanthu: lowetsani URL, dzina lachitsanzo ndi kiyi ya API nokha.'
+        },
         name: 'Dzina',
         url: 'URL ya malo omalizira',
         needsKey: 'Chinsinsi cha API chofunika',
@@ -1173,7 +1212,13 @@ export const ny: TranslationSchema = {
       aiTag: ' AI m\'nkhani imeneyi',
       retryRequest: 'Pempho loyesanso',
       aiSettingsTitle: 'LLM zoikamo',
-      aiSettingsAria: 'Mawonekedwe otseguka LLM'
+      aiSettingsAria: 'Mawonekedwe otseguka LLM',
+      speakOriginal: 'Werengani nkhaniyo mokweza',
+      speakTranslation: 'Werengani Baibulo lomasuliridwa mokweza',
+      autoSpeakOriginalOn: 'Kuwerengedwa kwa choyambirira kwapangidwa',
+      autoSpeakOriginalOff: 'Kuwerengedwa kwa choyambirira kuli kosaloledwa',
+      autoSpeakTranslationOn: 'Makinawa kuwerenga kwa yomasulira ndi chinathandiza',
+      autoSpeakTranslationOff: 'Makinawa kuwerenga yomasulira ndi olumala'
     },
     subtitleOverlay: {
       loading: 'Kutsegula omasulira ...',
@@ -3580,6 +3625,21 @@ export const ny: TranslationSchema = {
     wordsDescription: 'Mawuwo amasuliridwa pamodzi ndi chiganizo chake. Matembenuzidwewo ali olondola kwambiri, koma akuchedwa.',
     segmentsTitle: 'Magawo okhala ndi nkhani',
     segmentsDescription: 'Gawo lamasuliridwa pamodzi ndi magawo oyandikana nawo. Matembenuzidwewo ali olondola kwambiri, koma akuchedwa.'
+  },
+  autoHint: {
+    title: 'Chisonyezero champhamvu',
+    on: 'Chisonyezero champhamvu chololedwa',
+    off: 'Chisonyezero champhamvu chatsekedwa',
+    description: 'Mawu ena akamapezeka m\'mawu a m\'munsi, pepala lomasuliralo limatsegulidwa ndipo mawuwo amawerengedwa mokweza. Kanemayo akuimitsidwa pamene mawuwo akuŵerengedwa mokweza.',
+    enable: 'Yambitsani (batani la 💡 m\'mawu am\'munsi limachitanso zimenezi)',
+    disabledNote: 'Chisonyezero champhamvu chaletsedwa. Yambitsani ndi kusinthana mu mutu wa chigawo kapena ndi batani 💡 mu subtitle gulu.',
+    study: 'Mawu amene mukuphunzira',
+    new: 'Mawu atsopano',
+    completed: 'Mawu ophunziridwa',
+    speakOriginal: 'Werengani nkhaniyo mokweza',
+    speakTranslation: 'Werengani Baibulo lomasuliridwa mokweza',
+    speakAiHint: 'Werengani ulaliki wa AI mokweza',
+    durationMs: 'Zisonyezero zosonyeza nthawi popanda kulankhula, ms'
   },
   reviewCard: {
     title: 'Ndemanga yanu imathandiza Slova kukula',

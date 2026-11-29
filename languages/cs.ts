@@ -1014,7 +1014,12 @@ export const cs: TranslationSchema = {
         otherUsages: 'Ostatní použití',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Počet příkladů Tatoeba',
-        textExamplesCount: 'Počet příkladů z textu (titulků)'
+        textExamplesCount: 'Počet příkladů z textu (titulků)',
+        autoSpeakOriginal: 'Přečtěte si originál nahlas automaticky, když se otevře popup',
+        autoSpeakTranslation: 'Přečtěte si překlad nahlas automaticky po jeho načtení',
+        autoSpeakAiHint: 'Přečtěte si AI nápovědu nahlas automaticky po překladu',
+        speechVolume: (percent: number) => `Objem řeči: ${percent}%`,
+        speechVolumeA11y: 'Hlasitost řeči, %'
       },
       appearance: {
         presets: {
@@ -1093,6 +1098,25 @@ export const cs: TranslationSchema = {
           label: 'Obnovení automatického posunu, s',
           hint: 'Kolik sekund bez posouvání seznamu, než se automatický posun znovu zapne. 0 — nezapínat',
           aria: 'Obnovení automatického posunu, sekundy',
+        },
+        seekOnWordPopup: {
+          label: 'Přesuňte video zpět, když kliknete na slovo',
+          hint: 'Když kliknete, otevře se velké vyskakovací okno pro překlad: na začátek slova (bez časových razítek slova — na začátek jeho segmentu) nebo na začátek segmentu se slovem. Dynamická nápověda nepohybuje video zpět',
+          off: 'Bez přetáčení',
+          word: 'Na začátek slova',
+          segment: 'Do začátku segmentu'
+        },
+        interactiveTranslation: {
+          label: 'Interaktivní překlad',
+          hint: 'Slova v překladu jsou vyzdvižena podle postavení. Kliknutím na slovo se otevře vyskakovací okno (slovo ve vašem rodném jazyce → jazyk, který se učíte)'
+        },
+        blurOriginal: {
+          label: 'Rozmazat původní titulky',
+          hint: 'Původní text je rozmazaný, dokud na něj nekliknete'
+        },
+        blurTranslation: {
+          label: 'Rozmazat přeložené titulky',
+          hint: 'Přeložený text je rozmazaný, dokud na něj nekliknete'
         }
       },
       llmApi: {
@@ -1104,6 +1128,21 @@ export const cs: TranslationSchema = {
         presetLabel: 'Šablona služby',
         presetPlaceholder: 'Šablona…',
         presetLocal: (a) => `${a} (lokálně)`,
+        advanced: (model: string) => `Pokročilá nastavení — ${model}`,
+        presetHints: {
+          local: 'Server musí běžet na tomto počítači. Žádný klíč API není potřeba.',
+          keyAt: (site: string) => `Získejte klíč API na ${site}.`,
+          openrouter: 'Jeden klíč API funguje pro modely různých společností.',
+          anthropic: 'Požadavky procházejí API kompatibilním s OpenAI v Anthropic.',
+          github: (scope: string, site: string) => `Klíč API je Personal Access Token s oprávněním ${scope} (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `V pokročilých nastavení nahraďte ${placeholder} v URL svým účtem ID (${site}). Klíč API je API token s přístupem k Workers AI.`,
+          runModel: (command: string) => `Začněte model: ${command}`,
+          lmstudio: (port: number) => `Zapněte Local Server (na Developer kartě), port ${port}. Model je název staženého modelu.`,
+          llamacpp: (command: string, port: number) => `Start ${command} (port ${port}). Jmenuje se cokoliv.`,
+          jan: (port: number) => `Zapněte Local API Server v Jan (port ${port}). Model je název staženého modelu.`,
+          customTitle: 'Ruční nastavení',
+          custom: 'Prázdné přednastavení: sami zadejte URL, název modelu a klíč API.'
+        },
         name: 'Název',
         url: 'URL koncového bodu',
         needsKey: 'Vyžaduje klíč API',
@@ -1179,7 +1218,13 @@ export const cs: TranslationSchema = {
       aiTag: '✦ AI v tomto kontextu',
       retryRequest: 'Zopakovat požadavek',
       aiSettingsTitle: 'Nastavení LLM',
-      aiSettingsAria: 'Otevřít nastavení LLM'
+      aiSettingsAria: 'Otevřít nastavení LLM',
+      speakOriginal: 'Přečtěte si originál nahlas',
+      speakTranslation: 'Přečtěte si překlad nahlas',
+      autoSpeakOriginalOn: 'Automatické čtení originálu je povoleno',
+      autoSpeakOriginalOff: 'Automatické čtení originálu je vypnuté',
+      autoSpeakTranslationOn: 'Automatické čtení překladu je povoleno',
+      autoSpeakTranslationOff: 'Automatické čtení překladu je zakázáno'
     },
     subtitleOverlay: {
       loading: 'Načítání titulků…',
@@ -3578,6 +3623,21 @@ export const cs: TranslationSchema = {
     wordsDescription: 'Slovo se překládá spolu s větou. Překlad je přesnější, ale pomalejší.',
     segmentsTitle: 'Segmenty s kontextem',
     segmentsDescription: 'Segment se překládá spolu se sousedními segmenty. Překlad je přesnější, ale pomalejší.',
+  },
+  autoHint: {
+    title: 'Dynamická nápověda',
+    on: 'Dynamická nápověda je aktivována',
+    off: 'Dynamická nápověda je vypnutá',
+    description: 'Když se slovo v titulcích aktivuje, otevírá se překladový list a slovo se čte nahlas. Video je zastaveno, zatímco slovo je přečteno nahlas.',
+    enable: 'Umožnit ( tlačítko 💡 v titulcích to také dělá)',
+    disabledNote: 'Dynamická nápověda je vyřazena. Zapněte ho pomocí přepínače v záhlaví sekce nebo pomocí tlačítka 💡 v panelu titulků.',
+    study: 'Slova, která se učíte',
+    new: 'Nová slova',
+    completed: 'Naučené slova',
+    speakOriginal: 'Přečtěte si originál nahlas',
+    speakTranslation: 'Přečtěte si překlad nahlas',
+    speakAiHint: 'Přečtěte si AI nápovědu nahlas',
+    durationMs: 'Čas zobrazení nápovědy bez řeči, ms'
   },
   reviewCard: {
     title: 'Vaše recenze pomůže Slova růst',

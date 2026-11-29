@@ -1014,7 +1014,12 @@ export const pnb: TranslationSchema = {
         otherUsages: 'ہور استعمال',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Tatoeba مثالوں کی تعداد',
-        textExamplesCount: 'ٹیکسٹ (سب ٹائٹل) وچوں مثالاں دی گنتی'
+        textExamplesCount: 'ٹیکسٹ (سب ٹائٹل) وچوں مثالاں دی گنتی',
+        autoSpeakOriginal: 'پاپ اپ کھلن تے اصل آپے اُچی پڑھو',
+        autoSpeakTranslation: 'ترجمہ لوڈ ہون مگروں آپے اُچی پڑھو',
+        autoSpeakAiHint: 'ترجمے مگروں AI اشارہ آپے اُچی پڑھو',
+        speechVolume: (percent: number) => `آواز دی اُچائی: ${percent}%`,
+        speechVolumeA11y: 'آواز دی اُچائی، %'
       },
       appearance: {
         presets: {
@@ -1093,6 +1098,25 @@ export const pnb: TranslationSchema = {
           label: 'آٹو سکرول واپسی، سیکنڈ',
           hint: 'لسٹ سکرول کیتے بنا کنے سیکنڈ بعد آٹو سکرول فیر چالو ہووے۔ 0 — چالو نہ ہووے',
           aria: 'آٹو سکرول واپسی، سیکنڈ',
+        },
+        seekOnWordPopup: {
+          label: 'لفظ تے کلک کرن تے ویڈیو پچھے کرو',
+          hint: 'جدوں کلک نال ترجمے دا وڈا پاپ اپ کھلدا اے: لفظ دے شروع تک (لفظاں دے ٹائم سٹیمپ نہ ہون تے — اوہدے حصے دے شروع تک) یا اوس حصے دے شروع تک جیہدے وچ لفظ اے۔ ڈائنامک اشارہ ویڈیو پچھے نئیں کردا',
+          off: 'پچھے کیتے بغیر',
+          word: 'لفظ دے شروع تک',
+          segment: 'حصے دے شروع تک'
+        },
+        interactiveTranslation: {
+          label: 'انٹرایکٹو ترجمہ',
+          hint: 'ترجمے دے لفظ اپنی حالت موجب رنگے جاندے نیں۔ لفظ تے کلک نال پاپ اپ کھلدا اے (تہاڈی مادری زبان دا لفظ → سکھی جان والی زبان)'
+        },
+        blurOriginal: {
+          label: 'اصل سب ٹائٹل دھندلے کرو',
+          hint: 'اصل لکھت اودوں تک دھندلی رہندی اے جدوں تک تسیں اوہدے تے کلک نہ کرو'
+        },
+        blurTranslation: {
+          label: 'ترجمے والے سب ٹائٹل دھندلے کرو',
+          hint: 'ترجمے دی لکھت اودوں تک دھندلی رہندی اے جدوں تک تسیں اوہدے تے کلک نہ کرو'
         }
       },
       llmApi: {
@@ -1104,6 +1128,21 @@ export const pnb: TranslationSchema = {
         presetLabel: 'سروس ٹیمپلیٹ',
         presetPlaceholder: 'ٹیمپلیٹ…',
         presetLocal: (a) => `${a} (مقامی)`,
+        advanced: (model: string) => `ودھیک سیٹنگاں (${model})`,
+        presetHints: {
+          local: 'سرور ایسے کمپیوٹر تے چلنا چاہیدا اے۔ کنجی دی لوڑ نئیں۔',
+          keyAt: (site: string) => `کنجی ${site} توں لوو۔`,
+          openrouter: 'اک کنجی وکھریاں کمپنیاں دے ماڈلاں لئی چلدی اے۔',
+          anthropic: 'درخواستاں Anthropic دی OpenAI نال رلدی API راہیں جاندیاں نیں۔',
+          github: (scope: string, site: string) => `کنجی ${scope} اجازت والا Personal Access Token اے (${site})۔`,
+          cloudflare: (placeholder: string, site: string) => `ودھیک سیٹنگاں وچ URL دے ${placeholder} نوں اپنے اکاؤنٹ دی ID نال بدلو (${site})۔ کنجی Workers AI تک رسائی والا API token اے۔`,
+          runModel: (command: string) => `ماڈل چلاؤ: ${command}`,
+          lmstudio: (port: number) => `Local Server چالو کرو (Developer ٹیب)، پورٹ ${port}۔ ماڈل — ڈاؤن لوڈ کیتے ماڈل دا ناں۔`,
+          llamacpp: (command: string, port: number) => `${command} چلاؤ (پورٹ ${port})۔ ماڈل دا کوئی وی ناں چل جاندا اے۔`,
+          jan: (port: number) => `Jan وچ Local API Server چالو کرو (پورٹ ${port})۔ ماڈل — ڈاؤن لوڈ کیتے ماڈل دا ناں۔`,
+          customTitle: 'سب کجھ ہتھ نال',
+          custom: 'خالی خاکہ: URL، ماڈل تے کنجی آپ لکھو۔'
+        },
         name: 'ناں',
         url: 'اینڈپوائنٹ URL',
         needsKey: 'API کنجی لوڑیندی اے',
@@ -1180,7 +1219,13 @@ export const pnb: TranslationSchema = {
       aiTag: '✦ اس سیاق وچ AI',
       retryRequest: 'درخواست دوبارہ کرو',
       aiSettingsTitle: 'LLM سیٹنگ',
-      aiSettingsAria: 'LLM سیٹنگ کھولو'
+      aiSettingsAria: 'LLM سیٹنگ کھولو',
+      speakOriginal: 'اصل اُچی پڑھو',
+      speakTranslation: 'ترجمہ اُچی پڑھو',
+      autoSpeakOriginalOn: 'اصل دا آپے پڑھنا چالو اے',
+      autoSpeakOriginalOff: 'اصل دا آپے پڑھنا بند اے',
+      autoSpeakTranslationOn: 'ترجمے دا آپے پڑھنا چالو اے',
+      autoSpeakTranslationOff: 'ترجمے دا آپے پڑھنا بند اے'
     }, subtitleOverlay: {
       loading: 'سب ٹائٹل لوڈ ہو رہے نیں…',
       errorPrefix: 'غلطی',
@@ -3578,6 +3623,21 @@ export const pnb: TranslationSchema = {
     wordsDescription: 'لفظ دا ترجمہ جملے نال کیتا جاندا اے۔ ترجمہ زیادہ درست، پر سست۔',
     segmentsTitle: 'سیاق والے حصے',
     segmentsDescription: 'حصے دا ترجمہ نال دے حصیاں نال کیتا جاندا اے۔ ترجمہ زیادہ درست، پر سست۔',
+  },
+  autoHint: {
+    title: 'ڈائنامک اشارہ',
+    on: 'ڈائنامک اشارہ چالو اے',
+    off: 'ڈائنامک اشارہ بند اے',
+    description: 'جدوں سب ٹائٹلاں وچ کوئی لفظ چالو ہوندا اے تے ترجمے دی شیٹ کھلدی اے تے لفظ اُچی پڑھیا جاندا اے۔ لفظ پڑھے جان تک ویڈیو رُکی رہندی اے۔',
+    enable: 'چالو کرو (سب ٹائٹلاں وچ 💡 بٹن وی ایہہ کردا اے)',
+    disabledNote: 'ڈائنامک اشارہ بند اے۔ ایہنوں سیکشن دے سرے والے سوئچ نال یا سب ٹائٹل پینل دے 💡 بٹن نال چالو کرو۔',
+    study: 'لفظ جیہڑے تسیں سکھ رہے او',
+    new: 'نویں لفظ',
+    completed: 'سکھے ہوئے لفظ',
+    speakOriginal: 'اصل اُچی پڑھو',
+    speakTranslation: 'ترجمہ اُچی پڑھو',
+    speakAiHint: 'AI اشارہ اُچی پڑھو',
+    durationMs: 'آواز بغیر اشارہ وکھان دا ویلا، ms'
   },
   reviewCard: {
     title: 'تہاڈا ریویو Slova نوں ودھن وچ مدد دیندا اے',

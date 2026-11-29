@@ -1013,7 +1013,12 @@ export const kk: TranslationSchema = {
         otherUsages: 'Басқа қолданыстар',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Tatoeba мысалдарының саны',
-        textExamplesCount: 'Мәтіннен (субтитрлерден) мысалдар саны'
+        textExamplesCount: 'Мәтіннен (субтитрлерден) мысалдар саны',
+        autoSpeakOriginal: 'Ашылмалы терезе ашылғанда түпнұсқаны автоматты түрде дауыстап оқу',
+        autoSpeakTranslation: 'Аударманы жүктегеннен кейін автоматты түрде дауыстап оқыңыз',
+        autoSpeakAiHint: 'AI нұсқауын аударғаннан кейін автоматты түрде дауыстап оқу',
+        speechVolume: (percent: number) => `Сөйлеу көлемі: ${percent}%`,
+        speechVolumeA11y: 'Сөйлеу көлемі, %'
       },
       appearance: {
         presets: {
@@ -1092,6 +1097,25 @@ export const kk: TranslationSchema = {
           label: 'Авто-айналдыруды қайтару, с',
           hint: 'Тізім айналдырылмай қанша секундтан соң авто-айналдыру қайта қосылады. 0 — қоспау',
           aria: 'Авто-айналдыруды қайтару, секунд',
+        },
+        seekOnWordPopup: {
+          label: 'Бір сөзді шерткенде , видеоны артқа жылжыту',
+          hint: 'Қалқытқанда үлкен аударма қосқышы ашылады: сөздің басына (сөздің уақыт таңбаларысыз — оның сегментінің басына) немесе сөзбен бірге сегменттің басына. Динамикалық сілтеме видеоны артқа жылжытпайды',
+          off: 'Қайта орамай',
+          word: 'Сөздің басына',
+          segment: 'Сегменттің басына дейін'
+        },
+        interactiveTranslation: {
+          label: 'Интерактивті аударма',
+          hint: 'Аудармадағы сөздер мәртебесі бойынша ерекшеленеді. Бір сөзді шерту арқылы ашылмалы терезе ашылады (ана тіліндегі сөз → үйреніп жатқан тіліңізде)'
+        },
+        blurOriginal: {
+          label: 'Бастапқы мәтіндерді бұрмалау',
+          hint: 'Бастапқы мәтін оны шерткенше көмескіленеді'
+        },
+        blurTranslation: {
+          label: 'Аударған субтитрлерді бұрмалау',
+          hint: 'Сіз оны түрткенге дейін аударылған мәтін бүктелген'
         }
       },
       llmApi: {
@@ -1103,6 +1127,21 @@ export const kk: TranslationSchema = {
         presetLabel: 'Сервис үлгісі',
         presetPlaceholder: 'Үлгі…',
         presetLocal: (a) => `${a} (жергілікті)`,
+        advanced: (model: string) => `Қосымша параметрлер — ${model}`,
+        presetHints: {
+          local: 'Сервер осы компьютерде жұмыс істеуі керек. API кілті қажет емес.',
+          keyAt: (site: string) => `API кілтін ${site} -ден алыңыз.`,
+          openrouter: 'Бір API кілті әр түрлі компаниялардың модельдері үшін жұмыс істейді.',
+          anthropic: 'Сұранымдар OpenAI - Anthropic үйлесімді API арқылы өтеді.',
+          github: (scope: string, site: string) => `API кілті Personal Access Token болып табылады ${scope} рұқсатымен (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `Қосымша параметрлерде ${placeholder} дегенді URL дегендегі ID (${site}) тіркелгіңізбен алмастырыңыз. API кілті API token болып табылады, оған Workers AI қол жетімді.`,
+          runModel: (command: string) => `Модельді іске қосу: ${command}`,
+          lmstudio: (port: number) => `Local Server Developer қойындысын, ${port} портын қосыңыз. Модель - жүктеп алынған модельдің атауы.`,
+          llamacpp: (command: string, port: number) => `Бастау ${command} (порт ${port}). Кез келген модель жұмыс істейді.`,
+          jan: (port: number) => `Local API Server Jan (порт ${port}) ішінде іске қосыңыз. Модель - жүктеп алынған модельдің атауы.`,
+          customTitle: 'Қолмен орнату',
+          custom: 'Бос алдын-ала орнатылған: URL, модель атауы мен API кілтін өзіңіз енгізіңіз.'
+        },
         name: 'Атауы',
         url: 'Endpoint URL',
         needsKey: 'API кілті керек',
@@ -1179,7 +1218,13 @@ export const kk: TranslationSchema = {
       aiTag: '✦ Осы контекстегі AI',
       retryRequest: 'Сұрауды қайталау',
       aiSettingsTitle: 'LLM параметрлері',
-      aiSettingsAria: 'LLM параметрлерін ашу'
+      aiSettingsAria: 'LLM параметрлерін ашу',
+      speakOriginal: 'Бастапқы мәтінді дауыстап оқу',
+      speakTranslation: 'Аударманы дауыстап оқу',
+      autoSpeakOriginalOn: 'Түпнұсқаны автоматты түрде оқу рұқсат етілген',
+      autoSpeakOriginalOff: 'Бастапқы мәтінді автоматты түрде оқу рұқсат етілмеген',
+      autoSpeakTranslationOn: 'Аударманы автоматты түрде оқу рұқсат етілген',
+      autoSpeakTranslationOff: 'Аударманы автоматты түрде оқу рұқсат етілмеген'
     }, subtitleOverlay: {
       loading: 'Субтитрлер жүктелуде…',
       errorPrefix: 'Қате',
@@ -3577,6 +3622,21 @@ export const kk: TranslationSchema = {
     wordsDescription: 'Сөз сөйлеммен бірге аударылады. Аударма дәлірек, бірақ баяуырақ.',
     segmentsTitle: 'Контексті сегменттер',
     segmentsDescription: 'Сегмент көрші сегменттермен бірге аударылады. Аударма дәлірек, бірақ баяуырақ.',
+  },
+  autoHint: {
+    title: 'Динамикалық сілтеме',
+    on: 'Динамикалық сілтеме рұқсат етілген',
+    off: 'Динамикалық сілтеме рұқсат етілмеген',
+    description: 'Субтитрлердегі сөз белсенді болғанда, аударма парағы ашылады да, сөз дауыстап оқылады. Бұл сөзді дауыстап оқыған кезде видео тоқтатылады.',
+    enable: 'Рұқсат етіңіз (субтитрлердегі 💡 батырмасы да осыны істейді)',
+    disabledNote: 'Динамикалық ишара өшірілді. Оны бөлім басындағы түрлендіргішпен немесе субтитр панелідегі 💡 батырмасымен іске қосыңыз.',
+    study: 'Үйреніп жатқан сөздер',
+    new: 'Жаңа сөздер',
+    completed: 'Үйренген сөздер',
+    speakOriginal: 'Бастапқы мәтінді дауыстап оқу',
+    speakTranslation: 'Аударманы дауыстап оқу',
+    speakAiHint: 'Жасанды интеллекттің нұсқауын дауыстап оқу',
+    durationMs: 'Сөйлеусіз индикаторды көрсету уақыты, мс'
   },
   reviewCard: {
     title: 'Сіздің пікіріңіз Slova-ның өсуіне көмектеседі',

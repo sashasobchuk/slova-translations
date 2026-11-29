@@ -1008,7 +1008,12 @@ export const mi: TranslationSchema = {
         otherUsages: 'Ētahi atu whakamahinga',
         tatoeba: 'Ko Tatoeba',
         tatoebaCount: 'Te maha o ngā tauira o Tatoeba',
-        textExamplesCount: 'Te maha o ngā tauira mai i te kuputuhi (tuhipoka)'
+        textExamplesCount: 'Te maha o ngā tauira mai i te kuputuhi (tuhipoka)',
+        autoSpeakOriginal: 'Pānuihia te taketake ki te reo nui i te wa e tuwhera ana te matapihi',
+        autoSpeakTranslation: 'Pānuitia te translation ki te reo nui aunoa i muri i te reira ka utaina',
+        autoSpeakAiHint: 'Pānuitia te tohu AI nui aunoa i muri i te translation',
+        speechVolume: (percent: number) => `Te nui o te reo: ${percent}%`,
+        speechVolumeA11y: 'Te nui o te reo, %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const mi: TranslationSchema = {
           label: 'Auto-whakatere anō, s',
           hint: 'Kia pehea te maha hēkona i waho o te panuku i te rārangi i mua i te panuku aunoa tahuri hoki i runga i. 0  kaua e whakahohe i a ia',
           aria: 'Auto-huringa anō, hēkona',
+        },
+        seekOnWordPopup: {
+          label: 'Hurihia te ataata ki muri ina pāwhirihia tētahi kupu',
+          hint: 'A, no te te pāwhiri whakatuwhera te popup translation nui: ki te tīmatanga o te kupu (ki te kahore timestamps kupu — ki te tīmatanga o tona wāhanga) ranei ki te tīmatanga o te wāhanga ki te kupu. Ko te tohu hihiri e kore e neke i te ataata hoki',
+          off: 'Ki te kore e rewind',
+          word: 'Ki te tīmatanga o te kupu',
+          segment: 'Ki te tīmatanga o te wāhanga'
+        },
+        interactiveTranslation: {
+          label: 'Whakamāoritanga pāhekoheko',
+          hint: 'Ko ngā kupu i roto i te whakamāoritanga e tohuhia ana e te tūnga. Mā te pāwhiri i tētahi kupu ka whakatuwheratia he papamahi (he kupu i roto i tō reo taketake → reo e ako ana koe)'
+        },
+        blurOriginal: {
+          label: 'Whakaheke i ngā hauraro taketake',
+          hint: 'Ko te kuputuhi taketake he pohehe tae noa ki te pāwhiri koe i te reira'
+        },
+        blurTranslation: {
+          label: 'Whakamāramahia ngā hauraro kua whakamāoritia',
+          hint: 'Ko te kuputuhi whakamāoritia he mārama tae noa ki te pāwhiri koe i te reira'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const mi: TranslationSchema = {
         presetLabel: 'Tauira ratonga',
         presetPlaceholder: 'He tauira...',
         presetLocal: (a) => `${a} (rohe)`,
+        advanced: (model: string) => `Tautuhinga matatau — ${model}`,
+        presetHints: {
+          local: 'Me whakahaere te tūmau i runga i tēnei rorohiko. Kāore he kī API e hiahiatia ana.',
+          keyAt: (site: string) => `Tangohia te kī API i te ${site}.`,
+          openrouter: 'Kotahi te kī API e mahi ana mō ngā tauira mai i ngā kamupene rerekē.',
+          anthropic: 'Ka haere ngā tono mā te OpenAI-hāngai API o Anthropic.',
+          github: (scope: string, site: string) => `Ko te kī API he Personal Access Token me te whakaaetanga ${scope} (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `I roto i nga tautuhinga matatau, whakakapi i te ${placeholder} i roto i te URL ki tō pūkete ID (${site}). Ko te kī API he API token ki te uru ki Workers AI.`,
+          runModel: (command: string) => `Tīmata i te tauira: ${command}`,
+          lmstudio: (port: number) => `Tahuri i runga i Local Server (te Developer ripa), tauranga ${port}. Ko te tauira te ingoa o tētahi tauira kua tīkina.`,
+          llamacpp: (command: string, port: number) => `Tīmata ${command} (tauranga ${port}). Ka pai ngā ingoa tauira katoa.`,
+          jan: (port: number) => `Tahuri i runga i Local API Server i roto i Jan (tauranga ${port}). Ko te tauira te ingoa o tētahi tauira kua tīkina.`,
+          customTitle: 'Whakaritea ā-ringa',
+          custom: 'Whakatakotoranga kau: whakauruhia te URL, te ingoa tauira me te ki API maau.'
+        },
         name: 'Ingoa',
         url: 'Ko te URL Whakamutunga',
         needsKey: 'Kei te hiahiatia te kī API',
@@ -1173,7 +1212,13 @@ export const mi: TranslationSchema = {
       aiTag: ' AI i roto i tēnei horopaki',
       retryRequest: 'Tono whakamātautau anō',
       aiSettingsTitle: 'LLM tautuhinga',
-      aiSettingsAria: 'Whakatuwherahia ngā tautuhinga LLM'
+      aiSettingsAria: 'Whakatuwherahia ngā tautuhinga LLM',
+      speakOriginal: 'Pānuihia te tuhinga taketake',
+      speakTranslation: 'Pānuihia te whakamaoritanga ki te reo nui',
+      autoSpeakOriginalOn: 'Kua whakahohea te pānui aunoa o te taketake',
+      autoSpeakOriginalOff: 'Kua whakakorehia te pānui aunoa o te taketake',
+      autoSpeakTranslationOn: 'Kei te whakahohea te pānui aunoa o te translation',
+      autoSpeakTranslationOff: 'Kua whakakorehia te pānui aunoa o te translation'
     },
     subtitleOverlay: {
       loading: 'Kei te utaina ngā hauraro...',
@@ -3580,6 +3625,21 @@ export const mi: TranslationSchema = {
     wordsDescription: 'Ka whakamāoritia te kupu me tōna rerenga. He tika ake te whakamāoritanga, engari he puhoi ake.',
     segmentsTitle: 'Ngā wāhanga me te horopaki',
     segmentsDescription: 'Ka whakamāoritia te wāhanga me ngā wāhanga tata. He tika ake te whakamāoritanga, engari he puhoi ake.'
+  },
+  autoHint: {
+    title: 'He tohu hihiri',
+    on: 'Kua whakauruhia te tohu hihiri',
+    off: 'Kua whakakorehia te tohu hihiri',
+    description: 'Ka tīmata te kupu i roto i ngā hauraro, ka whakatuwheratia te pepa whakamāoritanga, ā, ka pānuihia te kupu. Ka whakamutua te ataata i te wā e pānui nui ana te kupu.',
+    enable: 'Whakahohea (te pātene 💡 i roto i te hauraro e mahi hoki tenei)',
+    disabledNote: 'Kua whakakorehia te tohu hihiri. Whakahohehia mā te whakawhiti i te upoko wāhanga, mā te pātene 💡 rānei i te paepae hauraro.',
+    study: 'Ngā kupu e ako ana koe',
+    new: 'Ngā kupu hou',
+    completed: 'Ngā kupu kua akohia',
+    speakOriginal: 'Pānuihia te tuhinga taketake',
+    speakTranslation: 'Pānuihia te whakamaoritanga ki te reo nui',
+    speakAiHint: 'Pānuihia te tohu AI ki te reo nui',
+    durationMs: 'Te wa whakaatu tohu me te kore korero, ms'
   },
   reviewCard: {
     title: 'Ka āwhina tō arotake i te Slova ki te tipu',

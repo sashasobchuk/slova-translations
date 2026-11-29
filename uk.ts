@@ -1082,7 +1082,12 @@ export const uk = {
         otherUsages: 'Інші використання',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Кількість прикладів Tatoeba',
-        textExamplesCount: 'Кількість прикладів з тексту (субтитрів)'
+        textExamplesCount: 'Кількість прикладів з тексту (субтитрів)',
+        autoSpeakOriginal: 'Автоозвучення оригіналу при відкритті попапа',
+        autoSpeakTranslation: 'Автоозвучення перекладу після завантаження',
+        autoSpeakAiHint: 'Автоозвучення AI-підказки після перекладу',
+        speechVolume: (percent: number) => `Гучність озвучення: ${percent}%`,
+        speechVolumeA11y: 'Гучність озвучення, %'
       },
       appearance: {
         presets: {
@@ -1161,6 +1166,25 @@ export const uk = {
           label: 'Повернення автопрокрутки, с',
           hint: 'Скільки секунд без скролу списку, після чого автопрокрутка вмикається знову. 0 — не вмикати',
           aria: 'Повернення автопрокрутки, секунд',
+        },
+        seekOnWordPopup: {
+          label: 'Перемотування при кліку по слову',
+          hint: 'Коли клік відкриває великий попап перекладу: до початку слова (без таймінгів слів — до початку його сегмента) або до початку сегмента, в якому слово. Динамічна підказка не перемотує',
+          off: 'Вимкнено',
+          word: 'До слова',
+          segment: 'До початку сегмента',
+        },
+        interactiveTranslation: {
+          label: 'Інтерактивний переклад',
+          hint: 'Слова перекладу підсвічуються за статусом, клік по слову відкриває попап (слово рідною мовою → мова вивчення)',
+        },
+        blurOriginal: {
+          label: 'Блюр сегментів оригіналу',
+          hint: 'Текст оригіналу розмитий, поки не клікнути по ньому',
+        },
+        blurTranslation: {
+          label: 'Блюр сегментів перекладу',
+          hint: 'Текст перекладу розмитий, поки не клікнути по ньому',
         }
       },
       llmApi: {
@@ -1172,6 +1196,21 @@ export const uk = {
         presetLabel: 'Шаблон сервісу',
         presetPlaceholder: 'Шаблон…',
         presetLocal: (a) => `${a} (локально)`,
+        advanced: (model: string) => `Розширені налаштування (${model})`,
+        presetHints: {
+          local: 'Сервер має працювати на цьому компʼютері. Ключ не потрібен.',
+          keyAt: (site: string) => `Ключ у ${site}.`,
+          openrouter: 'Один ключ на моделі різних виробників.',
+          anthropic: 'Запити йдуть через OpenAI-сумісний шар Anthropic.',
+          github: (scope: string, site: string) => `Ключ — Personal Access Token з правом ${scope} (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `У «Розширених» в URL заміни ${placeholder} на id свого акаунта (${site}). Ключ — API token з доступом до Workers AI.`,
+          runModel: (command: string) => `Запусти модель: ${command}`,
+          lmstudio: (port: number) => `Увімкни Local Server (вкладка Developer), порт ${port}. Модель — назва з завантажених.`,
+          llamacpp: (command: string, port: number) => `Запусти ${command} (порт ${port}); назва моделі може бути будь-яка.`,
+          jan: (port: number) => `Увімкни Local API Server у Jan (порт ${port}). Модель — назва з завантажених.`,
+          customTitle: 'Усе вручну',
+          custom: 'Порожня заготовка: впиши URL, модель і ключ сам.',
+        },
         name: 'Назва',
         url: 'URL ендпоїнта',
         needsKey: 'Потрібен ключ API',
@@ -1247,7 +1286,13 @@ export const uk = {
       aiTag: '✦ AI у цьому контексті',
       retryRequest: 'Повторити запит',
       aiSettingsTitle: 'Налаштування LLM',
-      aiSettingsAria: 'Відкрити налаштування LLM'
+      aiSettingsAria: 'Відкрити налаштування LLM',
+      speakOriginal: 'Озвучити оригінал',
+      speakTranslation: 'Озвучити переклад',
+      autoSpeakOriginalOn: 'Автоозвучення оригіналу: увімкнено',
+      autoSpeakOriginalOff: 'Автоозвучення оригіналу: вимкнено',
+      autoSpeakTranslationOn: 'Автоозвучення перекладу: увімкнено',
+      autoSpeakTranslationOff: 'Автоозвучення перекладу: вимкнено'
     },
     subtitleOverlay: {
       loading: 'Завантаження субтитрів…',
@@ -3628,6 +3673,21 @@ export const uk = {
     wordsDescription: 'Слово перекладається разом із реченням. Переклад точніший, але повільніший.',
     segmentsTitle: 'Сегменти з контекстом',
     segmentsDescription: 'Сегмент перекладається разом із сусідніми сегментами. Переклад точніший, але повільніший.',
+  },
+  autoHint: {
+    title: 'Динамічна підказка',
+    on: 'Динамічна підказка: увімкнено',
+    off: 'Динамічна підказка: вимкнено',
+    description: 'Коли слово стає активним у субтитрах — відкривається шторка перекладу й озвучується. Відео на час озвучення стає на паузу.',
+    enable: 'Увімкнути (також кнопка 💡 в субтитрах)',
+    disabledNote: 'Вимкнено. Увімкніть перемикачем у заголовку секції або кнопкою 💡 у панелі субтитрів.',
+    study: 'Слова на вивченні',
+    new: 'Нові слова',
+    completed: 'Вивчені слова',
+    speakOriginal: 'Озвучувати оригінал',
+    speakTranslation: 'Озвучувати переклад',
+    speakAiHint: 'Озвучувати AI-підказку',
+    durationMs: 'Показ підказки без озвучення, мс',
   },
   reviewCard: {
     title: 'Відгук допоможе Slova рости',

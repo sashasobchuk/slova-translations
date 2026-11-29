@@ -1008,7 +1008,12 @@ export const lo: TranslationSchema = {
         otherUsages: 'ການນໍາໃຊ້ອື່ນໆ',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'ຈໍາ ນວນຕົວຢ່າງຂອງ Tatoeba',
-        textExamplesCount: 'ຈໍາ ນວນຕົວຢ່າງຈາກຂໍ້ຄວາມ (ຄໍາບັນຍາຍ)'
+        textExamplesCount: 'ຈໍາ ນວນຕົວຢ່າງຈາກຂໍ້ຄວາມ (ຄໍາບັນຍາຍ)',
+        autoSpeakOriginal: 'ອ່ານຕົ້ນສະບັບອອກສຽງໂດຍອັດຕະໂນມັດໃນເວລາທີ່ popup ເປີດ',
+        autoSpeakTranslation: 'ອ່ານການແປອອກສຽງອັດຕະໂນມັດຫຼັງຈາກທີ່ມັນ loads',
+        autoSpeakAiHint: 'ອ່ານການແນະນໍາ AI ຢ່າງແຮງອັດຕະໂນມັດຫຼັງຈາກການແປ',
+        speechVolume: (percent: number) => `ປະລິມານສຽງ: ${percent}%`,
+        speechVolumeA11y: 'ປະລິມານການເວົ້າ, %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const lo: TranslationSchema = {
           label: 'ການເລື່ອນອັດຕະໂນມັດ resume, s',
           hint: 'ຫຼາຍເທົ່າໃດວິນາທີໂດຍບໍ່ເລື່ອນລາຍຊື່ ກ່ອນທີ່ເລື່ອນອັດຕະໂນມັດຈະເປີດຄືນ. 0  ຢ່າເປີດມັນຄືນ',
           aria: 'Auto-scroll resume, ວິນາທີ',
+        },
+        seekOnWordPopup: {
+          label: 'ຍ້າຍວິດີໂອກັບຄືນເມື່ອຄລິກໃສ່ຄໍາໃດຫນຶ່ງ',
+          hint: 'ເມື່ອຄລິກເປີດປ່ອງຢ້ຽມແປພາສາຂະຫນາດໃຫຍ່: ເພື່ອເລີ່ມຕົ້ນຂອງຄໍາວ່າ (ໂດຍບໍ່ມີຄໍາວ່າ timestamps — ເພື່ອເລີ່ມຕົ້ນຂອງພາກສ່ວນຂອງຕົນ) ຫຼືເພື່ອເລີ່ມຕົ້ນຂອງພາກສ່ວນທີ່ມີຄໍາວ່າ. ການແນະນໍາແບບເຄື່ອນໄຫວບໍ່ໄດ້ຍ້າຍວິດີໂອກັບຄືນໄປບ່ອນ',
+          off: 'ໂດຍບໍ່ມີການ rewinding',
+          word: 'ການເລີ່ມຕົ້ນຂອງຄໍາວ່າ',
+          segment: 'ການເລີ່ມຕົ້ນຂອງພາກສ່ວນ'
+        },
+        interactiveTranslation: {
+          label: 'ການແປພາສາແບບໂຕ້ຕອບ',
+          hint: 'ຄໍາສັບໃນຄໍາແປແມ່ນຖືກຍົກໃຫ້ເຫັນໂດຍສະຖານະພາບ. ການຄລິກໃສ່ຄໍາສັບຈະເປີດປ່ອງຢ້ຽມ (ຄໍາສັບໃນພາສາພື້ນເມືອງຂອງທ່ານ → ພາສາທີ່ທ່ານກໍາລັງຮຽນ)'
+        },
+        blurOriginal: {
+          label: 'Blur ຄໍາບັນຍາຍຕົ້ນສະບັບ',
+          hint: 'ຂໍ້ຄວາມຕົ້ນສະບັບແມ່ນ blurred ຈົນກ່ວາທ່ານຄລິກມັນ'
+        },
+        blurTranslation: {
+          label: 'Blur ຄໍາບັນຍາຍທີ່ແປ',
+          hint: 'ຂໍ້ຄວາມທີ່ແປແມ່ນ blurred ຈົນກ່ວາທ່ານຄລິກມັນ'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const lo: TranslationSchema = {
         presetLabel: 'ຮູບແບບການບໍລິການ',
         presetPlaceholder: 'ແມ່ແບບ...',
         presetLocal: (a) => `${a} (ທ້ອງຖິ່ນ)`,
+        advanced: (model: string) => `ການຕັ້ງຄ່າຂັ້ນສູງ — ${model}`,
+        presetHints: {
+          local: 'ເຄື່ອງແມ່ຂ່າຍຕ້ອງແລ່ນຢູ່ໃນຄອມພິວເຕີນີ້. ບໍ່ຈໍາເປັນຕ້ອງມີຄີ API.',
+          keyAt: (site: string) => `ໄດ້ຮັບກຸນແຈ API ໃນ ${site}.`,
+          openrouter: 'ກະແຈ API ດຽວເຮັດວຽກ ສໍາ ລັບຮູບແບບຈາກບໍລິສັດທີ່ແຕກຕ່າງກັນ.',
+          anthropic: 'ຄໍາຮ້ອງຂໍຜ່ານ API ທີ່ເຂົ້າກັນໄດ້ກັບ OpenAI ຂອງ Anthropic.',
+          github: (scope: string, site: string) => `ກະແຈ API ແມ່ນ Personal Access Token ດ້ວຍອະນຸຍາດ ${scope} (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `ໃນການຕັ້ງຄ່າຂັ້ນສູງ, ປ່ຽນແທນ ${placeholder} ໃນ URL ດ້ວຍບັນຊີຂອງທ່ານ ID (${site}). ກະແຈ API ແມ່ນ API token ທີ່ມີການເຂົ້າເຖິງ Workers AI.`,
+          runModel: (command: string) => `ເລີ່ມຕົ້ນຮູບແບບ: ${command}`,
+          lmstudio: (port: number) => `ເປີດ Local Server (ແທັບ Developer), ປອດ ${port}. ຮູບແບບແມ່ນຊື່ຂອງຮູບແບບທີ່ດາວໂຫລດ.`,
+          llamacpp: (command: string, port: number) => `ເລີ່ມ ${command} (ດ່ານ ${port}). ຊື່ແບບໃດກໍໄດ້.`,
+          jan: (port: number) => `ເປີດ Local API Server ໃນ Jan (ດ່ານ ${port}). ຮູບແບບແມ່ນຊື່ຂອງຮູບແບບທີ່ດາວໂຫລດ.`,
+          customTitle: 'ການຕັ້ງຄ່າດ້ວຍມື',
+          custom: 'ການຕັ້ງຄ່າລ່ວງ ຫນ້າ ທີ່ເປົ່າ: ໃສ່ URL, ຊື່ຮູບແບບແລະຄີ API ດ້ວຍຕົນເອງ.'
+        },
         name: 'ຊື່',
         url: 'URL ຈຸດສິ້ນສຸດ',
         needsKey: 'ຕ້ອງມີຄີ API',
@@ -1173,7 +1212,13 @@ export const lo: TranslationSchema = {
       aiTag: ' AI ໃນສະພາບນີ້',
       retryRequest: 'ການຮ້ອງຂໍທົດລອງໃຫມ່',
       aiSettingsTitle: 'LLM ການຕັ້ງຄ່າ',
-      aiSettingsAria: 'ການຕັ້ງຄ່າເປີດ LLM'
+      aiSettingsAria: 'ການຕັ້ງຄ່າເປີດ LLM',
+      speakOriginal: 'ອ່ານຕົ້ນສະບັບອອກສຽງ',
+      speakTranslation: 'ອ່ານຄໍາແປອອກສຽງ',
+      autoSpeakOriginalOn: 'ການອ່ານແບບອັດຕະໂນມັດຂອງຕົ້ນສະບັບຖືກເປີດໃຊ້ງານ',
+      autoSpeakOriginalOff: 'ການອ່ານແບບອັດຕະໂນມັດຂອງຕົ້ນສະບັບຖືກປິດໃຊ້ງານ',
+      autoSpeakTranslationOn: 'ການອ່ານອັດຕະໂນມັດຂອງການແປແມ່ນເປີດໃຊ້ງານ',
+      autoSpeakTranslationOff: 'ການອ່ານອັດຕະໂນມັດຂອງການແປແມ່ນ disabled'
     },
     subtitleOverlay: {
       loading: 'ໂຫຼດຄໍາບັນຍາຍ...',
@@ -3580,6 +3625,21 @@ export const lo: TranslationSchema = {
     wordsDescription: 'ຄໍາສັບຖືກແປພ້ອມກັບປະໂຫຍກຂອງມັນ. ການແປແມ່ນຖືກຕ້ອງກວ່າ, ແຕ່ຊ້າກວ່າ.',
     segmentsTitle: 'ພາກສ່ວນທີ່ມີເນື້ອໃນ',
     segmentsDescription: 'ພາກສ່ວນຖືກແປພ້ອມກັບພາກສ່ວນທີ່ຢູ່ໃກ້ຄຽງ. ການແປແມ່ນຖືກຕ້ອງກວ່າ, ແຕ່ຊ້າກວ່າ.'
+  },
+  autoHint: {
+    title: 'ການແນະນໍາແບບເຄື່ອນໄຫວ',
+    on: 'ການແນະນໍາແບບເຄື່ອນໄຫວຖືກເປີດໃຊ້ງານ',
+    off: 'ການແນະນໍາແບບເຄື່ອນໄຫວຖືກປິດໃຊ້ງານ',
+    description: 'ເມື່ອ ຄໍາ ສັບ ໃດ ຫນຶ່ງ ກາຍ ເປັນ ການ ເຄື່ອນ ໄຫວ ໃນ ຄໍາ ບັນຍາຍ ລຸ່ມ, ແຜ່ນ ແປ ພາ ສາ ຈະ ເປີດ ແລະ ຄໍາ ສັບ ນັ້ນ ຈະ ຖືກ ອ່ານ ອອກ. ວີດີໂອຖືກຢຸດຊົ່ວຄາວໃນຂະນະທີ່ ຄໍາ ເວົ້າຖືກອ່ານອອກສຽງ.',
+    enable: 'ເປີດໃຊ້ງານ (ປຸ່ມ 💡 ໃນຄໍາບັນຍາຍຍັງເຮັດສິ່ງນີ້)',
+    disabledNote: 'ການແນະນໍາແບບເຄື່ອນໄຫວຖືກປິດໃຊ້ງານ. ເປີດໃຊ້ມັນດ້ວຍການປ່ຽນໃນຫົວຂໍ້ພາກຫລືດ້ວຍປຸ່ມ 💡 ໃນກະດານຫົວຂໍ້.',
+    study: 'ຄໍາສັບທີ່ທ່ານກໍາລັງຮຽນ',
+    new: 'ຄໍາສັບໃຫມ່',
+    completed: 'ຄໍາທີ່ຮຽນຮູ້',
+    speakOriginal: 'ອ່ານຕົ້ນສະບັບອອກສຽງ',
+    speakTranslation: 'ອ່ານຄໍາແປອອກສຽງ',
+    speakAiHint: 'ອ່ານຄໍາແນະນໍາຂອງ AI ອອກສຽງ',
+    durationMs: 'Hint ສະແດງເວລາໂດຍບໍ່ມີການເວົ້າ, ms'
   },
   reviewCard: {
     title: 'ການທົບທວນຂອງທ່ານຊ່ວຍໃຫ້ Slova ເຕີບໃຫຍ່',

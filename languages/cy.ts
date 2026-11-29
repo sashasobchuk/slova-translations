@@ -1008,7 +1008,12 @@ export const cy: TranslationSchema = {
         otherUsages: 'Defnyddiau eraill',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'nifer yr enghreifftiau o Tatoeba',
-        textExamplesCount: 'Rhif o enghreifftiau o destun ( isdeitlau)'
+        textExamplesCount: 'Rhif o enghreifftiau o destun ( isdeitlau)',
+        autoSpeakOriginal: 'Darllen y gwreiddiol yn uchel yn awtomatig pan fydd y popup yn agor',
+        autoSpeakTranslation: 'Darllen y cyfieithiad yn uchel yn awtomatig ar ôl ei llwytho',
+        autoSpeakAiHint: 'Darllen y awgrym AI yn uchel yn awtomatig ar ôl y cyfieithu',
+        speechVolume: (percent: number) => `Cyfaint lleferydd: ${percent}%`,
+        speechVolumeA11y: 'Cyfaint lleferydd, %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const cy: TranslationSchema = {
           label: 'Cyfnod Byw\'n Awtomaidd, s',
           hint: 'Faint o eiliadau heb droi\'r rhestr cyn i\'r droi awtomatig droi\'n ôl ymlaen. 0  peidiwch â\'i droi ar ôl',
           aria: 'Cwricwlwm sgroll awtomatig, eiliadau',
+        },
+        seekOnWordPopup: {
+          label: 'Symud y fideo yn ôl pan fydd gair yn cael ei glicio',
+          hint: 'Pan fydd cliciad yn agor y popup cyfieithu mawr: i ddechrau\'r gair (heb timestamps gair — i ddechrau ei ran) neu i ddechrau\'r ran gyda\'r gair. Nid yw\'r awgrym deinamig yn symud y fideo yn ôl',
+          off: 'Heb ei droi\'n ôl',
+          word: 'I ddechrau\'r gair',
+          segment: 'I ddechrau\'r segment'
+        },
+        interactiveTranslation: {
+          label: 'Cyfieithu rhyngweithiol',
+          hint: 'Mae geiriau yn y cyfieithiad wedi\'u tynnu\'n amlwg yn ôl statws. Mae clicio gair yn agor ffenestr popup (eiriau yn eich iaith frodorol → iaith rydych yn ei ddysgu)'
+        },
+        blurOriginal: {
+          label: 'Blur y isdeitlau gwreiddiol',
+          hint: 'Mae\'r testun gwreiddiol yn ddryslyd nes i chi glicio arno'
+        },
+        blurTranslation: {
+          label: 'Blur y isdeitlau wedi\'u cyfieithu',
+          hint: 'Mae\'r testun wedi\'i gyfieithu yn blurred nes i chi glicio arno'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const cy: TranslationSchema = {
         presetLabel: 'Templed gwasanaeth',
         presetPlaceholder: 'Templedyn ...',
         presetLocal: (a) => `${a} (leol)`,
+        advanced: (model: string) => `Gosodiadau uwch — ${model}`,
+        presetHints: {
+          local: 'Rhaid i\'r gweinyddwr redeg ar y cyfrifiadur hwn. Nid oes angen allwedd API.',
+          keyAt: (site: string) => `Cael y allwedd API yn ${site}.`,
+          openrouter: 'Mae un allwedd API yn gweithio ar gyfer modelau o wahanol gwmnïau.',
+          anthropic: 'Mae ymholiadau\'n mynd trwy API OpenAI-gyd-gysylltiedig Anthropic.',
+          github: (scope: string, site: string) => `Mae'r allwedd API yn Personal Access Token gyda'r caniatâd ${scope} (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `Yn y gosodiadau uwch, disodli ${placeholder} yn y URL gyda'ch cyfrif ID (${site}). Mae'r allwedd API yn API token gyda mynediad i Workers AI.`,
+          runModel: (command: string) => `Dechreuwch y model: ${command}`,
+          lmstudio: (port: number) => `Trowch ar Local Server (y tab Developer), porthladd ${port}. Mae'r model yn enw model wedi'i lawrlwytho.`,
+          llamacpp: (command: string, port: number) => `Dechreuwch ${command} (port ${port}). Mae unrhyw enw model yn gweithio.`,
+          jan: (port: number) => `Trowch ar Local API Server mewn Jan (porthladd ${port}). Mae'r model yn enw model wedi'i lawrlwytho.`,
+          customTitle: 'Gosod llaw',
+          custom: 'Preset gwag: cofrestrwch y URL, yr enw model a\'r allwedd API eich hun.'
+        },
         name: 'Enw',
         url: 'URL y pwynt terfynol',
         needsKey: 'Nodyn API angenrheidiol',
@@ -1173,7 +1212,13 @@ export const cy: TranslationSchema = {
       aiTag: ' AI yn y cyd-destun hwn',
       retryRequest: 'Gofyn am ailddechrau',
       aiSettingsTitle: 'LLM gosodiadau',
-      aiSettingsAria: 'Gosodiadau LLM Agored'
+      aiSettingsAria: 'Gosodiadau LLM Agored',
+      speakOriginal: 'Darllenwch y gwreiddiol yn uchel',
+      speakTranslation: 'Darllenwch y cyfieithiad yn uchel',
+      autoSpeakOriginalOn: 'Mae darllen awtomatig y gwreiddiol yn cael ei alluogi',
+      autoSpeakOriginalOff: 'Mae darllen awtomatig y gwreiddiol wedi\'i anafu',
+      autoSpeakTranslationOn: 'Mae darllen awtomatig y cyfieithiad yn cael ei alluogi',
+      autoSpeakTranslationOff: 'Mae darllen awtomatig o\'r cyfieithiad yn anabl'
     },
     subtitleOverlay: {
       loading: 'Loading is-deitlau ...',
@@ -3580,6 +3625,21 @@ export const cy: TranslationSchema = {
     wordsDescription: 'Mae\'r gair yn cael ei gyfieithu gyda\'i frawddeg. Mae\'r cyfieithiad yn fwy cywir, ond yn arafach.',
     segmentsTitle: 'Rhannau gyda chyd-destun',
     segmentsDescription: 'Mae\'r rhan yn cael ei gyfieithu ynghyd â rhannau cyfagos. Mae\'r cyfieithiad yn fwy cywir, ond yn arafach.'
+  },
+  autoHint: {
+    title: 'Nodyn deinamig',
+    on: 'Mae\'r awgrym deinamig wedi\'i alluogi',
+    off: 'Mae\'r awgrym deinamig wedi\'i anwybyddu',
+    description: 'Pan fydd gair yn cael ei weithredu yn y is-deitlau, mae\'r dudalen gyfieithu yn agor ac mae\'r gair yn cael ei ddarllen yn uchel. Mae\'r fideo\'n cael ei stopio tra bod y gair yn cael ei ddarllen yn uchel.',
+    enable: 'Enable (y botwm 💡 yn y isdeitlau hefyd yn gwneud hyn)',
+    disabledNote: 'Mae\'r awgrym deinamig wedi\'i anwybyddu. Ei alluogi gyda\'r switsh yn y pennawd adran neu gyda\'r botwm 💡 yn y panel isdeitlau.',
+    study: 'Geiriau rydych yn eu dysgu',
+    new: 'Geiriau newydd',
+    completed: 'Geiriau a ddysgwyd',
+    speakOriginal: 'Darllenwch y gwreiddiol yn uchel',
+    speakTranslation: 'Darllenwch y cyfieithiad yn uchel',
+    speakAiHint: 'Darllenwch yr awgrym AI yn uchel',
+    durationMs: 'Amser dangos awgrymiadau heb siarad, ms'
   },
   reviewCard: {
     title: 'Mae eich adolygiad yn helpu Slova i dyfu',

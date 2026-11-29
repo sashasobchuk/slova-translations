@@ -1019,7 +1019,12 @@ export const sw: TranslationSchema = {
         otherUsages: 'Matumizi mengine',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Idadi ya mifano ya Tatoeba',
-        textExamplesCount: 'Idadi ya mifano kutoka kwenye maandishi (manukuu)'
+        textExamplesCount: 'Idadi ya mifano kutoka kwenye maandishi (manukuu)',
+        autoSpeakOriginal: 'Kusoma awali kwa sauti moja kwa moja wakati popup kufungua',
+        autoSpeakTranslation: 'Kusoma tafsiri kwa sauti moja kwa moja baada ya kupakia',
+        autoSpeakAiHint: 'Kusoma AI dokezo kwa sauti moja kwa moja baada ya tafsiri',
+        speechVolume: (percent: number) => `Sauti kiasi: ${percent}%`,
+        speechVolumeA11y: 'Kiasi cha hotuba, %'
       },
       appearance: {
         presets: {
@@ -1098,6 +1103,25 @@ export const sw: TranslationSchema = {
           label: 'Kurudi kwa kuteremsha kiotomatiki, s',
           hint: 'Sekunde ngapi bila kuteremsha orodha kabla ya kuteremsha kiotomatiki kuwashwa tena. 0 — usiwashe tena',
           aria: 'Kurudi kwa kuteremsha kiotomatiki, sekunde',
+        },
+        seekOnWordPopup: {
+          label: 'Kuhamisha video nyuma wakati neno ni clicked',
+          hint: 'Wakati click kufungua kubwa tafsiri popup: kwa mwanzo wa neno (bila neno timestamps — kwa mwanzo wa sehemu yake) au kwa mwanzo wa sehemu na neno. Mwongozo nguvu haina hoja video nyuma',
+          off: 'Bila rewinding',
+          word: 'Kwa mwanzo wa neno',
+          segment: 'Hadi mwanzo wa sehemu'
+        },
+        interactiveTranslation: {
+          label: 'Tafsiri ya maingiliano',
+          hint: 'Maneno katika tafsiri yanakaziwa kulingana na hali. Kubonyeza neno kufungua popup (neno katika lugha yako ya asili → lugha wewe ni kujifunza)'
+        },
+        blurOriginal: {
+          label: 'Blur vichwa vidogo ya awali',
+          hint: 'Nakala ya awali ni blurred mpaka bofya ni'
+        },
+        blurTranslation: {
+          label: 'Blur kutafsiriwa subtitles',
+          hint: 'Nakala kutafsiriwa ni blurry mpaka bofya ni'
         }
       },
       llmApi: {
@@ -1109,6 +1133,21 @@ export const sw: TranslationSchema = {
         presetLabel: 'Kiolezo cha huduma',
         presetPlaceholder: 'Kiolezo…',
         presetLocal: (a) => `${a} (ya ndani)`,
+        advanced: (model: string) => `Mipangilio ya juu — ${model}`,
+        presetHints: {
+          local: 'Seva lazima kukimbia kwenye kompyuta hii. Hakuna ufunguo API inahitajika.',
+          keyAt: (site: string) => `Kupata muhimu API katika ${site}.`,
+          openrouter: 'Moja API muhimu kazi kwa ajili ya mifano kutoka makampuni mbalimbali.',
+          anthropic: 'Maombi kwenda kwa njia ya OpenAI-sambamba API ya Anthropic.',
+          github: (scope: string, site: string) => `API muhimu ni Personal Access Token na ${scope} ruhusa (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `Katika mazingira ya juu, badala ya ${placeholder} katika URL na akaunti yako ID (${site}). API muhimu ni API token na upatikanaji wa Workers AI.`,
+          runModel: (command: string) => `Kuanza mfano: ${command}`,
+          lmstudio: (port: number) => `Washa Local Server (tab Developer), bandari ${port}. Mfano ni jina la mfano kupakuliwa.`,
+          llamacpp: (command: string, port: number) => `Kuanza ${command} (bandari ${port}). Jina lolote la mfano linafaa.`,
+          jan: (port: number) => `Washa Local API Server katika Jan (bandari ${port}). Mfano ni jina la mfano kupakuliwa.`,
+          customTitle: 'Manual kuanzisha',
+          custom: 'tupu preset: kuingia URL, jina la mfano na ufunguo API mwenyewe.'
+        },
         name: 'Jina',
         url: 'URL ya endpoint',
         needsKey: 'Ufunguo wa API unahitajika',
@@ -1185,7 +1224,13 @@ export const sw: TranslationSchema = {
       aiTag: '✦ AI katika muktadha huu',
       retryRequest: 'Jaribu ombi tena',
       aiSettingsTitle: 'Mipangilio ya LLM',
-      aiSettingsAria: 'Fungua mipangilio ya LLM'
+      aiSettingsAria: 'Fungua mipangilio ya LLM',
+      speakOriginal: 'Soma maandishi ya awali kwa sauti',
+      speakTranslation: 'Soma tafsiri kwa sauti',
+      autoSpeakOriginalOn: 'Moja kwa moja kusoma ya awali ni kuwezeshwa',
+      autoSpeakOriginalOff: 'Automatic kusoma ya awali ni walemavu',
+      autoSpeakTranslationOn: 'Moja kwa moja kusoma tafsiri ni kuwezeshwa',
+      autoSpeakTranslationOff: 'Moja kwa moja kusoma tafsiri ni walemavu'
     }, subtitleOverlay: {
       loading: 'Inapakia manukuu…',
       errorPrefix: 'Hitilafu',
@@ -3583,6 +3628,21 @@ export const sw: TranslationSchema = {
     wordsDescription: 'Neno hutafsiriwa pamoja na sentensi. Tafsiri ni sahihi zaidi, lakini polepole zaidi.',
     segmentsTitle: 'Sehemu zenye muktadha',
     segmentsDescription: 'Sehemu hutafsiriwa pamoja na sehemu jirani. Tafsiri ni sahihi zaidi, lakini polepole zaidi.',
+  },
+  autoHint: {
+    title: 'Mwongozo wa nguvu',
+    on: 'Kiashiria nguvu ni kuwezeshwa',
+    off: 'Mwongozo wa nguvu ni walemavu',
+    description: 'Neno linapoanza kutumika katika vichwa vidogo, karatasi ya tafsiri hufunguliwa na neno hilo husomwa kwa sauti. Video inasimamishwa wakati neno hilo linaposomwa kwa sauti.',
+    enable: 'Kuwezesha (kifungo 💡 katika subtitles pia anafanya hivyo)',
+    disabledNote: 'Mwongozo nguvu ni walemavu. Kuwezesha na kubadili katika kichwa cha sehemu au kwa kifungo 💡 katika jopo subtitle.',
+    study: 'Maneno unayojifunza',
+    new: 'Maneno mapya',
+    completed: 'Maneno ya kujifunza',
+    speakOriginal: 'Soma maandishi ya awali kwa sauti',
+    speakTranslation: 'Soma tafsiri kwa sauti',
+    speakAiHint: 'Soma kidokezo AI kwa sauti',
+    durationMs: 'Hint kuonyesha muda bila hotuba, ms'
   },
   reviewCard: {
     title: 'Maoni yako yanasaidia Slova kukua',

@@ -1008,7 +1008,12 @@ export const gl: TranslationSchema = {
         otherUsages: 'Outros usos',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Número de exemplos de Tatoeba',
-        textExamplesCount: 'Número de exemplos de texto (subtítulos)'
+        textExamplesCount: 'Número de exemplos de texto (subtítulos)',
+        autoSpeakOriginal: 'Ler o orixinal en voz alta automaticamente cando se abre o pop-up',
+        autoSpeakTranslation: 'Ler a tradución en voz alta automaticamente despois de cargar',
+        autoSpeakAiHint: 'Ler a insinuación AI en voz alta automaticamente despois da tradución',
+        speechVolume: (percent: number) => `Volume de fala: ${percent}%`,
+        speechVolumeA11y: 'Volume de fala, %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const gl: TranslationSchema = {
           label: 'Currículo de desprazamento automático',
           hint: 'Cantos segundos sen desprazar a lista antes de que o desprazamento automático volva activarse. 0  non volva a encender',
           aria: 'Currículo de desprazamento automático, segundos',
+        },
+        seekOnWordPopup: {
+          label: 'Mover o vídeo cara atrás cando se fai clic nunha palabra',
+          hint: 'Cando un clic abre o gran pop-up de tradución: ao comezo da palabra (sen marca de tempo da palabra — ao comezo do seu segmento) ou ao comezo do segmento coa palabra. A suxestión dinámica non move o vídeo de volta',
+          off: 'Sen rebobinado',
+          word: 'Ao comezo da palabra',
+          segment: 'Ao comezo do segmento'
+        },
+        interactiveTranslation: {
+          label: 'Tradución interactiva',
+          hint: 'As palabras da tradución están resaltadas por estatus. Facer clic nunha palabra abre un popup (palabra na súa lingua nativa → lingua que está aprendendo)'
+        },
+        blurOriginal: {
+          label: 'Borrar os subtítulos orixinais',
+          hint: 'O texto orixinal é borroso ata que fai clic nel'
+        },
+        blurTranslation: {
+          label: 'Desdibuxar os subtítulos traducidos',
+          hint: 'O texto traducido é borroso ata que fai clic nel'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const gl: TranslationSchema = {
         presetLabel: 'Modelo de servizo',
         presetPlaceholder: 'Modelo...',
         presetLocal: (a) => `${a} (local)`,
+        advanced: (model: string) => `Configuración avanzada — ${model}`,
+        presetHints: {
+          local: 'O servidor debe funcionar neste ordenador. Non é necesaria ningunha clave API.',
+          keyAt: (site: string) => `Obtén a clave API en ${site}.`,
+          openrouter: 'Unha clave de API funciona para modelos de diferentes empresas.',
+          anthropic: 'As solicitudes pasan a través da API compatible con OpenAI de Anthropic.',
+          github: (scope: string, site: string) => `A clave de API é un Personal Access Token co permiso ${scope} (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `Na configuración avanzada, substitúe ${placeholder} no URL coa súa conta ID (${site}). A clave da API é un API token con acceso a Workers AI.`,
+          runModel: (command: string) => `Inicio do modelo: ${command}`,
+          lmstudio: (port: number) => `Encender Local Server (a pestana Developer), porto ${port}. O modelo é o nome dun modelo descargado.`,
+          llamacpp: (command: string, port: number) => `Inicio ${command} (porto ${port}). Calquera nome de modelo funciona.`,
+          jan: (port: number) => `Encender Local API Server en Jan (porta ${port}). O modelo é o nome dun modelo descargado.`,
+          customTitle: 'Configuración manual',
+          custom: 'Predefinición baleira: introduza o URL, o nome do modelo e a clave API.'
+        },
         name: 'Nome',
         url: 'URL do punto final',
         needsKey: 'Clave API requerida',
@@ -1173,7 +1212,13 @@ export const gl: TranslationSchema = {
       aiTag: ' A IA neste contexto',
       retryRequest: 'Solicitude de novo intento',
       aiSettingsTitle: 'LLM configuracións',
-      aiSettingsAria: 'LLM configuracións abertas'
+      aiSettingsAria: 'LLM configuracións abertas',
+      speakOriginal: 'Ler o orixinal en voz alta',
+      speakTranslation: 'Ler a tradución en voz alta',
+      autoSpeakOriginalOn: 'Está habilitada a lectura automática do orixinal',
+      autoSpeakOriginalOff: 'A lectura automática do orixinal está desactivada',
+      autoSpeakTranslationOn: 'A lectura automática da tradución está habilitada',
+      autoSpeakTranslationOff: 'A lectura automática da tradución está desactivada'
     },
     subtitleOverlay: {
       loading: 'Cargando subtítulos...',
@@ -3580,6 +3625,21 @@ export const gl: TranslationSchema = {
     wordsDescription: 'A palabra tradúcese xunto coa súa frase. A tradución é máis precisa, pero máis lenta.',
     segmentsTitle: 'Segmentos con contexto',
     segmentsDescription: 'O segmento é traducido xunto cos segmentos veciños. A tradución é máis precisa, pero máis lenta.'
+  },
+  autoHint: {
+    title: 'Indicación dinámica',
+    on: 'A pista dinámica está habilitada',
+    off: 'A suxestión dinámica está desactivada',
+    description: 'Cando se activa unha palabra nos subtítulos, a folla de tradución abre e a palabra léase en voz alta. O vídeo está en pausa mentres a palabra léase en voz alta.',
+    enable: 'Activar (o botón 💡 nos subtítulos tamén fai isto)',
+    disabledNote: 'A pista dinámica está desactivada. Activao co interruptor no cabezallo da sección ou co botón 💡 no panel de subtítulos.',
+    study: 'Palabras que estás a aprender',
+    new: 'Palabras novas',
+    completed: 'Palabras aprendidas',
+    speakOriginal: 'Ler o orixinal en voz alta',
+    speakTranslation: 'Ler a tradución en voz alta',
+    speakAiHint: 'Ler a pista de IA en voz alta',
+    durationMs: 'Tempo de visualización sen fala, ms'
   },
   reviewCard: {
     title: 'A súa revisión axuda a Slova crecer',

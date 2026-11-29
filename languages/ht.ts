@@ -1008,7 +1008,12 @@ export const ht: TranslationSchema = {
         otherUsages: 'Lòt itilizasyon',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Kantite egzanp Tatoeba',
-        textExamplesCount: 'Kantite egzanp ki soti nan tèks (sotèt)'
+        textExamplesCount: 'Kantite egzanp ki soti nan tèks (sotèt)',
+        autoSpeakOriginal: 'Li orijinal la byen fò otomatikman lè popup la louvri',
+        autoSpeakTranslation: 'Li tradiksyon an byen fò otomatikman apre li chaje',
+        autoSpeakAiHint: 'Li AI sijesyon an byen fò otomatikman apre tradiksyon an',
+        speechVolume: (percent: number) => `Volim lapawòl: ${percent}%`,
+        speechVolumeA11y: 'Volim lapawòl, %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const ht: TranslationSchema = {
           label: 'Auto-roulo rezime, s',
           hint: 'Konbyen segonn san yo pa scrolling lis la anvan otomatik scrolling vire tounen sou. 0  pa vire l\' tounen sou',
           aria: 'Auto-defile rezime, segonn',
+        },
+        seekOnWordPopup: {
+          label: 'Deplase videyo a tounen lè yon mo klike sou',
+          hint: 'Lè yon klike sou ouvè a tradiksyon popup gwo: nan kòmansman an nan mo a (san yo pa mo timestamps — nan kòmansman an nan segman li yo) oswa nan kòmansman an nan segman an ak mo a. siy la dinamik pa deplase videyo a tounen',
+          off: 'San yo pa rwondi',
+          word: 'Pou kòmansman mo a',
+          segment: 'Pou kòmansman segman an'
+        },
+        interactiveTranslation: {
+          label: 'Tradiksyon entèaktif',
+          hint: 'Mo yo nan tradiksyon an mete aksan sou pa estati. Klike sou yon mo louvri yon popup (pawòl nan lang natif natal ou → lang w ap aprann)'
+        },
+        blurOriginal: {
+          label: 'Blur sous-titres orijinal yo',
+          hint: 'Tèks orijinal la blurred jiskaske ou klike sou li'
+        },
+        blurTranslation: {
+          label: 'Blur tradui sous-titres yo',
+          hint: 'Tèks la tradui se flou jiskaske ou klike sou li'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const ht: TranslationSchema = {
         presetLabel: 'Modèl sèvis',
         presetPlaceholder: 'Modèl...',
         presetLocal: (a) => `${a} (lokal)`,
+        advanced: (model: string) => `Ajisteman avanse — ${model}`,
+        presetHints: {
+          local: 'Sèvè a dwe kouri sou òdinatè sa a. Pa gen okenn kle API ki nesesè.',
+          keyAt: (site: string) => `Jwenn API kle nan ${site}.`,
+          openrouter: 'Yon sèl kle API travay pou modèl ki soti nan konpayi diferan.',
+          anthropic: 'Demann ale nan OpenAI-konpatib API nan Anthropic.',
+          github: (scope: string, site: string) => `kle API a se yon Personal Access Token ak ${scope} pèmisyon (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `Nan anviwònman avanse yo, ranplase ${placeholder} nan URL ak kont ou ID (${site}). kle API a se yon API token ak aksè a Workers AI.`,
+          runModel: (command: string) => `Kòmanse modèl la: ${command}`,
+          lmstudio: (port: number) => `vire sou Local Server (tab la Developer), pò ${port}. Modèl la se non yon modèl telechaje.`,
+          llamacpp: (command: string, port: number) => `Kòmanse ${command} (pò ${port}). Nenpòt non modèl travay.`,
+          jan: (port: number) => `vire sou Local API Server nan Jan (pò ${port}). Modèl la se non yon modèl telechaje.`,
+          customTitle: 'Manyèl mete kanpe',
+          custom: 'Prereglaj vid: antre nan URL, non modèl la ak kle API a tèt ou.'
+        },
         name: 'Non',
         url: 'URL pwen fen',
         needsKey: 'Yon kle API obligatwa',
@@ -1173,7 +1212,13 @@ export const ht: TranslationSchema = {
       aiTag: ' AI nan kontèks sa a',
       retryRequest: 'Demann pou eseye ankò',
       aiSettingsTitle: 'LLM anviwònman',
-      aiSettingsAria: 'Ouvè LLM anviwònman'
+      aiSettingsAria: 'Ouvè LLM anviwònman',
+      speakOriginal: 'Li orijinal la byen fò',
+      speakTranslation: 'Li tradiksyon an byen fò',
+      autoSpeakOriginalOn: 'Otomatik lekti nan orijinal la pèmèt',
+      autoSpeakOriginalOff: 'Otomatik lekti nan orijinal la se enfim',
+      autoSpeakTranslationOn: 'Otomatik lekti nan tradiksyon an se pèmèt',
+      autoSpeakTranslationOff: 'Otomatik lekti nan tradiksyon an se enfim'
     },
     subtitleOverlay: {
       loading: 'Chaje sous-titres...',
@@ -3580,6 +3625,21 @@ export const ht: TranslationSchema = {
     wordsDescription: 'Mo a tradui ansanm ak fraz li. Tradiksyon an pi egzat, men li pi dousman.',
     segmentsTitle: 'Segman ak kontèks',
     segmentsDescription: 'Se segman an tradwi ansanm ak segman vwazen. Tradiksyon an pi egzat, men li pi dousman.'
+  },
+  autoHint: {
+    title: 'Endikasyon dinamik',
+    on: 'siyal dinamik la pèmèt',
+    off: 'sijesyon dinamik la enfim',
+    description: 'Lè yon mo vin aktif nan sous-titres yo, fèy tradiksyon an louvri e mo a li byen fò. Videyo a pran yon poz pandan y ap li mo a byen fò.',
+    enable: 'Aktive (bouton 💡 nan sous-titres yo tou fè sa)',
+    disabledNote: 'Sijesyon dinamik la enfim. Aktive li ak switch la nan header seksyon an oswa ak 💡 bouton an nan panèl la subtitle.',
+    study: 'Mo w ap aprann',
+    new: 'Nouvo mo',
+    completed: 'Mo yo aprann',
+    speakOriginal: 'Li orijinal la byen fò',
+    speakTranslation: 'Li tradiksyon an byen fò',
+    speakAiHint: 'Li sijesyon AI la byen fò',
+    durationMs: 'Tan ekspozisyon endikasyon san pale, ms'
   },
   reviewCard: {
     title: 'Revizyon ou ede Slova grandi',

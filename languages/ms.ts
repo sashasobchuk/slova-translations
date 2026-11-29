@@ -1008,7 +1008,12 @@ export const ms: TranslationSchema = {
         otherUsages: 'Penggunaan lain',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Bilangan contoh Tatoeba',
-        textExamplesCount: 'Bilangan contoh daripada teks (sari kata)'
+        textExamplesCount: 'Bilangan contoh daripada teks (sari kata)',
+        autoSpeakOriginal: 'Membaca asal dengan kuat secara automatik apabila popup dibuka',
+        autoSpeakTranslation: 'Membaca terjemahan dengan kuat secara automatik selepas ia dimuatkan',
+        autoSpeakAiHint: 'Baca petunjuk AI dengan kuat secara automatik selepas terjemahan',
+        speechVolume: (percent: number) => `Jumlah ucapan: ${percent}%`,
+        speechVolumeA11y: 'Jumlah ucapan, %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const ms: TranslationSchema = {
           label: 'Sambung semula tatal auto, s',
           hint: 'Berapa saat tanpa menatal senarai sebelum tatal auto dihidupkan semula. 0 — jangan hidupkan semula',
           aria: 'Sambung semula tatal auto, saat',
+        },
+        seekOnWordPopup: {
+          label: 'Pindahkan video ke belakang apabila perkataan diklik',
+          hint: 'Apabila klik membuka popup terjemahan besar: ke permulaan perkataan (tanpa cap masa perkataan — ke permulaan segmen) atau ke permulaan segmen dengan perkataan. Petunjuk dinamik tidak memindahkan video kembali',
+          off: 'Tanpa penggulung semula',
+          word: 'Ke permulaan perkataan',
+          segment: 'Ke permulaan segmen'
+        },
+        interactiveTranslation: {
+          label: 'Terjemahan interaktif',
+          hint: 'Perkataan dalam terjemahan disorot mengikut status. Mengklik perkataan membuka popup (kata dalam bahasa ibunda anda → bahasa yang anda sedang belajar)'
+        },
+        blurOriginal: {
+          label: 'Memudar subtitle asal',
+          hint: 'Teks asal tidak jelas sehingga anda mengkliknya'
+        },
+        blurTranslation: {
+          label: 'Buram terjemahan sarikata',
+          hint: 'Teks yang diterjemahkan adalah kabur sehingga anda mengkliknya'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const ms: TranslationSchema = {
         presetLabel: 'Templat perkhidmatan',
         presetPlaceholder: 'Templat…',
         presetLocal: (a) => `${a} (setempat)`,
+        advanced: (model: string) => `Tetapan lanjutan — ${model}`,
+        presetHints: {
+          local: 'Pelayan mesti berjalan pada komputer ini. Tiada kunci API diperlukan.',
+          keyAt: (site: string) => `Dapatkan kunci API pada ${site}.`,
+          openrouter: 'Satu kunci API berfungsi untuk model dari syarikat yang berbeza.',
+          anthropic: 'Permintaan melalui API yang serasi dengan OpenAI dari Anthropic.',
+          github: (scope: string, site: string) => `Kunci API adalah Personal Access Token dengan ${scope} kebenaran (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `Dalam tetapan lanjutan, gantikan ${placeholder} dalam URL dengan akaun anda ID (${site}). Kunci API adalah API token dengan akses ke Workers AI.`,
+          runModel: (command: string) => `Mulakan model: ${command}`,
+          lmstudio: (port: number) => `Hidupkan Local Server (tab Developer), port ${port}. Model adalah nama model yang dimuat turun.`,
+          llamacpp: (command: string, port: number) => `Mulakan ${command} (port ${port}). Sebarang nama model boleh digunakan.`,
+          jan: (port: number) => `Hidupkan Local API Server dalam Jan (port ${port}). Model adalah nama model yang dimuat turun.`,
+          customTitle: 'Tetapan manual',
+          custom: 'Preset kosong: masukkan URL, nama model dan kunci API sendiri.'
+        },
         name: 'Nama',
         url: 'URL titik akhir',
         needsKey: 'Kunci API diperlukan',
@@ -1173,7 +1212,13 @@ export const ms: TranslationSchema = {
       aiTag: '✦ AI dalam konteks ini',
       retryRequest: 'Cuba semula permintaan',
       aiSettingsTitle: 'Tetapan LLM',
-      aiSettingsAria: 'Buka tetapan LLM'
+      aiSettingsAria: 'Buka tetapan LLM',
+      speakOriginal: 'Baca teks asal dengan kuat',
+      speakTranslation: 'Baca terjemahan dengan kuat',
+      autoSpeakOriginalOn: 'Bacaan automatik asal diaktifkan',
+      autoSpeakOriginalOff: 'Bacaan automatik asal dilumpuhkan',
+      autoSpeakTranslationOn: 'Bacaan automatik terjemahan diaktifkan',
+      autoSpeakTranslationOff: 'Bacaan automatik terjemahan dilumpuhkan'
     },
     subtitleOverlay: {
       loading: 'Memuatkan sari kata…',
@@ -3580,6 +3625,21 @@ export const ms: TranslationSchema = {
     wordsDescription: 'Perkataan itu diterjemahkan bersama dengan ayatnya. Terjemahan lebih tepat, tetapi lebih perlahan.',
     segmentsTitle: 'Segmen dengan konteks',
     segmentsDescription: 'Segmen diterjemahkan bersama dengan segmen jiran. Terjemahan lebih tepat, tetapi lebih perlahan.'
+  },
+  autoHint: {
+    title: 'Petunjuk dinamik',
+    on: 'Petunjuk dinamik diaktifkan',
+    off: 'Petunjuk dinamik dilumpuhkan',
+    description: 'Apabila perkataan menjadi aktif dalam sarikata, lembaran terjemahan dibuka dan perkataan itu dibaca dengan kuat. Video itu dihentikan sementara perkataan itu dibaca dengan kuat.',
+    enable: 'Membolehkan (tombol 💡 dalam sarikata juga melakukan ini)',
+    disabledNote: 'Petunjuk dinamik dilumpuhkan. Aktifkan dengan suis dalam tajuk seksyen atau dengan butang 💡 dalam panel sarikata.',
+    study: 'Kata-kata yang anda pelajari',
+    new: 'Perkataan baru',
+    completed: 'Perkataan yang dipelajari',
+    speakOriginal: 'Baca teks asal dengan kuat',
+    speakTranslation: 'Baca terjemahan dengan kuat',
+    speakAiHint: 'Baca petunjuk AI dengan kuat',
+    durationMs: 'Tempoh paparan petunjuk tanpa ucapan, ms'
   },
   reviewCard: {
     title: 'Ulasan anda membantu Slova berkembang',

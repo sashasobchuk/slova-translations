@@ -1008,7 +1008,12 @@ export const st: TranslationSchema = {
         otherUsages: 'Tšebeliso e \'ngoe',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Palo ea mehlala ea Tatoeba',
-        textExamplesCount: 'Palo ea mehlala ho tsoa temaneng (li-subtitles)'
+        textExamplesCount: 'Palo ea mehlala ho tsoa temaneng (li-subtitles)',
+        autoSpeakOriginal: 'Bala ea pele ka lentsoe le phahameng ka tsela e iketsang ha popup e bula',
+        autoSpeakTranslation: 'Bala phetolelo ka lentsoe le phahameng ka tsela e iketsang ka mor\'a hore e jarisa',
+        autoSpeakAiHint: 'Bala tlhahiso ea AI ka lentsoe le phahameng ka ho iketsa ka mor\'a phetolelo',
+        speechVolume: (percent: number) => `Molumo oa puo: ${percent}%`,
+        speechVolumeA11y: 'Molumo oa puo, ka %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const st: TranslationSchema = {
           label: 'Auto-scroll resume, s',
           hint: 'Ke metsotsoana e mekae ntle le ho phetla lenane pele ho phetla ka boiketsetso ho qala hape. 0  u se ke ua e bulela hape',
           aria: 'Auto-scroll resume, metsotsoana',
+        },
+        seekOnWordPopup: {
+          label: 'Khutlisetsa video morao ha lentsoe le tobetsoe',
+          hint: 'Ha u tobetsa ho bula phetolelo e kholo popup: ho ea qalong ea lentsoe (ntle le lentsoe timestamps — ho ea qalong ea karolo ea eona) kapa ho ea qalong ea karolo le lentsoe. Tlhahiso e matla ha e khutlisetse video morao',
+          off: 'Ntle le ho khutlisa',
+          word: 'Qalong ea lentsoe',
+          segment: 'Ho ea qalong ea karolo'
+        },
+        interactiveTranslation: {
+          label: 'Phetolelo e kopanetsoeng',
+          hint: 'Mantsoe a phetolelong a totobatsoa ka boemo. Ho tobetsa lentsoe ho bula popup (lentsoe ka puo ea heno → puo eo u ithutang eona)'
+        },
+        blurOriginal: {
+          label: 'Hlakola li-subtitle tsa pele',
+          hint: 'Mongolo oa pele o lerootho ho fihlela o o tobetsa'
+        },
+        blurTranslation: {
+          label: 'Hlakola li-subtitle tse fetoletsoeng',
+          hint: 'Mongolo o fetoletsoeng o sothehile ho fihlela o o tobetsa'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const st: TranslationSchema = {
         presetLabel: 'Setšoantšo sa tšebeletso',
         presetPlaceholder: 'Setšoantšo...',
         presetLocal: (a) => `${a} (sebakeng sa heno)`,
+        advanced: (model: string) => `Litlhophiso tse tsoetseng pele — ${model}`,
+        presetHints: {
+          local: 'Seva e tlameha ho matha khomphuteng ena. Ha ho hlokahale senotlolo sa API.',
+          keyAt: (site: string) => `Fumana senotlolo sa API ho ${site}.`,
+          openrouter: 'Senotlolo se le seng sa API se sebetsa bakeng sa mehlala e tsoang lik\'hamphaning tse fapaneng.',
+          anthropic: 'Likōpo li feta ka API e lumellanang le OpenAI ea Anthropic.',
+          github: (scope: string, site: string) => `Senotlolo sa API ke Personal Access Token ka tumello ea ${scope} (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `Litlhophisong tse tsoetseng pele, kenya ${placeholder} sebakeng sa URL ka akhaonto ea hau ID (${site}). Senotlolo sa API ke API token se nang le phihlello ho Workers AI.`,
+          runModel: (command: string) => `Qala mohlala: ${command}`,
+          lmstudio: (port: number) => `Bulela Local Server (tab ea Developer), koung ${port}. Mohlala ke lebitso la mohlala o jarollotsoeng.`,
+          llamacpp: (command: string, port: number) => `Qala ${command} (port ${port}). Lebitso leha e le lefe la mohlala lea sebetsa.`,
+          jan: (port: number) => `Bulela Local API Server ka Jan (port ${port}). Mohlala ke lebitso la mohlala o jarollotsoeng.`,
+          customTitle: 'Ho hlophisa ka letsoho',
+          custom: 'E se nang letho: kenya URL, lebitso la mohlala le senotlolo sa API u le mong.'
+        },
         name: 'Lebitso',
         url: 'URL ea Endpoint',
         needsKey: 'Senotlolo sa API se hlokehang',
@@ -1173,7 +1212,13 @@ export const st: TranslationSchema = {
       aiTag: ' AI ntlheng ena',
       retryRequest: 'Kopo ea ho leka hape',
       aiSettingsTitle: 'LLM Litlhophiso',
-      aiSettingsAria: 'Litlhophiso tse bulehileng tsa LLM'
+      aiSettingsAria: 'Litlhophiso tse bulehileng tsa LLM',
+      speakOriginal: 'Bala temana ea pele ka lentsoe le phahameng',
+      speakTranslation: 'Bala phetolelo ka lentsoe le phahameng',
+      autoSpeakOriginalOn: 'Ho baloa ka boiketsetso ha taba ea pele ho lumelletsoe',
+      autoSpeakOriginalOff: 'Ho bala ka mokhoa o iketsang ea pele e holofalitsoe',
+      autoSpeakTranslationOn: 'E nolofalletsa ho bala phetolelo ka boiketsetso',
+      autoSpeakTranslationOff: 'Ho bala phetolelo ka boiketsetso ho thibetsoe'
     },
     subtitleOverlay: {
       loading: 'Litlhaku tse qotsitsoeng...',
@@ -3580,6 +3625,21 @@ export const st: TranslationSchema = {
     wordsDescription: 'Lentsoe lena le fetoleloa hammoho le polelo ea lona. Phetolelo e nepahetse haholoanyane, empa e lieha.',
     segmentsTitle: 'Likarolo tse nang le moelelo',
     segmentsDescription: 'Karolo e fetoleloa hammoho le likarolo tse haufi. Phetolelo e nepahetse haholoanyane, empa e lieha.'
+  },
+  autoHint: {
+    title: 'Tlhahiso e matla',
+    on: 'Tlhahiso e matla e lumelletsoe',
+    off: 'Tlhahiso e matla e thibetsoe',
+    description: 'Ha lentsoe le hlaha ka har\'a lihloohoana, leqephe la phetolelo lea buloa \'me lentsoe leo lea baloa. Video e emisoa ha lentsoe le baloa ka lentsoe le phahameng.',
+    enable: 'Lumella (konopo ea 💡 ka har\'a li-subtitles le eona e etsa sena)',
+    disabledNote: 'Keletso e matla ha e sebetse. E nolofalletse ka senotlolo sa sehlooho sa karolo kapa ka konopo ea 💡 ka phanele ea lihloohoana.',
+    study: 'Mantsoe ao u ntseng u a ithuta',
+    new: 'Mantsoe a macha',
+    completed: 'Mantsoe a ithutoang',
+    speakOriginal: 'Bala temana ea pele ka lentsoe le phahameng',
+    speakTranslation: 'Bala phetolelo ka lentsoe le phahameng',
+    speakAiHint: 'Bala tlhahiso ea AI ka lentsoe le phahameng',
+    durationMs: 'Nako ea ho bonts\'a leseli ntle le puo, ms'
   },
   reviewCard: {
     title: 'Tlhahlobo ea hao e thusa Slova ho hōla',

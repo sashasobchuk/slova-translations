@@ -1008,7 +1008,12 @@ export const rw: TranslationSchema = {
         otherUsages: 'Ibindi bikoreshwa',
         tatoeba: 'Urubuga rwa Tatoeba',
         tatoebaCount: 'Umubare w\'ingero za Tatoeba',
-        textExamplesCount: 'Umubare w\'ingero zo mu mwandiko (subtitles)'
+        textExamplesCount: 'Umubare w\'ingero zo mu mwandiko (subtitles)',
+        autoSpeakOriginal: 'Soma inyandiko y\'umwimerere mu ijwi riranguruye mu buryo bwikora iyo popup ifunguye',
+        autoSpeakTranslation: 'Soma ubuhinduzi mu ijwi riranguruye mu buryo bwikora nyuma yo kwinjizwa',
+        autoSpeakAiHint: 'Soma igishushanyo mbonera cya AI mu ijwi riranguruye nyuma yo guhindura',
+        speechVolume: (percent: number) => `Umubare w'amagambo: ${percent}%`,
+        speechVolumeA11y: 'Umubare w\'amagambo, %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const rw: TranslationSchema = {
           label: 'Imyitozo yo guhinduranya mu buryo bwikora, s',
           hint: 'Ni amasegonda angahe udasesenguye urutonde mbere yuko auto-scroll isubiraho. 0  ntuzongere kuwushyiraho',
           aria: 'Gukomeza gutembera mu buryo bwikora, mumasegonda',
+        },
+        seekOnWordPopup: {
+          label: 'Gusubika videwo mugihe ijambo rikosowe',
+          hint: 'Iyo ukanze, ifungura ubuhinduzi bunini: mu ntangiriro y\'ijambo (nta magambo y\'ibihe — mu ntangiriro y\'igice cyayo) cyangwa mu ntangiriro y\'igice kirimo ijambo. Igishushanyo gihindutse ntabwo gihindura videwo',
+          off: 'Utarimo gusubiramo',
+          word: 'Ku ntangiriro y\'ijambo',
+          segment: 'Kugera ku ntangiriro y\'igice'
+        },
+        interactiveTranslation: {
+          label: 'Guhindura mu buryo bw\'ikoranabuhanga',
+          hint: 'Amagambo yo mu buhinduzi ashyirwa ahagaragara hakurikijwe imiterere yayo. Gukanda ijambo bifungura popup (ijambo mu rurimi rwawe kavukire → ururimi urimo kwiga)'
+        },
+        blurOriginal: {
+          label: 'Gucamo ibisobanuro by\'umwimerere',
+          hint: 'Umwandiko w\'umwimerere urahungabana kugeza uwukomojeho'
+        },
+        blurTranslation: {
+          label: 'Gucishaho umusogongero w\'ubuhinduzi',
+          hint: 'Umwandiko uhinduwe urahungabana kugeza uwukomojeho'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const rw: TranslationSchema = {
         presetLabel: 'Igishushanyo mbonera cya serivisi',
         presetPlaceholder: 'Igishushanyo mbonera...',
         presetLocal: (a) => `${a} (mu karere)`,
+        advanced: (model: string) => `Ibikoresho by'ibanze — ${model}`,
+        presetHints: {
+          local: 'Seriveri igomba gukoreshwa kuri iyi mudasobwa. Ntabwo hakenewe urufunguzo rwa API.',
+          keyAt: (site: string) => `Fata urufunguzo rwa API kuri ${site}.`,
+          openrouter: 'Urufunguzo rumwe rwa API rukora kumoderi ziva mubigo bitandukanye.',
+          anthropic: 'Ibyifuzo binyura kuri API ihuriweho na OpenAI ya Anthropic.',
+          github: (scope: string, site: string) => `Urufunguzo rwa API ni Personal Access Token hamwe na ${scope} uruhushya (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `Mu bipimo byiterambere, hindura ${placeholder} muri URL ukoresheje konti yawe ID (${site}). Urufunguzo rwa API ni API token ifite uburyo bwo kugera kuri Workers AI.`,
+          runModel: (command: string) => `Gutangira igishushanyo: ${command}`,
+          lmstudio: (port: number) => `Fungura Local Server (urupapuro rwa Developer), icyambu ${port}. Icyitegererezo ni izina ry'icyitegererezo cyakuwe.`,
+          llamacpp: (command: string, port: number) => `Gutangira ${command} (ikigo ${port}). Izina ry'icyitegererezo iryo ari ryo ryose rirahagije.`,
+          jan: (port: number) => `Shyiraho Local API Server muri Jan (ikigo ${port}). Icyitegererezo ni izina ry'icyitegererezo cyakuwe.`,
+          customTitle: 'Gushyiraho intoki',
+          custom: 'Igishushanyo mbonera cyubusa: andika URL, izina ryimoderi hamwe nibisobanuro bya API wenyine.'
+        },
         name: 'Izina',
         url: 'URL y\'aho iherezo riherereye',
         needsKey: 'Urufunguzo rwa API rurakenewe',
@@ -1173,7 +1212,13 @@ export const rw: TranslationSchema = {
       aiTag: ' AI muri iyi nteruro',
       retryRequest: 'Gusaba kongera kugerageza',
       aiSettingsTitle: 'LLM imiterere',
-      aiSettingsAria: 'Gufungura LLM igenamiterere'
+      aiSettingsAria: 'Gufungura LLM igenamiterere',
+      speakOriginal: 'Soma umwandiko w\'umwimerere mu ijwi riranguruye',
+      speakTranslation: 'Soma ubuhinduzi mu ijwi riranguruye',
+      autoSpeakOriginalOn: 'Gusoma mu buryo bwikora inyandiko y\'umwimerere byemewe',
+      autoSpeakOriginalOff: 'Gusoma by\'umwimerere byahagaritswe',
+      autoSpeakTranslationOn: 'Gusoma byikora byubuhinduzi byemewe',
+      autoSpeakTranslationOff: 'Gusoma byikora byubuhinduzi birahagaritswe'
     },
     subtitleOverlay: {
       loading: 'Gushyiraho insanganyamatsiko...',
@@ -3580,6 +3625,21 @@ export const rw: TranslationSchema = {
     wordsDescription: 'Ijambo ryahinduwe hamwe n\'interuro yaryo. Ubwo buhinduzi burasobanutse neza, ariko bukagenda buhoro.',
     segmentsTitle: 'Ibice bifite aho biherereye',
     segmentsDescription: 'Igice gisimbuzwa hamwe n\'ibice bituranye. Ubwo buhinduzi burasobanutse neza, ariko bukagenda buhoro.'
+  },
+  autoHint: {
+    title: 'Igishushanyo mbonera',
+    on: 'Igishushanyo mbonera gihindutse cyemewe',
+    off: 'Igishushanyo mbonera cy\'ibinyabuzima cyahagaritswe',
+    description: 'Iyo umwandiko w\'umwimerere urimo amagambo y\'umwimerere wongeye gushyirwa mu mwandiko w\'umwimerere, umwandiko w\'umwimerere uba ufunguwe maze uwo mwandiko ugasomwa mu ijwi riranguruye. Iyo videwo iba ihagaritswe mu gihe iryo jambo risomwa mu ijwi riranguruye.',
+    enable: 'Gushyira mu bikorwa (aka kamenyetso 💡 muri subtitles nako karakora ibi)',
+    disabledNote: 'Igishushanyo mbonera cy\'ibinyabuzima cyahagaritswe. Bishyire mu bikorwa ukoresheje ihererekanya mu mutwe w\'igice cyangwa ukoresheje buto 💡 mu gice cy\'umutwe w\'amagambo.',
+    study: 'Amagambo urimo wiga',
+    new: 'Amagambo mashya',
+    completed: 'Amagambo twize',
+    speakOriginal: 'Soma umwandiko w\'umwimerere mu ijwi riranguruye',
+    speakTranslation: 'Soma ubuhinduzi mu ijwi riranguruye',
+    speakAiHint: 'Soma igitekerezo cya AI mu ijwi riranguruye',
+    durationMs: 'Igihe cyo kwerekana igitekerezo nta mvugo, ms'
   },
   reviewCard: {
     title: 'Gusuzuma kwawe bifasha Slova gukura',

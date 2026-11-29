@@ -1008,7 +1008,12 @@ export const zu: TranslationSchema = {
         otherUsages: 'Okunye ukusetshenziswa',
         tatoeba: 'I-Tatoeba',
         tatoebaCount: 'Inani lezibonelo ze-Tatoeba',
-        textExamplesCount: 'Inani lezibonelo ezivela embhalweni (imibhalo engezansi)'
+        textExamplesCount: 'Inani lezibonelo ezivela embhalweni (imibhalo engezansi)',
+        autoSpeakOriginal: 'Funda okwangempela ngokuzwakalayo ngokuzenzakalelayo lapho kuvulwa i-popup',
+        autoSpeakTranslation: 'Funda inguqulo ngokuzwakalayo ngokuzenzakalelayo ngemva kokuba ukulayisha',
+        autoSpeakAiHint: 'Funda isiphakamiso AI ngokuzwakalayo ngokuzenzakalelayo ngemva kokuhumusha',
+        speechVolume: (percent: number) => `Umthamo wenkulumo: ${percent}%`,
+        speechVolumeA11y: 'Umthamo wenkulumo, %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const zu: TranslationSchema = {
           label: 'I-auto-scroll kabusha, s',
           hint: 'Bangaki imizuzwana ngaphandle kokupheqa uhlu ngaphambi kokuthi i-auto-scroll iqale kabusha. 0  ungayibuyiseli emuva',
           aria: 'I-auto-scroll kabusha, imizuzwana',
+        },
+        seekOnWordPopup: {
+          label: 'Hambisa ividiyo emuva uma igama lichofoziwe',
+          hint: 'Lapho uchofoza uvula i-popup enkulu yokuhumusha: ekuqaleni kwegama (ngaphandle kwegama le-timestamps — ekuqaleni kwesigaba salo) noma ekuqaleni kwesigaba ngegama. Isikhombisi esishintshashintshayo asiyisusi ividiyo emuva',
+          off: 'Ngaphandle kokugoqa emuva',
+          word: 'Ekuqaleni kwegama',
+          segment: 'Ekuqaleni kwesigaba'
+        },
+        interactiveTranslation: {
+          label: 'Ukuhumusha Okubukwayo',
+          hint: 'Amagama ahunyushiwe agqanyiswa ngesimo. Ukuchofoza igama kuvula i-popup (igama ngolimi lwakho lwendabuko → ulimi olifundayo)'
+        },
+        blurOriginal: {
+          label: 'Ukufiphaza imibhalo engezansi yokuqala',
+          hint: 'Umbhalo wokuqala awubonakali kahle uze uchofoze kuwo'
+        },
+        blurTranslation: {
+          label: 'Susa imibhalo engezansi ehunyushiwe',
+          hint: 'Umbhalo elihunyushwe is blurred uze uchofoze it'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const zu: TranslationSchema = {
         presetLabel: 'Ithempulethi yesevisi',
         presetPlaceholder: 'Ithempulethi...',
         presetLocal: (a) => `${a} (endaweni yangakini)`,
+        advanced: (model: string) => `Izilungiselelo ezithuthukisiwe — ${model}`,
+        presetHints: {
+          local: 'Iseva kumelwe isebenze kule khompyutha. Ayikho ikhi ye-API edingekayo.',
+          keyAt: (site: string) => `Thola ukhiye we-API ku- ${site}.`,
+          openrouter: 'Ukhiye owodwa we-API usebenza kumamodeli avela ezinkampanini ezahlukene.',
+          anthropic: 'Izicelo zidlula ku-API ehambisana ne-OpenAI ye-Anthropic.',
+          github: (scope: string, site: string) => `Ukhiye we-API ngu- Personal Access Token onemvume ${scope} (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `Kuzilungiselelo ezithuthukile, buyisela ${placeholder} ku URL nge-akhawunti yakho ID (${site}). Ukhiye we-API ngu- API token onokufinyelela ku- Workers AI.`,
+          runModel: (command: string) => `Qala imodeli: ${command}`,
+          lmstudio: (port: number) => `Vula Local Server (ithebhu Developer), itheku ${port}. Imodeli yigama lemodeli elandiwe.`,
+          llamacpp: (command: string, port: number) => `Qala ${command} (itheku ${port}). Noma iliphi igama lomodeli liyasebenza.`,
+          jan: (port: number) => `Vula i- Local API Server ku- Jan (i-port ${port}). Imodeli yigama lemodeli elandiwe.`,
+          customTitle: 'Ukusetha ngesandla',
+          custom: 'I-preset engenalutho: faka i-URL, igama lemodeli nokhiye we-API ngokwakho.'
+        },
         name: 'Igama',
         url: 'I-URL Yendawo Yokugcina',
         needsKey: 'Kudingeka ukhiye we-API',
@@ -1173,7 +1212,13 @@ export const zu: TranslationSchema = {
       aiTag: ' I-AI kulo mongo',
       retryRequest: 'Isicelo sokuzama kabusha',
       aiSettingsTitle: 'LLM izilungiselelo',
-      aiSettingsAria: 'Ukuvula LLM izilungiselelo'
+      aiSettingsAria: 'Ukuvula LLM izilungiselelo',
+      speakOriginal: 'Funda umbhalo wokuqala ngokuzwakalayo',
+      speakTranslation: 'Funda inguqulo ngokuzwakalayo',
+      autoSpeakOriginalOn: 'Ukufundwa okuzenzakalelayo kombhalo wokuqala kuvunyelwe',
+      autoSpeakOriginalOff: 'Ukufundwa okuzenzakalelayo kwe-original kukhubazekile',
+      autoSpeakTranslationOn: 'Ukufundwa okuzenzakalelayo kokuhumusha kunikwe amandla',
+      autoSpeakTranslationOff: 'Ukufundwa okuzenzakalelayo kokuhumusha kukhubazekile'
     },
     subtitleOverlay: {
       loading: 'Ukulayisha imibhalo engezansi...',
@@ -3580,6 +3625,21 @@ export const zu: TranslationSchema = {
     wordsDescription: 'Leli gama lihunyushwa kanye nomusho walo. Ukuhumusha kunembile kakhudlwana, kodwa kuhamba kancane.',
     segmentsTitle: 'Izingxenye ezinomongo',
     segmentsDescription: 'Ingxenye ihunyushwa kanye nezingxenye ezingomakhelwane. Ukuhumusha kunembile kakhudlwana, kodwa kuhamba kancane.'
+  },
+  autoHint: {
+    title: 'Isikhombisi esisheshayo',
+    on: 'Isikhombisi esishintshashintshayo sinikwe amandla',
+    off: 'Isikhombisi esishintshashintshayo asisebenzi',
+    description: 'Lapho igama livela emibhalweni engezansi, ishidi lokuhumusha liyavuleka bese lelo gama lifundwa ngokuzwakalayo. Ividiyo iyama ngenkathi kufundwa leli gama ngokuzwakalayo.',
+    enable: 'Vumela (inkinobho 💡 kuma-subtitles nayo yenza lokhu)',
+    disabledNote: 'Isikhombisi-ndlela esishintshashintshayo sivaliwe. Yenze isebenze nge-switch ekhanda lesigaba noma ngenkinobho 💡 kuphaneli yezihlokwana.',
+    study: 'Amagama eniwafundayo',
+    new: 'Amagama amasha',
+    completed: 'Amagama afundwayo',
+    speakOriginal: 'Funda umbhalo wokuqala ngokuzwakalayo',
+    speakTranslation: 'Funda inguqulo ngokuzwakalayo',
+    speakAiHint: 'Funda isiphakamiso se-AI ngokuzwakalayo',
+    durationMs: 'Isikhathi sokubonisa i-hint ngaphandle kokukhuluma, ms'
   },
   reviewCard: {
     title: 'Ukubuyekeza kwakho kusiza Slova ukukhula',

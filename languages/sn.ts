@@ -1008,7 +1008,12 @@ export const sn: TranslationSchema = {
         otherUsages: 'Mamwe mashandisiro',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Nhamba yemienzaniso yeTatoeba',
-        textExamplesCount: 'Nhamba yemienzaniso kubva murugwaro (subtitles)'
+        textExamplesCount: 'Nhamba yemienzaniso kubva murugwaro (subtitles)',
+        autoSpeakOriginal: 'Verenga yepakutanga zvinonzwika otomatiki apo Popup anovhura',
+        autoSpeakTranslation: 'Verenga shanduro zvinonzwika otomatiki pashure nayo akatakura',
+        autoSpeakAiHint: 'Verenga AI zano zvinonzwika otomatiki pashure shanduro',
+        speechVolume: (percent: number) => `Vhoriyamu yekutaura: ${percent}%`,
+        speechVolumeA11y: 'Kuwanda kwokutaura, %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const sn: TranslationSchema = {
           label: 'Auto-scroll resume, s',
           hint: 'Masekondi mangani pasina kupururudza runyorwa pamberi otomatiki kupururudza anovhura zvakare. 0  usatendeudza zvakare',
           aria: 'Auto-scroll resume, mumasekondi',
+        },
+        seekOnWordPopup: {
+          label: 'Dzorera vhidhiyo kumashure kana shoko rikadzvanywa',
+          hint: 'Apo mumwe watinya anovhura guru rokushandura Popup: kuti kutanga shoko (pasina shoko timestamps — kuti kutanga kwayo chidimbu) kana kuti kutanga chidimbu neshoko. Chiratidzo chine simba hachifambisi vhidhiyo kumashure',
+          off: 'Pasina kudzokera shure',
+          word: 'Pakutanga kweshoko racho',
+          segment: 'Kusvikira pakutanga kwechikamu'
+        },
+        interactiveTranslation: {
+          label: 'Shanduro Inopindirana',
+          hint: 'Mashoko ari mushanduro anosimbiswa nenzvimbo. Kudzvanya shoko kunovhura popup (shoko mumutauro wako → mutauro wauri kudzidza)'
+        },
+        blurOriginal: {
+          label: 'Kuvhura zvinyorwa zvemashoko zvepakutanga',
+          hint: 'Rugwaro rwepakutanga haruna kujeka kusvikira warudzvanya'
+        },
+        blurTranslation: {
+          label: 'Blur rakashandurwa Subtitles',
+          hint: 'The rakashandurwa rugwaro blurred kusvikira iwe baya nayo'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const sn: TranslationSchema = {
         presetLabel: 'Template yebasa',
         presetPlaceholder: 'Muenzaniso...',
         presetLocal: (a) => `${a} (munzvimbo)`,
+        advanced: (model: string) => `Zvirongwa zvepamberi — ${model}`,
+        presetHints: {
+          local: 'Seva inofanira kumhanya pakombiyuta iyi. Hapana kiyi yeAPI inodiwa.',
+          keyAt: (site: string) => `Wana kiyi yeAPI pa ${site}.`,
+          openrouter: 'Imwe kiyi yeAPI inoshanda kumamodeli kubva kumakambani akasiyana.',
+          anthropic: 'Zvikumbiro zvinoenda kuburikidza ne OpenAI-inowirirana neAPI ye Anthropic.',
+          github: (scope: string, site: string) => `The API kiyi iri Personal Access Token pamwe ${scope} mvumo (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `Muzvirongwa zvemberi, chinja ${placeholder} mu URL neakaundi yako ID (${site}). The API kiyi munhu API token pamwe kuwana Workers AI.`,
+          runModel: (command: string) => `Tanga muenzaniso: ${command}`,
+          lmstudio: (port: number) => `Vhura Local Server (the Developer tab), chiteshi chengarava ${port}. Muenzaniso izita remuenzaniso wakatorwa pasi.`,
+          llamacpp: (command: string, port: number) => `Kutanga ${command} (chiteshi ${port}). Zita ripi neripi romuenzaniso rinoshanda.`,
+          jan: (port: number) => `Vhura Local API Server mu Jan (chiteshi ${port}). Muenzaniso izita remuenzaniso wakatorwa pasi.`,
+          customTitle: 'Zvose nemaoko',
+          custom: 'Empty preset: isa URL, zita remhando uye kiyi yeAPI iwe pachako.'
+        },
         name: 'Zita',
         url: 'Endpoint URL',
         needsKey: 'API kiyi inodiwa',
@@ -1173,7 +1212,13 @@ export const sn: TranslationSchema = {
       aiTag: ' AI munyaya iyi',
       retryRequest: 'Chikumbiro chekuedzazve',
       aiSettingsTitle: 'LLM marongero',
-      aiSettingsAria: 'Kuvhura LLM marongero'
+      aiSettingsAria: 'Kuvhura LLM marongero',
+      speakOriginal: 'Verenga mashoko okutanga zvinonzwika',
+      speakTranslation: 'Verenga shanduro yacho zvinonzwika',
+      autoSpeakOriginalOn: 'Kuverenga kwokutanga kunogoneswa',
+      autoSpeakOriginalOff: 'Kuverenga otomatiki kwepakutanga kwakaremara',
+      autoSpeakTranslationOn: 'Automatic kuverenga shanduro kunogoneswa',
+      autoSpeakTranslationOff: 'Automatic kuverenga shanduro chakaremara'
     },
     subtitleOverlay: {
       loading: 'Subtitles loading... (Mashoko emuzasi)',
@@ -3580,6 +3625,21 @@ export const sn: TranslationSchema = {
     wordsDescription: 'Shoko racho rinoshandurwa pamwe chete nomutsara waro. Shanduro yacho yakarurama zvikuru, asi inononoka.',
     segmentsTitle: 'Zvikamu zvine mamiriro ezvinhu',
     segmentsDescription: 'Chikamu chacho chinoshandurwa pamwe chete nezvikamu zviri pedyo. Shanduro yacho yakarurama zvikuru, asi inononoka.'
+  },
+  autoHint: {
+    title: 'Chiratidzo chine simba',
+    on: 'Chiratidziro chine simba chakabvumidzwa',
+    off: 'Chiratidzo chine simba chakaremara',
+    description: 'Shoko parinenge rava kushanda mumashoko acho, pepa rakashandurwa rinovhurika uye shoko racho rinoverengwa zvinonzwika. Vhidhiyo inomiswa apo shoko racho rinoraviwa zvinonzwika.',
+    enable: 'Bvumira (bhatani 💡 riri muma subtitles rinoitawo izvi)',
+    disabledNote: 'Chiratidzo chine simba chakaremara. Iite kuti ishande neswitch iri muchikamu chemusoro kana nebhatani 💡 riri muchikamu chemashoko.',
+    study: 'Mashoko auri kudzidza',
+    new: 'Mashoko matsva',
+    completed: 'Mashoko akadzidzwa',
+    speakOriginal: 'Verenga mashoko okutanga zvinonzwika',
+    speakTranslation: 'Verenga shanduro yacho zvinonzwika',
+    speakAiHint: 'Verenga zano reAI zvinonzwika',
+    durationMs: 'Kuratidza nguva pasina kutaura, ms'
   },
   reviewCard: {
     title: 'Ongororo yako inobatsira Slova kukura',

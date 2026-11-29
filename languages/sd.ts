@@ -1008,7 +1008,12 @@ export const sd: TranslationSchema = {
         otherUsages: 'ٻيا استعمال',
         tatoeba: 'ٽاتوئيبا',
         tatoebaCount: 'Tatoeba مثالن جو تعداد',
-        textExamplesCount: 'متن مان مثالن جو تعداد (ذيلي عنوان)'
+        textExamplesCount: 'متن مان مثالن جو تعداد (ذيلي عنوان)',
+        autoSpeakOriginal: 'جڏهن پاپ اپ کلي ٿو ته اصل آواز کي پاڻمرادو پڙهو',
+        autoSpeakTranslation: 'ترجمو لوڊ ٿيڻ کان پوءِ پاڻمرادو پڙهو',
+        autoSpeakAiHint: 'ترجمو کان پوء خودڪار طريقي سان AI اشارو بلند پڙهي',
+        speechVolume: (percent: number) => `تقرير جو حجم: ${percent}٪`,
+        speechVolumeA11y: 'تقرير جو حجم، ٪'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const sd: TranslationSchema = {
           label: 'آٽو-اسڪرول ريزيو، ايس',
           hint: 'لسٽ کي سکرول ڪرڻ کان سواءِ ڪيترا سيڪنڊ اڳ آٽو سکرول وري آن ٿي ويندو. 0  ان کي واپس تي ڦري نه ڪريو',
           aria: 'آٽو-اسڪرول ريزيو، سيڪنڊ',
+        },
+        seekOnWordPopup: {
+          label: 'وڊيو کي پوئتي منتقل ڪريو جڏهن هڪ لفظ تي ڪلڪ ڪيو وڃي',
+          hint: 'جڏهن هڪ ڪلڪ وڏو ترجمو پاپ اپ کوليندو آهي: لفظ جي شروعات تائين (لفظ جي ٽائم اسٽيمپ — کان سواءِ ان جي حصي جي شروعات تائين) يا لفظ سان حصي جي شروعات تائين. متحرڪ اشارو وڊيو کي پوئتي نه ٿو هٽائي',
+          off: 'پوئتي موٽڻ کان سواءِ',
+          word: 'لفظ جي شروعات تائين',
+          segment: 'ڀاڱي جي شروعات تائين'
+        },
+        interactiveTranslation: {
+          label: 'انٽرايڪٽو ترجمو',
+          hint: 'ترجمي ۾ لفظن جي حيثيت سان نمايان آهن. هڪ لفظ تي ڪلڪ ڪري هڪ پاپ اپ کوليو (توهان جي مادري زبان ۾ لفظ → ٻولي توهان کي سکيا آهن)'
+        },
+        blurOriginal: {
+          label: 'اصل ترجمو blur',
+          hint: 'اصل متن blurred آهي جيستائين توهان ان کي ڪلڪ ڪريو'
+        },
+        blurTranslation: {
+          label: 'ترجمو ذيلي عنوان blur',
+          hint: 'ترجمو متن blurred آهي جيستائين توهان ان کي ڪلڪ ڪريو'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const sd: TranslationSchema = {
         presetLabel: 'سروس ٽيمپليٽ',
         presetPlaceholder: 'ٽيمپليٽ...',
         presetLocal: (a) => `${a} (مقامي)`,
+        advanced: (model: string) => `ترقي يافته سيٽنگون — ${model}`,
+        presetHints: {
+          local: 'سرور کي هن ڪمپيوٽر تي هلائڻ گهرجي. ڪا API چاٻي جي ضرورت ناهي.',
+          keyAt: (site: string) => `${site} تي API ڪيڊ حاصل ڪريو.`,
+          openrouter: 'هڪ API چاٻي مختلف ڪمپنين جي ماڊلز لاءِ ڪم ڪري ٿي.',
+          anthropic: 'درخواستون OpenAI جي Anthropic جي مطابقت رکندڙ API ذريعي هلن ٿيون.',
+          github: (scope: string, site: string) => `API چاٻي Personal Access Token آهي ${scope} اجازت سان ${site}.`,
+          cloudflare: (placeholder: string, site: string) => `ترقي يافته سيٽنگن ۾، ${placeholder} کي URL ۾ پنهنجي اڪائونٽ ID (${site}) سان تبديل ڪريو. اي پي آءِ ڪيچ هڪ API token آهي جنهن جي رسائي Workers AI تائين آهي.`,
+          runModel: (command: string) => `نموني شروع ڪريو: ${command}`,
+          lmstudio: (port: number) => `Local Server (Developer ٽيب) بندرگاهه ${port} کي کوليو. ماڊل ڊائون لوڊ ٿيل ماڊل جو نالو آهي.`,
+          llamacpp: (command: string, port: number) => `شروع ${command} (پورٽ ${port}). ڪو به ماڊل نالو ڪم ڪري ٿو.`,
+          jan: (port: number) => `Local API Server ۾ Jan (پورٽ ${port}) کي آن ڪريو. ماڊل ڊائون لوڊ ٿيل ماڊل جو نالو آهي.`,
+          customTitle: 'دستي سيٽ اپ',
+          custom: 'خالي پري سيٽ: پنهنجو پاڻ ۾ URL ، ماڊل جو نالو ۽ API ڪيڊ داخل ڪريو.'
+        },
         name: 'نالو',
         url: 'آخري پوائنٽ URL',
         needsKey: 'API ڪيڊ گھربل آھي',
@@ -1173,7 +1212,13 @@ export const sd: TranslationSchema = {
       aiTag: ' AI هن سلسلي ۾',
       retryRequest: 'ٻيهر ڪوشش جي درخواست',
       aiSettingsTitle: 'LLM سيٽنگون',
-      aiSettingsAria: 'LLM سيٽنگون کوليو'
+      aiSettingsAria: 'LLM سيٽنگون کوليو',
+      speakOriginal: 'اصل کي وڏي آواز سان پڙهو',
+      speakTranslation: 'ترجمو وڏي آواز سان پڙهو',
+      autoSpeakOriginalOn: 'اصل جو پاڻمرادو پڙهڻ فعال آهي',
+      autoSpeakOriginalOff: 'اصل جو پاڻمرادو پڙهڻ غير فعال آهي',
+      autoSpeakTranslationOn: 'ترجمو جي خودڪار پڙهڻ فعال آهي',
+      autoSpeakTranslationOff: 'ترجمو جي خودڪار پڙهڻ بند آهي'
     },
     subtitleOverlay: {
       loading: 'ترجمو ڪري رهيو آهي...',
@@ -3580,6 +3625,21 @@ export const sd: TranslationSchema = {
     wordsDescription: 'اهو لفظ ان جي جملي سان گڏ ترجمو ڪيو ويو آهي. ترجمو وڌيڪ صحيح آهي، پر سست آهي.',
     segmentsTitle: 'تناظر سان ڀاڱا',
     segmentsDescription: 'اهو حصو پاڙيسري حصن سان گڏ ترجمو ڪيو ويندو آهي. ترجمو وڌيڪ صحيح آهي، پر سست آهي.'
+  },
+  autoHint: {
+    title: 'متحرڪ اشارو',
+    on: 'متحرڪ اشارو فعال آهي',
+    off: 'متحرڪ اشارو غير فعال آهي',
+    description: 'جڏهن هڪ لفظ ذيلي عنوانن ۾ فعال ٿي ويندو آهي، ترجمو شيٽ کوليو ويندو آهي ۽ لفظ وڏي آواز سان پڙهيو ويندو آهي. وڊيو کي روڪيو ويندو آهي جڏهن ته لفظ وڏي آواز سان پڙهيو ويندو آهي.',
+    enable: 'فعال ڪريو (ذيلي عنوانن ۾ 💡 بٽڻ به هي ڪري ٿو)',
+    disabledNote: 'متحرڪ اشارو غير فعال آهي. ان کي سيڪشن هيڊر ۾ سوئچ سان يا ذيلي عنوان پينل ۾ 💡 بٽڻ سان فعال ڪريو.',
+    study: 'لفظ جيڪي توهان سکي رهيا آهيو',
+    new: 'نوان لفظ',
+    completed: 'سکيا لفظ',
+    speakOriginal: 'اصل کي وڏي آواز سان پڙهو',
+    speakTranslation: 'ترجمو وڏي آواز سان پڙهو',
+    speakAiHint: 'اي آءِ اشارو وڏي آواز سان پڙهو',
+    durationMs: 'لفظن کان سواءِ اشارو ڏيکارڻ جو وقت، ايم ايس'
   },
   reviewCard: {
     title: 'توھان جو جائزو مدد ڪري ٿو Slova وڌو',

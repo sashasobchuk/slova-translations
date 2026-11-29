@@ -1008,7 +1008,12 @@ export const ig: TranslationSchema = {
         otherUsages: 'Ojiji ndị ọzọ',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Ọnụ ọgụgụ nke ihe atụ Tatoeba',
-        textExamplesCount: 'Ọnụ ọgụgụ nke ihe atụ site na ederede (nkọwa okwu)'
+        textExamplesCount: 'Ọnụ ọgụgụ nke ihe atụ site na ederede (nkọwa okwu)',
+        autoSpeakOriginal: 'Na-agụ ihe mbụ ahụ n\'olu dara ụda mgbe popup mepere',
+        autoSpeakTranslation: 'Gụọ nsụgharị ahụ n\'olu dara ụda na-akpaghị aka mgbe ọ na-ebu',
+        autoSpeakAiHint: 'Na-agụ ihe AI na-atụ aro na-akpaghị aka mgbe ịsụgharịchara',
+        speechVolume: (percent: number) => `Olu okwu: ${percent}%`,
+        speechVolumeA11y: 'Olu okwu, %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const ig: TranslationSchema = {
           label: 'Auto-scroll malitegharịa, s',
           hint: 'Ole sekọnd na-enweghị ịpịgharịa ndepụta ahụ tupu akpaaka-ịpịgharịa na-agbanyeghachi. 0  agbanyela ya ọzọ',
           aria: 'Auto-scroll malitegharịa, sekọnd',
+        },
+        seekOnWordPopup: {
+          label: 'Bugharịa vidiyo azụ mgbe a pịrị okwu',
+          hint: 'Mgbe a click ga-emepe nnukwu translation mmapụta: na mmalite nke okwu (na-enweghị okwu timestamps — na mmalite nke ya nkebi) ma ọ bụ na mmalite nke nkebi na okwu. Ihe ngosi na-agbanwe agbanwe anaghị ebugharị vidiyo azụ',
+          off: 'Enweghị rewinding',
+          word: 'Na mmalite nke okwu',
+          segment: 'Ruo mmalite nke akụkụ ahụ'
+        },
+        interactiveTranslation: {
+          label: 'Ntụgharị asụsụ mmekọrịta',
+          hint: 'A na-eme ka okwu ndị dị ná nsụgharị pụta ìhè site n\'ọnọdụ ha. Ịpị otu okwu ga-emepe windo (okwu n\'asụsụ ala gị → asụsụ ị na-amụ)'
+        },
+        blurOriginal: {
+          label: 'Na-agbagọ ndepụta okwu mbụ',
+          hint: 'Ederede mbụ ahụ adịghị edozi ruo mgbe ị pịrị ya'
+        },
+        blurTranslation: {
+          label: 'Blur sụgharịrị ndepụta okwu',
+          hint: 'The sụgharịrị ederede na-blurred ruo mgbe ị pịa ya'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const ig: TranslationSchema = {
         presetLabel: 'Ụdị ọrụ',
         presetPlaceholder: 'Ihe ndebiri...',
         presetLocal: (a) => `${a} (mpaghara)`,
+        advanced: (model: string) => `Ntọala dị elu — ${model}`,
+        presetHints: {
+          local: 'Ihe nkesa ga-agba ọsọ na kọmputa a. Enweghị igodo API dị mkpa.',
+          keyAt: (site: string) => `Nweta igodo API na ${site}.`,
+          openrouter: 'Otu igodo API na-arụ ọrụ maka ụdị sitere na ụlọ ọrụ dị iche iche.',
+          anthropic: 'Arịrịọ na-aga site na OpenAI-dakọtara API nke Anthropic.',
+          github: (scope: string, site: string) => `Igodo API bụ Personal Access Token na ikike ${scope} (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `Na ntọala dị elu, dochie ${placeholder} na URL na akaụntụ gị ID (${site}). Igodo API bụ API token nwere ohere ịnweta Workers AI.`,
+          runModel: (command: string) => `Malite ụdị: ${command}`,
+          lmstudio: (port: number) => `Gbanye Local Server (tab Developer), ọdụ ụgbọ mmiri ${port}. Ihe nlereanya ahụ bụ aha nke ihe nlereanya ebudatara.`,
+          llamacpp: (command: string, port: number) => `Malite ${command} (ọdụ ụgbọ mmiri ${port}). Aha ụdị ọ bụla na-arụ ọrụ.`,
+          jan: (port: number) => `Gbanye Local API Server na Jan (ọdụ ụgbọ mmiri ${port}). Ihe nlereanya ahụ bụ aha nke ihe nlereanya ebudatara.`,
+          customTitle: 'Nhazi aka',
+          custom: 'Nhazi efu: tinye URL, aha nlereanya na igodo API n\'onwe gị.'
+        },
         name: 'Aha',
         url: 'Njedebe URL',
         needsKey: 'API igodo achọrọ',
@@ -1173,7 +1212,13 @@ export const ig: TranslationSchema = {
       aiTag: ' AI na nke a',
       retryRequest: 'Arịrịọ maka ịnwale ọzọ',
       aiSettingsTitle: 'LLM ntọala',
-      aiSettingsAria: 'Mepee ntọala LLM'
+      aiSettingsAria: 'Mepee ntọala LLM',
+      speakOriginal: 'Gụọ nke mbụ n\'olu dara ụda',
+      speakTranslation: 'Gụọ nsụgharị ahụ n\'olu dara ụda',
+      autoSpeakOriginalOn: 'Akpaghị aka na-agụ nke mbụ na-nyeere',
+      autoSpeakOriginalOff: 'Akpaghị aka na-agụ nke mbụ bụ nkwarụ',
+      autoSpeakTranslationOn: 'Akpaghị aka na-agụ nke translation na-nyeere',
+      autoSpeakTranslationOff: 'Na-akpaghị aka na-agụ nke translation na-nkwarụ'
     },
     subtitleOverlay: {
       loading: 'Na-ebudata ndepụta okwu...',
@@ -3580,6 +3625,21 @@ export const ig: TranslationSchema = {
     wordsDescription: 'A na-asụgharị okwu ahụ na ahịrịokwu ya. Nsụgharị ahụ ziri ezi karị, ma ọ dị nwayọọ.',
     segmentsTitle: 'Mpaghara nwere ihe gbara ya gburugburu',
     segmentsDescription: 'A na-atụgharị ngalaba ahụ na ngalaba ndị agbata obi. Nsụgharị ahụ ziri ezi karị, ma ọ dị nwayọọ.'
+  },
+  autoHint: {
+    title: 'Ihe ngosi na-agbanwe agbanwe',
+    on: 'A na-eme ka ihe ngosi dị ike',
+    off: 'Ihe ngosi na-agbanwe agbanwe nwere nkwarụ',
+    description: 'Mgbe a sụgharịrị okwu ụfọdụ n\'ihe ndepụta okwu, a na-emeghe akwụkwọ ahụ a sụgharịrị ma gụpụta okwu ndị ahụ. A na-akwụsịtụ vidio ahụ ka a na-agụ okwu ahụ n\'olu dara ụda.',
+    enable: 'Kwado (bọtịnụ 💡 na ndepụta okwu na-emekwa nke a)',
+    disabledNote: 'A gbanyụrụ ihe na-egosi na ọ na-agbanwe agbanwe. Mee ka ọ rụọ ọrụ site na ịgbanwee na nkụnye eji isi mee nkebi ma ọ bụ site na bọtịnụ 💡 na ngalaba ndepụta okwu.',
+    study: 'Okwu ndị ị na-amụ',
+    new: 'Okwu ọhụrụ',
+    completed: 'Okwu ndị a mụtara',
+    speakOriginal: 'Gụọ nke mbụ n\'olu dara ụda',
+    speakTranslation: 'Gụọ nsụgharị ahụ n\'olu dara ụda',
+    speakAiHint: 'Na-agụ ihe ngosi AI n\'olu dara ụda',
+    durationMs: 'Hint ngosi oge na-enweghị okwu, ms'
   },
   reviewCard: {
     title: 'Nyocha gị na-enyere Slova aka itolite',

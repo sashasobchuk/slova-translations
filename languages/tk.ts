@@ -1008,7 +1008,12 @@ export const tk: TranslationSchema = {
         otherUsages: 'Başga ulanyşlar',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Tatoeba mysallarynyň sany',
-        textExamplesCount: 'Metinden mysallaryň sany (subtitleler)'
+        textExamplesCount: 'Metinden mysallaryň sany (subtitleler)',
+        autoSpeakOriginal: 'Öňki äpişgäni açylanda otomatik sesli ok',
+        autoSpeakTranslation: 'Terjime ýüklenip gutarnyklanandan soň otomatik sesli ok',
+        autoSpeakAiHint: 'AI nyşany terjimeden soň otomatik sesli ok',
+        speechVolume: (percent: number) => `Söz möçberi: ${percent}%`,
+        speechVolumeA11y: 'Söz möçberi, %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const tk: TranslationSchema = {
           label: 'Otomatik çaşyrylýan CV, s',
           hint: 'Otomatik gaýd etmeden öň näçe sekunt öňürti listi gaýd etmän. 0  yzyny açma',
           aria: 'Otomatik gaýşartma nusgasy, sekund',
+        },
+        seekOnWordPopup: {
+          label: 'Bir söz kliklenende wideony yza süýşür',
+          hint: 'Bir klik bilen uly terjimeçi açyk açyk açylýar: sözüň başyna (söz wagtynyň möhürleri bolmasa — segmentiniň başyna) ýa-da söz bilen segmentiniň başyna. Durumly nyşany gaýd et',
+          off: 'yzynda yzynda yzynda',
+          word: 'Sözüň başynda',
+          segment: 'Segmentiň başyna çenli'
+        },
+        interactiveTranslation: {
+          label: 'Interaktiv terjime',
+          hint: 'Terjime edilen sözleriň derejesine görä nygtalýar. Bir sözüňi çakmak bir açyk äpişgäni açar (eni diliňdäki söz) →'
+        },
+        blurOriginal: {
+          label: 'Esli sözbaşylary çäklendir',
+          hint: 'Esli metin siz ony çakýançaňyz möhürlener'
+        },
+        blurTranslation: {
+          label: 'Metinleri çäklendir',
+          hint: 'Siz ony çakýançaňyz terjime edilen metin sowulýar'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const tk: TranslationSchema = {
         presetLabel: 'Hulluk nusgasy',
         presetPlaceholder: 'Şablon...',
         presetLocal: (a) => `${a} (içki)`,
+        advanced: (model: string) => `Ulaldylan düzümler — ${model}`,
+        presetHints: {
+          local: 'Server bu kompýuterde işlemeli. Hiç hili API açary gerek däl.',
+          keyAt: (site: string) => `API açaryny al ${site}.`,
+          openrouter: 'Bir API açary dürli kompaniyalaryň nusgalary üçin işleýär.',
+          anthropic: 'Talaplar OpenAI-a laýyk gelýän Anthropic API arkaly geçirilýär.',
+          github: (scope: string, site: string) => `API açary Personal Access Token bilen ${scope} rugsat (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `Öñdeilen düzümlerde, ${placeholder}-i URL-de öz hasaba ID (${site}) bilen çalşyr. API açary API token bilen Workers AI-a girmek mümkinçiligi bar.`,
+          runModel: (command: string) => `Modeli başla: ${command}`,
+          lmstudio: (port: number) => `Local Server (Developer täbi), ${port} portyny aç. Bu nusga ýüklenen nusganyň ady.`,
+          llamacpp: (command: string, port: number) => `Başla ${command} (port ${port}). Islendik model ady işe yarar.`,
+          jan: (port: number) => `Local API Server-i Jan-de aç (port ${port}). Bu nusga ýüklenen nusganyň ady.`,
+          customTitle: 'El bilen düzmek',
+          custom: 'Boş öňden goýlan: URL, modeliň adyny we API açaryny özüň gir.'
+        },
         name: 'Ady',
         url: 'Soňky nokat URL',
         needsKey: 'API açary gerek',
@@ -1173,7 +1212,13 @@ export const tk: TranslationSchema = {
       aiTag: ' AI bu kontekstde',
       retryRequest: 'Täzeden synamak talaby',
       aiSettingsTitle: 'LLM düzümleri',
-      aiSettingsAria: 'Açyk LLM düzümleri'
+      aiSettingsAria: 'Açyk LLM düzümleri',
+      speakOriginal: 'Aslyny sesli okaň',
+      speakTranslation: 'Terjimäni sesli okaň',
+      autoSpeakOriginalOn: 'Aslynyň otomatik okalmagy başlanyldy',
+      autoSpeakOriginalOff: '&amp; quot; % s &amp; quot; faýly açylmady',
+      autoSpeakTranslationOn: 'Otomatik terjimäni okamak mümkin edindi',
+      autoSpeakTranslationOff: 'Otomatik terjime okamak mümkin däl'
     },
     subtitleOverlay: {
       loading: 'Başlyglar ýüklenilýär...',
@@ -3580,6 +3625,21 @@ export const tk: TranslationSchema = {
     wordsDescription: 'Söz jümle bilen birlikde terjime edilýär. Terjime has dogry, ýöne haýal.',
     segmentsTitle: 'Kontekstli bölümler',
     segmentsDescription: 'Segment goňşy segmentler bilen bilelikde terjime edilýär. Terjime has dogry, ýöne haýal.'
+  },
+  autoHint: {
+    title: 'Dinamik nyşan',
+    on: 'Dinamik äheň açyk',
+    off: 'Dinamik äpişgäniň söndürişi bozuldy',
+    description: 'Bir söz sözlüginde hereketli bolanda, terjime sahypasy açylýar we söz gaty ses bilen okalýar. Bu sözüň sesli okalýan wagty wideony saklaýarlar.',
+    enable: 'Gowyla (subtitlelerdäki 💡 batuny hem gowyla)',
+    disabledNote: 'Dinamik maslahat söndürildi. Muny bölme başlygynda kiçi açar bilen ýa-da sözbaşy panelinde 💡 düymesi bilen başla.',
+    study: 'Öwrenýän sözleriňiz',
+    new: 'Täze sözler',
+    completed: 'Öwrenilen sözler',
+    speakOriginal: 'Aslyny sesli okaň',
+    speakTranslation: 'Terjimäni sesli okaň',
+    speakAiHint: 'AI nyşany batly ok',
+    durationMs: 'Hint sessiz görkezilýän wagt, ms'
   },
   reviewCard: {
     title: 'Siziň barlagyňyz Slova ösmäge kömek edýär',

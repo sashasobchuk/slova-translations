@@ -1008,7 +1008,12 @@ export const lt: TranslationSchema = {
         otherUsages: 'Kiti vartojimai',
         tatoeba: 'Tatoeba',
         tatoebaCount: '„Tatoeba“ pavyzdžių skaičius',
-        textExamplesCount: 'Pavyzdžių iš teksto (subtitrų) skaičius'
+        textExamplesCount: 'Pavyzdžių iš teksto (subtitrų) skaičius',
+        autoSpeakOriginal: 'Perskaitykite originalią garsiai automatiškai, kai atsiveria rodyklė',
+        autoSpeakTranslation: 'Perskaitykite vertimą garsiai automatiškai po jo įkrovimo',
+        autoSpeakAiHint: 'Perskaitykite AI užuominą garsiai automatiškai po vertimo',
+        speechVolume: (percent: number) => `Kalbos apimtis: ${percent}%`,
+        speechVolumeA11y: 'Kalbos apimtis, %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const lt: TranslationSchema = {
           label: 'Automatinio slinkimo atnaujinimas, s',
           hint: 'Kiek sekundžių neslenkant sąrašo vėl įjungiamas automatinis slinkimas. 0 — neįjungti atgal',
           aria: 'Automatinio slinkimo atnaujinimas, sekundėmis',
+        },
+        seekOnWordPopup: {
+          label: 'Perkelti vaizdo įrašą atgal, kai paspaustas žodis',
+          hint: 'Kai spustelėjimas atveria didelį vertimo iššokamąjį langą: į žodžio pradžią (be žodžio laiko ženklų — į jo segmento pradžią) arba į segmento pradžią su žodžiu. Dinaminis užuomina ne perkelti vaizdo atgal',
+          off: 'Nepervyniotas',
+          word: 'Į žodžio pradžią',
+          segment: 'Iki segmento pradžios'
+        },
+        interactiveTranslation: {
+          label: 'Interaktyvus vertimas',
+          hint: 'Žodžiai vertime pažymėti pagal statusą. Paspaudus žodį, atsiveria iššokantis langas (žodis gimtąja kalba → kalba, kurią mokotės)'
+        },
+        blurOriginal: {
+          label: 'Neaiškūs originalūs subtitrai',
+          hint: 'Pradinis tekstas yra neryškus, kol jūs spustelėkite jį'
+        },
+        blurTranslation: {
+          label: 'Neaiškus subtitrų vertimas',
+          hint: 'Verčiamas tekstas yra neryškus, kol jūs spustelėkite jį'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const lt: TranslationSchema = {
         presetLabel: 'Paslaugos šablonas',
         presetPlaceholder: 'Šablonas…',
         presetLocal: (a) => `${a} (vietinis)`,
+        advanced: (model: string) => `Išplėstiniai parametrai — ${model}`,
+        presetHints: {
+          local: 'Serveris turi veikti šiame kompiuteryje. Nereikia API rakto.',
+          keyAt: (site: string) => `Gaukite API raktą ${site}.`,
+          openrouter: 'Vienas API raktas veikia skirtingų kompanijų modeliams.',
+          anthropic: 'Prašymai vyksta per OpenAI suderinamą Anthropic API.',
+          github: (scope: string, site: string) => `API raktas yra Personal Access Token su ${scope} leidimu (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `Išplėstiniuose nustatymuose ${placeholder} URL pakeiskite savo sąskaita ID (${site}). API raktas yra API token su prieiga prie Workers AI.`,
+          runModel: (command: string) => `Pradėkite modelį: ${command}`,
+          lmstudio: (port: number) => `Įjunk Local Server (Developer skirtuką), ${port} uostą. Modelis yra atsisiųsto modelio pavadinimas.`,
+          llamacpp: (command: string, port: number) => `${command} pradžia (${port} uostas). Bet koks modelis tinka.`,
+          jan: (port: number) => `Local API Server įjungiamas Jan ${port} uoste. Modelis yra atsisiųsto modelio pavadinimas.`,
+          customTitle: 'Rankinis nustatymas',
+          custom: 'Tuščias išankstinis nustatymas: patys įveskite URL, modelio vardą ir API raktą.'
+        },
         name: 'Pavadinimas',
         url: 'Galinio taško URL',
         needsKey: 'Reikalingas API raktas',
@@ -1173,7 +1212,13 @@ export const lt: TranslationSchema = {
       aiTag: '✦ DI šiame kontekste',
       retryRequest: 'Kartoti užklausą',
       aiSettingsTitle: 'LLM nustatymai',
-      aiSettingsAria: 'Atidaryti LLM nustatymus'
+      aiSettingsAria: 'Atidaryti LLM nustatymus',
+      speakOriginal: 'Perskaitykite originalą garsiai',
+      speakTranslation: 'Skaityti vertimą garsiai',
+      autoSpeakOriginalOn: 'Automatinis originalo skaitymas įjungtas',
+      autoSpeakOriginalOff: 'Automatinis originalo skaitymas išjungtas',
+      autoSpeakTranslationOn: 'Automatinis vertimo skaitymo įjungta',
+      autoSpeakTranslationOff: 'Automatinė vertimo skaitymas yra išjungtas'
     },
     subtitleOverlay: {
       loading: 'Įkeliami subtitrai…',
@@ -3580,6 +3625,21 @@ export const lt: TranslationSchema = {
     wordsDescription: 'Žodis yra verčiamas kartu su sakiniu. Vertimas tikslesnis, bet lėtesnis.',
     segmentsTitle: 'Segmentai su kontekstu',
     segmentsDescription: 'Segmentas išverčiamas kartu su kaimyniniais segmentais. Vertimas tikslesnis, bet lėtesnis.'
+  },
+  autoHint: {
+    title: 'Dinaminė užuomina',
+    on: 'Dinaminė užuomina įjungta',
+    off: 'Dinaminis užuomina išjungtas',
+    description: 'Kai subtitruose įsijungia žodis, atsiveria vertimo lapas ir tas žodis perskaitomas garsiai. Vaizdo įrašas sustabdomas, o žodis perskaitomas garsiai.',
+    enable: 'Įgalinti ( 💡 mygtukas subtitruose taip pat daro tai)',
+    disabledNote: 'Dinaminis užuominas išjungtas. Įjungiamas perjungikliu skyriaus antraštėje arba 💡 mygtuku subtitrų skydelyje.',
+    study: 'Žodžiai, kuriuos mokotės',
+    new: 'Nauji žodžiai',
+    completed: 'Išmokti žodžiai',
+    speakOriginal: 'Perskaitykite originalą garsiai',
+    speakTranslation: 'Skaityti vertimą garsiai',
+    speakAiHint: 'Perskaitykite AI užuominą garsiai',
+    durationMs: '"Hint" rodomas laikas be kalbos, ms'
   },
   reviewCard: {
     title: 'Jūsų apžvalga padeda Slova augti',

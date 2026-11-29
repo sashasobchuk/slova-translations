@@ -1008,7 +1008,12 @@ export const or: TranslationSchema = {
         otherUsages: 'ଅନ୍ୟାନ୍ୟ ବ୍ୟବହାର',
         tatoeba: 'ଟାଟୋଇବା',
         tatoebaCount: 'ଟାଟୋଏବା ଉଦାହରଣ ସଂଖ୍ୟା',
-        textExamplesCount: 'ପାଠ୍ୟରୁ ଉଦାହରଣର ସଂଖ୍ୟା (ସବଟାଇଟଲ୍)'
+        textExamplesCount: 'ପାଠ୍ୟରୁ ଉଦାହରଣର ସଂଖ୍ୟା (ସବଟାଇଟଲ୍)',
+        autoSpeakOriginal: 'ମୂଳ ପାଠକୁ ସ୍ୱୟଂଚାଳିତ ଭାବରେ ଉଚ୍ଚାରଣ କରନ୍ତୁ ଯେତେବେଳେ ପପ୍ ଅପ୍ ଖୋଲିବ',
+        autoSpeakTranslation: 'ଲୋଡ ହେବା ପରେ ସ୍ୱୟଂଚାଳିତ ଭାବରେ ଉଚ୍ଚ ସ୍ୱରରେ ଅନୁବାଦ ପଢନ୍ତୁ',
+        autoSpeakAiHint: 'ଅନୁବାଦ ପରେ ସ୍ୱୟଂଚାଳିତ ଭାବରେ AI ଟିପ୍ପଣୀ ଉଚ୍ଚାରଣ କରନ୍ତୁ',
+        speechVolume: (percent: number) => `ବକ୍ତବ୍ୟର ପରିମାଣ: ${percent}%`,
+        speechVolumeA11y: 'ବକ୍ତବ୍ୟର ପରିମାଣ, %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const or: TranslationSchema = {
           label: 'ସ୍ୱୟଂଚାଳିତ ସ୍କ୍ରୋଲ୍ ରେଜ୍ୟୁମେ, s',
           hint: 'ସ୍ୱୟଂଚାଳିତ ସ୍କ୍ରୋଲ୍ ପୁନଃ ଚାଲୁ ହେବା ପୂର୍ବରୁ ତାଲିକାକୁ ସ୍କ୍ରୋଲ୍ ନକରି କେତେ ସେକେଣ୍ଡ ଅଛି? 0  ଏହାକୁ ପୁନଃ ଚାଳନ କରନ୍ତୁ ନାହିଁ',
           aria: 'ସ୍ୱୟଂଚାଳିତ ସ୍କ୍ରୋଲ୍ ପୁନଃ ଆରମ୍ଭ, ସେକେଣ୍ଡ',
+        },
+        seekOnWordPopup: {
+          label: 'ଗୋଟିଏ ଶବ୍ଦ କ୍ଲିକ୍ ହେବା ପରେ ଭିଡ଼ିଓକୁ ପଛକୁ ଘୁଞ୍ଚାନ୍ତୁ',
+          hint: 'ଯେତେବେଳେ ଏକ କ୍ଲିକ୍ ବଡ଼ ଅନୁବାଦ ପପ୍ ଅପ୍ ଖୋଲିଥାଏ: ଶବ୍ଦର ଆରମ୍ଭକୁ (ଶବ୍ଦ ଟାଇମ୍ଷ୍ଟାମ୍ପ୍ — ବିନା ଏହାର ସେଗମେଣ୍ଟ ଆରମ୍ଭକୁ) କିମ୍ବା ଶବ୍ଦ ସହିତ ସେଗମେଣ୍ଟ ଆରମ୍ଭକୁ _ ଗତିଶୀଳ ସଂକେତ ଭିଡ଼ିଓକୁ ପଛକୁ ଘୁଞ୍ଚାଇବ ନାହିଁ',
+          off: 'ବିନା ରିୱାଇଡିଂ',
+          word: 'ଶବ୍ଦର ଆରମ୍ଭରେ',
+          segment: 'ସେଗମେଣ୍ଟର ଆରମ୍ଭ ପର୍ଯ୍ୟନ୍ତ'
+        },
+        interactiveTranslation: {
+          label: 'ଇଣ୍ଟରଆକ୍ଟିଭ ଅନୁବାଦ',
+          hint: 'ଅନୁବାଦରେ ଥିବା ଶବ୍ଦଗୁଡିକୁ ସ୍ଥିତି ଅନୁସାରେ ଆଲୋକିତ କରାଯାଇଛି । ଏକ ଶବ୍ଦ ଉପରେ କ୍ଲିକ୍ କରିବା ଦ୍ୱାରା ଏକ ପପ୍ ଅପ୍ ଖୋଲିଥାଏ (ଆପଣଙ୍କ ମାତୃଭାଷା → ଭାଷା ଆପଣ ଶିଖୁଛନ୍ତି)'
+        },
+        blurOriginal: {
+          label: 'ମୂଳ ସବଟାଇଟଲ୍ କୁ ଅସ୍ପଷ୍ଟ କରନ୍ତୁ',
+          hint: 'ମୂଳ ଲେଖାଟି ଅସ୍ପଷ୍ଟ ହୋଇଥାଏ ଯେପର୍ଯ୍ୟନ୍ତ ଆପଣ ଏହାକୁ କ୍ଲିକ୍ କରନ୍ତି ନାହିଁ'
+        },
+        blurTranslation: {
+          label: 'ଅନୁବାଦିତ ସବଟାଇଟଲ୍ କୁ ଅସ୍ପଷ୍ଟ କରନ୍ତୁ',
+          hint: 'ଆପଣ ଏହାକୁ କ୍ଲିକ୍ ନକରିବା ପର୍ଯ୍ୟନ୍ତ ଅନୁବାଦିତ ପାଠଟି ଅସ୍ପଷ୍ଟ ହୋଇଥାଏ'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const or: TranslationSchema = {
         presetLabel: 'ସେବା ନମୁନା',
         presetPlaceholder: 'ଟେମ୍ପଲେଟ ...',
         presetLocal: (a) => `${a} (ସ୍ଥାନୀୟ)`,
+        advanced: (model: string) => `ଉନ୍ନତ ସଂରଚନା — ${model}`,
+        presetHints: {
+          local: 'ସର୍ଭର ଏହି କମ୍ପୁଟରରେ ଚାଲିବା ଦରକାର. କୌଣସି API କି\'ର ଆବଶ୍ୟକତା ନାହିଁ.',
+          keyAt: (site: string) => `${site} ରୁ API କି ପ୍ରାପ୍ତ କରନ୍ତୁ.`,
+          openrouter: 'ଗୋଟିଏ ଏ.ପି.ଆଇ ଚାବି ବିଭିନ୍ନ କମ୍ପାନୀର ମଡେଲ ପାଇଁ କାମ କରେ ।',
+          anthropic: 'ଅନୁରୋଧଗୁଡ଼ିକ OpenAI-ସଙ୍ଗତ API ମାଧ୍ୟମରେ Anthropicକୁ ଯାଇଥାଏ।',
+          github: (scope: string, site: string) => `API କି ହେଉଛି Personal Access Token ଯାହାକି ${scope} ଅନୁମତି (${site}) ସହିତ ଥାଏ ।`,
+          cloudflare: (placeholder: string, site: string) => `ଉନ୍ନତ ସଂରଚନାରେ, ${placeholder} କୁ URL ରେ ଆପଣଙ୍କ ଖାତା ID (${site}) ସହିତ ବଦଳାନ୍ତୁ. API କି ହେଉଛି API token ଯାହାକି Workers AI କୁ ପ୍ରବେଶ କରିଥାଏ।`,
+          runModel: (command: string) => `ମଡେଲ ଆରମ୍ଭ କରନ୍ତୁ: ${command}`,
+          lmstudio: (port: number) => `Local Server (Developer ଟ୍ୟାବ୍), ${port} ପୋର୍ଟକୁ ଅନ୍ କରନ୍ତୁ. ମଡେଲ ହେଉଛି ଡାଉନଲୋଡ ହୋଇଥିବା ମଡେଲର ନାମ ।`,
+          llamacpp: (command: string, port: number) => `${command} (ପୋର୍ଟ୍ ${port}) କୁ ଆରମ୍ଭ କରନ୍ତୁ. ଯେକୌଣସି ମଡେଲ ନାମ କାମ କରେ.`,
+          jan: (port: number) => `Local API Server କୁ Jan (ପୋର୍ଟ୍ ${port}) ରେ ଅନ୍ କରନ୍ତୁ. ମଡେଲ ହେଉଛି ଡାଉନଲୋଡ ହୋଇଥିବା ମଡେଲର ନାମ ।`,
+          customTitle: 'ମାନୁଆଲ୍ ସେଟ୍ ଅପ୍',
+          custom: 'ଖାଲି ପୂର୍ବନିର୍ଦ୍ଧାରିତ: ଆପଣ ନିଜେ URL, ମଡେଲ ନାମ ଏବଂ API କି ପ୍ରବେଶ କରନ୍ତୁ.'
+        },
         name: 'ନାମ',
         url: 'ଶେଷ ବିନ୍ଦୁ URL',
         needsKey: 'ଆବଶ୍ୟକୀୟ API ଚାବି',
@@ -1173,7 +1212,13 @@ export const or: TranslationSchema = {
       aiTag: ' ଏହି ପ୍ରସଙ୍ଗରେ ଏଆଇ',
       retryRequest: 'ପୁନଃଚେଷ୍ଟା ଅନୁରୋଧ',
       aiSettingsTitle: 'LLM ସଂରଚନା',
-      aiSettingsAria: 'LLM ଖୋଲିବା ସେଟିଂସମୂହ'
+      aiSettingsAria: 'LLM ଖୋଲିବା ସେଟିଂସମୂହ',
+      speakOriginal: 'ମୂଳ ଲେଖାକୁ ଉଚ୍ଚ ସ୍ବରରେ ପଢ଼ନ୍ତୁ',
+      speakTranslation: 'ଉଚ୍ଚ ସ୍ବର ରେ ଅନୁବାଦ ପଢନ୍ତୁ',
+      autoSpeakOriginalOn: 'ମୂଳ ର ସ୍ୱୟଂଚାଳିତ ପଠନ ସକ୍ରିୟ ଅଛି',
+      autoSpeakOriginalOff: 'ମୂଳ ର ସ୍ୱୟଂଚାଳିତ ପଠନ ଅଚଳ ଅଛି',
+      autoSpeakTranslationOn: 'ସ୍ୱୟଂଚାଳିତ ଅନୁବାଦ ପଠନ ସକ୍ରିୟ ଅଛି',
+      autoSpeakTranslationOff: 'ସ୍ୱୟଂଚାଳିତ ଅନୁବାଦ ପଠନ ଅଚଳ ଅଛି'
     },
     subtitleOverlay: {
       loading: 'ସବ୍ଟାଇଟଲ ଲୋଡ ହେଉଛି...',
@@ -3580,6 +3625,21 @@ export const or: TranslationSchema = {
     wordsDescription: 'ଏହି ଶବ୍ଦକୁ ଏହାର ବାକ୍ୟ ସହିତ ଅନୁବାଦ କରାଯାଏ । ଅନୁବାଦ ଅଧିକ ସଠିକ, କିନ୍ତୁ ଧୀର ।',
     segmentsTitle: 'ସନ୍ଦର୍ଭ ସହିତ ବିଭାଗ',
     segmentsDescription: 'ଏହି ସେଗମେଂଟକୁ ପଡୋଶୀ ସେଗମେଂଟ ସହିତ ଏକାଠି ଟ୍ରାନ୍ସଲେଟ କରାଯାଏ । ଅନୁବାଦ ଅଧିକ ସଠିକ, କିନ୍ତୁ ଧୀର ।'
+  },
+  autoHint: {
+    title: 'ଗତିଶୀଳ ସୂଚକ',
+    on: 'ଗତିଶୀଳ ସୂଚକ ସକ୍ରିୟ ଅଛି',
+    off: 'ଗତିଶୀଳ ସୂଚକ ଅଚଳ ଅଛି',
+    description: 'ଯେତେବେଳେ ଏକ ଶବ୍ଦ ସବଟାଇଟଲରେ ସକ୍ରିୟ ହୋଇଯାଏ, ଅନୁବାଦ ପୃଷ୍ଠା ଖୋଲିଯାଏ ଏବଂ ସେହି ଶବ୍ଦକୁ ଉଚ୍ଚ ସ୍ୱରରେ ପଢ଼ାଯାଏ । ଏହି ଶବ୍ଦ ଉଚ୍ଚ ସ୍ୱରରେ ପଢ଼ାଯିବା ସମୟରେ ଭିଡିଓକୁ ଅଟକାଇ ଦିଆଯାଏ ।',
+    enable: 'ସକ୍ରିୟ କରନ୍ତୁ (ସବଟାଇଟଲରେ ଥିବା 💡 ବଟନ ମଧ୍ୟ ଏହା କରିଥାଏ)',
+    disabledNote: 'ଗତିଶୀଳ ସୂଚକ ଅଚଳ କରାଯାଇଛି । ଏହାକୁ ବିଭାଗ ଶୀର୍ଷକରେ ଥିବା ସୁଇଚ୍ କିମ୍ବା ସବଟାଇଟଲ୍ ପ୍ୟାନେଲରେ ଥିବା 💡 ବଟନ୍ ସାହାଯ୍ୟରେ ସକ୍ରିୟ କରନ୍ତୁ.',
+    study: 'ଆପଣ ଶିଖୁଥିବା ଶବ୍ଦ',
+    new: 'ନୂତନ ଶବ୍ଦ',
+    completed: 'ଶିଖିଥିବା ଶବ୍ଦ',
+    speakOriginal: 'ମୂଳ ଲେଖାକୁ ଉଚ୍ଚ ସ୍ବରରେ ପଢ଼ନ୍ତୁ',
+    speakTranslation: 'ଉଚ୍ଚ ସ୍ବର ରେ ଅନୁବାଦ ପଢନ୍ତୁ',
+    speakAiHint: 'ଏଆଇ ସୂଚକକୁ ଉଚ୍ଚ ସ୍ବରରେ ପଢ଼ନ୍ତୁ',
+    durationMs: 'ବିନା ଭାଷଣରେ ସୂଚକ ପ୍ରଦର୍ଶନର ସମୟ, ମି'
   },
   reviewCard: {
     title: 'ଆପଣଙ୍କର ସମୀକ୍ଷା Slovaକୁ ବଢ଼ିବାରେ ସାହାଯ୍ୟ କରେ',

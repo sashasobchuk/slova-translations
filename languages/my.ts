@@ -1008,7 +1008,12 @@ export const my: TranslationSchema = {
         otherUsages: 'အခြားအသုံးပြုမှုများ',
         tatoeba: 'Tatoeba ကို',
         tatoebaCount: 'Tatoeba နမူနာအရေအတွက်',
-        textExamplesCount: 'စာသားထဲက နမူနာအရေအတွက် (စာတန်းထိုး)'
+        textExamplesCount: 'စာသားထဲက နမူနာအရေအတွက် (စာတန်းထိုး)',
+        autoSpeakOriginal: 'မူရင်းကို ဖွင့်လိုက်တာနဲ့ အလိုအလျောက် အသံထွက်ဖတ်ပါ။',
+        autoSpeakTranslation: 'ဘာသာပြန်သည် loading ပြီးနောက်အလိုအလျောက်ရွတ်ဖတ်',
+        autoSpeakAiHint: 'ဘာသာပြန်ပြီးနောက် AI အရိပ်အမြွက်ကို အလိုအလျောက်ဖတ်ပါ',
+        speechVolume: (percent: number) => `စကားပြောသံ: ${percent}%`,
+        speechVolumeA11y: 'စကားပြောပမာဏ၊ %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const my: TranslationSchema = {
           label: 'အလိုအလျောက် scroll ပြန်လည်စတင်, s',
           hint: 'စာရင်းကို မရွေ့ခင် ဘယ်နှစ်စက္ကန့် အလိုအလျောက် ရွေ့တာကို ပြန်ဖွင့်တာပါ။ 0  ပြန်မဖွင့်ပါနဲ့',
           aria: 'Auto-scroll resume ကို စက္ကန့်များအတွင်း',
+        },
+        seekOnWordPopup: {
+          label: 'စာလုံးတစ်လုံးကို နှိပ်လိုက်တဲ့အခါ ဗီဒီယိုကို နောက်ပြန် ရွှေ့လိုက်ပါ',
+          hint: 'ကလစ်နှိပ်လိုက်လျှင် ကြီးမားသော ဘာသာပြန် popup ကိုဖွင့်သည်: စကားလုံး၏အစသို့ (စကားလုံး timestamps မပါဘဲ — အပိုင်းအစသို့) သို့မဟုတ် စကားလုံးပါ အပိုင်းအစသို့ dynamic hint က ဗီဒီယိုကို နောက်ပြန်မရွှေ့ဘူး',
+          off: 'ပြန်လည်ပတ်ခြင်းမရှိဘဲ',
+          word: 'စကားလုံးရဲ့ အစမှာ',
+          segment: 'အပိုင်းအစရဲ့အစမှာ'
+        },
+        interactiveTranslation: {
+          label: 'အပြန်အလှန်ဘာသာပြန်ခြင်း',
+          hint: 'ဘာသာပြန်မှုထဲက စကားလုံးတွေကို အဆင့်အလိုက် အသားပေးထားတယ်။ စကားလုံးတစ်လုံးကို ကလစ်နှိပ်ခြင်းဖြင့် ပေါ်လာသော စာမျက်နှာတစ်ခု (သင်သင်ယူနေသော → ဘာသာစကားရှိသင်၏ မိခင်ဘာသာစကားရှိစကားလုံး) ကို ဖွင့်ပေးသည်။'
+        },
+        blurOriginal: {
+          label: 'မူရင်းစာတန်းထိုးများကို မှုန်ဝါးစေခြင်း',
+          hint: 'မူရင်းစာသားကို မနှိပ်မချင်း မှုန်ဝါးနေ'
+        },
+        blurTranslation: {
+          label: 'ဘာသာပြန်ထားသော စာတန်းထိုးများကို မှုန်ဝါးစေခြင်း',
+          hint: 'သင်ကလစ်နှိပ်သည်အထိဘာသာပြန်စာသား blurred ဖြစ်သည်'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const my: TranslationSchema = {
         presetLabel: 'ဝန်ဆောင်မှုပုံစံ',
         presetPlaceholder: 'ပုံစံတစ်ခု...',
         presetLocal: (a) => `${a} (ဒေသတွင်း)`,
+        advanced: (model: string) => `အဆင့်မြင့် setting များ — ${model}`,
+        presetHints: {
+          local: 'ဆာဗာဟာ ဒီကွန်ပျူတာမှာ လည်ပတ်နေရပါမယ်။ API ကီး မလိုပါ။',
+          keyAt: (site: string) => `API ခလုတ်ကို ${site} မှာ ရယူပါ။`,
+          openrouter: 'API ကီးတစ်ခုက ကုမ္ပဏီအမျိုးမျိုးက မော်ဒယ်တွေအတွက် အလုပ်ဖြစ်တယ်။',
+          anthropic: 'တောင်းဆိုချက်တွေဟာ OpenAI နဲ့ ကိုက်ညီတဲ့ Anthropic ရဲ့ API ကနေ သွားပါတယ်။',
+          github: (scope: string, site: string) => `API ကီးသည် Personal Access Token ဖြစ်ပြီး ${scope} ခွင့်ပြုချက် (${site}) ရှိသည်။`,
+          cloudflare: (placeholder: string, site: string) => `အဆင့်မြင့် setting များတွင် ${placeholder} ကို URL တွင် ID (${site}) ဖြင့်အစားထိုးပါ။ API ကီးသည် API token ဖြစ်ပြီး Workers AI သို့ ဝင်ရောက်နိုင်သည်။`,
+          runModel: (command: string) => `မော်ဒယ်ကိုစတင်ပါ: ${command}`,
+          lmstudio: (port: number) => `Local Server Developer tab ကိုဖွင့်ပါ၊ ${port} port ကိုဖွင့်ပါ။ မော်ဒယ်က ဒေါင်းလုဒ် လုပ်ထားတဲ့ မော်ဒယ်ရဲ့ အမည်ပါ။`,
+          llamacpp: (command: string, port: number) => `${command} (port ${port}) ကို စတင်ပါ။ ဘယ်ပုံစံနာမည်မဆို အလုပ်ဖြစ်တယ်လေ။`,
+          jan: (port: number) => `Local API Server ကို Jan (port ${port}) တွင် ဖွင့်ပါ။ မော်ဒယ်က ဒေါင်းလုဒ် လုပ်ထားတဲ့ မော်ဒယ်ရဲ့ အမည်ပါ။`,
+          customTitle: 'Manual ကို setup ကို',
+          custom: 'အခမဲ့ preset: URL၊ မော်ဒယ်အမည်နှင့် API key ကိုသင်ကိုယ်တိုင်ထည့်ပါ။'
+        },
         name: 'အမည်',
         url: 'Endpoint URL ကို',
         needsKey: 'လိုအပ်သော API ကီး',
@@ -1173,7 +1212,13 @@ export const my: TranslationSchema = {
       aiTag: ' AI သည် ဤအခြေအနေတွင်',
       retryRequest: 'ပြန်လည်စမ်းသပ်မှု တောင်းဆိုချက်',
       aiSettingsTitle: 'LLM setting များ',
-      aiSettingsAria: 'LLM ဖွင့်ထားသော setting များ'
+      aiSettingsAria: 'LLM ဖွင့်ထားသော setting များ',
+      speakOriginal: 'မူရင်းကို အသံထွက်ဖတ်ပါ။',
+      speakTranslation: 'ဘာသာပြန်ကို အသံထွက်ဖတ်ပါ။',
+      autoSpeakOriginalOn: 'မူရင်းကို အလိုအလျောက်ဖတ်နိုင်သည်',
+      autoSpeakOriginalOff: 'မူရင်း၏ အလိုအလျောက်ဖတ်ခြင်းအား ပိတ်ထားသည်',
+      autoSpeakTranslationOn: 'အလိုအလျောက်ဘာသာပြန်ခြင်း၏ဖတ်ခြင်းဖွင့်ထားသည်',
+      autoSpeakTranslationOff: 'အလိုအလျောက်ဘာသာပြန်ဖတ်ခြင်း ပိတ်ထားသည်'
     },
     subtitleOverlay: {
       loading: 'စာတန်းထိုးများ Loading...',
@@ -3580,6 +3625,21 @@ export const my: TranslationSchema = {
     wordsDescription: 'ဒီစကားလုံးက ၎င်းရဲ့ ဝါကျနဲ့အတူ ဘာသာပြန်တာပါ။ ဘာသာပြန်က ပိုတိကျပေမဲ့ ပိုနှေးပါတယ်။',
     segmentsTitle: 'အကြောင်းအရာနှင့်အတူ အပိုင်းအစများ',
     segmentsDescription: 'အပိုင်းကို အနီးအနားက အပိုင်းတွေနဲ့အတူ ဘာသာပြန်တယ်။ ဘာသာပြန်က ပိုတိကျပေမဲ့ ပိုနှေးပါတယ်။'
+  },
+  autoHint: {
+    title: 'Dynamic အရိပ်အမြွက်',
+    on: 'dynamic hint ကို ခွင့်ပြုထားသည်။',
+    off: 'dynamic hint ကို ပိတ်ထားသည်',
+    description: 'စကားလုံးတစ်လုံးဟာ စာတန်းထိုးမှာ တက်ကြွလာတဲ့အခါ ဘာသာပြန် စာရွက်ကို ဖွင့်ပြီး စကားလုံးကို အသံထွက်ဖတ်တယ်။ [စာမျက်နှာ ၂၃ ပါ ရုပ်ပုံ]',
+    enable: 'Enable (စာတန်းထိုးများ၏ 💡 ခလုတ်သည်လည်း ဤသို့ပြုလုပ်သည်)',
+    disabledNote: 'Dynamic Hint ကို ပိတ်ထားတယ်။ အပိုင်းခေါင်းစဉ်ထဲက ခလုတ်နဲ့ (သို့) စာတန်းအောက်ဘားထဲက 💡 ခလုတ်နဲ့ ခလုတ်ဖွင့်လိုက်ပါ',
+    study: 'သင်သင်ယူနေသော စကားလုံးများ',
+    new: 'စကားလုံးအသစ်များ',
+    completed: 'သင်ယူထားသော စကားလုံးများ',
+    speakOriginal: 'မူရင်းကို အသံထွက်ဖတ်ပါ။',
+    speakTranslation: 'ဘာသာပြန်ကို အသံထွက်ဖတ်ပါ။',
+    speakAiHint: 'AI အရိပ်အမြွက်ကို အသံထွက်ဖတ်ပါ',
+    durationMs: 'စကားမပြောဘဲ အရိပ်အမြွက်ပြတဲ့ အချိန်၊ ms'
   },
   reviewCard: {
     title: 'သင်၏ သုံးသပ်ချက်သည် Slova ကို ကြီးထွားစေသည်။',

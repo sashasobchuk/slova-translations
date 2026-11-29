@@ -1008,7 +1008,12 @@ export const om: TranslationSchema = {
         otherUsages: 'Itti fayyadama biroo',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Lakkoofsa fakkeenyota Tatoeba',
-        textExamplesCount: 'Lakkoofsa fakkeenyota barreeffama irraa (subtitles)'
+        textExamplesCount: 'Lakkoofsa fakkeenyota barreeffama irraa (subtitles)',
+        autoSpeakOriginal: 'Erga popup banamee booda barreeffama jalqabaa sagalee ol\'aanaan dubbisi',
+        autoSpeakTranslation: 'Erga maxxanfamee booda hiikkaa sagalee ol ta\'een ofumaan dubbisaa',
+        autoSpeakAiHint: 'Ergaa AI hiika erga hiikee booda sagalee ol kaastee dubbisuu',
+        speechVolume: (percent: number) => `Baay'ina sagalee: ${percent}%`,
+        speechVolumeA11y: 'Baay\'ina sagalee, %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const om: TranslationSchema = {
           label: 'Auto-scroll resume, s',
           hint: 'Dabalataan, daqiiqaa meeqa osoo tarree sana hin socho\'in dura socho\'iinsa of-keessatti deebi\'uutu irra jira. 0  deebitee hin kaastu',
           aria: 'Auto-scroll resume, daqiiqaa',
+        },
+        seekOnWordPopup: {
+          label: 'Ergaan tokko yeroo cuqaafamu viidiyoo gara duubaatti deebisi',
+          hint: 'Yeroo tuquun popup hiikkaa guddaa bana: gara jalqaba jechaatti (sagalee timestamps — hin qabne gara jalqaba kutaa isaa) yookaan gara jalqaba kutaa jechicha qabutti. Mallattoon saffisaa viidiyoo gara duubaatti hin deebisu',
+          off: 'Hin deebisu',
+          word: 'Jalqaba jechaa',
+          segment: 'Gara jalqaba kutaa kanaa'
+        },
+        interactiveTranslation: {
+          label: 'Hiikkaa Interactive',
+          hint: 'Jechoonni hiika keessa jiran sadarkaa isaaniitiin calaqqisiifamaniiru. Jecha tokko cuqaasuun popup banata (jecha afaan dhalootaa keetii → afaan barataa jirtu)'
+        },
+        blurOriginal: {
+          label: 'Walaloowwan duraa dukkanaa\'i',
+          hint: 'Barreeffamni jalqabaa hamma ati itti cuqqaltutti ni dukkanaa\'a'
+        },
+        blurTranslation: {
+          label: 'Hiikkaa qubee gadii hin mul\'isu (blur)',
+          hint: 'Barreeffamni hiikame hamma ati itti cuqqaltutti hin mul\'atu'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const om: TranslationSchema = {
         presetLabel: 'Mallattoo tajaajila',
         presetPlaceholder: 'Mallattoo...',
         presetLocal: (a) => `${a} (Naannoo)`,
+        advanced: (model: string) => `Qophii fooyya'aa — ${model}`,
+        presetHints: {
+          local: 'Serverichi kompiitara kana irratti hojjachuu qaba. Furtuun API hin barbaachisu.',
+          keyAt: (site: string) => `${site} irratti API key argadhu.`,
+          openrouter: 'Malli API tokko malloota dhaabbilee adda addaatiif ni hojjeta.',
+          anthropic: 'Waamichi karaa API OpenAI waliin wal simu Anthropic irra deema.',
+          github: (scope: string, site: string) => `Furtuun API Personal Access Token hayyama ${scope} (${site}) qaba.`,
+          cloudflare: (placeholder: string, site: string) => `Qophii fooyya'aa keessatti, ${placeholder} URL keessatti ID (${site}) akkaawuntii keetiin bakka bu'i. Furtuun API API token kan Workers AI irratti argamuu danda'udha.`,
+          runModel: (command: string) => `Moodeelii jalqabsi: ${command}`,
+          lmstudio: (port: number) => `Local Server (taab Developer), port ${port} banaa. Malli kun maqaa malli download godhameedha.`,
+          llamacpp: (command: string, port: number) => `Jalqabi ${command} (buufata ${port}). Maqaan fakkii kamiyyuu ni hojjeta.`,
+          jan: (port: number) => `Local API Server Jan (port ${port}) keessatti banaa. Malli kun maqaa malli download godhameedha.`,
+          customTitle: 'Raawwachiisa harkaa',
+          custom: 'Preset duwwaa: URL, maqaa moodelichaa fi API key ofuma keetiin galchi.'
+        },
         name: 'Maqaa',
         url: 'URL Iddoo dhumaa',
         needsKey: 'Furtuu API barbaachisaadha',
@@ -1173,7 +1212,13 @@ export const om: TranslationSchema = {
       aiTag: ' AI haala kanaan',
       retryRequest: 'Gaaffii irra deebiin yaalu',
       aiSettingsTitle: 'LLM sirreeffama',
-      aiSettingsAria: 'Qophii LLM banuu'
+      aiSettingsAria: 'Qophii LLM banuu',
+      speakOriginal: 'Barreeffama jalqabaa sagalee ol kaastee dubbisi',
+      speakTranslation: 'Hiikkaa sagalee ol kaastee dubbisi',
+      autoSpeakOriginalOn: 'Orijinaaliin ofumaan akka dubbatamu godhameera',
+      autoSpeakOriginalOff: 'Orijinaalicha of-keessaa dubbisuun hin danda\'amu',
+      autoSpeakTranslationOn: 'Hiikkaan akka ofitti dubbifamu ni dandeessisa',
+      autoSpeakTranslationOff: 'Automatic reading of the translation is disabled (Hiikkaan ofumaan dubbisuun hin danda\'amu)'
     },
     subtitleOverlay: {
       loading: 'Subtitles loading...',
@@ -3580,6 +3625,21 @@ export const om: TranslationSchema = {
     wordsDescription: 'Jechichi jecha isaa wajjin hiikameera. Hiikkaansaa caalaatti sirrii ta\'us suuta jedhama.',
     segmentsTitle: 'Kutaalee haala qabatamaa qaban',
     segmentsDescription: 'Kutaan kun kutaalee ollaa waliin ni hiikama. Hiikkaansaa caalaatti sirrii ta\'us suuta jedhama.'
+  },
+  autoHint: {
+    title: 'Ibsa daaynaamikii',
+    on: 'Ibsi daaynaamikii ni hojjatama',
+    off: 'Ibsa daaynaamikii dhabamsiise',
+    description: 'Jechi tokko mata duree jalatti yommuu ibsamu, foormiin hiikkaa ni banama, jechi sunis sagalee guddaadhaan ni dubbifama. Viidiyoon kun yeroo dubbichi sagalee ol fuudhanii dubbatamu ni dhaabata.',
+    enable: 'Dandeessisi (qabduun 💡 mata duree jalaa kanas ni godha)',
+    disabledNote: 'Ibsi Dinamiikii dhabamsiifameera. Fuula mata duree keeyyata keessa jiruun ykn bu\'uura 💡 keeyyata mata duree keeyyata keessa jiruun akka hojjatu godhi.',
+    study: 'Jechoota barataa jirtu',
+    new: 'Jechoota haaraa',
+    completed: 'Jechoota baratan',
+    speakOriginal: 'Barreeffama jalqabaa sagalee ol kaastee dubbisi',
+    speakTranslation: 'Hiikkaa sagalee ol kaastee dubbisi',
+    speakAiHint: 'Yaada AI sagalee ol ta\'een dubbisaa',
+    durationMs: 'Yeroo ibsi sagalee malee mul\'atu, ms'
   },
   reviewCard: {
     title: 'Ilaalchi kee Slova guddisuuf ni gargaara',

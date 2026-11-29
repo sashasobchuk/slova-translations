@@ -1014,7 +1014,12 @@ export const ro: TranslationSchema = {
         otherUsages: 'Alte utilizări',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Numărul de exemple Tatoeba',
-        textExamplesCount: 'Numărul de exemple din text (subtitrări)'
+        textExamplesCount: 'Numărul de exemple din text (subtitrări)',
+        autoSpeakOriginal: 'Citește originalul cu voce tare automat atunci când pop-up se deschide',
+        autoSpeakTranslation: 'Citește traducerea cu voce tare automat după ce se încarcă',
+        autoSpeakAiHint: 'Citește AI sugestie cu voce tare automat după traducere',
+        speechVolume: (percent: number) => `Volumul discursului: ${percent}%`,
+        speechVolumeA11y: 'Volumul vorbirii, %'
       },
       appearance: {
         presets: {
@@ -1093,6 +1098,25 @@ export const ro: TranslationSchema = {
           label: 'Reluarea derulării automate, s',
           hint: 'Câte secunde fără derularea listei până când derularea automată se reactivează. 0 — nu o reactiva',
           aria: 'Reluarea derulării automate, secunde',
+        },
+        seekOnWordPopup: {
+          label: 'Mută înapoi videoclipul când se face clic pe un cuvânt',
+          hint: 'Când un clic deschide popup-ul de traducere mare: la începutul cuvântului (fără timbre de timp de cuvânt — la începutul segmentului său) sau la începutul segmentului cu cuvântul. Semnalul dinamic nu muta video înapoi',
+          off: 'Fără răsucire',
+          word: 'La începutul cuvântului',
+          segment: 'La începutul segmentului'
+        },
+        interactiveTranslation: {
+          label: 'Traducere interactivă',
+          hint: 'Cuvintele din traducere sunt evidenţiate după poziţie. Făcând clic pe un cuvânt se deschide un popup (cuvânt în limba maternă → limba pe care o înveți)'
+        },
+        blurOriginal: {
+          label: 'Subtitrarea originală',
+          hint: 'Textul original este neclar până când îl faceți clic'
+        },
+        blurTranslation: {
+          label: 'Subtitrări neclare',
+          hint: 'Textul tradus este neclar până când faceți clic pe ea'
         }
       },
       llmApi: {
@@ -1104,6 +1128,21 @@ export const ro: TranslationSchema = {
         presetLabel: 'Șablon de serviciu',
         presetPlaceholder: 'Șablon…',
         presetLocal: (a) => `${a} (local)`,
+        advanced: (model: string) => `Setări avansate — ${model}`,
+        presetHints: {
+          local: 'Serverul trebuie să funcţioneze pe acest computer. Nu este nevoie de o cheie API.',
+          keyAt: (site: string) => `Obțineți cheia API la ${site}.`,
+          openrouter: 'O cheie API funcționează pentru modele de la diferite companii.',
+          anthropic: 'Cererile trec prin API-ul OpenAI-compatibil al Anthropic.',
+          github: (scope: string, site: string) => `Cheia API este un Personal Access Token cu permisiunea ${scope} (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `În setările avansate, înlocuiți ${placeholder} în URL cu contul dvs. ID (${site}). Cheia API este un API token cu acces la Workers AI.`,
+          runModel: (command: string) => `Începeți modelul: ${command}`,
+          lmstudio: (port: number) => `Porneşte Local Server (tab-ul Developer), portul ${port}. Modelul este numele unui model descărcat.`,
+          llamacpp: (command: string, port: number) => `Începe ${command} (port ${port}). Orice nume de model funcționează.`,
+          jan: (port: number) => `Porneşte Local API Server în Jan (port ${port}). Modelul este numele unui model descărcat.`,
+          customTitle: 'Setare manuală',
+          custom: 'Preset gol: introduceți URL, numele modelului și cheia API.'
+        },
         name: 'Nume',
         url: 'URL-ul endpointului',
         needsKey: 'Necesită cheie API',
@@ -1180,7 +1219,13 @@ export const ro: TranslationSchema = {
       aiTag: '✦ AI în acest context',
       retryRequest: 'Reîncearcă cererea',
       aiSettingsTitle: 'Setări LLM',
-      aiSettingsAria: 'Deschide setările LLM'
+      aiSettingsAria: 'Deschide setările LLM',
+      speakOriginal: 'Citeşte originalul cu voce tare',
+      speakTranslation: 'Citeşte traducerea cu voce tare',
+      autoSpeakOriginalOn: 'Citirea automată a originalului este activată',
+      autoSpeakOriginalOff: 'Citirea automată a originalului este dezactivată',
+      autoSpeakTranslationOn: 'Citirea automată a traducerii este activat',
+      autoSpeakTranslationOff: 'Citirea automată a traducerii este dezactivată'
     }, subtitleOverlay: {
       loading: 'Se încarcă subtitrările…',
       errorPrefix: 'Eroare',
@@ -3578,6 +3623,21 @@ export const ro: TranslationSchema = {
     wordsDescription: 'Cuvântul se traduce împreună cu propoziția. Traducerea e mai exactă, dar mai lentă.',
     segmentsTitle: 'Segmente cu context',
     segmentsDescription: 'Segmentul se traduce împreună cu segmentele vecine. Traducerea e mai exactă, dar mai lentă.',
+  },
+  autoHint: {
+    title: 'Indicizare dinamică',
+    on: 'Semnalul dinamic este activat',
+    off: 'Semnalul dinamic este dezactivat',
+    description: 'Când un cuvânt devine activ în subtitrări, foaia de traducere se deschide şi cuvântul este citit cu voce tare. Videoclipul este pus în pauză în timp ce cuvântul este citit cu voce tare.',
+    enable: 'Activaţi (butonul 💡 din subtitrări face şi asta)',
+    disabledNote: 'Semnalul dinamic este dezactivat. Activați-l cu comutatorul din capul secțiunii sau cu butonul 💡 din panoul de subtitrare.',
+    study: 'Cuvinte pe care le înveţi',
+    new: 'Cuvinte noi',
+    completed: 'Cuvinte învățate',
+    speakOriginal: 'Citeşte originalul cu voce tare',
+    speakTranslation: 'Citeşte traducerea cu voce tare',
+    speakAiHint: 'Citeşte cu voce tare indiciul AI',
+    durationMs: 'Timpul de afișare a indicațiilor fără vorbire, ms'
   },
   reviewCard: {
     title: 'Recenzia dvs. ajută Slova să crească',

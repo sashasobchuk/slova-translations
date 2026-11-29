@@ -1008,7 +1008,12 @@ export const hy: TranslationSchema = {
         otherUsages: 'Այլ օգտագործումներ',
         tatoeba: 'Թատոեբա',
         tatoebaCount: 'Tatoeba-ի օրինակների թիվը',
-        textExamplesCount: 'Տեքստից օրինակների թիվը (թարգմանություններ)'
+        textExamplesCount: 'Տեքստից օրինակների թիվը (թարգմանություններ)',
+        autoSpeakOriginal: 'Ավտոմատ կերպով բարձրաձայն կարդալ օրիգինալը, երբ բացվում է փոփ-օպը',
+        autoSpeakTranslation: 'Կարդալ թարգմանությունը բարձրաձայն ավտոմատ կերպով այն բեռնելուց հետո',
+        autoSpeakAiHint: 'Կարդալ AI հուշում բարձրաձայն ավտոմատ կերպով թարգմանությունից հետո',
+        speechVolume: (percent: number) => `Խոսքի ծավալը: ${percent}%`,
+        speechVolumeA11y: 'Խոսքի ծավալը, %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const hy: TranslationSchema = {
           label: 'Ավտոմատ պտտվող ռեզյումե, s',
           hint: 'Քանի՞ վայրկյան առանց ցուցակի պտտման, նախքան ավտոմատ պտտումը վերսկսվում է: 0  մի միացրեք այն',
           aria: 'Ավտոմատ պտտվող ռեզյումե, վայրկյաններ',
+        },
+        seekOnWordPopup: {
+          label: 'Վերադարձեք տեսահոլովակը, երբ սեղմվում է բառը',
+          hint: 'Երբ սեղմում եք բացում է մեծ թարգմանություն popup: սկզբում բառի (առանց բառի ժամանակային — սկզբում իր հատվածի) կամ սկզբում հատվածի հետ բառը. Դինամիկ ակնարկը չի տեղափոխում տեսանյութը ետ',
+          off: 'Առանց հետապնդման',
+          word: 'Բառի սկիզբը',
+          segment: 'Մասի սկիզբը'
+        },
+        interactiveTranslation: {
+          label: 'Ինտերակտիվ թարգմանություն',
+          hint: 'Թարգմանության մեջ բառերը ընդգծված են ըստ կարգավիճակի: Բառի վրա սեղմելը բացում է popup- ը (բառը ձեր մայրենի լեզվով → լեզվով, որը սովորում եք)'
+        },
+        blurOriginal: {
+          label: 'Թարգմանությունը ջնջել',
+          hint: 'Օրիգինալ տեքստը խճճված է, մինչեւ դուք կտտացրեք այն'
+        },
+        blurTranslation: {
+          label: 'Թարգմանված ենթագրերը խճճացնել',
+          hint: 'Թարգմանված տեքստը blurred է, մինչեւ դուք կտտացրեք այն'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const hy: TranslationSchema = {
         presetLabel: 'Ծառայության ձեւանմուշ',
         presetPlaceholder: 'Կաղապար...',
         presetLocal: (a) => `${a} (տեղական)`,
+        advanced: (model: string) => `Ընդլայնված պարամետրեր — ${model}`,
+        presetHints: {
+          local: 'Սերվերը պետք է աշխատի այս համակարգչի վրա: API բանալին անհրաժեշտ չէ:',
+          keyAt: (site: string) => `Ստացեք API բանալին ${site}.`,
+          openrouter: 'Մի API բանալին աշխատում է տարբեր ընկերությունների մոդելների համար:',
+          anthropic: 'Պահանջները անցնում են OpenAI-ի համատեղելի API-ով Anthropic:',
+          github: (scope: string, site: string) => `API բանալին Personal Access Token է ${scope} թույլտվությամբ (${site}):`,
+          cloudflare: (placeholder: string, site: string) => `Առաջադեմ պարամետրերում ${placeholder}-ը URL-ում փոխարինեք ձեր ID (${site}) հաշիվով: API բանալին API token-ն է, որը հասանելի է Workers AI-ին:`,
+          runModel: (command: string) => `Սկսեք մոդելը: ${command}`,
+          lmstudio: (port: number) => `Local Server Developer թաբը, ${port} պորտը միացրեք: Մոդելը ներբեռնված մոդելի անունն է:`,
+          llamacpp: (command: string, port: number) => `Սկսել ${command} (պորտ ${port}): Ցանկացած մոդելի անուն կարող է գործել:`,
+          jan: (port: number) => `Local API Server միացնել Jan (պորտ ${port}): Մոդելը ներբեռնված մոդելի անունն է:`,
+          customTitle: 'Ձեռքով տեղադրում',
+          custom: 'Մաքրված նախադրյալ. մուտքագրեք URL-ը, մոդելի անունը եւ API բանալին ինքներդ:'
+        },
         name: 'Անունը',
         url: 'Վերջնական կետի URL- ն',
         needsKey: 'Անհրաժեշտ API բանալին',
@@ -1173,7 +1212,13 @@ export const hy: TranslationSchema = {
       aiTag: ' AI այս համատեքստում',
       retryRequest: 'Կրկնակի փորձի պահանջ',
       aiSettingsTitle: 'LLM կարգավորումներ',
-      aiSettingsAria: 'Բաց LLM պարամետրեր'
+      aiSettingsAria: 'Բաց LLM պարամետրեր',
+      speakOriginal: 'Բարձրաձայն կարդացեք բնօրինակը',
+      speakTranslation: 'Կարդալ թարգմանությունը բարձրաձայն',
+      autoSpeakOriginalOn: 'Օրիգինալի ավտոմատ ընթերցումը հնարավոր է',
+      autoSpeakOriginalOff: 'Օրիգինալի ավտոմատ ընթերցումը անջատված է',
+      autoSpeakTranslationOn: 'Թարգմանության ավտոմատ ընթերցումը միացված է',
+      autoSpeakTranslationOff: 'Թարգմանության ավտոմատ ընթերցումը անջատված է'
     },
     subtitleOverlay: {
       loading: 'Ներբեռնվում են թարգմանությունները...',
@@ -3580,6 +3625,21 @@ export const hy: TranslationSchema = {
     wordsDescription: 'Խոսքը թարգմանվում է իր նախադասության հետ միասին։ Թարգմանությունը ավելի ճշգրիտ է, բայց ավելի դանդաղ:',
     segmentsTitle: 'Բաժիններ համատեքստով',
     segmentsDescription: 'Բաժինը թարգմանվում է հարեւան հատվածների հետ միասին: Թարգմանությունը ավելի ճշգրիտ է, բայց ավելի դանդաղ:'
+  },
+  autoHint: {
+    title: 'Դինամիկ ակնարկ',
+    on: 'Դինամիկ ակնարկը ակտիվ է',
+    off: 'Դինամիկ ակնարկը անջատված է',
+    description: 'Երբ բառը ակտիվանում է ենթագրերում, թարգմանության թերթը բացվում է, եւ բառը բարձրաձայն ընթերցվում է: Տեսանյութը կանգ է առնում, մինչ բառը բարձրաձայն ընթերցվում է:',
+    enable: 'Enable (💡 կոճակը ենթագրերում նույնպես անում է դա)',
+    disabledNote: 'Դինամիկ ակնարկը անջատված է: Ակտիվացրեք այն բաժնի վերնագրում կամ ենթագրերի վահանակում 💡 կոճակի միջոցով:',
+    study: 'Բառեր, որոնք դուք սովորում եք',
+    new: 'Նոր բառեր',
+    completed: 'Սովորած բառեր',
+    speakOriginal: 'Բարձրաձայն կարդացեք բնօրինակը',
+    speakTranslation: 'Կարդալ թարգմանությունը բարձրաձայն',
+    speakAiHint: 'Կարդալ ԱԻ հուշումը բարձրաձայն',
+    durationMs: 'Hint ցուցադրման ժամանակը առանց խոսքի, ms'
   },
   reviewCard: {
     title: 'Ձեր ակնարկը օգնում է Slova աճել',

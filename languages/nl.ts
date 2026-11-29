@@ -1024,7 +1024,12 @@ export const nl: TranslationSchema = {
         otherUsages: 'Ander gebruik',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Aantal Tatoeba-voorbeelden',
-        textExamplesCount: 'Aantal voorbeelden uit de tekst (ondertitels)'
+        textExamplesCount: 'Aantal voorbeelden uit de tekst (ondertitels)',
+        autoSpeakOriginal: 'Lees het origineel luidop automatisch als de pop-up wordt geopend',
+        autoSpeakTranslation: 'Lees de vertaling hardop automatisch na het laden',
+        autoSpeakAiHint: 'Lees de AI hint hardop automatisch na de vertaling',
+        speechVolume: (percent: number) => `Stemvolume: ${percent}%`,
+        speechVolumeA11y: 'Toespraakvolume, %'
       },
       appearance: {
         presets: {
@@ -1103,6 +1108,25 @@ export const nl: TranslationSchema = {
           label: 'Autoscroll hervatten, s',
           hint: 'Na hoeveel seconden zonder scrollen in de lijst autoscroll weer aangaat. 0 — niet weer aanzetten',
           aria: 'Autoscroll hervatten, seconden',
+        },
+        seekOnWordPopup: {
+          label: 'Verplaats de video terug als er op een woord wordt geklikt',
+          hint: 'Wanneer een klik opent de grote vertaling pop-up: aan het begin van het woord (zonder woord tijdstempels — aan het begin van het segment) of aan het begin van het segment met het woord. De dynamische hint verplaatst de video niet terug',
+          off: 'zonder terugspoelen',
+          word: 'Aan het begin van het woord',
+          segment: 'Tot het begin van het segment'
+        },
+        interactiveTranslation: {
+          label: 'Interactieve vertaling',
+          hint: 'Woorden in de vertaling zijn gemarkeerd volgens status. Als u op een woord klikt, wordt een pop-up geopend (woord in uw moedertaal → taal die u leert)'
+        },
+        blurOriginal: {
+          label: 'Vervaag de originele ondertitels',
+          hint: 'De originele tekst is vervaagd totdat u erop klikt'
+        },
+        blurTranslation: {
+          label: 'Vervaag de vertaalde ondertitels',
+          hint: 'De vertaalde tekst is wazig totdat u erop klikt'
         }
       },
       llmApi: {
@@ -1114,6 +1138,21 @@ export const nl: TranslationSchema = {
         presetLabel: 'Dienstsjabloon',
         presetPlaceholder: 'Sjabloon…',
         presetLocal: (a) => `${a} (lokaal)`,
+        advanced: (model: string) => `Geavanceerde instellingen — ${model}`,
+        presetHints: {
+          local: 'De server moet op deze computer draaien. Er is geen API-sleutel nodig.',
+          keyAt: (site: string) => `Haal de API-sleutel bij ${site}.`,
+          openrouter: 'Eén API-sleutel werkt voor modellen van verschillende bedrijven.',
+          anthropic: 'Verzoeken gaan via de OpenAI-compatibele API van Anthropic.',
+          github: (scope: string, site: string) => `De API-sleutel is een Personal Access Token met de ${scope} toestemming (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `Vervang in de geavanceerde instellingen ${placeholder} in URL door uw account ID (${site}). De API-sleutel is een API token met toegang tot Workers AI.`,
+          runModel: (command: string) => `Start van het model: ${command}`,
+          lmstudio: (port: number) => `Zet Local Server (het Developer tabblad) aan, poort ${port}. Het model is de naam van een gedownload model.`,
+          llamacpp: (command: string, port: number) => `Start ${command} (poort ${port}). Elke modelnaam werkt.`,
+          jan: (port: number) => `Zet Local API Server in Jan (poort ${port}) aan. Het model is de naam van een gedownload model.`,
+          customTitle: 'Handmatig instellen',
+          custom: 'Leeg vooraf ingesteld: voer URL, de modelnaam en de API-sleutel zelf in.'
+        },
         name: 'Naam',
         url: 'Endpoint-URL',
         needsKey: 'API-sleutel vereist',
@@ -1190,7 +1229,13 @@ export const nl: TranslationSchema = {
       aiTag: '✦ AI in deze context',
       retryRequest: 'Verzoek herhalen',
       aiSettingsTitle: 'LLM-instellingen',
-      aiSettingsAria: 'LLM-instellingen openen'
+      aiSettingsAria: 'LLM-instellingen openen',
+      speakOriginal: 'Lees het origineel hardop',
+      speakTranslation: 'Lees de vertaling hardop',
+      autoSpeakOriginalOn: 'Automatisch lezen van het origineel is ingeschakeld',
+      autoSpeakOriginalOff: 'Automatisch lezen van het origineel is uitgeschakeld',
+      autoSpeakTranslationOn: 'Automatisch lezen van de vertaling is ingeschakeld',
+      autoSpeakTranslationOff: 'Automatisch lezen van de vertaling is uitgeschakeld'
     }, subtitleOverlay: {
       loading: 'Ondertiteling laden…',
       errorPrefix: 'Fout',
@@ -3588,6 +3633,21 @@ export const nl: TranslationSchema = {
     wordsDescription: 'Het woord wordt samen met de zin vertaald. De vertaling is nauwkeuriger, maar trager.',
     segmentsTitle: 'Segmenten met context',
     segmentsDescription: 'Het segment wordt samen met de naburige segmenten vertaald. De vertaling is nauwkeuriger, maar trager.',
+  },
+  autoHint: {
+    title: 'Dynamische hint',
+    on: 'De dynamische hint is ingeschakeld',
+    off: 'De dynamische hint is uitgeschakeld',
+    description: 'Wanneer een woord actief wordt in de ondertiteling, wordt het vertaalblad geopend en wordt het woord hardop voorgelezen. De video wordt stilgelegd terwijl het woord hardop wordt voorgelezen.',
+    enable: 'Activeer (de 💡 knop in de ondertiteling doet dit ook)',
+    disabledNote: 'De dynamische hint is uitgeschakeld. Schakel het aan met de schakelaar in de sectie-kop of met de knop 💡 in het ondertitelpaneel.',
+    study: 'Woorden die je leert',
+    new: 'Nieuwe woorden',
+    completed: 'Leerde woorden',
+    speakOriginal: 'Lees het origineel hardop',
+    speakTranslation: 'Lees de vertaling hardop',
+    speakAiHint: 'Lees de AI hint hardop',
+    durationMs: 'Hint weergaetijd zonder spraak, ms'
   },
   reviewCard: {
     title: 'Je recensie helpt Slova groeien',

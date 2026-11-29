@@ -1023,7 +1023,12 @@ export const th: TranslationSchema = {
         otherUsages: 'การใช้งานอื่น ๆ',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'จำนวนตัวอย่าง Tatoeba',
-        textExamplesCount: 'จำนวนตัวอย่างจากข้อความ (คำบรรยาย)'
+        textExamplesCount: 'จำนวนตัวอย่างจากข้อความ (คำบรรยาย)',
+        autoSpeakOriginal: 'อ่านต้นฉบับออกเสียงโดยอัตโนมัติเมื่อโปป๊ปอปเปิด',
+        autoSpeakTranslation: 'อ่านคําแปลออกเสียงอัตโนมัติหลังจากที่มันโหลด',
+        autoSpeakAiHint: 'อ่านคําแนะนํา AI ด้วยเสียงดังโดยอัตโนมัติหลังจากการแปล',
+        speechVolume: (percent: number) => `ปริมาตรเสียง: ${percent}%`,
+        speechVolumeA11y: 'ปริมาณเสียงพูด %'
       },
       appearance: {
         presets: {
@@ -1102,6 +1107,25 @@ export const th: TranslationSchema = {
           label: 'กลับมาเลื่อนอัตโนมัติ (วินาที)',
           hint: 'ไม่เลื่อนรายการกี่วินาทีจึงเปิดการเลื่อนอัตโนมัติอีกครั้ง 0 — ไม่เปิดอีก',
           aria: 'กลับมาเลื่อนอัตโนมัติ วินาที',
+        },
+        seekOnWordPopup: {
+          label: 'ย้ายวิดีโอกลับไปเมื่อคําถูกคลิก',
+          hint: 'เมื่อคลิกจะเปิดพ็อปอัพการแปลขนาดใหญ่: ถึงจุดเริ่มต้นของคํา (โดยไม่มีตราเวลาคํา — ถึงจุดเริ่มต้นของส่วนของมัน) หรือถึงจุดเริ่มต้นของส่วนที่มีคํา เคล็ดลับไดนามิกไม่ย้ายวิดีโอกลับ',
+          off: 'ไม่รีวิลด์',
+          word: 'ถึงจุดเริ่มต้นของคํา',
+          segment: 'ถึงจุดเริ่มต้นของส่วน'
+        },
+        interactiveTranslation: {
+          label: 'การแปลแบบปฏิสัมพันธ์',
+          hint: 'คําในคําแปลถูกระบุตามสถานะ การคลิกคําจะเปิดกระจก (คําในภาษาของคุณ → ภาษาที่คุณกําลังเรียน)'
+        },
+        blurOriginal: {
+          label: 'พับซับคําบรรยายเดิม',
+          hint: 'ข้อความเดิมจะสับสนจนกว่าคุณคลิกมัน'
+        },
+        blurTranslation: {
+          label: 'พับซับคําบรรยายที่แปล',
+          hint: 'ข้อความที่แปลเป็น blurred จนกว่าคุณคลิกมัน'
         }
       },
       llmApi: {
@@ -1113,6 +1137,21 @@ export const th: TranslationSchema = {
         presetLabel: 'เทมเพลตบริการ',
         presetPlaceholder: 'เทมเพลต…',
         presetLocal: (a) => `${a} (ในเครื่อง)`,
+        advanced: (model: string) => `การตั้งค่าขั้นสูง — ${model}`,
+        presetHints: {
+          local: 'เซอร์เวอร์ต้องทํางานบนคอมพิวเตอร์นี้ ไม่จําเป็นต้องใช้คีย์ API',
+          keyAt: (site: string) => `รับคีย์ API ที่ ${site}.`,
+          openrouter: 'คีย์ API เดียวทํางานสําหรับโมเดลจากบริษัทต่าง ๆ',
+          anthropic: 'คําขอผ่าน API ที่เข้ากับ OpenAI ของ Anthropic.',
+          github: (scope: string, site: string) => `คีย์ API เป็น Personal Access Token กับอนุญาต ${scope} (${site})`,
+          cloudflare: (placeholder: string, site: string) => `ในการตั้งค่าขั้นสูง เปลี่ยน ${placeholder} ใน URL เป็นบัญชีของคุณ ID (${site}) คีย์ API เป็น API token ที่สามารถเข้าถึง Workers AI.`,
+          runModel: (command: string) => `เริ่มต้นแบบ: ${command}`,
+          lmstudio: (port: number) => `เปิด Local Server (แท็บ Developer) พอร์ต ${port}. รูปแบบคือชื่อของรูปแบบที่ดาวน์โหลด`,
+          llamacpp: (command: string, port: number) => `เริ่ม ${command} (พอร์ต ${port}) ชื่อแบบไหนก็ได้`,
+          jan: (port: number) => `เปิด Local API Server ใน Jan (พอร์ต ${port}) รูปแบบคือชื่อของรูปแบบที่ดาวน์โหลด`,
+          customTitle: 'การตั้งค่าด้วยมือ',
+          custom: 'การตั้งค่าล่วงหน้าเปล่า: กรอก URL, ชื่อโมเดล และคีย์ API ด้วยตัวเอง'
+        },
         name: 'ชื่อ',
         url: 'URL ของเอนด์พอยต์',
         needsKey: 'ต้องใช้คีย์ API',
@@ -1189,7 +1228,13 @@ export const th: TranslationSchema = {
       aiTag: '✦ AI ในบริบทนี้',
       retryRequest: 'ลองส่งคำขอซ้ำ',
       aiSettingsTitle: 'การตั้งค่า LLM',
-      aiSettingsAria: 'เปิดการตั้งค่า LLM'
+      aiSettingsAria: 'เปิดการตั้งค่า LLM',
+      speakOriginal: 'อ่านต้นฉบับออกเสียง',
+      speakTranslation: 'อ่านคําแปลออกเสียง',
+      autoSpeakOriginalOn: 'การอ่านอัตโนมัติของต้นฉบับถูกเปิด',
+      autoSpeakOriginalOff: 'การอ่านอัตโนมัติของต้นฉบับถูกปิด',
+      autoSpeakTranslationOn: 'การอ่านอัตโนมัติของการแปลถูกเปิด',
+      autoSpeakTranslationOff: 'การอ่านอัตโนมัติของการแปลถูกปิด'
     }, subtitleOverlay: {
       loading: 'กำลังโหลดคำบรรยาย…',
       errorPrefix: 'ข้อผิดพลาด',
@@ -3587,6 +3632,21 @@ export const th: TranslationSchema = {
     wordsDescription: 'คำจะถูกแปลพร้อมกับประโยค คำแปลแม่นยำกว่าแต่ช้ากว่า',
     segmentsTitle: 'ส่วนพร้อมบริบท',
     segmentsDescription: 'ส่วนจะถูกแปลพร้อมกับส่วนข้างเคียง คำแปลแม่นยำกว่าแต่ช้ากว่า',
+  },
+  autoHint: {
+    title: 'เคล็ดลับแบบไดนามิก',
+    on: 'เคล็ดลับแบบไดนามิกถูกเปิดใช้',
+    off: 'เคล็ดลับแบบไดนามิกถูกปิด',
+    description: 'เมื่อคําใดคําหนึ่งเริ่มทํางานในคําบรรยาย ใบการแปลจะเปิดขึ้น และคํานั้นจะถูกอ่านออกเสียง วิดีโอถูกหยุดในขณะที่คําพูดถูกอ่านออกเสียง',
+    enable: 'Enable (ปุ่ม 💡 ในคําบรรยายยังทําเช่นนี้)',
+    disabledNote: 'เคล็ดลับไดนามิกถูกปิด เปิดมันด้วยสวิตช์ในหัวหน้าส่วนหรือด้วยปุ่ม 💡 ในแผงคําบรรยาย',
+    study: 'คําที่คุณกําลังเรียนรู้',
+    new: 'คําใหม่ๆ',
+    completed: 'คําที่เรียนรู้',
+    speakOriginal: 'อ่านต้นฉบับออกเสียง',
+    speakTranslation: 'อ่านคําแปลออกเสียง',
+    speakAiHint: 'อ่านคําแนะนํา AI ด้วยเสียงดัง',
+    durationMs: 'ระยะเวลาที่ใช้ในการแสดง Hint โดยไม่มีการพูด ms'
   },
   reviewCard: {
     title: 'รีวิวของคุณช่วยให้ Slova เติบโต',

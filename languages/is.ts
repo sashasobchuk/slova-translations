@@ -1008,7 +1008,12 @@ export const is: TranslationSchema = {
         otherUsages: 'Önnur notkun',
         tatoeba: 'Í Tatoeba',
         tatoebaCount: 'Fjöldi dæmi um Tatoeba',
-        textExamplesCount: 'Fjöldi dæma úr texta (undirtitlar)'
+        textExamplesCount: 'Fjöldi dæma úr texta (undirtitlar)',
+        autoSpeakOriginal: 'Lesa upprunalega upphátt sjálfkrafa þegar popup opnast',
+        autoSpeakTranslation: 'Lestu þýðingu upphátt sjálfkrafa eftir að það hleður',
+        autoSpeakAiHint: 'Lesa AI ábendingu upphátt sjálfkrafa eftir þýðingu',
+        speechVolume: (percent: number) => `Ræðahljóðstyrkur: ${percent}%`,
+        speechVolumeA11y: 'Ræðahljóðstyrkur, %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const is: TranslationSchema = {
           label: 'Sjálfvirkt rjúfa ferilskrá, s',
           hint: 'Hve margar sekúndur án þess að fletta yfir listann áður en sjálfvirkt fletta verður aftur á. 0  Ekki kveikja á henni aftur',
           aria: 'Sjálfvirkt rjúfa ferilskrá, sekúndur',
+        },
+        seekOnWordPopup: {
+          label: 'Færðu myndbandið til baka þegar smellt er á orð',
+          hint: 'Þegar smella opnar stór þýðing popup: til upphaf orðsins (án orð tímamörk — til upphaf hlutar) eða til upphaf hlutar með orðinu. Dynamic ábending færir ekki myndbandið til baka',
+          off: 'án endurskoðunar',
+          word: 'Til upphafs orđsins',
+          segment: 'Til upphafs á kaflanum'
+        },
+        interactiveTranslation: {
+          label: 'Samvirk þýðing',
+          hint: 'Orð í þýðingu eru undirstrikuð eftir stöðu. Að smella á orð opnar sprettiglugga (orð á móðurmáli þínu → tungumál sem þú ert að læra)'
+        },
+        blurOriginal: {
+          label: 'Óskýrðu upprunalega texta',
+          hint: 'Upprunalegi texti er óljós fyrr en þú smellir á það'
+        },
+        blurTranslation: {
+          label: 'Blur þýdd titlar',
+          hint: 'Þýdd textinn er óljós fyrr en þú smellir á það'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const is: TranslationSchema = {
         presetLabel: 'Sniðmát fyrir þjónustu',
         presetPlaceholder: 'Sniðmát...',
         presetLocal: (a) => `${a} (svæðis)`,
+        advanced: (model: string) => `Framhalds stillingar — ${model}`,
+        presetHints: {
+          local: 'Netþjónninn verður að keyra á þessari tölvu. Engin API lykill er þörf.',
+          keyAt: (site: string) => `Fáðu API lykilinn á ${site}.`,
+          openrouter: 'Einn API lykill virkar fyrir módel frá mismunandi fyrirtækjum.',
+          anthropic: 'Óskir fara í gegnum OpenAI-samhæft API af Anthropic.',
+          github: (scope: string, site: string) => `API lykillinn er Personal Access Token með ${scope} leyfi (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `Í háþróaðum stillingum, skipta ${placeholder} í URL með reikningnum þínum ID (${site}). API lykillinn er API token með aðgang að Workers AI.`,
+          runModel: (command: string) => `Byrjaðu fyrirmyndina: ${command}`,
+          lmstudio: (port: number) => `Snúðu Local Server (Developer flipanum), höfn ${port}. Fyrirmyndin er nafn á halaðri fyrirmynd.`,
+          llamacpp: (command: string, port: number) => `Byrjaðu ${command} (höfn ${port}). Allar tegundarnafn virka.`,
+          jan: (port: number) => `Kveiktu á Local API Server í Jan (höfn ${port}). Fyrirmyndin er nafn á halaðri fyrirmynd.`,
+          customTitle: 'Handvirkt uppsetning',
+          custom: 'Laus forstilling: Sláðu inn URL, nafn líkansins og API lykilinn sjálfur.'
+        },
         name: 'Nafn',
         url: 'URL á endapunkti',
         needsKey: 'API lykill krafist',
@@ -1173,7 +1212,13 @@ export const is: TranslationSchema = {
       aiTag: ' AI í þessu samhengi',
       retryRequest: 'Beiðni um endurpróf',
       aiSettingsTitle: 'LLM stillingar',
-      aiSettingsAria: 'LLM Opnaðu stillingar'
+      aiSettingsAria: 'LLM Opnaðu stillingar',
+      speakOriginal: 'Lestu upprunalega upphátt',
+      speakTranslation: 'Lestu þýðingu upphátt',
+      autoSpeakOriginalOn: 'Sjálfvirkt lestur frumritsins er virkt',
+      autoSpeakOriginalOff: 'Sjálfvirkt lestur frumritsins er óvirkt',
+      autoSpeakTranslationOn: 'Sjálfvirk lestur af þýðingu er virkt',
+      autoSpeakTranslationOff: 'Sjálfvirkt lestur þýðingar er óvirkt'
     },
     subtitleOverlay: {
       loading: 'Undirlestrar hlaðast...',
@@ -3580,6 +3625,21 @@ export const is: TranslationSchema = {
     wordsDescription: 'Orðið er þýtt ásamt setningunni. Þýðingin er nákvæmari en hægari.',
     segmentsTitle: 'Hluti með samhengi',
     segmentsDescription: 'Segmentið er þýtt ásamt nágrannasegmentum. Þýðingin er nákvæmari en hægari.'
+  },
+  autoHint: {
+    title: 'Tæknileg ábending',
+    on: 'Dynamic ábending er virk',
+    off: 'Dynamic hint er óvirkt',
+    description: 'Þegar orð verður virkt í undirtitlunum opnast þýðingarblaðið og orðið er lesið upphátt. Myndin er stöðvuð á meðan orðið er lesið upphátt.',
+    enable: 'Virkja (💡 hnappinn í texta gerir þetta líka)',
+    disabledNote: 'Dynamic vísbending er óvirk. Virkjaðu það með skiptinum í kaflaheiti eða með 💡 hnappnum í undirtitlum.',
+    study: 'Orð sem þú ert að læra',
+    new: 'Ný orð',
+    completed: 'Lærð orð',
+    speakOriginal: 'Lestu upprunalega upphátt',
+    speakTranslation: 'Lestu þýðingu upphátt',
+    speakAiHint: 'Lestu vísbendingu AI upphátt',
+    durationMs: 'Hint sýningartími án tals, ms'
   },
   reviewCard: {
     title: 'Umsögn þín hjálpar Slova vaxa',

@@ -1008,7 +1008,12 @@ export const ne: TranslationSchema = {
         otherUsages: 'अन्य प्रयोगहरू',
         tatoeba: 'तातोबा',
         tatoebaCount: 'Tatoeba उदाहरणहरूको संख्या',
-        textExamplesCount: 'पाठबाट उदाहरणहरूको संख्या (उपशीर्षकहरू)'
+        textExamplesCount: 'पाठबाट उदाहरणहरूको संख्या (उपशीर्षकहरू)',
+        autoSpeakOriginal: 'पपअप खोल्दा मूल स्वचालित रूपमा ठूलो स्वरमा पढ्नुहोस्',
+        autoSpeakTranslation: 'यो लोड पछि स्वचालित रूपमा ठूलो स्वरमा अनुवाद पढ्नुहोस्',
+        autoSpeakAiHint: 'अनुवाद पछि स्वचालित रूपमा AI संकेत ठूलो स्वरमा पढ्नुहोस्',
+        speechVolume: (percent: number) => `भाषणको मात्रा: ${percent}%`,
+        speechVolumeA11y: 'भाषणको मात्रा, प्रतिशत'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const ne: TranslationSchema = {
           label: 'स्वतः स्क्रोल रेजुमे, s',
           hint: 'सूची स्क्रोल नगरी कति सेकेन्डमा स्वतः स्क्रोल फेरि सुरु हुन्छ? 0  यसलाई फेरि सुरु नगर्नुहोस्',
           aria: 'स्वतः स्क्रोल रेजुमे, सेकेन्डहरू',
+        },
+        seekOnWordPopup: {
+          label: 'भिडियो पछाडि सार्नुहोस् जब शब्द क्लिक हुन्छ',
+          hint: 'जब क्लिकले ठूलो अनुवाद पपअप खोल्छ: शब्दको सुरुवातमा (शब्द टाइमस्ट्याम्पहरू — बिना यसको खण्डको सुरुवातमा) वा शब्दको साथ खण्डको सुरुवातमा। गतिशील संकेतले भिडियो पछाडि सार्दैन',
+          off: 'रिवाइन्ड बिना',
+          word: 'शब्दको सुरुमा',
+          segment: 'खण्डको सुरुमा'
+        },
+        interactiveTranslation: {
+          label: 'अन्तर्क्रियात्मक अनुवाद',
+          hint: 'अनुवादमा शब्दहरू स्थिति अनुसार हाइलाइट गरिएका छन्। एउटा शब्दमा क्लिक गर्दा एउटा पपअप खुल्छ (तपाईँको मातृभाषामा शब्द → तपाईंले सिकिरहनु भएको भाषा)'
+        },
+        blurOriginal: {
+          label: 'मूल उपशीर्षकहरू धुंधला',
+          hint: 'मूल पाठ धुंधला हुन्छ जब सम्म तपाईं यसलाई क्लिक गर्नुहुन्न'
+        },
+        blurTranslation: {
+          label: 'अनुवादित उपशीर्षकहरू धुंधला',
+          hint: 'तपाईं यसलाई क्लिक सम्म अनुवाद पाठ धमिलो छ'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const ne: TranslationSchema = {
         presetLabel: 'सेवा टेम्प्लेट',
         presetPlaceholder: 'टेम्प्लेट...',
         presetLocal: (a) => `${a} (स्थानीय)`,
+        advanced: (model: string) => `उन्नत सेटिङहरू — ${model}`,
+        presetHints: {
+          local: 'सर्भर यो कम्प्युटरमा चलाउनु पर्छ. कुनै एपीआई कुञ्जी आवश्यक छैन।',
+          keyAt: (site: string) => `${site} बाट API कुञ्जी प्राप्त गर्नुहोस्।`,
+          openrouter: 'एउटा एपीआई कुञ्जीले विभिन्न कम्पनीहरूको मोडेलहरूको लागि काम गर्दछ।',
+          anthropic: 'अनुरोधहरू OpenAI सँग मिल्दोजुल्दो Anthropic एपीआई मार्फत जान्छन्।',
+          github: (scope: string, site: string) => `एपीआई कुञ्जी Personal Access Token हो ${scope} अनुमति (${site}) सँग।`,
+          cloudflare: (placeholder: string, site: string) => `उन्नत सेटिङमा, ${placeholder} लाई URL मा तपाईंको खाता ID (${site}) सँग प्रतिस्थापन गर्नुहोस्। एपीआई कुञ्जी API token Workers AI मा पहुँचको साथ हो।`,
+          runModel: (command: string) => `मोडेल सुरु गर्नुहोस्: ${command}`,
+          lmstudio: (port: number) => `Local Server Developer ट्याब, पोर्ट ${port} खोल्नुहोस्। मोडेल डाउनलोड गरिएको मोडेलको नाम हो।`,
+          llamacpp: (command: string, port: number) => `सुरु ${command} (पोर्ट ${port}) । कुनै पनि मोडेलको नामले काम गर्छ।`,
+          jan: (port: number) => `Local API Server Jan (पोर्ट ${port}) मा खोल्नुहोस्। मोडेल डाउनलोड गरिएको मोडेलको नाम हो।`,
+          customTitle: 'म्यानुअल सेटअप',
+          custom: 'खाली प्रिसेट: URL, मोडेल नाम र एपीआई कुञ्जी आफैं प्रविष्ट गर्नुहोस्।'
+        },
         name: 'नाम',
         url: 'अन्तिम बिन्दु युआरएल',
         needsKey: 'एपीआई कुञ्जी आवश्यक छ',
@@ -1173,7 +1212,13 @@ export const ne: TranslationSchema = {
       aiTag: ' यस सन्दर्भमा एआई',
       retryRequest: 'पुनः प्रयास अनुरोध',
       aiSettingsTitle: 'LLM सेटिङहरू',
-      aiSettingsAria: 'खुल्ला LLM सेटिङहरू'
+      aiSettingsAria: 'खुल्ला LLM सेटिङहरू',
+      speakOriginal: 'मूल पाठ ठूलो स्वरमा पढ्नुहोस्',
+      speakTranslation: 'अनुवाद ठूलो स्वरमा पढ्नुहोस्',
+      autoSpeakOriginalOn: 'मूलको स्वचालित पठन सक्षम छ',
+      autoSpeakOriginalOff: 'मूलको स्वचालित पढाइ अक्षम छ',
+      autoSpeakTranslationOn: 'अनुवाद को स्वचालित पढाइ सक्षम छ',
+      autoSpeakTranslationOff: 'अनुवाद को स्वचालित पढाइ असक्षम छ'
     },
     subtitleOverlay: {
       loading: 'उपशीर्षकहरू लोड गर्दै ...',
@@ -3580,6 +3625,21 @@ export const ne: TranslationSchema = {
     wordsDescription: 'शब्दलाई वाक्यसँगै अनुवाद गरिन्छ। अनुवाद अझ सही छ, तर ढिलो छ।',
     segmentsTitle: 'सन्दर्भ सहितका खण्डहरू',
     segmentsDescription: 'यो खण्ड छिमेकी खण्डहरूसँग मिलेर अनुवाद गरिन्छ। अनुवाद अझ सही छ, तर ढिलो छ।'
+  },
+  autoHint: {
+    title: 'गतिशील संकेत',
+    on: 'गतिशील संकेत सक्षम छ',
+    off: 'गतिशील संकेत असक्षम छ',
+    description: 'जब कुनै शब्द उपशीर्षकमा सक्रिय हुन्छ, अनुवाद पाना खोलिन्छ र त्यो शब्द ठूलो स्वरमा पढिन्छ। [पृष्ठ २३-मा भएको चित्र]',
+    enable: 'सक्षम गर्नुहोस् (उपशीर्षकमा 💡 बटनले पनि यो गर्दछ)',
+    disabledNote: 'गतिशील संकेत अक्षम गरिएको छ। यसलाई सेक्सन हेडरमा स्विच वा उपशीर्षक प्यानलमा 💡 बटनको साथ सक्षम गर्नुहोस्।',
+    study: 'तपाईंले सिकिरहनु भएको शब्दहरू',
+    new: 'नयाँ शब्दहरू',
+    completed: 'सिकेका शब्दहरू',
+    speakOriginal: 'मूल पाठ ठूलो स्वरमा पढ्नुहोस्',
+    speakTranslation: 'अनुवाद ठूलो स्वरमा पढ्नुहोस्',
+    speakAiHint: 'एआई संकेत ठूलो स्वरमा पढ्नुहोस्',
+    durationMs: 'संकेत प्रदर्शन समय बिना भाषण, ms'
   },
   reviewCard: {
     title: 'तपाईंको समीक्षाले Slova बढ्न मद्दत गर्दछ',

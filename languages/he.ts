@@ -1015,7 +1015,12 @@ export const he: TranslationSchema = {
         otherUsages: 'שימושים אחרים',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'מספר דוגמאות Tatoeba',
-        textExamplesCount: 'מספר דוגמאות מהטקסט (כתוביות)'
+        textExamplesCount: 'מספר דוגמאות מהטקסט (כתוביות)',
+        autoSpeakOriginal: 'לקרוא את המקור בקול רם באופן אוטומטי כאשר הפופ-אפ נפתח',
+        autoSpeakTranslation: 'לקרוא את התרגום בקול רם באופן אוטומטי לאחר הטעינה',
+        autoSpeakAiHint: 'לקרוא את הרמז AI בקול רם באופן אוטומטי לאחר התרגום',
+        speechVolume: (percent: number) => `נפח הדיבור: ${percent}%`,
+        speechVolumeA11y: 'נפח הדיבור, %'
       },
       appearance: {
         presets: {
@@ -1094,6 +1099,25 @@ export const he: TranslationSchema = {
           label: 'חזרת גלילה אוטומטית, שנ׳',
           hint: 'כמה שניות בלי גלילת הרשימה עד שהגלילה האוטומטית תחזור. 0 — לא להחזיר',
           aria: 'חזרת גלילה אוטומטית, שניות',
+        },
+        seekOnWordPopup: {
+          label: 'להזיז את הוידאו לאחור כאשר מילה נלחצת',
+          hint: 'כאשר לחיצה פותחת את התרגום הגדול: לתחילת המילה (ללא חותמות זמן מילה — לתחילת הקטע שלה) או לתחילת הקטע עם המילה. הרמז הדינמי אינו מעביר את הוידאו לאחור',
+          off: 'ללא סיבוב לאחור',
+          word: 'עד תחילת המילה',
+          segment: 'עד תחילת הקטע'
+        },
+        interactiveTranslation: {
+          label: 'תרגום אינטראקטיבי',
+          hint: 'מילים בתרגום מודגשות לפי מעמד. לחיצה על מילה פותחת חלון קופץ (מילה בשפה האם שלך → שפה שאתה לומד)'
+        },
+        blurOriginal: {
+          label: 'מטשטש את כתוביות המקוריות',
+          hint: 'הטקסט המקורי מטושטש עד שתלחץ עליו'
+        },
+        blurTranslation: {
+          label: 'מטושטש את כתוביות המתורגמות',
+          hint: 'הטקסט המתורגם מטושטש עד שתלחץ עליו'
         }
       },
       llmApi: {
@@ -1105,6 +1129,21 @@ export const he: TranslationSchema = {
         presetLabel: 'תבנית שירות',
         presetPlaceholder: 'תבנית…',
         presetLocal: (a) => `${a} (מקומי)`,
+        advanced: (model: string) => `הגדרות מתקדם — ${model}`,
+        presetHints: {
+          local: 'השרת חייב לפעול במחשב הזה. לא נדרש מפתח API.',
+          keyAt: (site: string) => `קבל את מפתח ה-API ב- ${site}.`,
+          openrouter: 'מפתח API אחד עובד עבור מודלים מחברות שונות.',
+          anthropic: 'בקשות עוברות דרך ה-API המתאים של OpenAI של Anthropic.',
+          github: (scope: string, site: string) => `מפתח ה-API הוא Personal Access Token עם רשות ${scope} (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `בהגדרות המתקדמות, תחליף ${placeholder} ב URL עם החשבון שלך ID (${site}). מפתח ה-API הוא API token עם גישה ל Workers AI.`,
+          runModel: (command: string) => `התחל את המודל: ${command}`,
+          lmstudio: (port: number) => `הפעל Local Server (הדף Developer), נמל ${port}. המודל הוא שם המודל שהורד.`,
+          llamacpp: (command: string, port: number) => `התחל ${command} (נמל ${port}). כל שם מודל עובד.`,
+          jan: (port: number) => `הפעל את Local API Server ב Jan (נמל ${port}). המודל הוא שם המודל שהורד.`,
+          customTitle: 'הגדרת ידנית',
+          custom: 'הגדרת מראש ריקה: הזן את URL, את שם המודל ואת מפתח ה-API בעצמך.'
+        },
         name: 'שם',
         url: 'כתובת URL של נקודת הקצה',
         needsKey: 'נדרש מפתח API',
@@ -1180,7 +1219,13 @@ export const he: TranslationSchema = {
       aiTag: '✦ AI בהקשר הזה',
       retryRequest: 'נסה שוב',
       aiSettingsTitle: 'הגדרות LLM',
-      aiSettingsAria: 'פתיחת הגדרות LLM'
+      aiSettingsAria: 'פתיחת הגדרות LLM',
+      speakOriginal: 'קרא את המקורי בקול רם',
+      speakTranslation: 'קרא את התרגום בקול רם',
+      autoSpeakOriginalOn: 'קריאה אוטומטית של המקור מופעלת',
+      autoSpeakOriginalOff: 'קריאה אוטומטית של המקורי מופעלת',
+      autoSpeakTranslationOn: 'קריאה אוטומטית של התרגום מופעל',
+      autoSpeakTranslationOff: 'קריאה אוטומטית של התרגום מופעלת'
     },
     subtitleOverlay: {
       loading: 'טוען כתוביות…',
@@ -3579,6 +3624,21 @@ export const he: TranslationSchema = {
     wordsDescription: 'המילה מתורגמת יחד עם המשפט. התרגום מדויק יותר אבל איטי יותר.',
     segmentsTitle: 'קטעים עם הקשר',
     segmentsDescription: 'הקטע מתורגם יחד עם הקטעים הסמוכים. התרגום מדויק יותר אבל איטי יותר.',
+  },
+  autoHint: {
+    title: 'רמז דינמי',
+    on: 'הרמז הדינמי מופעל',
+    off: 'הרמז הדינמי מנותק',
+    description: 'כאשר מילה הופכת פעילה בתרגום, דף התרגום נפתח והמילה קוראת בקול רם. הווידאו נעצר בזמן שקראו את המילה בקול.',
+    enable: 'להפעיל (הכפתור 💡 בתרגום גם עושה את זה)',
+    disabledNote: 'הרמז הדינמי מושבת. הפעל את זה עם המתג בראש הקטע או עם הכפתור 💡 בפאנל הכותרות.',
+    study: 'מילים שאתה לומד',
+    new: 'מילים חדשות',
+    completed: 'מילים נלמדות',
+    speakOriginal: 'קרא את המקורי בקול רם',
+    speakTranslation: 'קרא את התרגום בקול רם',
+    speakAiHint: 'קרא את רמז AI בקול רם',
+    durationMs: 'זמן הצגת רמזים ללא דיבור, ms'
   },
   reviewCard: {
     title: 'הביקורת שלך עוזרת ל-Slova לצמוח',

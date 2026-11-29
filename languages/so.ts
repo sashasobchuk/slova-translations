@@ -1008,7 +1008,12 @@ export const so: TranslationSchema = {
         otherUsages: 'Isticmaalka kale',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Tirada tusaalooyinka Tatoeba',
-        textExamplesCount: 'Tirada tusaalooyinka qoraalka (subtitles)'
+        textExamplesCount: 'Tirada tusaalooyinka qoraalka (subtitles)',
+        autoSpeakOriginal: 'Si toos ah u akhri qoraalka asalka ah marka uu furmo',
+        autoSpeakTranslation: 'Si toos ah u akhri turjumaad cod dheer ka dib markii ay loads',
+        autoSpeakAiHint: 'Si toos ah ugu akhri tilmaanta AI turjumaadda ka dib',
+        speechVolume: (percent: number) => `mugga hadalka: ${percent}%`,
+        speechVolumeA11y: 'Mugga hadalka, %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const so: TranslationSchema = {
           label: 'Warbixinta shaqada oo si toos ah loo wareejinayo',
           hint: 'Imisa ilbiriqsi oo aan liiska ku wareejin ka hor inta aan liiska si toos ah loo wareejin? 0  dib ha u shidin',
           aria: 'Dib u bilaabida isku wareejinta tooska ah, ilbiriqsiyo',
+        },
+        seekOnWordPopup: {
+          label: 'Dib u riix fiidiyowga marka erey la riixo',
+          hint: 'Marka guji furmay turjumaad popup weyn: in bilowgii erayga (la\'aan ereyga timestamps — in bilowgii ay qayb ka mid ah) ama in bilowgii qaybta la erayga. Tilmaanta firfircoonidu dib uma dhaqaajiso fiidiyowga',
+          off: 'aan dib loo soo celin',
+          word: 'Bilawga ereyga',
+          segment: 'Ilaa bilowga qeybta'
+        },
+        interactiveTranslation: {
+          label: 'Turjumaad isdhexgal ah',
+          hint: 'Erayada turjumaadda ku jira waxaa lagu muujiyay sida ay u kala horreeyaan. Marka aad gujiso erey waxaa kuu soo baxaya (erey ku qoran afkaaga hooyo → luqada aad baraneyso)'
+        },
+        blurOriginal: {
+          label: 'Hoos ka daawo qoraalka asalka ah',
+          hint: 'Qoraalka asalka ahi wuu madoobaadaa ilaa aad gujiso'
+        },
+        blurTranslation: {
+          label: 'Subtitles-ka la turjumay ka dhigo mid mugdi ah',
+          hint: 'Qoraalka la turjumay waa mugdi ilaa aad guji'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const so: TranslationSchema = {
         presetLabel: 'Qaabka adeegga',
         presetPlaceholder: 'Qaabka...',
         presetLocal: (a) => `${a} (deegaanka)`,
+        advanced: (model: string) => `Qaabeynta horumarsan — ${model}`,
+        presetHints: {
+          local: 'Macmiilku waa in uu ku socdaa kumbuyuutarkan. Looma baahna furka API.',
+          keyAt: (site: string) => `Hel furaha API-ga ee ${site}.`,
+          openrouter: 'Hal furaha API wuxuu u shaqeeyaa moodooyinka shirkado kala duwan.',
+          anthropic: 'Codsiyada waxay maraan API-ka la jaan qaada OpenAI ee Anthropic.',
+          github: (scope: string, site: string) => `Furaha API waa Personal Access Token oo leh ogolaansho ${scope} (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `Goobaha horumarsan, ku bedel ${placeholder} URL xisaabtaada ID (${site}). Furaha API-ga waa API token oo la gali karo Workers AI.`,
+          runModel: (command: string) => `Bilaabida qaabka: ${command}`,
+          lmstudio: (port: number) => `Dabool Local Server (tabka Developer), dekedda ${port}. Moodelku waa magaca moodeelka la soo dejiyey.`,
+          llamacpp: (command: string, port: number) => `Bilaabida ${command} (dekedda ${port}). Magac kasta oo moodeel ah wuu shaqayn karaa.`,
+          jan: (port: number) => `Ku shid Local API Server gudaha Jan (dekedda ${port}). Moodelku waa magaca moodeelka la soo dejiyey.`,
+          customTitle: 'Qalabaynta gacanta',
+          custom: 'Hordhac madhan: adigu geli URL, magaca moodeelka iyo furaha API.'
+        },
         name: 'Magaca',
         url: 'Koontaroolka URL-ka',
         needsKey: 'Furaha API ayaa loo baahan yahay',
@@ -1173,7 +1212,13 @@ export const so: TranslationSchema = {
       aiTag: ' AI oo ku jirta xaaladdan',
       retryRequest: 'Codsiga isku dayga',
       aiSettingsTitle: 'LLM goobaha',
-      aiSettingsAria: 'Fur LLM goobaha'
+      aiSettingsAria: 'Fur LLM goobaha',
+      speakOriginal: 'Cod dheer ku akhri qoraalka asalka ah',
+      speakTranslation: 'U akhri turjumaadda cod dheer',
+      autoSpeakOriginalOn: 'Akhrinta tooska ah ee asalka ah waa la ogol yahay',
+      autoSpeakOriginalOff: 'Akhrinta tooska ah ee asalka ah waa mid aan la isticmaali karin',
+      autoSpeakTranslationOn: 'Akhrinta turjumaadda si toos ah ayaa loo hawlgeliyay',
+      autoSpeakTranslationOff: 'Akhrinta tooska ah ee turjumaadda waa la naafoobay'
     },
     subtitleOverlay: {
       loading: 'Hoos ka daawo muuqaalka...',
@@ -3580,6 +3625,21 @@ export const so: TranslationSchema = {
     wordsDescription: 'Erayga waxaa lagu turjumayaa weedhkiisa. Turjumidu waa sax, laakiin waa gaabis.',
     segmentsTitle: 'Qaybaha leh macnaha guud',
     segmentsDescription: 'Qeybta waxaa lagu turjumayaa qeybaha deriska ah. Turjumidu waa sax, laakiin waa gaabis.'
+  },
+  autoHint: {
+    title: 'Tilmaanta firfircoonida',
+    on: 'Tilmaanta firfircoonaanta waa la ogolyahay',
+    off: 'Tilmaanta firfircoonida waa la joojiyay',
+    description: 'Marka ereyga uu noqdo mid firfircoon qoraalka hoostiisa, bogga turjumaada ayaa la furayaa oo erayga si weyn ayaa loo akhrinayaa. Fiidiyowga waa la hakinayaa inta erayga kor loogu akhriyo.',
+    enable: 'Hagaajinta (badhanka 💡 ee qoraalka hoose ayaa sidaas sameeya)',
+    disabledNote: 'Tilmaanta firfircoonida ah waa la curyaamiyay. Ku dhaji badhanka cinwaanka qeybta ama badhanka 💡 qeybta qoraalka hoose.',
+    study: 'Erayada aad baraneyso',
+    new: 'Erayada cusub',
+    completed: 'Erayada la bartay',
+    speakOriginal: 'Cod dheer ku akhri qoraalka asalka ah',
+    speakTranslation: 'U akhri turjumaadda cod dheer',
+    speakAiHint: 'Si cod dheer ugu akhri tilmaanta AI',
+    durationMs: 'Waqtiga la soo bandhigayo ee aan la hadlin, ms'
   },
   reviewCard: {
     title: 'Dib u eegistaadu waxay caawisaa Slova koritaanka',

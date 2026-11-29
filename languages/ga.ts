@@ -1008,7 +1008,12 @@ export const ga: TranslationSchema = {
         otherUsages: 'Úsáid eile',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Líon samplaí Tatoeba',
-        textExamplesCount: 'Líon samplaí ó théacs (fo-theangacha)'
+        textExamplesCount: 'Líon samplaí ó théacs (fo-theangacha)',
+        autoSpeakOriginal: 'Léigh an bunaidh go héasca go huathoibríoch nuair a osclaíonn an popup',
+        autoSpeakTranslation: 'Léigh an t-aistriúchán amach go huathoibríoch tar éis é a luchtú',
+        autoSpeakAiHint: 'Léigh an hint AI aloud go huathoibríoch tar éis an aistriúchán',
+        speechVolume: (percent: number) => `Leibhéal cainte: ${percent}%`,
+        speechVolumeA11y: 'Leibhéal cainte, %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const ga: TranslationSchema = {
           label: 'Cur síos uathoibríoch-scrolla, s',
           hint: 'Cé mhéad soicind gan an liosta a scrolladh sula ndéantar an scroláil uathoibríoch a chasadh ar ais. 0  Ná cas ar ais air',
           aria: 'Athbheochan scrollaithe uathoibríoch, soicindí',
+        },
+        seekOnWordPopup: {
+          label: 'Bog an físeán ar ais nuair a chliceálfar ar fhocal',
+          hint: 'Nuair a cliceáil osclaíonn an aistriúchán mór popup: go dtí an tús an focal (gan focal timestamps — go dtí tús a chuid codanna) nó go dtí tús an codanna leis an bhfocal. Ní bhogann an hint dinimiciúil an físeán ar ais',
+          off: 'Gan aisghabháil',
+          word: 'Go dtí tús an fhocail',
+          segment: 'Go dtí tús na codanna'
+        },
+        interactiveTranslation: {
+          label: 'Aistriúchán idirghníomhach',
+          hint: 'Tá focail sa aistriúchán leagtha amach de réir stádas. Ag cliceáil ar fhocal osclaítear popup (fhocal i do theanga dhúchais → teanga atá á fhoghlaim agat)'
+        },
+        blurOriginal: {
+          label: 'Brúigh na fo-theangacha bunaidh',
+          hint: 'Tá an téacs bunaidh blurred go dtí go cliceáil tú air'
+        },
+        blurTranslation: {
+          label: 'Blur na fo-theangacha aistrithe',
+          hint: 'Tá an téacs aistrithe blurred go dtí go cliceáil tú é'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const ga: TranslationSchema = {
         presetLabel: 'Teimpléad seirbhíse',
         presetPlaceholder: 'Teimpléad...',
         presetLocal: (a) => `${a} (local)`,
+        advanced: (model: string) => `Réitigh chun cinn — ${model}`,
+        presetHints: {
+          local: 'Caithfidh an freastalaí a bheith ag rith ar an ríomhaire seo. Ní gá aon eochair API.',
+          keyAt: (site: string) => `Faigh an eochair API ag ${site}.`,
+          openrouter: 'Oibríonn eochair API amháin le haghaidh samhlacha ó chuideachtaí éagsúla.',
+          anthropic: 'Téann iarratais tríd an API comhoiriúnach le OpenAI de Anthropic.',
+          github: (scope: string, site: string) => `Is é Personal Access Token an eochair API le cead ${scope} (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `Sna socruithe ardleibhéil, cuir ${placeholder} in ionad URL le do chuntas ID (${site}). Is é an eochair API API token a bhfuil rochtain aige ar Workers AI.`,
+          runModel: (command: string) => `Tosaigh an múnla: ${command}`,
+          lmstudio: (port: number) => `Cuir Local Server (an táib Developer), calafort ${port} ar aghaidh. Is é an múnla ainm múnla íoslódáilte.`,
+          llamacpp: (command: string, port: number) => `Tosaigh ${command} (port ${port}). Oibríonn aon ainm samhlaíochta.`,
+          jan: (port: number) => `Cuir Local API Server ar aghaidh i Jan (port ${port}). Is é an múnla ainm múnla íoslódáilte.`,
+          customTitle: 'Réitigh láimhe',
+          custom: 'réamhshocraithe folamh: cuir isteach an URL, an t-ainm múnla agus an eochair API tú féin.'
+        },
         name: 'Ainm',
         url: 'URL an Chríochphointe',
         needsKey: 'eochair API ag teastáil',
@@ -1173,7 +1212,13 @@ export const ga: TranslationSchema = {
       aiTag: ' AI sa chomhthéacs seo',
       retryRequest: 'Iarr ar aththriail',
       aiSettingsTitle: 'LLM socruithe',
-      aiSettingsAria: 'Suímh LLM oscailte'
+      aiSettingsAria: 'Suímh LLM oscailte',
+      speakOriginal: 'Léigh an bunscríbhinn amach',
+      speakTranslation: 'Léigh an t-aistriúchán amach',
+      autoSpeakOriginalOn: 'Tá léitheoireacht uathoibríoch na bunaidh cumasaithe',
+      autoSpeakOriginalOff: 'Tá an léitheoireacht uathoibríoch ar an bhunaidh faoi mhíchumas',
+      autoSpeakTranslationOn: 'Tá léitheoireacht uathoibríoch an t-aistriúchán cumasaithe',
+      autoSpeakTranslationOff: 'Tá an léitheoireacht uathoibríoch den aistriúchán faoi mhíchumas'
     },
     subtitleOverlay: {
       loading: 'Tá fo-theanga á lucháil...',
@@ -3580,6 +3625,21 @@ export const ga: TranslationSchema = {
     wordsDescription: 'Aistrítear an focal in éineacht lena abairt. Tá an t-aistriúchán níos cruinne, ach níos moille.',
     segmentsTitle: 'Rannpháirtí le comhthéacs',
     segmentsDescription: 'Aistrítear an rann le chéile le rannanna comharsanacha. Tá an t-aistriúchán níos cruinne, ach níos moille.'
+  },
+  autoHint: {
+    title: 'Tuairim dinimiciúil',
+    on: 'Tá an hint dinimiciúil cumasaithe',
+    off: 'Tá an hint dinimiciúil díghníomhaithe',
+    description: 'Nuair a bhíonn focal gníomhach sna fo-theangacha, osclaítear an bileog aistriúcháin agus léitear an focal go hard. Cuirtear an físeán ar fionraí agus an focal á léamh go hard.',
+    enable: 'Ceadaigh (déanann an cnaipe 💡 sna fo-theangacha é seo freisin)',
+    disabledNote: 'Tá an hint dinimiciúil díghníomhaithe. Déan é a chumasú leis an lasc sa cheannteideal rannán nó leis an gcnaipe 💡 sa phainéal fo-theideal.',
+    study: 'Focail atá á fhoghlaim agat',
+    new: 'Focail nua',
+    completed: 'Focail fhoghlaimithe',
+    speakOriginal: 'Léigh an bunscríbhinn amach',
+    speakTranslation: 'Léigh an t-aistriúchán amach',
+    speakAiHint: 'Léigh an hint AI go hard',
+    durationMs: 'Am taispeána léargas gan labhairt, ms'
   },
   reviewCard: {
     title: 'Cuidíonn do athbhreithniú le Slova fás',

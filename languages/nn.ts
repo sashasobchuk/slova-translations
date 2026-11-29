@@ -1008,7 +1008,12 @@ export const nn: TranslationSchema = {
         otherUsages: 'Andre brukar',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Talet på Tatoeba-eksemplar',
-        textExamplesCount: 'Talet på døme frå tekst (undertekstar)'
+        textExamplesCount: 'Talet på døme frå tekst (undertekstar)',
+        autoSpeakOriginal: 'Les originalet høgt automatisk når popup-vinduet opnar seg',
+        autoSpeakTranslation: 'Les omsetjinga høgt automatisk etter at den er lasta',
+        autoSpeakAiHint: 'Les A.I. hint høgt automatisk etter omsetjing',
+        speechVolume: (percent: number) => `Talvolum: ${percent}%`,
+        speechVolumeA11y: 'Talevolum, %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const nn: TranslationSchema = {
           label: 'Auto-scroll oppgåve, s',
           hint: 'Kor mange sekunder utan rulling i lista før rullinga automatisk settar på seg igjen. 0  ikkje slå på han igjen',
           aria: 'Auto-scroll CV, sekund',
+        },
+        seekOnWordPopup: {
+          label: 'Flytta videoen når du klikkar på eit ord',
+          hint: 'Når ein klikkar opnar den store omsetjinga popup: til byrjinga av ordet (utan ord tidsstempel — til byrjinga av sitt segment) eller til byrjinga av segmentet med ordet. Det dynamiske hintet flyttar ikkje videoen tilbake',
+          off: 'Utan tilbakekringing',
+          word: 'Til byrjinga av ordet',
+          segment: 'Til byrjinga av segmentet'
+        },
+        interactiveTranslation: {
+          label: 'Interaktiv omsetjing',
+          hint: 'Orda i omsetjinga er markert etter status. Ved å klikka på eit ord vert ein popup-vindu opna (ord på ditt morsmål → språket du lærer)'
+        },
+        blurOriginal: {
+          label: 'Slett ut undertekstane',
+          hint: 'Den originale teksten vert uskarpa til du klikkar på han'
+        },
+        blurTranslation: {
+          label: 'Blur dei omsett teksta',
+          hint: 'Den omsatte teksten vert uskarpeleg til du klikkar på han'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const nn: TranslationSchema = {
         presetLabel: 'Skjempelet for teneste',
         presetPlaceholder: 'Skjema...',
         presetLocal: (a) => `${a} (lokal)`,
+        advanced: (model: string) => `Avanserte innstillingar — ${model}`,
+        presetHints: {
+          local: 'Serveren må kjøres på denne datamaskina. Det trengs ingen API-nøkkel.',
+          keyAt: (site: string) => `Ta API-nøkkelen frå ${site}.`,
+          openrouter: 'Ei API-nøkkel fungerer for ulike selskaps modeller.',
+          anthropic: 'Forspurnad går gjennom OpenAI-kompatibel API av Anthropic.',
+          github: (scope: string, site: string) => `API-nøkkelen er ein Personal Access Token med ${scope} tillating (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `I avanserte innstillingar, erstatta ${placeholder} i URL med kontoen din ID (${site}). API-nøkkelen er ein API token med tilgang til Workers AI.`,
+          runModel: (command: string) => `Starta modellen: ${command}`,
+          lmstudio: (port: number) => `Slå på Local Server (tablet Developer), port ${port}. Modellen er namnet på ei nedlastd modell.`,
+          llamacpp: (command: string, port: number) => `Start ${command} (port ${port}). Kva for eit namn enn.`,
+          jan: (port: number) => `Slå på Local API Server i Jan (port ${port}). Modellen er namnet på ei nedlastd modell.`,
+          customTitle: 'Manuell innstilling',
+          custom: 'Empty preset: skriv inn URL, modellnamnet og API-nøkkelen sjølv.'
+        },
         name: 'Namn',
         url: 'URL til sluttpunktet',
         needsKey: 'Det krevst ein API-nøkkel',
@@ -1173,7 +1212,13 @@ export const nn: TranslationSchema = {
       aiTag: ' AI i denne samanhengen',
       retryRequest: 'Søknad om å prøva igjen',
       aiSettingsTitle: 'LLM innstillingar',
-      aiSettingsAria: 'Åpne LLM innstillingar'
+      aiSettingsAria: 'Åpne LLM innstillingar',
+      speakOriginal: 'Les originalet høgt',
+      speakTranslation: 'Les omsetjinga høgt',
+      autoSpeakOriginalOn: 'Automatisk lesing av originalet er aktivert',
+      autoSpeakOriginalOff: 'Automatisk lesing av originalen er uaktive',
+      autoSpeakTranslationOn: 'Automatisk lesing av omsetjinga er aktivert',
+      autoSpeakTranslationOff: 'Automatisk lesing av oversettinga er uaktive'
     },
     subtitleOverlay: {
       loading: 'Undertekstar lastast inn...',
@@ -3580,6 +3625,21 @@ export const nn: TranslationSchema = {
     wordsDescription: 'Ordet vert omsett saman med setninga. Omsetjinga er meir nøyaktig, men langsomare.',
     segmentsTitle: 'Segment med kontekst',
     segmentsDescription: 'Segmentet vert omsett saman med nabolandsegment. Omsetjinga er meir nøyaktig, men langsomare.'
+  },
+  autoHint: {
+    title: 'Dynamisk hint',
+    on: 'Det dynamiske hintet er aktivert',
+    off: 'Det dynamiske hintet er uaktive',
+    description: 'Når eit ord vert aktivt i undertekstane, vert oversettingsbladet opna og ordet blir lese høgt. Videoen blir sette på pause medan ordet blir lese høgt.',
+    enable: 'Aktiverer (knappen 💡 i undertekstane gjer dette òg)',
+    disabledNote: 'Det dynamiske hintet er uaktive. Aktiverer du det med knappen i seksjonsoverskriften eller 💡 i undertekstpanelet.',
+    study: 'Orda du lærer',
+    new: 'Nye ord',
+    completed: 'Lærde ord',
+    speakOriginal: 'Les originalet høgt',
+    speakTranslation: 'Les omsetjinga høgt',
+    speakAiHint: 'Les opp teikninga høgt',
+    durationMs: 'Hint visingstid utan tale, ms'
   },
   reviewCard: {
     title: 'Gjennomgåinga di hjelper Slova til å vekse',

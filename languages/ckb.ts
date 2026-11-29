@@ -1008,7 +1008,12 @@ export const ckb: TranslationSchema = {
         otherUsages: 'بەکارھێنانەکانی تر',
         tatoeba: 'تاوێبا',
         tatoebaCount: 'ژمارەی نموونەکانی تاتۆێبا',
-        textExamplesCount: 'ژمارەی نموونەکان لە دەقەوە (بە ژێرنووس)'
+        textExamplesCount: 'ژمارەی نموونەکان لە دەقەوە (بە ژێرنووس)',
+        autoSpeakOriginal: 'خۆکارانە بە دەنگی ڕەسەن بخوێنەوە کاتێک پەنجەرەکە دەکرێتەوە',
+        autoSpeakTranslation: 'وەرگێڕانەکە بە دەنگی بەرز بخوێنەرەوە دوای بارکردنی',
+        autoSpeakAiHint: 'دوای وەرگێڕان بە دەنگی بەرز ئاماژەی AI بخوێنەرەوە',
+        speechVolume: (percent: number) => `دەنگی قسەکردن: ${percent}%`,
+        speechVolumeA11y: 'قەبارەی قسەکردن، %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const ckb: TranslationSchema = {
           label: 'سیڤی خۆگەڕ، s',
           hint: 'چەند چرکە بەبێ ڕەوانەکردنی لیستەکە پێش ئەوەی ڕەوانەکردنی ئۆتۆماتیکی کار بکاتەوە. 0  نەکەیەوە',
           aria: 'پڕۆگرامی خۆگەڕ، چرکە',
+        },
+        seekOnWordPopup: {
+          label: 'گەڕاندنەوەی ڤیدۆکە کاتێک وشەیەک کرتە دەکرێت',
+          hint: 'کاتێک کلیکێک دەکرێت پەڕەی وەرگێڕانی گەورە دەکرێتەوە: بۆ سەرەتای وشەکە (بە بێ مۆری کاتی وشە — بۆ سەرەتای بەشەکەی) یان بۆ سەرەتای بەشەکە لەگەڵ وشەکە. ئاماژەی دینامیکی ڤیدیۆیەکە بۆ دواوە ناگەڕێنێتەوە',
+          off: 'بەبێ گەڕاندنەوە',
+          word: 'بۆ سەرەتای وشەکە',
+          segment: 'بۆ سەرەتای بەشەکە'
+        },
+        interactiveTranslation: {
+          label: 'وەرگێڕانی کارپێکراو',
+          hint: 'وشەکان لە وەرگێڕانەکەدا بە پێی ڕیزبەندی خراونەتە بەرچاو. کرتە کردن لەسەر وشەیەک پەنجەرەیەکی دەردەکەوێت (وشەیەک لە زمانی دایک → ئەو زمانەی کە دەیخوێنیتەوە)'
+        },
+        blurOriginal: {
+          label: 'ژێرنووسی ڕەسەنی پەشێو بکە',
+          hint: 'دەقی ڕەسەن تا ئەو کاتەی کە کرتە لەسەری دەکەیت نامۆ دەبێت'
+        },
+        blurTranslation: {
+          label: 'ژێرنووسی وەرگێڕدراو بلۆر بکە',
+          hint: 'دەقی وەرگێڕدراوەکە تا ئەو کاتەی لێدەکەیت نامۆ دەبێت'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const ckb: TranslationSchema = {
         presetLabel: 'مۆدێلی خزمەتگوزاری',
         presetPlaceholder: 'داڕێژە...',
         presetLocal: (a) => `${a} (لۆکاڵ)`,
+        advanced: (model: string) => `ڕێکخستنی پێشکەوتوو — ${model}`,
+        presetHints: {
+          local: 'پێویستە سێرڤەرەکە لەسەر ئەم کۆمپیوتەرە کار بکات. هیچ کلیلی API پێویست نییە.',
+          keyAt: (site: string) => `کلیلی API وەربگرە لە ${site}.`,
+          openrouter: 'یەک کلیلی API بۆ مۆدێلەکانی کۆمپانیای جیاواز کاردەکات.',
+          anthropic: 'داواکارییەکان دەچنە نێو OpenAI-compatible API ی Anthropic.',
+          github: (scope: string, site: string) => `کلیلی API بریتییە لە Personal Access Token لەگەڵ مۆڵەتی ${scope} (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `لە ڕێکخستنە پێشکەوتووەکان، ${placeholder} لە URL بە هەژمارەکەت ID (${site}) بگۆڕە. کلیلی API بریتییە لە API token لەگەڵ گەیشتن بە Workers AI.`,
+          runModel: (command: string) => `مۆدێلەکە دەست پێ بکە: ${command}`,
+          lmstudio: (port: number) => `Local Server (تەبی Developer) بکەرەوە، دەروازەی ${port}. مۆدێلەکە ناوی مۆدێلێکی داگرتووە.`,
+          llamacpp: (command: string, port: number) => `دەستپێبکە ${command} (پۆرت ${port}). هەر ناوێکی مۆدێل کار دەکات.`,
+          jan: (port: number) => `Local API Server بکەرەوە لە Jan (پۆرت ${port}). مۆدێلەکە ناوی مۆدێلێکی داگرتووە.`,
+          customTitle: 'ڕێکخستنی دەستکرد',
+          custom: 'پێناسەیەکی بەتاڵ: خۆت URL و ناوی مۆدێلەکە و کلیلی API بدە.'
+        },
         name: 'ناو',
         url: 'URLی خاڵی کۆتایی',
         needsKey: 'پێویستی بە کلیلی API',
@@ -1173,7 +1212,13 @@ export const ckb: TranslationSchema = {
       aiTag: ' AI لەم چوارچێوەیەدا',
       retryRequest: 'داوای دووبارە هەوڵدان',
       aiSettingsTitle: 'LLM ڕێکخستنەکان',
-      aiSettingsAria: 'LLM ڕێکخستنی کراو'
+      aiSettingsAria: 'LLM ڕێکخستنی کراو',
+      speakOriginal: 'ڕەسەنەکە بەدەنگی بەرز بخوێنەوە',
+      speakTranslation: 'وەرگێڕانەکە بەدەنگی بەرز بخوێنەوە',
+      autoSpeakOriginalOn: 'خوێندنەوەی ئۆتۆماتیکی ڕەسەنەکە چالاککراوە',
+      autoSpeakOriginalOff: 'خوێندنەوەی ئۆتۆماتیکی ڕەسەنەکە لەکارخراوە',
+      autoSpeakTranslationOn: 'خوێندنەوەی ئۆتۆماتیکی وەرگێڕان چالاککراوە',
+      autoSpeakTranslationOff: 'خوێندنەوەی ئۆتۆماتیکی وەرگێڕان لەکارخراوە'
     },
     subtitleOverlay: {
       loading: 'داگرتنی ژێرنووسەکان...',
@@ -3580,6 +3625,21 @@ export const ckb: TranslationSchema = {
     wordsDescription: 'وشەکە لەگەڵ ڕستەکەیدا وەرگێڕدراوە. وەرگێڕانەکە وردترە، بەڵام هێواشترە.',
     segmentsTitle: 'بەشەکان بە کۆنتێکست',
     segmentsDescription: 'بەشەکە لەگەڵ بەشە دراوسێکانیدا وەرگێڕدراوە. وەرگێڕانەکە وردترە، بەڵام هێواشترە.'
+  },
+  autoHint: {
+    title: 'ئاماژەی دینامیکی',
+    on: 'ئاماژەی دینامیکی چالاککراوە',
+    off: 'ئاماژەی دینامیکی پەکخراوە',
+    description: 'کاتێک وشەیەک لە ژێرنووسەکاندا چالاک دەبێت، پەڕەی وەرگێڕان دەکرێتەوە و وشەکە بە دەنگی بەرز دەخوێنرێتەوە. ڤیدیۆکە ڕادەگیرێت لەکاتێکدا وشەکە بەدەنگی بەرز دەخوێنرێتەوە.',
+    enable: 'چالاک بکە (تۆپی 💡 لە ژێرنووسەکانیش ئەمە دەکات)',
+    disabledNote: 'ئاماژەی دینامیکی پەکخراوە. چالاکبکە بە سویچەکە لە سەردێڕی بەشەکە یان بە دوگمەی 💡 لە پانێڵی ژێرنووسەکان.',
+    study: 'ئەو وشانەی کە فێریان دەبیت',
+    new: 'وشەی نوێ',
+    completed: 'وشەی فێربوو',
+    speakOriginal: 'ڕەسەنەکە بەدەنگی بەرز بخوێنەوە',
+    speakTranslation: 'وەرگێڕانەکە بەدەنگی بەرز بخوێنەوە',
+    speakAiHint: 'ئاماژەی AI بەدەنگی بەرز بخوێنەوە',
+    durationMs: 'کاتی نیشاندانی ئاماژە بەبێ قسەکردن، ms'
   },
   reviewCard: {
     title: 'پێداچوونەوەکەت یارمەتی Slova دەدات گەشە بکات',

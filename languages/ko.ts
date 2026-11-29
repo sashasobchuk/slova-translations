@@ -1002,7 +1002,12 @@ export const ko: TranslationSchema = {
         otherUsages: '기타 용도',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Tatoeba 예제 수',
-        textExamplesCount: '텍스트(자막)에서 가져올 예문 수'
+        textExamplesCount: '텍스트(자막)에서 가져올 예문 수',
+        autoSpeakOriginal: '팝업 창이 열릴 때 원본을 자동으로 소리내어 읽어',
+        autoSpeakTranslation: '그것은 로드 후 자동으로 번역을 소리내어 읽으십시오',
+        autoSpeakAiHint: '번역 후 자동으로 AI 힌트를 소리내어 읽어',
+        speechVolume: (percent: number) => `음성 소량: ${percent}%`,
+        speechVolumeA11y: '음성 부피, %'
       },
       appearance: {
         presets: {
@@ -1081,6 +1086,25 @@ export const ko: TranslationSchema = {
           label: '자동 스크롤 재개(초)',
           hint: '목록을 스크롤하지 않은 채 몇 초가 지나면 자동 스크롤을 다시 켤지 정합니다. 0은 다시 켜지 않음',
           aria: '자동 스크롤 재개, 초',
+        },
+        seekOnWordPopup: {
+          label: '단어를 클릭하면 비디오를 뒤로 이동합니다',
+          hint: '클릭하면 큰 번역 팝업이 열립니다: 단어의 시작으로 (단어 타임 스탬프 — 없이 해당 세그먼트의 시작으로) 또는 단어와 함께 세그먼트의 시작으로. 동적 힌트는 비디오를 뒤로 이동하지 않습니다',
+          off: '회전 없이',
+          word: '단어의 시작으로',
+          segment: '세그먼트의 시작으로'
+        },
+        interactiveTranslation: {
+          label: '인터랙티브 번역',
+          hint: '번역 에 있는 단어 들 은 지위 에 따라 강조 되어 있다. 단어를 클릭하면 팝업창이 열립니다 (어린이들이 사용하는 모국어 단어 →'
+        },
+        blurOriginal: {
+          label: '원본 자막을 흐릿하게',
+          hint: '원본 텍스트는 당신이 그것을 클릭할 때까지 흐릿하다'
+        },
+        blurTranslation: {
+          label: '번역 된 자막을 흐릿하게',
+          hint: '당신이 그것을 클릭할 때까지 번역 된 텍스트는 흐릿하다'
         }
       },
       llmApi: {
@@ -1092,6 +1116,21 @@ export const ko: TranslationSchema = {
         presetLabel: '서비스 템플릿',
         presetPlaceholder: '템플릿…',
         presetLocal: (a) => `${a} (로컬)`,
+        advanced: (model: string) => `고급 설정 — ${model}`,
+        presetHints: {
+          local: '서버는 이 컴퓨터에서 실행되어야 합니다. API 키는 필요하지 않습니다.',
+          keyAt: (site: string) => `${site}에서 API 키를 얻습니다.`,
+          openrouter: '하나의 API 키는 다른 회사의 모델에 적용됩니다.',
+          anthropic: '요청은 OpenAI과 호환되는 Anthropic의 API를 통해 진행됩니다.',
+          github: (scope: string, site: string) => `API 키는 ${scope} 권한 (${site}) 을 가진 Personal Access Token 입니다.`,
+          cloudflare: (placeholder: string, site: string) => `고급 설정에서 ${placeholder}을 URL에서 ID (${site}) 으로 교체합니다. API 키는 Workers AI에 접근할 수 있는 API token입니다.`,
+          runModel: (command: string) => `모델 시작: ${command}`,
+          lmstudio: (port: number) => `Local Server (Developer 탭), ${port} 포트를 켜세요. 모델은 다운로드된 모델의 이름입니다.`,
+          llamacpp: (command: string, port: number) => `시작 ${command} (포트 ${port}). 어떤 모델 이름이라도 괜찮아`,
+          jan: (port: number) => `Jan (포트 ${port}) 에서 Local API Server을 켜십시오. 모델은 다운로드된 모델의 이름입니다.`,
+          customTitle: '수동 설정',
+          custom: '빈 미리 설정: URL, 모델 이름 및 API 키를 직접 입력합니다.'
+        },
         name: '이름',
         url: '엔드포인트 URL',
         needsKey: 'API 키 필요',
@@ -1168,7 +1207,13 @@ export const ko: TranslationSchema = {
       aiTag: '✦ 이 문맥에서의 AI',
       retryRequest: '요청 다시 시도',
       aiSettingsTitle: 'LLM 설정',
-      aiSettingsAria: 'LLM 설정 열기'
+      aiSettingsAria: 'LLM 설정 열기',
+      speakOriginal: '원본을 소리내어 읽으십시오',
+      speakTranslation: '번역본을 소리내어 읽으십시오',
+      autoSpeakOriginalOn: '원본의 자동 판독이 활성화 됩니다',
+      autoSpeakOriginalOff: '원본의 자동 판독이 비활성화 되었습니다',
+      autoSpeakTranslationOn: '번역의 자동 읽기가 활성화됩니다',
+      autoSpeakTranslationOff: '번역의 자동 읽기 비활성화'
     }, subtitleOverlay: {
       loading: '자막 불러오는 중…',
       errorPrefix: '오류',
@@ -3574,6 +3619,21 @@ export const ko: TranslationSchema = {
     wordsDescription: '단어를 문장과 함께 번역합니다. 번역이 더 정확하지만 더 느립니다.',
     segmentsTitle: '문맥이 있는 세그먼트',
     segmentsDescription: '세그먼트를 이웃 세그먼트와 함께 번역합니다. 번역이 더 정확하지만 더 느립니다.',
+  },
+  autoHint: {
+    title: '동적 힌트',
+    on: '동적 힌트가 활성화 되었습니다',
+    off: '동적 힌트는 비활성화 되었습니다',
+    description: '한 단어 가 자막 에서 활동 하게 되면, 번역 시트 가 열리고 그 단어 가 소리 내어 읽힌다. 이 단어는 소리 높게 읽혀지는 동안 비디오는 일시 중지됩니다.',
+    enable: '활성화 (자막의 💡 버튼도 이렇게 합니다)',
+    disabledNote: '동적 힌트는 비활성화 되었습니다. 섹션 헤더의 스위치 또는 자막 패널의 💡 버튼으로 활성화합니다.',
+    study: '학습 중인 단어',
+    new: '새로운 단어',
+    completed: '학습된 단어',
+    speakOriginal: '원본을 소리내어 읽으십시오',
+    speakTranslation: '번역본을 소리내어 읽으십시오',
+    speakAiHint: '인공지능 힌트를 크게 읽으십시오',
+    durationMs: '힌트 음성 없이 표시 시간, ms'
   },
   reviewCard: {
     title: '리뷰는 Slova가 성장하는 데 도움이 됩니다',

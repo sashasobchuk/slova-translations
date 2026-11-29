@@ -1008,7 +1008,12 @@ export const gu: TranslationSchema = {
         otherUsages: 'અન્ય ઉપયોગો',
         tatoeba: 'તાટોબા',
         tatoebaCount: 'ટાટોબાના ઉદાહરણોની સંખ્યા',
-        textExamplesCount: 'લખાણમાંથી ઉદાહરણોની સંખ્યા (સબટાઈટલ)'
+        textExamplesCount: 'લખાણમાંથી ઉદાહરણોની સંખ્યા (સબટાઈટલ)',
+        autoSpeakOriginal: 'મૂળ મોટેથી આપોઆપ વાંચો જ્યારે પોપઅપ ખોલે છે',
+        autoSpeakTranslation: 'તે લોડ પછી આપોઆપ અનુવાદ મોટેથી વાંચો',
+        autoSpeakAiHint: 'અનુવાદ પછી આપમેળે એઆઈ સંકેત મોટેથી વાંચો',
+        speechVolume: (percent: number) => `વાણી વોલ્યુમ: ${percent}%`,
+        speechVolumeA11y: 'ભાષણ વોલ્યુમ, %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const gu: TranslationSchema = {
           label: 'સ્વયંસંચાલિત સ્ક્રોલ રેઝ્યૂમે, એસ',
           hint: 'ઓટો-સ્ક્રોલ ફરીથી ચાલુ થાય તે પહેલાં સૂચિને સ્ક્રોલ કર્યા વિના કેટલી સેકંડ. 0  તેને ફરીથી ચાલુ કરશો નહીં',
           aria: 'સ્વયંસંચાલિત સ્ક્રોલ રેઝ્યૂમે, સેકંડ',
+        },
+        seekOnWordPopup: {
+          label: 'શબ્દ પર ક્લિક કરવામાં આવે ત્યારે વિડિઓને પાછું ખસેડો',
+          hint: 'જ્યારે ક્લિક મોટા અનુવાદ પોપઅપ ખોલે છેઃ શબ્દની શરૂઆતમાં (શબ્દ ટાઇમસ્ટેમ્પ્સ — વગર તેના સેગમેન્ટની શરૂઆતમાં) અથવા શબ્દ સાથેના સેગમેન્ટની શરૂઆતમાં. ગતિશીલ સંકેત વિડિઓને પાછળ ખસેડતું નથી',
+          off: 'પાછું લપેટી વગર',
+          word: 'શબ્દની શરૂઆતમાં',
+          segment: 'સેગમેન્ટની શરૂઆતમાં'
+        },
+        interactiveTranslation: {
+          label: 'ઇન્ટરેક્ટિવ અનુવાદ',
+          hint: 'અનુવાદમાં શબ્દો સ્થિતિ દ્વારા પ્રકાશિત કરવામાં આવે છે. એક શબ્દ પર ક્લિક કરવાથી પોપઅપ ખુલે છે (તમારી માતૃભાષામાં શબ્દ → તમે જે ભાષા શીખી રહ્યા છો તે ભાષા)'
+        },
+        blurOriginal: {
+          label: 'મૂળ સબટાઈટલ અસ્પષ્ટ કરો',
+          hint: 'મૂળ લખાણ અસ્પષ્ટ છે જ્યાં સુધી તમે તેને ક્લિક કરો'
+        },
+        blurTranslation: {
+          label: 'અનુવાદિત સબટાઈટલ અસ્પષ્ટ કરો',
+          hint: 'તમે તેને ક્લિક કરો ત્યાં સુધી અનુવાદિત લખાણ અસ્પષ્ટ છે'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const gu: TranslationSchema = {
         presetLabel: 'સેવા નમૂના',
         presetPlaceholder: 'ઢાંચો',
         presetLocal: (a) => `${a} (સ્થાનિક)`,
+        advanced: (model: string) => `અદ્યતન સેટિંગ્સ — ${model}`,
+        presetHints: {
+          local: 'સર્વર આ કમ્પ્યુટર પર ચાલવું જ જોઈએ. કોઈ API કી જરૂરી નથી.',
+          keyAt: (site: string) => `${site} પર API કી મેળવો.`,
+          openrouter: 'એક API કી વિવિધ કંપનીઓના મોડેલો માટે કામ કરે છે.',
+          anthropic: 'વિનંતીઓ OpenAI ના Anthropic સુસંગત API દ્વારા જાય છે.',
+          github: (scope: string, site: string) => `API કી ${scope} પરવાનગી (${site}) સાથે Personal Access Token છે.`,
+          cloudflare: (placeholder: string, site: string) => `અદ્યતન સેટિંગ્સમાં, તમારા એકાઉન્ટ ID (${site}) સાથે ${placeholder} ને URL માં બદલો. API કી એ API token છે જે Workers AI ની ઍક્સેસ ધરાવે છે.`,
+          runModel: (command: string) => `મોડેલ શરૂ કરોઃ ${command}`,
+          lmstudio: (port: number) => `Local Server (Developer ટેબ), પોર્ટ ${port} ચાલુ કરો. મોડેલ ડાઉનલોડ કરેલ મોડેલનું નામ છે.`,
+          llamacpp: (command: string, port: number) => `પ્રારંભ ${command} (પોર્ટ ${port}). કોઈપણ મોડેલ નામ કામ કરે છે.`,
+          jan: (port: number) => `Local API Server Jan (પોર્ટ ${port}) માં ચાલુ કરો. મોડેલ ડાઉનલોડ કરેલ મોડેલનું નામ છે.`,
+          customTitle: 'મેન્યુઅલ સેટઅપ',
+          custom: 'ખાલી પ્રીસેટઃ URL, મોડેલનું નામ અને API કી જાતે દાખલ કરો.'
+        },
         name: 'નામ',
         url: 'અંત બિંદુ URL',
         needsKey: 'API કી આવશ્યક છે',
@@ -1173,7 +1212,13 @@ export const gu: TranslationSchema = {
       aiTag: ' આ સંદર્ભમાં AI',
       retryRequest: 'પુનરાવર્તન વિનંતી',
       aiSettingsTitle: 'LLM સેટિંગ્સ',
-      aiSettingsAria: 'LLM સેટિંગ્સ ખોલો'
+      aiSettingsAria: 'LLM સેટિંગ્સ ખોલો',
+      speakOriginal: 'મૂળને મોટેથી વાંચો',
+      speakTranslation: 'અનુવાદને મોટેથી વાંચો',
+      autoSpeakOriginalOn: 'મૂળ સ્વયંસંચાલિત વાંચન સક્ષમ છે',
+      autoSpeakOriginalOff: 'મૂળ સ્વયંસંચાલિત વાંચન અક્ષમ છે',
+      autoSpeakTranslationOn: 'અનુવાદ આપોઆપ વાંચન સક્ષમ છે',
+      autoSpeakTranslationOff: 'અનુવાદ આપોઆપ વાંચન અક્ષમ છે'
     },
     subtitleOverlay: {
       loading: 'સબટાઈટલ લોડ કરી રહ્યું છે...',
@@ -3580,6 +3625,21 @@ export const gu: TranslationSchema = {
     wordsDescription: 'શબ્દને તેના વાક્ય સાથે અનુવાદિત કરવામાં આવે છે. અનુવાદ વધુ સચોટ છે, પરંતુ ધીમી છે.',
     segmentsTitle: 'સંદર્ભ સાથે સેગમેન્ટ્સ',
     segmentsDescription: 'સેગમેન્ટને પડોશી સેગમેન્ટ્સ સાથે મળીને અનુવાદિત કરવામાં આવે છે. અનુવાદ વધુ સચોટ છે, પરંતુ ધીમી છે.'
+  },
+  autoHint: {
+    title: 'ગતિશીલ સંકેત',
+    on: 'ગતિશીલ સંકેત સક્ષમ છે',
+    off: 'ગતિશીલ સંકેત અક્ષમ છે',
+    description: 'જ્યારે શબ્દ સબટાઈટલમાં સક્રિય થાય છે, ત્યારે અનુવાદ શીટ ખુલે છે અને શબ્દ મોટેથી વાંચવામાં આવે છે. આ શબ્દને મોટેથી વાંચવામાં આવે ત્યારે વિડીયો થોભે છે.',
+    enable: 'સક્ષમ કરો (સબટાઈટલ માં 💡 બટન પણ આ કરે છે)',
+    disabledNote: 'ગતિશીલ સંકેત અક્ષમ છે. તેને વિભાગ હેડરમાં સ્વીચ સાથે અથવા સબટાઈટલ પેનલમાં 💡 બટન સાથે સક્ષમ કરો.',
+    study: 'તમે શીખી રહ્યાં છો તે શબ્દો',
+    new: 'નવા શબ્દો',
+    completed: 'શીખ્યા શબ્દો',
+    speakOriginal: 'મૂળને મોટેથી વાંચો',
+    speakTranslation: 'અનુવાદને મોટેથી વાંચો',
+    speakAiHint: 'AI સંકેત મોટેથી વાંચો',
+    durationMs: 'ભાષણ વિના સંકેત પ્રદર્શન સમય, ms'
   },
   reviewCard: {
     title: 'તમારી સમીક્ષા મદદ કરે છે Slova વધવા',

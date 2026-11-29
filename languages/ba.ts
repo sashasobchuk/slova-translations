@@ -1008,7 +1008,12 @@ export const ba: TranslationSchema = {
         otherUsages: 'Башҡа ҡулланыуҙар',
         tatoeba: 'Татоэба',
         tatoebaCount: 'Tatoeba өлгөләре һаны',
-        textExamplesCount: 'Текстан миҫалдар һаны (субтитрҙар)'
+        textExamplesCount: 'Текстан миҫалдар һаны (субтитрҙар)',
+        autoSpeakOriginal: 'Яҡтыртҡыс асылғанда төп нөсхәне автоматик рәүештә уҡырға',
+        autoSpeakTranslation: 'Автоматик рәүештә тәржемә уҡырға, ул загружается һуң',
+        autoSpeakAiHint: 'Тәржемә ителгәндән һуң яһалма интеллект эстән генә уҡый',
+        speechVolume: (percent: number) => `Телмәр күләме: ${percent}%`,
+        speechVolumeA11y: 'Телмәр күләме, %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const ba: TranslationSchema = {
           label: 'Авто-йүгереү резюмеһы, s',
           hint: 'Автоматҡа күсереүҙе кире һүндерер алдынан исемлекте күсереп тормайынса нисә секунд. 0  уны кире ҡабыҙмағыҙ',
           aria: 'Авто-йүгереү резюмеһы, секунд',
+        },
+        seekOnWordPopup: {
+          label: 'Һүҙгә баҫҡанда видеоны кирегә күсереү',
+          hint: 'Ҡысҡырып, ҙур тәржемә ҡалҡып сыға: һүҙҙең башына (һүҙҙең ваҡыт тамғаһы булмаған — уның сегментының башына) йәки һүҙ менән сегменттың башына. Динамик һылтанма видеоны кирегә күсермәй',
+          off: 'Артҡа бороуһыҙ',
+          word: 'Һүҙҙең башына',
+          segment: 'Сегменттың башына тиклем'
+        },
+        interactiveTranslation: {
+          label: 'Интерактив тәржемә',
+          hint: 'Тәржемәләге һүҙҙәр статус буйынса һыҙыҡ өҫтөнә алына. Һүҙгә баҫып экраны асыла (туған телегеҙҙәге һүҙ → һеҙ өйрәнгән телдә)'
+        },
+        blurOriginal: {
+          label: 'Төп субтитрҙарҙы томалау',
+          hint: 'Төп нөсхә тексы һеҙ баҫҡанға тиклем томалана'
+        },
+        blurTranslation: {
+          label: 'Тәржемә ителгән субтитрҙарҙы томалау',
+          hint: 'Тәржемә тексы томалана, һеҙ уны клик'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const ba: TranslationSchema = {
         presetLabel: 'Хеҙмәт өлгөһө',
         presetPlaceholder: 'Ҡалып...',
         presetLocal: (a) => `${a} (урындағы)`,
+        advanced: (model: string) => `Алдынғы көйләүҙәр — ${model}`,
+        presetHints: {
+          local: 'Сервер был компьютерҙа эшләргә тейеш. API асҡысы кәрәкмәй.',
+          keyAt: (site: string) => `API асҡысын ${site} ала.`,
+          openrouter: 'Бер API асҡысы төрлө компаниялар моделе өсөн эшләй.',
+          anthropic: 'Һорауҙар OpenAI менән яраҡлы Anthropic API-һы аша үтә.',
+          github: (scope: string, site: string) => `API асҡысы - Personal Access Token менән ${scope} рөхсәте (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `Алдынғы көйләүҙәрҙә ${placeholder} URL ID (${site}) иҫәбегеҙ менән алмаштырығыҙ. API асҡысы булып API token тора, уның менән Workers AI ҡулланырға мөмкин.`,
+          runModel: (command: string) => `Моделде башлау: ${command}`,
+          lmstudio: (port: number) => `Local Server Developer төймәһен, ${port} портын ҡабыҙ. Модель - күсерелгән моделдең исеме.`,
+          llamacpp: (command: string, port: number) => `${command} (порт ${port}) башлау. Теләһә ниндәй модель исеме эшләй.`,
+          jan: (port: number) => `Local API Server Jan (порт ${port}) ҡабыҙырға. Модель - күсерелгән моделдең исеме.`,
+          customTitle: 'Ҡул менән көйләү',
+          custom: 'Буш көйләү: URL, модель исеме һәм API асҡысын үҙегеҙ индерегеҙ.'
+        },
         name: 'Исеме',
         url: 'Һуңғы нөктәнең URL адресы',
         needsKey: 'API асҡысы кәрәк',
@@ -1173,7 +1212,13 @@ export const ba: TranslationSchema = {
       aiTag: ' AI был контекста',
       retryRequest: 'Яңынан һынау үтенесе',
       aiSettingsTitle: 'LLM көйләүҙәр',
-      aiSettingsAria: 'LLM асыҡ көйләүҙәр'
+      aiSettingsAria: 'LLM асыҡ көйләүҙәр',
+      speakOriginal: 'Төп нөсхәне ҡысҡырып уҡыу',
+      speakTranslation: 'Тәржемәне ҡысҡырып уҡыу',
+      autoSpeakOriginalOn: 'Автомат рәүештә төп нөсхәне уҡыу мөмкинлеге бар',
+      autoSpeakOriginalOff: 'Оригиналдың автоматик уҡыуы һүндерелгән',
+      autoSpeakTranslationOn: 'Тәржемәнең автоматик уҡыу мөмкинлеге бар',
+      autoSpeakTranslationOff: 'Тәржемәнең автоматик уҡыуы һүндерелгән'
     },
     subtitleOverlay: {
       loading: 'Төп нөсхә:',
@@ -3580,6 +3625,21 @@ export const ba: TranslationSchema = {
     wordsDescription: 'Һүҙ һөйләм менән бергә тәржемә ителә. Тәржемә дөрөҫөрәк, әммә әкренерәк.',
     segmentsTitle: 'Контекстлы сегменттар',
     segmentsDescription: 'Сегмент күрше сегменттар менән бергә тәржемә ителә. Тәржемә дөрөҫөрәк, әммә әкренерәк.'
+  },
+  autoHint: {
+    title: 'Динамик күрһәткесе',
+    on: 'Динамик һылтанма индерелгән',
+    off: 'Динамик һылтанма һүндерелгән',
+    description: 'Берәй һүҙ субтитрҙа ҡулланыла башлағас, тәржемә бите асыла һәм һүҙ ҡысҡырып уҡыла. Был һүҙҙәрҙе ҡысҡырып уҡығанда, видео паузаға ҡуйыла.',
+    enable: 'Активация (субтитрҙарҙағы 💡 төймәһе лә шулай эшләй)',
+    disabledNote: 'Динамик һылтанма һүндерелгән. Был функцияны секция башындағы алмаштырыусы ярҙамында йәки субтитрҙар панелендәге 💡 төймәһе ярҙамында эшләтеп була.',
+    study: 'Һеҙ өйрәнгән һүҙҙәр',
+    new: 'Яңы һүҙҙәр',
+    completed: 'Өйрәнелгән һүҙҙәр',
+    speakOriginal: 'Төп нөсхәне ҡысҡырып уҡыу',
+    speakTranslation: 'Тәржемәне ҡысҡырып уҡыу',
+    speakAiHint: 'Ябай интеллектты ҡысҡырып уҡырға',
+    durationMs: 'Телһеҙ һылтанма күрһәтеү ваҡыты, мс'
   },
   reviewCard: {
     title: 'Рецензияғыҙ Slova үҫешенә ярҙам итә',

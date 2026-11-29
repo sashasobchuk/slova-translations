@@ -1008,7 +1008,12 @@ export const km: TranslationSchema = {
         otherUsages: 'ការប្រើប្រាស់ផ្សេងទៀត',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'ចំនួនឧទាហរណ៍របស់ Tatoeba',
-        textExamplesCount: 'ចំនួនឧទាហរណ៍ពីអត្ថបទ (subtitles)'
+        textExamplesCount: 'ចំនួនឧទាហរណ៍ពីអត្ថបទ (subtitles)',
+        autoSpeakOriginal: 'អានអក្សរដើមដោយស្វ័យប្រវត្តិនៅពេលដែល popup បានបើក',
+        autoSpeakTranslation: 'អានការបកប្រែឡើងវិញដោយស្វ័យប្រវត្តិបន្ទាប់ពីវា load',
+        autoSpeakAiHint: 'អានការណែនាំ AI ដោយស្វ័យប្រវត្តិបន្ទាប់ពីការបកប្រែ',
+        speechVolume: (percent: number) => `លំហូរសំឡេង: ${percent}%`,
+        speechVolumeA11y: 'ទំហំសំឡេង, %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const km: TranslationSchema = {
           label: 'សីតុណ្ហភាពអតិបរមា',
           hint: 'ប៉ុន្មាន វិនាទី ដោយ មិន បាន រើ បញ្ជី មុន ពេល ការ រើ ដោយ ស្វ័យ ប្រវត្តិ បើក ឡើង វិញ។ 0  កុំបើកវាឡើងវិញ',
           aria: 'ដំណើរការដោយស្វ័យប្រវត្តិ (Auto-scroll)',
+        },
+        seekOnWordPopup: {
+          label: 'បម្លែងវីដេអូទៅក្រោយនៅពេលដែលចុចលើពាក្យមួយ',
+          hint: 'នៅពេលដែលចុចបើកប៊ូតុងបកប្រែធំ: ទៅដល់ការចាប់ផ្តើមនៃពាក្យ (ដោយគ្មានពាក្យ timestamps — ទៅដល់ការចាប់ផ្តើមនៃផ្នែករបស់វា) ឬទៅដល់ការចាប់ផ្តើមនៃផ្នែកដែលមានពាក្យ។ សញ្ញាវិជ្ជមានមិនផ្លាស់ប្តូរវីដេអូទៅក្រោយទេ',
+          off: 'ដោយគ្មានការត្រលប់',
+          word: 'ដល់ដើមនៃពាក្យ',
+          segment: 'ដល់ការចាប់ផ្តើមនៃផ្នែក'
+        },
+        interactiveTranslation: {
+          label: 'ការបកប្រែទំនាក់ទំនង',
+          hint: 'ពាក្យនៅក្នុងការបកប្រែត្រូវបានលើកឡើងដោយស្ថានភាព។ ការចុចលើពាក្យមួយនឹងបើកបង្អួច (ពាក្យនៅក្នុងភាសាដើមរបស់អ្នក → ភាសាដែលអ្នកកំពុងរៀន)'
+        },
+        blurOriginal: {
+          label: 'Blur នាមត្រកូលដើម',
+          hint: 'អត្ថបទដើមមិនច្បាស់រហូតដល់អ្នកចុចវា'
+        },
+        blurTranslation: {
+          label: 'Blur ការបកប្រែ subtitles',
+          hint: 'អត្ថបទដែលបកប្រែត្រូវបាន blurred រហូតដល់អ្នកចុចវា'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const km: TranslationSchema = {
         presetLabel: 'គំរូសេវាកម្ម',
         presetPlaceholder: 'គំរូ...',
         presetLocal: (a) => `${a} (ក្នុងស្រុក)`,
+        advanced: (model: string) => `ការកំណត់អតិបរមា — ${model}`,
+        presetHints: {
+          local: 'សេវាកម្មត្រូវដំណើរការនៅលើកុំព្យូទ័រនេះ។ គ្មានគន្លឹះ API ត្រូវការទេ។',
+          keyAt: (site: string) => `ទទួលយកគន្លឹះ API នៅ ${site}.`,
+          openrouter: 'គន្លឹះ API មួយ ធ្វើការ សម្រាប់ ម៉ូដែល ពី ក្រុមហ៊ុន ផ្សេងៗ ។',
+          anthropic: 'ការស្នើសុំបានឆ្លងកាត់ API ដែលស្របគ្នាជាមួយ OpenAI របស់ Anthropic.',
+          github: (scope: string, site: string) => `គន្លឹះ API គឺជា Personal Access Token ដែលមានសិទ្ធិ ${scope} (${site}) ។`,
+          cloudflare: (placeholder: string, site: string) => `នៅ ក្នុង ការ កំណត់ ទំនើប សូម ជំនួស ${placeholder} នៅ ក្នុង URL ដោយ គណនី របស់ អ្នក ID (${site}) ។ គន្លឹះ API គឺជា API token ដែលអាចចូលទៅកាន់ Workers AI ។`,
+          runModel: (command: string) => `ចាប់ផ្តើមគំរូ: ${command}`,
+          lmstudio: (port: number) => `បើក Local Server (ការ Developer tab), port ${port} ។ ម៉ូដែលគឺជាឈ្មោះនៃម៉ូដែលដែលត្រូវបានទាញយក។`,
+          llamacpp: (command: string, port: number) => `ចាប់ផ្តើម ${command} (កំពង់ផែ ${port}) ។ ឈ្មោះម៉ូដែលណាមួយក៏អាចប្រើបាន។`,
+          jan: (port: number) => `បើក Local API Server ក្នុង Jan (កំពង់ផែ ${port}) ។ ម៉ូដែលគឺជាឈ្មោះនៃម៉ូដែលដែលត្រូវបានទាញយក។`,
+          customTitle: 'ការរៀបចំដោយដៃ',
+          custom: 'ការកំណត់មុនដោយឥតគិតថ្លៃ: បញ្ចូល URL, ឈ្មោះម៉ូដែលនិងគន្លឹះ API ដោយខ្លួនឯង។'
+        },
         name: 'ឈ្មោះ',
         url: 'URL នៃចំណុចចុងក្រោយ',
         needsKey: 'ត្រូវការគន្លឹះ API',
@@ -1173,7 +1212,13 @@ export const km: TranslationSchema = {
       aiTag: ' AI ក្នុងបរិបទនេះ',
       retryRequest: 'ការស្នើសុំសាកល្បងឡើងវិញ',
       aiSettingsTitle: 'LLM ការកំណត់',
-      aiSettingsAria: 'LLM ការកំណត់បើក'
+      aiSettingsAria: 'LLM ការកំណត់បើក',
+      speakOriginal: 'អានអក្សរដើមចេញ',
+      speakTranslation: 'អានការបកប្រែឡើង',
+      autoSpeakOriginalOn: 'ការអានអក្សរដើមដោយស្វ័យប្រវត្តិត្រូវបានបើក',
+      autoSpeakOriginalOff: 'ការអានអក្សរដើមដោយស្វ័យប្រវត្តិត្រូវបានបិទ',
+      autoSpeakTranslationOn: 'ការអានដោយស្វ័យប្រវត្តិនៃការបកប្រែត្រូវបានអនុញ្ញាត',
+      autoSpeakTranslationOff: 'ការអានដោយស្វ័យប្រវត្តិនៃការបកប្រែត្រូវបាន disabled'
     },
     subtitleOverlay: {
       loading: 'បង្ហោះ Subtitles...',
@@ -3580,6 +3625,21 @@ export const km: TranslationSchema = {
     wordsDescription: 'ពាក្យ ត្រូវ បាន បក ប្រែ ជា មួយ នឹង ឃ្លា របស់ វា។ ការបកប្រែគឺត្រឹមត្រូវជាង ប៉ុន្តែយឺតជាង។',
     segmentsTitle: 'ផ្នែកដែលមានប្រព័ន្ធ',
     segmentsDescription: 'ផ្នែកនេះត្រូវបានបកប្រែរួមជាមួយ ផ្នែកជិតខាង។ ការបកប្រែគឺត្រឹមត្រូវជាង ប៉ុន្តែយឺតជាង។'
+  },
+  autoHint: {
+    title: 'សញ្ញាវិជ្ជមាន',
+    on: 'ការណែនាំចលនាត្រូវបានអនុញ្ញាត',
+    off: 'សញ្ញាវិជ្ជមានត្រូវបានបិទ',
+    description: 'ពេល ដែល ពាក្យ មួយ ក្លាយ ជា សកម្ម នៅ ក្នុង ចំណង ជើង ភាសា អង់គ្លេស សន្លឹក បក ប្រែ ត្រូវ បាន បើក ចំហ ហើយ ពាក្យ នោះ ត្រូវ បាន អាន ឡើង។ វីដេអូត្រូវបានផ្អាកខណៈពេលដែលពាក្យត្រូវបានអានយ៉ាងខ្លាំង។',
+    enable: 'អនុញ្ញាត (ប៊ូតុង 💡 នៅ ក្នុង ចំណង ជើង ក៏ ធ្វើ ការ នេះ ដែរ)',
+    disabledNote: 'សញ្ញាវិជ្ជមានត្រូវបានបិទ។ អនុញ្ញាតឱ្យវាដោយការផ្លាស់ប្តូរនៅក្នុងចំណងជើងផ្នែកឬដោយប៊ូតុង 💡 នៅក្នុងបន្ទាត់ចំណងជើង។',
+    study: 'ពាក្យដែលអ្នកកំពុងរៀន',
+    new: 'ពាក្យថ្មីៗ',
+    completed: 'ពាក្យដែលរៀន',
+    speakOriginal: 'អានអក្សរដើមចេញ',
+    speakTranslation: 'អានការបកប្រែឡើង',
+    speakAiHint: 'សូមអានការណែនាំ AI ចេញជាសំឡេង',
+    durationMs: 'Hint បង្ហាញពេលវេលាដោយគ្មានការនិយាយ, ms'
   },
   reviewCard: {
     title: 'ការពិនិត្យមើលរបស់អ្នកជួយអោយ Slova រីកចម្រើន',

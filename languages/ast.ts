@@ -1008,7 +1008,12 @@ export const ast: TranslationSchema = {
         otherUsages: 'Otros usos',
         tatoeba: 'Tatoeba (inglés)',
         tatoebaCount: 'Númberu d\'exemplos de Tatoeba',
-        textExamplesCount: 'Númberu d\'exemplos de testu (subtítulos)'
+        textExamplesCount: 'Númberu d\'exemplos de testu (subtítulos)',
+        autoSpeakOriginal: 'Llueu\'l orixinal en voz alta automáticamente cuando s\'abre la ventana emergente',
+        autoSpeakTranslation: 'Ver la traducción en voz alta automáticamente dempués de cargar',
+        autoSpeakAiHint: 'L\'alerta d\'IA lleer en voz alta automáticamente dempués de la traducción',
+        speechVolume: (percent: number) => `El volume del soníu: ${percent}%`,
+        speechVolumeA11y: 'Volumenu del soníu, %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const ast: TranslationSchema = {
           label: 'Resumen de desplazamientu automáticu, s',
           hint: 'Cuántos segundos ensin desplazar la llista antes de que\'l desplazamientu automáticu vuelva activase. 0  nun lo vuelva a encender',
           aria: 'Resumen de desplazamientu automáticu, segundos',
+        },
+        seekOnWordPopup: {
+          label: 'Mueve\'l vídeu al revés cuando se fai clic nuna palabra',
+          hint: 'Cuando un clic abre la gran ventana de traducción: al entamu de la palabra (sin marca de tiempu de la palabra — al entamu del so segmentu) o al entamu del segmentu cola palabra. La suxerencia dinámica nun mueve\'l vídeu escontra atrás',
+          off: 'Sin rebobináu',
+          word: 'Al empiezu de la palabra',
+          segment: 'Al empiezu del segmentu'
+        },
+        interactiveTranslation: {
+          label: 'Traducción interactiva',
+          hint: 'Les palabres de la traducción destaquen por estatus. Si fai clic nuna palabra abrirá una ventana (palabra na so llingua materna → llingua que ta aprendiendo)'
+        },
+        blurOriginal: {
+          label: 'Diluyir los subtítulos orixinales',
+          hint: 'El testu orixinal ta desdibuxáu hasta que se fai clic'
+        },
+        blurTranslation: {
+          label: 'Blur los subtítulos traducíos',
+          hint: 'El testu traducíu ye borrosa hasta que fai clic nel'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const ast: TranslationSchema = {
         presetLabel: 'Modelu de serviciu',
         presetPlaceholder: 'La plantilla...',
         presetLocal: (a) => `${a} (local)`,
+        advanced: (model: string) => `Establecencia avanzada — ${model}`,
+        presetHints: {
+          local: 'El servidor tien de funcionar nesta computadora. Nun se precisa clave API.',
+          keyAt: (site: string) => `Obtener la clave API en ${site}.`,
+          openrouter: 'Una clave d\'API funciona pa modelos de distintes empreses.',
+          anthropic: 'Les solicitúes pasen pola API compatible con OpenAI de Anthropic.',
+          github: (scope: string, site: string) => `La clave API ye un Personal Access Token col permisu ${scope} (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `Na configuración avanzada, sustituya ${placeholder} na URL col to cuenta ID (${site}). La clave API ye un API token con accesu a Workers AI.`,
+          runModel: (command: string) => `Empezar el modelu: ${command}`,
+          lmstudio: (port: number) => `Encendi Local Server (la pestaña Developer), puertu ${port}. El modelu ye'l nome d'un modelu descargáu.`,
+          llamacpp: (command: string, port: number) => `Empezar ${command} (puertu ${port}). Cualquier nome de modelu sirve.`,
+          jan: (port: number) => `Encendi Local API Server en Jan (puertu ${port}). El modelu ye'l nome d'un modelu descargáu.`,
+          customTitle: 'Configuración manual',
+          custom: 'El prefixu vacío: introduz el URL, el nome del modelu y la clave de la API.'
+        },
         name: 'El nome',
         url: 'URL del puntu final',
         needsKey: 'Requerir clave API',
@@ -1173,7 +1212,13 @@ export const ast: TranslationSchema = {
       aiTag: ' La IA n\'esti contestu',
       retryRequest: 'Solicitú de reintentu',
       aiSettingsTitle: 'LLM configuración',
-      aiSettingsAria: 'Establecimientos abiertos LLM'
+      aiSettingsAria: 'Establecimientos abiertos LLM',
+      speakOriginal: 'Lleer el orixinal en voz alta',
+      speakTranslation: 'Lleer la traducción en voz alta',
+      autoSpeakOriginalOn: 'La llectura automática del orixinal ta habilitada',
+      autoSpeakOriginalOff: 'La llectura automática del orixinal ta desactivada',
+      autoSpeakTranslationOn: 'La llectura automática de la traducción ta habilitada',
+      autoSpeakTranslationOff: 'La llectura automática de la traducción ta desactivada'
     },
     subtitleOverlay: {
       loading: 'Cargando subtítulos...',
@@ -3580,6 +3625,21 @@ export const ast: TranslationSchema = {
     wordsDescription: 'La palabra traduzse xuntu cola so frase. La traducción ye más precisa, pero más lenta.',
     segmentsTitle: 'Segmentos col contestu',
     segmentsDescription: 'El segmentu traduzse xuntu colos segmentos vecinos. La traducción ye más precisa, pero más lenta.'
+  },
+  autoHint: {
+    title: 'Indicación dinámica',
+    on: 'La suxerencia dinámica ta activada',
+    off: 'La pista dinámica ta desactivada',
+    description: 'Cuando una palabra ye activa nos subtítulos, la páxina de traducción abre y la palabra ye lleida en voz alta. El videu fai una pausa mientres la palabra ye lleida en voz alta.',
+    enable: 'Activar (el botón 💡 nos subtítulos tamién fai esto)',
+    disabledNote: 'La pista dinámica ta desactivada. La so actividá ye posible col interruptor nel cabezaleru de la sección o col botón 💡 nel panel de subtítulos.',
+    study: 'Les palabres que tán aprendiendo',
+    new: 'Nueves palabres',
+    completed: 'Les palabres aprendíes',
+    speakOriginal: 'Lleer el orixinal en voz alta',
+    speakTranslation: 'Lleer la traducción en voz alta',
+    speakAiHint: 'Llueu la pista de la IA en voz alta',
+    durationMs: 'El tiempu de visualización de la pista ensin falar, ms'
   },
   reviewCard: {
     title: 'La to revisión ayuda a Slova a crecer',

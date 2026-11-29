@@ -1020,7 +1020,12 @@ export const ja: TranslationSchema = {
         otherUsages: 'その他の用途',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Tatoebaの例の数',
-        textExamplesCount: 'テキスト（字幕）からの例文の数'
+        textExamplesCount: 'テキスト（字幕）からの例文の数',
+        autoSpeakOriginal: 'ポップアップを開くときに,オリジナルを声に出して読みます',
+        autoSpeakTranslation: '翻訳を読み上げると自動的に読み上げます',
+        autoSpeakAiHint: '翻訳後に自動でAIヒントを大声で読む',
+        speechVolume: (percent: number) => `音量: ${percent}%`,
+        speechVolumeA11y: '音声量 %'
       },
       appearance: {
         presets: {
@@ -1099,6 +1104,25 @@ export const ja: TranslationSchema = {
           label: '自動スクロールの再開（秒）',
           hint: 'リストをスクロールしない状態が何秒続いたら自動スクロールを再開するか。0 は再開しない',
           aria: '自動スクロールの再開、秒',
+        },
+        seekOnWordPopup: {
+          label: '単語がクリックされたときにビデオを戻します',
+          hint: 'クリックすると,大きな翻訳ポップアップが開きます. 単語の開始 (単語のタイムスタンプ — 単語の開始) または単語のセクションの開始. ダイナミックヒントはビデオを後ろに移動しません',
+          off: '巻き戻さない',
+          word: 'この言葉の始まりに',
+          segment: 'セグメントの開始まで'
+        },
+        interactiveTranslation: {
+          label: 'インタラクティブ翻訳',
+          hint: '翻訳の単語は地位によって強調されています. 単語をクリックするとポップアップが表示されます (母国語の単語 → 学習中の言語)'
+        },
+        blurOriginal: {
+          label: 'オリジナルの字幕をぼやけ',
+          hint: 'オリジナルテキストは,それをクリックするまでぼやけています'
+        },
+        blurTranslation: {
+          label: '翻訳された字幕をぼやけ',
+          hint: 'あなたはそれをクリックするまで 翻訳されたテキストはぼやけています'
         }
       },
       llmApi: {
@@ -1110,6 +1134,21 @@ export const ja: TranslationSchema = {
         presetLabel: 'サービスのテンプレート',
         presetPlaceholder: 'テンプレート…',
         presetLocal: (a) => `${a}（ローカル）`,
+        advanced: (model: string) => `— ${model} のアドバンスト設定`,
+        presetHints: {
+          local: 'サーバは,このコンピュータで実行されなければなりません. APIキーは必要ありません.',
+          keyAt: (site: string) => `${site} でAPIキーを取得します.`,
+          openrouter: '1つのAPIキーは,異なる会社のモデルに対応します.',
+          anthropic: 'Anthropic の OpenAI 互換の API を介してリクエストが行われます.',
+          github: (scope: string, site: string) => `API キーは Personal Access Token で ${scope} の権限 (${site}) がある.`,
+          cloudflare: (placeholder: string, site: string) => `URL の ${placeholder} をあなたのアカウント ID (${site}) で置き換えます. APIキーは API token で Workers AI にアクセスできます.`,
+          runModel: (command: string) => `モデルを起動する: ${command}`,
+          lmstudio: (port: number) => `Local Server (Developerタブ) を開き,ポート ${port} を開きます. ダウンロードしたモデルの名前です.`,
+          llamacpp: (command: string, port: number) => `${command} (ポート ${port}) を開始します. モデル名なら何でもいい`,
+          jan: (port: number) => `Local API Server を Jan (ポート ${port}) でオンにします. ダウンロードしたモデルの名前です.`,
+          customTitle: '手動で設定する',
+          custom: '空のプリセット: URL,モデル名,APIキーを自分で入力します.'
+        },
         name: '名前',
         url: 'エンドポイントURL',
         needsKey: 'APIキーが必要',
@@ -1186,7 +1225,13 @@ export const ja: TranslationSchema = {
       aiTag: '✦ この文脈でのAI',
       retryRequest: 'リクエストを再試行',
       aiSettingsTitle: 'LLM設定',
-      aiSettingsAria: 'LLM設定を開く'
+      aiSettingsAria: 'LLM設定を開く',
+      speakOriginal: 'オリジナルを声に出して読む',
+      speakTranslation: '翻訳を声に出して読む',
+      autoSpeakOriginalOn: 'オリジナルの自動読み取りが有効です',
+      autoSpeakOriginalOff: 'オリジナルの自動読み取りは無効です',
+      autoSpeakTranslationOn: '翻訳の自動読み込みが有効です',
+      autoSpeakTranslationOff: '翻訳の自動読み取りは無効です'
     },
     subtitleOverlay: {
       loading: '字幕を読み込み中…',
@@ -3585,6 +3630,21 @@ export const ja: TranslationSchema = {
     wordsDescription: '単語を文と一緒に翻訳します。訳は正確になりますが、遅くなります。',
     segmentsTitle: '文脈付きのセグメント',
     segmentsDescription: 'セグメントを隣のセグメントと一緒に翻訳します。訳は正確になりますが、遅くなります。',
+  },
+  autoHint: {
+    title: 'ダイナミックなヒント',
+    on: 'ダイナミックヒントは有効です',
+    off: 'ダイナミックヒントは無効です',
+    description: '字幕で単語が活性化すると 翻訳シートが開き その単語が読み上げられます ビデオは一時停止され,その言葉が大声で読まれます.',
+    enable: '💡 ボタンはこれを有効にします',
+    disabledNote: 'ダイナミックヒントは無効です. セクションヘッダのスイッチまたは字幕パネルの 💡 ボタンで有効にします.',
+    study: '学習している言葉',
+    new: '新しい言葉',
+    completed: '学習した言葉',
+    speakOriginal: 'オリジナルを声に出して読む',
+    speakTranslation: '翻訳を声に出して読む',
+    speakAiHint: 'AIのヒントを大声で読む',
+    durationMs: 'ヒント スピーチなしの表示時間, ms'
   },
   reviewCard: {
     title: 'あなたのレビューがSlovaの成長を支えます',

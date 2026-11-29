@@ -1021,7 +1021,12 @@ export const mr: TranslationSchema = {
         otherUsages: 'इतर वापर',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Tatoeba उदाहरणांची संख्या',
-        textExamplesCount: 'मजकूर (सबटायटल) मधील उदाहरणांची संख्या'
+        textExamplesCount: 'मजकूर (सबटायटल) मधील उदाहरणांची संख्या',
+        autoSpeakOriginal: 'मूळ मोठ्याने वाचा आपोआप पॉपअप उघडते तेव्हा',
+        autoSpeakTranslation: 'भाषांतर लोड झाल्यानंतर स्वयंचलितपणे मोठ्याने वाचा',
+        autoSpeakAiHint: 'भाषांतरानंतर एआय इशारा मोठ्याने स्वयंचलितपणे वाचा',
+        speechVolume: (percent: number) => `भाषण व्हॉल्यूम: ${percent}%`,
+        speechVolumeA11y: 'भाषणाचा आवाज, %'
       },
       appearance: {
         presets: {
@@ -1100,6 +1105,25 @@ export const mr: TranslationSchema = {
           label: 'ऑटो-स्क्रोल पुन्हा सुरू, से',
           hint: 'यादी स्क्रोल न करता किती सेकंदांनंतर ऑटो-स्क्रोल पुन्हा चालू होईल. 0 — चालू करू नका',
           aria: 'ऑटो-स्क्रोल पुन्हा सुरू, सेकंद',
+        },
+        seekOnWordPopup: {
+          label: 'जेव्हा एखादा शब्द क्लिक केला जातो तेव्हा व्हिडिओ परत हलवा',
+          hint: 'जेव्हा क्लिक मोठे भाषांतर पॉपअप उघडते: शब्दाच्या सुरूवातीस (शब्द टाइमस्टॅम्प्स — त्याच्या विभागाच्या सुरूवातीस) किंवा शब्दासह विभागाच्या सुरूवातीस. डायनॅमिक इशारा व्हिडिओ परत हलवत नाही',
+          off: 'मागे वळविल्याशिवाय',
+          word: 'शब्दाच्या सुरुवातीला',
+          segment: 'सेगमेंटच्या सुरुवातीला'
+        },
+        interactiveTranslation: {
+          label: 'संवादात्मक भाषांतर',
+          hint: 'भाषांतरातील शब्द स्थितीनुसार अधोरेखित केले आहेत. एखाद्या शब्दावर क्लिक केल्याने पॉपअप उघडेल (आपल्या मूळ भाषेतील शब्द → आपण शिकत असलेली भाषा)'
+        },
+        blurOriginal: {
+          label: 'मूळ उपशीर्षके अस्पष्ट करा',
+          hint: 'आपण क्लिक करेपर्यंत मूळ मजकूर अस्पष्ट आहे'
+        },
+        blurTranslation: {
+          label: 'अनुवादित उपशीर्षके अस्पष्ट करा',
+          hint: 'आपण क्लिक करेपर्यंत अनुवादित मजकूर अस्पष्ट आहे'
         }
       },
       llmApi: {
@@ -1111,6 +1135,21 @@ export const mr: TranslationSchema = {
         presetLabel: 'सेवा टेम्पलेट',
         presetPlaceholder: 'टेम्पलेट…',
         presetLocal: (a) => `${a} (स्थानिक)`,
+        advanced: (model: string) => `प्रगत सेटिंग्ज — ${model}`,
+        presetHints: {
+          local: 'सर्व्हर या संगणकावर चालला पाहिजे. कोणत्याही API कीची आवश्यकता नाही.',
+          keyAt: (site: string) => `${site} वर API की मिळवा.`,
+          openrouter: 'एक एपीआय की वेगवेगळ्या कंपन्यांच्या मॉडेलसाठी काम करते.',
+          anthropic: 'विनंत्या OpenAI-सुसंगत API च्या Anthropic द्वारे जातात.',
+          github: (scope: string, site: string) => `एपीआय की एक Personal Access Token आहे ज्यामध्ये ${scope} परवानगी (${site}) आहे.`,
+          cloudflare: (placeholder: string, site: string) => `प्रगत सेटिंग्जमध्ये, ${placeholder} मध्ये आपल्या ID (${site}) खात्यासह URL पुनर्स्थित करा. एपीआय की एक API token आहे ज्यामध्ये Workers AI प्रवेश आहे.`,
+          runModel: (command: string) => `मॉडेल सुरू करा: ${command}`,
+          lmstudio: (port: number) => `Local Server (Developer टॅब), पोर्ट ${port} चालू करा. मॉडेल हे डाउनलोड केलेल्या मॉडेलचे नाव आहे.`,
+          llamacpp: (command: string, port: number) => `${command} (पोर्ट ${port}) सुरू करा. कोणतीही मॉडेल नाव काम करते.`,
+          jan: (port: number) => `Local API Server मध्ये Jan (पोर्ट ${port}) चालू करा. मॉडेल हे डाउनलोड केलेल्या मॉडेलचे नाव आहे.`,
+          customTitle: 'मॅन्युअल सेटअप',
+          custom: 'रिक्त प्रीसेट: URL, मॉडेलचे नाव आणि API की स्वतः प्रविष्ट करा.'
+        },
         name: 'नाव',
         url: 'एंडपॉइंट URL',
         needsKey: 'API की आवश्यक',
@@ -1187,7 +1226,13 @@ export const mr: TranslationSchema = {
       aiTag: '✦ या संदर्भातील AI',
       retryRequest: 'विनंती पुन्हा करा',
       aiSettingsTitle: 'LLM सेटिंग्ज',
-      aiSettingsAria: 'LLM सेटिंग्ज उघडा'
+      aiSettingsAria: 'LLM सेटिंग्ज उघडा',
+      speakOriginal: 'मूळ वाचून ऐका',
+      speakTranslation: 'भाषांतर मोठ्याने वाचा',
+      autoSpeakOriginalOn: 'मूळचे स्वयंचलित वाचन सक्षम आहे',
+      autoSpeakOriginalOff: 'मूळचे स्वयंचलित वाचन अक्षम आहे',
+      autoSpeakTranslationOn: 'भाषांतर स्वयंचलित वाचन सक्षम आहे',
+      autoSpeakTranslationOff: 'भाषांतर स्वयंचलित वाचन अक्षम आहे'
     }, subtitleOverlay: {
       loading: 'उपशीर्षके लोड होत आहेत…',
       errorPrefix: 'त्रुटी',
@@ -3585,6 +3630,21 @@ export const mr: TranslationSchema = {
     wordsDescription: 'शब्दाचे भाषांतर वाक्यासह केले जाते. भाषांतर अधिक अचूक, पण हळू.',
     segmentsTitle: 'संदर्भासह विभाग',
     segmentsDescription: 'विभागाचे भाषांतर शेजारच्या विभागांसह केले जाते. भाषांतर अधिक अचूक, पण हळू.',
+  },
+  autoHint: {
+    title: 'गतिमान इशारा',
+    on: 'डायनॅमिक इशारा सक्षम आहे',
+    off: 'डायनॅमिक इशारा अक्षम आहे',
+    description: 'जेव्हा एखादा शब्द उपशीर्षकात सक्रिय होतो, तेव्हा भाषांतर पत्रक उघडते आणि शब्द मोठ्याने वाचला जातो. हा शब्द मोठ्याने वाचला जात असताना व्हिडिओ थांबवला जातो.',
+    enable: 'सक्षम करा (उपशीर्षकांमधील 💡 बटण देखील हे करते)',
+    disabledNote: 'डायनॅमिक इशारा अक्षम केला आहे. अनुभाग शीर्षलेखातील स्विचद्वारे किंवा उपशीर्षक पॅनेलमधील 💡 बटणाद्वारे ते सक्षम करा.',
+    study: 'आपण शिकत असलेले शब्द',
+    new: 'नवीन शब्द',
+    completed: 'शिकलेले शब्द',
+    speakOriginal: 'मूळ वाचून ऐका',
+    speakTranslation: 'भाषांतर मोठ्याने वाचा',
+    speakAiHint: 'एआय इशारा मोठ्याने वाचा',
+    durationMs: 'भाषणाशिवाय इशारा प्रदर्शित वेळ, ms'
   },
   reviewCard: {
     title: 'तुमचे पुनरावलोकन Slova ला वाढण्यास मदत करते',

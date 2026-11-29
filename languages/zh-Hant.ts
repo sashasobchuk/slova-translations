@@ -1022,7 +1022,12 @@ export const zhHant: TranslationSchema = {
         otherUsages: '其他用法',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Tatoeba示例數',
-        textExamplesCount: '來自文字（字幕）的例句數量'
+        textExamplesCount: '來自文字（字幕）的例句數量',
+        autoSpeakOriginal: '當彈出窗口打開時自動大聲讀出原始內容',
+        autoSpeakTranslation: '自動大聲閱讀翻譯後, 它是負載',
+        autoSpeakAiHint: '在翻譯後自動大聲閱讀人工智能提示',
+        speechVolume: (percent: number) => `語言音量: ${percent}%`,
+        speechVolumeA11y: '語言音量,'
       },
       appearance: {
         presets: {
@@ -1101,6 +1106,25 @@ export const zhHant: TranslationSchema = {
           label: '自動捲動恢復（秒）',
           hint: '清單多少秒未捲動後重新開啟自動捲動。0 表示不重新開啟',
           aria: '自動捲動恢復，秒',
+        },
+        seekOnWordPopup: {
+          label: '點擊某個詞後將影片移至後方',
+          hint: '打開大翻譯彈出窗口:到字的開始 (沒有字的時間—到其段的開始) 或到字的段的開始. 動態提示不會將影片移動回來',
+          off: '沒有回',
+          word: '在這個詞的開始',
+          segment: '這段路段的開始'
+        },
+        interactiveTranslation: {
+          label: '互動翻譯',
+          hint: '翻譯中的單詞按狀態強調. 點擊一個字會打開一個彈出窗口 (用您的母語→您正在學習的語言的字)'
+        },
+        blurOriginal: {
+          label: '模糊原始字幕',
+          hint: '在您點擊它之前, 原始文字會模糊'
+        },
+        blurTranslation: {
+          label: '模糊翻譯的字幕',
+          hint: '在您點擊它之前, 翻譯的文字是模糊的'
         }
       },
       llmApi: {
@@ -1112,6 +1136,21 @@ export const zhHant: TranslationSchema = {
         presetLabel: '服務範本',
         presetPlaceholder: '範本…',
         presetLocal: (a) => `${a}（本機）`,
+        advanced: (model: string) => `進階設定 — ${model}`,
+        presetHints: {
+          local: '伺服器必須在這台電腦上運行. 不需要任何API密碼.',
+          keyAt: (site: string) => `在 ${site} 取得API鍵.`,
+          openrouter: '一個API鍵適用於不同公司的模型.',
+          anthropic: '要求會透過 OpenAI 兼容的API Anthropic.',
+          github: (scope: string, site: string) => `這個API鍵是Personal Access Token與${scope}權限 (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `在進階設定中, 將 ${placeholder} 在 URL 中替換為您的帳號 ID (${site}). 這個API鍵是一個 API token 能夠訪問 Workers AI.`,
+          runModel: (command: string) => `開始模型: ${command}`,
+          lmstudio: (port: number) => `打開 Local Server (該 Developer 標籤) 端口 ${port}. 這個模型是下載的模型名稱.`,
+          llamacpp: (command: string, port: number) => `開始${command} (端口${port}). 任何名稱都適用.`,
+          jan: (port: number) => `在 Jan (端口 ${port}) 中開啟 Local API Server. 這個模型是下載的模型名稱.`,
+          customTitle: '手動設置',
+          custom: '必須自己輸入 URL,機型名稱和API鍵.'
+        },
         name: '名稱',
         url: '端點 URL',
         needsKey: '需要 API 金鑰',
@@ -1187,7 +1226,13 @@ export const zhHant: TranslationSchema = {
       aiTag: '✦ 此語境下的 AI',
       retryRequest: '重試請求',
       aiSettingsTitle: 'LLM 設定',
-      aiSettingsAria: '開啟 LLM 設定'
+      aiSettingsAria: '開啟 LLM 設定',
+      speakOriginal: '請大聲閱讀原始版本',
+      speakTranslation: '請大聲閱讀翻譯',
+      autoSpeakOriginalOn: '已啟用自動閱讀原件',
+      autoSpeakOriginalOff: '沒有自動閱讀原件功能',
+      autoSpeakTranslationOn: '已啟用自動閱讀翻譯',
+      autoSpeakTranslationOff: '沒有自動閱讀翻譯'
     },
     subtitleOverlay: {
       loading: '正在載入字幕…',
@@ -3586,6 +3631,21 @@ export const zhHant: TranslationSchema = {
     wordsDescription: '單字會連同句子一起翻譯。翻譯更準確，但更慢。',
     segmentsTitle: '含上下文的片段',
     segmentsDescription: '片段會連同相鄰片段一起翻譯。翻譯更準確，但更慢。',
+  },
+  autoHint: {
+    title: '動態提示',
+    on: '動態提示已啟用',
+    off: '動態提示已關閉',
+    description: '翻譯頁面會打開, 這個字便會被大聲閱讀. 影片會暫停,',
+    enable: '啟用 (字幕中的 💡 按也可以啟用)',
+    disabledNote: '動態提示已關閉. 或使用字幕面板中的 💡 按.',
+    study: '你正在學習的詞語',
+    new: '新的語言',
+    completed: '學到的語言',
+    speakOriginal: '請大聲閱讀原始版本',
+    speakTranslation: '請大聲閱讀翻譯',
+    speakAiHint: '請大聲閱讀人工智能提示',
+    durationMs: '沒有語言的提示顯示時間,'
   },
   reviewCard: {
     title: '您的評價能幫助 Slova 成長',

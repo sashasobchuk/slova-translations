@@ -1008,7 +1008,12 @@ export const mt: TranslationSchema = {
         otherUsages: 'Użi oħra',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Numru ta\' eżempji ta\' Tatoeba',
-        textExamplesCount: 'In-numru ta\' eżempji mit-test (sottotitli)'
+        textExamplesCount: 'In-numru ta\' eżempji mit-test (sottotitli)',
+        autoSpeakOriginal: 'Aqra l-oriġinali bil-vuċi awtomatikament meta l- popup jinfetaħ',
+        autoSpeakTranslation: 'Aqra t-traduzzjoni bil-vuċi awtomatikament wara li titgħabba',
+        autoSpeakAiHint: 'Aqra l-ghid AI bil-vuċi awtomatikament wara t-traduzzjoni',
+        speechVolume: (percent: number) => `Il-volum tal-kelma: ${percent}%`,
+        speechVolumeA11y: 'Il-volum tal-kelma, %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const mt: TranslationSchema = {
           label: 'Resume awtomatikament imdawwar, s',
           hint: 'Kemm sekondi mingħajr ma taqleb il-lista qabel ma l-awto-qlib jerġa\' jinxtegħel. 0  ma jdawwarx lura',
           aria: 'Ir-reżistenza tal-iskrollar awtomatiku, sekondi',
+        },
+        seekOnWordPopup: {
+          label: 'Iċċaqlaq il- vidjo lura meta kelma tkun ikklikkat',
+          hint: 'Meta tikklikkja tiftaħ popup tat-traduzzjoni kbira: għall-bidu tal-kelma (mingħajr timestamps kelma — għall-bidu tas-segment tagħha) jew għall-bidu tas-segment bil-kelma. Il-parir dinamiku ma jimxix il-vidjo lura',
+          off: 'Mingħajr rebħa mill-ġdid',
+          word: 'Għall-bidu tal-kelma',
+          segment: 'Sa l-bidu tas-segment'
+        },
+        interactiveTranslation: {
+          label: 'Traduzzjoni interattiva',
+          hint: 'Il-kliem fit-traduzzjoni huma enfasizzati skont l-istatus. Jekk tikklikkja fuq kelma tiftaħ popup (kelma fil-lingwa nattiva tiegħek → lingwa li qed titgħallem)'
+        },
+        blurOriginal: {
+          label: 'Blur is-sottotitli oriġinali',
+          hint: 'It- test oriġinali huwa mċajpra sakemm inti ikklikkja fuqha'
+        },
+        blurTranslation: {
+          label: 'Blur is-sottotitli tradotti',
+          hint: 'It-test tradott huwa mċajpra sakemm inti tikklikkja fuqha'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const mt: TranslationSchema = {
         presetLabel: 'Mudell tas-servizz',
         presetPlaceholder: 'Mudell...',
         presetLocal: (a) => `${a} (lokali)`,
+        advanced: (model: string) => `Settings avvanzati — ${model}`,
+        presetHints: {
+          local: 'Is-server għandu jaħdem fuq dan il-kompjuter. M\'hemmx bżonn ta\' API key.',
+          keyAt: (site: string) => `Ikseb il-ċavetta tal-API f'${site}.`,
+          openrouter: 'Wieħed API key jaħdem għal mudelli minn kumpaniji differenti.',
+          anthropic: 'It-talbiet jgħaddu mill-API kompatibbli ma\' OpenAI ta\' Anthropic.',
+          github: (scope: string, site: string) => `L-API key hija Personal Access Token bil-permess ${scope} (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `Fis-settings avvanzati, ibdel ${placeholder} fil- URL mal-kont tiegħek ID (${site}). Il-key tal-API huwa API token b'aċċess għal Workers AI.`,
+          runModel: (command: string) => `Ibda l-mudell: ${command}`,
+          lmstudio: (port: number) => `Agħlaq Local Server (it-tab Developer), port ${port}. Il-mudell huwa l-isem ta' mudell imniżżel.`,
+          llamacpp: (command: string, port: number) => `Bidu ${command} (port ${port}). Kull isem ta' mudell jaħdem.`,
+          jan: (port: number) => `Agħlaq Local API Server f' Jan (port ${port}). Il-mudell huwa l-isem ta' mudell imniżżel.`,
+          customTitle: 'Settjar manwali',
+          custom: 'Preset vojt: daħħal il- URL, l-isem tal-mudell u l-API key int stess.'
+        },
         name: 'Isem',
         url: 'URL tal-punt tat-tmiem',
         needsKey: 'Ċavetta tal-API meħtieġa',
@@ -1173,7 +1212,13 @@ export const mt: TranslationSchema = {
       aiTag: ' AI f\'dan il-kuntest',
       retryRequest: 'Talba għal prova mill-ġdid',
       aiSettingsTitle: 'LLM settings',
-      aiSettingsAria: 'LLM settings miftuħa'
+      aiSettingsAria: 'LLM settings miftuħa',
+      speakOriginal: 'Aqra l-oriġinal bil-vuċi',
+      speakTranslation: 'Aqra t- traduzzjoni bil- leħen',
+      autoSpeakOriginalOn: 'Il-qari awtomatiku tal-oriġinal huwa attivat',
+      autoSpeakOriginalOff: 'Il-qari awtomatiku tal-oriġinal huwa diżattivat',
+      autoSpeakTranslationOn: 'Il-qari awtomatiku tat-traduzzjoni hija attivata',
+      autoSpeakTranslationOff: 'Qari awtomatiku tat-traduzzjoni hija diżattivata'
     },
     subtitleOverlay: {
       loading: 'Tgħabba s-sottotitli...',
@@ -3580,6 +3625,21 @@ export const mt: TranslationSchema = {
     wordsDescription: 'Il- kelma tiġi tradotta flimkien mas- sentenza tagħha. It- traduzzjoni hija iktar preċiża, imma iktar bil- mod.',
     segmentsTitle: 'Segmenti b\'kuntest',
     segmentsDescription: 'Is-segment jiġi tradott flimkien mas-segmenti ġirien. It- traduzzjoni hija iktar preċiża, imma iktar bil- mod.'
+  },
+  autoHint: {
+    title: 'Ħjiel dinamiku',
+    on: 'Is-sinjal dinamiku huwa attivat',
+    off: 'Il- ħjiel dinamiku huwa diżattivat',
+    description: 'Meta kelma ssir attiva fis- sottotitli, il- fuljett tat- traduzzjoni jinfetaħ u l- kelma tinqara b\'leħen għoli. Il- vidjow jitwaqqaf waqt li l- kelma tinqara b\'leħen għoli.',
+    enable: 'Enable (l-buttuna 💡 fis-sottotitli tagħmel dan ukoll)',
+    disabledNote: 'Il-kunċett dinamiku huwa diżattivat. Agħtih bil- swiċċ fl- intestatura tas- sezzjoni jew bil- buttuna 💡 fil- pannell tas- sottotitli.',
+    study: 'Kelmiet li qed titgħallem',
+    new: 'Kelmiet ġodda',
+    completed: 'Kelmiet mgħallma',
+    speakOriginal: 'Aqra l-oriġinal bil-vuċi',
+    speakTranslation: 'Aqra t- traduzzjoni bil- leħen',
+    speakAiHint: 'Aqra l-parir tal-IA b\'leħen għoli',
+    durationMs: 'Il-ħin tal-wiri tal-indikatur mingħajr kelma, ms'
   },
   reviewCard: {
     title: 'Ir-reviżjoni tiegħek tgħin lil Slova tikber',

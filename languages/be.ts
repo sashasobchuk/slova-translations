@@ -1008,7 +1008,12 @@ export const be: TranslationSchema = {
         otherUsages: 'Іншае выкарыстанне',
         tatoeba: 'Татоэба',
         tatoebaCount: 'Колькасць прыкладаў Tatoeba',
-        textExamplesCount: 'Колькасць прыкладаў з тэксту (субтытры)'
+        textExamplesCount: 'Колькасць прыкладаў з тэксту (субтытры)',
+        autoSpeakOriginal: 'Чытайце арыгінал услых аўтаматычна, калі ўсплывальнае акно адкрываецца',
+        autoSpeakTranslation: 'Чытайце пераклад гучна аўтаматычна пасля загрузкі',
+        autoSpeakAiHint: 'Чытайце AI намёк гучна аўтаматычна пасля перакладу',
+        speechVolume: (percent: number) => `Аб'ём прамовы: ${percent}%`,
+        speechVolumeA11y: 'Аб\'ём прамовы, %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const be: TranslationSchema = {
           label: 'Аўтаматычна пракруткі рэзюмэ, с',
           hint: 'Колькі секунд, не пракручваючы спіс, перш чым аўтаматычнае пракрутванне зноў уключыцца. 0  не ўключайце яго назад',
           aria: 'Аўтаматычнае пракрутванне рэзюмэ, секунды',
+        },
+        seekOnWordPopup: {
+          label: 'Перанесці відэа назад, калі націснуць слова',
+          hint: 'Калі клік адкрывае вялікі пераклад ўсплывальнае акно: да пачатку слова (без слова часовыя пазнакі — да пачатку яго сегмента) або да пачатку сегмента з словам. Дынамічны намёк не перамяшчае відэа назад',
+          off: 'Без перамоткі',
+          word: 'Да пачатку слова',
+          segment: 'Да пачатку сегмента'
+        },
+        interactiveTranslation: {
+          label: 'Інтэрактыўны пераклад',
+          hint: 'Словы ў перакладзе вылучаюцца па статусе. Націск на слова адкрывае ўсплывальнае акно (слова на вашай роднай мове → мова вы вучыцеся)'
+        },
+        blurOriginal: {
+          label: 'Размыць арыгінальныя субтытры',
+          hint: 'Арыгінальны тэкст размыты, пакуль вы не націсніце на яго'
+        },
+        blurTranslation: {
+          label: 'Размыць перакладзеныя субтытры',
+          hint: 'Перакладзены тэкст размыты, пакуль вы не націсніце яго'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const be: TranslationSchema = {
         presetLabel: 'Узор паслугі',
         presetPlaceholder: 'Шаблон ...',
         presetLocal: (a) => `${a} (мясцовы)`,
+        advanced: (model: string) => `Пашыраныя налады — ${model}`,
+        presetHints: {
+          local: 'Сервер павінен працаваць на гэтым кампутары. Ніякі ключ API не патрабуецца.',
+          keyAt: (site: string) => `Атрымаць ключ API на ${site}.`,
+          openrouter: 'Адзін ключ API працуе для мадэляў розных кампаній.',
+          anthropic: 'Запыты праходзяць праз OpenAI-сумяшчальны API Anthropic.',
+          github: (scope: string, site: string) => `Ключ API з'яўляецца Personal Access Token з дазволам ${scope} (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `У распрацаваных налады, замяніць ${placeholder} у URL з вашым уліковым запісам ID (${site}). Ключ API з'яўляецца API token з доступам да Workers AI.`,
+          runModel: (command: string) => `Пачніце мадэль: ${command}`,
+          lmstudio: (port: number) => `Уключыце Local Server (Developer ўкладку), порт ${port}. Мадэль з'яўляецца назвай загружанай мадэлі.`,
+          llamacpp: (command: string, port: number) => `Пачатак ${command} (порт ${port}). Любое імя мадэлі працуе.`,
+          jan: (port: number) => `Уключыце Local API Server у Jan (порт ${port}). Мадэль з'яўляецца назвай загружанай мадэлі.`,
+          customTitle: 'Ручная налада',
+          custom: 'Пусты папярэдні набор: увядзіце URL, імя мадэлі і ключ API самастойна.'
+        },
         name: 'Імя',
         url: 'URL канчатковай кропкі',
         needsKey: 'Неабходны ключ API',
@@ -1173,7 +1212,13 @@ export const be: TranslationSchema = {
       aiTag: ' АІ ў гэтым кантэксце',
       retryRequest: 'Запыт на паўторную спробу',
       aiSettingsTitle: 'LLM параметры',
-      aiSettingsAria: 'Адкрыць LLM параметры'
+      aiSettingsAria: 'Адкрыць LLM параметры',
+      speakOriginal: 'Прачытайце арыгінал услых',
+      speakTranslation: 'Чытайце пераклад услых',
+      autoSpeakOriginalOn: 'Аўтаматычнае чытанне арыгіналу ўключана',
+      autoSpeakOriginalOff: 'Аўтаматычнае чытанне арыгіналу адключана',
+      autoSpeakTranslationOn: 'Аўтаматычнае чытанне перакладу ўключана',
+      autoSpeakTranslationOff: 'Аўтаматычнае чытанне перакладу адключаны'
     },
     subtitleOverlay: {
       loading: 'Загрузка субтытраў ...',
@@ -3580,6 +3625,21 @@ export const be: TranslationSchema = {
     wordsDescription: 'Слова перакладаецца разам з сказам. Пераклад больш дакладны, але павольней.',
     segmentsTitle: 'Сегменты з кантэкстам',
     segmentsDescription: 'Сегмент перакладаецца разам з суседнімі сегментамі. Пераклад больш дакладны, але павольней.'
+  },
+  autoHint: {
+    title: 'Дынамічны намёк',
+    on: 'Дынамічны намёк уключаны',
+    off: 'Дынамічны намёк адключаны',
+    description: 'Калі ў субтытры ўваходзіць слова, перакладчыц адчыняе аркуш і чытае яго ўголас. Відэа прыпыняецца ў той час як слова чытаецца ўслых.',
+    enable: 'Уключыць (кнопка 💡 у субтытрах таксама робіць гэта)',
+    disabledNote: 'Дынамічны намёк адключаны. Уключыце яго з дапамогай перамыкача ў загалоўку раздзела або з дапамогай кнопкі 💡 у панэлі субтытраў.',
+    study: 'Словы, якія вы вучыцеся',
+    new: 'Новыя словы',
+    completed: 'Вывучаныя словы',
+    speakOriginal: 'Прачытайце арыгінал услых',
+    speakTranslation: 'Чытайце пераклад услых',
+    speakAiHint: 'Чытайце падказку AI ўслых',
+    durationMs: 'Hint час адлюстравання без прамовы, мс'
   },
   reviewCard: {
     title: 'Ваш агляд дапамагае Slova расці',

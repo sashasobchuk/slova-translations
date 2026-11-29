@@ -1008,7 +1008,12 @@ export const eo: TranslationSchema = {
         otherUsages: 'Aliaj uzoj',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Nombro de ekzemploj de Tatoeba',
-        textExamplesCount: 'Nombro de ekzemploj el teksto (subtekstoj)'
+        textExamplesCount: 'Nombro de ekzemploj el teksto (subtekstoj)',
+        autoSpeakOriginal: 'Legu la originalon laŭte aŭtomate kiam la ŝprucfenestro malfermiĝas',
+        autoSpeakTranslation: 'Legu la tradukon laŭte aŭtomate post kiam ĝi ŝarĝas',
+        autoSpeakAiHint: 'Legu la AI sugeston laŭte aŭtomate post la traduko',
+        speechVolume: (percent: number) => `Parolvolumeno: ${percent}%`,
+        speechVolumeA11y: 'Parolvolumeno, %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const eo: TranslationSchema = {
           label: 'Aŭtomata ruliĝanta rezumo, s',
           hint: 'Kiom da sekundoj sen rulumi la liston antaŭ ol la aŭtomata rulumo rekomenciĝas.  Ne ŝaltu ĝin denove',
           aria: 'Aŭtomata ruliĝanta vivresumo, sekundoj',
+        },
+        seekOnWordPopup: {
+          label: 'Movu la videon malantaŭen kiam oni alklakas vorton',
+          hint: 'Kiam klako malfermas la granda traduko popup: al la komenco de la vorto (sen vorto timestamps — al la komenco de sia segmento) aŭ al la komenco de la segmento kun la vorto. La dinamika sugesto ne movas la filmeton reen',
+          off: 'Sen rekruliĝo',
+          word: 'Al la komenco de la vorto',
+          segment: 'Al la komenco de la segmento'
+        },
+        interactiveTranslation: {
+          label: 'Interaga tradukado',
+          hint: 'Vortoj en la traduko estas elstarigitaj laŭ statuso. Alklaku vorton por malfermi ŝprucfenestron (vorto en via gepatra lingvo → lingvo, kiun vi lernas)'
+        },
+        blurOriginal: {
+          label: 'Malklarigu la originalajn subtekstojn',
+          hint: 'La originala teksto estas malklarigita ĝis vi alklakas ĝin'
+        },
+        blurTranslation: {
+          label: 'Malklarigu la tradukitajn subtekstojn',
+          hint: 'La tradukita teksto estas malklara ĝis vi alklakas ĝin'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const eo: TranslationSchema = {
         presetLabel: 'Ŝablono de servo',
         presetPlaceholder: 'Ŝablono...',
         presetLocal: (a) => `${a} (loka)`,
+        advanced: (model: string) => `Altnivelaj agordoj — ${model}`,
+        presetHints: {
+          local: 'La servilo devas funkcii sur tiu komputilo. Neniu API-ŝlosilo estas bezonata.',
+          keyAt: (site: string) => `Prenu la API-ŝlosilon ĉe ${site}.`,
+          openrouter: 'Unu API-ŝlosilo funkcias por modeloj de malsamaj firmaoj.',
+          anthropic: 'Petoj iras tra la OpenAI-kongrua API de Anthropic.',
+          github: (scope: string, site: string) => `La API-ŝlosilo estas Personal Access Token kun la ${scope} permeso (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `En la progresintaj agordoj, anstataŭigu ${placeholder} en la URL per via konto ID (${site}). La API-ŝlosilo estas API token kun aliro al Workers AI.`,
+          runModel: (command: string) => `Komencu la modelon: ${command}`,
+          lmstudio: (port: number) => `Ŝaltu Local Server (la Developer klavo), haveno ${port}. La modelo estas la nomo de elŝutita modelo.`,
+          llamacpp: (command: string, port: number) => `Komencu ${command} (haveno ${port}). Ĉiu ajn nomo de modelo taŭgas.`,
+          jan: (port: number) => `Ŝaltu Local API Server en Jan (haveno ${port}). La modelo estas la nomo de elŝutita modelo.`,
+          customTitle: 'Mana agordo',
+          custom: 'Malplena antaŭa agordo: enigu la URL, la modelonomo kaj la API-ŝlosilon mem.'
+        },
         name: 'Nomo',
         url: 'URL de fina punkto',
         needsKey: 'API-ŝlosilo postulata',
@@ -1173,7 +1212,13 @@ export const eo: TranslationSchema = {
       aiTag: ' AI en tiu kunteksto',
       retryRequest: 'Peto pri reprovado',
       aiSettingsTitle: 'LLM agordoj',
-      aiSettingsAria: 'Malfermu LLM agordojn'
+      aiSettingsAria: 'Malfermu LLM agordojn',
+      speakOriginal: 'Legu la originalon laŭte',
+      speakTranslation: 'Legu la tradukon laŭte',
+      autoSpeakOriginalOn: 'Aŭtomata legado de la originalo estas ebligita',
+      autoSpeakOriginalOff: 'Aŭtomata legado de la originalo estas malŝaltita',
+      autoSpeakTranslationOn: 'Aŭtomata legado de la traduko estas ebligita',
+      autoSpeakTranslationOff: 'Aŭtomata legado de la traduko estas malŝaltita'
     },
     subtitleOverlay: {
       loading: 'Subtekstoj ŝarĝataj...',
@@ -3580,6 +3625,21 @@ export const eo: TranslationSchema = {
     wordsDescription: 'La vorto estas tradukita kune kun sia frazo. La traduko estas pli preciza, sed pli malrapida.',
     segmentsTitle: 'Segmentoj kun kunteksto',
     segmentsDescription: 'La segmento estas tradukita kune kun najbaraj segmentoj. La traduko estas pli preciza, sed pli malrapida.'
+  },
+  autoHint: {
+    title: 'Dinamika sugesto',
+    on: 'La dinamika aludo estas ebligita',
+    off: 'La dinamika sugesto estas malŝaltita',
+    description: 'Kiam vorto iĝas aktiva en la subtekstoj, la traduka folio malfermiĝas kaj la vorto estas laŭte legata. La filmeto estas paŭzita dum la vorto estas laŭte legata.',
+    enable: 'Enable (la 💡 butono en la subtekstoj ankaŭ faras tion)',
+    disabledNote: 'La dinamika sugesto estas malŝaltita. Ebligi ĝin per la ŝaltilo en la sekciokapo aŭ per la butono 💡 en la subteksta panelo.',
+    study: 'Vortoj, kiujn vi lernas',
+    new: 'Novaj vortoj',
+    completed: 'Instruitaj vortoj',
+    speakOriginal: 'Legu la originalon laŭte',
+    speakTranslation: 'Legu la tradukon laŭte',
+    speakAiHint: 'Legu la AI-signon laŭte',
+    durationMs: 'Indico montras tempon sen parolado, ms'
   },
   reviewCard: {
     title: 'Via recenzo helpas Slova kreski',

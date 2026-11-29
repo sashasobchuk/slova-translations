@@ -1008,7 +1008,12 @@ export const ceb: TranslationSchema = {
         otherUsages: 'Uban pang mga gamit',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Ihap sa mga pananglitan sa Tatoeba',
-        textExamplesCount: 'Bilang sa mga pananglitan gikan sa teksto (mga subtitulo)'
+        textExamplesCount: 'Bilang sa mga pananglitan gikan sa teksto (mga subtitulo)',
+        autoSpeakOriginal: 'Basaha ang orihinal nga sa makusog nga awtomatikong sa diha nga ang popup nagbukas',
+        autoSpeakTranslation: 'Basaha ang hubad sa makusog nga awtomatiko human kini loads',
+        autoSpeakAiHint: 'Basaha ang AI timailhan sa makusog nga awtomatiko human sa hubad',
+        speechVolume: (percent: number) => `Gitas-on sa sinultihan: ${percent}%`,
+        speechVolumeA11y: 'Gitas-on sa sinultihan, %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const ceb: TranslationSchema = {
           label: 'Auto-scroll nga resume, s',
           hint: 'Pila ka segundo nga wala sa pag-scroll sa listahan sa wala pa auto-scroll mobalik sa. 0  ayaw pag-abli kini pag-usab',
           aria: 'Auto-scroll resume, mga segundo',
+        },
+        seekOnWordPopup: {
+          label: 'Ibalhin ang video balik sa dihang ang usa ka pulong gi-klik',
+          hint: 'Sa diha nga ang usa ka click nagbukas sa dako nga hubad popup: sa pagsugod sa pulong (nga walay pulong timestamps — sa pagsugod sa iyang segment) o sa pagsugod sa segment sa pulong. Ang dynamic hint dili mobalhin sa video balik',
+          off: 'Walay pag-rewind',
+          word: 'Sa sinugdanan sa pulong',
+          segment: 'Ngadto sa sinugdanan sa bahin'
+        },
+        interactiveTranslation: {
+          label: 'Interaktibong hubad',
+          hint: 'Ang mga pulong sa hubad gipasiugda pinaagi sa kahimtang. Ang pag-klik sa usa ka pulong magbukas sa usa ka popup (pulong sa imong lumad nga pinulongan → pinulongan nga imong gitun-an)'
+        },
+        blurOriginal: {
+          label: 'I-blur ang orihinal nga mga subtitle',
+          hint: 'Ang orihinal nga teksto dili klaro hangtod nga imong i-klik kini'
+        },
+        blurTranslation: {
+          label: 'I-blur ang gihubad nga mga subtitle',
+          hint: 'Ang gihubad nga teksto blurred hangtud nga imong i-klik kini'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const ceb: TranslationSchema = {
         presetLabel: 'Serbisyo nga modelo',
         presetPlaceholder: 'Ang template...',
         presetLocal: (a) => `${a} (lokal)`,
+        advanced: (model: string) => `Advanced nga mga setting — ${model}`,
+        presetHints: {
+          local: 'Ang server kinahanglang modagan niining kompiyutera. Walay API key ang gikinahanglan.',
+          keyAt: (site: string) => `Pagkuha sa API yawe sa ${site}.`,
+          openrouter: 'Usa ka API nga yawe nagtrabaho alang sa mga modelo gikan sa lain-laing mga kompaniya.',
+          anthropic: 'Ang mga hangyo moagi sa OpenAI-compatible API sa Anthropic.',
+          github: (scope: string, site: string) => `Ang API yawe mao ang usa ka Personal Access Token uban sa ${scope} pagtugot (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `Sa advanced settings, pulihan ang ${placeholder} sa URL sa imong account ID (${site}). Ang API yawe mao ang usa ka API token uban sa access sa Workers AI.`,
+          runModel: (command: string) => `Sugdi ang modelo: ${command}`,
+          lmstudio: (port: number) => `I-on ang Local Server (ang Developer tab), port ${port}. Ang modelo mao ang ngalan sa na-download nga modelo.`,
+          llamacpp: (command: string, port: number) => `Pagsugod ${command} (port ${port}). Ang bisan unsang ngalan sa modelo molihok.`,
+          jan: (port: number) => `I-on Local API Server sa Jan (port ${port}). Ang modelo mao ang ngalan sa na-download nga modelo.`,
+          customTitle: 'Manual nga pag-setup',
+          custom: 'Blank preset: pagsulod sa URL, sa modelo nga ngalan ug sa API yawe sa imong kaugalingon.'
+        },
         name: 'Ngalan',
         url: 'URL sa Endpoint',
         needsKey: 'Gikinahanglan ang API key',
@@ -1173,7 +1212,13 @@ export const ceb: TranslationSchema = {
       aiTag: ' AI niining kontekstoha',
       retryRequest: 'Paghangyo sa pagsulay pag-usab',
       aiSettingsTitle: 'LLM mga setting',
-      aiSettingsAria: 'Pag-abli LLM nga mga setting'
+      aiSettingsAria: 'Pag-abli LLM nga mga setting',
+      speakOriginal: 'Basaha pag-ayo ang orihinal',
+      speakTranslation: 'Basaha pag-ayo ang hubad',
+      autoSpeakOriginalOn: 'Awtomatikong pagbasa sa orihinal gipaaktibo',
+      autoSpeakOriginalOff: 'Awtomatiko nga pagbasa sa orihinal mao ang disabled',
+      autoSpeakTranslationOn: 'Awtomatikong pagbasa sa hubad mao ang gipaaktibo',
+      autoSpeakTranslationOff: 'Awtomatikong pagbasa sa hubad mao ang disabled'
     },
     subtitleOverlay: {
       loading: 'Pag-load sa mga subtitle...',
@@ -3580,6 +3625,21 @@ export const ceb: TranslationSchema = {
     wordsDescription: 'Ang pulong gihubad uban sa sentensiya niini. Ang hubad mas tukma, apan mas hinay.',
     segmentsTitle: 'Mga segmento nga may konteksto',
     segmentsDescription: 'Ang segment gihubad uban sa kasikbit nga mga segment. Ang hubad mas tukma, apan mas hinay.'
+  },
+  autoHint: {
+    title: 'Dinamikong timailhan',
+    on: 'Ang dynamic hint gipaaktibo',
+    off: 'Ang dinamiko nga timailhan gibalibaran',
+    description: 'Sa dihang ang usa ka pulong mahimong aktibo diha sa mga subtitle, buksan ang sheet sa paghubad ug ang pulong mabasa sa makusog. Ang video gipahunong samtang ang pulong gibasa sa makusog.',
+    enable: 'Pagpa-aktibo (ang 💡 nga buton sa mga subtitle naghimo usab niini)',
+    disabledNote: 'Ang dinamikanhong pahimangno dili na magamit. I-enable kini pinaagi sa switch sa header sa seksyon o pinaagi sa 💡 button sa subtitle panel.',
+    study: 'Mga pulong nga imong nakat-onan',
+    new: 'Bag-ong mga pulong',
+    completed: 'Nahibal-an nga mga pulong',
+    speakOriginal: 'Basaha pag-ayo ang orihinal',
+    speakTranslation: 'Basaha pag-ayo ang hubad',
+    speakAiHint: 'Basaha pag-ayo ang AI nga sugyot',
+    durationMs: 'Hint display time nga walay sinultian, ms'
   },
   reviewCard: {
     title: 'Ang imong pagribyu makatabang sa Slova sa pag-uswag',

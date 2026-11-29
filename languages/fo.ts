@@ -1008,7 +1008,12 @@ export const fo: TranslationSchema = {
         otherUsages: 'Aðrar nýtslur',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Talið av fyrimyndum av Tatoeba',
-        textExamplesCount: 'Talið av dømum úr tekstinum (undirskriftir)'
+        textExamplesCount: 'Talið av dømum úr tekstinum (undirskriftir)',
+        autoSpeakOriginal: 'Lesið upprunaligu tekstin sjálvvirkandi, tá ið popup-myndin letur upp',
+        autoSpeakTranslation: 'Les týðingina upp sjálvvirkandi, eftir at hon er lødd',
+        autoSpeakAiHint: 'Les AI ábendingina upp sjálvt eftir týðingina',
+        speechVolume: (percent: number) => `Røddarrødd: ${percent}%`,
+        speechVolumeA11y: 'Røddartøl, í %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const fo: TranslationSchema = {
           label: 'Auto-scroll CV, s',
           hint: 'Hvussu nógv sekund uttan at skrolla á listanum, áðrenn sjálvvirkandi skrúlla verður tendrað aftur. 0  ikki tendra tað aftur',
           aria: 'Auto-scroll resume, sekund',
+        },
+        seekOnWordPopup: {
+          label: 'Flyt video aftur, tá ið trýst verður á eitt orð',
+          hint: 'Tá ið ein klikkur letur upp stóra popup umsetingina: til byrjanina av orðinum (uttan tíðarmerki fyri orð — til byrjanina av segmentinum) ella til byrjanina av segmentinum við orðinum. Dynamiski ábendingurin flytir ikki myndina aftur',
+          off: 'Uttan at spola aftur',
+          word: 'Til byrjanina av orðinum',
+          segment: 'Til byrjanina av strekkinum'
+        },
+        interactiveTranslation: {
+          label: 'Interaktiv týðing',
+          hint: 'Orð í týðingini eru markerað eftir støði. Við at trýsta á eitt orð letur ein popup-vindu upp (orð á tínum móðurmáli → mál, sum tú lærir)'
+        },
+        blurOriginal: {
+          label: 'Brúka upprunaligu undirtøkurnar',
+          hint: 'Upprunaligi teksturin er óljósur, til tú trýstir á hann'
+        },
+        blurTranslation: {
+          label: 'Tosa um týddar undirtøkur',
+          hint: 'Týddur tekstur verður ógreittur, til tú trýstir á hann'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const fo: TranslationSchema = {
         presetLabel: 'Tænastumynd',
         presetPlaceholder: 'Møguleiki...',
         presetLocal: (a) => `${a} (lokal)`,
+        advanced: (model: string) => `Nærri innstillingar — ${model}`,
+        presetHints: {
+          local: 'Servarin má koyra á hesi telduni. Tað er ikki neyðugt við API lykli.',
+          keyAt: (site: string) => `Fá tær API lykilin á ${site}.`,
+          openrouter: 'Ein API lykil virkar fyri modellir frá ymiskum fyritøkum.',
+          anthropic: 'Tørvurin fer ígjøgnum OpenAI-kompatibla API hjá Anthropic.',
+          github: (scope: string, site: string) => `API lykilin er Personal Access Token við ${scope} loyvi (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `Í framkomnu innstillingunum skalt tú skifta ${placeholder} í URL út við ID (${site}). API lykilin er ein API token við atgongd til Workers AI.`,
+          runModel: (command: string) => `Starta modellið: ${command}`,
+          lmstudio: (port: number) => `Setið Local Server á Developer fløguna, port ${port}. Modellið er navnið á einum niðurlatnum modeli.`,
+          llamacpp: (command: string, port: number) => `Byrja ${command} (port ${port}). Ein og hvør modelnavn riggar.`,
+          jan: (port: number) => `Setið Local API Server í Jan (port ${port}). Modellið er navnið á einum niðurlatnum modeli.`,
+          customTitle: 'Handaliga uppseting',
+          custom: 'Tóm forset: Set URL inn, navnið á modellinum og API lykilin sjálv/ur.'
+        },
         name: 'Navnið',
         url: 'URL fyri endapunktið',
         needsKey: 'Tørvur á API lykli',
@@ -1173,7 +1212,13 @@ export const fo: TranslationSchema = {
       aiTag: ' AI í hesum sambandi',
       retryRequest: 'Umsókn um at royna aftur',
       aiSettingsTitle: 'LLM innstillingar',
-      aiSettingsAria: 'Opna LLM innstillingar'
+      aiSettingsAria: 'Opna LLM innstillingar',
+      speakOriginal: 'Lesið tað upprunaliga upp',
+      speakTranslation: 'Lesið týðingina upp',
+      autoSpeakOriginalOn: 'Sjálvvirkandi lesing av originalinum er aktiverað',
+      autoSpeakOriginalOff: 'Automatisk lesing av originalinum er óvirkin',
+      autoSpeakTranslationOn: 'Sjálvvirkandi lesing av týðingini er virkin',
+      autoSpeakTranslationOff: 'Automatiskt at lesa týðingina er deaktiverað'
     },
     subtitleOverlay: {
       loading: 'Undirskriftin verður løgd á...',
@@ -3580,6 +3625,21 @@ export const fo: TranslationSchema = {
     wordsDescription: 'Orðið verður týtt saman við setningini. Umsetingin er meira neyv, men heldur seint.',
     segmentsTitle: 'Segmentir við samanhangi',
     segmentsDescription: 'Segmenturin verður týddur saman við grannasegmentum. Umsetingin er meira neyv, men heldur seint.'
+  },
+  autoHint: {
+    title: 'Dynamikkur ábending',
+    on: 'Dynamiskur ábendingur er aktiveraður',
+    off: 'Dynamikki ábendingurin er óvirkin',
+    description: 'Tá ið eitt orð verður virkið í undirtekstunum, letur týðingarblaðið upp, og orðið verður lisið upp. Filmurin verður steðgaður, meðan orðið verður lisið upp.',
+    enable: 'Ger tað møguligt (💡 knøtturin í undirtekstunum ger eisini hetta)',
+    disabledNote: 'Dynamiska ábending er óvirkin. Ger tað møguligt við knøttinum í yvirskriftini ella við 💡 knøttinum í undirtekstinum.',
+    study: 'Orð, sum tú lærir',
+    new: 'Nýggj orð',
+    completed: 'Lærd orð',
+    speakOriginal: 'Lesið tað upprunaliga upp',
+    speakTranslation: 'Lesið týðingina upp',
+    speakAiHint: 'Lesið AI ábendingina upp',
+    durationMs: 'Hint sýningartíð uttan talu, ms'
   },
   reviewCard: {
     title: 'Títt ummæli hjálpir Slova at vaksa',

@@ -1018,7 +1018,12 @@ export const de: TranslationSchema = {
         otherUsages: 'Andere Verwendungen',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Anzahl der Tatoeba-Beispiele',
-        textExamplesCount: 'Anzahl der Beispiele aus dem Text (Untertitel)'
+        textExamplesCount: 'Anzahl der Beispiele aus dem Text (Untertitel)',
+        autoSpeakOriginal: 'Lesen Sie das Original laut automatisch, wenn das Popup geöffnet wird',
+        autoSpeakTranslation: 'Lesen Sie die Übersetzung laut automatisch nach dem Laden',
+        autoSpeakAiHint: 'Lesen Sie die KI Hinweis laut automatisch nach der Übersetzung',
+        speechVolume: (percent: number) => `Lautstärke: ${percent}%`,
+        speechVolumeA11y: 'Sprachvolumen, %'
       },
       appearance: {
         presets: {
@@ -1097,6 +1102,25 @@ export const de: TranslationSchema = {
           label: 'Autoscroll-Wiederaufnahme, s',
           hint: 'Wie viele Sekunden ohne Scrollen der Liste, bis Autoscroll wieder aktiviert wird. 0 — nicht wieder aktivieren',
           aria: 'Autoscroll-Wiederaufnahme, Sekunden',
+        },
+        seekOnWordPopup: {
+          label: 'Bewegen Sie das Video zurück, wenn ein Wort angeklickt wird',
+          hint: 'Wenn ein Klick das große Übersetzungspopup öffnet: zum Beginn des Wortes (ohne Wortzeitstempel — zum Beginn seines Segments) oder zum Beginn des Segments mit dem Wort. Der dynamische Hinweis verschiebt das Video nicht zurück',
+          off: 'ohne Rückwicklung',
+          word: 'Zu Beginn des Wortes',
+          segment: 'Bis zum Beginn des Segments'
+        },
+        interactiveTranslation: {
+          label: 'Interaktive Übersetzung',
+          hint: 'Wörter in der Übersetzung werden nach Status hervorgehoben. Wenn Sie auf ein Wort klicken, öffnet sich ein Popup (Wort in Ihrer Muttersprache → Sprache, die Sie lernen)'
+        },
+        blurOriginal: {
+          label: 'Verwischen Sie die Originaluntertitel',
+          hint: 'Der Originaltext wird verschwommen, bis Sie darauf klicken'
+        },
+        blurTranslation: {
+          label: 'Verwischen Sie die übersetzten Untertitel',
+          hint: 'Der übersetzte Text ist verschwommen, bis Sie darauf klicken'
         }
       },
       llmApi: {
@@ -1108,6 +1132,21 @@ export const de: TranslationSchema = {
         presetLabel: 'Dienstvorlage',
         presetPlaceholder: 'Vorlage …',
         presetLocal: (a) => `${a} (lokal)`,
+        advanced: (model: string) => `Erweiterte Einstellungen — ${model}`,
+        presetHints: {
+          local: 'Der Server muss auf diesem Computer laufen. Es ist kein API-Schlüssel erforderlich.',
+          keyAt: (site: string) => `Holen Sie sich den API-Schlüssel bei ${site}.`,
+          openrouter: 'Ein API-Schlüssel funktioniert für Modelle verschiedener Unternehmen.',
+          anthropic: 'Anfragen gehen über die OpenAI-kompatible API von Anthropic.',
+          github: (scope: string, site: string) => `Der API-Schlüssel ist ein Personal Access Token mit der ${scope} Berechtigung (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `In den fortgeschrittenen Einstellungen ersetzen Sie ${placeholder} in URL durch Ihr Konto ID (${site}). Der API-Schlüssel ist ein API token mit Zugriff auf Workers AI.`,
+          runModel: (command: string) => `Start des Modells: ${command}`,
+          lmstudio: (port: number) => `Schalten Sie Local Server (die Developer Tab), Port ${port} ein. Das Modell ist der Name eines heruntergeladenen Modells.`,
+          llamacpp: (command: string, port: number) => `Start ${command} (Port ${port}). Jeder Modellname funktioniert.`,
+          jan: (port: number) => `Schalten Sie Local API Server in Jan (Port ${port}) ein. Das Modell ist der Name eines heruntergeladenen Modells.`,
+          customTitle: 'Manuelle Einrichtung',
+          custom: 'Leere Voreinstellung: Geben Sie den URL, den Modellnamen und den API-Schlüssel selbst ein.'
+        },
         name: 'Name',
         url: 'Endpunkt-URL',
         needsKey: 'API-Schlüssel erforderlich',
@@ -1183,7 +1222,13 @@ export const de: TranslationSchema = {
       aiTag: '✦ KI in diesem Kontext',
       retryRequest: 'Anfrage wiederholen',
       aiSettingsTitle: 'LLM-Einstellungen',
-      aiSettingsAria: 'LLM-Einstellungen öffnen'
+      aiSettingsAria: 'LLM-Einstellungen öffnen',
+      speakOriginal: 'Lesen Sie das Original laut vor',
+      speakTranslation: 'Lesen Sie die Übersetzung laut vor',
+      autoSpeakOriginalOn: 'Automatisches Lesen des Originals ist aktiviert',
+      autoSpeakOriginalOff: 'Automatisches Lesen des Originals ist deaktiviert',
+      autoSpeakTranslationOn: 'Das automatische Lesen der Übersetzung ist aktiviert',
+      autoSpeakTranslationOff: 'Das automatische Lesen der Übersetzung ist deaktiviert'
     },
     subtitleOverlay: {
       loading: 'Untertitel werden geladen…',
@@ -3582,6 +3627,21 @@ export const de: TranslationSchema = {
     wordsDescription: 'Das Wort wird zusammen mit dem Satz übersetzt. Die Übersetzung ist genauer, aber langsamer.',
     segmentsTitle: 'Segmente mit Kontext',
     segmentsDescription: 'Das Segment wird zusammen mit den Nachbarsegmenten übersetzt. Die Übersetzung ist genauer, aber langsamer.',
+  },
+  autoHint: {
+    title: 'Dynamischer Hinweis',
+    on: 'Der dynamische Hinweis ist aktiviert',
+    off: 'Der dynamische Hinweis ist deaktiviert',
+    description: 'Wenn ein Wort in den Untertiteln aktiviert wird, öffnet sich das Übersetzungsblatt und das Wort wird laut gelesen. Das Video wird angehalten, während das Wort laut vorgelesen wird.',
+    enable: 'Aktivieren (die 💡 Schaltfläche in den Untertiteln tut dies auch)',
+    disabledNote: 'Der dynamische Hinweis ist deaktiviert. Aktivieren Sie es mit dem Schalter in der Abschnittsüberschrift oder mit der 💡-Taste im Untertitelfeld.',
+    study: 'Wörter, die Sie lernen',
+    new: 'Neue Wörter',
+    completed: 'Erlernte Wörter',
+    speakOriginal: 'Lesen Sie das Original laut vor',
+    speakTranslation: 'Lesen Sie die Übersetzung laut vor',
+    speakAiHint: 'Lesen Sie den KI-Hinweis laut',
+    durationMs: 'Anzeigezeit ohne Sprache, ms'
   },
   reviewCard: {
     title: 'Ihre Bewertung hilft Slova zu wachsen',

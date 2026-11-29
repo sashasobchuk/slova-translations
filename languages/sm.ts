@@ -1008,7 +1008,12 @@ export const sm: TranslationSchema = {
         otherUsages: 'Isi faʻaaogaina',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Aofai o faataitaiga o Tatoeba',
-        textExamplesCount: 'Aofai o faʻataʻitaʻiga mai tusitusiga (subtitles)'
+        textExamplesCount: 'Aofai o faʻataʻitaʻiga mai tusitusiga (subtitles)',
+        autoSpeakOriginal: 'Faitau le uluai leotele otometi lava pe a tatalaina le popup',
+        autoSpeakTranslation: 'Faitau le faaliliuga leotele otometi lava ina ua uma ona utaina',
+        autoSpeakAiHint: 'Faitau le fautuaga AI leotele otometi lava ina ua uma le faaliliuga',
+        speechVolume: (percent: number) => `Leo o le tautala: ${percent}%`,
+        speechVolumeA11y: 'Fuafuaga o le tautala, %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const sm: TranslationSchema = {
           label: 'Auto-scroll toe amata, s',
           hint: 'Le a le tele o sekone e aunoa ma scrolling le lisi i luma o taavale-scroll liliu i tua i luga. 0  aua neʻi toe amataina',
           aria: 'Auto-scroll toe amata, sekone',
+        },
+        seekOnWordPopup: {
+          label: 'Siitia le vitio i tua pe a kilikiina se upu',
+          hint: 'Ina ua kiliki e tatalaina le faaliliuga tele popup: i le amataga o le upu (e aunoa ma upu timestamps — i le amataga o lona vaega) po o le amataga o le vaega i le upu. O le faailo malosi e le siitia le vitio i tua',
+          off: 'E aunoa ma le toe gaugau',
+          word: 'I le amataga o le upu',
+          segment: 'I le amataga o le vaega'
+        },
+        interactiveTranslation: {
+          label: 'Faaliliuga fesootai',
+          hint: 'O upu i le faaliliuga ua faamamafaina e tusa ai ma le tulaga. O le kilikiina o se upu e tatala ai se popup (upu i lau gagana moni → gagana o loo e aʻoaʻoina)'
+        },
+        blurOriginal: {
+          label: 'Blur le ulutala uluai',
+          hint: 'O le uluaʻi tusitusiga e le malamalama seʻia e kiliki i ai'
+        },
+        blurTranslation: {
+          label: 'Blur le ulutala faaliliuina',
+          hint: 'O le faaliliuina o le mau ua fufusi seia oo ina e kiliki i ai'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const sm: TranslationSchema = {
         presetLabel: 'Mamanu o auaunaga',
         presetPlaceholder: 'Faataʻitaʻiga...',
         presetLocal: (a) => `${a} (local)`,
+        advanced: (model: string) => `faatulagaga maualuluga — ${model}`,
+        presetHints: {
+          local: 'E tatau ona tamoʻe le server i luga o lenei komepiuta. E leai se ki API e manaomia.',
+          keyAt: (site: string) => `Ia maua le ki API i ${site}.`,
+          openrouter: 'E tasi le ki o le API e galue mo faataitaiga mai kamupani eseese.',
+          anthropic: 'O talosaga e ui atu i le OpenAI-compatible API o Anthropic.',
+          github: (scope: string, site: string) => `O le ki API o se Personal Access Token ma le ${scope} faatagaga (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `I tulaga maualuluga, sui le ${placeholder} i le URL i lau tala ID (${site}). O le API ki o se API token ma le avanoa i Workers AI.`,
+          runModel: (command: string) => `Amata le faataitaiga: ${command}`,
+          lmstudio: (port: number) => `Faaali atu le Local Server (le Developer tab), uafu ${port}. O le faataitaiga o le igoa o se faataitaiga sii mai.`,
+          llamacpp: (command: string, port: number) => `Amata ${command} (taulaga ${port}). E aogā so o se igoa o se faataʻitaʻiga.`,
+          jan: (port: number) => `Faaali atu le Local API Server i le Jan (port ${port}). O le faataitaiga o le igoa o se faataitaiga sii mai.`,
+          customTitle: 'Faʻatulagaina lima',
+          custom: 'Empty preset: ulufale i le URL, le igoa o le faʻataʻitaʻiga ma le API ki oe lava.'
+        },
         name: 'Igoa',
         url: 'URL Faʻaiʻuga',
         needsKey: 'Manaʻomia le ki API',
@@ -1173,7 +1212,13 @@ export const sm: TranslationSchema = {
       aiTag: ' AI i lenei tulaga',
       retryRequest: 'Talosaga toe taumafai',
       aiSettingsTitle: 'LLM faatulagaga',
-      aiSettingsAria: 'Tatala LLM faatulagaga'
+      aiSettingsAria: 'Tatala LLM faatulagaga',
+      speakOriginal: 'Faitau leotele le uluaʻi kopi',
+      speakTranslation: 'Faitau leotele le faaliliuga',
+      autoSpeakOriginalOn: 'O le faitauga otometi o le uluai ua mafai',
+      autoSpeakOriginalOff: 'O le faitauga otometi o le uluai ua le atoatoa',
+      autoSpeakTranslationOn: 'ua mafai ai ona faitauina otometi o le faaliliuga',
+      autoSpeakTranslationOff: 'ua le atoatoa le faitauina otometi o le faaliliuga'
     },
     subtitleOverlay: {
       loading: 'Loading subtitles... [Faaliliuga i le gagana Samoa]',
@@ -3580,6 +3625,21 @@ export const sm: TranslationSchema = {
     wordsDescription: 'E faaliliuina le upu faatasi ma lana fuaiupu. E sili atu ona saʻo le faaliliuga, peitaʻi e faifai lemu.',
     segmentsTitle: 'Vaevaega ma le talaaga',
     segmentsDescription: 'O le vaega ua faaliliuina faatasi ma vaega tuaoi. E sili atu ona saʻo le faaliliuga, peitaʻi e faifai lemu.'
+  },
+  autoHint: {
+    title: 'Faʻailo malosi',
+    on: 'Ua faatagaina le faailo malosi',
+    off: 'O le faʻailo malosi e le faʻaaogaina',
+    description: 'Pe a iai se upu i le faaupuga, ona tatala lea o le pepa o le faaliliuga ma faitau leotele mai ai. E taofi le vitiō a o faitauina leotele le upu.',
+    enable: 'Faʻatagaina (o le 💡 faʻamau i le ulutala e faia foi lenei mea)',
+    disabledNote: 'Ua faalēaogāina le faailoilo malosi. Faʻaavanoa i le ki i le ulutala o le vaega poʻo le 💡 faʻamau i le subtitle panel.',
+    study: 'Upu o loo e aʻoaʻoina',
+    new: 'Upu fou',
+    completed: 'Upu ua aʻoaʻoina',
+    speakOriginal: 'Faitau leotele le uluaʻi kopi',
+    speakTranslation: 'Faitau leotele le faaliliuga',
+    speakAiHint: 'Faitau le faailoilo AI leotele',
+    durationMs: 'Faʻaaliga faʻaalia taimi e aunoa ma le tautala, ms'
   },
   reviewCard: {
     title: 'O lau iloiloga e fesoasoani i le tuputupu aʻe o Slova',

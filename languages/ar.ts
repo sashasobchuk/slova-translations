@@ -1022,7 +1022,12 @@ export const ar: TranslationSchema = {
         otherUsages: 'استخدامات أخرى',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'عدد أمثلة Tatoeba',
-        textExamplesCount: 'عدد الأمثلة من النص (الترجمة)'
+        textExamplesCount: 'عدد الأمثلة من النص (الترجمة)',
+        autoSpeakOriginal: 'قراءة الأصلي بصوت عالٍ تلقائياً عند فتح النافذة المنبثقة',
+        autoSpeakTranslation: 'قراءة الترجمة بصوت عال تلقائيا بعد تحميلها',
+        autoSpeakAiHint: 'قراءة تلميح الذكاء الاصطناعي بصوت عال تلقائيا بعد الترجمة',
+        speechVolume: (percent: number) => `حجم الكلام: ${percent}%`,
+        speechVolumeA11y: 'حجم الكلام، %'
       },
       appearance: {
         presets: {
@@ -1101,6 +1106,25 @@ export const ar: TranslationSchema = {
           label: 'استئناف التمرير التلقائي، ث',
           hint: 'عدد الثواني دون تمرير القائمة قبل أن يعود التمرير التلقائي للعمل. 0 — لا يعود',
           aria: 'استئناف التمرير التلقائي، بالثواني',
+        },
+        seekOnWordPopup: {
+          label: 'نقل الفيديو إلى الوراء عندما يتم النقر على كلمة',
+          hint: 'عند النقر يفتح نافذة الترجمة الكبيرة: إلى بداية الكلمة (بدون طوابع زمنية الكلمة — إلى بداية قطعتها) أو إلى بداية القطعة مع الكلمة. التلميح الديناميكي لا يحرك الفيديو إلى الوراء',
+          off: 'بدون إعادة لف',
+          word: 'إلى بداية الكلمة',
+          segment: 'إلى بداية القطاع'
+        },
+        interactiveTranslation: {
+          label: 'الترجمة التفاعلية',
+          hint: 'يتم تسليط الضوء على الكلمات في الترجمة حسب الوضع. النقر على كلمة يفتح نافذة (كلمة في لغتك الأم → اللغة التي تتعلمها)'
+        },
+        blurOriginal: {
+          label: 'تشويه الترجمة الأصلية',
+          hint: 'النص الأصلي غير واضح حتى تنقر عليه'
+        },
+        blurTranslation: {
+          label: 'تشويه الترجمة',
+          hint: 'النص المترجم غير واضح حتى النقر عليه'
         }
       },
       llmApi: {
@@ -1112,6 +1136,21 @@ export const ar: TranslationSchema = {
         presetLabel: 'قالب الخدمة',
         presetPlaceholder: 'قالب…',
         presetLocal: (a) => `${a} (محلي)`,
+        advanced: (model: string) => `إعدادات متقدمة — ${model}`,
+        presetHints: {
+          local: 'يجب أن يعمل الخادم على هذا الكمبيوتر لا حاجة لمفتاح واجهة التطبيقات',
+          keyAt: (site: string) => `احصل على مفتاح API في ${site}.`,
+          openrouter: 'مفتاح API واحد يعمل على نماذج من شركات مختلفة.',
+          anthropic: 'تمر الطلبات من خلال واجهة برمجة التطبيقات المتوافقة مع OpenAI من Anthropic.',
+          github: (scope: string, site: string) => `مفتاح API هو Personal Access Token مع إذن ${scope} (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `في الإعدادات المتقدمة، قم باستبدال ${placeholder} في URL بحسابك ID (${site}). مفتاح API هو API token مع الوصول إلى Workers AI.`,
+          runModel: (command: string) => `بدء النموذج: ${command}`,
+          lmstudio: (port: number) => `تشغيل Local Server (التبويب Developer) ، ميناء ${port}. النموذج هو اسم النموذج الذي تم تحميله`,
+          llamacpp: (command: string, port: number) => `بدء ${command} (الميناء ${port}). أي اسم نموذجي يعمل.`,
+          jan: (port: number) => `تشغيل Local API Server في Jan (الميناء ${port}). النموذج هو اسم النموذج الذي تم تحميله`,
+          customTitle: 'الإعداد اليدوي',
+          custom: 'إعداد مسبق فارغ: أدخل URL واسم النموذج ومفتاح API بنفسك.'
+        },
         name: 'الاسم',
         url: 'عنوان URL لنقطة النهاية',
         needsKey: 'مفتاح API مطلوب',
@@ -1187,7 +1226,13 @@ export const ar: TranslationSchema = {
       aiTag: '✦ الذكاء الاصطناعي في هذا السياق',
       retryRequest: 'إعادة الطلب',
       aiSettingsTitle: 'إعدادات LLM',
-      aiSettingsAria: 'فتح إعدادات LLM'
+      aiSettingsAria: 'فتح إعدادات LLM',
+      speakOriginal: 'اقرأ الأصلي بصوت عال',
+      speakTranslation: 'اقرأ الترجمة بصوت عال',
+      autoSpeakOriginalOn: 'القراءة الأوتوماتيكية للمصدر تم تمكينها',
+      autoSpeakOriginalOff: 'القراءة الأوتوماتيكية للمصدر معطلة',
+      autoSpeakTranslationOn: 'تم تمكين القراءة التلقائية للترجمة',
+      autoSpeakTranslationOff: 'تم تعطيل القراءة التلقائية للترجمة'
     },
     subtitleOverlay: {
       loading: 'جاري تحميل الترجمة…',
@@ -3586,6 +3631,21 @@ export const ar: TranslationSchema = {
     wordsDescription: 'تُترجم الكلمة مع جملتها. الترجمة أدق لكنها أبطأ.',
     segmentsTitle: 'مقاطع مع السياق',
     segmentsDescription: 'يُترجم المقطع مع المقاطع المجاورة. الترجمة أدق لكنها أبطأ.',
+  },
+  autoHint: {
+    title: 'تلميح ديناميكي',
+    on: 'تم تمكين الإشارة الديناميكية',
+    off: 'الإشارة الديناميكية معطلة',
+    description: 'عندما تصبح الكلمة نشطة في الترجمة، تفتح ورقة الترجمة وتُقرأ الكلمة بصوت عال. يتم إيقاف الفيديو بينما يتم قراءة الكلمة بصوت عال.',
+    enable: 'تمكين (الزر 💡 في الترجمة يفعل ذلك أيضا)',
+    disabledNote: 'الإشارة الديناميكية معطلة قم بتفعيلها بواسطة المفتاح في رأس القسم أو بواسطة زر 💡 في لوحة الترجمة.',
+    study: 'الكلمات التي تتعلمها',
+    new: 'كلمات جديدة',
+    completed: 'الكلمات المتعلمة',
+    speakOriginal: 'اقرأ الأصلي بصوت عال',
+    speakTranslation: 'اقرأ الترجمة بصوت عال',
+    speakAiHint: 'اقرأ إشارة الذكاء الصناعي بصوت عال',
+    durationMs: 'وقت عرض الإشارة دون الكلام ، ms'
   },
   reviewCard: {
     title: 'تقييمك يساعد Slova على النمو',

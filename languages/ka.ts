@@ -1008,7 +1008,12 @@ export const ka: TranslationSchema = {
         otherUsages: 'სხვა გამოყენებები',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Tatoeba-ს მაგალითების რაოდენობა',
-        textExamplesCount: 'მაგალითების რაოდენობა ტექსტიდან (სუბტიტრებიდან)'
+        textExamplesCount: 'მაგალითების რაოდენობა ტექსტიდან (სუბტიტრებიდან)',
+        autoSpeakOriginal: 'წაიკითხეთ ორიგინალი ხმამაღლა ავტომატურად, როდესაც popup იხსნება',
+        autoSpeakTranslation: 'წაიკითხეთ თარგმანი ხმამაღლა ავტომატურად მას შემდეგ, რაც იგი ატვირთავს',
+        autoSpeakAiHint: 'წაიკითხეთ AI მინიშნება ხმამაღლა ავტომატურად თარგმნის შემდეგ',
+        speechVolume: (percent: number) => `საუბრის მოცულობა: ${percent}%`,
+        speechVolumeA11y: 'საუბრის მოცულობა, %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const ka: TranslationSchema = {
           label: 'ავტოგადახვევის აღდგენა, წმ',
           hint: 'რამდენი წამი არ უნდა გადაიხვიოს სია, სანამ ავტოგადახვევა ისევ ჩაირთვება. 0 — ხელახლა არ ჩაირთოს',
           aria: 'ავტოგადახვევის აღდგენა, წამები',
+        },
+        seekOnWordPopup: {
+          label: 'გადაიტანეთ ვიდეო უკან, როდესაც სიტყვას დააწკაპუნებთ',
+          hint: 'როდესაც დაწკაპუნება იხსნება დიდი თარგმანი popup: დასაწყისში სიტყვა (სიტყვის გარეშე დროის ბეჭდები — დასაწყისში მისი სეგმენტი) ან დასაწყისში სეგმენტი სიტყვა. დინამიური მინიშნება არ გადაადგილებს ვიდეოს უკან',
+          off: 'უკან გადახვევის გარეშე',
+          word: 'ნა სფთრ ნა ჟლსფა',
+          segment: 'სეგმენტის დასაწყისამდე'
+        },
+        interactiveTranslation: {
+          label: 'ინტერაქტიული თარგმანი',
+          hint: 'სიტყვები თარგმანში ხაზგასმულია სტატუსის მიხედვით. სიტყვის დაჭერით იხსნება popup ფანჯარა (სიტყვა თქვენს მშობლიურ ენაზე → ენაზე, რომელსაც სწავლობთ)'
+        },
+        blurOriginal: {
+          label: 'დალუქვა ორიგინალური სუბტიტრები',
+          hint: 'ორიგინალური ტექსტი ბუნდოვანია სანამ არ დააწკაპუნებთ მას'
+        },
+        blurTranslation: {
+          label: 'დაბინდული თარგმნილი სუბტიტრები',
+          hint: 'თარგმნილი ტექსტი blurred სანამ დააჭირეთ მას'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const ka: TranslationSchema = {
         presetLabel: 'სერვისის შაბლონი',
         presetPlaceholder: 'შაბლონი…',
         presetLocal: (a) => `${a} (ლოკალური)`,
+        advanced: (model: string) => `მოწინავე პარამეტრები — ${model}`,
+        presetHints: {
+          local: 'სერვერი ამ კომპიუტერზე უნდა მუშაობს. API გასაღები არ არის საჭირო.',
+          keyAt: (site: string) => `მიიღეთ API გასაღები ${site}.`,
+          openrouter: 'ერთი API გასაღები მუშაობს სხვადასხვა კომპანიის მოდელებისთვის.',
+          anthropic: 'თხოვნები გადის OpenAI-თან თავსებადი API-ის მეშვეობით Anthropic.',
+          github: (scope: string, site: string) => `API გასაღები არის Personal Access Token ${scope} ნებართვით (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `მოწინავე პარამეტრებში, შეცვალეთ ${placeholder} URL-ში თქვენი ანგარიშით ID (${site}). API გასაღები არის API token, რომელსაც აქვს წვდომა Workers AI.`,
+          runModel: (command: string) => `დაიწყეთ მოდელი: ${command}`,
+          lmstudio: (port: number) => `Local Server Developer ჩანართი, პორტი ${port}. მოდელი არის გადმოწერილი მოდელის სახელი.`,
+          llamacpp: (command: string, port: number) => `დაწყება ${command} (პორტი ${port}). ჟვკჲ£ მნჲდს ეჲბპჲ.`,
+          jan: (port: number) => `Local API Server ჩართეთ Jan (პორტი ${port}). მოდელი არის გადმოწერილი მოდელის სახელი.`,
+          customTitle: 'ხელით დაყენება',
+          custom: 'ცარიელი წინასწარ დაყენება: შეიყვანეთ URL, მოდელის სახელი და API გასაღები თავად.'
+        },
         name: 'სახელი',
         url: 'Endpoint URL',
         needsKey: 'საჭიროა API გასაღები',
@@ -1173,7 +1212,13 @@ export const ka: TranslationSchema = {
       aiTag: '✦ AI ამ კონტექსტში',
       retryRequest: 'მოთხოვნის გამეორება',
       aiSettingsTitle: 'LLM-ის პარამეტრები',
-      aiSettingsAria: 'LLM-ის პარამეტრების გახსნა'
+      aiSettingsAria: 'LLM-ის პარამეტრების გახსნა',
+      speakOriginal: 'წაიკითხე ორიგინალი ხმამაღლა',
+      speakTranslation: 'წაიკითხე თარგმანი ხმამაღლა',
+      autoSpeakOriginalOn: 'ორიგინალის ავტომატური წაკითხვა ჩართულია',
+      autoSpeakOriginalOff: 'ორიგინალის ავტომატური წაკითხვა გამორთულია',
+      autoSpeakTranslationOn: 'თარგმანის ავტომატური წაკითხვა ჩართულია',
+      autoSpeakTranslationOff: 'თარგმანის ავტომატური წაკითხვა გამორთულია'
     },
     subtitleOverlay: {
       loading: 'სუბტიტრები იტვირთება…',
@@ -3580,6 +3625,21 @@ export const ka: TranslationSchema = {
     wordsDescription: 'სიტყვა ითარგმნება წინადადებასთან ერთად. თარგმანი უფრო ზუსტია, მაგრამ უფრო ნელი.',
     segmentsTitle: 'სეგმენტები კონტექსტით',
     segmentsDescription: 'სეგმენტი ითარგმნება მეზობელ სეგმენტებთან ერთად. თარგმანი უფრო ზუსტია, მაგრამ უფრო ნელი.'
+  },
+  autoHint: {
+    title: 'დინამიური მინიშნება',
+    on: 'დინამიური მინიშნება ჩართულია',
+    off: 'დინამიური მინიშნება გამორთულია',
+    description: 'თარგმნის ფურცელი იხსნება და სიტყვა ხმამაღლა იკითხება. ვიდეო შეჩერებულია, ხოლო სიტყვა ხმამაღლა იკითხება.',
+    enable: 'ჩართვა (💡 ღილაკი სუბტიტრებში ასევე აკეთებს ამას)',
+    disabledNote: 'დინამიკური მინიშნება გამორთულია. ჩართეთ იგი სექციის სათაურის ღილაკით ან 💡 ღილაკით სუბტიტრების პანელში.',
+    study: 'სიტყვები, რომლებსაც სწავლობთ',
+    new: 'ახალი სიტყვები',
+    completed: 'ნასწავლი სიტყვები',
+    speakOriginal: 'წაიკითხე ორიგინალი ხმამაღლა',
+    speakTranslation: 'წაიკითხე თარგმანი ხმამაღლა',
+    speakAiHint: 'წაიკითხეთ AI მინიშნება ხმამაღლა',
+    durationMs: 'მინიშნების ჩვენების დრო მეტყველების გარეშე, ms'
   },
   reviewCard: {
     title: 'თქვენი მიმოხილვა ეხმარება Slova გაიზარდოს',

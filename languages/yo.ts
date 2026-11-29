@@ -1015,7 +1015,12 @@ export const yo: TranslationSchema = {
         otherUsages: 'Awọn lilo miiran',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Nọmba Awọn Apẹrẹ Tatoeba',
-        textExamplesCount: 'Iye àpẹẹrẹ láti inú ọ̀rọ̀ (àkọlé)'
+        textExamplesCount: 'Iye àpẹẹrẹ láti inú ọ̀rọ̀ (àkọlé)',
+        autoSpeakOriginal: 'Ka ìpilẹ̀ṣẹ̀ náà sókè lóòtọ́ nígbà tí popup bá ṣí',
+        autoSpeakTranslation: 'Ka awọn translation jade laifọwọyi lẹhin ti o fifuye',
+        autoSpeakAiHint: 'Ka itọkasi AI ni gbangba laifọwọyi lẹhin itumọ',
+        speechVolume: (percent: number) => `Iwọn ohùn: ${percent}%`,
+        speechVolumeA11y: 'Iwọn ohùn, %'
       },
       appearance: {
         presets: {
@@ -1094,6 +1099,25 @@ export const yo: TranslationSchema = {
           label: 'Ìpadàbọ̀ yíyí aládàáṣe, ìṣ',
           hint: 'Iye ìṣẹ́jú-àáyá tí a kò fi yí àtòkọ kí yíyí aládàáṣe tó tún tàn. 0 — má ṣe tún tàn án',
           aria: 'Ìpadàbọ̀ yíyí aládàáṣe, ìṣẹ́jú-àáyá',
+        },
+        seekOnWordPopup: {
+          label: 'Gbe fidio pada nigbati a ba tẹ ọrọ kan',
+          hint: 'Nigba ti a tẹ ṣii awọn nla translation popup: to awọn ibẹrẹ ti awọn ọrọ (laisi ọrọ timestamps — to awọn ibẹrẹ ti awọn oniwe-apakan) tabi to awọn ibẹrẹ ti awọn apakan pẹlu awọn ọrọ. Atọka ti o ni agbara ko gbe fidio pada',
+          off: 'Láìsí àtúnyẹ̀wò',
+          word: 'Ní ìbẹ̀rẹ̀ ọ̀rọ̀ náà',
+          segment: 'Sí ìbẹ̀rẹ̀ ìpínlẹ̀ náà'
+        },
+        interactiveTranslation: {
+          label: 'Ìtumọ̀ Oníṣe',
+          hint: 'Àwọn ọ̀rọ̀ tó wà nínú ìtumọ̀ náà ni wọ́n fi hàn bí wọ́n ṣe tóbi tó. Títẹ̀lé ọ̀rọ̀ kan yóò ṣí àlàfo kan (ọ̀rọ̀ ní èdè ìbílẹ̀ rẹ → èdè tí o ń kọ́)'
+        },
+        blurOriginal: {
+          label: 'Ṣe àdàkọ àwọn àkọlé ìpilẹ̀ṣẹ̀',
+          hint: 'Àkọsílẹ̀ ìpilẹ̀ṣẹ̀ náà kò ní hàn títí tí o fi tẹ̀ ẹ́'
+        },
+        blurTranslation: {
+          label: 'Ṣe àdàkọ àwọn àdàkọ tí wọ́n túmọ̀',
+          hint: 'Awọn túmọ ọrọ ti wa ni blurred titi ti o tẹ o'
         }
       },
       llmApi: {
@@ -1105,6 +1129,21 @@ export const yo: TranslationSchema = {
         presetLabel: 'Àpẹẹrẹ iṣẹ́',
         presetPlaceholder: 'Àpẹẹrẹ…',
         presetLocal: (a) => `${a} (àdúgbò)`,
+        advanced: (model: string) => `Ìtòlẹ́sẹẹsẹ àtúnṣe — ${model}`,
+        presetHints: {
+          local: 'Olùpèsè náà gbọ́dọ̀ ṣiṣẹ́ lórí kọ̀ǹpútà yìí. Kò sí kókó API tí a nílò.',
+          keyAt: (site: string) => `Gba kókó API ní ${site}.`,
+          openrouter: 'Àkọlé API kan ṣiṣẹ fún àwọn àdàkọ láti àwọn ilé-iṣẹ́ ọ̀tọ̀ọ̀tọ̀.',
+          anthropic: 'Awọn ibeere lọ nipasẹ API ti o ni ibamu OpenAI ti Anthropic.',
+          github: (scope: string, site: string) => `Àkọsílẹ̀ API jẹ́ Personal Access Token pẹ̀lú àṣẹ ${scope} (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `Ni awọn eto to ti ni ilọsiwaju, rọpo ${placeholder} ni URL pẹlu akọọlẹ rẹ ID (${site}). Àkọsílẹ̀ API jẹ API token pẹ̀lú àyè sí Workers AI.`,
+          runModel: (command: string) => `Bẹrẹ awoṣe: ${command}`,
+          lmstudio: (port: number) => `Tan Local Server (àlàfo Developer), èbúté ${port}. Àwòkọ́ṣe náà ni orúkọ àwòkọ́ṣe tí wọ́n gbà sílẹ̀.`,
+          llamacpp: (command: string, port: number) => `Bẹrẹ ${command} (àpótí ${port}). Orúkọ àwòkẹ́kọ̀ọ́ èyíkéyìí lè wúlò.`,
+          jan: (port: number) => `Tan Local API Server ni Jan (àpótí ${port}). Àwòkọ́ṣe náà ni orúkọ àwòkọ́ṣe tí wọ́n gbà sílẹ̀.`,
+          customTitle: 'Ṣiṣeto ọwọ',
+          custom: 'Aṣayan asọtẹlẹ ti o ṣofo: tẹ URL, orukọ awoṣe ati bọtini API ni ara rẹ.'
+        },
         name: 'Orúkọ',
         url: 'URL endpoint',
         needsKey: 'A nílò kọ́kọ́rọ́ API',
@@ -1181,7 +1220,13 @@ export const yo: TranslationSchema = {
       aiTag: '✦ AI nínú àyíká ọ̀rọ̀ yìí',
       retryRequest: 'Tún ìbéèrè ṣe',
       aiSettingsTitle: 'Àwọn ètò LLM',
-      aiSettingsAria: 'Ṣí àwọn ètò LLM'
+      aiSettingsAria: 'Ṣí àwọn ètò LLM',
+      speakOriginal: 'Ka àkọlé náà sókè',
+      speakTranslation: 'Ka ìtumọ̀ náà sókè',
+      autoSpeakOriginalOn: 'Aṣayan kika adaṣe ti atilẹba ti wa ni muu ṣiṣẹ',
+      autoSpeakOriginalOff: 'Àkọsílẹ̀ ojúlówó kò ṣiṣẹ́',
+      autoSpeakTranslationOn: 'Automatic kika ti awọn translation ti wa ni muu ṣiṣẹ',
+      autoSpeakTranslationOff: 'Awọn laifọwọyi kika ti awọn translation ti wa ni disabled'
     }, subtitleOverlay: {
       loading: 'N gbé àwọn ọ̀rọ̀ àkọlé wọlé…',
       errorPrefix: 'Àṣìṣe',
@@ -3579,6 +3624,21 @@ export const yo: TranslationSchema = {
     wordsDescription: 'A túmọ̀ ọ̀rọ̀ náà pẹ̀lú gbólóhùn rẹ̀. Ìtumọ̀ péye jù, ṣùgbọ́n ó lọ́ra jù.',
     segmentsTitle: 'Àwọn apá pẹ̀lú àyíká ọ̀rọ̀',
     segmentsDescription: 'A túmọ̀ apá náà pẹ̀lú àwọn apá tó wà nítòsí. Ìtumọ̀ péye jù, ṣùgbọ́n ó lọ́ra jù.',
+  },
+  autoHint: {
+    title: 'Atọka ti o ni agbara',
+    on: 'Àmọ̀ràn alágbára ti jẹ́ kí ó ṣiṣẹ́',
+    off: 'Ìmọ̀ràn alágbára ti di aláìṣeéṣe',
+    description: 'Nígbà tí ọ̀rọ̀ kan bá bẹ̀rẹ̀ sí í wà lábẹ́ àkọlé, ìwé ìtumọ̀ náà á ṣí sílẹ̀, á sì ka ọ̀rọ̀ náà sókè ketekete. Wọ́n dá fídíò náà dúró nígbà tí wọ́n ń ka ọ̀rọ̀ náà sókè ketekete.',
+    enable: 'Ṣiṣẹ́ (ìpínpín 💡 nínú àwọn àkọlé náà tún ń ṣe èyí)',
+    disabledNote: 'A ti pa ìsọfúnni alágbára tì. Fọwọsi rẹ pẹlu iyipada ninu ori abala tabi pẹlu bọtini 💡 ni panẹli akọle.',
+    study: 'Àwọn ọ̀rọ̀ tó ò ń kọ́',
+    new: 'Àwọn ọ̀rọ̀ tuntun',
+    completed: 'Àwọn ọ̀rọ̀ tí a kọ́',
+    speakOriginal: 'Ka àkọlé náà sókè',
+    speakTranslation: 'Ka ìtumọ̀ náà sókè',
+    speakAiHint: 'Ka àlàyé AI náà sókè',
+    durationMs: 'Akoko ifihan ti itọkasi laisi ọrọ, ms'
   },
   reviewCard: {
     title: 'Àyẹ̀wò rẹ ń ran Slova lọ́wọ́ láti dàgbà',

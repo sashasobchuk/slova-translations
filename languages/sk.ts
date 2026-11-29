@@ -1006,7 +1006,12 @@ extension: {
         otherUsages: 'Ďalšie použitia',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Počet príkladov z Tatoeba',
-        textExamplesCount: 'Počet príkladov z textu (titulkov)'
+        textExamplesCount: 'Počet príkladov z textu (titulkov)',
+      autoSpeakOriginal: 'Čítať originál nahlas automaticky , keď sa otvorí popup',
+      autoSpeakTranslation: 'Prečítajte si preklad nahlas automaticky po načítaní',
+      autoSpeakAiHint: 'Čítať AI náznak nahlas automaticky po preklade',
+      speechVolume: (percent: number) => `Hlasitosť reči: ${percent}%`,
+      speechVolumeA11y: 'Hlasový objem, %'
     },
     appearance: {
       presets: {
@@ -1085,6 +1090,25 @@ extension: {
         label: 'Obnovenie automatického posúvania, s',
           hint: 'Koľko sekúnd bez posúvania zoznamu potrvá, kým sa automatické posúvanie znova zapne. 0 — znova ho nezapínať',
           aria: 'Obnovenie automatického posúvania, sekundy',
+      },
+      seekOnWordPopup: {
+        label: 'Presunúť video späť, keď sa klikne na slovo',
+        hint: 'Pri kliknutí sa otvorí veľký preklad popup: na začiatok slova (bez slovných časových pečiatok — na začiatok jeho segmentu) alebo na začiatok segmentu so slovom. Dynamický náznak sa nepohybuje video späť',
+        off: 'Bez spätného vinutia',
+        word: 'Na začiatok slova',
+        segment: 'Na začiatok segmentu'
+      },
+      interactiveTranslation: {
+        label: 'Interaktívny preklad',
+        hint: 'Slová v preklade sú zvýraznené podľa postavenia. Kliknutím na slovo sa otvorí vyskakovacie okno (slovo v materinskom jazyku → jazyk, ktorý sa učíte)'
+      },
+      blurOriginal: {
+        label: 'Rozmazanie pôvodných titulkov',
+        hint: 'Pôvodný text je rozmazaný , kým ho nekliknete'
+      },
+      blurTranslation: {
+        label: 'Rozmazanie preložených titulkov',
+        hint: 'Preložený text je rozmazaný , kým ho kliknete'
       }
     },
     llmApi: {
@@ -1096,7 +1120,22 @@ extension: {
         presetLabel: 'Šablóna služby',
         presetPlaceholder: 'Šablóna…',
         presetLocal: (a) => `${a} (lokálne)`,
-        name: 'Názov',
+      advanced: (model: string) => `Pokročilé nastavenia — ${model}`,
+      presetHints: {
+        local: 'Server musí bežať na tomto počítači. Kľúč API nie je potrebný.',
+        keyAt: (site: string) => `Získajte kľúč API na ${site}.`,
+        openrouter: 'Jeden kľúč API funguje pre modely rôznych spoločností.',
+        anthropic: 'Žiadosti prechádzajú cez OpenAI-kompatibilný API Anthropic.',
+        github: (scope: string, site: string) => `Kľúč API je Personal Access Token s povolením ${scope} (${site}).`,
+        cloudflare: (placeholder: string, site: string) => `V pokročilých nastaveniach nahradiť ${placeholder} v URL s vaším účtom ID (${site}). Kľúč API je API token s prístupom k Workers AI.`,
+        runModel: (command: string) => `Spustenie modelu: ${command}`,
+        lmstudio: (port: number) => `Zapnite Local Server (kľúč Developer), port ${port}. Model je názov stiahnutého modelu.`,
+        llamacpp: (command: string, port: number) => `Start ${command} (port ${port}). Môže to byť akýkoľvek model.`,
+        jan: (port: number) => `Zapnúť Local API Server v Jan (port ${port}). Model je názov stiahnutého modelu.`,
+        customTitle: 'Ručné nastavenie',
+        custom: 'Prázdne predvolené nastavenie: zadajte URL, názov modelu a kľúč API sami.'
+      },
+      name: 'Názov',
         url: 'URL koncového bodu',
         needsKey: 'Vyžaduje sa API kľúč',
         key: 'API kľúč',
@@ -1171,7 +1210,13 @@ extension: {
       aiTag: '✦ AI v tomto kontexte',
       retryRequest: 'Skúsiť požiadavku znova',
       aiSettingsTitle: 'Nastavenia LLM',
-      aiSettingsAria: 'Otvoriť nastavenia LLM'
+      aiSettingsAria: 'Otvoriť nastavenia LLM',
+    speakOriginal: 'Prečítajte si originál nahlas',
+    speakTranslation: 'Prečítajte si preklad nahlas',
+    autoSpeakOriginalOn: 'Automatické čítanie originálu je povolené',
+    autoSpeakOriginalOff: 'Automatické čítanie originálu je zakázané',
+    autoSpeakTranslationOn: 'Automatické čítanie prekladu je povolené',
+    autoSpeakTranslationOff: 'Automatické čítanie prekladu je zakázané'
   },
   subtitleOverlay: {
     loading: 'Načítavajú sa titulky…',
@@ -3578,6 +3623,21 @@ tts: {
     wordsDescription: 'Slovo sa prekladá spolu s jeho vetou. Preklad je presnejší, ale pomalší.',
     segmentsTitle: 'Segmenty s kontextom',
     segmentsDescription: 'Segment sa prekladá spolu s susednými segmentmi. Preklad je presnejší, ale pomalší.'
+  },
+  autoHint: {
+    title: 'Dynamický náznak',
+    on: 'Dynamický náznak je povolený',
+    off: 'Dynamický náznak je vypnutý',
+    description: 'Keď sa v titulkoch aktivuje slovo, otvára sa prekladový list a slovo sa číta nahlas. Video je zastavené, kým sa slovo nahlas číta.',
+    enable: 'Enable (💡 tlačidlo v titulkoch to tiež robí)',
+    disabledNote: 'Dynamický náznak je vypnutý. Umožnite ho pomocou prepínača v hlavičke sekcie alebo tlačidlom 💡 v paneli titulkov.',
+    study: 'Slová, ktoré sa učíte',
+    new: 'Nové slová',
+    completed: 'Naučené slová',
+    speakOriginal: 'Prečítajte si originál nahlas',
+    speakTranslation: 'Prečítajte si preklad nahlas',
+    speakAiHint: 'Čítajte AI náznak nahlas',
+    durationMs: 'Čas zobrazenia náznakov bez reči, ms'
   },
   reviewCard: {
     title: 'Vaša recenzia pomáha Slova rásť',

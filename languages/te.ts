@@ -1020,7 +1020,12 @@ export const te: TranslationSchema = {
         otherUsages: 'ఇతర ఉపయోగాలు',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Tatoeba ఉదాహరణల సంఖ్య',
-        textExamplesCount: 'టెక్స్ట్ (సబ్‌టైటిల్స్) నుండి ఉదాహరణల సంఖ్య'
+        textExamplesCount: 'టెక్స్ట్ (సబ్‌టైటిల్స్) నుండి ఉదాహరణల సంఖ్య',
+        autoSpeakOriginal: 'పాప్అప్ తెరిచినప్పుడు స్వయంచాలకంగా అసలు బిగ్గరగా చదవండి',
+        autoSpeakTranslation: 'ఇది లోడ్ తర్వాత స్వయంచాలకంగా బిగ్గరగా అనువాదం చదవండి',
+        autoSpeakAiHint: 'అనువాదం తర్వాత స్వయంచాలకంగా AI సూచన బిగ్గరగా చదవండి',
+        speechVolume: (percent: number) => `ప్రసంగం వాల్యూమ్: ${percent}%`,
+        speechVolumeA11y: 'ప్రసంగం వాల్యూమ్, %'
       },
       appearance: {
         presets: {
@@ -1099,6 +1104,25 @@ export const te: TranslationSchema = {
           label: 'ఆటో-స్క్రోల్ తిరిగి ప్రారంభం, సె',
           hint: 'జాబితాను స్క్రోల్ చేయకుండా ఎన్ని సెకన్ల తర్వాత ఆటో-స్క్రోల్ మళ్లీ ఆన్ అవుతుంది. 0 — ఆన్ చేయవద్దు',
           aria: 'ఆటో-స్క్రోల్ తిరిగి ప్రారంభం, సెకన్లు',
+        },
+        seekOnWordPopup: {
+          label: 'ఒక పదం క్లిక్ చేసినప్పుడు వీడియోను వెనుకకు తరలించండి',
+          hint: 'క్లిక్ చేసినప్పుడు పెద్ద అనువాద పాప్అప్ తెరుచుకుంటుంది: పదం ప్రారంభంలో (పదం టైమ్స్టాంప్లు — లేకుండా దాని విభాగం ప్రారంభంలో) లేదా పదం తో విభాగం ప్రారంభంలో. డైనమిక్ సూచన వీడియోను వెనుకకు తరలించదు',
+          off: 'రివైండ్ చేయకుండా',
+          word: 'పదం యొక్క ప్రారంభానికి',
+          segment: 'విభాగం ప్రారంభానికి'
+        },
+        interactiveTranslation: {
+          label: 'పరస్పర అనువాదం',
+          hint: 'అనువాదం లోని పదాలు స్థితి ప్రకారం హైలైట్ చేయబడ్డాయి. ఒక పదాన్ని క్లిక్ చేస్తే పాప్అప్ తెరుచుకుంటుంది (మీ మాతృభాషలోని పదం → మీరు నేర్చుకుంటున్న భాష)'
+        },
+        blurOriginal: {
+          label: 'అసలు ఉపశీర్షికలను అస్పష్టం చేయండి',
+          hint: 'మీరు దాన్ని క్లిక్ చేసే వరకు అసలు టెక్స్ట్ అస్పష్టంగా ఉంటుంది'
+        },
+        blurTranslation: {
+          label: 'అనువదించబడిన ఉపశీర్షికలను అస్పష్టం చేయండి',
+          hint: 'మీరు క్లిక్ వరకు అనువాదం టెక్స్ట్ అస్పష్టంగా ఉంది'
         }
       },
       llmApi: {
@@ -1110,6 +1134,21 @@ export const te: TranslationSchema = {
         presetLabel: 'సేవ టెంప్లేట్',
         presetPlaceholder: 'టెంప్లేట్…',
         presetLocal: (a) => `${a} (స్థానికంగా)`,
+        advanced: (model: string) => `అధునాతన అమరికలు — ${model}`,
+        presetHints: {
+          local: 'సర్వర్ ఈ కంప్యూటర్లో అమలు చేయాలి. ఏ API కీ అవసరం లేదు.',
+          keyAt: (site: string) => `${site} వద్ద API కీని పొందండి.`,
+          openrouter: 'ఒక API కీ వేర్వేరు కంపెనీల నమూనాల కోసం పనిచేస్తుంది.',
+          anthropic: 'అభ్యర్థనలు OpenAI- అనుకూల API ద్వారా Anthropic ద్వారా వెళ్తాయి.',
+          github: (scope: string, site: string) => `${scope} అనుమతులతో Personal Access Token API కీ (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `అధునాతన సెట్టింగులలో, ${placeholder} లోని URL ను మీ ఖాతా ID (${site}) తో భర్తీ చేయండి. Workers AI కు యాక్సెస్ ఉన్న API token API కీ.`,
+          runModel: (command: string) => `నమూనాను ప్రారంభించండి: ${command}`,
+          lmstudio: (port: number) => `Local Server Developer ట్యాబ్, పోర్ట్ ${port} ను ఆన్ చేయండి. మోడల్ అనేది డౌన్లోడ్ చేసిన మోడల్ పేరు.`,
+          llamacpp: (command: string, port: number) => `ప్రారంభం ${command} (పోర్ట్ ${port}). ఏ మోడల్ పేరు పనిచేస్తుంది.`,
+          jan: (port: number) => `Local API Server లో Jan (పోర్ట్ ${port}) ను ఆన్ చేయండి. మోడల్ అనేది డౌన్లోడ్ చేసిన మోడల్ పేరు.`,
+          customTitle: 'మాన్యువల్ సెటప్',
+          custom: 'ఖాళీ ప్రీసెట్ః URL, మోడల్ పేరు మరియు API కీని మీరే నమోదు చేయండి.'
+        },
         name: 'పేరు',
         url: 'ఎండ్‌పాయింట్ URL',
         needsKey: 'API కీ అవసరం',
@@ -1186,7 +1225,13 @@ export const te: TranslationSchema = {
       aiTag: '✦ ఈ సందర్భంలో AI',
       retryRequest: 'అభ్యర్థనను మళ్లీ ప్రయత్నించండి',
       aiSettingsTitle: 'LLM సెట్టింగ్‌లు',
-      aiSettingsAria: 'LLM సెట్టింగ్‌లను తెరవండి'
+      aiSettingsAria: 'LLM సెట్టింగ్‌లను తెరవండి',
+      speakOriginal: 'అసలు వాక్యాన్ని బిగ్గరగా చదవండి',
+      speakTranslation: 'అనువాదాన్ని బిగ్గరగా చదవండి',
+      autoSpeakOriginalOn: 'అసలు స్వయంచాలక పఠనం ప్రారంభించబడింది',
+      autoSpeakOriginalOff: 'అసలు స్వయంచాలక పఠనం నిలిపివేయబడింది',
+      autoSpeakTranslationOn: 'అనువాదం ఆటోమేటిక్ పఠనం ప్రారంభించబడింది',
+      autoSpeakTranslationOff: 'అనువాదం ఆటోమేటిక్ పఠనం నిలిపివేయబడింది'
     }, subtitleOverlay: {
       loading: 'సబ్‌టైటిళ్లు లోడ్ అవుతున్నాయి…',
       errorPrefix: 'లోపం',
@@ -3584,6 +3629,21 @@ export const te: TranslationSchema = {
     wordsDescription: 'పదం వాక్యంతో కలిపి అనువదించబడుతుంది. అనువాదం మరింత కచ్చితం, కానీ నెమ్మది.',
     segmentsTitle: 'సందర్భంతో విభాగాలు',
     segmentsDescription: 'విభాగం పక్క విభాగాలతో కలిపి అనువదించబడుతుంది. అనువాదం మరింత కచ్చితం, కానీ నెమ్మది.',
+  },
+  autoHint: {
+    title: 'డైనమిక్ సూచన',
+    on: 'డైనమిక్ సూచన ప్రారంభించబడింది',
+    off: 'డైనమిక్ సూచన నిలిపివేయబడింది',
+    description: 'ఒక పదం ఉపశీర్షికలలో క్రియాశీలంగా మారినప్పుడు, అనువాద షీట్ తెరుచుకుంటుంది మరియు పదం బిగ్గరగా చదవబడుతుంది. ఈ పదమును బిగ్గరగా చదివినప్పుడు వీడియో ఆగిపోతుంది.',
+    enable: 'ప్రారంభించు (సబ్ టైటిల్స్ లోని 💡 బటన్ కూడా దీన్ని చేస్తుంది)',
+    disabledNote: 'డైనమిక్ సూచన నిలిపివేయబడింది. విభాగం శీర్షికలోని స్విచ్తో లేదా ఉపశీర్షిక ప్యానెల్లోని 💡 బటన్తో దీన్ని ప్రారంభించండి.',
+    study: 'మీరు నేర్చుకుంటున్న పదాలు',
+    new: 'కొత్త పదాలు',
+    completed: 'నేర్చుకున్న పదాలు',
+    speakOriginal: 'అసలు వాక్యాన్ని బిగ్గరగా చదవండి',
+    speakTranslation: 'అనువాదాన్ని బిగ్గరగా చదవండి',
+    speakAiHint: 'AI సూచనను బిగ్గరగా చదవండి',
+    durationMs: 'ప్రసంగం లేకుండా సూచన ప్రదర్శన సమయం, ms'
   },
   reviewCard: {
     title: 'మీ సమీక్ష Slova ఎదగడానికి సహాయపడుతుంది',

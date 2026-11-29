@@ -1008,7 +1008,12 @@ export const pa: TranslationSchema = {
         otherUsages: 'ਹੋਰ ਵਰਤੋਂ',
         tatoeba: 'ਟਾਟੋਬਾ',
         tatoebaCount: 'ਟਾਟੋਬਾ ਉਦਾਹਰਣਾਂ ਦੀ ਗਿਣਤੀ',
-        textExamplesCount: 'ਟੈਕਸਟ (ਸਬ-ਟਾਇਟਲ) ਤੋਂ ਉਦਾਹਰਣਾਂ ਦੀ ਗਿਣਤੀ'
+        textExamplesCount: 'ਟੈਕਸਟ (ਸਬ-ਟਾਇਟਲ) ਤੋਂ ਉਦਾਹਰਣਾਂ ਦੀ ਗਿਣਤੀ',
+        autoSpeakOriginal: 'ਜਦੋਂ ਪੌਪ-ਅਪ ਖੁੱਲ੍ਹਦਾ ਹੈ ਤਾਂ ਮੂਲ ਨੂੰ ਆਟੋਮੈਟਿਕਲੀ ਉੱਚੀ ਆਵਾਜ਼ ਵਿੱਚ ਪੜ੍ਹੋ',
+        autoSpeakTranslation: 'ਇਸ ਨੂੰ ਲੋਡ ਕਰਨ ਦੇ ਬਾਅਦ ਆਟੋਮੈਟਿਕ ਉੱਚੀ ਅਨੁਵਾਦ ਪੜ੍ਹੋ',
+        autoSpeakAiHint: 'ਅਨੁਵਾਦ ਦੇ ਬਾਅਦ ਆਟੋਮੈਟਿਕ AI ਸੁਝਾਅ ਉੱਚੀ ਪੜ੍ਹੋ',
+        speechVolume: (percent: number) => `ਬੋਲਣ ਦੀ ਆਵਾਜ਼: ${percent}%`,
+        speechVolumeA11y: 'ਬੋਲਣ ਦੀ ਮਾਤਰਾ, %'
       },
       appearance: {
         presets: {
@@ -1087,6 +1092,25 @@ export const pa: TranslationSchema = {
           label: 'ਆਟੋ-ਸਕਰੋਲ ਰੈਜ਼ਿਊਮੇ, ਐੱਸ',
           hint: 'ਆਟੋਮੈਟਿਕ ਸਕ੍ਰੌਲ ਨੂੰ ਮੁੜ ਚਾਲੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਸੂਚੀ ਨੂੰ ਸਕ੍ਰੌਲ ਕਰਨ ਤੋਂ ਬਿਨਾਂ ਕਿੰਨੇ ਸਕਿੰਟ? 0  ਇਸ ਨੂੰ ਵਾਪਸ ਚਾਲੂ ਨਾ ਕਰੋ',
           aria: 'ਆਟੋ-ਸਕਰੋਲ ਰੈਜ਼ਿਊਮੇ, ਸਕਿੰਟ',
+        },
+        seekOnWordPopup: {
+          label: 'ਜਦੋਂ ਕੋਈ ਸ਼ਬਦ ਕਲਿੱਕ ਕੀਤਾ ਜਾਂਦਾ ਹੈ ਤਾਂ ਵੀਡੀਓ ਨੂੰ ਵਾਪਸ ਭੇਜੋ',
+          hint: 'ਜਦੋਂ ਇੱਕ ਕਲਿੱਕ ਵੱਡਾ ਅਨੁਵਾਦ ਪੌਪਅਪ ਖੋਲ੍ਹਦਾ ਹੈਃ ਸ਼ਬਦ ਦੀ ਸ਼ੁਰੂਆਤ ਲਈ (ਸ਼ਬਦ ਟਾਈਮਸਟੈਂਪਾਂ ਦੇ ਬਿਨਾਂ — ਇਸਦੇ ਹਿੱਸੇ ਦੀ ਸ਼ੁਰੂਆਤ ਲਈ) ਜਾਂ ਸ਼ਬਦ ਦੇ ਨਾਲ ਹਿੱਸੇ ਦੀ ਸ਼ੁਰੂਆਤ ਲਈ. ਗਤੀਸ਼ੀਲ ਸੰਕੇਤ ਵੀਡੀਓ ਨੂੰ ਵਾਪਸ ਨਹੀਂ ਭੇਜਦਾ',
+          off: 'ਬਿਨਾਂ ਵਾਪਸ ਮੋੜਨ ਦੇ',
+          word: 'ਸ਼ਬਦ ਦੀ ਸ਼ੁਰੂਆਤ ਲਈ',
+          segment: 'ਖੰਡ ਦੀ ਸ਼ੁਰੂਆਤ ਤੱਕ'
+        },
+        interactiveTranslation: {
+          label: 'ਇੰਟਰਐਕਟਿਵ ਅਨੁਵਾਦ',
+          hint: 'ਅਨੁਵਾਦ ਵਿੱਚ ਸ਼ਬਦਾਂ ਨੂੰ ਸਥਿਤੀ ਦੁਆਰਾ ਉਜਾਗਰ ਕੀਤਾ ਗਿਆ ਹੈ। ਇੱਕ ਸ਼ਬਦ \'ਤੇ ਕਲਿੱਕ ਕਰਨ ਨਾਲ ਇੱਕ ਪੌਪ-ਅਪ ਖੁੱਲ੍ਹਦਾ ਹੈ (ਤੁਹਾਡੀ ਮਾਤ ਭਾਸ਼ਾ ਵਿੱਚ ਸ਼ਬਦ → ਭਾਸ਼ਾ ਜੋ ਤੁਸੀਂ ਸਿੱਖ ਰਹੇ ਹੋ)'
+        },
+        blurOriginal: {
+          label: 'ਮੂਲ ਉਪਸਿਰਲੇਖਾਂ ਨੂੰ ਧੁੰਦਲਾ ਕਰੋ',
+          hint: 'ਮੂਲ ਪਾਠ ਉਦੋਂ ਤੱਕ ਧੁੰਦਲਾ ਹੁੰਦਾ ਹੈ ਜਦੋਂ ਤੱਕ ਤੁਸੀਂ ਇਸ \'ਤੇ ਕਲਿੱਕ ਨਹੀਂ ਕਰਦੇ'
+        },
+        blurTranslation: {
+          label: 'ਅਨੁਵਾਦਿਤ ਉਪਸਿਰਲੇਖਾਂ ਨੂੰ ਧੁੰਦਲਾ ਕਰੋ',
+          hint: 'ਅਨੁਵਾਦ ਕੀਤਾ ਪਾਠ ਧੁੰਦਲਾ ਹੈ, ਜਦ ਤੱਕ ਤੁਹਾਨੂੰ ਇਸ \'ਤੇ ਕਲਿੱਕ ਕਰੋ'
         }
       },
       llmApi: {
@@ -1098,6 +1122,21 @@ export const pa: TranslationSchema = {
         presetLabel: 'ਸਰਵਿਸ ਟੈਂਪਲੇਟ',
         presetPlaceholder: 'ਟੈਂਪਲੇਟ...',
         presetLocal: (a) => `${a} (ਸਥਾਨਕ)`,
+        advanced: (model: string) => `ਉੱਨਤ ਸੈਟਿੰਗਾਂ — ${model}`,
+        presetHints: {
+          local: 'ਸਰਵਰ ਨੂੰ ਇਸ ਕੰਪਿਊਟਰ ਉੱਤੇ ਚਲਾਉਣਾ ਚਾਹੀਦਾ ਹੈ। ਕੋਈ API ਕੁੰਜੀ ਦੀ ਲੋੜ ਨਹੀਂ ਹੈ।',
+          keyAt: (site: string) => `${site} ਤੋਂ API ਕੁੰਜੀ ਪ੍ਰਾਪਤ ਕਰੋ.`,
+          openrouter: 'ਇੱਕ API ਕੁੰਜੀ ਵੱਖ-ਵੱਖ ਕੰਪਨੀਆਂ ਦੇ ਮਾਡਲਾਂ ਲਈ ਕੰਮ ਕਰਦੀ ਹੈ।',
+          anthropic: 'ਬੇਨਤੀਆਂ OpenAI ਦੇ Anthropic ਦੇ ਅਨੁਕੂਲ API ਦੁਆਰਾ ਲੰਘਦੀਆਂ ਹਨ।',
+          github: (scope: string, site: string) => `ਏਪੀਆਈ ਕੁੰਜੀ ${scope} ਅਨੁਮਤੀ (${site}) ਦੇ ਨਾਲ Personal Access Token ਹੈ।`,
+          cloudflare: (placeholder: string, site: string) => `ਉੱਨਤ ਸੈਟਿੰਗਾਂ ਵਿੱਚ, ${placeholder} ਨੂੰ URL ਵਿੱਚ ਆਪਣੇ ਖਾਤੇ ID (${site}) ਨਾਲ ਬਦਲੋ. ਏਪੀਆਈ ਕੁੰਜੀ ਇੱਕ API token ਹੈ ਜਿਸਦੀ ਪਹੁੰਚ Workers AI ਤੱਕ ਹੈ।`,
+          runModel: (command: string) => `ਮਾਡਲ ਸ਼ੁਰੂ ਕਰੋ: ${command}`,
+          lmstudio: (port: number) => `Local Server Developer ਟੈਬ, ਪੋਰਟ ${port} ਚਾਲੂ ਕਰੋ। ਮਾਡਲ ਇੱਕ ਡਾਊਨਲੋਡ ਕੀਤੇ ਮਾਡਲ ਦਾ ਨਾਮ ਹੈ।`,
+          llamacpp: (command: string, port: number) => `${command} (ਪੋਰਟ ${port}) ਸ਼ੁਰੂ ਕਰੋ। ਕੋਈ ਵੀ ਮਾਡਲ ਨਾਮ ਕੰਮ ਕਰਦਾ ਹੈ.`,
+          jan: (port: number) => `Local API Server ਨੂੰ Jan (ਪੋਰਟ ${port}) ਵਿੱਚ ਚਾਲੂ ਕਰੋ। ਮਾਡਲ ਇੱਕ ਡਾਊਨਲੋਡ ਕੀਤੇ ਮਾਡਲ ਦਾ ਨਾਮ ਹੈ।`,
+          customTitle: 'ਮੈਨੂਅਲ ਸੈੱਟਅੱਪ',
+          custom: 'ਖਾਲੀ ਪ੍ਰੀ-ਸੈੱਟਃ URL, ਮਾਡਲ ਦਾ ਨਾਮ ਅਤੇ API ਕੁੰਜੀ ਖੁਦ ਦਾਖਲ ਕਰੋ।'
+        },
         name: 'ਨਾਮ',
         url: 'ਅੰਤ ਬਿੰਦੂ URL',
         needsKey: 'ਲੋੜੀਂਦਾ API ਕੁੰਜੀ',
@@ -1173,7 +1212,13 @@ export const pa: TranslationSchema = {
       aiTag: ' ਇਸ ਸੰਦਰਭ ਵਿੱਚ ਏਆਈ',
       retryRequest: 'ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰਨ ਦੀ ਬੇਨਤੀ',
       aiSettingsTitle: 'LLM ਸੈਟਿੰਗਾਂ',
-      aiSettingsAria: 'LLM ਸੈਟਿੰਗਾਂ ਖੋਲ੍ਹੋ'
+      aiSettingsAria: 'LLM ਸੈਟਿੰਗਾਂ ਖੋਲ੍ਹੋ',
+      speakOriginal: 'ਮੂਲ ਨੂੰ ਉੱਚੀ ਆਵਾਜ਼ ਵਿੱਚ ਪੜ੍ਹੋ',
+      speakTranslation: 'ਅਨੁਵਾਦ ਨੂੰ ਉੱਚੀ ਆਵਾਜ਼ ਵਿੱਚ ਪੜ੍ਹੋ',
+      autoSpeakOriginalOn: 'ਮੂਲ ਦਾ ਆਟੋਮੈਟਿਕ ਰੀਡਿੰਗ ਸਮਰੱਥ ਹੈ',
+      autoSpeakOriginalOff: 'ਮੂਲ ਦਾ ਆਟੋਮੈਟਿਕ ਰੀਡਿੰਗ ਅਸਮਰੱਥ ਹੈ',
+      autoSpeakTranslationOn: 'ਅਨੁਵਾਦ ਦੇ ਆਟੋਮੈਟਿਕ ਪੜ੍ਹਨ ਯੋਗ ਹੈ',
+      autoSpeakTranslationOff: 'ਆਟੋਮੈਟਿਕ ਅਨੁਵਾਦ ਨੂੰ ਪੜ੍ਹਨ ਅਯੋਗ ਹੈ'
     },
     subtitleOverlay: {
       loading: 'ਉਪਸਿਰਲੇਖ ਲੋਡ ਹੋ ਰਹੇ ਹਨ...',
@@ -3580,6 +3625,21 @@ export const pa: TranslationSchema = {
     wordsDescription: 'ਸ਼ਬਦ ਦਾ ਅਨੁਵਾਦ ਇਸਦੇ ਵਾਕ ਨਾਲ ਕੀਤਾ ਜਾਂਦਾ ਹੈ। ਅਨੁਵਾਦ ਵਧੇਰੇ ਸਹੀ ਹੈ, ਪਰ ਹੌਲੀ ਹੈ।',
     segmentsTitle: 'ਪ੍ਰਸੰਗ ਦੇ ਨਾਲ ਖੰਡ',
     segmentsDescription: 'ਖੰਡ ਨੂੰ ਗੁਆਂਢੀ ਖੰਡਾਂ ਦੇ ਨਾਲ ਮਿਲ ਕੇ ਅਨੁਵਾਦ ਕੀਤਾ ਜਾਂਦਾ ਹੈ। ਅਨੁਵਾਦ ਵਧੇਰੇ ਸਹੀ ਹੈ, ਪਰ ਹੌਲੀ ਹੈ।'
+  },
+  autoHint: {
+    title: 'ਗਤੀਸ਼ੀਲ ਸੰਕੇਤ',
+    on: 'ਗਤੀਸ਼ੀਲ ਸੰਕੇਤ ਯੋਗ ਹੈ',
+    off: 'ਗਤੀਸ਼ੀਲ ਸੰਕੇਤ ਅਸਮਰੱਥ ਹੈ',
+    description: 'ਜਦੋਂ ਉਪਸਿਰਲੇਖਾਂ ਵਿਚ ਕੋਈ ਸ਼ਬਦ ਕਿਰਿਆਸ਼ੀਲ ਹੋ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਅਨੁਵਾਦ ਸ਼ੀਟ ਖੁੱਲ੍ਹ ਜਾਂਦੀ ਹੈ ਅਤੇ ਸ਼ਬਦ ਉੱਚੀ ਆਵਾਜ਼ ਵਿਚ ਪੜ੍ਹਿਆ ਜਾਂਦਾ ਹੈ। ਵੀਡੀਓ ਨੂੰ ਰੋਕਿਆ ਜਾਂਦਾ ਹੈ ਜਦੋਂ ਕਿ ਸ਼ਬਦ ਉੱਚੀ ਆਵਾਜ਼ ਵਿੱਚ ਪੜ੍ਹਿਆ ਜਾਂਦਾ ਹੈ।',
+    enable: 'ਸਮਰੱਥ ਕਰੋ (ਸਬ-ਟਾਇਟਲ ਵਿੱਚ 💡 ਬਟਨ ਵੀ ਇਹ ਕਰਦਾ ਹੈ)',
+    disabledNote: 'ਗਤੀਸ਼ੀਲ ਸੰਕੇਤ ਅਸਮਰਥਿਤ ਹੈ। ਇਸ ਨੂੰ ਸੈਕਸ਼ਨ ਹੈਡਰ ਵਿੱਚ ਸਵਿੱਚ ਨਾਲ ਜਾਂ ਉਪਸਿਰਲੇਖ ਪੈਨਲ ਵਿੱਚ 💡 ਬਟਨ ਨਾਲ ਸਮਰੱਥ ਕਰੋ।',
+    study: 'ਉਹ ਸ਼ਬਦ ਜੋ ਤੁਸੀਂ ਸਿੱਖ ਰਹੇ ਹੋ',
+    new: 'ਨਵੇਂ ਸ਼ਬਦ',
+    completed: 'ਸਿੱਖੇ ਸ਼ਬਦ',
+    speakOriginal: 'ਮੂਲ ਨੂੰ ਉੱਚੀ ਆਵਾਜ਼ ਵਿੱਚ ਪੜ੍ਹੋ',
+    speakTranslation: 'ਅਨੁਵਾਦ ਨੂੰ ਉੱਚੀ ਆਵਾਜ਼ ਵਿੱਚ ਪੜ੍ਹੋ',
+    speakAiHint: 'ਏਆਈ ਸੰਕੇਤ ਉੱਚੀ ਆਵਾਜ਼ ਵਿੱਚ ਪੜ੍ਹੋ',
+    durationMs: 'ਸੰਕੇਤ ਬਿਨਾਂ ਬੋਲਣ ਦੇ ਵੇਖਾਉਣ ਦਾ ਸਮਾਂ, ms'
   },
   reviewCard: {
     title: 'ਤੁਹਾਡੀ ਸਮੀਖਿਆ Slova ਨੂੰ ਵਧਣ ਵਿੱਚ ਮਦਦ ਕਰਦੀ ਹੈ',
