@@ -87,7 +87,10 @@ export const mr: TranslationSchema = {
     translationLanguageLabel: 'अनुवादाची भाषा (मला माहीत असलेली भाषा)',
     downloadingModel: 'मॉडेल डाउनलोड होत आहे…',
     downloadingModelPercent: (percent) => `मॉडेल डाउनलोड होत आहे… ${percent}%`,
-    swapLanguagesA11y: 'भाषा अदलाबदल करा'
+    swapLanguagesA11y: 'भाषा अदलाबदल करा',
+    learningLanguageSection: 'मी शिकत असलेली भाषा (शिकण्याची भाषा)',
+    translationLanguageSection: 'मला येणारी भाषा (भाषांतराची भाषा)',
+    translationModelLoading: 'भाषांतर मॉडेल लोड होत आहे'
   },
 
   menu: {
@@ -1124,6 +1127,26 @@ export const mr: TranslationSchema = {
         blurTranslation: {
           label: 'अनुवादित उपशीर्षके अस्पष्ट करा',
           hint: 'आपण क्लिक करेपर्यंत अनुवादित मजकूर अस्पष्ट आहे'
+        },
+        lemmatization: {
+          label: 'शब्दरूप एकत्रीकरण',
+          hint: 'एका शब्दाची रूपे (run, runs, running): पॉपअपमध्ये त्यांची संख्या दिसते, आणि जतन करताना सर्व निवडलेली रूपे जतन होतात',
+          unavailable: 'शब्दरूपे सध्या फक्त इंग्रजी आणि जपानीसाठी उपलब्ध आहेत',
+          loadFailed: 'शब्दरूपे लोड करता आली नाहीत — पुन्हा प्रयत्न करा',
+          loading: (percent) => `शब्दरूपे लोड होत आहेत… ${percent}%`,
+          jaIntlNote: 'जपानी रूपे फक्त शब्दकोश टोकनायझर (kuromoji) गोळा करतो — Intl सोबत नवी रूपे जोडली जाणार नाहीत'
+        },
+        tokenizer: {
+          label: 'शब्दांमध्ये विभागणी',
+          hintJa: 'kuromoji शब्दकोश (~17 MB, पहिल्या जपानी सबटायटलसोबत डाउनलोड होतो): अधिक अचूक शब्दसीमा, फुरिगाना, जपानी शब्दरूपे. Intl ब्राउझरमध्ये अंगभूत आहे, डाउनलोड लागत नाही',
+          hintZh: 'pinyin-pro शब्दकोश (~19 MB, पहिल्या चिनी सबटायटलसोबत डाउनलोड होतो): शब्दांवर पिनयिन. Intl ब्राउझरमध्ये अंगभूत आहे, डाउनलोड लागत नाही',
+          dict: 'शब्दकोश',
+          intl: 'Intl (ब्राउझर)'
+        },
+        reading: {
+          furigana: 'फुरिगाना',
+          pinyin: 'पिनयिन',
+          hint: 'सबटायटलच्या शब्दांवर लहान अक्षरात उच्चार'
         }
       },
       llmApi: {
@@ -1168,7 +1191,8 @@ export const mr: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova मोबाइल अॅप',
         caption: 'Slova फोनवरही',
-      }
+      },
+      saveTranslationError: (error) => `भाषांतर जतन करता आले नाही: ${error}`
     },
 
     sidePopup: {
@@ -1710,6 +1734,14 @@ export const mr: TranslationSchema = {
       neighbors: 'संदर्भासाठी शेजारील विभाग',
       neighborsHint: 'प्रत्येक बाजूचे किती शेजारील विभाग संदर्भ म्हणून वापरायचे («संदर्भासह भाषांतर करा» आवश्यक). 0 — संदर्भ नाही.',
       segmentsTitle: 'ट्रॅकमध्ये भाषांतर नसल्यास विभागांचे भाषांतर',
+    },
+    modelToast: {
+      title: 'भाषांतर मॉडेल डाउनलोड होत आहे',
+      body: 'या भाषाजोडीसाठी सबटायटल भाषांतराचे मानक मॉडेल नाही, म्हणून एक जड ऑफलाइन मॉडेल डाउनलोड होत आहे. हे फक्त एकदाच होते.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `मॉडेल ${model}: ${percent}%`,
+      ready: (model) => `मॉडेल ${model} तयार आहे. सबटायटल त्यानेच भाषांतरित होतात.`,
+      failed: (errors) => `भाषांतर मॉडेल डाउनलोड करता आले नाही. ${errors}`
     }
   },
   translateFontSizePopup: {
@@ -1850,7 +1882,8 @@ export const mr: TranslationSchema = {
       inProgress: 'भाषांतर आधीच सुरू आहे',
       unsupported: 'या डिव्हाइसवर समर्थित नाही (iOS 18+)',
       invalidParams: (msg) => `अवैध पॅरामीटर्स: ${msg}`
-    }
+    },
+    engineLabel: 'भाषांतर इंजिन:'
   },
   appOpenReminder: {
     channelName: 'स्मरणपत्रे',
@@ -2121,6 +2154,10 @@ export const mr: TranslationSchema = {
       freeHint: 'या साइट्सवर तुम्ही पुस्तकाची फाइल डाउनलोड करा, आणि नंतर ती Slova द्वारे उघडा: डाउनलोड्समध्ये "याद्वारे उघडा" किंवा वरील "डिव्हाइसवरून डाउनलोड करा" बटण.',
       openSiteA11y: (label) => `${label} साइट उघडा`,
       publicDomainHint: 'हे सर्व सार्वजनिक डोमेन किंवा मोफत परवाने आहेत; स्वरूप — txt, epub. ओपन लायब्ररी आणि इंटरनेट आर्काइव्हमध्ये केवळ सार्वजनिक डोमेन डाउनलोड केले जाते — इतर सर्व पुस्तके तिथे फक्त भाड्याने आहेत.',
+      readPercent: (percent) => `${percent}% वाचले`,
+      continue: 'सुरू ठेवा',
+      continueA11y: (title) => `${title} वाचणे सुरू ठेवा`,
+      continuePercentA11y: (title, percent) => `${title} वाचणे सुरू ठेवा, ${percent}% वाचले`
     },
     languagePicker: {
       rowA11y: (value) => `मजकूर भाषा: ${value}`,
@@ -2750,6 +2787,7 @@ export const mr: TranslationSchema = {
       translateTitlesA11y: (label) => `नियम नावांचे भाषांतर: ${label}`,
       translateTitlesLabel: 'नावे भाषांतरित करा',
     },
+    emptyReply: '(रिकामे)'
   },
   connect: {
     tokenRejected: 'टोकन योग्य नाही',
@@ -2786,6 +2824,9 @@ export const mr: TranslationSchema = {
       howToShare: 'व्हिडिओ कसा शेअर करावा',
       close: 'बंद करा',
       loadingHint: 'याला काही सेकंद लागतील',
+      videoWithSubtitles: 'सबटायटलसह व्हिडिओ',
+      changeLanguage: 'भाषा बदला',
+      chooseLanguage: 'भाषा निवडा'
     },
     captcha: {
       title: 'तुम्ही बॉट नाही हे सिद्ध करा',
@@ -3428,7 +3469,8 @@ export const mr: TranslationSchema = {
     explainTitle: 'स्पष्टीकरण (AI)',
     explainReloadA11y: 'स्पष्टीकरण पुन्हा विचारा',
     explainEmpty: 'अद्याप रिकामा',
-    seekToMomentA11y: 'व्हिडिओमधील या क्षणावर जा'
+    seekToMomentA11y: 'व्हिडिओमधील या क्षणावर जा',
+    contextTranslationA11y: 'संदर्भासह भाषांतर'
   },
   themeSwitcher: {
     dark: 'डार्क थीम',
@@ -3595,6 +3637,7 @@ export const mr: TranslationSchema = {
     unknown: 'अज्ञात त्रुटी',
     retry: 'पुन्हा प्रयत्न करा',
     migrationFailed: 'स्थलांतर त्रुटी',
+    reload: 'पुन्हा लोड करा'
   },
   grammarPackErrors: {
     empty: 'रिकामা मजकूर',
@@ -3644,7 +3687,12 @@ export const mr: TranslationSchema = {
     speakOriginal: 'मूळ वाचून ऐका',
     speakTranslation: 'भाषांतर मोठ्याने वाचा',
     speakAiHint: 'एआय इशारा मोठ्याने वाचा',
-    durationMs: 'भाषणाशिवाय इशारा प्रदर्शित वेळ, ms'
+    durationMs: 'भाषणाशिवाय इशारा प्रदर्शित वेळ, ms',
+    afterHint: 'सूचनेनंतर',
+    afterHintClose: '✕ बंद करा',
+    afterHintStudy: '‹ शिका',
+    afterHintKnow: 'माहीत आहे ›',
+    afterHintA11y: (option) => `सूचनेनंतर: ${option}`
   },
   reviewCard: {
     title: 'तुमचे पुनरावलोकन Slova ला वाढण्यास मदत करते',
@@ -3653,5 +3701,33 @@ export const mr: TranslationSchema = {
     later: 'नंतर',
     laterA11y: 'नंतर आठवण करून द्या',
     never: 'पुन्हा दाखवू नका',
+  },
+  examplesPage: {
+    loading: 'उदाहरणे लोड होत आहेत…',
+    empty: 'उदाहरणे नाहीत',
+    emptyFor: (word) => `«${word}» साठी`,
+    swipeHint: '↕ स्वाइप करा'
+  },
+  mediaReading: {
+    noMedia: 'कोणतेही माध्यम निवडलेले नाही.',
+    toFilters: 'फिल्टरकडे',
+    noText: 'कोणताही मजकूर निवडलेला नाही.',
+    chooseText: 'कृपया फिल्टर पानावर मजकूर निवडा.',
+    goToFilters: 'फिल्टरवर जा',
+    bookInfo: (book, edition) => `पुस्तक ${book}, आवृत्ती: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `भाषांतर मॉडेल: ${model}`,
+    enginePreparing: (model) => `«${model}» मॉडेल आता कामासाठी तयार होत आहे: डाउनलोड होत आहे किंवा डिव्हाइसच्या मेमरीत सुरू होत आहे. इथे अचूक टक्केवारी नाही — फक्त «चालू आहे» किंवा «झाले» एवढेच माहीत असते, म्हणून वर्तुळ फक्त फिरते. ते नाहीसे झाले की मॉडेल तयार आहे आणि भाषांतर न थांबता चालेल. इंटरनेटशिवाय भाषांतरासाठी मॉडेल लागते.`,
+    engineDownloading: (model) => `इंटरनेटशिवाय भाषांतरासाठी «${model}» मॉडेलच्या फाइल्स डिव्हाइसवर डाउनलोड होत आहेत. टक्केवारी खरी आहे (किती डाउनलोड झाले) आणि दर 2 सेकंदांनी अद्ययावत होते.`,
+    lemasTitle: 'लेमा',
+    lemasText: 'लेमांचा (शब्दांच्या मूळ रूपांचा) डेटाबेस तयार होत आहे. त्यामुळे एका शब्दाची वेगवेगळी रूपे (होता, आहे, असेल) एकत्र येतात, आणि कार्ड व शब्दकोश बरोबर काम करतात. टक्केवारी खरी आहे आणि दर 2 सेकंदांनी अद्ययावत होते.',
+    dictTitle: 'शब्दकोश',
+    dictJa: 'जपानी मजकूर शब्दांमध्ये विभागण्यासाठी शब्दकोश डाउनलोड होत आहे: त्याशिवाय या भाषेतील सबटायटल स्वतंत्र शब्दांमध्ये विभागता येत नाहीत.',
+    dictZh: 'चिनी मजकूर शब्दांमध्ये विभागण्यासाठी शब्दकोश डाउनलोड होत आहे: त्याशिवाय या भाषेतील सबटायटल स्वतंत्र शब्दांमध्ये विभागता येत नाहीत.',
+    dictOther: 'मजकूर शब्दांमध्ये विभागण्यासाठी शब्दकोश डाउनलोड होत आहे: त्याशिवाय या भाषेतील सबटायटल स्वतंत्र शब्दांमध्ये विभागता येत नाहीत.',
+    sizeUnknown: 'आकार अजून माहीत नाही, म्हणून टक्केवारी नाही.',
+    percentReal: 'टक्केवारी खरी आहे आणि दर 2 सेकंदांनी अद्ययावत होते.',
+    showExplanationA11y: 'स्पष्टीकरण दाखवा'
   }
 }

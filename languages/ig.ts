@@ -86,7 +86,10 @@ export const ig: TranslationSchema = {
     translationLanguageLabel: 'Asụsụ e ji sụgharịa ya (asụsụ m ma asụ)',
     downloadingModel: 'Nbudata ụdị...',
     downloadingModelPercent: (percent) => `Nbudata ụdị... ${percent}%`,
-    swapLanguagesA11y: 'Gbanwee asụsụ'
+    swapLanguagesA11y: 'Gbanwee asụsụ',
+    learningLanguageSection: 'Asụsụ m na-amụ (asụsụ m na-amụ)',
+    translationLanguageSection: 'Asụsụ m maara (asụsụ e ji sụgharịa ya)',
+    translationModelLoading: 'Ntụgharị nsụgharị na-ebu ibu'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const ig: TranslationSchema = {
         blurTranslation: {
           label: 'Blur sụgharịrị ndepụta okwu',
           hint: 'The sụgharịrị ederede na-blurred ruo mgbe ị pịa ya'
+        },
+        lemmatization: {
+          label: 'Mkpọnwụ',
+          hint: 'Ụdị nke otu okwu (na-agba ọsọ, na-agba ọsọ, na-agba ọsọ): popup na-egosi ole ha dị, na ịchekwa na-edebe ụdị niile enyocha',
+          unavailable: 'Ụdị okwu dị naanị maka Bekee na Japanese ruo ugbu a',
+          loadFailed: 'Enweghi ike ibudata ụdị okwu — gbalịa ọzọ',
+          loading: (percent) => `Ntinye ụdị okwu... ${percent}%`,
+          jaIntlNote: 'A na-anakọta ụdị okwu Japanese naanị site na akwụkwọ ọkọwa okwu tokenizer (kuromoji) — na Intl enweghị ụdị ọhụụ agbakwunyere'
+        },
+        tokenizer: {
+          label: 'Nkewa okwu',
+          hintJa: 'Akwụkwọ ọkọwa okwu kuromoji (~ 17 MB, ebudatara na ndepụta okwu Japanese mbụ): oke okwu ziri ezi karị, furigana na ụdị okwu Japanese. A na-ewu intl n\'ime ihe nchọgharị ahụ ma ọ dịghị mkpa nbudata',
+          hintZh: 'The pinyin-pro dictionary (~19 MB, ebudatara na mbụ Chinese ndepụta okwu): pinyin n\'elu okwu. A na-ewu intl n\'ime ihe nchọgharị ahụ ma ọ dịghị mkpa nbudata',
+          dict: 'Akwụkwọ ọkọwa okwu',
+          intl: 'Intl (ihe nchọgharị)'
+        },
+        reading: {
+          furigana: 'Furigana',
+          pinyin: 'Pinyin',
+          hint: 'Ihe a na-agụ n\'akwụkwọ nta dị n\'elu okwu ndị dị n\'okpuru'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const ig: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova ngwa mkpanaka',
         caption: 'Slova na ekwentị gị kwa',
-      }
+      },
+      saveTranslationError: (error) => `Enweghi ike ịchekwa nsụgharị: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'Nkọwa okwu:',
@@ -1697,6 +1721,14 @@ export const ig: TranslationSchema = {
       neighbors: 'Mpaghara ndị agbata obi maka gburugburu',
       neighborsHint: 'Ugboro ole ndị agbata obi n\'akụkụ nke ọ bụla ka a na-eji dị ka ihe gbara ya gburugburu (chọrọ "Tụgharịa na ihe gbara ya gburugburu"). 0  enweghị ihe gbara ya gburugburu.',
       segmentsTitle: 'Segment translation mgbe track enweghị translation',
+    },
+    modelToast: {
+      title: 'Nbudata ụdị ntụgharị asụsụ',
+      body: 'Enweghị ụkpụrụ ntụgharị okwu ọkọlọtọ maka asụsụ abụọ a, yabụ a na-ebudata ụdị offline dị arọ karị. Nke a na-eme naanị otu ugboro.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `Ụdị ${model}: ${percent}%`,
+      ready: (model) => `Ihe nlereanya ${model} dị njikere. A na-eji ya asụgharị ndepụta okwu.`,
+      failed: (errors) => `Enweghi ike ibudata nsụgharị nsụgharị. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const ig: TranslationSchema = {
       inProgress: 'A malitelarị ịsụgharị ya',
       unsupported: 'Akwadoghi na ngwaọrụ a (iOS 18+)',
       invalidParams: (msg) => `Ihe ndị na-abaghị uru: ${msg}`
-    }
+    },
+    engineLabel: 'Injin ntụgharị:'
   },
   appOpenReminder: {
     channelName: 'Ihe Ncheta',
@@ -2116,6 +2149,10 @@ export const ig: TranslationSchema = {
       freeHint: 'Na saịtị ndị a ị na-ebudata faịlụ akwụkwọ ahụ, wee mepee ya site na Slova: Mepee na  na nbudata ma ọ bụ bọtịnụ Download site na ngwaọrụ n\'elu.',
       openSiteA11y: (label) => `Ebe a na-emeghe ${label}`,
       publicDomainHint: 'Ihe niile a bụ ngalaba ọha ma ọ bụ ikikere n\'efu; usoro  txt, epub. Open Library na Internet Archive na-enye naanị ngalaba ọha maka nbudata  akwụkwọ ndị ọzọ dị ebe ahụ bụ maka ịgbazite naanị.',
+      readPercent: (percent) => `${percent}% agụ`,
+      continue: 'Gaa n\'ihu',
+      continueA11y: (title) => `Gaa n'ihu na-agụ ${title}`,
+      continuePercentA11y: (title, percent) => `Gaa n'ihu na-agụ ${title}, ${percent}% gụọ`
     },
     languagePicker: {
       rowA11y: (value) => `Asụsụ ederede: ${value}`,
@@ -2745,6 +2782,7 @@ export const ig: TranslationSchema = {
       translateTitlesA11y: (label) => `Nsụgharị nke aha iwu: ${label}`,
       translateTitlesLabel: 'sụgharịa aha ndị ahụ',
     },
+    emptyReply: '(oghere)'
   },
   connect: {
     tokenRejected: 'Token adabaghị',
@@ -2781,6 +2819,9 @@ export const ig: TranslationSchema = {
       howToShare: 'Etu esi ekekọrịta vidiyo',
       close: 'Na-emechi',
       loadingHint: 'Nke a ga-ewe nkeji ole na ole',
+      videoWithSubtitles: 'Vidio nwere ndepụta okwu',
+      changeLanguage: 'Gbanwee asụsụ',
+      chooseLanguage: 'Họrọ asụsụ'
     },
     captcha: {
       title: 'Kwado na ị bụghị bot',
@@ -3423,7 +3464,8 @@ export const ig: TranslationSchema = {
     explainTitle: 'Nkọwa (AI)',
     explainReloadA11y: 'Rịọ nkọwa ọzọ',
     explainEmpty: 'N\'efu maka ugbu a',
-    seekToMomentA11y: 'Gaa na oge a na vidiyo'
+    seekToMomentA11y: 'Gaa na oge a na vidiyo',
+    contextTranslationA11y: 'Nsụgharị nwere ihe gbara ya gburugburu'
   },
   themeSwitcher: {
     dark: 'Okwu gbara ọchịchịrị',
@@ -3590,6 +3632,7 @@ export const ig: TranslationSchema = {
     unknown: 'Njehie amaghi',
     retry: 'Gbalịa ọzọ',
     migrationFailed: 'Njehie Mbugharị',
+    reload: 'Tinyegharịa'
   },
   grammarPackErrors: {
     empty: 'Ihe ederede efu',
@@ -3639,7 +3682,12 @@ export const ig: TranslationSchema = {
     speakOriginal: 'Gụọ nke mbụ n\'olu dara ụda',
     speakTranslation: 'Gụọ nsụgharị ahụ n\'olu dara ụda',
     speakAiHint: 'Na-agụ ihe ngosi AI n\'olu dara ụda',
-    durationMs: 'Hint ngosi oge na-enweghị okwu, ms'
+    durationMs: 'Hint ngosi oge na-enweghị okwu, ms',
+    afterHint: 'Mgbe a dọsịrị ya aka ná ntị',
+    afterHintClose: '✕ Nso nso',
+    afterHintStudy: '‹ Mụta ihe',
+    afterHintKnow: 'Amaara m ›',
+    afterHintA11y: (option) => `Mgbe ihe ngosi ahụ gasịrị: ${option}`
   },
   reviewCard: {
     title: 'Nyocha gị na-enyere Slova aka itolite',
@@ -3648,5 +3696,33 @@ export const ig: TranslationSchema = {
     later: 'Mgbe e mesịrị',
     laterA11y: 'Chetara m mgbe e mesịrị',
     never: 'Egosila ọzọ'
+  },
+  examplesPage: {
+    loading: 'Na-ebute ihe atụ...',
+    empty: 'Enweghị ihe atụ',
+    emptyFor: (word) => `maka ${word}`,
+    swipeHint: '↕ swipe'
+  },
+  mediaReading: {
+    noMedia: 'Enweghị mgbasa ozi ahọrọ.',
+    toFilters: 'Maka nzacha',
+    noText: 'Enweghị ederede ahọrọ.',
+    chooseText: 'Biko họrọ ederede na ibe nzacha.',
+    goToFilters: 'Gaa na nzacha',
+    bookInfo: (book, edition) => `Akwụkwọ ${book}, Mbipụta: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Ụdị ntụgharị: ${model}`,
+    enginePreparing: (model) => `Ihe nlereanya ${model} na-adị njikere: ọ na-ebudata ma ọ bụ na-amalite na ebe nchekwa ngwaọrụ. Enweghị pasent ziri ezi ebe a — naanị na-aga n'ihu ma ọ bụ mere ka amaara, ya mere okirikiri ahụ na-agbagharị. Mgbe ọ na-apụ n'anya, ihe nlereanya ahụ adịla njikere, nsụgharị ahụ na-aga n'ihu n'akwụsịghị akwụsị. Ihe nlereanya ahụ dị mkpa iji sụgharịa na-enweghị ịntanetị.`,
+    engineDownloading: (model) => `${model} faịlụ ihe atụ na-ebudata na ngwaọrụ ka ị nwee ike ịsụgharị na-enweghị ịntanetị. Pasent ahụ bụ eziokwu (ego ole ebudatarala) ma na-emelite kwa sekọnd abụọ.`,
+    lemasTitle: 'Lemmas',
+    lemasText: 'A na-akwadebe nchekwa data nke lemma (ụdị okwu ndị bụ isi). Site n\'iji ya eme ihe, a na-achịkọta ụdị dị iche iche nke otu okwu (bụ, bụ, bụrụ) n\'otu, ka kaadị na akwụkwọ ọkọwa okwu ahụ wee na-arụ ọrụ n\'ụzọ ziri ezi. Pasent ahụ bụ eziokwu ma na-emelite kwa sekọnd abụọ.',
+    dictTitle: 'Akwụkwọ ọkọwa okwu',
+    dictJa: 'A na-ebudata akwụkwọ ọkọwa okwu iji kewaa ederede Japanese n\'ime okwu: na-enweghị ya, ndepụta okwu n\'asụsụ a enweghị ike kewaa n\'ime okwu dị iche iche.',
+    dictZh: 'A na-ebudata akwụkwọ ọkọwa okwu iji kewaa ederede Chinese n\'ime okwu: na-enweghị ya, ndepụta okwu n\'asụsụ a enweghị ike kewaa n\'ime okwu dị iche iche.',
+    dictOther: 'A na-ebudata akwụkwọ ọkọwa okwu iji kewaa ederede n\'ime okwu: na-enweghị ya, ndepụta okwu n\'asụsụ a enweghị ike kewaa n\'ime okwu dị iche iche.',
+    sizeUnknown: 'A mabeghị otú ha hà, n\'ihi ya, e nweghị pasent.',
+    percentReal: 'Pasent ahụ bụ eziokwu ma na-emelite kwa sekọnd abụọ.',
+    showExplanationA11y: 'Gosi nkọwa'
   }
 }

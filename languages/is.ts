@@ -86,7 +86,10 @@ export const is: TranslationSchema = {
     translationLanguageLabel: 'Þýðingarmál (mál sem ég kann)',
     downloadingModel: 'Sækja líkan...',
     downloadingModelPercent: (percent) => `Sækja líkan... ${percent}%`,
-    swapLanguagesA11y: 'Skipta um tungumál'
+    swapLanguagesA11y: 'Skipta um tungumál',
+    learningLanguageSection: 'Tungumálið sem ég er að læra',
+    translationLanguageSection: 'Tungumálið sem ég kann (þýðingarmál)',
+    translationModelLoading: 'Þýðingarmyndin er að hlaða'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const is: TranslationSchema = {
         blurTranslation: {
           label: 'Blur þýdd titlar',
           hint: 'Þýdd textinn er óljós fyrr en þú smellir á það'
+        },
+        lemmatization: {
+          label: 'Lemmatisering',
+          hint: 'Forms af einu orði (hlaupa, hlaupa, hlaupa): Popup sýnir hversu margir eru, og sparnaður heldur öllum athugað eyðublöð',
+          unavailable: 'Orðform eru aðeins í boði fyrir ensku og japönsku svo langt',
+          loadFailed: 'Ekki hægt að hlaða orðformum — prófa aftur',
+          loading: (percent) => `Að hlaða orðaformi... ${percent}%`,
+          jaIntlNote: 'Japönsk orðform eru safnað aðeins af orðabókarinn tokenizer (kuromoji) — með Intl engin ný form eru bætt við'
+        },
+        tokenizer: {
+          label: 'Segmentering orða',
+          hintJa: 'Orðabókin kuromoji (~17 MB, hlaðið niður með fyrstu japönsku texta): nákvæmari orðamörk, furigana og japönsk orðform. Intl er innbyggður í vafranum og þarf ekki að hlaða niður',
+          hintZh: 'The pinyin-pro orðabók (~ 19 MB, hlaðið niður með fyrstu kínversku undirtitlana): pinyin fyrir ofan orðin. Intl er innbyggður í vafranum og þarf ekki að hlaða niður',
+          dict: 'Orðabók',
+          intl: 'Intl (vafra)'
+        },
+        reading: {
+          furigana: 'Fúríka',
+          pinyin: 'Pínínín',
+          hint: 'Lesturinn í litlum letri fyrir ofan texta'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const is: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova farsímaforrit',
         caption: 'Slova á símanum þínum líka',
-      }
+      },
+      saveTranslationError: (error) => `Ekki tókst að vista þýðingu: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'Undirleitarorð:',
@@ -1697,6 +1721,14 @@ export const is: TranslationSchema = {
       neighbors: 'Samliggjandi þættir í samhengi',
       neighborsHint: 'Hve margir nágrannahlutir á hvorri hlið eru notaðir sem samhengi (þarf að þýða með samhengi). 0  Ekkert samhengi.',
       segmentsTitle: 'Segment þýðing þegar brautin hefur engin þýðing',
+    },
+    modelToast: {
+      title: 'Að hlaða niður þýðingarmynd',
+      body: 'Það er engin staðal þýðinga líkan fyrir þessa tungumálapar, þannig að þyngri offline líkan er verið að hlaða niður. Ūetta gerist bara einu sinni.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `Líkan ${model}: ${percent}%`,
+      ready: (model) => `${model} módelið er tilbúið. Undirtitlar eru þýddir með því.`,
+      failed: (errors) => `Ekki hægt að hlaða niður þýðingu fyrirmynd. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const is: TranslationSchema = {
       inProgress: 'Þýðing er þegar í gangi',
       unsupported: 'Ekki studd á þessu tæki (iOS 18+)',
       invalidParams: (msg) => `Ógildilegir mælikvarðar: ${msg}`
-    }
+    },
+    engineLabel: 'Þýðingarvél:'
   },
   appOpenReminder: {
     channelName: 'Minningar',
@@ -2116,6 +2149,10 @@ export const is: TranslationSchema = {
       freeHint: 'Á þessum síðum hlaðið þið niður bókskránni og opnið hana í gegnum Slova: Open with in downloads eða Download from device hnappinn hér að ofan.',
       openSiteA11y: (label) => `Opin síða ${label}`,
       publicDomainHint: 'Allt þetta er opinbert vald eða frjáls leyfi; snið  txt, epub. Opið bókasafn og Netskjalasafn bjóða aðeins almenningi að hlaða niður  hinar bækurnar þar eru aðeins til leigu.',
+      readPercent: (percent) => `${percent}% lesinn`,
+      continue: 'Haltu áfram',
+      continueA11y: (title) => `Halda áfram að lesa ${title}`,
+      continuePercentA11y: (title, percent) => `Halda áfram að lesa ${title}, ${percent}% lesa`
     },
     languagePicker: {
       rowA11y: (value) => `Textmál: ${value}`,
@@ -2745,6 +2782,7 @@ export const is: TranslationSchema = {
       translateTitlesA11y: (label) => `Þýðing reglunanna: ${label}`,
       translateTitlesLabel: 'þýða nöfnin',
     },
+    emptyReply: '(tólmur)'
   },
   connect: {
     tokenRejected: 'Merkið passar ekki',
@@ -2781,6 +2819,9 @@ export const is: TranslationSchema = {
       howToShare: 'Hvernig á að deila myndbandi',
       close: 'Nærri',
       loadingHint: 'Þetta tekur nokkrar sekúndur',
+      videoWithSubtitles: 'Myndband með texta',
+      changeLanguage: 'Breyta tungumáli',
+      chooseLanguage: 'Veldu tungumál'
     },
     captcha: {
       title: 'Staðfesta að þú ert ekki vélmenni',
@@ -3423,7 +3464,8 @@ export const is: TranslationSchema = {
     explainTitle: 'Skýring (AI)',
     explainReloadA11y: 'Óska eftir skýringum aftur',
     explainEmpty: 'Ekkert núna',
-    seekToMomentA11y: 'Farðu á þetta augnablik í myndbandinu'
+    seekToMomentA11y: 'Farðu á þetta augnablik í myndbandinu',
+    contextTranslationA11y: 'Þýðing með samhengi'
   },
   themeSwitcher: {
     dark: 'Dökk þema',
@@ -3590,6 +3632,7 @@ export const is: TranslationSchema = {
     unknown: 'Óþekkt villur',
     retry: 'Reyndu aftur',
     migrationFailed: 'Vandamál í flutningi',
+    reload: 'Endurhlaða'
   },
   grammarPackErrors: {
     empty: 'Laus texti',
@@ -3639,7 +3682,12 @@ export const is: TranslationSchema = {
     speakOriginal: 'Lestu upprunalega upphátt',
     speakTranslation: 'Lestu þýðingu upphátt',
     speakAiHint: 'Lestu vísbendingu AI upphátt',
-    durationMs: 'Hint sýningartími án tals, ms'
+    durationMs: 'Hint sýningartími án tals, ms',
+    afterHint: 'Eftir ábendinguna',
+    afterHintClose: '✕ Nærri',
+    afterHintStudy: '‹ Lærðu',
+    afterHintKnow: 'Ég veit ›',
+    afterHintA11y: (option) => `Eftir ábendinguna: ${option}`
   },
   reviewCard: {
     title: 'Umsögn þín hjálpar Slova vaxa',
@@ -3648,5 +3696,33 @@ export const is: TranslationSchema = {
     later: 'Síðar',
     laterA11y: 'Minntu mig á ūađ seinna',
     never: 'Ekki koma aftur'
+  },
+  examplesPage: {
+    loading: 'Loading dæmi...',
+    empty: 'Ekkert dæmi',
+    emptyFor: (word) => `fyrir ${word}`,
+    swipeHint: '↕ sveifla'
+  },
+  mediaReading: {
+    noMedia: 'Ekki valinn fjölmiðill.',
+    toFilters: 'Fyrir síur',
+    noText: 'Enginn texti valinn.',
+    chooseText: 'Vinsamlegast veldu texta á síðu sía.',
+    goToFilters: 'Farðu í síur',
+    bookInfo: (book, edition) => `Bók ${book}, útgáfa: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Þýðingarlíkan: ${model}`,
+    enginePreparing: (model) => `The ${model} líkan er að verða tilbúinn: það er að hlaða niður eða byrja í minni tækinu. Það er engin nákvæmur hlutfall hér — aðeins  í gangi  eða  gerð  er þekkt, svo hringurinn snýst bara. Þegar það hverfur er fyrirmyndin tilbúin og þýðingin fer af stað án hléar. Fyrirmyndin er nauðsynleg til að þýða án nets.`,
+    engineDownloading: (model) => `The ${model} módel skrár eru að hlaða niður á tækið svo þú getur þýtt án þess að internetið. Hlutfallið er raunverulegt (hve mikið er þegar hlaðið niður) og uppfært á 2 sekúndum fresti.`,
+    lemasTitle: 'Lemmur',
+    lemasText: 'Lemma gagnagrunnurinn (grunnform orða) er í undirbúningi. Með því eru mismunandi gerðir eins orðs (var, voru, vera) sameinaðar í eitt, svo að kortin og orðabókin virki rétt. Hlutfallið er raunverulegt og uppfært á 2 sekúndum fresti.',
+    dictTitle: 'Orðabók',
+    dictJa: 'Orðabók til að skipta japönskum texta í orð er að hlaða niður: án hennar er ekki hægt að skipta undirskriftum á þessu tungumáli í einstök orð.',
+    dictZh: 'Orðabók til að skipta kínverska texta í orð er að hlaða niður: án hennar er ekki hægt að skipta undirtitlum á þessu tungumáli í einstök orð.',
+    dictOther: 'Orðabók til að skipta texta í orð er að hlaða niður: án hennar er ekki hægt að skipta undirskriftum á þessu tungumáli í einstök orð.',
+    sizeUnknown: 'Stærðin er ekki þekkt ennþá, svo það er engin hlutfall.',
+    percentReal: 'Hlutfallið er raunverulegt og uppfært á 2 sekúndum fresti.',
+    showExplanationA11y: 'Sýna skýringu'
   }
 }

@@ -86,7 +86,10 @@ export const km: TranslationSchema = {
     translationLanguageLabel: 'ភាសាបកប្រែ (ភាសាដែលខ្ញុំដឹង)',
     downloadingModel: 'ទាញយកម៉ូដែល...',
     downloadingModelPercent: (percent) => `ទាញយកម៉ូដែល... ${percent}%`,
-    swapLanguagesA11y: 'ផ្លាស់ប្តូរភាសា'
+    swapLanguagesA11y: 'ផ្លាស់ប្តូរភាសា',
+    learningLanguageSection: 'ភាសាដែលខ្ញុំកំពុងរៀន (ភាសាសិក្សា)',
+    translationLanguageSection: 'ភាសាដែលខ្ញុំដឹង (ភាសាបកប្រែ)',
+    translationModelLoading: 'ម៉ូដែលបកប្រែកំពុងបំពេញ'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const km: TranslationSchema = {
         blurTranslation: {
           label: 'Blur ការបកប្រែ subtitles',
           hint: 'អត្ថបទដែលបកប្រែត្រូវបាន blurred រហូតដល់អ្នកចុចវា'
+        },
+        lemmatization: {
+          label: 'Lemmatization',
+          hint: 'ទម្រង់នៃពាក្យមួយ (រត់, រត់, រត់): popup បង្ហាញថាមានប៉ុន្មាន ហើយការរក្សាទុករក្សាបានគ្រប់ទម្រង់ដែលត្រូវបានពិនិត្យមើល',
+          unavailable: 'ទម្រង់ Word មានតែសម្រាប់ភាសាអង់គ្លេស និងជប៉ុនប៉ុណ្ណោះរហូតមកដល់ពេលនេះ',
+          loadFailed: 'មិនអាចផ្ទុកទម្រង់ពាក្យបាន — សាកល្បងម្តងទៀត',
+          loading: (percent) => `ការផ្ទុកទម្រង់ពាក្យ... ${percent}%`,
+          jaIntlNote: 'ទម្រង់ពាក្យជាភាសាជប៉ុនត្រូវបានប្រមូលផ្តុំដោយពាក្យគម្ពីរ Tokenizer (kuromoji) — ជាមួយនឹង Intl គ្មានទម្រង់ថ្មីត្រូវបានបន្ថែម'
+        },
+        tokenizer: {
+          label: 'ការបែងចែកពាក្យ',
+          hintJa: 'វចនានុក្រម kuromoji (~17 MB, ទាញយកជាមួយអក្សរជប៉ុនដំបូង): ព្រំដែនពាក្យដែលត្រឹមត្រូវជាង, furigana និងទម្រង់ពាក្យជប៉ុន។ Intl ត្រូវបានសាងសង់នៅក្នុង browser និងមិនត្រូវការការទាញយក',
+          hintZh: 'វចនានុក្រម pinyin-pro (~19 MB, ទាញយកជាមួយអក្សរសិល្ប៍ចិនដំបូង): pinyin នៅលើពាក្យ។ Intl ត្រូវបានសាងសង់នៅក្នុង browser និងមិនត្រូវការការទាញយក',
+          dict: 'វចនានុក្រម',
+          intl: 'Intl (អ៊ិនធឺណិត)'
+        },
+        reading: {
+          furigana: 'ហ្វូរីហ្គាណា',
+          pinyin: 'Pinyin',
+          hint: 'ការអាននៅក្នុងអក្សរតូចខាងលើនៃពាក្យ Subtitle'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const km: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova កម្មវិធីចល័ត',
         caption: 'Slova នៅលើទូរស័ព្ទរបស់អ្នកដែរ',
-      }
+      },
+      saveTranslationError: (error) => `បរាជ័យក្នុងការរក្សាទុកការបកប្រែ: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'ពាក្យ Subtitle:',
@@ -1697,6 +1721,14 @@ export const km: TranslationSchema = {
       neighbors: 'ផ្នែកជិតខាងសម្រាប់ប្រព័ន្ធ',
       neighborsHint: 'តើមានភាគីជិតខាងប៉ុន្មាននៅភាគីនីមួយៗ ដែលត្រូវបានប្រើជាប្រវត្តិ (តម្រូវឱ្យ "Translate with context") ។ 0  គ្មានប្រព័ន្ធ។',
       segmentsTitle: 'ការបកប្រែផ្នែកនៅពេលដងផ្លូវគ្មានការបកប្រែ',
+    },
+    modelToast: {
+      title: 'ការទាញយកគំរូបកប្រែ',
+      body: 'មិនមានម៉ូដែលបកប្រែ Subtitle ស្តង់ដារសម្រាប់គូភាសានេះទេ ដូច្នេះម៉ូដែល Offline ដែលមានទំហំធំជាងនេះ ត្រូវបានទាញយក។ រឿងនេះកើតឡើងតែម្តងប៉ុណ្ណោះ។',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `គំរូ ${model}: ${percent}%`,
+      ready: (model) => `ម៉ូដែល ${model} បានត្រៀមរួចរាល់ហើយ Subtitles ត្រូវបានបកប្រែជាមួយវា។`,
+      failed: (errors) => `មិនអាចទាញយកម៉ូដែលបកប្រែបានទេ។ ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const km: TranslationSchema = {
       inProgress: 'ការបកប្រែកំពុងដំណើរការហើយ',
       unsupported: 'មិនបានគាំទ្រនៅលើឧបករណ៍នេះ (iOS 18+)',
       invalidParams: (msg) => `កំណត់មិនត្រឹមត្រូវ: ${msg}`
-    }
+    },
+    engineLabel: 'ម៉ាស៊ីនបកប្រែ:'
   },
   appOpenReminder: {
     channelName: 'ការរំលឹក',
@@ -2116,6 +2149,10 @@ export const km: TranslationSchema = {
       freeHint: 'នៅលើគេហទំព័រទាំងនេះអ្នកទាញយកឯកសារសៀវភៅ បន្ទាប់មកបើកវាតាមរយៈ Slova:  បើកដោយ នៅក្នុងការទាញយកឬ  ទាញយកពីឧបករណ៍ ប៊ូតុងខាងលើ។',
       openSiteA11y: (label) => `ទំព័របើក ${label}`,
       publicDomainHint: 'ទាំងអស់នេះជាឯកសារសាធារណៈ ឬអាជ្ញាប័ណ្ណសេរី; ទម្រង់  txt, epub បណ្ណាល័យបើកចំហ និងអនុស្សាវរីយ៍អ៊ីនធឺណិតផ្តល់ជូនតែឯកសារសាធារណៈសម្រាប់ទាញយក  សៀវភៅផ្សេងទៀតមានតែសម្រាប់ជួលប៉ុណ្ណោះ។',
+      readPercent: (percent) => `${percent}% អាន`,
+      continue: 'បន្ត',
+      continueA11y: (title) => `បន្តអាន ${title}`,
+      continuePercentA11y: (title, percent) => `Continue reading ${title}, ${percent}% បានអាន`
     },
     languagePicker: {
       rowA11y: (value) => `ភាសាអត្ថបទ: ${value}`,
@@ -2745,6 +2782,7 @@ export const km: TranslationSchema = {
       translateTitlesA11y: (label) => `ការបកប្រែឈ្មោះច្បាប់: ${label}`,
       translateTitlesLabel: 'បកប្រែឈ្មោះ',
     },
+    emptyReply: '(គ្មាន)'
   },
   connect: {
     tokenRejected: 'Token មិនត្រូវទេ',
@@ -2781,6 +2819,9 @@ export const km: TranslationSchema = {
       howToShare: 'របៀបចែករំលែកវីដេអូ',
       close: 'បិទ',
       loadingHint: 'នេះនឹងចំណាយពេលប៉ុន្មានវិនាទី',
+      videoWithSubtitles: 'វីដេអូដែលមានអក្សរក្រោម',
+      changeLanguage: 'ផ្លាស់ប្តូរភាសា',
+      chooseLanguage: 'ជ្រើសរើសភាសា'
     },
     captcha: {
       title: 'បញ្ជាក់ថា អ្នកមិនមែនជា robot ទេ',
@@ -3423,7 +3464,8 @@ export const km: TranslationSchema = {
     explainTitle: 'ការពន្យល់ (AI)',
     explainReloadA11y: 'សុំការបំភ្លឺម្តងទៀត',
     explainEmpty: 'សូន្យសម្រាប់ពេលនេះ',
-    seekToMomentA11y: 'ទៅដល់ពេលនេះនៅក្នុងវីដេអូ'
+    seekToMomentA11y: 'ទៅដល់ពេលនេះនៅក្នុងវីដេអូ',
+    contextTranslationA11y: 'ការបកប្រែជាមួយបរិបទ'
   },
   themeSwitcher: {
     dark: 'ប្រធានបទខ្មៅ',
@@ -3590,6 +3632,7 @@ export const km: TranslationSchema = {
     unknown: 'កំហុសមិនស្គាល់',
     retry: 'សាកល្បងម្តងទៀត',
     migrationFailed: 'កំហុសនៃការផ្លាស់ប្តូរ',
+    reload: 'ដំឡើងវិញ'
   },
   grammarPackErrors: {
     empty: 'ខ្លឹមសារគ្មាន',
@@ -3639,7 +3682,12 @@ export const km: TranslationSchema = {
     speakOriginal: 'អានអក្សរដើមចេញ',
     speakTranslation: 'អានការបកប្រែឡើង',
     speakAiHint: 'សូមអានការណែនាំ AI ចេញជាសំឡេង',
-    durationMs: 'Hint បង្ហាញពេលវេលាដោយគ្មានការនិយាយ, ms'
+    durationMs: 'Hint បង្ហាញពេលវេលាដោយគ្មានការនិយាយ, ms',
+    afterHint: 'ក្រោយពីមានសញ្ញា',
+    afterHintClose: '✕ ជិត',
+    afterHintStudy: '‹ រៀន',
+    afterHintKnow: 'ខ្ញុំដឹងហើយ',
+    afterHintA11y: (option) => `បន្ទាប់ ពីការណែនាំ: ${option}`
   },
   reviewCard: {
     title: 'ការពិនិត្យមើលរបស់អ្នកជួយអោយ Slova រីកចម្រើន',
@@ -3648,5 +3696,33 @@ export const km: TranslationSchema = {
     later: 'ក្រោយមកទៀត',
     laterA11y: 'សូមរំលឹកខ្ញុំនៅពេលក្រោយ',
     never: 'កុំបង្ហាញខ្លួនម្តងទៀត'
+  },
+  examplesPage: {
+    loading: 'បង្ហោះឧទាហរណ៍...',
+    empty: 'គ្មានឧទាហរណ៍',
+    emptyFor: (word) => `សម្រាប់ ${word}`,
+    swipeHint: '↕ វាយ'
+  },
+  mediaReading: {
+    noMedia: 'គ្មានប្រព័ន្ធផ្សព្វផ្សាយដែលជ្រើសរើស។',
+    toFilters: 'ទៅកាន់ filter',
+    noText: 'គ្មានអត្ថបទដែលជ្រើសរើស។',
+    chooseText: 'សូមជ្រើសរើសអត្ថបទនៅលើទំព័រ filter ។',
+    goToFilters: 'ទៅកាន់ filter',
+    bookInfo: (book, edition) => `សៀវភៅ ${book}, ការបោះពុម្ព: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `ម៉ូដែលបកប្រែ: ${model}`,
+    enginePreparing: (model) => `គំរូ ${model} កំពុងតែត្រៀមខ្លួន: វាកំពុងតែទាញយក ឬចាប់ផ្តើមនៅក្នុងចងចាំឧបករណ៍។ គ្មានភាគរយជាក់លាក់នៅទីនេះ — មានតែ "កំពុងដំណើរការ" ឬ "បានធ្វើ" ដែលត្រូវបានគេស្គាល់ ដូច្នេះរង្វង់នេះគ្រាន់តែរត់។ នៅពេលដែលវាបាត់ទៅហើយ ម៉ូដែលបានត្រៀមរួចហើយ ការបកប្រែដំណើរការដោយគ្មានការឈប់ឈរ។ គំរូ ត្រូវការ ដើម្បី បកប្រែ ដោយ គ្មាន អ៊ីនធឺណិត ។`,
+    engineDownloading: (model) => `ឯកសារគំរូ ${model} ត្រូវបានទាញយកទៅក្នុងឧបករណ៍ ដូច្នេះអ្នកអាចបកប្រែដោយគ្មានអ៊ីនធឺណិត។ ភាគរយគឺពិត (ចំនួនដែលត្រូវបានទាញយករួចហើយ) និងធ្វើបច្ចុប្បន្នភាពរៀងរាល់ 2 វិនាទី។`,
+    lemasTitle: 'លេម៉ា',
+    lemasText: 'មូលដ្ឋានទិន្នន័យ lemma (ទម្រង់មូលដ្ឋាននៃពាក្យ) កំពុងត្រូវបានរៀបចំ។ [រូបភាព នៅ ទំព័រ ១៦] ភាគរយនេះពិតជាពិត និងកែប្រែរាល់ 2 វិនាទីម្តង។',
+    dictTitle: 'វចនានុក្រម',
+    dictJa: 'វចនានុក្រម សម្រាប់ បំបែក អត្ថបទ ភាសា ជប៉ុន ទៅ ជា ពាក្យ កំពុង តែ ទាញ យក: ដោយ គ្មាន វចនានុក្រម នេះ អក្សរ ក្រោម ក្នុង ភាសា នេះ មិន អាច បំបែក ទៅ ជា ពាក្យ ដាច់ ដោយ ឡែក ពី គ្នា បាន ទេ។',
+    dictZh: 'វចនានុក្រម សម្រាប់ បំបែក អក្សរ ចិន ទៅ ជា ពាក្យ កំពុង តែ ទាញ យក: ដោយ គ្មាន វចនានុក្រម នេះ អក្សរ ក្រោម ក្នុង ភាសា នេះ មិន អាច បំបែក ទៅ ជា ពាក្យ ដាច់ ដោយ ឡែក ពី គ្នា បាន ទេ។',
+    dictOther: 'វចនានុក្រមសម្រាប់បំបែកអត្ថបទទៅជាពាក្យកំពុងតែទាញយក: បើគ្មានវចនានុក្រមនេះទេ អក្សរចម្រៀងក្នុងភាសានេះមិនអាចបំបែកទៅជាពាក្យដាច់ដោយឡែកបាន។',
+    sizeUnknown: 'ទំហំមិនត្រូវបានគេស្គាល់នៅឡើយទេ ដូច្នេះគ្មានភាគរយទេ។',
+    percentReal: 'ភាគរយនេះពិតជាពិត និងកែប្រែរាល់ 2 វិនាទីម្តង។',
+    showExplanationA11y: 'បង្ហាញការពន្យល់'
   }
 }

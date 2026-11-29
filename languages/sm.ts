@@ -86,7 +86,10 @@ export const sm: TranslationSchema = {
     translationLanguageLabel: 'Gagana faaliliu (gagana ou te iloa)',
     downloadingModel: 'Sii mai le faataitaiga...',
     downloadingModelPercent: (percent) => `Sii mai le faataitaiga... ${percent}%`,
-    swapLanguagesA11y: 'Fesuiaʻi gagana'
+    swapLanguagesA11y: 'Fesuiaʻi gagana',
+    learningLanguageSection: 'O le gagana o loo ou aʻoaʻoina (gagana o le aʻoga)',
+    translationLanguageSection: 'O le gagana ou te iloa (gagana faaliliu)',
+    translationModelLoading: 'O loo utaina le faataitaiga faaliliuga'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const sm: TranslationSchema = {
         blurTranslation: {
           label: 'Blur le ulutala faaliliuina',
           hint: 'O le faaliliuina o le mau ua fufusi seia oo ina e kiliki i ai'
+        },
+        lemmatization: {
+          label: 'Lemmatization',
+          hint: 'Foliga o se upu e tasi (tamoe, tamoe, tamoe): o le oso ae faaalia ai le tele o loo i ai, ma le faasaoina tausia pepa uma siakiina',
+          unavailable: 'E na o le Igilisi ma le Iapani e maua ai pepa o upu i le taimi nei',
+          loadFailed: 'E le mafai ona utaina pepa upu — toe taumafai',
+          loading: (percent) => `O le utaina o pepa o upu... ${percent}%`,
+          jaIntlNote: 'O upu Iapani e aoina na o le lolomifefiloi (kuromoji) — ma Intl e leai ni ituaiga fou e faʻaopoopoina'
+        },
+        tokenizer: {
+          label: 'Vaevaega o upu',
+          hintJa: 'O le kuromoji dictionary (~17 MB, downloaded with the first Japanese subtitles): sili atu ona saʻo upu tuaoi, furigana ma Iapani upu foliga. ua fausia Intl i le browser ma e manaomia e leai se download',
+          hintZh: 'The pinyin-pro dictionary (~19 MB, downloaded with the first Chinese subtitles): pinyin i luga atu o upu. ua fausia Intl i le browser ma e manaomia e leai se download',
+          dict: 'Lomifefiloi',
+          intl: 'Intl (suʻesuʻega)'
+        },
+        reading: {
+          furigana: 'Fugalaau',
+          pinyin: 'Pinyin',
+          hint: 'O le faitauga i mataitusi laiti i luga o le upu subtitle'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const sm: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova telefoni feaveaʻi',
         caption: 'Slova i lau telefoni foʻi',
-      }
+      },
+      saveTranslationError: (error) => `E le mafai ona faasaoina le faaliliuga: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'Faʻaupuga upu:',
@@ -1697,6 +1721,14 @@ export const sm: TranslationSchema = {
       neighbors: 'Vaega tuaoi mo le tulaga',
       neighborsHint: 'O le a le tele o vaega tuaoi i itu taʻitasi o loʻo faʻaaogaina e avea ma faʻamatalaga (manaʻomia le "Faʻaliliu ma le faʻamatalaga"). 0  leai se mataupu.',
       segmentsTitle: 'faaliliuga vaega pe afai e leai se faaliliuga o le ala',
+    },
+    modelToast: {
+      title: 'Sii mai se ata faataitai o le faaliliuga',
+      body: 'E leai se faʻataʻitaʻiga faʻapitoa mo le faaliliuina o ulutala mo lenei paga gagana, o lea ua sii mai ai se faʻataʻitaʻiga e sili atu ona mamafa. E na o le faatasi lava e tupu ai lenei mea.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `Faataitaiga ${model}: ${percent}%`,
+      ready: (model) => `Ua sauni le faataʻitaʻiga ${model}. E faaliliuina ai foʻi ulutala.`,
+      failed: (errors) => `E le mafai ona sii mai le faataitaiga faaliliuga. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const sm: TranslationSchema = {
       inProgress: 'O loo faagasolo le faaliliuga',
       unsupported: 'E le lagolagoina i lenei masini (iOS 18+)',
       invalidParams: (msg) => `Faataʻitaʻiga le saʻo: ${msg}`
-    }
+    },
+    engineLabel: 'Faaliliuga afi:'
   },
   appOpenReminder: {
     channelName: 'Faamanatuga',
@@ -2116,6 +2149,10 @@ export const sm: TranslationSchema = {
       freeHint: 'I luga o nei nofoaga e te sii mai ai le faila o le tusi, ona tatala lea i le Slova: Open with in downloads or the Download from device button above.',
       openSiteA11y: (label) => `Nofoaga tatala ${label}`,
       publicDomainHint: 'O nei mea uma o ni laisene lautele po o laisene saoloto; faatulagaga  txt, epub. O le Faletusi Tatala ma le Initaneti Archive o loo ofoina atu na o le lautele lautele mo le siiina  o isi tusi o loo i ai mo na o le lisiina.',
+      readPercent: (percent) => `${percent}% faitau`,
+      continue: 'Ia faaauau pea',
+      continueA11y: (title) => `Ia faaauau pea le faitauina o ${title}`,
+      continuePercentA11y: (title, percent) => `Ia faaauau pea le faitauina o ${title}, ${percent}% faitau`
     },
     languagePicker: {
       rowA11y: (value) => `Gagana o le tusiga: ${value}`,
@@ -2745,6 +2782,7 @@ export const sm: TranslationSchema = {
       translateTitlesA11y: (label) => `Faaliliuga o igoa o tulafono: ${label}`,
       translateTitlesLabel: 'faaliliu igoa',
     },
+    emptyReply: '(gaogao)'
   },
   connect: {
     tokenRejected: 'E le fetaui le faailoga',
@@ -2781,6 +2819,9 @@ export const sm: TranslationSchema = {
       howToShare: 'Faʻafefea ona faʻasoa se vitio',
       close: 'Tapunia',
       loadingHint: 'E na o ni nai sekone e alu ai',
+      videoWithSubtitles: 'Vitio ma ulutala',
+      changeLanguage: 'Suia le gagana',
+      chooseLanguage: 'Filifili le gagana'
     },
     captcha: {
       title: 'Faʻamaonia o oe e le o se bot',
@@ -3423,7 +3464,8 @@ export const sm: TranslationSchema = {
     explainTitle: 'Faʻamatalaga (AI)',
     explainReloadA11y: 'Toe talosagaina le faamalamalamaga',
     explainEmpty: 'E leai se mea o iai mo le taimi nei',
-    seekToMomentA11y: 'Alu i le taimi lenei i le vitio'
+    seekToMomentA11y: 'Alu i le taimi lenei i le vitio',
+    contextTranslationA11y: 'Faaliliuga ma le mataupu'
   },
   themeSwitcher: {
     dark: 'Uiga pogisa',
@@ -3590,6 +3632,7 @@ export const sm: TranslationSchema = {
     unknown: 'Sese le iloa',
     retry: 'Toe taumafai',
     migrationFailed: 'Sese o le femalagaaʻi',
+    reload: 'Toe uta'
   },
   grammarPackErrors: {
     empty: 'Tusitusiga gaogao',
@@ -3639,7 +3682,12 @@ export const sm: TranslationSchema = {
     speakOriginal: 'Faitau leotele le uluaʻi kopi',
     speakTranslation: 'Faitau leotele le faaliliuga',
     speakAiHint: 'Faitau le faailoilo AI leotele',
-    durationMs: 'Faʻaaliga faʻaalia taimi e aunoa ma le tautala, ms'
+    durationMs: 'Faʻaaliga faʻaalia taimi e aunoa ma le tautala, ms',
+    afterHint: 'Ina ua uma le faailo',
+    afterHintClose: '✕ Latalata',
+    afterHintStudy: '‹ Aʻoaʻo',
+    afterHintKnow: 'Ou te iloa ›',
+    afterHintA11y: (option) => `Pe a uma le faailo: ${option}`
   },
   reviewCard: {
     title: 'O lau iloiloga e fesoasoani i le tuputupu aʻe o Slova',
@@ -3648,5 +3696,33 @@ export const sm: TranslationSchema = {
     later: 'Mulimuli ane',
     laterA11y: 'Faamanatu mai iā te aʻu mulimuli ane',
     never: 'Aua e te toe faaali mai'
+  },
+  examplesPage: {
+    loading: 'Faʻapipiʻi faʻataʻitaʻiga...',
+    empty: 'Leai ni faataitaiga',
+    emptyFor: (word) => `mo ${word}`,
+    swipeHint: '↕ faaseʻe'
+  },
+  mediaReading: {
+    noMedia: 'E leai se ala o faasalalauga filifilia.',
+    toFilters: 'Ina ia faamama',
+    noText: 'E leai se mau ua filifilia.',
+    chooseText: 'Faʻamolemole filifili se tusitusiga i luga o le itulau faamama.',
+    goToFilters: 'Alu i faamama',
+    bookInfo: (book, edition) => `Tusi ${book}, Lomiga: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Faataʻitaʻiga o le faaliliuga: ${model}`,
+    enginePreparing: (model) => `O le ${model} faataitaiga ua saunia: o loo sii mai po o le amataina i le masini manatua. E leai se pasene tonu i inei — ua na o le "faagasolo" po o le "faia" ua iloa, o lea ua na o le taamilosaga lava. Pe a mou ese atu, ua uma ona saunia le ata ma e lē toe taofia le faaliliuga. E manaʻomia le faataʻitaʻiga e faaliliu ai e aunoa ma le initaneti.`,
+    engineDownloading: (model) => `O le ${model} faila faataitaiga ua downloading i le masini ina ia mafai ona faaliliuina e aunoa ma le initaneti. O le pasene e moni (o le aofaʻi o mea ua uma ona sii mai) ma e faafouina i le 2 sekone.`,
+    lemasTitle: 'Faʻamatalaga',
+    lemasText: 'O loo sauniunia le nofoaga autu o faamatalaga o lemma (ituaiga faavae o upu). E faaaogā ai, e tuufaatasi ai ituaiga eseese o se upu (was, were, be) i se upu e tasi, o lea e saʻo ai le auala e faaaogā ai kata ma le lomifefiloi. O le pasene e moni ma e faafou i le 2 sekone.',
+    dictTitle: 'Lomifefiloi',
+    dictJa: 'O se lomifefiloi mo le vaevaeina o tusitusiga Iapani i upu o loo sii mai: a aunoa ma ia, e le mafai ona vaevaeina ulutala i lenei gagana i ni upu eseese.',
+    dictZh: 'O se lomifefiloi mo le vaevaeina o tusitusiga Saina i upu o loo sii mai: a aunoa ma ia, o ulutala i lenei gagana e le mafai ona vaevaeina i ni upu eseese.',
+    dictOther: 'O se lomifefiloi mo le vaevaeina o tusitusiga i upu o loo sii mai: a aunoa ma ia, e lē mafai ona vaevaeina ulutala i lenei gagana i ni upu eseese.',
+    sizeUnknown: 'E lē o iloa le telē, o lea e lē o iai se pasene.',
+    percentReal: 'O le pasene e moni ma e faafou i le 2 sekone.',
+    showExplanationA11y: 'Faaali faamatalaga'
   }
 }

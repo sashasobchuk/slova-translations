@@ -86,7 +86,10 @@ export const bg: TranslationSchema = {
     translationLanguageLabel: 'Език за превод (езикът, който знаете)',
     downloadingModel: 'Изтегляне на модела…',
     downloadingModelPercent: (percent) => `Изтегляне на модела… ${percent}%`,
-    swapLanguagesA11y: 'Размяна на езиците'
+    swapLanguagesA11y: 'Размяна на езиците',
+    learningLanguageSection: 'Езикът, който уча (езикът на обучение)',
+    translationLanguageSection: 'Езикът, който знам (език на превод)',
+    translationModelLoading: 'Моделът за превод се зарежда'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const bg: TranslationSchema = {
         blurTranslation: {
           label: 'Изтриване на преведени субтитри',
           hint: 'Преведен текстът е замъглен, докато не го кликнете'
+        },
+        lemmatization: {
+          label: 'Лемматизация',
+          hint: 'Форми от една дума (бягане, бягане, бягане): изскачащият прозорец показва колко са, а запазването запазва всички проверени форми',
+          unavailable: 'Word формите са достъпни само за английски и японски засега',
+          loadFailed: 'Не може да се зареди формуляра на думата — опитайте отново',
+          loading: (percent) => `Зарежда думи... ${percent}%`,
+          jaIntlNote: 'Японските форми на думите се събират само от словарния токенизатор (kuromoji) — с Intl не се добавят нови форми'
+        },
+        tokenizer: {
+          label: 'Сегментация на думи',
+          hintJa: 'Речникът куромоджи (~17 MB, изтеглен с първите японски субтитри): по-точни граници на думите, фуригана и японски думи. Intl е вграден в браузъра и не се нуждае от изтегляне',
+          hintZh: 'The pinyin-pro dictionary (~19 MB, изтеглен с първите китайски субтитри): pinyin над думите. Intl е вграден в браузъра и не се нуждае от изтегляне',
+          dict: 'Речник',
+          intl: 'Intl (браузър)'
+        },
+        reading: {
+          furigana: 'Фуригана',
+          pinyin: 'Пиньин',
+          hint: 'Четенето с малък шрифт над думите на субтитрите'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const bg: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Мобилно приложение Slova',
         caption: 'Slova и на вашия телефон',
-      }
+      },
+      saveTranslationError: (error) => `Не можа да запази превод: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'Думи в субтитрите:',
@@ -1697,6 +1721,14 @@ export const bg: TranslationSchema = {
       neighbors: 'Съседни сегменти за контекст',
       neighborsHint: 'Колко съседни сегмента от всяка страна да се използват като контекст (изисква „Превод с контекст“). 0 — без контекст.',
       segmentsTitle: 'Превод на сегменти, когато пътеката няма превод',
+    },
+    modelToast: {
+      title: 'Изтегляне на модел за превод',
+      body: 'Няма стандартен модел за превод на субтитри за тази езикова двойка, така че се изтегля по-тежък офлайн модел. Това се случва само веднъж.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `Модел ${model}: ${percent}%`,
+      ready: (model) => `Моделът ${model} е готов. Субтитрите са преведени с него.`,
+      failed: (errors) => `Не можах да изтегля модела за превод. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const bg: TranslationSchema = {
       inProgress: 'Вече се извършва превод',
       unsupported: 'Не се поддържа на това устройство (iOS 18+)',
       invalidParams: (msg) => `Невалидни параметри: ${msg}`
-    }
+    },
+    engineLabel: 'Мотор за превод:'
   },
   appOpenReminder: {
     channelName: 'Напомняния',
@@ -2116,6 +2149,10 @@ export const bg: TranslationSchema = {
       freeHint: 'От тези сайтове изтегляте файла на книгата, след което го отваряте чрез Slova: „Отваряне с“ в изтеглянията или бутона „Изтегляне от устройството“ по-горе.',
       openSiteA11y: (label) => `Отваряне на сайт ${label}`,
       publicDomainHint: 'Всичко това е обществено достояние или със свободни лицензи; формати — txt, epub. Open Library и Internet Archive предлагат за изтегляне само обществено достояние — останалите книги там са само за заемане.',
+      readPercent: (percent) => `${percent}% прочетена`,
+      continue: 'Продължавай',
+      continueA11y: (title) => `Продължете да четете ${title}`,
+      continuePercentA11y: (title, percent) => `Продължете да четете ${title}, ${percent}% прочетете`
     },
     languagePicker: {
       rowA11y: (value) => `Език на текста: ${value}`,
@@ -2745,6 +2782,7 @@ export const bg: TranslationSchema = {
       translateTitlesA11y: (label) => `Превод на имената на правилата: ${label}`,
       translateTitlesLabel: 'превод на имената',
     },
+    emptyReply: '(празен)'
   },
   connect: {
     tokenRejected: 'Токенът не съвпада',
@@ -2781,6 +2819,9 @@ export const bg: TranslationSchema = {
       howToShare: 'Как да споделите видео',
       close: 'Затваряне',
       loadingHint: 'Това ще отнеме няколко секунди',
+      videoWithSubtitles: 'Видео със субтитри',
+      changeLanguage: 'Промяна на езика',
+      chooseLanguage: 'Изберете език'
     },
     captcha: {
       title: 'Потвърдете, че не сте робот',
@@ -3423,7 +3464,8 @@ export const bg: TranslationSchema = {
     explainTitle: 'Обяснение (AI)',
     explainReloadA11y: 'Повторно заявяване на обяснението',
     explainEmpty: 'Засега е празно',
-    seekToMomentA11y: 'Отиди до този момент във видеото'
+    seekToMomentA11y: 'Отиди до този момент във видеото',
+    contextTranslationA11y: 'Превод с контекст'
   },
   themeSwitcher: {
     dark: 'Тъмна тема',
@@ -3590,6 +3632,7 @@ export const bg: TranslationSchema = {
     unknown: 'Неизвестна грешка',
     retry: 'Опитайте отново',
     migrationFailed: 'Грешка при миграцията',
+    reload: 'Презареждане'
   },
   grammarPackErrors: {
     empty: 'Празен текст',
@@ -3639,7 +3682,12 @@ export const bg: TranslationSchema = {
     speakOriginal: 'Прочети оригинала на глас',
     speakTranslation: 'Прочети превода на глас',
     speakAiHint: 'Прочети на глас намека на изкуствения интелект',
-    durationMs: 'Времето за показване на подсказки без говор, ms'
+    durationMs: 'Времето за показване на подсказки без говор, ms',
+    afterHint: 'След намека',
+    afterHintClose: '✕ Близо',
+    afterHintStudy: 'Учи се',
+    afterHintKnow: 'Аз знам',
+    afterHintA11y: (option) => `След намека: ${option}`
   },
   reviewCard: {
     title: 'Рецензията ти помага на Slova да расте',
@@ -3648,5 +3696,33 @@ export const bg: TranslationSchema = {
     later: 'По-късно',
     laterA11y: 'Ще ми напомниш по-късно',
     never: 'Не се появявай повече'
+  },
+  examplesPage: {
+    loading: 'Качване на примери...',
+    empty: 'Без примери',
+    emptyFor: (word) => `за ${word}`,
+    swipeHint: '↕ прочистване'
+  },
+  mediaReading: {
+    noMedia: 'Не е избран.',
+    toFilters: 'За филтрите',
+    noText: 'Няма избран текст.',
+    chooseText: 'Моля, изберете текст на страницата с филтри.',
+    goToFilters: 'Отиди на филтрите',
+    bookInfo: (book, edition) => `Книга ${book}, Издание: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Модел за превод: ${model}`,
+    enginePreparing: (model) => `Моделът ${model} се подготвя: изтегля или стартира в паметта на устройството. Тук няма точен процент — само "в процес" или "свършено" е известно, така че кръгът просто се върти. Когато изчезне, моделът е готов и преводът се извършва без паузи. Моделът е необходим за превод без интернет.`,
+    engineDownloading: (model) => `Моделните файлове ${model} се изтеглят на устройството, за да можете да превеждате без интернет. Процентът е реален (колко вече е изтеглено) и се актуализира на всеки 2 секунди.`,
+    lemasTitle: 'Лемми',
+    lemasText: 'Изготвя се база данни за леми (основни форми на думи). С него различните форми на една дума (бил, бил, бил) се групират в една, така че картите и речникът да работят правилно. Процентът е реален и се актуализира на всеки 2 секунди.',
+    dictTitle: 'Речник',
+    dictJa: 'Изтегля се речник за разделяне на японски текст на думи: без него субтитрите на този език не могат да бъдат разделяни на отделни думи.',
+    dictZh: 'Изтегля се речник за разделяне на китайски текст на думи: без него субтитрите на този език не могат да бъдат разделяни на отделни думи.',
+    dictOther: 'Изтегля се речник за разделяне на текст на думи: без него субтитрите на този език не могат да бъдат разделяни на отделни думи.',
+    sizeUnknown: 'Размерът все още не е известен, така че няма процент.',
+    percentReal: 'Процентът е реален и се актуализира на всеки 2 секунди.',
+    showExplanationA11y: 'Покажи обяснение'
   }
 }

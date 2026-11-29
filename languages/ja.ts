@@ -86,7 +86,10 @@ export const ja: TranslationSchema = {
     translationLanguageLabel: '翻訳言語（知っている言語）',
     downloadingModel: 'モデルをダウンロード中…',
     downloadingModelPercent: (percent) => `モデルをダウンロード中… ${percent}%`,
-    swapLanguagesA11y: '言語を入れ替える'
+    swapLanguagesA11y: '言語を入れ替える',
+    learningLanguageSection: '学んでいる言語（学習言語）',
+    translationLanguageSection: '知っている言語（翻訳言語）',
+    translationModelLoading: '翻訳モデルを読み込み中'
   },
 
   menu: {
@@ -1123,6 +1126,26 @@ export const ja: TranslationSchema = {
         blurTranslation: {
           label: '翻訳された字幕をぼやけ',
           hint: 'あなたはそれをクリックするまで 翻訳されたテキストはぼやけています'
+        },
+        lemmatization: {
+          label: '語形のまとめ',
+          hint: '同じ単語の語形（run, runs, running）：ポップアップにその数が表示され、保存するとチェックしたすべての語形が保存されます',
+          unavailable: '語形は今のところ英語と日本語のみ対応しています',
+          loadFailed: '語形を読み込めませんでした — もう一度お試しください',
+          loading: (percent) => `語形を読み込み中… ${percent}%`,
+          jaIntlNote: '日本語の語形を集めるのは辞書型トークナイザー（kuromoji）だけです — Intl では新しい語形は追加されません'
+        },
+        tokenizer: {
+          label: '単語への分割',
+          hintJa: 'kuromoji 辞書（約17 MB、最初の日本語字幕のときにダウンロード）：より正確な単語の区切り、ふりがな、日本語の語形。Intl はブラウザー内蔵でダウンロード不要',
+          hintZh: 'pinyin-pro 辞書（約19 MB、最初の中国語字幕のときにダウンロード）：単語の上にピンイン。Intl はブラウザー内蔵でダウンロード不要',
+          dict: '辞書',
+          intl: 'Intl（ブラウザー）'
+        },
+        reading: {
+          furigana: 'ふりがな',
+          pinyin: 'ピンイン',
+          hint: '字幕の単語の上に小さな文字で読みを表示'
         }
       },
       llmApi: {
@@ -1167,7 +1190,8 @@ export const ja: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova モバイルアプリ',
         caption: 'Slova はスマホでも',
-      }
+      },
+      saveTranslationError: (error) => `翻訳を保存できませんでした: ${error}`
     },
 
     sidePopup: {
@@ -1710,6 +1734,14 @@ export const ja: TranslationSchema = {
       neighbors: '文脈に使う前後のセグメント数',
       neighborsHint: '前後それぞれ何個のセグメントを文脈として使うか（「文脈つきで翻訳」が必要）。0 は文脈なし。',
       segmentsTitle: 'トラックに翻訳がない場合のセグメント翻訳',
+    },
+    modelToast: {
+      title: '翻訳モデルをダウンロード中',
+      body: 'この言語の組み合わせには字幕翻訳の標準モデルがないため、より大きなオフラインモデルをダウンロードしています。これは一度だけです。',
+      m2mLabel: 'M2M100（約630 MB）',
+      progress: (model, percent) => `モデル ${model}: ${percent}%`,
+      ready: (model) => `モデル ${model} の準備ができました。字幕はこのモデルで翻訳されます。`,
+      failed: (errors) => `翻訳モデルをダウンロードできませんでした。${errors}`
     }
   },
   translateFontSizePopup: {
@@ -1850,7 +1882,8 @@ export const ja: TranslationSchema = {
       inProgress: 'すでに翻訳を実行中です',
       unsupported: 'このデバイスではサポートされていません（iOS 18+）',
       invalidParams: (msg) => `パラメータが無効です: ${msg}`
-    }
+    },
+    engineLabel: '翻訳エンジン:'
   },
   appOpenReminder: {
     channelName: 'リマインダー',
@@ -2121,6 +2154,10 @@ export const ja: TranslationSchema = {
       freeHint: 'これらのサイトで本ファイルをダウンロードし、Slova経由で開きます：ダウンロードフォルダの「別のアプリで開く」または上記の「端末からダウンロード」ボタン。',
       openSiteA11y: (label) => `サイト ${label} を開く`,
       publicDomainHint: 'これらはすべてパブリックドメインまたはフリーライセンス；形式 — txt, epub。Open Library と Internet Archive では public domain のみダウンロード可能；その他はレンタルのみ。',
+      readPercent: (percent) => `${percent}% 読了`,
+      continue: '続きを読む',
+      continueA11y: (title) => `${title} の続きを読む`,
+      continuePercentA11y: (title, percent) => `${title} の続きを読む、${percent}% 読了`
     },
     languagePicker: {
       rowA11y: (value) => `テキスト言語: ${value}`,
@@ -2750,6 +2787,7 @@ export const ja: TranslationSchema = {
       translateTitlesA11y: (label) => `ルールタイトル翻訳: ${label}`,
       translateTitlesLabel: 'タイトルを翻訳',
     },
+    emptyReply: '（空）'
   },
   connect: {
     tokenRejected: 'トークンが無効です',
@@ -2786,6 +2824,9 @@ export const ja: TranslationSchema = {
       howToShare: '動画の共有方法',
       close: '閉じる',
       loadingHint: '数秒かかります',
+      videoWithSubtitles: '字幕付きの動画',
+      changeLanguage: '言語を変更',
+      chooseLanguage: '言語を選択'
     },
     captcha: {
       title: 'ボットでないことを確認',
@@ -3428,7 +3469,8 @@ export const ja: TranslationSchema = {
     explainTitle: '説明 (AI)',
     explainReloadA11y: '説明を再読み込み',
     explainEmpty: '現在空です',
-    seekToMomentA11y: '動画のこの場面へ移動'
+    seekToMomentA11y: '動画のこの場面へ移動',
+    contextTranslationA11y: '文脈付きの翻訳'
   },
   themeSwitcher: {
     dark: 'ダークテーマ',
@@ -3595,6 +3637,7 @@ export const ja: TranslationSchema = {
     unknown: '不明なエラー',
     retry: 'もう一度試す',
     migrationFailed: 'マイグレーションエラー',
+    reload: '再読み込み'
   },
   grammarPackErrors: {
     empty: '空テキスト',
@@ -3644,7 +3687,12 @@ export const ja: TranslationSchema = {
     speakOriginal: 'オリジナルを声に出して読む',
     speakTranslation: '翻訳を声に出して読む',
     speakAiHint: 'AIのヒントを大声で読む',
-    durationMs: 'ヒント スピーチなしの表示時間, ms'
+    durationMs: 'ヒント スピーチなしの表示時間, ms',
+    afterHint: 'ヒントの後',
+    afterHintClose: '✕ 閉じる',
+    afterHintStudy: '‹ 学ぶ',
+    afterHintKnow: '知っている ›',
+    afterHintA11y: (option) => `ヒントの後: ${option}`
   },
   reviewCard: {
     title: 'あなたのレビューがSlovaの成長を支えます',
@@ -3653,5 +3701,33 @@ export const ja: TranslationSchema = {
     later: 'あとで',
     laterA11y: 'あとで通知する',
     never: '今後表示しない',
+  },
+  examplesPage: {
+    loading: '例文を読み込み中…',
+    empty: '例文がありません',
+    emptyFor: (word) => `「${word}」の`,
+    swipeHint: '↕ スワイプ'
+  },
+  mediaReading: {
+    noMedia: 'メディアが選択されていません。',
+    toFilters: 'フィルターへ',
+    noText: 'テキストが選択されていません。',
+    chooseText: 'フィルターのページでテキストを選んでください。',
+    goToFilters: 'フィルターに移動',
+    bookInfo: (book, edition) => `本 ${book}、版: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `翻訳モデル: ${model}`,
+    enginePreparing: (model) => `モデル「${model}」を準備中です：ダウンロード中か、端末のメモリーで起動中です。ここでは正確なパーセントはわかりません — 「進行中」か「完了」だけがわかるので、円はただ回り続けます。円が消えたらモデルの準備は完了で、翻訳は止まらずに進みます。モデルはインターネットなしで翻訳するために必要です。`,
+    engineDownloading: (model) => `インターネットなしで翻訳できるよう、モデル「${model}」のファイルを端末にダウンロードしています。パーセントは実際の値（ダウンロード済みの量）で、2秒ごとに更新されます。`,
+    lemasTitle: '見出し語',
+    lemasText: '見出し語（単語の基本形）のデータベースを準備しています。これにより同じ単語のさまざまな形（だった、です、でしょう）が一つにまとめられ、カードと辞書が正しく動作します。パーセントは実際の値で、2秒ごとに更新されます。',
+    dictTitle: '辞書',
+    dictJa: '日本語のテキストを単語に分割するための辞書をダウンロードしています：これがないと、この言語の字幕を個々の単語に分けられません。',
+    dictZh: '中国語のテキストを単語に分割するための辞書をダウンロードしています：これがないと、この言語の字幕を個々の単語に分けられません。',
+    dictOther: 'テキストを単語に分割するための辞書をダウンロードしています：これがないと、この言語の字幕を個々の単語に分けられません。',
+    sizeUnknown: 'サイズがまだわからないため、パーセントは表示されません。',
+    percentReal: 'パーセントは実際の値で、2秒ごとに更新されます。',
+    showExplanationA11y: '説明を表示'
   }
 }

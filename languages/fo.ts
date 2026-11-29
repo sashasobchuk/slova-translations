@@ -86,7 +86,10 @@ export const fo: TranslationSchema = {
     translationLanguageLabel: 'Umsetingarmál (mál, sum eg kenni)',
     downloadingModel: 'Niðanlating av fyrimynd...',
     downloadingModelPercent: (percent) => `Niðanlating av fyrimynd... ${percent}%`,
-    swapLanguagesA11y: 'Broyt málini'
+    swapLanguagesA11y: 'Broyt málini',
+    learningLanguageSection: 'Mál, sum eg eri í ferð við at læra (lesturmál)',
+    translationLanguageSection: 'Mál, sum eg kenni (umsetingarmál)',
+    translationModelLoading: 'Umsetingarmyndin verður lødd'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const fo: TranslationSchema = {
         blurTranslation: {
           label: 'Tosa um týddar undirtøkur',
           hint: 'Týddur tekstur verður ógreittur, til tú trýstir á hann'
+        },
+        lemmatization: {
+          label: 'Lemmatisering',
+          hint: 'Forms av einum orði (run, runs, running): popup vísir hvussu nógv tey eru, og goymslan goymir allar avtiknar formir',
+          unavailable: 'Orðformar eru bert tøkir fyri enskt og japanskt higartil',
+          loadFailed: 'Kunnu ikki læsa orðaskiftið — royn aftur',
+          loading: (percent) => `Loading word forms... (Latið orðformar inn) ${percent}%`,
+          jaIntlNote: 'Japanskir orðformir verða einans savnaðir av orðabóka-tokenizerinum (kuromoji) — við Intl verða ongir nýggir orðformir lagdir afturat'
+        },
+        tokenizer: {
+          label: 'Segmentering av orðum',
+          hintJa: 'Kuromoji orðabókin (~17 MB, downloadað við fyrstu japansku undirtekstunum): neyvari orðamørk, furigana og japanskir orðamyndir. Intl er innbygdur í browsaranum og nýtist ikki at downloada',
+          hintZh: 'The pinyin-pro dictionary (~19 MB, downloadað við fyrstu kinesisku undirtekstunum): pinyin omanfyri orðini. Intl er innbygdur í browsaranum og nýtist ikki at downloada',
+          dict: 'Orðabók',
+          intl: 'Intl (vegleiðari)'
+        },
+        reading: {
+          furigana: 'Fúrigana',
+          pinyin: 'Pinyin',
+          hint: 'Lesturin í lítlum bókstavum oman fyri orðini í undirtekstinum'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const fo: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova fartelefonir',
         caption: 'Slova á tínari telefon eisini',
-      }
+      },
+      saveTranslationError: (error) => `Eydnaðist ikki at goyma umsetingina: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'Undirtekstur orð:',
@@ -1697,6 +1721,14 @@ export const fo: TranslationSchema = {
       neighbors: 'Nærliggjandi partar fyri at fáa nærri kunning',
       neighborsHint: 'Hvussu nógvir nærliggjandi partar á hvørjari síðu verða brúktir sum samanhangur (krevur "Translate with context"). 0  eingin samanhangur.',
       segmentsTitle: 'Segment umseting, tá ið slóðin ikki hevur umseting',
+    },
+    modelToast: {
+      title: 'At taka niður ein umsetingarmynd',
+      body: 'Tað er ikki nøkur standard týðing av undirtekstum til hetta málpar, so ein tyngri offline modell verður tikin niður. Hetta hendir bara eina ferð.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `Mynd ${model}: ${percent}%`,
+      ready: (model) => `${model} modellið er klárt. Undirtøkurnar verða týddar við tí.`,
+      failed: (errors) => `Kunnu ikki taka niður umsetingarmyndina. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const fo: TranslationSchema = {
       inProgress: 'Umsetingin er longu í gongd',
       unsupported: 'Stuðul er ikki til hesa skipanina (iOS 18+)',
       invalidParams: (msg) => `Ógildiligir parametrar: ${msg}`
-    }
+    },
+    engineLabel: 'Umsetingarmaskinur:'
   },
   appOpenReminder: {
     channelName: 'Minningarorð',
@@ -2116,6 +2149,10 @@ export const fo: TranslationSchema = {
       freeHint: 'Á hesum síðum kanst tú taka bókina niður, og síðani lata hana upp við Slova: Loka upp við  í niðurtøkum ella við at trýsta á Fara niður frá eindini niðanfyri.',
       openSiteA11y: (label) => `Opin síða ${label}`,
       publicDomainHint: 'Alt hetta er alment ogn ella frí lisensur; formati  txt, epub. Open Library og Internet Archive bjóða bert almenna ogn til niðurtøku  restin av bókunum har eru bert til leigu.',
+      readPercent: (percent) => `${percent}% at lesa`,
+      continue: 'Farið víðari',
+      continueA11y: (title) => `Halda áfram at lesa ${title}`,
+      continuePercentA11y: (title, percent) => `Halda áfram at lesa ${title}, ${percent}% lesa`
     },
     languagePicker: {
       rowA11y: (value) => `Tekstmál: ${value}`,
@@ -2745,6 +2782,7 @@ export const fo: TranslationSchema = {
       translateTitlesA11y: (label) => `Umseting av nøvnum á reglum: ${label}`,
       translateTitlesLabel: 'týða nøvnini',
     },
+    emptyReply: '(tómur)'
   },
   connect: {
     tokenRejected: 'Merkið passar ikki',
@@ -2781,6 +2819,9 @@ export const fo: TranslationSchema = {
       howToShare: 'Hvussu deilið ein video',
       close: 'Nærri',
       loadingHint: 'Hetta tekur nakrar sekundir',
+      videoWithSubtitles: 'Video við undirtekstum',
+      changeLanguage: 'Broyting av máli',
+      chooseLanguage: 'Vel eitt mál'
     },
     captcha: {
       title: 'Vís at tú ikki ert ein bot',
@@ -3423,7 +3464,8 @@ export const fo: TranslationSchema = {
     explainTitle: 'Frágreiðing (AI)',
     explainReloadA11y: 'Bið um frágreiðing aftur',
     explainEmpty: 'Tótt fyri nú',
-    seekToMomentA11y: 'Far til hesa løtuna í videoini'
+    seekToMomentA11y: 'Far til hesa løtuna í videoini',
+    contextTranslationA11y: 'Umseting við samanhangi'
   },
   themeSwitcher: {
     dark: 'Myrkt tema',
@@ -3590,6 +3632,7 @@ export const fo: TranslationSchema = {
     unknown: 'Ókendur feilur',
     retry: 'Royn aftur',
     migrationFailed: 'Broyting í flytingini',
+    reload: 'Endurlating'
   },
   grammarPackErrors: {
     empty: 'Tómur tekstur',
@@ -3639,7 +3682,12 @@ export const fo: TranslationSchema = {
     speakOriginal: 'Lesið tað upprunaliga upp',
     speakTranslation: 'Lesið týðingina upp',
     speakAiHint: 'Lesið AI ábendingina upp',
-    durationMs: 'Hint sýningartíð uttan talu, ms'
+    durationMs: 'Hint sýningartíð uttan talu, ms',
+    afterHint: 'Eftir ábendingina',
+    afterHintClose: '✕ Nærri',
+    afterHintStudy: '‹ Læra',
+    afterHintKnow: 'Eg veit tað ›',
+    afterHintA11y: (option) => `Eftir ábendingina: ${option}`
   },
   reviewCard: {
     title: 'Títt ummæli hjálpir Slova at vaksa',
@@ -3648,5 +3696,33 @@ export const fo: TranslationSchema = {
     later: 'Síðani',
     laterA11y: 'Minn meg á tað seinni',
     never: 'Sýnist ikki aftur'
+  },
+  examplesPage: {
+    loading: 'Upplating av dømum...',
+    empty: 'Eingin dømi',
+    emptyFor: (word) => `fyri ${word}`,
+    swipeHint: '↕ sveipa'
+  },
+  mediaReading: {
+    noMedia: 'Eingin miðil er valdur.',
+    toFilters: 'Til filtirnar',
+    noText: 'Eingin tekstur er valdur.',
+    chooseText: 'Vinarliga vel ein tekst á síðu við filtrum.',
+    goToFilters: 'Far til filterarnar',
+    bookInfo: (book, edition) => `Bókin ${book}, útgáva: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Umsetingarmodell: ${model}`,
+    enginePreparing: (model) => `${model}-modellið er við at gerast klárt: tað lastar niður ella byrjar í minnini á skipanini. Her er eingin nágreiniligur prosentpartur — bert "í gongd" ella "gjørdur" er kent, so ringurin snýr seg bara. Tá ið tað hvørvur, er modellið klárt, og umsetingin gongur uttan steðgir. Modellið er neyðugt fyri at umseta uttan internet.`,
+    engineDownloading: (model) => `${model} modellfílarnar verða niðanladdar til skipanina, so tú kanst týða uttan internet. Procenttalið er reelt (hvussu nógv er longu downloadað) og dagførir seg hvørji 2 sekund.`,
+    lemasTitle: 'Lemmar',
+    lemasText: 'Lemma dátugrunnurin (grundarlagið fyri orð) er í gerð. Við henni verða ymiskar mátar av einum orði (var, vóru, vera) samansettar í eitt, so kortini og orðabókin virka rætt. Procenttalið er veruligt og verður dagført hvørt 2. sekund.',
+    dictTitle: 'Orðabók',
+    dictJa: 'Ein orðabók til at býta japanskan tekst upp í orð er at taka niður: uttan hana kunnu undirtitlar í hesum máli ikki verða býttir upp í hvør síni orð.',
+    dictZh: 'Ein orðabók til at býta kinesiskan tekst upp í orð er at taka niður: uttan hana kunnu undirtitlar í hesum máli ikki verða býttir upp í hvør síni orð.',
+    dictOther: 'Ein orðabók til at býta tekst upp í orð er at taka niður: uttan hana kunnu undirtøkur á hesum máli ikki býtast upp í hvør síni orð.',
+    sizeUnknown: 'Størvurin er ikki kendur enn, og tí er ongin prosentpartur.',
+    percentReal: 'Procenttalið er veruligt og verður dagført hvørt 2. sekund.',
+    showExplanationA11y: 'Vísa frágreiðing'
   }
 }

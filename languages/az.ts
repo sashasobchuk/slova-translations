@@ -86,7 +86,10 @@ export const az: TranslationSchema = {
     translationLanguageLabel: 'Tərcümə dili (bildiyim dil)',
     downloadingModel: 'Modelin yüklənməsi...',
     downloadingModelPercent: (percent) => `Modelin yüklənməsi... ${percent}%`,
-    swapLanguagesA11y: 'Dil dəyişdirin'
+    swapLanguagesA11y: 'Dil dəyişdirin',
+    learningLanguageSection: 'Öyrəndiyim dil (studiya dili)',
+    translationLanguageSection: 'Bildiyim dil (tərcümə dili)',
+    translationModelLoading: 'Tərcümə modeli yüklənir'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const az: TranslationSchema = {
         blurTranslation: {
           label: 'Tərcümə altyazıları blur',
           hint: 'Siz onu tıklayın qədər tərcümə mətni bulanıqdır'
+        },
+        lemmatization: {
+          label: 'Lemmatizasiya',
+          hint: 'Bir söz formaları (run, runs, running): popup neçə olduğunu göstərir və saxlama bütün yoxlanmış formaları saxlayır',
+          unavailable: 'Söz formaları hələlik yalnız ingilis və yapon dilində mövcuddur',
+          loadFailed: '— söz formasını yükləmək mümkün olmadı yenidən cəhd edin',
+          loading: (percent) => `Söz formaları yüklənir... ${percent}%`,
+          jaIntlNote: 'Yapon söz formaları yalnız lüğət tokenizer (kuromoji) — ilə toplanır Intl yeni formalar əlavə edilmir'
+        },
+        tokenizer: {
+          label: 'Sözlərin seqmentasiyası',
+          hintJa: 'Kuromoji lüğəti (~ 17 MB, ilk yapon altyazıları ilə yüklənir): daha dəqiq söz sərhədləri, furigana və yapon söz formaları. Intl brauzerə daxildir və yükləməyə ehtiyac yoxdur',
+          hintZh: 'Pinyin-pro lüğəti (~ 19 MB, ilk Çin altyazıları ilə yüklənir): sözlərin üstündə pinyin. Intl brauzerə daxildir və yükləməyə ehtiyac yoxdur',
+          dict: 'Lüğət',
+          intl: 'Intl (browser)'
+        },
+        reading: {
+          furigana: 'Furigana',
+          pinyin: 'Pinyin',
+          hint: 'Alt başlıq sözləri yuxarıda kiçik mətn oxumaq'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const az: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova mobil tətbiq',
         caption: 'Slova telefonunda da',
-      }
+      },
+      saveTranslationError: (error) => `Tərcüməni saxlaya bilmədi: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'Altyazı sözləri:',
@@ -1697,6 +1721,14 @@ export const az: TranslationSchema = {
       neighbors: 'Kontekst üçün qonşu seqmentlər',
       neighborsHint: 'Hər tərəfdəki neçə qonşu seqment kontekst olaraq istifadə olunur ("Tərcümə konteksti ilə" tələb olunur). 0  kontekst yoxdur.',
       segmentsTitle: 'Track heç bir tərcümə zaman Segment tərcümə',
+    },
+    modelToast: {
+      title: 'Tərcümə modelini yükləyin',
+      body: 'Bu dil cütlüyü üçün standart altyazı tərcümə modeli yoxdur, buna görə daha ağır bir offline model yüklənir. Bu yalnız bir dəfə olur.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `Model ${model}: ${percent}%`,
+      ready: (model) => `${model} modeli hazırdır. Altyazılar onunla tərcümə olunur.`,
+      failed: (errors) => `Tərcümə modelini yükləmək mümkün olmadı. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const az: TranslationSchema = {
       inProgress: 'Tərcümə işləri artıq davam edir',
       unsupported: 'Bu cihazda dəstəklənmir (iOS 18+)',
       invalidParams: (msg) => `Yanlış parametrlər: ${msg}`
-    }
+    },
+    engineLabel: 'Tərcümə mühərriki:'
   },
   appOpenReminder: {
     channelName: 'Xatırlatmalar',
@@ -2116,6 +2149,10 @@ export const az: TranslationSchema = {
       freeHint: 'Bu saytlarda kitab faylını yükləyirsiniz, sonra onu Slova vasitəsilə açırsınız:  Yükləmələrdə  ilə açın və ya yuxarıdakı  Cihazdan Yüklə  düyməsini basın.',
       openSiteA11y: (label) => `Açıq sayt ${label}`,
       publicDomainHint: 'Bütün bunlar ictimai mülkiyyət və ya pulsuz lisenziyadır; formatlar  txt, epub. Açıq Kitabxana və İnternet Arxiv yalnız ictimai domeni yükləmək üçün təklif edir  qalan kitablar yalnız icarəyə verilir.',
+      readPercent: (percent) => `${percent}% oxundu`,
+      continue: 'Davam edin',
+      continueA11y: (title) => `Oxumağa davam et ${title}`,
+      continuePercentA11y: (title, percent) => `Oxumağa davam edin ${title}, ${percent}% oxudu`
     },
     languagePicker: {
       rowA11y: (value) => `Mətn dili: ${value}`,
@@ -2745,6 +2782,7 @@ export const az: TranslationSchema = {
       translateTitlesA11y: (label) => `Qayda adlarının tərcüməsi: ${label}`,
       translateTitlesLabel: 'adları tərcümə',
     },
+    emptyReply: '(boş)'
   },
   connect: {
     tokenRejected: 'Token uyğun deyil',
@@ -2781,6 +2819,9 @@ export const az: TranslationSchema = {
       howToShare: 'Videonu necə paylaşmaq olar',
       close: 'Yaxın',
       loadingHint: 'Bu bir neçə saniyə çəkəcək',
+      videoWithSubtitles: 'Altyazılı video',
+      changeLanguage: 'Dil dəyişdir',
+      chooseLanguage: 'Dil seçin'
     },
     captcha: {
       title: 'Robot olmadığınızı təsdiqləyin',
@@ -3423,7 +3464,8 @@ export const az: TranslationSchema = {
     explainTitle: 'Açıqlama (AI)',
     explainReloadA11y: 'Təkrar izahat istəyin',
     explainEmpty: 'Hazırda boşdur',
-    seekToMomentA11y: 'Videonun bu anına keçin'
+    seekToMomentA11y: 'Videonun bu anına keçin',
+    contextTranslationA11y: 'Kontekstlə tərcümə'
   },
   themeSwitcher: {
     dark: 'Qaranlıq mövzu',
@@ -3590,6 +3632,7 @@ export const az: TranslationSchema = {
     unknown: 'Bilinməyən səhv',
     retry: 'Yenə cəhd edin',
     migrationFailed: 'Miqrasiya səhvləri',
+    reload: 'Yenidən yükləyin'
   },
   grammarPackErrors: {
     empty: 'Boş mətn',
@@ -3639,7 +3682,12 @@ export const az: TranslationSchema = {
     speakOriginal: 'Orijinalı səsli oxuyun',
     speakTranslation: 'Tərcüməni səsli oxuyun',
     speakAiHint: 'Süni intellekt göstərişini yüksək səslə oxuyun',
-    durationMs: 'Hint, danışıq olmadan göstərilən vaxt, ms'
+    durationMs: 'Hint, danışıq olmadan göstərilən vaxt, ms',
+    afterHint: 'Bu işarədən sonra',
+    afterHintClose: '✕ Yaxın',
+    afterHintStudy: '‹ Öyrənin',
+    afterHintKnow: 'Bilirəm ›',
+    afterHintA11y: (option) => `Hintdən sonra: ${option}`
   },
   reviewCard: {
     title: 'Baxışınız Slova böyüməyə kömək edir',
@@ -3648,5 +3696,33 @@ export const az: TranslationSchema = {
     later: 'Daha sonra',
     laterA11y: 'Daha sonra mənə xatırlat',
     never: 'Bir daha ortaya çıxma'
+  },
+  examplesPage: {
+    loading: 'Nümunələr yüklənir...',
+    empty: 'Nümunələr yoxdur',
+    emptyFor: (word) => `üçün ${word}`,
+    swipeHint: '↕ sürtün'
+  },
+  mediaReading: {
+    noMedia: 'Media seçilməyib.',
+    toFilters: 'Filtrlərə',
+    noText: 'Mətn seçilməyib.',
+    chooseText: 'Zəhmət olmasa filtrlər səhifəsində bir mətn seçin.',
+    goToFilters: 'Filtrlərə gedin',
+    bookInfo: (book, edition) => `Kitab ${book}, Nəşr: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Tərcümə modeli: ${model}`,
+    enginePreparing: (model) => `${model} modeli hazırlaşır: cihaz yaddaşında yüklənir və ya başlanır. Burada dəqiq bir faiz yoxdur — yalnız in progress və ya done bilinir, buna görə də dairə sadəcə dönür. O yox olduqda, model hazırdır və tərcümə fasiləsiz gedir. Model internet olmadan tərcümə etmək üçün lazımdır.`,
+    engineDownloading: (model) => `${model} model faylları cihazınıza yüklənir, beləliklə internet olmadan tərcümə edə bilərsiniz. Faiz həqiqi (hazırda nə qədər yüklənib) və hər 2 saniyədə yenilənir.`,
+    lemasTitle: 'Lemalar',
+    lemasText: 'Lemma verilənlər bazası (sözlərin əsas formaları) hazırlanır. Bununla bir sözün müxtəlif formaları (oldu, oldu, olacaq) bir yerə qruplaşdırılır, beləliklə kartlar və lüğət düzgün işləyir. Faiz həqiqi və hər 2 saniyədə yenilənir.',
+    dictTitle: 'Lüğət',
+    dictJa: 'Yapon dilində mətni sözlərə bölmək üçün bir lüğət yüklənir: onsuz bu dildə altyazıları ayrı sözlərə bölmək mümkün deyil.',
+    dictZh: 'Çində mətni sözlərə bölmək üçün bir lüğət yüklənir: onsuz bu dildəki altyazıları ayrı sözlərə bölmək mümkün deyil.',
+    dictOther: 'Mətni sözlərə bölmək üçün bir lüğət yüklənir: onsuz bu dildəki altyazılar ayrı sözlərə bölünə bilməz.',
+    sizeUnknown: 'Ölçüsü hələ məlum deyil, buna görə heç bir faiz yoxdur.',
+    percentReal: 'Faiz həqiqi və hər 2 saniyədə yenilənir.',
+    showExplanationA11y: 'Açıqlama göstər'
   }
 }

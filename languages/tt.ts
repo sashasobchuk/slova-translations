@@ -86,7 +86,10 @@ export const tt: TranslationSchema = {
     translationLanguageLabel: 'Тәрҗемә теле (мин белгән тел)',
     downloadingModel: 'Модельне йөкләү...',
     downloadingModelPercent: (percent) => `Модельне йөкләү... ${percent}%`,
-    swapLanguagesA11y: 'Телләрне алыштыру'
+    swapLanguagesA11y: 'Телләрне алыштыру',
+    learningLanguageSection: 'Мин өйрәнгән тел (уку теле)',
+    translationLanguageSection: 'Мин белгән тел (тәрҗемә теле)',
+    translationModelLoading: 'Тәрҗемә моделе йөкләнә'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const tt: TranslationSchema = {
         blurTranslation: {
           label: 'Тәрҗемә ителгән субтитрларны томалау',
           hint: 'Тәрҗемә ителгән текст сизмичә томалана'
+        },
+        lemmatization: {
+          label: 'Лемматизация',
+          hint: 'Бер сүздән торган формалар (run, runs, running): экранда аларның саны күрсәтелә, һәм саклау барлык тикшерелгән формаларны саклый',
+          unavailable: 'Сүз формалары әлегә инглиз һәм япон телләрендә генә бар',
+          loadFailed: 'Сүз формалары — йөкләнә алмады, кабатлап карагыз',
+          loading: (percent) => `Сүз формаларын йөкләү... ${percent}%`,
+          jaIntlNote: 'Япон сүз формалары сүзлек токенизаторы (kuromoji) — белән генә җыелган, Intl белән яңа формалар өстәлмәгән'
+        },
+        tokenizer: {
+          label: 'Сүз сегментациясе',
+          hintJa: 'Куромодзи сүзлеге (~17 МБ, беренче япон субтитрлары белән йөкләнгән): төгәлрәк сүз чикләре, фуригана һәм япон сүз формалары. Intl браузерга кертелгән һәм йөкләү кирәкми',
+          hintZh: 'Пиньин-про сүзлеге (~19 МБ, беренче кытайча субтитрлар белән йөкләнгән): сүзләрнең өстендә пиньин. Intl браузерга кертелгән һәм йөкләү кирәкми',
+          dict: 'Сүзлек',
+          intl: 'Intl (браузер)'
+        },
+        reading: {
+          furigana: 'Фуригана',
+          pinyin: 'Пиньинь',
+          hint: 'Кечкенә хәрефләр белән субтитрлар өстендәге сүзләр'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const tt: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova мобиль кушымта',
         caption: 'Slova телефоныңда да',
-      }
+      },
+      saveTranslationError: (error) => `Тәрҗемәне саклый алмады: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'Тәрҗемә сүзе:',
@@ -1697,6 +1721,14 @@ export const tt: TranslationSchema = {
       neighbors: 'Контекст өчен күрше сегментлар',
       neighborsHint: 'Һәр яктагы ничә күрше сегмент контекст буларак кулланыла ("контекст белән тәрҗемә итү"не таләп итә). 0  эчтәлеге юк.',
       segmentsTitle: 'Трассаның трансляциясе булмаган сегмент тәрҗемәсе',
+    },
+    modelToast: {
+      title: 'Тәрҗемә итү моделен йөкләү',
+      body: 'Бу тел пары өчен стандарт субтитр тәрҗемә моделе юк, шуңа күрә авыррак офлайн модель йөкләнә. Бу бер тапкыр гына була.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `${model} моделе: ${percent}%`,
+      ready: (model) => `${model} модель әзер. Субтитрлар аның белән тәрҗемә ителә.`,
+      failed: (errors) => `Тәрҗемә моделен йөкли алмадык. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const tt: TranslationSchema = {
       inProgress: 'Тәрҗемә эшләре бара',
       unsupported: 'Бу җайланмада ярдәм ителми (iOS 18+)',
       invalidParams: (msg) => `Дөрес булмаган параметрлар: ${msg}`
-    }
+    },
+    engineLabel: 'Тәрҗемә системасы:'
   },
   appOpenReminder: {
     channelName: 'Искә төшерүләр',
@@ -2116,6 +2149,10 @@ export const tt: TranslationSchema = {
       freeHint: 'Бу сайтларда сез китап файлын йөклисез, аннары аны Slova аша ачасыз: Ачылу белән йөкләүләрдә яки өстәге Җайланмадан йөкләү төймәсе аша.',
       openSiteA11y: (label) => `Ачык сайт ${label}`,
       publicDomainHint: 'Боларның барысы да җәмәгать домены яки ирекле лицензияләр; форматлары  txt, epub. Ачык китапханә һәм Интернет-архив бары тик гомуми доменны йөкләү өчен генә тәкъдим итә  калган китаплар арендага гына бирелә.',
+      readPercent: (percent) => `${percent}% укылган`,
+      continue: 'Алга таба',
+      continueA11y: (title) => `Укуны дәвам ит ${title}`,
+      continuePercentA11y: (title, percent) => `Укуны дәвам ит ${title}, ${percent}% уку`
     },
     languagePicker: {
       rowA11y: (value) => `Текст теле: ${value}`,
@@ -2745,6 +2782,7 @@ export const tt: TranslationSchema = {
       translateTitlesA11y: (label) => `Кагыйдә исемнәренең тәрҗемәсе: ${label}`,
       translateTitlesLabel: 'исемнәрне тәрҗемә итү',
     },
+    emptyReply: '(буш)'
   },
   connect: {
     tokenRejected: 'Токен туры килми',
@@ -2781,6 +2819,9 @@ export const tt: TranslationSchema = {
       howToShare: 'Видеоны ничек уртаклашырга',
       close: 'Ябыгыз',
       loadingHint: 'Бу берничә секундны ала',
+      videoWithSubtitles: 'Видео субтитрлар белән',
+      changeLanguage: 'Телне үзгәртү',
+      chooseLanguage: 'Телне сайла'
     },
     captcha: {
       title: 'Үзегезнең робот булмавыгызны раслагыз',
@@ -3423,7 +3464,8 @@ export const tt: TranslationSchema = {
     explainTitle: 'Аңлату (AI)',
     explainReloadA11y: 'Аңлатуны кабат сорагыз',
     explainEmpty: 'Хәзергә буш',
-    seekToMomentA11y: 'Видеодагы әлеге мизгелгә күчегез'
+    seekToMomentA11y: 'Видеодагы әлеге мизгелгә күчегез',
+    contextTranslationA11y: 'Контекст белән тәрҗемә итү'
   },
   themeSwitcher: {
     dark: 'Караңгы тема',
@@ -3590,6 +3632,7 @@ export const tt: TranslationSchema = {
     unknown: 'Билгесез хата',
     retry: 'Тагын бер тапкыр ',
     migrationFailed: 'Миграция хатасы',
+    reload: 'Яңадан йөкләү'
   },
   grammarPackErrors: {
     empty: 'Буш текст',
@@ -3639,7 +3682,12 @@ export const tt: TranslationSchema = {
     speakOriginal: 'Төп нөсхәне кычкырып укы',
     speakTranslation: 'Тәрҗемәне кычкырып укы',
     speakAiHint: 'ИИ искәрмәсен кычкырып уку',
-    durationMs: 'Искәрмә сөйләмсез күрсәтү вакыты, ms'
+    durationMs: 'Искәрмә сөйләмсез күрсәтү вакыты, ms',
+    afterHint: 'Ишарадан соң',
+    afterHintClose: '✕ Якын',
+    afterHintStudy: '‹ Өйрәнү',
+    afterHintKnow: 'Мин беләм ›',
+    afterHintA11y: (option) => `Ишарадан соң: ${option}`
   },
   reviewCard: {
     title: 'Сезнең рецензиягез Slova үсәргә ярдәм итә',
@@ -3648,5 +3696,33 @@ export const tt: TranslationSchema = {
     later: 'Соңрак',
     laterA11y: 'Соңрак искә төшер ',
     never: 'Башка килмә'
+  },
+  examplesPage: {
+    loading: 'Үрнәкләрне йөкләү...',
+    empty: 'Үрнәкләр юк',
+    emptyFor: (word) => `${word} өчен`,
+    swipeHint: '↕ сызыгыз'
+  },
+  mediaReading: {
+    noMedia: 'Бернинди мәгълүмат чарасы сайланмаган.',
+    toFilters: 'Фильтрларга',
+    noText: 'Текст сайланмаган.',
+    chooseText: 'Зинһар өчен, фильтрлар битеннән текст сайлагыз.',
+    goToFilters: 'Фильтрларга күчү',
+    bookInfo: (book, edition) => `Китап ${book}, басма: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Тәрҗемә моделе: ${model}`,
+    enginePreparing: (model) => `${model} моделе әзерләнә: ул җиһаз хәтерендә йөкләнә яки эшли башлый. Монда төгәл процент юк — бары тик "эшләнүдә" яки "эшләнгән" генә билгеле, шуңа күрә түгәрәк әйләнә. Ул юкка чыккач, модель әзер, ә тәрҗемә туктаусыз бара. Модель интернетсыз тәрҗемә итү өчен кирәк.`,
+    engineDownloading: (model) => `${model} модель файллары җайланмага йөкләнә, шуңа күрә сез интернетка кермичә дә тәрҗемә итә аласыз. Процент реаль (ничәсе инде йөкләнгән) һәм һәр 2 секунд саен яңартыла.`,
+    lemasTitle: 'Леммалар',
+    lemasText: 'Леммалар базасы (сүзләрнең төп формалары) әзерләнә. Аның ярдәмендә бер сүзнең төрле формалары (булган, булган, булган) бер сүзгә беркетелә, шуңа күрә карточкалар һәм сүзлек дөрес эшли. Процент чын һәм 2 секунд саен яңартыла.',
+    dictTitle: 'Сүзлек',
+    dictJa: 'Япон телендәге текстны сүзләргә бүлү өчен сүзлек йөкләнә: ул булмаса, бу телдәге субтитрларны аерым сүзләргә бүлеп булмый.',
+    dictZh: 'Кытайча текстны сүзләргә бүлү өчен сүзлек йөкләнә: ул булмаса, бу телдәге субтитрларны аерым сүзләргә бүлеп булмый.',
+    dictOther: 'Текстны сүзләргә бүлү өчен сүзлек йөкләнә: ул булмаса, бу телдәге субтитрларны аерым сүзләргә бүлеп булмый.',
+    sizeUnknown: 'Аның күләме әлегә билгеле түгел, шуңа күрә процентлар юк.',
+    percentReal: 'Процент чын һәм 2 секунд саен яңартыла.',
+    showExplanationA11y: 'Аңлатуны күрсәтү'
   }
 }

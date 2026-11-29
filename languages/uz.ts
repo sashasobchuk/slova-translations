@@ -86,7 +86,10 @@ export const uz: TranslationSchema = {
     translationLanguageLabel: 'Tarjima tili (men bilgan til)',
     downloadingModel: 'Modelni yuklab olish...',
     downloadingModelPercent: (percent) => `Modelni yuklab olish... ${percent}%`,
-    swapLanguagesA11y: 'Tillarni almashtirish'
+    swapLanguagesA11y: 'Tillarni almashtirish',
+    learningLanguageSection: 'Men o\'rganayotgan til (o\'rganish tili)',
+    translationLanguageSection: 'Men bilgan til (tarjimon tili)',
+    translationModelLoading: 'Tarjima modeli yuklanmoqda'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const uz: TranslationSchema = {
         blurTranslation: {
           label: 'Tarjima qilingan soʻzma-soʻzlarni koʻrsatish',
           hint: 'Tarjima qilingan matn siz uni bosguncha noaniq'
+        },
+        lemmatization: {
+          label: 'Lemmalashtirish',
+          hint: 'Bir so\'zli shakllar (run, runs, running): paydo bo\'lgan oynada ularning soni ko\'rsatiladi va saqlash barcha tekshirilgan shakllarni saqlaydi',
+          unavailable: 'Soʻz shakllari hozircha faqat ingliz va yapon tillarida mavjud',
+          loadFailed: 'Soʻz shakllarini yuklab boʻlmadi — yana urinib koʻring',
+          loading: (percent) => `So'z shakllarini yuklash... ${percent}%`,
+          jaIntlNote: 'Yaponcha soʻz shakllari faqat lugʻat tokenizatori (kuromoji) tomonidan toʻplanadi — Intl bilan yangi shakllar qoʻshilmaydi'
+        },
+        tokenizer: {
+          label: 'Soʻz segmentatsiyasi',
+          hintJa: 'Kuromoji lug\'ati (~ 17 MB, birinchi yaponcha subtitrlar bilan yuklab olingan): aniqroq so\'z chegaralari, furigana va yaponcha so\'z shakllari. Intl brauzerga oʻrnatilgan va uni yuklab olish shart emas',
+          hintZh: 'Pinyin-pro lug\'ati (~ 19 MB, birinchi xitoycha subtitrlar bilan yuklab olingan): so\'zlarning ustida pinyin. Intl brauzerga oʻrnatilgan va uni yuklab olish shart emas',
+          dict: 'lugʻat',
+          intl: 'Intl (brauzer)'
+        },
+        reading: {
+          furigana: 'Furigana',
+          pinyin: 'Pinyin tili',
+          hint: 'Kichik harflar bilan subtitr soʻzlari ustidan oʻqish'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const uz: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova mobil ilova',
         caption: 'Slova telefoningizda ham',
-      }
+      },
+      saveTranslationError: (error) => `Tarjimani saqlab boʻlmadi: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'Tovush soʻzlari:',
@@ -1697,6 +1721,14 @@ export const uz: TranslationSchema = {
       neighbors: 'Kontekst uchun qo\'shni segmentlar',
       neighborsHint: 'Har bir tomondagi qancha qo\'shni segmentlar kontekst sifatida ishlatiladi ("kontekst bilan tarjima qilish" talab qilinadi). 0  kontekst yo\'q.',
       segmentsTitle: 'Segment tarjimasi yoʻl tarjimasi boʻlmaganida',
+    },
+    modelToast: {
+      title: 'Tarjima modelini yuklab olish',
+      body: 'Ushbu til juftligi uchun standart subtitr tarjima modeli mavjud emas, shuning uchun og\'irroq oflayn model yuklab olinmoqda. Bu faqat bir marta sodir bo\'ladi.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `${model} modeli: ${percent}%`,
+      ready: (model) => `${model} modeli tayyor. Subtitrlar ham tarjima qilinadi.`,
+      failed: (errors) => `Tarjima modelini yuklab boʻlmadi. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const uz: TranslationSchema = {
       inProgress: 'Tarjima ishlari allaqachon davom etmoqda',
       unsupported: 'Ushbu qurilmada qoʻllanilmaydi (iOS 18+)',
       invalidParams: (msg) => `Xato parametrlar: ${msg}`
-    }
+    },
+    engineLabel: 'Tarjima mexanizmi:'
   },
   appOpenReminder: {
     channelName: 'Eslatmalar',
@@ -2116,6 +2149,10 @@ export const uz: TranslationSchema = {
       freeHint: 'Ushbu saytlarda siz kitob faylini yuklab olasiz, so\'ngra uni Slova orqali ochasiz: Yuklab olishda  bilan oching yoki yuqoridagi  Qurilmadan yuklab oling tugmasini bosing.',
       openSiteA11y: (label) => `Ochiq sayt ${label}`,
       publicDomainHint: 'Bularning barchasi jamoat mulki yoki bepul litsenziyalar; formatlar  txt, epub. Ochiq kutubxona va Internet arxivi faqat yuklab olish uchun jamoat mulki  qolgan kitoblar faqat ijaraga beriladi.',
+      readPercent: (percent) => `${percent}% oʻqilgan`,
+      continue: 'Davom etish',
+      continueA11y: (title) => `Oʻqishni davom ettirish ${title}`,
+      continuePercentA11y: (title, percent) => `O'qishni davom eting ${title}, ${percent}% o'qildi`
     },
     languagePicker: {
       rowA11y: (value) => `Matn tili: ${value}`,
@@ -2745,6 +2782,7 @@ export const uz: TranslationSchema = {
       translateTitlesA11y: (label) => `Qoida nomlarining tarjimasi: ${label}`,
       translateTitlesLabel: 'nomlarni tarjima qilish',
     },
+    emptyReply: '(boʻsh)'
   },
   connect: {
     tokenRejected: 'Nishoncha mos kelmaydi',
@@ -2781,6 +2819,9 @@ export const uz: TranslationSchema = {
       howToShare: 'Videoni qanday almashish mumkin',
       close: 'Yopish',
       loadingHint: 'Bu bir necha soniya davom etadi',
+      videoWithSubtitles: 'Subtitrlar bilan video',
+      changeLanguage: 'Tilni oʻzgartirish',
+      chooseLanguage: 'Tilni tanlang'
     },
     captcha: {
       title: 'Siz robot emasligingizni tasdiqlang',
@@ -3423,7 +3464,8 @@ export const uz: TranslationSchema = {
     explainTitle: 'Tushuntirish (AI)',
     explainReloadA11y: 'Tushuntirishni qayta soʻrash',
     explainEmpty: 'Hozircha boʻsh',
-    seekToMomentA11y: 'Videoning shu lahzasiga oʻtish'
+    seekToMomentA11y: 'Videoning shu lahzasiga oʻtish',
+    contextTranslationA11y: 'Tarjima konteksti bilan'
   },
   themeSwitcher: {
     dark: 'Qorongʻu mavzu',
@@ -3590,6 +3632,7 @@ export const uz: TranslationSchema = {
     unknown: 'Nomaʼlum xatolik',
     retry: 'Yana urinib koʻring',
     migrationFailed: 'Koʻchib oʻtish xatosi',
+    reload: 'Qayta yuklash'
   },
   grammarPackErrors: {
     empty: 'Boʻsh matn',
@@ -3639,7 +3682,12 @@ export const uz: TranslationSchema = {
     speakOriginal: 'Asl nusxasini ovoz chiqarib oʻqing',
     speakTranslation: 'Tarjimani ovoz chiqarib oʻqing',
     speakAiHint: 'AI maslahatini ovoz chiqarib oʻqing',
-    durationMs: 'Nutqsiz koʻrsatma koʻrsatish vaqti, ms'
+    durationMs: 'Nutqsiz koʻrsatma koʻrsatish vaqti, ms',
+    afterHint: 'Isbotdan soʻng',
+    afterHintClose: '✕ Yaqin',
+    afterHintStudy: 'Oʻrganish',
+    afterHintKnow: 'bilaman ›',
+    afterHintA11y: (option) => `Yordamdan keyin: ${option}`
   },
   reviewCard: {
     title: 'Sizning sharhingiz Slova oʻsishiga yordam beradi',
@@ -3648,5 +3696,33 @@ export const uz: TranslationSchema = {
     later: 'Keyinroq',
     laterA11y: 'Keyin menga eslatib turing',
     never: 'Yana ko\'rinmang'
+  },
+  examplesPage: {
+    loading: 'Misollar yuklanmoqda...',
+    empty: 'Misollar yoʻq',
+    emptyFor: (word) => `${word} uchun`,
+    swipeHint: '↕ olib tashlash'
+  },
+  mediaReading: {
+    noMedia: 'Hech qanday media tanlanmagan.',
+    toFilters: 'Filtrlar uchun',
+    noText: 'Matn tanlanmagan.',
+    chooseText: 'Iltimos, filtrlar sahifasidagi matnni tanlang.',
+    goToFilters: 'Filterlarga oʻtish',
+    bookInfo: (book, edition) => `Kitob ${book} , Nashr: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Tarjima modeli: ${model}`,
+    enginePreparing: (model) => `${model} modeli tayyorlanmoqda: u qurilma xotirasiga yuklanmoqda yoki ishga tushirilmoqda. Bu erda aniq foiz mavjud emas — faqat  jarayonida yoki  bajarilgan ma'lum, shuning uchun doira shunchaki aylanadi. U yo'qolganda, model tayyor bo'ladi va tarjima to'xtovsiz davom etadi. Internetsiz tarjima qilish uchun model kerak.`,
+    engineDownloading: (model) => `${model} model fayllari qurilmaga yuklanmoqda, shuning uchun siz Internetsiz tarjima qilishingiz mumkin. Foiz haqiqiy (qancha yuklab olingan) va har 2 soniyada yangilanadi.`,
+    lemasTitle: 'Lemmalar',
+    lemasText: 'Lemma ma\'lumotlar bazasi (so\'zlarning asosiy shakllari) tayyorlanmoqda. Uning yordamida bitta so\'zning turli shakllari (bo\'lgan, bo\'lgan, bo\'lishi) bir guruhga to\'planadi, shuning uchun kartalar va lug\'at to\'g\'ri ishlaydi. Foiz haqiqiy va har 2 soniyada yangilanadi.',
+    dictTitle: 'lugʻat',
+    dictJa: 'Yaponcha matnni so\'zlarga bo\'lish uchun lug\'atni yuklab olish mumkin: u holda, ushbu tildagi subtitrlarni alohida so\'zlarga bo\'lish mumkin emas.',
+    dictZh: 'Xitoycha matnni so\'zlarga bo\'lish uchun lug\'at yuklab olinmoqda: u holda ushbu tildagi subtitrlarni alohida so\'zlarga bo\'lish mumkin emas.',
+    dictOther: 'Matnni so\'zlarga bo\'lish uchun lug\'at yuklab olinmoqda: u holda ushbu tildagi subtitrlarni alohida so\'zlarga bo\'lish mumkin emas.',
+    sizeUnknown: 'Uning hajmi hali ma\'lum emas, shuning uchun foiz ham yo\'q.',
+    percentReal: 'Foiz haqiqiy va har 2 soniyada yangilanadi.',
+    showExplanationA11y: 'Tushuntirishni koʻrsatish'
   }
 }

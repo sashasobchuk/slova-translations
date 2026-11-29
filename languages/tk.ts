@@ -86,7 +86,10 @@ export const tk: TranslationSchema = {
     translationLanguageLabel: 'Terjime edilen dil (men bilýän dil)',
     downloadingModel: 'Ýükleýş modeli...',
     downloadingModelPercent: (percent) => `Ýükleýş modeli... ${percent}%`,
-    swapLanguagesA11y: 'Dili çalşyr'
+    swapLanguagesA11y: 'Dili çalşyr',
+    learningLanguageSection: 'Öwrenýän dilim (iňlis dili)',
+    translationLanguageSection: 'Meniň bilýän dilim (çalyş dili)',
+    translationModelLoading: 'Terjimeçi nusgasy ýüklenýär'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const tk: TranslationSchema = {
         blurTranslation: {
           label: 'Metinleri çäklendir',
           hint: 'Siz ony çakýançaňyz terjime edilen metin sowulýar'
+        },
+        lemmatization: {
+          label: 'Lematizasiýa',
+          hint: 'Bir sözlüge laýyk şekiller (run, runs, running): açylan äpişgede näçe sanynyň bardygy görkezilýär, we gaýd edilende hemmesini barlanan şekiller saklanýar',
+          unavailable: 'Söz şekilleri diňe iňlis we japon dilinde bar',
+          loadFailed: 'Söz formany ýükläp bolmady — ýene synanyň',
+          loading: (percent) => `Söz formlary ýükle... ${percent}%`,
+          jaIntlNote: 'Ýaponiýaly söz şekilleri diňe sözlük tokenizatory (kuromoji) — bilen ýygnalýar'
+        },
+        tokenizer: {
+          label: 'Sözleriň bölümlenmegi',
+          hintJa: 'Kuromoji sözlügi (~17 MB, ilkinji Ýaponça sözlükler bilen alyndy): has dogry sözleriň çäkleri, furigana we Ýaponça söz şekilleri. Intl arşiwde açyklanar we ýüklemesi gerek däl',
+          hintZh: 'Pinyin-pro sözlügi (~19 MB, ilkinji hytaý subtitri bilen alyndy): sözleriň ýokarsynda pinyin. Intl arşiwde açyklanar we ýüklemesi gerek däl',
+          dict: 'Sözlük',
+          intl: 'Intl (açýan)'
+        },
+        reading: {
+          furigana: 'Furigana',
+          pinyin: 'Pinyin',
+          hint: 'Kiçi harplar bilen ýazylan sözleriň aşagynda'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const tk: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova el telefony ulgamy',
         caption: 'Slovatelefonyňda hem',
-      }
+      },
+      saveTranslationError: (error) => `Çalyşmany gaýd etmekda hata boldy: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'Sözleriň sözbaşy:',
@@ -1697,6 +1721,14 @@ export const tk: TranslationSchema = {
       neighbors: 'Kontekst üçin goňşy segmentler',
       neighborsHint: 'Her tarapdan näçe goňşy bölümler kontekst hökmünde ulanylýar ("Konteks bilen terjime et" talap edilýär). 0  kontekst ýok.',
       segmentsTitle: 'Segmentleriň terjimesi ýoluň terjimesi bolmasa',
+    },
+    modelToast: {
+      title: 'Terjime nusgasyny ýükle',
+      body: 'Bu dil çifti üçin standart subtitle terjimesi nusgasy ýok, şonuň üçin has agyr offline nusga alnyp barylýar. Bu bir gezek bolýar.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `nusga ${model}: ${percent}%`,
+      ready: (model) => `${model} nusga taýýar. Metinler onuň bilen terjime edilýär.`,
+      failed: (errors) => `Terjime nusgasyny ýüklemek başarmady. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const tk: TranslationSchema = {
       inProgress: 'Terjime işi eýýäm başlanýar',
       unsupported: 'Bu enjamda gollanmaýar (iOS 18+)',
       invalidParams: (msg) => `Saýsyz parametrler: ${msg}`
-    }
+    },
+    engineLabel: 'Terjimeçi enjam:'
   },
   appOpenReminder: {
     channelName: 'Ýatlatmalar',
@@ -2116,6 +2149,10 @@ export const tk: TranslationSchema = {
       freeHint: 'Bu ýerlerde siz kitap faýlyny indirýärsiňiz, soňra ony Slova arkaly açýarsyňyz:',
       openSiteA11y: (label) => `Açyk meýdança ${label}`,
       publicDomainHint: 'Bularyň hemmesi umumy mülkiýetdir ýa-da erkin litsenziýadyr; formatlary  txt, epub. Açyk kitaphana we Internet Arşiwi diňe umumy mülkiýetde alynýan kitaplary hödürleýär  galan kitaplary diňe kireýine alynýar.',
+      readPercent: (percent) => `${percent}% okady`,
+      continue: 'Dawam et',
+      continueA11y: (title) => `Okamaga dowam et ${title}`,
+      continuePercentA11y: (title, percent) => `${title}, ${percent}% okalmagy dowam et`
     },
     languagePicker: {
       rowA11y: (value) => `Metin dili: ${value}`,
@@ -2745,6 +2782,7 @@ export const tk: TranslationSchema = {
       translateTitlesA11y: (label) => `Kaýyplyk atlarynyň terjimesi: ${label}`,
       translateTitlesLabel: 'atlary terjime ediň',
     },
+    emptyReply: '(boş)'
   },
   connect: {
     tokenRejected: 'Täze bir faýly bejer',
@@ -2781,6 +2819,9 @@ export const tk: TranslationSchema = {
       howToShare: 'Wideo paýlaşmak üçin',
       close: 'Ýapyk',
       loadingHint: 'Bu birki sekunt wagt alar',
+      videoWithSubtitles: 'Sözlemli wideo',
+      changeLanguage: 'Dili üýtget',
+      chooseLanguage: 'Dil saýla'
     },
     captcha: {
       title: 'Bot däldigiňizi tassyklaň',
@@ -3423,7 +3464,8 @@ export const tk: TranslationSchema = {
     explainTitle: 'Düşündiriş (AI)',
     explainReloadA11y: 'Açyklamany ýene sora',
     explainEmpty: 'Häzirlikçe bos',
-    seekToMomentA11y: 'Bu wagty görmäne git'
+    seekToMomentA11y: 'Bu wagty görmäne git',
+    contextTranslationA11y: 'Kontekstli terjime'
   },
   themeSwitcher: {
     dark: 'Garaňky tema',
@@ -3590,6 +3632,7 @@ export const tk: TranslationSchema = {
     unknown: 'Bilinmedik hata',
     retry: 'ýene synanyş',
     migrationFailed: 'Migrasiýa hatasy',
+    reload: 'Täzeden ýükle'
   },
   grammarPackErrors: {
     empty: 'Boş metin',
@@ -3639,7 +3682,12 @@ export const tk: TranslationSchema = {
     speakOriginal: 'Aslyny sesli okaň',
     speakTranslation: 'Terjimäni sesli okaň',
     speakAiHint: 'AI nyşany batly ok',
-    durationMs: 'Hint sessiz görkezilýän wagt, ms'
+    durationMs: 'Hint sessiz görkezilýän wagt, ms',
+    afterHint: 'Nyşandan soň',
+    afterHintClose: '✕ Ýakyn',
+    afterHintStudy: 'Öwrenmek',
+    afterHintKnow: 'Men bilýärin ›',
+    afterHintA11y: (option) => `Ýagtylamadan soň: ${option}`
   },
   reviewCard: {
     title: 'Siziň barlagyňyz Slova ösmäge kömek edýär',
@@ -3648,5 +3696,33 @@ export const tk: TranslationSchema = {
     later: 'Soňra',
     laterA11y: 'Meni soňra ýatlat',
     never: 'Gaýdyp görme'
+  },
+  examplesPage: {
+    loading: 'Mysallary ýükle...',
+    empty: 'Mysallar ýok',
+    emptyFor: (word) => `üçin ${word}`,
+    swipeHint: '↕ sür'
+  },
+  mediaReading: {
+    noMedia: 'Hiç bir multimediýa saýlanmady.',
+    toFilters: 'Filtrler üçin',
+    noText: 'Hiç bir metin saýlanmady.',
+    chooseText: 'Lütfen filtrler sahypasyndan metin saýlaň.',
+    goToFilters: 'Filterlere git',
+    bookInfo: (book, edition) => `Kitap ${book}, Çap: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Terjime nusgasy: ${model}`,
+    enginePreparing: (model) => `${model} modeli taýýarlanýar: ol enjam ýadyna ýüklenýär ýa-da başlaýar. Bu ýerde anyk näçe % ýok — diňe "içindedir" ýa-da "bitdi" belli, şonuň üçin daire diňe aýlanýar. Ol ýok bolanda, nusga taýýar we terjime yzygiderli dowam edýär. Internetsiz terjime etmek üçin nusga gerek.`,
+    engineDownloading: (model) => `${model} nusga faýllary internetsiz terjime edip biler ýaly enjamlar ýüklenip durlar. Hasabat hakyky (näçe eýýäm ýüklenipdir) we her 2 sekuntda bir täzelenýär.`,
+    lemasTitle: 'Lemmalar',
+    lemasText: 'Lemmalar bazasyny (sözleriň esasy görnüşleri) taýýarlamakda. Onuň bilen bir sözüň dürli görnüşleri (oldy, bardy, bolar) bir sözüň içine toplanýar, şol sebäpli kartalar we sözlük dogry işleýär. Hasabat hakyky we her 2 sekuntda täzelenýär.',
+    dictTitle: 'Sözlük',
+    dictJa: 'Ýaponiýaly sözlügi sözlere bölmek üçin bir sözlük alnyp barylýar: onsuz, bu dilde alty sözlügi aýry sözlüge bölüp bolmaz.',
+    dictZh: 'Çin dilinde metini sözlere bölmek üçin sözlük alnyp barylýar: onsuz bu dilde alty sözlügi aýry sözlere bölmek mümkin däl.',
+    dictOther: 'Metinleri sözlere bölmek üçin sözlük ýüklenip durulýar: onsuz, bu dilde sözleriň aşagyny aýry sözlere bölmek mümkin däl.',
+    sizeUnknown: 'Heniz ululygy belli däl, şonuň üçin hem netijesi belli däl.',
+    percentReal: 'Hasabat hakyky we her 2 sekuntda täzelenýär.',
+    showExplanationA11y: 'Ýagtylamany görkez'
   }
 }

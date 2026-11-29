@@ -86,7 +86,10 @@ export const ko: TranslationSchema = {
     translationLanguageLabel: '번역 언어 (내가 아는 언어)',
     downloadingModel: '모델 다운로드 중…',
     downloadingModelPercent: (percent) => `모델 다운로드 중… ${percent}%`,
-    swapLanguagesA11y: '언어 서로 바꾸기'
+    swapLanguagesA11y: '언어 서로 바꾸기',
+    learningLanguageSection: '내가 배우는 언어(학습 언어)',
+    translationLanguageSection: '내가 아는 언어(번역 언어)',
+    translationModelLoading: '번역 모델 불러오는 중'
   },
 
   menu: {
@@ -1105,6 +1108,26 @@ export const ko: TranslationSchema = {
         blurTranslation: {
           label: '번역 된 자막을 흐릿하게',
           hint: '당신이 그것을 클릭할 때까지 번역 된 텍스트는 흐릿하다'
+        },
+        lemmatization: {
+          label: '표제어 묶기',
+          hint: '한 단어의 형태(run, runs, running): 팝업에 개수가 표시되고, 저장하면 체크한 모든 형태가 저장됩니다',
+          unavailable: '단어 형태는 아직 영어와 일본어만 지원합니다',
+          loadFailed: '단어 형태를 불러오지 못했습니다 — 다시 시도하세요',
+          loading: (percent) => `단어 형태 불러오는 중… ${percent}%`,
+          jaIntlNote: '일본어 형태는 사전 토크나이저(kuromoji)만 수집합니다 — Intl로는 새 형태가 추가되지 않습니다'
+        },
+        tokenizer: {
+          label: '단어 분리',
+          hintJa: 'kuromoji 사전(~17 MB, 첫 일본어 자막과 함께 다운로드): 더 정확한 단어 경계, 후리가나, 일본어 단어 형태. Intl은 브라우저에 내장되어 다운로드가 필요 없습니다',
+          hintZh: 'pinyin-pro 사전(~19 MB, 첫 중국어 자막과 함께 다운로드): 단어 위에 병음. Intl은 브라우저에 내장되어 다운로드가 필요 없습니다',
+          dict: '사전',
+          intl: 'Intl(브라우저)'
+        },
+        reading: {
+          furigana: '후리가나',
+          pinyin: '병음',
+          hint: '자막 단어 위에 작은 글씨로 읽는 법 표시'
         }
       },
       llmApi: {
@@ -1149,7 +1172,8 @@ export const ko: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova 모바일 앱',
         caption: 'Slova를 휴대폰에서도',
-      }
+      },
+      saveTranslationError: (error) => `번역을 저장하지 못했습니다: ${error}`
     },
 
     sidePopup: {
@@ -1691,6 +1715,14 @@ export const ko: TranslationSchema = {
       neighbors: '문맥용 인접 세그먼트 수',
       neighborsHint: '양쪽으로 몇 개의 인접 세그먼트를 문맥으로 쓸지 정합니다(«문맥과 함께 번역» 필요). 0은 문맥 없음.',
       segmentsTitle: '트랙에 번역이 없을 때의 세그먼트 번역',
+    },
+    modelToast: {
+      title: '번역 모델 다운로드 중',
+      body: '이 언어 쌍에는 자막 번역용 표준 모델이 없어서 더 무거운 오프라인 모델을 다운로드합니다. 한 번만 진행됩니다.',
+      m2mLabel: 'M2M100(~630 MB)',
+      progress: (model, percent) => `모델 ${model}: ${percent}%`,
+      ready: (model) => `모델 ${model} 준비 완료. 자막이 이 모델로 번역됩니다.`,
+      failed: (errors) => `번역 모델을 다운로드하지 못했습니다. ${errors}`
     }
   },
   t: {
@@ -1839,7 +1871,8 @@ export const ko: TranslationSchema = {
       inProgress: '이미 번역이 진행 중입니다',
       unsupported: '이 기기에서는 지원되지 않습니다(iOS 18+)',
       invalidParams: (msg) => `잘못된 매개변수: ${msg}`
-    }
+    },
+    engineLabel: '번역 엔진:'
   },
   appOpenReminder: {
     channelName: '알림',
@@ -2110,6 +2143,10 @@ export const ko: TranslationSchema = {
       freeHint: '이 사이트들에서 책 파일을 다운로드한 후 Slova를 통해 엽니다. 다운로드 항목에서 «다른 앱으로 열기»를 사용하거나 위의 «기기에서 다운로드» 버튼을 누르세요.',
       openSiteA11y: (label) => `${label} 사이트 열기`,
       publicDomainHint: '이 모든 것은 퍼블릭 도메인 또는 자유 라이선스이며, 포맷은 txt, epub입니다. Open Library와 Internet Archive에서는 퍼블릭 도메인만 다운로드할 수 있으며 나머지는 대여만 가능합니다.',
+      readPercent: (percent) => `${percent}% 읽음`,
+      continue: '계속',
+      continueA11y: (title) => `${title} 계속 읽기`,
+      continuePercentA11y: (title, percent) => `${title} 계속 읽기, ${percent}% 읽음`
     },
     languagePicker: {
       rowA11y: (value) => `텍스트 언어: ${value}`,
@@ -2739,6 +2776,7 @@ export const ko: TranslationSchema = {
       translateTitlesA11y: (label) => `규칙 이름 번역: ${label}`,
       translateTitlesLabel: '이름 번역',
     },
+    emptyReply: '(비어 있음)'
   },
   connect: {
     tokenRejected: '토큰이 유효하지 않습니다',
@@ -2775,6 +2813,9 @@ export const ko: TranslationSchema = {
       howToShare: '동영상 공유 방법',
       close: '닫기',
       loadingHint: '몇 초 정도 소요됩니다',
+      videoWithSubtitles: '자막 있는 동영상',
+      changeLanguage: '언어 변경',
+      chooseLanguage: '언어 선택'
     },
     captcha: {
       title: '로봇이 아님을 증명하세요',
@@ -3417,7 +3458,8 @@ export const ko: TranslationSchema = {
     explainTitle: '설명 (AI)',
     explainReloadA11y: '설명 다시 요청',
     explainEmpty: '아직 비어 있음',
-    seekToMomentA11y: '영상의 이 순간으로 이동'
+    seekToMomentA11y: '영상의 이 순간으로 이동',
+    contextTranslationA11y: '문맥을 반영한 번역'
   },
   themeSwitcher: {
     dark: '다크 모드',
@@ -3584,6 +3626,7 @@ export const ko: TranslationSchema = {
     unknown: '알 수 없는 오류',
     retry: '다시 시도',
     migrationFailed: '마이그레이션 오류',
+    reload: '새로고침'
   },
   grammarPackErrors: {
     empty: '빈 텍스트',
@@ -3633,7 +3676,12 @@ export const ko: TranslationSchema = {
     speakOriginal: '원본을 소리내어 읽으십시오',
     speakTranslation: '번역본을 소리내어 읽으십시오',
     speakAiHint: '인공지능 힌트를 크게 읽으십시오',
-    durationMs: '힌트 음성 없이 표시 시간, ms'
+    durationMs: '힌트 음성 없이 표시 시간, ms',
+    afterHint: '힌트 후',
+    afterHintClose: '✕ 닫기',
+    afterHintStudy: '‹ 학습',
+    afterHintKnow: '알아요 ›',
+    afterHintA11y: (option) => `힌트 후: ${option}`
   },
   reviewCard: {
     title: '리뷰는 Slova가 성장하는 데 도움이 됩니다',
@@ -3642,5 +3690,33 @@ export const ko: TranslationSchema = {
     later: '나중에',
     laterA11y: '나중에 알림',
     never: '다시 보지 않기',
+  },
+  examplesPage: {
+    loading: '예문 불러오는 중…',
+    empty: '예문 없음',
+    emptyFor: (word) => `“${word}”에 대한`,
+    swipeHint: '↕ 스와이프'
+  },
+  mediaReading: {
+    noMedia: '선택된 미디어가 없습니다.',
+    toFilters: '필터로',
+    noText: '선택된 텍스트가 없습니다.',
+    chooseText: '필터 페이지에서 텍스트를 선택하세요.',
+    goToFilters: '필터로 이동',
+    bookInfo: (book, edition) => `책 ${book}, 판: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `번역 모델: ${model}`,
+    enginePreparing: (model) => `“${model}” 모델을 준비하는 중입니다: 다운로드 중이거나 기기 메모리에서 시작하는 중입니다. 여기서는 정확한 퍼센트를 알 수 없고 “진행 중” 또는 “완료”만 알 수 있어서 원이 그냥 돌기만 합니다. 원이 사라지면 모델이 준비된 것이고 번역이 끊김 없이 진행됩니다. 인터넷 없이 번역하려면 이 모델이 필요합니다.`,
+    engineDownloading: (model) => `인터넷 없이 번역할 수 있도록 “${model}” 모델 파일을 기기에 다운로드하는 중입니다. 퍼센트는 실제 값(이미 다운로드된 양)이며 2초마다 갱신됩니다.`,
+    lemasTitle: '표제어',
+    lemasText: '표제어(단어의 기본형) 데이터베이스를 준비하는 중입니다. 덕분에 한 단어의 여러 형태(였다, 이다, 일 것이다)가 하나로 묶이고 카드와 사전이 올바르게 작동합니다. 퍼센트는 실제 값이며 2초마다 갱신됩니다.',
+    dictTitle: '사전',
+    dictJa: '일본어 텍스트를 단어로 나누는 사전을 다운로드하는 중입니다: 이 사전이 없으면 이 언어의 자막을 개별 단어로 나눌 수 없습니다.',
+    dictZh: '중국어 텍스트를 단어로 나누는 사전을 다운로드하는 중입니다: 이 사전이 없으면 이 언어의 자막을 개별 단어로 나눌 수 없습니다.',
+    dictOther: '텍스트를 단어로 나누는 사전을 다운로드하는 중입니다: 이 사전이 없으면 이 언어의 자막을 개별 단어로 나눌 수 없습니다.',
+    sizeUnknown: '아직 크기를 알 수 없어서 퍼센트가 없습니다.',
+    percentReal: '퍼센트는 실제 값이며 2초마다 갱신됩니다.',
+    showExplanationA11y: '설명 보기'
   }
 }

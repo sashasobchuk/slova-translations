@@ -86,7 +86,10 @@ export const be: TranslationSchema = {
     translationLanguageLabel: 'Мова перакладу (я ведаю мову)',
     downloadingModel: 'Загрузка мадэлі...',
     downloadingModelPercent: (percent) => `Загрузка мадэлі... ${percent}%`,
-    swapLanguagesA11y: 'Змяніце мовы'
+    swapLanguagesA11y: 'Змяніце мовы',
+    learningLanguageSection: 'Мова, якую я вывучаю (мова навучання)',
+    translationLanguageSection: 'Мова, якую я ведаю (мова перакладу)',
+    translationModelLoading: 'Мадэль перакладу загружаецца'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const be: TranslationSchema = {
         blurTranslation: {
           label: 'Размыць перакладзеныя субтытры',
           hint: 'Перакладзены тэкст размыты, пакуль вы не націсніце яго'
+        },
+        lemmatization: {
+          label: 'Лемматызацыя',
+          hint: 'Формы аднаго слова (працягвае, працягвае, працягвае): ўсплывальнае акно паказвае, колькі іх ёсць, і захаванне захоўвае ўсе праверленыя формы',
+          unavailable: 'Word формы да гэтага часу даступныя толькі для англійскай і японскай моў',
+          loadFailed: 'Не магло загрузіць слоўныя формы — паспрабуйце яшчэ раз',
+          loading: (percent) => `Загрузка формы слоў... ${percent}%`,
+          jaIntlNote: 'Японскія формы слоў збіраюцца толькі токенайзерам слоўніка (kuromoji) — з Intl не дадаюцца новыя формы'
+        },
+        tokenizer: {
+          label: 'Сегментацыя слоў',
+          hintJa: 'Слоўнік куромодзі (~17 МБ, загружаны з першымі японскімі субтытрамі): больш дакладныя межы слоў, фуригана і японскія формы слоў. Intl убудаваны ў браўзэр і не патрабуе загрузкі',
+          hintZh: 'Піньін-про слоўнік (~19 МБ, загружаны з першымі кітайскімі субтытрамі): піньін над словамі. Intl убудаваны ў браўзэр і не патрабуе загрузкі',
+          dict: 'Слоўнік',
+          intl: 'Intl (браўзэр)'
+        },
+        reading: {
+          furigana: 'Фурыгана',
+          pinyin: 'Піньінь',
+          hint: 'Чытанне ў маленькім шрыфце вышэй слоў субтытраў'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const be: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova мабільнае дадатак',
         caption: 'Slova на вашым тэлефоне таксама',
-      }
+      },
+      saveTranslationError: (error) => `Не атрымалася захаваць пераклад: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'Словы субтытраў:',
@@ -1697,6 +1721,14 @@ export const be: TranslationSchema = {
       neighbors: 'Суседнія сегменты для кантэксту',
       neighborsHint: 'Колькі суседніх сегментаў з кожнага боку выкарыстоўваюцца ў якасці кантэксту (патрабуе "Перакласці з кантэкстам"). 0  няма кантэксту.',
       segmentsTitle: 'Пераклад сегмента, калі трэк не мае перакладу',
+    },
+    modelToast: {
+      title: 'Загрузка мадэлі перакладу',
+      body: 'Для гэтай моўнай пары не існуе стандартнай мадэлі перакладу субтытраў, таму загружаецца больш складаная аўтаномная мадэль. Гэта здараецца толькі адзін раз.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `Мадэль ${model}: ${percent}%`,
+      ready: (model) => `Мадэль ${model} гатовая. Субтытры перакладаюцца разам з ім.`,
+      failed: (errors) => `Не атрымалася загрузіць мадэль перакладу. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const be: TranslationSchema = {
       inProgress: 'Пераклад ужо ў працэсе',
       unsupported: 'Не падтрымліваецца на гэтай прыладзе (iOS 18+)',
       invalidParams: (msg) => `Несапраўдныя параметры: ${msg}`
-    }
+    },
+    engineLabel: 'Рухавік перакладу:'
   },
   appOpenReminder: {
     channelName: 'Нагадкі',
@@ -2116,6 +2149,10 @@ export const be: TranslationSchema = {
       freeHint: 'На гэтых сайтах вы загружаеце файл кнігі, а затым адкрываеце яго праз Slova:  Адкрыйце з  ў загрузках або кнопкай  Загрузка з прылады вышэй.',
       openSiteA11y: (label) => `Адкрыты сайт ${label}`,
       publicDomainHint: 'Усё гэта публічны дамен або бясплатныя ліцэнзіі; фарматы  txt, epub. Адкрытая бібліятэка і Інтэрнэт-архіў прапануюць толькі публічны дамен для загрузкі  астатнія кнігі там толькі для арэнды.',
+      readPercent: (percent) => `${percent}% чытаць`,
+      continue: 'Працягваць',
+      continueA11y: (title) => `Працягвай чытаць ${title}`,
+      continuePercentA11y: (title, percent) => `Працягваць чытанне ${title}, ${percent}% чытаць`
     },
     languagePicker: {
       rowA11y: (value) => `Мова тэксту: ${value}`,
@@ -2745,6 +2782,7 @@ export const be: TranslationSchema = {
       translateTitlesA11y: (label) => `Пераклад назваў правілаў: ${label}`,
       translateTitlesLabel: 'перакласці імёны',
     },
+    emptyReply: '(пусты)'
   },
   connect: {
     tokenRejected: 'Токен не адпавядае',
@@ -2781,6 +2819,9 @@ export const be: TranslationSchema = {
       howToShare: 'Як падзяліцца відэа',
       close: 'Закрыць',
       loadingHint: 'Гэта зойме некалькі секунд',
+      videoWithSubtitles: 'Відэа з субтытрамі',
+      changeLanguage: 'Змяніць мову',
+      chooseLanguage: 'Выберыце мову'
     },
     captcha: {
       title: 'Пацвердзіце, што вы не бот',
@@ -3423,7 +3464,8 @@ export const be: TranslationSchema = {
     explainTitle: 'Тлумачэнне (AI)',
     explainReloadA11y: 'Патрабуйце тлумачэнне зноў',
     explainEmpty: 'Пустыя на дадзены момант',
-    seekToMomentA11y: 'Перайсці да гэтага моманту ў відэа'
+    seekToMomentA11y: 'Перайсці да гэтага моманту ў відэа',
+    contextTranslationA11y: 'Пераклад з кантэкстам'
   },
   themeSwitcher: {
     dark: 'Цёмная тэма',
@@ -3590,6 +3632,7 @@ export const be: TranslationSchema = {
     unknown: 'Невядомая памылка',
     retry: 'Паспрабуйце яшчэ раз',
     migrationFailed: 'Памылка міграцыі',
+    reload: 'Перазагрузіць'
   },
   grammarPackErrors: {
     empty: 'Пусты тэкст',
@@ -3639,7 +3682,12 @@ export const be: TranslationSchema = {
     speakOriginal: 'Прачытайце арыгінал услых',
     speakTranslation: 'Чытайце пераклад услых',
     speakAiHint: 'Чытайце падказку AI ўслых',
-    durationMs: 'Hint час адлюстравання без прамовы, мс'
+    durationMs: 'Hint час адлюстравання без прамовы, мс',
+    afterHint: 'Пасля намёку',
+    afterHintClose: '✕ Блізка',
+    afterHintStudy: '‹ Навучыцца',
+    afterHintKnow: 'Я ведаю ›',
+    afterHintA11y: (option) => `Пасля намёку: ${option}`
   },
   reviewCard: {
     title: 'Ваш агляд дапамагае Slova расці',
@@ -3648,5 +3696,33 @@ export const be: TranslationSchema = {
     later: 'Пазней',
     laterA11y: 'Нагадаць мне пазней',
     never: 'Не паказваць зноў'
+  },
+  examplesPage: {
+    loading: 'Загрузка прыкладаў...',
+    empty: 'Няма прыкладаў',
+    emptyFor: (word) => `для ${word}`,
+    swipeHint: '↕ паціснуць'
+  },
+  mediaReading: {
+    noMedia: 'Ніякіх абраных сродкаў.',
+    toFilters: 'Для фільтраў',
+    noText: 'Няма абранага тэксту.',
+    chooseText: 'Калі ласка, выберыце тэкст на старонцы фільтраў.',
+    goToFilters: 'Перайсці да фільтраў',
+    bookInfo: (book, edition) => `Кніга ${book}, Выдання: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Мадэль перакладу: ${model}`,
+    enginePreparing: (model) => `${model} мадэль рыхтуецца: яна загружаецца або запускаецца ў памяці прылады. Тут няма дакладных адсоткаў — толькі "у працэсе" або "зроблена" вядома, таму круг проста круціцца. Калі ён знікае, мадэль гатовая, і пераклад працуе без паўз. Мадэль патрэбна для перакладу без інтэрнэту.`,
+    engineDownloading: (model) => `Файлы мадэлі ${model} загружаюцца на прыладу, так што вы можаце перакладаць без інтэрнэту. Працэнт рэальны (колькі ўжо загружана) і абнаўляецца кожныя 2 секунды.`,
+    lemasTitle: 'Леммы',
+    lemasText: 'Лемма базы дадзеных (асноўныя формы слоў) рыхтуецца. З дапамогай яго, розныя формы аднаго слова (быў, былі, быць) згрупаваны ў адзін, так што карты і слоўнік працуюць правільна. Працэнт рэальны і абнаўляецца кожныя 2 секунды.',
+    dictTitle: 'Слоўнік',
+    dictJa: 'Загружаецца слоўнік для падзелу японскага тэксту на словы: без яго субтытры на гэтай мове не могуць быць падзелены на асобныя словы.',
+    dictZh: 'Загружаецца слоўнік для падзелу кітайскага тэксту на словы: без яго субтытры на гэтай мове не могуць быць падзелены на асобныя словы.',
+    dictOther: 'Загружаецца слоўнік для падзелу тэксту на словы: без яго субтытры на гэтай мове не могуць быць падзелены на асобныя словы.',
+    sizeUnknown: 'Памер пакуль не вядомы, таму працэнтаў няма.',
+    percentReal: 'Працэнт рэальны і абнаўляецца кожныя 2 секунды.',
+    showExplanationA11y: 'Паказаць тлумачэнне'
   }
 }

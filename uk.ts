@@ -101,7 +101,10 @@ export const uk = {
     translationLanguageLabel: 'Мова перекладу (мова яку я знаю)',
     downloadingModel: 'Завантаження моделі…',
     downloadingModelPercent: (percent) => `Завантаження моделі… ${percent}%`,
-    swapLanguagesA11y: 'Поміняти мови місцями'
+    swapLanguagesA11y: 'Поміняти мови місцями',
+    learningLanguageSection: 'Мова яку я вивчаю (мова для вивчення)',
+    translationLanguageSection: 'Мова яку я знаю (мова для перекладу)',
+    translationModelLoading: 'Завантажується модель перекладу'
   },
 
   menu: {
@@ -1185,6 +1188,26 @@ export const uk = {
         blurTranslation: {
           label: 'Блюр сегментів перекладу',
           hint: 'Текст перекладу розмитий, поки не клікнути по ньому',
+        },
+        lemmatization: {
+          label: 'Лематизація',
+          hint: 'Спільнокореневі форми (run, runs, running): у попапі — їх кількість, при збереженні зберігаються всі позначені форми',
+          unavailable: 'Форми слова поки є лише для англійської та японської',
+          loadFailed: 'Не вдалося завантажити леми — спробуйте ще раз',
+          loading: (percent) => `Завантаження лем… ${percent}%`,
+          jaIntlNote: 'Японські форми збирає лише словниковий токенізатор (kuromoji) — з Intl нових форм не буде'
+        },
+        tokenizer: {
+          label: 'Розбиття на слова',
+          hintJa: 'Словник kuromoji (~17 МБ, качається при перших японських субтитрах): точніші межі слів, фуріґана, японські леми. Intl — вбудований у браузер, без завантаження',
+          hintZh: 'Словник pinyin-pro (~19 МБ, качається при перших китайських субтитрах): піньїнь над словами. Intl — вбудований у браузер, без завантаження',
+          dict: 'Словник',
+          intl: 'Intl (браузер)'
+        },
+        reading: {
+          furigana: 'Фуріґана',
+          pinyin: 'Піньїнь',
+          hint: 'Читання дрібним шрифтом над словами субтитрів'
         }
       },
       llmApi: {
@@ -1229,7 +1252,8 @@ export const uk = {
       mobileAppPromo: {
         ariaLabel: 'Мобільний застосунок Slova',
         caption: 'Slova і на телефоні',
-      }
+      },
+      saveTranslationError: (error) => `Помилка збереження перекладу: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'Слова субтитрів:',
@@ -1444,7 +1468,7 @@ export const uk = {
       demoLanguage: 'Українська',
       demoEmpty: 'Субтитри з’являться тут',
       demoPick: 'Обрати',
-      // Вітальна підказка на сторінці (welcomeHintMain, без React — поки лишається українською в коді)
+      // Вітальна підказка на сторінці (welcomeHintMain, без React — мову читає з persist:main)
       welcomeTitle: 'Як відкрити Slova',
       welcomeStep1Before: 'Натисни іконку розширень',
       welcomeStep1After: 'вгорі справа',
@@ -1774,6 +1798,14 @@ export const uk = {
       neighbors: 'Сусідніх сегментів для контексту',
       neighborsHint: 'Скільки сусідніх сегментів з кожного боку йде як контекст (потрібне «Перекладати з контекстом»). 0 — без контексту.',
       segmentsTitle: 'Переклад сегментів, якщо в треку немає перекладу',
+    },
+    modelToast: {
+      title: 'Завантажую модель перекладу',
+      body: 'Стандартної моделі перекладу субтитрів для цієї пари мов немає, тому завантажую важчу офлайн-модель. Це одноразово.',
+      m2mLabel: 'M2M100 (~630 МБ)',
+      progress: (model, percent) => `Модель ${model}: ${percent}%`,
+      ready: (model) => `Модель ${model} готова. Субтитри перекладаються нею.`,
+      failed: (errors) => `Не вдалося завантажити модель перекладу. ${errors}`
     }
   },
   translationSections: {
@@ -1890,7 +1922,8 @@ export const uk = {
       inProgress: 'Переклад уже виконується',
       unsupported: 'Не підтримується на цьому пристрої (iOS 18+)',
       invalidParams: (msg) => `Невірні параметри: ${msg}`
-    }
+    },
+    engineLabel: 'Рушій перекладу:'
   },
   appOpenReminder: {
     channelName: 'Нагадування',
@@ -2164,6 +2197,10 @@ export const uk = {
       freeHint: 'На цих сайтах завантажуєш файл книги, а далі відкриваєш його через Slova: «Відкрити за допомогою» в завантаженнях або кнопка «Завантажити з пристрою» вище.',
       openSiteA11y: (label) => `Відкрити сайт ${label}`,
       publicDomainHint: 'Усе це публічне надбання або вільні ліцензії; формати — txt, epub. В Open Library та Internet Archive качається лише public domain — решта книг там тільки в оренду.',
+      readPercent: (percent) => `Прочитано ${percent}%`,
+      continue: 'Продовжити',
+      continueA11y: (title) => `Продовжити читати ${title}`,
+      continuePercentA11y: (title, percent) => `Продовжити читати ${title}, прочитано ${percent}%`
     },
     languagePicker: {
       rowA11y: (value) => `Мова тексту: ${value}`,
@@ -2793,6 +2830,7 @@ export const uk = {
       translateTitlesA11y: (label) => `Переклад назв правил: ${label}`,
       translateTitlesLabel: 'перекласти назви',
     },
+    emptyReply: '(порожньо)'
   },
   connect: {
     tokenRejected: 'Токен не підходить',
@@ -2829,6 +2867,9 @@ export const uk = {
       howToShare: 'Як поділитися відео',
       close: 'Закрити',
       loadingHint: 'Це займе кілька секунд',
+      videoWithSubtitles: 'Відео з субтитрами',
+      changeLanguage: 'Змінити мову',
+      chooseLanguage: 'Вибрати мову'
     },
     captcha: {
       title: 'Підтверди, що ти не бот',
@@ -3471,7 +3512,8 @@ export const uk = {
     explainTitle: 'Пояснення (AI)',
     explainReloadA11y: 'Перезапитати пояснення',
     explainEmpty: 'Поки порожньо',
-    seekToMomentA11y: 'Перейти до цього моменту у відео'
+    seekToMomentA11y: 'Перейти до цього моменту у відео',
+    contextTranslationA11y: 'Переклад з контекстом'
   },
   themeSwitcher: {
     dark: 'Темна тема',
@@ -3638,6 +3680,7 @@ export const uk = {
     unknown: 'Невідома помилка',
     retry: 'Спробувати знову',
     migrationFailed: 'Помилка міграції',
+    reload: 'Перезавантажити'
   },
   grammarPackErrors: {
     empty: 'Порожній текст',
@@ -3688,6 +3731,11 @@ export const uk = {
     speakTranslation: 'Озвучувати переклад',
     speakAiHint: 'Озвучувати AI-підказку',
     durationMs: 'Показ підказки без озвучення, мс',
+    afterHint: 'Після підказки',
+    afterHintClose: '✕ Закрити',
+    afterHintStudy: '‹ Вивчити',
+    afterHintKnow: 'Знаю ›',
+    afterHintA11y: (option) => `Після підказки: ${option}`
   },
   reviewCard: {
     title: 'Відгук допоможе Slova рости',
@@ -3696,6 +3744,34 @@ export const uk = {
     later: 'Пізніше',
     laterA11y: 'Нагадати пізніше',
     never: 'Більше не показувати',
+  },
+  examplesPage: {
+    loading: 'Завантаження прикладів…',
+    empty: 'Прикладів немає',
+    emptyFor: (word) => `для «${word}»`,
+    swipeHint: '↕ свайп'
+  },
+  mediaReading: {
+    noMedia: 'Не вибрано медіа.',
+    toFilters: 'До фільтрів',
+    noText: 'Не вибрано жодного тексту.',
+    chooseText: 'Будь ласка, виберіть текст на сторінці фільтрів.',
+    goToFilters: 'Перейти до фільтрів',
+    bookInfo: (book, edition) => `Книга ${book}, Видання: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Модель перекладу: ${model}`,
+    enginePreparing: (model) => `Модель «${model}» зараз готується до роботи: завантажується або запускається в пам'яті пристрою. Точного відсотка тут нема — відомо лише «йде» або «готово», тому кружечок просто крутиться. Коли він зникне, модель готова і переклад піде без пауз. Модель потрібна, щоб перекладати без інтернету.`,
+    engineDownloading: (model) => `На пристрій завантажуються файли моделі «${model}», щоб перекладати без інтернету. Відсоток справжній (скільки вже завантажено) і оновлюється кожні 2 секунди.`,
+    lemasTitle: 'Леми',
+    lemasText: 'Готується база лем — початкових форм слів. Завдяки їй різні форми одного слова (були, буде, був) зводяться до однієї, і картки та словник працюють коректно. Відсоток справжній і оновлюється кожні 2 секунди.',
+    dictTitle: 'Словник',
+    dictJa: 'Завантажується словник для розбиття японського тексту на слова: без нього субтитри такою мовою не поділити на окремі слова.',
+    dictZh: 'Завантажується словник для розбиття китайського тексту на слова: без нього субтитри такою мовою не поділити на окремі слова.',
+    dictOther: 'Завантажується словник для розбиття тексту на слова: без нього субтитри такою мовою не поділити на окремі слова.',
+    sizeUnknown: 'Розмір ще невідомий, тому відсотка нема.',
+    percentReal: 'Відсоток справжній і оновлюється кожні 2 секунди.',
+    showExplanationA11y: 'Показати пояснення'
   }
 } as const
 /** Тип для перевірки інших локалей — ключі ті самі, значення string */

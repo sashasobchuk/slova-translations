@@ -86,7 +86,10 @@ export const ceb: TranslationSchema = {
     translationLanguageLabel: 'Pinulongan sa paghubad (pinulongan nga akong nahibaloan)',
     downloadingModel: 'Pag-download sa modelo...',
     downloadingModelPercent: (percent) => `Pag-download sa modelo... ${percent}%`,
-    swapLanguagesA11y: 'Usba ang mga Pinulongan'
+    swapLanguagesA11y: 'Usba ang mga Pinulongan',
+    learningLanguageSection: 'Ang pinulongan nga akong gitun-an (linggwahe sa pagtuon)',
+    translationLanguageSection: 'Ang pinulongan nga akong nahibaloan (pinulongang gihubad)',
+    translationModelLoading: 'Ang modelo sa paghubad gi-load'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const ceb: TranslationSchema = {
         blurTranslation: {
           label: 'I-blur ang gihubad nga mga subtitle',
           hint: 'Ang gihubad nga teksto blurred hangtud nga imong i-klik kini'
+        },
+        lemmatization: {
+          label: 'Lemmatization',
+          hint: 'Mga porma sa usa ka pulong (pagdagan, pagdagan, pagdagan): ang popup nagpakita kon sa unsang paagi sa daghan nga adunay, ug sa pagluwas sa naghupot sa tanan nga mga porma check',
+          unavailable: 'Ang mga porma sa pulong anaa lamang sa Iningles ug Hapones hangtod karon',
+          loadFailed: 'Dili ma-load ang word forms — sulayi pag-usab',
+          loading: (percent) => `Pag-load sa mga porma sa pulong... ${percent}%`,
+          jaIntlNote: 'Ang Hapon nga mga porma sa pulong kolektahon lamang sa diksiyonaryo tokenizer (kuromoji) — uban sa Intl walay bag-ong mga porma ang gidugang'
+        },
+        tokenizer: {
+          label: 'Segmentasyon sa mga pulong',
+          hintJa: 'Ang kuromoji diksyonaryo (~ 17 MB, gi-download uban sa unang Japanese subtitles): mas tukma nga mga utlanan sa pulong, furigana ug Hapon nga porma sa pulong. Intl gitukod ngadto sa browser ug nagkinahanglan sa walay download',
+          hintZh: 'Ang pinyin-pro dictionary (~19 MB, na-download uban sa unang Chinese subtitles): pinyin sa ibabaw sa mga pulong. Intl gitukod ngadto sa browser ug nagkinahanglan sa walay download',
+          dict: 'Diksiyonaryo',
+          intl: 'Intl (browser)'
+        },
+        reading: {
+          furigana: 'Furigana',
+          pinyin: 'Pinyin',
+          hint: 'Ang pagbasa sa gagmayng letra ibabaw sa mga pulong sa subtitle'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const ceb: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova mobile app',
         caption: 'Slova sa imong telepono usab',
-      }
+      },
+      saveTranslationError: (error) => `Napakyas sa pagluwas sa hubad: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'Subtitle mga pulong:',
@@ -1697,6 +1721,14 @@ export const ceb: TranslationSchema = {
       neighbors: 'Mga silingan nga segmento alang sa konteksto',
       neighborsHint: 'Pila ka silingan nga mga bahin sa matag kilid nga gigamit ingon nga konteksto (nanginahanglan "Paghubad uban sa konteksto"). 0  walay konteksto.',
       segmentsTitle: 'Segment translation sa diha nga ang track walay translation',
+    },
+    modelToast: {
+      title: 'Pag-download ug modelo sa paghubad',
+      body: 'Walay standard nga modelo sa paghubad sa subtitle alang niini nga pares sa pinulongan, busa usa ka mas bug-at nga offline nga modelo ang gi-download. Kini mahitabo sa makausa lamang.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `Modelo ${model}: ${percent}%`,
+      ready: (model) => `Ang modelo sa ${model} andam na. Ang mga subtitle gihubad uban niini.`,
+      failed: (errors) => `Dili ma-download ang modelo sa paghubad. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const ceb: TranslationSchema = {
       inProgress: 'Ang paghubad nagpadayon na',
       unsupported: 'Dili gisuportahan sa kini nga lalang (iOS 18+)',
       invalidParams: (msg) => `Dili balido nga mga parameter: ${msg}`
-    }
+    },
+    engineLabel: 'Makina sa Paghubad:'
   },
   appOpenReminder: {
     channelName: 'Mga Pahinumdom',
@@ -2116,6 +2149,10 @@ export const ceb: TranslationSchema = {
       freeHint: 'Sa maong mga site imong i-download ang file sa libro, dayon buksan kini pinaagi sa Slova: Open with in downloads o sa Download from device button sa ibabaw.',
       openSiteA11y: (label) => `Bukas nga site ${label}`,
       publicDomainHint: 'Ang tanan niini maoy public domain o libre nga mga lisensya; mga pormat  txt, epub. Ang Open Library ug Internet Archive nagatanyag lamang ug publikong dominyo alang sa pag-download  ang nahibilin sa mga libro anaa lamang alang sa pag-abang.',
+      readPercent: (percent) => `${percent}% gibasa`,
+      continue: 'Padayon',
+      continueA11y: (title) => `Padayon sa pagbasa ${title}`,
+      continuePercentA11y: (title, percent) => `Padayon sa pagbasa ${title}, ${percent}% pagbasa`
     },
     languagePicker: {
       rowA11y: (value) => `Lenggwahe sa teksto: ${value}`,
@@ -2745,6 +2782,7 @@ export const ceb: TranslationSchema = {
       translateTitlesA11y: (label) => `Paghubad sa mga ngalan sa lagda: ${label}`,
       translateTitlesLabel: 'hubara ang mga ngalan',
     },
+    emptyReply: '(walay sulod)'
   },
   connect: {
     tokenRejected: 'Ang token dili mohaom',
@@ -2781,6 +2819,9 @@ export const ceb: TranslationSchema = {
       howToShare: 'Unsaon pagpaambit sa usa ka video',
       close: 'Sulod',
       loadingHint: 'Kini molungtad ug pipila ka segundo',
+      videoWithSubtitles: 'Video uban sa mga subtitle',
+      changeLanguage: 'Usba ang pinulongan',
+      chooseLanguage: 'Pagpili ug pinulongan'
     },
     captcha: {
       title: 'Konpirmahi nga dili ka bot',
@@ -3423,7 +3464,8 @@ export const ceb: TranslationSchema = {
     explainTitle: 'Pagpatin-aw (AI)',
     explainReloadA11y: 'Hangyoa pag-usab ang katin-awan',
     explainEmpty: 'Walay sulod sa pagkakaron',
-    seekToMomentA11y: 'Pag-adto sa kini nga higayon sa video'
+    seekToMomentA11y: 'Pag-adto sa kini nga higayon sa video',
+    contextTranslationA11y: 'Paghubad nga may konteksto'
   },
   themeSwitcher: {
     dark: 'Mangitngit nga tema',
@@ -3590,6 +3632,7 @@ export const ceb: TranslationSchema = {
     unknown: 'Wala mailhi nga sayup',
     retry: 'Sulayi pag-usab',
     migrationFailed: 'Sayop sa Migrasyon',
+    reload: 'Pagkarga pag-usab'
   },
   grammarPackErrors: {
     empty: 'Wala\'y sulod nga teksto',
@@ -3639,7 +3682,12 @@ export const ceb: TranslationSchema = {
     speakOriginal: 'Basaha pag-ayo ang orihinal',
     speakTranslation: 'Basaha pag-ayo ang hubad',
     speakAiHint: 'Basaha pag-ayo ang AI nga sugyot',
-    durationMs: 'Hint display time nga walay sinultian, ms'
+    durationMs: 'Hint display time nga walay sinultian, ms',
+    afterHint: 'Human sa timailhan',
+    afterHintClose: '✕ Hapit',
+    afterHintStudy: '‹ Pagkat-on',
+    afterHintKnow: 'Ako nasayod ›',
+    afterHintA11y: (option) => `Human sa timailhan: ${option}`
   },
   reviewCard: {
     title: 'Ang imong pagribyu makatabang sa Slova sa pag-uswag',
@@ -3648,5 +3696,33 @@ export const ceb: TranslationSchema = {
     later: 'Sa ulahi',
     laterA11y: 'Hinumdomi ako sa ulahi',
     never: 'Ayaw pagpakita pag-usab'
+  },
+  examplesPage: {
+    loading: 'Nag-load ug mga pananglitan...',
+    empty: 'Walay mga pananglitan',
+    emptyFor: (word) => `alang sa ${word}`,
+    swipeHint: '↕ pag-wipe'
+  },
+  mediaReading: {
+    noMedia: 'Walay media nga gipili.',
+    toFilters: 'Alang sa mga filter',
+    noText: 'Walay teksto nga gipili.',
+    chooseText: 'Palihog pagpili ug teksto diha sa panid sa mga filter.',
+    goToFilters: 'Pag-adto sa mga filter',
+    bookInfo: (book, edition) => `Libro ${book}, Edisyon: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Paghubad nga modelo: ${model}`,
+    enginePreparing: (model) => `Ang modelo nga ${model} andam na: kini nag-download o nagsugod sa memorya sa aparato. Walay eksaktong porsyento dinhi — lamang ang in progress o done ang nailhan, busa ang lingin naglibot lamang. Sa dihang kini mawala, ang modelo andam na ug ang paghubad molihok nga walay pahulay. Gikinahanglan ang modelo sa paghubad nga walay Internet.`,
+    engineDownloading: (model) => `Ang ${model} nga mga file sa modelo gi-download ngadto sa aparato aron ikaw makahubad nga walay internet. Ang porsyento tinuod (unsa ka daghan ang na-download na) ug gi-update matag 2 segundo.`,
+    lemasTitle: 'Mga Lema',
+    lemasText: 'Ang lemma database (pangunang mga porma sa mga pulong) giandam na. Pinaagi niini, ang lainlaing mga porma sa usa ka pulong (kanang, kanhi, karon) gihiusa ngadto sa usa, busa ang mga kard ug ang diksiyonaryo molihok sa hustong paagi. Ang porsyento tinuod ug gi-update matag duha ka segundo.',
+    dictTitle: 'Diksiyonaryo',
+    dictJa: 'Usa ka diksyonaryo alang sa pagbahin sa Japanese teksto ngadto sa mga pulong mao ang pag-download: nga walay niini, subtitles sa niini nga pinulongan dili mabahin ngadto sa bulag nga mga pulong.',
+    dictZh: 'Ang usa ka diksyonaryo alang sa pagbahin sa Chinese teksto ngadto sa mga pulong mao ang pag-download: nga walay niini, subtitles sa niini nga pinulongan dili mabahin ngadto sa bulag nga mga pulong.',
+    dictOther: 'Ang usa ka diksiyonaryo alang sa pagbahin sa teksto ngadto sa mga pulong mao ang pag-download: nga walay niini, ang mga subtitle niini nga pinulongan dili mabahin ngadto sa bulag nga mga pulong.',
+    sizeUnknown: 'Ang gidak-on wala pa mailhi, busa walay porsyento.',
+    percentReal: 'Ang porsyento tinuod ug gi-update matag duha ka segundo.',
+    showExplanationA11y: 'Ipakita ang pagpatin-aw'
   }
 }

@@ -86,7 +86,10 @@ export const ca: TranslationSchema = {
     translationLanguageLabel: 'Idioma de traducció (idioma que coneixes)',
     downloadingModel: 'S\'està baixant el model…',
     downloadingModelPercent: (percent) => `S'està baixant el model… ${percent}%`,
-    swapLanguagesA11y: 'Intercanvia els idiomes'
+    swapLanguagesA11y: 'Intercanvia els idiomes',
+    learningLanguageSection: 'L\'idioma que estic aprenent (idioma d\'estudi)',
+    translationLanguageSection: 'L\'idioma que sé (idioma de traducció)',
+    translationModelLoading: 'El model de traducció està carregant'
   },
 
   menu: {
@@ -1110,6 +1113,26 @@ export const ca: TranslationSchema = {
         blurTranslation: {
           label: 'Esborrar els subtítols traduïts',
           hint: 'El text traduït és borrós fins que es fa clic en ell'
+        },
+        lemmatization: {
+          label: 'Lemmatització',
+          hint: 'Formes d\'una paraula (correr, córrer, córrer): la ventana emergent mostra quants són, i l\'estalvi manté tots els formularis comprovats',
+          unavailable: 'Les formes de paraula només estan disponibles per a l\'anglès i el japonès fins ara',
+          loadFailed: 'No s\'ha pogut carregar el formulari de paraules — prova de nou',
+          loading: (percent) => `Carregar formularis de paraules... ${percent}%`,
+          jaIntlNote: 'Les formes de paraules japoneses són recollides només pel tokenizer del diccionari (kuromoji) — amb Intl no s\'afegeixen noves formes'
+        },
+        tokenizer: {
+          label: 'Segmentació de paraules',
+          hintJa: 'El diccionari kuromoji (~17 MB, descarregat amb els primers subtítols japonesos): límits de paraules més precisos, furigana i formes de paraules japoneses. Intl està integrat en el navegador i no necessita descàrrega',
+          hintZh: 'El diccionari pinyin-pro (~19 MB, descarregat amb els primers subtítols xinesos): pinyin per sobre de les paraules. Intl està integrat en el navegador i no necessita descàrrega',
+          dict: 'Diccionari',
+          intl: 'Intl (navegador)'
+        },
+        reading: {
+          furigana: 'Furigana',
+          pinyin: 'Pinyin',
+          hint: 'La lectura en lletra petita per sobre de les paraules del subtítol'
         }
       },
       llmApi: {
@@ -1154,7 +1177,8 @@ export const ca: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Aplicació mòbil Slova',
         caption: 'Slova també al teu telèfon',
-      }
+      },
+      saveTranslationError: (error) => `No es pot guardar la traducció: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'Paraules dels subtítols:',
@@ -1696,6 +1720,14 @@ export const ca: TranslationSchema = {
       neighbors: 'Segments veïns per al context',
       neighborsHint: 'Quants segments veïns a cada costat s\'utilitzen com a context (requereix «Tradueix amb context»). 0 — sense context.',
       segmentsTitle: 'Traducció de segments quan la pista no té traducció',
+    },
+    modelToast: {
+      title: 'Descarregar un model de traducció',
+      body: 'No hi ha un model de traducció de subtítols estàndard per a aquest parell de llengües, per la qual cosa s\'està descarregant un model offline més pesat. Això només passa una vegada.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `Model ${model}: ${percent}%`,
+      ready: (model) => `El model ${model} està a punt. Els subtítols es tradueixen amb ell.`,
+      failed: (errors) => `No es va poder descarregar el model de traducció. ${errors}`
     }
   },
   t: {
@@ -1844,7 +1876,8 @@ export const ca: TranslationSchema = {
       inProgress: 'La traducció ja és en curs',
       unsupported: 'No compatible amb aquest dispositiu (iOS 18+)',
       invalidParams: (msg) => `Paràmetres no vàlids: ${msg}`
-    }
+    },
+    engineLabel: 'Motor de traducció:'
   },
   appOpenReminder: {
     channelName: 'Recordatoris',
@@ -2115,6 +2148,10 @@ export const ca: TranslationSchema = {
       freeHint: 'En aquests llocs baixes el fitxer del llibre i després l\'obres amb Slova: «Obre amb» a les baixades o el botó «Baixa des del dispositiu» de dalt.',
       openSiteA11y: (label) => `Obre el lloc ${label}`,
       publicDomainHint: 'Tot això és de domini públic o sota llicències lliures; formats — txt, epub. Open Library i Internet Archive ofereixen només domini públic per baixar — la resta de llibres d\'allà són només en préstec.',
+      readPercent: (percent) => `${percent}% llegit`,
+      continue: 'Continuar',
+      continueA11y: (title) => `Continua llegint ${title}`,
+      continuePercentA11y: (title, percent) => `Continua llegint ${title}, ${percent}% llegit`
     },
     languagePicker: {
       rowA11y: (value) => `Idioma del text: ${value}`,
@@ -2744,6 +2781,7 @@ export const ca: TranslationSchema = {
       translateTitlesA11y: (label) => `Traducció dels noms de les regles: ${label}`,
       translateTitlesLabel: 'tradueix els noms',
     },
+    emptyReply: '(buit)'
   },
   connect: {
     tokenRejected: 'El testimoni no és vàlid',
@@ -2780,6 +2818,9 @@ export const ca: TranslationSchema = {
       howToShare: 'Com compartir un vídeo',
       close: 'Tanca',
       loadingHint: 'Això trigarà uns segons',
+      videoWithSubtitles: 'Vídeo amb subtítols',
+      changeLanguage: 'Canviar llengua',
+      chooseLanguage: 'Escollir el llenguatge'
     },
     captcha: {
       title: 'Confirma que no ets un robot',
@@ -3422,7 +3463,8 @@ export const ca: TranslationSchema = {
     explainTitle: 'Explicació (IA)',
     explainReloadA11y: 'Torna a demanar l\'explicació',
     explainEmpty: 'Buit de moment',
-    seekToMomentA11y: 'Vés a aquest moment del vídeo'
+    seekToMomentA11y: 'Vés a aquest moment del vídeo',
+    contextTranslationA11y: 'Traducció amb context'
   },
   themeSwitcher: {
     dark: 'Tema fosc',
@@ -3589,6 +3631,7 @@ export const ca: TranslationSchema = {
     unknown: 'Error desconegut',
     retry: 'Torna-ho a provar',
     migrationFailed: 'Error de migració',
+    reload: 'Recàrrega'
   },
   grammarPackErrors: {
     empty: 'Text buit',
@@ -3638,7 +3681,12 @@ export const ca: TranslationSchema = {
     speakOriginal: 'Llegeix en veu alta l\'original',
     speakTranslation: 'Llegeix la traducció en veu alta',
     speakAiHint: 'Llegeix el suggeriment de la IA en veu alta',
-    durationMs: 'Temps de visualització d\'indicadors sense discurs, ms'
+    durationMs: 'Temps de visualització d\'indicadors sense discurs, ms',
+    afterHint: 'Després de la pista',
+    afterHintClose: '✕ A prop',
+    afterHintStudy: '‹ Aprendre',
+    afterHintKnow: 'Ja ho sé',
+    afterHintA11y: (option) => `Després de la pista: ${option}`
   },
   reviewCard: {
     title: 'La teva revisió ajuda a Slova a créixer',
@@ -3647,5 +3695,33 @@ export const ca: TranslationSchema = {
     later: 'Més tard',
     laterA11y: 'Recorda\'m més tard',
     never: 'No tornis a aparèixer'
+  },
+  examplesPage: {
+    loading: 'Carregant exemples...',
+    empty: 'Sense exemples',
+    emptyFor: (word) => `per ${word}`,
+    swipeHint: '↕ swipe'
+  },
+  mediaReading: {
+    noMedia: 'No s\'han seleccionat mitjans.',
+    toFilters: 'Per als filtres',
+    noText: 'No s\'ha seleccionat text.',
+    chooseText: 'Si us plau, seleccioni un text a la pàgina de filtres.',
+    goToFilters: 'Vés als filtres',
+    bookInfo: (book, edition) => `Llibre ${book}, Edició ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Model de traducció: ${model}`,
+    enginePreparing: (model) => `El model ${model} s'està preparant: s'està descarregant o iniciant a la memòria del dispositiu. No hi ha un percentatge exacte aquí — només es coneix "en curs" o "acabat", així que el cercle gira. Quan desapareix, el model està preparat i la traducció corre sense pauses. El model és necessari per traduir sense Internet.`,
+    engineDownloading: (model) => `Els fitxers del model ${model} s'estan descarregant al dispositiu perquè puguis traduir sense Internet. El percentatge és real (la quantitat que ja s'ha descarregat) i s'actualitza cada 2 segons.`,
+    lemasTitle: 'Lemmes',
+    lemasText: 'S\'està preparant la base de dades de lemma (formes bàsiques de paraules). Amb ella, les diferents formes d\'una paraula (era, eren, ser) s\'agrupen en una sola, de manera que les targetes i el diccionari funcionen correctament. El percentatge és real i s\'actualitza cada 2 segons.',
+    dictTitle: 'Diccionari',
+    dictJa: 'Es descarrega un diccionari per dividir el text japonès en paraules: sense ell, els subtítols en aquest idioma no es poden dividir en paraules separades.',
+    dictZh: 'Es descarrega un diccionari per dividir el text xinès en paraules: sense ell, els subtítols en aquest idioma no es poden dividir en paraules separades.',
+    dictOther: 'Es descarrega un diccionari per dividir text en paraules: sense ell, els subtítols en aquest idioma no es poden dividir en paraules separades.',
+    sizeUnknown: 'La mida encara no es coneix, així que no hi ha percentatge.',
+    percentReal: 'El percentatge és real i s\'actualitza cada 2 segons.',
+    showExplanationA11y: 'Mostrar explicació'
   }
 }

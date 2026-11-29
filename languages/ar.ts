@@ -94,7 +94,10 @@ export const ar: TranslationSchema = {
     translationLanguageLabel: 'لغة الترجمة (اللغة التي أعرفها)',
     downloadingModel: 'جارٍ تنزيل النموذج…',
     downloadingModelPercent: (percent) => `جارٍ تنزيل النموذج… ${percent}%`,
-    swapLanguagesA11y: 'تبديل اللغات'
+    swapLanguagesA11y: 'تبديل اللغات',
+    learningLanguageSection: 'اللغة التي أتعلمها (لغة التعلّم)',
+    translationLanguageSection: 'اللغة التي أعرفها (لغة الترجمة)',
+    translationModelLoading: 'جارٍ تحميل نموذج الترجمة'
   },
 
   menu: {
@@ -1125,6 +1128,26 @@ export const ar: TranslationSchema = {
         blurTranslation: {
           label: 'تشويه الترجمة',
           hint: 'النص المترجم غير واضح حتى النقر عليه'
+        },
+        lemmatization: {
+          label: 'تجميع صيغ الكلمة',
+          hint: 'صيغ الكلمة الواحدة (run, runs, running): تعرض النافذة المنبثقة عددها، وعند الحفظ تُحفظ كل الصيغ المحددة',
+          unavailable: 'صيغ الكلمات متاحة حاليًا للإنجليزية واليابانية فقط',
+          loadFailed: 'تعذّر تحميل صيغ الكلمات — حاول مرة أخرى',
+          loading: (percent) => `جارٍ تحميل صيغ الكلمات… ${percent}%`,
+          jaIntlNote: 'الصيغ اليابانية يجمعها مقسّم القاموس (kuromoji) فقط — مع Intl لن تُضاف صيغ جديدة'
+        },
+        tokenizer: {
+          label: 'تقسيم النص إلى كلمات',
+          hintJa: 'قاموس kuromoji (~17 MB، يُنزَّل مع أول ترجمة يابانية): حدود كلمات أدق، وفوريغانا، وصيغ الكلمات اليابانية. Intl مدمج في المتصفح ولا يحتاج إلى تنزيل',
+          hintZh: 'قاموس pinyin-pro (~19 MB، يُنزَّل مع أول ترجمة صينية): بينيين فوق الكلمات. Intl مدمج في المتصفح ولا يحتاج إلى تنزيل',
+          dict: 'القاموس',
+          intl: 'Intl (المتصفح)'
+        },
+        reading: {
+          furigana: 'فوريغانا',
+          pinyin: 'بينيين',
+          hint: 'النطق بخط صغير فوق كلمات الترجمة'
         }
       },
       llmApi: {
@@ -1169,7 +1192,8 @@ export const ar: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'تطبيق Slova للجوال',
         caption: 'Slova على هاتفك أيضًا',
-      }
+      },
+      saveTranslationError: (error) => `تعذّر حفظ الترجمة: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'كلمات الترجمة المصاحبة:',
@@ -1711,6 +1735,14 @@ export const ar: TranslationSchema = {
       neighbors: 'المقاطع المجاورة للسياق',
       neighborsHint: 'عدد المقاطع المجاورة من كل جانب المستخدمة كسياق (يتطلب «الترجمة مع السياق»). 0 — بدون سياق.',
       segmentsTitle: 'ترجمة المقاطع إذا لم يكن في المسار ترجمة',
+    },
+    modelToast: {
+      title: 'جارٍ تنزيل نموذج ترجمة',
+      body: 'لا يوجد نموذج قياسي لترجمة الترجمات النصية لهذا الزوج من اللغات، لذلك يُنزَّل نموذج أثقل يعمل دون اتصال. يحدث هذا مرة واحدة فقط.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `النموذج ${model}: ${percent}%`,
+      ready: (model) => `النموذج ${model} جاهز. تُترجم الترجمات النصية به.`,
+      failed: (errors) => `تعذّر تنزيل نموذج الترجمة. ${errors}`
     }
   },
   translateFontSizePopup: {
@@ -1851,7 +1883,8 @@ export const ar: TranslationSchema = {
       inProgress: 'الترجمة قيد التنفيذ بالفعل',
       unsupported: 'غير مدعوم على هذا الجهاز (iOS 18+)',
       invalidParams: (msg) => `معلمات غير صالحة: ${msg}`
-    }
+    },
+    engineLabel: 'محرك الترجمة:'
   },
   appOpenReminder: {
     channelName: 'التذكيرات',
@@ -2122,6 +2155,10 @@ export const ar: TranslationSchema = {
       freeHint: 'من هذه المواقع تنزّل ملف الكتاب، ثم تفتحه عبر Slova: «فتح باستخدام» في التنزيلات، أو زر «تحميل من الجهاز» أعلاه.',
       openSiteA11y: (label) => `فتح الموقع ${label}`,
       publicDomainHint: 'كل هذه المحتويات ملك عام أو تراخيص حرة؛ الصيغ: txt، epub. في Open Library وInternet Archive يتم التنزيل للملك العام فقط، أما باقي الكتب فتُعار هناك فقط.',
+      readPercent: (percent) => `تمت قراءة ${percent}%`,
+      continue: 'متابعة',
+      continueA11y: (title) => `متابعة قراءة ${title}`,
+      continuePercentA11y: (title, percent) => `متابعة قراءة ${title}، تمت قراءة ${percent}%`
     },
     languagePicker: {
       rowA11y: (value) => `لغة النص: ${value}`,
@@ -2751,6 +2788,7 @@ export const ar: TranslationSchema = {
       translateTitlesA11y: (label) => `ترجمة أسماء القواعد: ${label}`,
       translateTitlesLabel: 'ترجمة الأسماء',
     },
+    emptyReply: '(فارغ)'
   },
   connect: {
     tokenRejected: 'الرمز غير مناسب',
@@ -2787,6 +2825,9 @@ export const ar: TranslationSchema = {
       howToShare: 'كيف تشارك الفيديو',
       close: 'إغلاق',
       loadingHint: 'سيستغرق هذا بضع ثوانٍ',
+      videoWithSubtitles: 'فيديو مع ترجمة',
+      changeLanguage: 'تغيير اللغة',
+      chooseLanguage: 'اختيار اللغة'
     },
     captcha: {
       title: 'أكّد أنك لست روبوتًا',
@@ -3429,7 +3470,8 @@ export const ar: TranslationSchema = {
     explainTitle: 'الشرح (AI)',
     explainReloadA11y: 'إعادة طلب الشرح',
     explainEmpty: 'لا يوجد شيء بعد',
-    seekToMomentA11y: 'الانتقال إلى هذه اللحظة في الفيديو'
+    seekToMomentA11y: 'الانتقال إلى هذه اللحظة في الفيديو',
+    contextTranslationA11y: 'الترجمة مع السياق'
   },
   themeSwitcher: {
     dark: 'الوضع الداكن',
@@ -3596,6 +3638,7 @@ export const ar: TranslationSchema = {
     unknown: 'خطأ غير معروف',
     retry: 'حاول مرة أخرى',
     migrationFailed: 'فشل الترحيل',
+    reload: 'إعادة التحميل'
   },
   grammarPackErrors: {
     empty: 'نص فارغ',
@@ -3645,7 +3688,12 @@ export const ar: TranslationSchema = {
     speakOriginal: 'اقرأ الأصلي بصوت عال',
     speakTranslation: 'اقرأ الترجمة بصوت عال',
     speakAiHint: 'اقرأ إشارة الذكاء الصناعي بصوت عال',
-    durationMs: 'وقت عرض الإشارة دون الكلام ، ms'
+    durationMs: 'وقت عرض الإشارة دون الكلام ، ms',
+    afterHint: 'بعد التلميح',
+    afterHintClose: '✕ إغلاق',
+    afterHintStudy: '‹ تعلّم',
+    afterHintKnow: 'أعرفها ›',
+    afterHintA11y: (option) => `بعد التلميح: ${option}`
   },
   reviewCard: {
     title: 'تقييمك يساعد Slova على النمو',
@@ -3654,5 +3702,33 @@ export const ar: TranslationSchema = {
     later: 'لاحقًا',
     laterA11y: 'ذكّرني لاحقًا',
     never: 'عدم الإظهار مرة أخرى',
+  },
+  examplesPage: {
+    loading: 'جارٍ تحميل الأمثلة…',
+    empty: 'لا توجد أمثلة',
+    emptyFor: (word) => `لـ «${word}»`,
+    swipeHint: '↕ اسحب'
+  },
+  mediaReading: {
+    noMedia: 'لم يتم اختيار وسائط.',
+    toFilters: 'إلى عوامل التصفية',
+    noText: 'لم يتم اختيار أي نص.',
+    chooseText: 'يُرجى اختيار نص في صفحة عوامل التصفية.',
+    goToFilters: 'الانتقال إلى عوامل التصفية',
+    bookInfo: (book, edition) => `الكتاب ${book}، الإصدار: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `نموذج الترجمة: ${model}`,
+    enginePreparing: (model) => `يجري الآن تجهيز النموذج «${model}» للعمل: يُنزَّل أو يُشغَّل في ذاكرة الجهاز. لا توجد هنا نسبة دقيقة — المعروف فقط «جارٍ» أو «تم»، لذلك تدور الدائرة فحسب. عندما تختفي يكون النموذج جاهزًا وتجري الترجمة دون توقف. النموذج مطلوب للترجمة دون إنترنت.`,
+    engineDownloading: (model) => `تُنزَّل ملفات النموذج «${model}» إلى الجهاز للترجمة دون إنترنت. النسبة حقيقية (مقدار ما نُزِّل) وتتحدث كل ثانيتين.`,
+    lemasTitle: 'الجذور',
+    lemasText: 'يجري تجهيز قاعدة الجذور (الصيغ الأساسية للكلمات). بفضلها تُجمع الصيغ المختلفة للكلمة الواحدة (كان، يكون، كانوا) في صيغة واحدة، فتعمل البطاقات والقاموس بشكل صحيح. النسبة حقيقية وتتحدث كل ثانيتين.',
+    dictTitle: 'القاموس',
+    dictJa: 'يجري تنزيل قاموس لتقسيم النص الياباني إلى كلمات: بدونه لا يمكن تقسيم الترجمات بهذه اللغة إلى كلمات منفصلة.',
+    dictZh: 'يجري تنزيل قاموس لتقسيم النص الصيني إلى كلمات: بدونه لا يمكن تقسيم الترجمات بهذه اللغة إلى كلمات منفصلة.',
+    dictOther: 'يجري تنزيل قاموس لتقسيم النص إلى كلمات: بدونه لا يمكن تقسيم الترجمات بهذه اللغة إلى كلمات منفصلة.',
+    sizeUnknown: 'الحجم غير معروف بعد، لذلك لا توجد نسبة.',
+    percentReal: 'النسبة حقيقية وتتحدث كل ثانيتين.',
+    showExplanationA11y: 'عرض الشرح'
   }
 }

@@ -90,7 +90,10 @@ export const tr: TranslationSchema = {
     translationLanguageLabel: 'Çeviri dili (bildiğim dil)',
     downloadingModel: 'Model indiriliyor…',
     downloadingModelPercent: (percent) => `Model indiriliyor… %${percent}`,
-    swapLanguagesA11y: 'Dillerin yerini değiştir'
+    swapLanguagesA11y: 'Dillerin yerini değiştir',
+    learningLanguageSection: 'Öğrendiğim dil (öğrenme dili)',
+    translationLanguageSection: 'Bildiğim dil (çeviri dili)',
+    translationModelLoading: 'Çeviri modeli yükleniyor'
   },
 
   menu: {
@@ -1127,6 +1130,26 @@ export const tr: TranslationSchema = {
         blurTranslation: {
           label: 'Çeviri altyazılarını bulanıklaştır',
           hint: 'Tercüme metin siz onu tıklayıncaya kadar bulanık'
+        },
+        lemmatization: {
+          label: 'Lemmatizasyon',
+          hint: 'Bir kelimenin biçimleri (run, runs, running): açılır pencere kaç tane olduğunu gösterir, kaydederken işaretli tüm biçimler kaydedilir',
+          unavailable: 'Kelime biçimleri şimdilik yalnızca İngilizce ve Japonca için var',
+          loadFailed: 'Kelime biçimleri yüklenemedi — tekrar deneyin',
+          loading: (percent) => `Kelime biçimleri yükleniyor… ${percent}%`,
+          jaIntlNote: 'Japonca biçimleri yalnızca sözlük tabanlı ayrıştırıcı (kuromoji) toplar — Intl ile yeni biçim eklenmez'
+        },
+        tokenizer: {
+          label: 'Kelimelere ayırma',
+          hintJa: 'kuromoji sözlüğü (~17 MB, ilk Japonca altyazılarla indirilir): daha doğru kelime sınırları, furigana, Japonca kelime biçimleri. Intl tarayıcıda yerleşiktir, indirme gerekmez',
+          hintZh: 'pinyin-pro sözlüğü (~19 MB, ilk Çince altyazılarla indirilir): kelimelerin üstünde pinyin. Intl tarayıcıda yerleşiktir, indirme gerekmez',
+          dict: 'Sözlük',
+          intl: 'Intl (tarayıcı)'
+        },
+        reading: {
+          furigana: 'Furigana',
+          pinyin: 'Pinyin',
+          hint: 'Altyazı kelimelerinin üstünde küçük yazıyla okunuş'
         }
       },
       llmApi: {
@@ -1171,7 +1194,8 @@ export const tr: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova mobil uygulaması',
         caption: 'Slova telefonunuzda da',
-      }
+      },
+      saveTranslationError: (error) => `Çeviri kaydedilemedi: ${error}`
     },
 
     sidePopup: {
@@ -1713,6 +1737,14 @@ export const tr: TranslationSchema = {
       neighbors: 'Bağlam için komşu bölümler',
       neighborsHint: 'Her iki yandan kaç komşu bölümün bağlam olarak kullanılacağı («Bağlamla çevir» gerekir). 0 — bağlam yok.',
       segmentsTitle: 'Parçada çeviri yoksa bölüm çevirisi',
+    },
+    modelToast: {
+      title: 'Çeviri modeli indiriliyor',
+      body: 'Bu dil çifti için standart altyazı çeviri modeli yok, bu yüzden daha ağır bir çevrimdışı model indiriliyor. Bu yalnızca bir kez olur.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `${model} modeli: ${percent}%`,
+      ready: (model) => `${model} modeli hazır. Altyazılar onunla çevriliyor.`,
+      failed: (errors) => `Çeviri modeli indirilemedi. ${errors}`
     }
   },
   translateFontSizePopup: {
@@ -1853,7 +1885,8 @@ export const tr: TranslationSchema = {
       inProgress: 'Çeviri zaten devam ediyor',
       unsupported: 'Bu cihazda desteklenmiyor (iOS 18+)',
       invalidParams: (msg) => `Geçersiz parametreler: ${msg}`
-    }
+    },
+    engineLabel: 'Çeviri motoru:'
   },
   appOpenReminder: {
     channelName: 'Hatırlatmalar',
@@ -2124,6 +2157,10 @@ export const tr: TranslationSchema = {
       freeHint: 'Bu sitelerden kitap dosyasını indirin, ardından Slova ile açın: indirilenlerde «Birlikte aç» seçeneğini veya yukarıdaki «Cihazdan yükle» düğmesini kullanın.',
       openSiteA11y: (label) => `${label} sitesini aç`,
       publicDomainHint: 'Bunların tümü kamu malı veya özgür lisanslıdır; formatlar — txt, epub. Open Library ve Internet Archive\'da yalnızca kamu malı kitaplar indirilebilir — diğerleri yalnızca ödünç alınabilir.',
+      readPercent: (percent) => `%${percent} okundu`,
+      continue: 'Devam et',
+      continueA11y: (title) => `${title} okumaya devam et`,
+      continuePercentA11y: (title, percent) => `${title} okumaya devam et, %${percent} okundu`
     },
     languagePicker: {
       rowA11y: (value) => `Metin dili: ${value}`,
@@ -2753,6 +2790,7 @@ export const tr: TranslationSchema = {
       translateTitlesA11y: (label) => `Kural adları çevirisi: ${label}`,
       translateTitlesLabel: 'adları çevir',
     },
+    emptyReply: '(boş)'
   },
   connect: {
     tokenRejected: 'Token geçersiz',
@@ -2789,6 +2827,9 @@ export const tr: TranslationSchema = {
       howToShare: 'Video nasıl paylaşılır',
       close: 'Kapat',
       loadingHint: 'Bu birkaç saniye sürecek',
+      videoWithSubtitles: 'Altyazılı video',
+      changeLanguage: 'Dili değiştir',
+      chooseLanguage: 'Dil seç'
     },
     captcha: {
       title: 'Bot olmadığını doğrula',
@@ -3431,7 +3472,8 @@ export const tr: TranslationSchema = {
     explainTitle: 'Açıklama (AI)',
     explainReloadA11y: 'Açıklamayı yeniden iste',
     explainEmpty: 'Henüz boş',
-    seekToMomentA11y: 'Videoda bu ana git'
+    seekToMomentA11y: 'Videoda bu ana git',
+    contextTranslationA11y: 'Bağlamlı çeviri'
   },
   themeSwitcher: {
     dark: 'Koyu tema',
@@ -3598,6 +3640,7 @@ export const tr: TranslationSchema = {
     unknown: 'Bilinmeyen hata',
     retry: 'Tekrar dene',
     migrationFailed: 'Veri aktarım hatası',
+    reload: 'Yeniden yükle'
   },
   grammarPackErrors: {
     empty: 'Boş metin',
@@ -3647,7 +3690,12 @@ export const tr: TranslationSchema = {
     speakOriginal: 'Orijinalini yüksek sesle oku',
     speakTranslation: 'Çeviriyi yüksek sesle oku',
     speakAiHint: 'Yapay zeka ipucunu yüksek sesle oku',
-    durationMs: 'Konuşma olmadan ipucu görüntüleme süresi, ms'
+    durationMs: 'Konuşma olmadan ipucu görüntüleme süresi, ms',
+    afterHint: 'İpucundan sonra',
+    afterHintClose: '✕ Kapat',
+    afterHintStudy: '‹ Öğren',
+    afterHintKnow: 'Biliyorum ›',
+    afterHintA11y: (option) => `İpucundan sonra: ${option}`
   },
   reviewCard: {
     title: 'Yorumunuz Slova\'nın büyümesine yardımcı olur',
@@ -3656,5 +3704,33 @@ export const tr: TranslationSchema = {
     later: 'Daha sonra',
     laterA11y: 'Daha sonra hatırlat',
     never: 'Bir daha gösterme',
+  },
+  examplesPage: {
+    loading: 'Örnekler yükleniyor…',
+    empty: 'Örnek yok',
+    emptyFor: (word) => `“${word}” için`,
+    swipeHint: '↕ kaydır'
+  },
+  mediaReading: {
+    noMedia: 'Medya seçilmedi.',
+    toFilters: 'Filtrelere',
+    noText: 'Hiç metin seçilmedi.',
+    chooseText: 'Lütfen filtreler sayfasında bir metin seçin.',
+    goToFilters: 'Filtrelere git',
+    bookInfo: (book, edition) => `Kitap ${book}, Baskı: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Çeviri modeli: ${model}`,
+    enginePreparing: (model) => `“${model}” modeli şu anda çalışmaya hazırlanıyor: indiriliyor ya da cihaz belleğinde başlatılıyor. Burada kesin bir yüzde yok — yalnızca “sürüyor” ya da “bitti” bilinir, bu yüzden daire yalnızca döner. Kaybolduğunda model hazırdır ve çeviri duraksamadan ilerler. Model internetsiz çeviri için gereklidir.`,
+    engineDownloading: (model) => `İnternetsiz çeviri için “${model}” modelinin dosyaları cihaza indiriliyor. Yüzde gerçektir (ne kadarının indiği) ve her 2 saniyede güncellenir.`,
+    lemasTitle: 'Lemmalar',
+    lemasText: 'Lemma (kelimelerin temel biçimleri) veritabanı hazırlanıyor. Bu sayede bir kelimenin farklı biçimleri (idi, olacak, olmuş) tek biçimde birleşir, kartlar ve sözlük doğru çalışır. Yüzde gerçektir ve her 2 saniyede güncellenir.',
+    dictTitle: 'Sözlük',
+    dictJa: 'Japonca metni kelimelere ayırmak için sözlük indiriliyor: o olmadan bu dildeki altyazılar ayrı kelimelere bölünemez.',
+    dictZh: 'Çince metni kelimelere ayırmak için sözlük indiriliyor: o olmadan bu dildeki altyazılar ayrı kelimelere bölünemez.',
+    dictOther: 'Metni kelimelere ayırmak için sözlük indiriliyor: o olmadan bu dildeki altyazılar ayrı kelimelere bölünemez.',
+    sizeUnknown: 'Boyut henüz bilinmiyor, bu yüzden yüzde yok.',
+    percentReal: 'Yüzde gerçektir ve her 2 saniyede güncellenir.',
+    showExplanationA11y: 'Açıklamayı göster'
   }
 }

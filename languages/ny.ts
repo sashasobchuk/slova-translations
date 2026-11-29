@@ -86,7 +86,10 @@ export const ny: TranslationSchema = {
     translationLanguageLabel: 'Chinenero chomasuliridwa (chinenero chimene ndikudziŵa)',
     downloadingModel: 'Kutsitsa chitsanzo...',
     downloadingModelPercent: (percent) => `Kutsitsa chitsanzo... ${percent}%`,
-    swapLanguagesA11y: 'Sinthanitsani zinenero'
+    swapLanguagesA11y: 'Sinthanitsani zinenero',
+    learningLanguageSection: 'Chinenero chimene ndikuphunzira (chinenero chophunzirira)',
+    translationLanguageSection: 'Chinenero chimene ndimadziŵa (chinenero chomasuliridwa)',
+    translationModelLoading: 'Kutembenuza chitsanzo ndi potsegula'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const ny: TranslationSchema = {
         blurTranslation: {
           label: 'Kusokoneza omasulira omasuliridwa',
           hint: 'The anawamasulira lemba blurred mpaka inu dinani izo'
+        },
+        lemmatization: {
+          label: 'Kufalitsa',
+          hint: 'Mafomu a mawu amodzi (kuthamanga, kuthamanga, kuthamanga): popup ikuwonetsa kuti alipo angati, ndipo kupulumutsa kumasunga mafomu onse osankhidwa',
+          unavailable: 'Mafomu a mawu alipo kokha kwa Chingerezi ndi Chijapani pakali pano',
+          loadFailed: 'Sitinathe kutsegula mafomu a mawu — yesani kachiwiri',
+          loading: (percent) => `Kutsegula mafomu a mawu... ${percent}%`,
+          jaIntlNote: 'Mawonekedwe a mawu achi Japan amasonkhanitsidwa kokha ndi dictionary tokenizer (kuromoji) — ndi Intl palibe mawonekedwe atsopano omwe amawonjezeredwa'
+        },
+        tokenizer: {
+          label: 'Kugawidwa kwa mawu',
+          hintJa: 'Mtanthauzira mawu a kuromoji (~ 17 MB, otsitsidwa ndi mawu omasulira achi Japan oyamba): malire amawu olondola, furigana ndi mawonekedwe amawu achi Japan. Intl yapangidwa mu msakatuli ndipo safuna kutsitsa',
+          hintZh: 'Mawu a pinyin-pro (~ 19 MB, otsitsidwa ndi mawu achi China oyamba): pinyin pamwamba pa mawu. Intl yapangidwa mu msakatuli ndipo safuna kutsitsa',
+          dict: 'Dikishonale',
+          intl: 'Intl (msakatuli)'
+        },
+        reading: {
+          furigana: 'Nyemba za m\'mawere',
+          pinyin: 'Chinenero cha ku China',
+          hint: 'Kuŵerenga m\'zilembo zazing\'ono pamwamba pa mawu a m\'mawu am\'munsi'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const ny: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova pulogalamu yam\'manja',
         caption: 'Slova pafoni yanu inunso',
-      }
+      },
+      saveTranslationError: (error) => `Kulephera kusunga kumasulira: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'Mawu a m\'munsi:',
@@ -1697,6 +1721,14 @@ export const ny: TranslationSchema = {
       neighbors: 'Zigawo zoyandikana ndi nkhani',
       neighborsHint: 'Kodi ndi zigawo zingati zoyandikana kumbali iliyonse zomwe zimagwiritsidwa ntchito ngati nkhani (zimafuna "Kumasulira ndi nkhani"). 0  palibe nkhani.',
       segmentsTitle: 'Gawo kumasulira pamene njanji alibe kumasulira',
+    },
+    modelToast: {
+      title: 'Kutsitsa chitsanzo cha matembenuzidwe',
+      body: 'Palibe muyezo wa matembenuzidwe a mawu am\'munsi a m\'zinenero ziwirizi, chotero chitsanzo cholemera kwambiri cha kunja chikutsitsidwa. Zimenezi zimachitika kamodzi kokha.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `Chitsanzo ${model}: ${percent}%`,
+      ready: (model) => `Mtundu wa ${model} uli wokonzeka. Ma subtitle amasuliridwa limodzi ndi ilo.`,
+      failed: (errors) => `Sitinathe kutsitsa chitsanzo cha kumasulira. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const ny: TranslationSchema = {
       inProgress: 'Kutembenuzidwa kwachitika kale',
       unsupported: 'Osathandizidwa pa chipangizo ichi (iOS 18+)',
       invalidParams: (msg) => `Ma parameter osavomerezeka: ${msg}`
-    }
+    },
+    engineLabel: 'Makina otembenuza:'
   },
   appOpenReminder: {
     channelName: 'Zikumbutso',
@@ -2116,6 +2149,10 @@ export const ny: TranslationSchema = {
       freeHint: 'Pa malo amenewa inu kukopera buku wapamwamba, ndiye tsegulani kudzera Slova: Open ndi  mu kukopera kapena Download kuchokera chipangizo  batani pamwamba.',
       openSiteA11y: (label) => `Malo otseguka ${label}`,
       publicDomainHint: 'Zonsezi ndi za anthu onse kapena zilolezo zaulere; mawonekedwe  txt, epub. Laibulale ya Open Library ndi Internet Archive zimangopereka mabuku a anthu onse kuti atsitsidwe  mabuku ena onsewo amangobwereka.',
+      readPercent: (percent) => `${percent}% anawerenga`,
+      continue: 'Pitirizani',
+      continueA11y: (title) => `Pitirizani kuwerenga ${title}`,
+      continuePercentA11y: (title, percent) => `Pitirizani kuwerenga ${title}, ${percent}% kuwerenga`
     },
     languagePicker: {
       rowA11y: (value) => `Chilankhulo cha mawu: ${value}`,
@@ -2745,6 +2782,7 @@ export const ny: TranslationSchema = {
       translateTitlesA11y: (label) => `Kumasulira mayina a malamulo: ${label}`,
       translateTitlesLabel: 'kumasulira mayina',
     },
+    emptyReply: '(zopanda kanthu)'
   },
   connect: {
     tokenRejected: 'Chizindikirocho sichili bwino',
@@ -2781,6 +2819,9 @@ export const ny: TranslationSchema = {
       howToShare: 'Mmene mungagawire kanema',
       close: 'Kutseka',
       loadingHint: 'Izi zidzatenga masekondi angapo',
+      videoWithSubtitles: 'Video ndi omasulira',
+      changeLanguage: 'Kusintha chinenero',
+      chooseLanguage: 'Sankhani chinenero'
     },
     captcha: {
       title: 'Tsimikizani kuti simuli bot',
@@ -3423,7 +3464,8 @@ export const ny: TranslationSchema = {
     explainTitle: 'Malongosoledwe (AI)',
     explainReloadA11y: 'Pemphani kufotokozanso',
     explainEmpty: 'Pakali pano mulibe',
-    seekToMomentA11y: 'Pitani ku mphindi ino mu kanema'
+    seekToMomentA11y: 'Pitani ku mphindi ino mu kanema',
+    contextTranslationA11y: 'Kumasulira ndi nkhani yake'
   },
   themeSwitcher: {
     dark: 'Nkhani yamdima',
@@ -3590,6 +3632,7 @@ export const ny: TranslationSchema = {
     unknown: 'Vuto losadziwika',
     retry: 'Yesaninso',
     migrationFailed: 'Kulakwitsa kwa kusamuka',
+    reload: 'Kubwezeretsanso'
   },
   grammarPackErrors: {
     empty: 'Zolemba zopanda kanthu',
@@ -3639,7 +3682,12 @@ export const ny: TranslationSchema = {
     speakOriginal: 'Werengani nkhaniyo mokweza',
     speakTranslation: 'Werengani Baibulo lomasuliridwa mokweza',
     speakAiHint: 'Werengani ulaliki wa AI mokweza',
-    durationMs: 'Zisonyezero zosonyeza nthawi popanda kulankhula, ms'
+    durationMs: 'Zisonyezero zosonyeza nthawi popanda kulankhula, ms',
+    afterHint: 'Pambuyo pa chisonyezero',
+    afterHintClose: '✕ Pafupi',
+    afterHintStudy: '‹ Phunzirani',
+    afterHintKnow: 'Ndikudziŵa ›',
+    afterHintA11y: (option) => `Pambuyo pa chisonyezero: ${option}`
   },
   reviewCard: {
     title: 'Ndemanga yanu imathandiza Slova kukula',
@@ -3648,5 +3696,33 @@ export const ny: TranslationSchema = {
     later: 'Pambuyo pake',
     laterA11y: 'Ndikumbutseni pambuyo pake',
     never: 'Musandisonyeze kachiwiri'
+  },
+  examplesPage: {
+    loading: 'Kutsegula zitsanzo ...',
+    empty: 'Palibe zitsanzo',
+    emptyFor: (word) => `kwa ${word}`,
+    swipeHint: '↕ kusuntha'
+  },
+  mediaReading: {
+    noMedia: 'Palibe media yosankhidwa.',
+    toFilters: 'Zosefera',
+    noText: 'Palibe lemba losankhidwa.',
+    chooseText: 'Chonde sankhani lemba patsamba la zosefera.',
+    goToFilters: 'Pitani ku zosefera',
+    bookInfo: (book, edition) => `Buku ${book}, Edition: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Chitsanzo cha kumasulira: ${model}`,
+    enginePreparing: (model) => `The ${model} chitsanzo ndi kukonzekera: ndi otsitsira kapena kuyambira mu chipangizo kukumbukira. Palibe peresenti yeniyeni pano — kokha m'kupita patsogolo kapena chotsirizidwa amadziwika, kotero bwalolo limangozungulira. Ikangozimiririka, chitsanzocho chimakhala chokonzeka ndipo ntchito yomasulira imachitika popanda kupuma. Chitsanzocho n'chofunika kuti muthe kumasulira popanda kugwiritsa ntchito Intaneti.`,
+    engineDownloading: (model) => `Mafayilo amtundu wa ${model} akutsitsidwa ku chipangizocho kuti muthe kumasulira popanda intaneti. Chiŵerengerocho ndi chenicheni (chiŵerengero cha zimene zatulutsidwa kale) ndipo chimasinthidwa masekondi aŵiri alionse.`,
+    lemasTitle: 'Mfundo za m\'Baibulo',
+    lemasText: 'Dongosolo la lemma (mawonekedwe ofunika a mawu) likukonzedwa. Ndicho, mitundu yosiyanasiyana ya liwu limodzi (inalipo, inalipo, idzakhalapo) imasonkhanitsidwa m\'limodzi, kotero makadi ndi dikishonale zimagwira ntchito molondola. Maperesentiwo ndi enieni ndipo amasintha masekondi aŵiri alionse.',
+    dictTitle: 'Dikishonale',
+    dictJa: 'Dikishonale yogawa mawu a Chijapani kukhala mawu ikutsitsidwa: popanda ilo, mawu am\'munsi m\'chinenerochi sangathe kugawidwa m\'mawu osiyana.',
+    dictZh: 'Dikishonale yogawa mawu achi China m\'mawu ikutsitsidwa: popanda ilo, mawu am\'munsi m\'chinenerochi sangathe kugawidwa m\'mawu osiyana.',
+    dictOther: 'Dikishonale yogawa mawu kukhala mawu ikutsitsidwa: popanda ilo, mawu am\'munsi m\'chinenerochi sangathe kugawidwa m\'mawu osiyana.',
+    sizeUnknown: 'Kukula kwake sikudziŵikabe, chotero palibe peresenti.',
+    percentReal: 'Maperesentiwo ndi enieni ndipo amasintha masekondi aŵiri alionse.',
+    showExplanationA11y: 'Onetsani mafotokozedwe'
   }
 }

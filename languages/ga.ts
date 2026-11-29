@@ -86,7 +86,10 @@ export const ga: TranslationSchema = {
     translationLanguageLabel: 'Teanga aistrithe (teanga atá ar eolas agam)',
     downloadingModel: 'Múnla a íoslódáil...',
     downloadingModelPercent: (percent) => `Múnla a íoslódáil... ${percent}%`,
-    swapLanguagesA11y: 'Aistriú na dteangacha'
+    swapLanguagesA11y: 'Aistriú na dteangacha',
+    learningLanguageSection: 'An teanga atá á fhoghlaim agam (teanga staidéir)',
+    translationLanguageSection: 'An teanga a bhfuil a fhios agam (teanga aistriúcháin)',
+    translationModelLoading: 'Tá an tsamhail aistriúcháin á luchtú'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const ga: TranslationSchema = {
         blurTranslation: {
           label: 'Blur na fo-theangacha aistrithe',
           hint: 'Tá an téacs aistrithe blurred go dtí go cliceáil tú é'
+        },
+        lemmatization: {
+          label: 'Lemmatization',
+          hint: 'Foirmeacha focal amháin (ruith, rith, rith): léiríonn an popup cé mhéad atá ann, agus coinníonn sábháil na foirmeacha seiceáilte go léir',
+          unavailable: 'Níl foirmeacha focal ar fáil ach le haghaidh Béarla agus na Seapáine go dtí seo',
+          loadFailed: 'Níorbh fhéidir na foirmeacha focal a luchtú — déan iarracht arís',
+          loading: (percent) => `Foirmeacha focail a luchtú... ${percent}%`,
+          jaIntlNote: 'Ní bhailítear foirmeacha focail na Seapáine ach amháin ag an tokenizer foclóir (kuromoji) — le Intl ní chuirtear foirmeacha nua leis'
+        },
+        tokenizer: {
+          label: 'Comhroinnt focail',
+          hintJa: 'An foclóir kuromoji (~ 17 MB, íoslódáil leis na fo-theangacha Seapánacha): teorainneacha focal níos cruinne, furigana agus foirmeacha focal Seapánach. Tá intl tógtha isteach sa bhrabhsálaí agus ní gá í a íoslódáil',
+          hintZh: 'An foclóir pinyin-pro (~ 19 MB, íoslódáil leis na chéad fho-theangacha Síneach): pinyin os cionn na bhfocal. Tá intl tógtha isteach sa bhrabhsálaí agus ní gá í a íoslódáil',
+          dict: 'Foclóir',
+          intl: 'Intl (brabhsálaí)'
+        },
+        reading: {
+          furigana: 'Furigana',
+          pinyin: 'Pinyin',
+          hint: 'An léitheoireacht i gcló beag os cionn na fo-teideal focail'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const ga: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova app soghluaiste',
         caption: 'Slova ar do ghuthán freisin',
-      }
+      },
+      saveTranslationError: (error) => `Níor éirigh leis an aistriúchán a shábháil: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'Fo-teideal focail:',
@@ -1697,6 +1721,14 @@ export const ga: TranslationSchema = {
       neighbors: 'Rannpháirteanna comharsanacha le haghaidh comhthéacs',
       neighborsHint: 'Cé mhéad codanna comharsanacha ar gach taobh a úsáidtear mar chomhthéacs (éilíonn "Aistrithe le comhthéacs"). 0  gan comhthéacs.',
       segmentsTitle: 'Aistriúchán codanna nuair nach bhfuil aon aistriúchán ar an rian',
+    },
+    modelToast: {
+      title: 'Múnla aistriúcháin a íoslódáil',
+      body: 'Níl aon múnla caighdeánach aistriúcháin fo-theanga don péire teanga seo, mar sin tá múnla níos troime as líne á íoslódáil. Ní tharlaíonn sé seo ach uair amháin.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `Múnla ${model}: ${percent}%`,
+      ready: (model) => `Tá an múnla ${model} réidh. Aistrítear fo-scríbhinní leis.`,
+      failed: (errors) => `Níorbh fhéidir an tsamhail aistriúcháin a íoslódáil. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const ga: TranslationSchema = {
       inProgress: 'Tá an t-aistriúchán ar siúl cheana féin',
       unsupported: 'Ní thacaítear leis an bhfeiste seo (iOS 18+)',
       invalidParams: (msg) => `Paraiméadair neamhbhailí: ${msg}`
-    }
+    },
+    engineLabel: 'Inneall aistriúcháin:'
   },
   appOpenReminder: {
     channelName: 'Meabhrúcháin',
@@ -2116,6 +2149,10 @@ export const ga: TranslationSchema = {
       freeHint: 'Ar na suíomhanna seo, íoslódálann tú an comhad leabhair, agus osclaíonn tú é trí Slova: Open with in downloads or the Download from device button above.',
       openSiteA11y: (label) => `Suíomh oscailte ${label}`,
       publicDomainHint: 'Tá an t-earraí seo go léir faoi dhlí phoiblí nó faoi cheadúnais saor in aisce; formáidí  txt, epub. Ní thairgeann an Leabharlann Oscailte agus an Chartlann Idirlín ach réimse poiblí le híoslódáil  níl an chuid eile de na leabhair ann ach le ligean ar cíos.',
+      readPercent: (percent) => `${percent}% léite`,
+      continue: 'Lean ar aghaidh',
+      continueA11y: (title) => `Lean ar aghaidh ag léamh ${title}`,
+      continuePercentA11y: (title, percent) => `Lean ar aghaidh ag léamh ${title}, ${percent}% léamh`
     },
     languagePicker: {
       rowA11y: (value) => `Teanga téacs: ${value}`,
@@ -2745,6 +2782,7 @@ export const ga: TranslationSchema = {
       translateTitlesA11y: (label) => `Aistriúchán ar ainmneacha rialacha: ${label}`,
       translateTitlesLabel: 'a aistriú na hainmneacha',
     },
+    emptyReply: '(folamh)'
   },
   connect: {
     tokenRejected: 'Ní fheidhmíonn an token',
@@ -2781,6 +2819,9 @@ export const ga: TranslationSchema = {
       howToShare: 'Conas físeán a roinnt',
       close: 'Dún',
       loadingHint: 'Tógfaidh sé seo cúpla soicind',
+      videoWithSubtitles: 'Físeán le fo-alt',
+      changeLanguage: 'Teanga a athrú',
+      chooseLanguage: 'Roghnaigh teanga'
     },
     captcha: {
       title: 'Deimhnigh nach róbat tú',
@@ -3423,7 +3464,8 @@ export const ga: TranslationSchema = {
     explainTitle: 'Míniú (AI)',
     explainReloadA11y: 'Iarr an míniú arís',
     explainEmpty: 'Folamh faoi láthair',
-    seekToMomentA11y: 'Téigh go dtí an nóiméad seo sa físeán'
+    seekToMomentA11y: 'Téigh go dtí an nóiméad seo sa físeán',
+    contextTranslationA11y: 'Aistriúchán leis an gcomhthéacs'
   },
   themeSwitcher: {
     dark: 'Téama dorcha',
@@ -3590,6 +3632,7 @@ export const ga: TranslationSchema = {
     unknown: 'Earráid anaithnid',
     retry: 'Déan iarracht arís',
     migrationFailed: 'Earráid imirce',
+    reload: 'Athluchtaigh'
   },
   grammarPackErrors: {
     empty: 'Téacs folamh',
@@ -3639,7 +3682,12 @@ export const ga: TranslationSchema = {
     speakOriginal: 'Léigh an bunscríbhinn amach',
     speakTranslation: 'Léigh an t-aistriúchán amach',
     speakAiHint: 'Léigh an hint AI go hard',
-    durationMs: 'Am taispeána léargas gan labhairt, ms'
+    durationMs: 'Am taispeána léargas gan labhairt, ms',
+    afterHint: 'Tar éis an hint',
+    afterHintClose: '✕ Dún',
+    afterHintStudy: '‹ Foghlaim',
+    afterHintKnow: 'Tá a fhios agam ›',
+    afterHintA11y: (option) => `Tar éis na hint: ${option}`
   },
   reviewCard: {
     title: 'Cuidíonn do athbhreithniú le Slova fás',
@@ -3648,5 +3696,33 @@ export const ga: TranslationSchema = {
     later: 'Níos déanaí',
     laterA11y: 'Cuimhnigh dom níos déanaí',
     never: 'Ná taispeáint arís'
+  },
+  examplesPage: {
+    loading: 'Samplaí a íoslódáil...',
+    empty: 'Gan samplaí',
+    emptyFor: (word) => `le haghaidh ${word}`,
+    swipeHint: '↕ swipe'
+  },
+  mediaReading: {
+    noMedia: 'Níl aon mheán roghnaithe.',
+    toFilters: 'Chun scagairí',
+    noText: 'Níl aon téacs roghnaithe.',
+    chooseText: 'Roghnaigh téacs ar an leathanach scagairí.',
+    goToFilters: 'Téigh chuig scagairí',
+    bookInfo: (book, edition) => `Leabhar ${book}, Edition: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Múnla aistriúcháin: ${model}`,
+    enginePreparing: (model) => `Tá an múnla ${model} ag fáil réidh: tá sé ag íoslódáil nó ag tosú sa chuimhne feiste. Níl aon chéatadán cruinn anseo — níl a fhios ach in imeacht nó done, mar sin bíonn an ciorcal ag casadh. Nuair a imíonn sé, tá an múnla réidh agus ritheann an t-aistriúchán gan sosanna. Tá gá leis an tsamhail chun aistriú gan an idirlíon.`,
+    engineDownloading: (model) => `Tá na comhaid múnla ${model} á íoslódáil chuig an gléas ionas gur féidir leat aistriú gan an idirlíon. Tá an céatadán fíor (cé mhéad atá íoslódáilte cheana féin) agus déantar é a nuashonrú gach 2 soicind.`,
+    lemasTitle: 'Leamacha',
+    lemasText: 'Tá an bunachar sonraí lemma (foirmeacha bunúsacha focail) á ullmhú. Leis seo, déantar foirmeacha éagsúla de fhocal amháin (bhí, bhí, a bheith) a ghrúpáil i gceann amháin, mar sin oibríonn cártaí agus an foclóir i gceart. Tá an céatadán fíor agus déantar é a nuashonrú gach 2 soicind.',
+    dictTitle: 'Foclóir',
+    dictJa: 'Tá foclóir chun téacs na Seapáine a roinnt i bhfocail á íoslódáil: gan é, ní féidir fo-scríbhinní sa teanga seo a roinnt i bhfocail ar leithligh.',
+    dictZh: 'Tá foclóir chun téacs na Síne a roinnt i bhfocail á íoslódáil: gan é, ní féidir fo-theangacha sa teanga seo a roinnt i bhfocail ar leithligh.',
+    dictOther: 'Tá foclóir chun téacs a roinnt i bhfocail á íoslódáil: gan é, ní féidir fo-scríbhinní sa teanga seo a roinnt i bhfocail ar leithligh.',
+    sizeUnknown: 'Níl an méid ar eolas go fóill, mar sin níl aon chéatadán ann.',
+    percentReal: 'Tá an céatadán fíor agus déantar é a nuashonrú gach 2 soicind.',
+    showExplanationA11y: 'Léargas a thaispeáint'
   }
 }

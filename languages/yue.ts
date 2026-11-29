@@ -86,7 +86,10 @@ export const yue: TranslationSchema = {
     translationLanguageLabel: '翻譯嘅語言 (我知道嘅語言)',
     downloadingModel: '下載模型...',
     downloadingModelPercent: (percent) => `下載模型... ${percent}%`,
-    swapLanguagesA11y: '換個語言'
+    swapLanguagesA11y: '換個語言',
+    learningLanguageSection: '我學緊嘅語言 (學習語言)',
+    translationLanguageSection: '我知道嘅語言 (翻譯語言)',
+    translationModelLoading: '翻譯模型正在加載中'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const yue: TranslationSchema = {
         blurTranslation: {
           label: '模糊翻譯字幕',
           hint: '文字會變模糊,直到你點擊它'
+        },
+        lemmatization: {
+          label: '化',
+          hint: '一個字嘅表單 (run, runs, running):彈出窗口會顯示有幾多個,而儲存會保留所有已檢查嘅表單',
+          unavailable: '目前只有英文同日文嘅文字形式可用',
+          loadFailed: '— 未能加载单词表单 再试一次',
+          loading: (percent) => `文字形式的加载... ${percent}%`,
+          jaIntlNote: '日本語嘅單詞形式淨係由字典令牌器 (kuromoji) — 收集,並冇新嘅形式添加'
+        },
+        tokenizer: {
+          label: '單詞分割',
+          hintJa: 'Kuromoji 字典 (大概 17 萬字,下載咗第一個日文字幕):更準確嘅文字界限,furigana 同日文文字形式. Intl 已經喺覽器內建,唔需要下載',
+          hintZh: '漢字字典 (~19 MB,下載中文字幕): 字上面嘅漢字. Intl 已經喺覽器內建,唔需要下載',
+          dict: '字典',
+          intl: 'Intl (浏览器)'
+        },
+        reading: {
+          furigana: '富里加娜',
+          pinyin: ' Pinyin',
+          hint: '喺字幕上面嘅字母好細'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const yue: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova 手機應用程式',
         caption: 'Slova 同樣喺你手機上',
-      }
+      },
+      saveTranslationError: (error) => `無法儲存翻譯: ${error}`
     },
     sidePopup: {
       subtitlesWords: '字幕文字:',
@@ -1697,6 +1721,14 @@ export const yue: TranslationSchema = {
       neighbors: '對上下文嘅相鄰部分',
       neighborsHint: '每一面有幾多個鄰近嘅段落被用作上下文 (需要"用上下文翻譯"); 0  冇背景',
       segmentsTitle: '當線路冇轉時嘅段落轉',
+    },
+    modelToast: {
+      title: '下載一個翻譯模型',
+      body: '哩兩種語言並冇標準嘅字幕翻譯模式 所以,我哋只係需要一種較強嘅線下翻譯模式. 呢個只會發生一次.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `模型${model}:${percent}%`,
+      ready: (model) => `${model}模型已經準備好啦 字幕亦可以用嚟翻譯.`,
+      failed: (errors) => `無法下載翻譯模型. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const yue: TranslationSchema = {
       inProgress: '翻譯已經開始',
       unsupported: '呢個裝置不支援 (iOS 18+)',
       invalidParams: (msg) => `無效參數: ${msg}`
-    }
+    },
+    engineLabel: '翻譯引擎:'
   },
   appOpenReminder: {
     channelName: '提醒',
@@ -2116,6 +2149,10 @@ export const yue: TranslationSchema = {
       freeHint: '喺哩啲網站上,你下載書嘅檔案,然後透過 Slova 開啟佢: 在下載中用開啟,或者係上面嘅"從裝置下載"按.',
       openSiteA11y: (label) => `${label} 開放網站`,
       publicDomainHint: '呢啲都係公共財產或者免費授權 格式: txt, epub 開放式圖書館同互聯網檔案館只提供公共版權下載, 其他嘅圖書只可以租用.',
+      readPercent: (percent) => `${percent}%讀取`,
+      continue: '繼續閱讀',
+      continueA11y: (title) => `繼續閱讀${title}`,
+      continuePercentA11y: (title, percent) => `繼續閱讀${title},${percent}%閱讀`
     },
     languagePicker: {
       rowA11y: (value) => `文字語言: ${value}`,
@@ -2745,6 +2782,7 @@ export const yue: TranslationSchema = {
       translateTitlesA11y: (label) => `規則名稱嘅翻譯: ${label}`,
       translateTitlesLabel: '翻譯個名',
     },
+    emptyReply: '(空)'
   },
   connect: {
     tokenRejected: '符號唔啱',
@@ -2781,6 +2819,9 @@ export const yue: TranslationSchema = {
       howToShare: '點樣分享一個影片',
       close: '關閉',
       loadingHint: '哩個只需要幾個秒鐘',
+      videoWithSubtitles: '影片有字幕',
+      changeLanguage: '變更語言',
+      chooseLanguage: '選擇語言'
     },
     captcha: {
       title: '確認你唔係機械人',
@@ -3423,7 +3464,8 @@ export const yue: TranslationSchema = {
     explainTitle: '解释 (AI)',
     explainReloadA11y: '再求解釋',
     explainEmpty: '目前為止係空嘅',
-    seekToMomentA11y: '轉到影片中呢一刻'
+    seekToMomentA11y: '轉到影片中呢一刻',
+    contextTranslationA11y: '包含上下文嘅翻譯'
   },
   themeSwitcher: {
     dark: '暗色主題',
@@ -3590,6 +3632,7 @@ export const yue: TranslationSchema = {
     unknown: '未知錯誤',
     retry: '再試下',
     migrationFailed: '轉移錯誤',
+    reload: '重新加載'
   },
   grammarPackErrors: {
     empty: '空文字',
@@ -3639,7 +3682,12 @@ export const yue: TranslationSchema = {
     speakOriginal: '請大聲讀出原文',
     speakTranslation: '大聲讀出翻譯',
     speakAiHint: '大聲讀出人工智能提示',
-    durationMs: '提示顯示時間無話語, ms'
+    durationMs: '提示顯示時間無話語, ms',
+    afterHint: '喺提示之後,',
+    afterHintClose: '✕ 接近',
+    afterHintStudy: '‹ 學習',
+    afterHintKnow: '我知道',
+    afterHintA11y: (option) => `提示之後:${option}`
   },
   reviewCard: {
     title: '你嘅評論有助於 Slova 成長',
@@ -3648,5 +3696,33 @@ export const yue: TranslationSchema = {
     later: '後來',
     laterA11y: '後來提醒我',
     never: '唔好再出現'
+  },
+  examplesPage: {
+    loading: '負載範例...',
+    empty: '冇例子',
+    emptyFor: (word) => `對於${word}`,
+    swipeHint: '↕ 掃描'
+  },
+  mediaReading: {
+    noMedia: '冇選擇嘅媒體.',
+    toFilters: '用嚟過濾',
+    noText: '冇任何文字選擇.',
+    chooseText: '請選擇過濾頁面上嘅文字.',
+    goToFilters: '去過濾',
+    bookInfo: (book, edition) => `Book ${book}, 版本: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `翻譯模型:${model}`,
+    enginePreparing: (model) => `${model}模型已經準備好:它正在裝置內存中下載或啟動. 呢度冇一個準確嘅百分比 — 只知道"進行中"或者"完成",所以圈子會轉. 當文字消失,模型已經準備好 而翻譯會不停咁進行 哩個模型需要唔需要互聯網翻譯`,
+    engineDownloading: (model) => `${model}模型文件會被下載到裝置,所以你可以在無上網的情況下翻譯. 百分比係真嘅 (即係已下載嘅數量) 百分比係每兩秒更新一次`,
+    lemasTitle: '樂馬',
+    lemasText: '哩 (基本嘅單詞形式) 數據庫正在準備中. 用佢嚟將唔同嘅單詞 (was, were, be) 組合成一個詞,令到卡片同字典可以正確運作 呢個數字係真嘅 而且每兩秒就會更新一次',
+    dictTitle: '字典',
+    dictJa: '一本可以將日文文字拆分成單詞嘅字典正在下載中:如果冇佢,日文嘅字幕就唔會被拆分成單詞.',
+    dictZh: '一本可以將中文文字分解成文字嘅字典正在下載中.如果冇佢, 中文嘅字幕就冇辦法將文字分解成唔同嘅文字.',
+    dictOther: '呢度有個字典可以將文字分解成唔同嘅單詞 如果冇呢本書,文字嘅字幕就唔會分解成唔同嘅單詞',
+    sizeUnknown: '規模仲未知,所以冇百分比',
+    percentReal: '呢個數字係真嘅 而且每兩秒就會更新一次',
+    showExplanationA11y: '顯示解釋'
   }
 }

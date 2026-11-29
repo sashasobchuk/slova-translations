@@ -92,7 +92,10 @@ export const pt: TranslationSchema = {
     translationLanguageLabel: 'Idioma de tradução (idioma que eu sei)',
     downloadingModel: 'Baixando modelo…',
     downloadingModelPercent: (percent) => `Baixando modelo… ${percent}%`,
-    swapLanguagesA11y: 'Trocar idiomas de sítio'
+    swapLanguagesA11y: 'Trocar idiomas de sítio',
+    learningLanguageSection: 'O idioma que estou aprendendo (idioma de estudo)',
+    translationLanguageSection: 'O idioma que eu sei (idioma de tradução)',
+    translationModelLoading: 'O modelo de tradução está carregando'
   },
 
   menu: {
@@ -1123,6 +1126,26 @@ export const pt: TranslationSchema = {
         blurTranslation: {
           label: 'Desfoque as legendas traduzidas',
           hint: 'O texto traduzido é desfocado até você clicar nele'
+        },
+        lemmatization: {
+          label: 'Lematização',
+          hint: 'Formas de uma mesma palavra (run, runs, running): o popup mostra quantas são, e ao salvar todas as formas marcadas são salvas',
+          unavailable: 'Por enquanto, as formas de palavras só existem para inglês e japonês',
+          loadFailed: 'Não foi possível carregar as formas de palavras — tente novamente',
+          loading: (percent) => `Carregando formas de palavras… ${percent}%`,
+          jaIntlNote: 'As formas japonesas são coletadas só pelo tokenizador de dicionário (kuromoji) — com Intl não são adicionadas novas formas'
+        },
+        tokenizer: {
+          label: 'Divisão em palavras',
+          hintJa: 'Dicionário kuromoji (~17 MB, baixado com as primeiras legendas em japonês): limites de palavras mais precisos, furigana, formas de palavras japonesas. O Intl vem embutido no navegador, sem download',
+          hintZh: 'Dicionário pinyin-pro (~19 MB, baixado com as primeiras legendas em chinês): pinyin acima das palavras. O Intl vem embutido no navegador, sem download',
+          dict: 'Dicionário',
+          intl: 'Intl (navegador)'
+        },
+        reading: {
+          furigana: 'Furigana',
+          pinyin: 'Pinyin',
+          hint: 'A leitura em letras pequenas acima das palavras das legendas'
         }
       },
       llmApi: {
@@ -1167,7 +1190,8 @@ export const pt: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Aplicativo móvel do Slova',
         caption: 'Slova também no celular',
-      }
+      },
+      saveTranslationError: (error) => `Não foi possível salvar a tradução: ${error}`
     },
 
     sidePopup: {
@@ -1709,6 +1733,14 @@ export const pt: TranslationSchema = {
       neighbors: 'Segmentos vizinhos para contexto',
       neighborsHint: 'Quantos segmentos vizinhos de cada lado servem de contexto (requer «Traduzir com contexto»). 0 — sem contexto.',
       segmentsTitle: 'Tradução de segmentos se a faixa não tiver tradução',
+    },
+    modelToast: {
+      title: 'Baixando um modelo de tradução',
+      body: 'Não há um modelo padrão de tradução de legendas para este par de idiomas, então um modelo offline mais pesado está sendo baixado. Isso acontece só uma vez.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `Modelo ${model}: ${percent}%`,
+      ready: (model) => `O modelo ${model} está pronto. As legendas são traduzidas com ele.`,
+      failed: (errors) => `Não foi possível baixar o modelo de tradução. ${errors}`
     }
   },
   translateFontSizePopup: {
@@ -1849,7 +1881,8 @@ export const pt: TranslationSchema = {
       inProgress: 'A tradução já está em andamento',
       unsupported: 'Não suportado neste dispositivo (iOS 18+)',
       invalidParams: (msg) => `Parâmetros inválidos: ${msg}`
-    }
+    },
+    engineLabel: 'Mecanismo de tradução:'
   },
   appOpenReminder: {
     channelName: 'Lembretes',
@@ -2120,6 +2153,10 @@ export const pt: TranslationSchema = {
       freeHint: 'Nestes sites descarrega o ficheiro do livro e depois abre-o com o Slova: «Abrir com» nos downloads ou o botão «Carregar do dispositivo» acima.',
       openSiteA11y: (label) => `Abrir o site ${label}`,
       publicDomainHint: 'Tudo isto está em domínio público ou licença livre; formato — txt, epub. No Open Library e Internet Archive só é possível descarregar o domínio público — o resto é apenas para aluguer.',
+      readPercent: (percent) => `${percent}% lido`,
+      continue: 'Continuar',
+      continueA11y: (title) => `Continuar lendo ${title}`,
+      continuePercentA11y: (title, percent) => `Continuar lendo ${title}, ${percent}% lido`
     },
     languagePicker: {
       rowA11y: (value) => `Idioma do texto: ${value}`,
@@ -2749,6 +2786,7 @@ export const pt: TranslationSchema = {
       translateTitlesA11y: (label) => `Traduzir nomes de regras: ${label}`,
       translateTitlesLabel: 'traduzir títulos',
     },
+    emptyReply: '(vazio)'
   },
   connect: {
     tokenRejected: 'Token inválido',
@@ -2785,6 +2823,9 @@ export const pt: TranslationSchema = {
       howToShare: 'Como partilhar vídeos',
       close: 'Fechar',
       loadingHint: 'Isto demorará alguns segundos',
+      videoWithSubtitles: 'Vídeo com legendas',
+      changeLanguage: 'Mudar idioma',
+      chooseLanguage: 'Escolher idioma'
     },
     captcha: {
       title: 'Confirme que não é um robô',
@@ -3427,7 +3468,8 @@ export const pt: TranslationSchema = {
     explainTitle: 'Explicação (IA)',
     explainReloadA11y: 'Pedir explicação novamente',
     explainEmpty: 'Temporariamente vazio',
-    seekToMomentA11y: 'Ir para este momento do vídeo'
+    seekToMomentA11y: 'Ir para este momento do vídeo',
+    contextTranslationA11y: 'Tradução com contexto'
   },
   themeSwitcher: {
     dark: 'Tema escuro',
@@ -3594,6 +3636,7 @@ export const pt: TranslationSchema = {
     unknown: 'Erro desconhecido',
     retry: 'Tentar novamente',
     migrationFailed: 'Erro na migração de dados',
+    reload: 'Recarregar'
   },
   grammarPackErrors: {
     empty: 'Texto vazio',
@@ -3643,7 +3686,12 @@ export const pt: TranslationSchema = {
     speakOriginal: 'Leia o original em voz alta',
     speakTranslation: 'Leia a tradução em voz alta',
     speakAiHint: 'Leia a sugestão de IA em voz alta',
-    durationMs: 'Tempo de exibição da sugestão sem fala, ms'
+    durationMs: 'Tempo de exibição da sugestão sem fala, ms',
+    afterHint: 'Depois da dica',
+    afterHintClose: '✕ Fechar',
+    afterHintStudy: '‹ Aprender',
+    afterHintKnow: 'Já sei ›',
+    afterHintA11y: (option) => `Depois da dica: ${option}`
   },
   reviewCard: {
     title: 'Sua avaliação ajuda o Slova a crescer',
@@ -3652,5 +3700,33 @@ export const pt: TranslationSchema = {
     later: 'Mais tarde',
     laterA11y: 'Lembrar mais tarde',
     never: 'Não mostrar novamente',
+  },
+  examplesPage: {
+    loading: 'Carregando exemplos…',
+    empty: 'Sem exemplos',
+    emptyFor: (word) => `para “${word}”`,
+    swipeHint: '↕ deslize'
+  },
+  mediaReading: {
+    noMedia: 'Nenhuma mídia selecionada.',
+    toFilters: 'Para os filtros',
+    noText: 'Nenhum texto selecionado.',
+    chooseText: 'Escolha um texto na página de filtros.',
+    goToFilters: 'Ir para os filtros',
+    bookInfo: (book, edition) => `Livro ${book}, Edição: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Modelo de tradução: ${model}`,
+    enginePreparing: (model) => `O modelo “${model}” está sendo preparado: está sendo baixado ou iniciado na memória do dispositivo. Aqui não há porcentagem exata — só se sabe “em andamento” ou “pronto”, por isso o círculo apenas gira. Quando ele sumir, o modelo estará pronto e a tradução seguirá sem pausas. O modelo é necessário para traduzir sem internet.`,
+    engineDownloading: (model) => `Os arquivos do modelo “${model}” estão sendo baixados para o dispositivo para traduzir sem internet. A porcentagem é real (quanto já foi baixado) e é atualizada a cada 2 segundos.`,
+    lemasTitle: 'Lemas',
+    lemasText: 'A base de lemas (formas básicas das palavras) está sendo preparada. Com ela, as diferentes formas de uma palavra (era, será, são) se juntam em uma só, e os cartões e o dicionário funcionam corretamente. A porcentagem é real e é atualizada a cada 2 segundos.',
+    dictTitle: 'Dicionário',
+    dictJa: 'Está sendo baixado um dicionário para dividir texto em japonês em palavras: sem ele, as legendas neste idioma não podem ser divididas em palavras separadas.',
+    dictZh: 'Está sendo baixado um dicionário para dividir texto em chinês em palavras: sem ele, as legendas neste idioma não podem ser divididas em palavras separadas.',
+    dictOther: 'Está sendo baixado um dicionário para dividir o texto em palavras: sem ele, as legendas neste idioma não podem ser divididas em palavras separadas.',
+    sizeUnknown: 'O tamanho ainda não é conhecido, por isso não há porcentagem.',
+    percentReal: 'A porcentagem é real e é atualizada a cada 2 segundos.',
+    showExplanationA11y: 'Mostrar explicação'
   }
 }

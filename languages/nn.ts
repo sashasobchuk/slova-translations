@@ -86,7 +86,10 @@ export const nn: TranslationSchema = {
     translationLanguageLabel: 'Omsetjingsspråk (språk eg kjenner)',
     downloadingModel: 'La ned ein modell...',
     downloadingModelPercent: (percent) => `La ned ein modell... ${percent}%`,
-    swapLanguagesA11y: 'Byt mellom språk'
+    swapLanguagesA11y: 'Byt mellom språk',
+    learningLanguageSection: 'Det språket eg lærer (studiespråket)',
+    translationLanguageSection: 'Det språket eg kjenner (omsetjingsspråket)',
+    translationModelLoading: 'Omsetjarmodellen vert lasta'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const nn: TranslationSchema = {
         blurTranslation: {
           label: 'Blur dei omsett teksta',
           hint: 'Den omsatte teksten vert uskarpeleg til du klikkar på han'
+        },
+        lemmatization: {
+          label: 'Lemmatisering',
+          hint: 'Former av eitt ord (run, runs, running): popup-vinduet viser kor mange det er, og sparing held alle sjekka former',
+          unavailable: 'Ordform er berre tilgjengeleg for engelsk og japansk for no',
+          loadFailed: 'Det gjekk ikkje så bra å lasta ordformane — prøv igjen',
+          loading: (percent) => `Berre på å lasta ord. ${percent}%`,
+          jaIntlNote: 'Japanske ordformar blir samla berre av ordbok-tokenizer (kuromoji) — med Intl ingen nye former blir lagt til'
+        },
+        tokenizer: {
+          label: 'Segmentering av ord',
+          hintJa: 'Kuromoji-ordboken (~17 MB, nedlast med dei første japanske undertekstane): meir nøyaktige ordgrensar, furigana og japanske ordformer. Intl er bygd inn i nettlesaren og treng ikkje ladast ned',
+          hintZh: 'The pinyin-pro dictionary (~19 MB, nedlast med dei første kinesiske undertekstane): pinyin over orda. Intl er bygd inn i nettlesaren og treng ikkje ladast ned',
+          dict: 'Ordbok',
+          intl: 'Intl (browser)'
+        },
+        reading: {
+          furigana: 'Furigana',
+          pinyin: 'Pinyin',
+          hint: 'Leksjonen er skriven med små bokstavar over undertekstene'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const nn: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova mobil applikasjon',
         caption: 'Slova på telefonen din òg',
-      }
+      },
+      saveTranslationError: (error) => `Det lukkast ikkje å lagra omsetjinga: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'Undertekstar ord:',
@@ -1697,6 +1721,14 @@ export const nn: TranslationSchema = {
       neighbors: 'Grannsegment for kontekst',
       neighborsHint: 'Kor mange nabo-segment på kvar side som vert brukt som kontekst (krever "Overset med kontekst"). 0  ingen kontekst.',
       segmentsTitle: 'Segment omsetjing når sporet ikkje har omsetjing',
+    },
+    modelToast: {
+      title: 'La ned ein omsetjingsmodell',
+      body: 'Det finst ingen standard undertekstmodell for dette språkparet, så ein tyngre offline-modell blir nedlast. Dette skjer berre ein gong.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `Modell ${model}: ${percent}%`,
+      ready: (model) => `${model} Modellen er klar. Undertekstar er oversett.`,
+      failed: (errors) => `Det var ikkje mogleg å la ned oversettingsmodellen. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const nn: TranslationSchema = {
       inProgress: 'Omsetjinga er allereie i gang',
       unsupported: 'Ikkje støtta på denne enheten (iOS 18+)',
       invalidParams: (msg) => `Ugyldige parametrar: ${msg}`
-    }
+    },
+    engineLabel: 'Omsetjarmotor:'
   },
   appOpenReminder: {
     channelName: 'Påminningar',
@@ -2116,6 +2149,10 @@ export const nn: TranslationSchema = {
       freeHint: 'På desse sidene la du ned bokfilen, og opna han gjennom Slova: Open with i nedlastingar eller Download from device knappen ovanfor.',
       openSiteA11y: (label) => `Åpne side ${label}`,
       publicDomainHint: 'Alle desse er offentlege eller frie lisensar; format  txt, epub. Open Library og Internet Archive tilbyr berre offentleg domene for nedlasting  resten av bøkene er berre til leie.',
+      readPercent: (percent) => `${percent}% lesa`,
+      continue: 'Fortsett',
+      continueA11y: (title) => `Fortsett å lese ${title}`,
+      continuePercentA11y: (title, percent) => `Fortsett å lese ${title}, ${percent}% lese`
     },
     languagePicker: {
       rowA11y: (value) => `Tekstspråk: ${value}`,
@@ -2745,6 +2782,7 @@ export const nn: TranslationSchema = {
       translateTitlesA11y: (label) => `Omsetjing av regelnamn: ${label}`,
       translateTitlesLabel: 'omsetj namnet',
     },
+    emptyReply: '(tomt)'
   },
   connect: {
     tokenRejected: 'Token passar ikkje',
@@ -2781,6 +2819,9 @@ export const nn: TranslationSchema = {
       howToShare: 'Korleis deler du ein video',
       close: 'Steng',
       loadingHint: 'Dette vil ta eit par sekund',
+      videoWithSubtitles: 'Video med undertekstar',
+      changeLanguage: 'Endra språk',
+      chooseLanguage: 'Vel eit språk'
     },
     captcha: {
       title: 'Beregna at du ikkje er ein robot',
@@ -3423,7 +3464,8 @@ export const nn: TranslationSchema = {
     explainTitle: 'Forklaring (AI)',
     explainReloadA11y: 'Be om forklaring igjen',
     explainEmpty: 'Det er tomt for no',
-    seekToMomentA11y: 'Kom fram til dette i videoen'
+    seekToMomentA11y: 'Kom fram til dette i videoen',
+    contextTranslationA11y: 'Omsetjing med kontekst'
   },
   themeSwitcher: {
     dark: 'Mørk tema',
@@ -3590,6 +3632,7 @@ export const nn: TranslationSchema = {
     unknown: 'Ukjend feil',
     retry: 'Prøv igjen',
     migrationFailed: 'Migrasjonfeil',
+    reload: 'Omlasting'
   },
   grammarPackErrors: {
     empty: 'Tom tekst',
@@ -3639,7 +3682,12 @@ export const nn: TranslationSchema = {
     speakOriginal: 'Les originalet høgt',
     speakTranslation: 'Les omsetjinga høgt',
     speakAiHint: 'Les opp teikninga høgt',
-    durationMs: 'Hint visingstid utan tale, ms'
+    durationMs: 'Hint visingstid utan tale, ms',
+    afterHint: 'Etter hintet',
+    afterHintClose: '✕ Steng',
+    afterHintStudy: 'Lær meir',
+    afterHintKnow: 'Eg veit',
+    afterHintA11y: (option) => `Etter hint: ${option}`
   },
   reviewCard: {
     title: 'Gjennomgåinga di hjelper Slova til å vekse',
@@ -3648,5 +3696,33 @@ export const nn: TranslationSchema = {
     later: 'Seinare',
     laterA11y: 'Minn meg om det seinare',
     never: 'Ikkje vis deg igjen'
+  },
+  examplesPage: {
+    loading: 'Legg til døme...',
+    empty: 'Ingen døme',
+    emptyFor: (word) => `for ${word}`,
+    swipeHint: '↕ sveip'
+  },
+  mediaReading: {
+    noMedia: 'Det er ikkje noko media som er valt.',
+    toFilters: 'Til filter',
+    noText: 'Ikkje valt tekst.',
+    chooseText: 'Velg ein tekst på filtarsida.',
+    goToFilters: 'Gå til filter',
+    bookInfo: (book, edition) => `Boka ${book}, utgåve: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Omsetjarmodell: ${model}`,
+    enginePreparing: (model) => `${model}-modellen blir klar: han lastar ned eller startar i minne i einheten. Det finst ingen nøyaktige prosent her — berre i gang  eller gjord  er kjend, så sirkelen snurrar seg berre. Når den forsvinn, er modellen klar, og omsetjinga går utan pauser. Modellen trengs for å omsetja utan internett.`,
+    engineDownloading: (model) => `${model}-modellfiler vert nedlast til einheten slik at du kan omsetja utan internett. Andelen er reell (kor mykje som alt er nedlast) og vert oppdatert kvart andre sekund.`,
+    lemasTitle: 'Lemmar',
+    lemasText: 'Lemma-databasen (basarformer av ord) er under utarbeiding. Med han blir ulike former for eit ord (var, var, skal vera) gruppa inn i eitt, slik at kort og ordboken fungerer rett. Desse prosentane er reelle og vert oppdaterte kvart andre sekund.',
+    dictTitle: 'Ordbok',
+    dictJa: 'Ein ordbok for å dela japansk tekst opp i ord kan lastast ned: utan den kan undertekstar på dette språket ikkje bli delt opp i separate ord.',
+    dictZh: 'Ein ordbok for å dela kinesisk tekst opp i ord kan lastast ned: utan den kan undertekstar i dette språket ikkje bli delt opp i separate ord.',
+    dictOther: 'Ein ordbok for å dela tekst opp i ord kan lastast ned: utan den kan undertekstar på dette språket ikkje bli delt opp i separate ord.',
+    sizeUnknown: 'Storleiken er ikkje kjend enno, så det finst ingen prosent.',
+    percentReal: 'Desse prosentane er reelle og vert oppdaterte kvart andre sekund.',
+    showExplanationA11y: 'Vis forklaring'
   }
 }

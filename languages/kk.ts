@@ -86,7 +86,10 @@ export const kk: TranslationSchema = {
     translationLanguageLabel: 'Аударма тілі (мен білетін тіл)',
     downloadingModel: 'Модель жүктелуде…',
     downloadingModelPercent: (percent) => `Модель жүктелуде… ${percent}%`,
-    swapLanguagesA11y: 'Тілдердің орындарын ауыстыру'
+    swapLanguagesA11y: 'Тілдердің орындарын ауыстыру',
+    learningLanguageSection: 'Мен үйреніп жүрген тіл (оқу тілі)',
+    translationLanguageSection: 'Мен білетін тіл (аударма тілі)',
+    translationModelLoading: 'Аударма моделі жүктелуде'
   },
 
   menu: {
@@ -1116,6 +1119,26 @@ export const kk: TranslationSchema = {
         blurTranslation: {
           label: 'Аударған субтитрлерді бұрмалау',
           hint: 'Сіз оны түрткенге дейін аударылған мәтін бүктелген'
+        },
+        lemmatization: {
+          label: 'Лемматизация',
+          hint: 'Бір сөздің формалары (run, runs, running): қалқымалы терезе олардың санын көрсетеді, сақтағанда белгіленген барлық формалар сақталады',
+          unavailable: 'Сөз формалары әзірге тек ағылшын және жапон тілдері үшін бар',
+          loadFailed: 'Сөз формаларын жүктеу мүмкін болмады — қайталап көріңіз',
+          loading: (percent) => `Сөз формалары жүктелуде… ${percent}%`,
+          jaIntlNote: 'Жапон формаларын тек сөздік токенизаторы (kuromoji) жинайды — Intl арқылы жаңа формалар қосылмайды'
+        },
+        tokenizer: {
+          label: 'Сөздерге бөлу',
+          hintJa: 'kuromoji сөздігі (~17 МБ, алғашқы жапон субтитрлерімен жүктеледі): сөз шекаралары дәлірек, фуригана, жапон сөз формалары. Intl браузерге кірістірілген, жүктеусіз',
+          hintZh: 'pinyin-pro сөздігі (~19 МБ, алғашқы қытай субтитрлерімен жүктеледі): сөздердің үстінде пиньинь. Intl браузерге кірістірілген, жүктеусіз',
+          dict: 'Сөздік',
+          intl: 'Intl (браузер)'
+        },
+        reading: {
+          furigana: 'Фуригана',
+          pinyin: 'Пиньинь',
+          hint: 'Субтитр сөздерінің үстінде ұсақ әріппен оқылуы'
         }
       },
       llmApi: {
@@ -1160,7 +1183,8 @@ export const kk: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova мобильді қосымшасы',
         caption: 'Slova телефонда да',
-      }
+      },
+      saveTranslationError: (error) => `Аударманы сақтау мүмкін болмады: ${error}`
     },
 
     sidePopup: {
@@ -1702,6 +1726,14 @@ export const kk: TranslationSchema = {
       neighbors: 'Контекстке көрші сегменттер',
       neighborsHint: 'Әр жағынан қанша көрші сегмент контекст ретінде алынады («Контекстпен аудару» қажет). 0 — контекстсіз.',
       segmentsTitle: 'Тректе аударма болмаса, сегменттерді аудару',
+    },
+    modelToast: {
+      title: 'Аударма моделі жүктелуде',
+      body: 'Бұл тіл жұбы үшін субтитр аударудың стандарт моделі жоқ, сондықтан ауырырақ офлайн модель жүктелуде. Бұл бір рет қана болады.',
+      m2mLabel: 'M2M100 (~630 МБ)',
+      progress: (model, percent) => `${model} моделі: ${percent}%`,
+      ready: (model) => `${model} моделі дайын. Субтитрлер сол арқылы аударылады.`,
+      failed: (errors) => `Аударма моделін жүктеу мүмкін болмады. ${errors}`
     }
   },
   translateFontSizePopup: {
@@ -1842,7 +1874,8 @@ export const kk: TranslationSchema = {
       inProgress: 'Аударма қазірдің өзінде орындалып жатыр',
       unsupported: 'Бұл құрылғыда қолдау көрсетілмейді (iOS 18+)',
       invalidParams: (msg) => `Жарамсыз параметрлер: ${msg}`
-    }
+    },
+    engineLabel: 'Аударма қозғалтқышы:'
   },
   appOpenReminder: {
     channelName: 'Еске салғыштар',
@@ -2113,6 +2146,10 @@ export const kk: TranslationSchema = {
       freeHint: 'Бұл сайттардан кітап файлын жүктеп алып, оны Slova арқылы ашасыз: жүктемелердегі «Басқаша ашу» немесе жоғарыдағы «Құрылғыдан жүктеу» батырмасы.',
       openSiteA11y: (label) => `${label} сайтын ашу`,
       publicDomainHint: 'Мұның бәрі қоғамдық игілік немесе еркін лицензиялар; форматтар — txt, epub. Open Library мен Internet Archive ішінде тек public domain жүктеледі — қалған кітаптар тек жалға беріледі.',
+      readPercent: (percent) => `${percent}% оқылды`,
+      continue: 'Жалғастыру',
+      continueA11y: (title) => `${title} оқуды жалғастыру`,
+      continuePercentA11y: (title, percent) => `${title} оқуды жалғастыру, ${percent}% оқылды`
     },
     languagePicker: {
       rowA11y: (value) => `Мәтін тілі: ${value}`,
@@ -2742,6 +2779,7 @@ export const kk: TranslationSchema = {
       translateTitlesA11y: (label) => `Ереже атауларын аудару: ${label}`,
       translateTitlesLabel: 'атауларды аудару',
     },
+    emptyReply: '(бос)'
   },
   connect: {
     tokenRejected: 'Токен жарамсыз',
@@ -2778,6 +2816,9 @@ export const kk: TranslationSchema = {
       howToShare: 'Видеомен қалай бөлісуге болады',
       close: 'Жабу',
       loadingHint: 'Бұл бірнеше секунд алады',
+      videoWithSubtitles: 'Субтитрі бар бейне',
+      changeLanguage: 'Тілді өзгерту',
+      chooseLanguage: 'Тілді таңдау'
     },
     captcha: {
       title: 'Бот емес екеніңізді растаңыз',
@@ -3420,7 +3461,8 @@ export const kk: TranslationSchema = {
     explainTitle: 'Түсіндірме (AI)',
     explainReloadA11y: 'Түсіндірмені қайта сұрау',
     explainEmpty: 'Әзірге бос',
-    seekToMomentA11y: 'Бейнедегі осы сәтке өту'
+    seekToMomentA11y: 'Бейнедегі осы сәтке өту',
+    contextTranslationA11y: 'Контекстпен аударма'
   },
   themeSwitcher: {
     dark: 'Қараңғы тақырып',
@@ -3587,6 +3629,7 @@ export const kk: TranslationSchema = {
     unknown: 'Белгісіз қате',
     retry: 'Қайта көру',
     migrationFailed: 'Миграция қатесі',
+    reload: 'Қайта жүктеу'
   },
   grammarPackErrors: {
     empty: 'Бос мәтін',
@@ -3636,7 +3679,12 @@ export const kk: TranslationSchema = {
     speakOriginal: 'Бастапқы мәтінді дауыстап оқу',
     speakTranslation: 'Аударманы дауыстап оқу',
     speakAiHint: 'Жасанды интеллекттің нұсқауын дауыстап оқу',
-    durationMs: 'Сөйлеусіз индикаторды көрсету уақыты, мс'
+    durationMs: 'Сөйлеусіз индикаторды көрсету уақыты, мс',
+    afterHint: 'Кеңестен кейін',
+    afterHintClose: '✕ Жабу',
+    afterHintStudy: '‹ Үйрену',
+    afterHintKnow: 'Білемін ›',
+    afterHintA11y: (option) => `Кеңестен кейін: ${option}`
   },
   reviewCard: {
     title: 'Сіздің пікіріңіз Slova-ның өсуіне көмектеседі',
@@ -3645,5 +3693,33 @@ export const kk: TranslationSchema = {
     later: 'Кейінірек',
     laterA11y: 'Кейінірек еске салу',
     never: 'Енді көрсетпеу',
+  },
+  examplesPage: {
+    loading: 'Мысалдар жүктелуде…',
+    empty: 'Мысал жоқ',
+    emptyFor: (word) => `«${word}» үшін`,
+    swipeHint: '↕ сырғыту'
+  },
+  mediaReading: {
+    noMedia: 'Медиа таңдалмаған.',
+    toFilters: 'Сүзгілерге',
+    noText: 'Ешқандай мәтін таңдалмаған.',
+    chooseText: 'Сүзгілер бетінде мәтін таңдаңыз.',
+    goToFilters: 'Сүзгілерге өту',
+    bookInfo: (book, edition) => `Кітап ${book}, Басылым: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Аударма моделі: ${model}`,
+    enginePreparing: (model) => `«${model}» моделі қазір жұмысқа дайындалуда: жүктелуде немесе құрылғы жадында іске қосылуда. Мұнда нақты пайыз жоқ — тек «жүріп жатыр» немесе «дайын» белгілі, сондықтан шеңбер жай ғана айналады. Ол жоғалғанда модель дайын, аударма кідіріссіз жүреді. Модель интернетсіз аудару үшін керек.`,
+    engineDownloading: (model) => `Интернетсіз аудару үшін «${model}» моделінің файлдары құрылғыға жүктелуде. Пайыз нақты (қанша жүктелгені) және әр 2 секунд сайын жаңарады.`,
+    lemasTitle: 'Лемма',
+    lemasText: 'Леммалар (сөздердің бастапқы формалары) базасы дайындалуда. Соның арқасында бір сөздің әртүрлі формалары (болды, болады, болған) біреуге біріктіріледі, ал карточкалар мен сөздік дұрыс жұмыс істейді. Пайыз нақты және әр 2 секунд сайын жаңарады.',
+    dictTitle: 'Сөздік',
+    dictJa: 'Жапон мәтінін сөздерге бөлетін сөздік жүктелуде: онсыз бұл тілдегі субтитрлерді жеке сөздерге бөлу мүмкін емес.',
+    dictZh: 'Қытай мәтінін сөздерге бөлетін сөздік жүктелуде: онсыз бұл тілдегі субтитрлерді жеке сөздерге бөлу мүмкін емес.',
+    dictOther: 'Мәтінді сөздерге бөлетін сөздік жүктелуде: онсыз бұл тілдегі субтитрлерді жеке сөздерге бөлу мүмкін емес.',
+    sizeUnknown: 'Өлшемі әлі белгісіз, сондықтан пайыз жоқ.',
+    percentReal: 'Пайыз нақты және әр 2 секунд сайын жаңарады.',
+    showExplanationA11y: 'Түсіндірмені көрсету'
   }
 }

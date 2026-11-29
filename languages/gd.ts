@@ -86,7 +86,10 @@ export const gd: TranslationSchema = {
     translationLanguageLabel: 'Cànan eadar-theangachaidh (cànan a tha mi eòlach air)',
     downloadingModel: 'A\' luchdachadh sìos mhodail...',
     downloadingModelPercent: (percent) => `A' luchdachadh sìos mhodail... ${percent}%`,
-    swapLanguagesA11y: 'Atharraich na cànanan'
+    swapLanguagesA11y: 'Atharraich na cànanan',
+    learningLanguageSection: 'An cànan a tha mi ag ionnsachadh (cànan sgrùdaidh)',
+    translationLanguageSection: 'An cànan a tha fios agam (cànan eadar-theangachaidh)',
+    translationModelLoading: 'Tha am modail eadar-theangachaidh a \'luchdachadh'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const gd: TranslationSchema = {
         blurTranslation: {
           label: 'Blur na fo-thiotalan eadar-theangaichte',
           hint: 'Tha an eadar-theangachadh teacsa blurred gus an cliog thu e'
+        },
+        lemmatization: {
+          label: 'Lemmatization',
+          hint: 'Foirmean de aon fhacal (ruith, ruith, ruith): tha an popup a \'sealltainn cia mheud a tha ann, agus tha a\' sàbhaladh a \'cumail a h-uile foirm air a sgrùdadh',
+          unavailable: 'Chan eil foirmean facail ri fhaighinn ach airson Beurla agus Iapanach gu ruige seo',
+          loadFailed: 'Cha b \'urrainn dha na foirmean fhacal — a luchdachadh feuch a-rithist',
+          loading: (percent) => `A' luchdachadh foirmean facail... ${percent}%`,
+          jaIntlNote: 'Chan eil foirmean fhaclan Iapanach air an cruinneachadh ach le tokenizer an fhaclair (kuromoji) — le Intl chan eil foirmean ùra air an cur ris'
+        },
+        tokenizer: {
+          label: 'Sgaoileadh faclan',
+          hintJa: 'Tha an fhaclair kuromoji (~ 17 MB, air a luchdachadh sìos leis a \'chiad fho-thiotalan Iapanach): crìochan fhaclan nas cruinne, furigana agus foirmean fhaclan Iapanach. Tha intl air a thogail a-steach don bhrobhsair agus chan eil feum air luchdachadh sìos',
+          hintZh: 'An fhaclair pinyin-pro (~ 19 MB, air a luchdachadh sìos leis a \'chiad fo-thiotalan Sìneach): pinyin os cionn nam faclan. Tha intl air a thogail a-steach don bhrobhsair agus chan eil feum air luchdachadh sìos',
+          dict: 'Faclair',
+          intl: 'Intl (brobhsair)'
+        },
+        reading: {
+          furigana: 'Furigana',
+          pinyin: 'Pinyin',
+          hint: 'Tha an leughadh ann an litrichean beaga os cionn na fo-thiotalan faclan'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const gd: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova app gluasadach',
         caption: 'Slova air do fòn cuideachd',
-      }
+      },
+      saveTranslationError: (error) => `Dh'fhàillig an eadar-theangachadh a shàbhaladh: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'Fo-thiotalan faclan:',
@@ -1697,6 +1721,14 @@ export const gd: TranslationSchema = {
       neighbors: 'Earrannan coimhearsnachd airson co-theacsa',
       neighborsHint: 'Dè an àireamh de roinnean coimhearsnachd air gach taobh a tha air an cleachdadh mar cho-theacsa (tha feum air "Thràdh le co-theacsa"). 0  chan eil co-theacsa.',
       segmentsTitle: 'Eadar-theangachadh earrann nuair nach eil eadar-theangachadh air an t-slighe',
+    },
+    modelToast: {
+      title: 'A\' luchdachadh sìos modail eadar-theangachaidh',
+      body: 'Chan eil modail eadar-theangachaidh fo-thiotalan àbhaisteach ann airson a \'chàraid chànain seo, agus mar sin tha modail nas truime far-loidhne air a luchdachadh sìos. Chan eil seo a\' tachairt ach aon uair.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `Modail ${model}: ${percent}%`,
+      ready: (model) => `Tha am modail ${model} deiseil. Tha fo-thiotalan air an eadar-theangachadh leis.`,
+      failed: (errors) => `Cha b' urrainn don mhodal eadar-theangachaidh a luchdachadh sìos. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const gd: TranslationSchema = {
       inProgress: 'Tha eadar-theangachadh mar-thà a \'dol air adhart',
       unsupported: 'Chan eil taic aig an inneal seo (iOS 18+)',
       invalidParams: (msg) => `Paramaidean neo-dhligheach: ${msg}`
-    }
+    },
+    engineLabel: 'Inneal eadar-theangachaidh:'
   },
   appOpenReminder: {
     channelName: 'Cuimhneachain',
@@ -2116,6 +2149,10 @@ export const gd: TranslationSchema = {
       freeHint: 'Air na làraich sin bidh thu a\' luchdachadh sìos am faidhle leabhar, agus an uair sin ga fosgladh tro Slova: Open with in downloads or the Download from device button above.',
       openSiteA11y: (label) => `Làrach fosgailte ${label}`,
       publicDomainHint: 'Tha seo uile fo sheilbh phoblach no fo cheadachas an-asgaidh; cruthan  txt, epub. Tha an Leabharlann Fosgailte agus an Tasglann Eadar-lìn a \'tabhann domein poblach a-mhàin airson a luchdachadh sìos  chan eil an còrr de na leabhraichean ann ach airson an màl.',
+      readPercent: (percent) => `${percent}% air a leughadh`,
+      continue: 'Lean air adhart',
+      continueA11y: (title) => `Lean ort a 'leughadh ${title}`,
+      continuePercentA11y: (title, percent) => `Lean air adhart a 'leughadh ${title}, ${percent}% air a leughadh`
     },
     languagePicker: {
       rowA11y: (value) => `Cànan teacsa: ${value}`,
@@ -2745,6 +2782,7 @@ export const gd: TranslationSchema = {
       translateTitlesA11y: (label) => `Eadar-theangachadh ainmean riaghailtean: ${label}`,
       translateTitlesLabel: 'eadar-theangaich na h-ainmean',
     },
+    emptyReply: '(falamh)'
   },
   connect: {
     tokenRejected: 'Chan eil an t-suaicheantas freagarrach',
@@ -2781,6 +2819,9 @@ export const gd: TranslationSchema = {
       howToShare: 'Mar a roinneas tu bhidio',
       close: 'Dìreach',
       loadingHint: 'Bheir seo beagan mhionaidean',
+      videoWithSubtitles: 'Bhidio le fo-thiotalan',
+      changeLanguage: 'Atharraich cànan',
+      chooseLanguage: 'Tagh cànan'
     },
     captcha: {
       title: 'Dearbhaich nach e bot a th\' annad',
@@ -3423,7 +3464,8 @@ export const gd: TranslationSchema = {
     explainTitle: 'Mìneachadh (AI)',
     explainReloadA11y: 'Iarr an mìneachadh a-rithist',
     explainEmpty: 'Folamh airson a-nis',
-    seekToMomentA11y: 'Rach chun àm seo sa bhideo'
+    seekToMomentA11y: 'Rach chun àm seo sa bhideo',
+    contextTranslationA11y: 'Eadar-theangachadh le co-theacsa'
   },
   themeSwitcher: {
     dark: 'Cuspair dorcha',
@@ -3590,6 +3632,7 @@ export const gd: TranslationSchema = {
     unknown: 'Mearachd neo-aithnichte',
     retry: 'Feuch a-rithist',
     migrationFailed: 'Mearachd imrich',
+    reload: 'Ath-luchdachadh'
   },
   grammarPackErrors: {
     empty: 'Teacs falamh',
@@ -3639,7 +3682,12 @@ export const gd: TranslationSchema = {
     speakOriginal: 'Leugh an tùsail gu h-àrd',
     speakTranslation: 'Leugh an eadar-theangachadh gu h-àrd',
     speakAiHint: 'Leugh an AI hint gu h-àrd',
-    durationMs: 'Ùine taisbeanaidh fios gun òraid, ms'
+    durationMs: 'Ùine taisbeanaidh fios gun òraid, ms',
+    afterHint: 'Às dèidh an t-snàth',
+    afterHintClose: '✕ Dìreach',
+    afterHintStudy: '‹ Ionnsaich',
+    afterHintKnow: 'Tha fios agam ›',
+    afterHintA11y: (option) => `An dèidh an t-snàth: ${option}`
   },
   reviewCard: {
     title: 'Tha an lèirmheas agad a \'cuideachadh Slova fàs',
@@ -3648,5 +3696,33 @@ export const gd: TranslationSchema = {
     later: 'Nas fhaide air adhart',
     laterA11y: 'Cuimhnich mi nas fhaide air adhart',
     never: 'Na seall a-rithist'
+  },
+  examplesPage: {
+    loading: 'A\' luchdachadh suas eisimpleirean...',
+    empty: 'Chan eil eisimpleirean',
+    emptyFor: (word) => `airson ${word}`,
+    swipeHint: '↕ slaodadh'
+  },
+  mediaReading: {
+    noMedia: 'Chan eil meadhanan air a thaghadh.',
+    toFilters: 'Gu criomagan',
+    noText: 'Chan eil teacsa air a thaghadh.',
+    chooseText: 'Feuch an tagh thu teacsa air an duilleag sgàthan.',
+    goToFilters: 'Rach gu filtrean',
+    bookInfo: (book, edition) => `Leabhar ${book}, Deasachadh: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Modal eadar-theangachaidh: ${model}`,
+    enginePreparing: (model) => `Tha am modail ${model} a 'fàs deiseil: tha e a' luchdachadh sìos no a 'tòiseachadh ann an cuimhne an inneal. Chan eil ceud-cheud dìreach ann an seo — chan eil ach in progress no done aithnichte, agus mar sin tha an cearcall dìreach a 'tionndadh. Nuair a chailleas e, tha am modail deiseil agus bidh an eadar-theangachadh a' ruith gun stad. Tha feum air a' mhodail airson eadar-theangachadh gun an eadar-lìon.`,
+    engineDownloading: (model) => `Tha na faidhlichean modail ${model} ga luchdachadh sìos chun inneal gus an urrainn dhut eadar-theangachadh às aonais an eadar-lìon. Tha an àireamh sa cheud fìor (cuid a chaidh a luchdachadh sìos mu thràth) agus bidh e ag ùrachadh a h-uile 2 diogan.`,
+    lemasTitle: 'Lemmas',
+    lemasText: 'Tha stòr-dàta lemma (foirmean bunaiteach fhaclan) ga ullachadh. Leis, tha diofar chruthan de aon fhacal (bha, bha, a bhith) air an cruinneachadh ann an aon, gus am bi cairtean agus an fhaclair ag obair gu ceart. Tha an àireamh sa cheud fìor agus bidh e ag ùrachadh gach 2 diogan.',
+    dictTitle: 'Faclair',
+    dictJa: 'Tha faclair airson teacsa Iapanach a sgaradh ann am faclan ga luchdachadh sìos: às aonais, chan urrainnear fo-thiotalan sa chànan seo a sgaradh ann am faclan fa leth.',
+    dictZh: 'Tha faclair airson teacsa Sìneach a roinn ann am faclan ga luchdachadh sìos: às aonais, chan urrainnear fo-thiotalan sa chànan seo a roinn ann am faclan fa leth.',
+    dictOther: 'Tha faclair airson teacsa a sgaradh ann am faclan ga luchdachadh sìos: às aonais, chan urrainnear fo-thiotalan sa chànan seo a sgaradh ann am faclan fa leth.',
+    sizeUnknown: 'Chan eil an meud aithnichte fhathast, agus mar sin chan eil àireamh sa cheud ann.',
+    percentReal: 'Tha an àireamh sa cheud fìor agus bidh e ag ùrachadh gach 2 diogan.',
+    showExplanationA11y: 'Sealltainn mìneachadh'
   }
 }

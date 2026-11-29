@@ -86,7 +86,10 @@ export const eo: TranslationSchema = {
     translationLanguageLabel: 'Lingvo de traduko (lingvo kiun mi scias)',
     downloadingModel: 'Elŝutas modelon...',
     downloadingModelPercent: (percent) => `Elŝutas modelon... ${percent}%`,
-    swapLanguagesA11y: 'Interŝanĝu la lingvojn'
+    swapLanguagesA11y: 'Interŝanĝu la lingvojn',
+    learningLanguageSection: 'La lingvo, kiun mi lernas (studlingvo)',
+    translationLanguageSection: 'La lingvo, kiun mi konas (lingvo de traduko)',
+    translationModelLoading: 'La tradukmodelo ŝarĝas'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const eo: TranslationSchema = {
         blurTranslation: {
           label: 'Malklarigu la tradukitajn subtekstojn',
           hint: 'La tradukita teksto estas malklara ĝis vi alklakas ĝin'
+        },
+        lemmatization: {
+          label: 'Lemigo',
+          hint: 'Formoj de unu vorto (kuras, kuras, kuras): la ŝprucfenestro montras kiom da ili estas, kaj ŝparado konservas ĉiujn kontrolitajn formojn',
+          unavailable: 'Vortaj formoj estas nur haveblaj por la angla kaj japana ĝis nun',
+          loadFailed: 'Ne eblis ŝargi la vortformularojn — provu denove',
+          loading: (percent) => `Ŝarĝas vortajn formojn... ${percent}%`,
+          jaIntlNote: 'Japanaj vortaj formoj estas kolektitaj nur per la vortaro tokenizer (kuromoji) — kun Intl neniuj novaj formoj estas aldonitaj'
+        },
+        tokenizer: {
+          label: 'Vortsegmentacio',
+          hintJa: 'La vortaro kuromoji (~17 MB, elŝutita kun la unuaj japanaj subtekstoj): pli precizaj vortlimoj, furigana kaj japanaj vortformoj. Intl estas enkonstruita en la retumilo kaj ne bezonas elŝuti',
+          hintZh: 'La pinyin-pro-vortaro (~19 MB, elŝutita kun la unuaj ĉinaj subtekstoj): pinyin super la vortoj. Intl estas enkonstruita en la retumilo kaj ne bezonas elŝuti',
+          dict: 'Vortaro',
+          intl: 'Intl (retumilo)'
+        },
+        reading: {
+          furigana: 'Furigana',
+          pinyin: 'Pinjino',
+          hint: 'La legado en malgranda litero super la subtekstvortoj'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const eo: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova poŝtelefona programo',
         caption: 'Slova Ankaŭ en via telefono',
-      }
+      },
+      saveTranslationError: (error) => `Malsukcesis konservi la tradukon: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'Subtekstoj:',
@@ -1697,6 +1721,14 @@ export const eo: TranslationSchema = {
       neighbors: 'Najbaraj segmentoj por kunteksto',
       neighborsHint: 'Kiom da najbaraj segmentoj sur ĉiu flanko estas uzataj kiel kunteksto (necesas "Traduki kun kunteksto"). 0  neniu kunteksto.',
       segmentsTitle: 'Segmento traduko kiam la trako havas neniun tradukon',
+    },
+    modelToast: {
+      title: 'Elŝuti tradukmodelon',
+      body: 'Ne ekzistas normala traduko de subtekstoj por ĉi tiu lingva paro, do oni elŝutas pli pezan eksterretan modelon. Tio okazas nur unufoje.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `Modelo ${model}: ${percent}%`,
+      ready: (model) => `La modelo ${model} estas preta. Subtekstoj estas tradukitaj kun ĝi.`,
+      failed: (errors) => `Ne eblis elŝuti la tradukmodelon. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const eo: TranslationSchema = {
       inProgress: 'La tradukado jam estas en progreso',
       unsupported: 'Ne subtenata en ĉi tiu aparato (iOS 18+)',
       invalidParams: (msg) => `Malvalidaj parametroj: ${msg}`
-    }
+    },
+    engineLabel: 'Tradukilo:'
   },
   appOpenReminder: {
     channelName: 'Memorigiloj',
@@ -2116,6 +2149,10 @@ export const eo: TranslationSchema = {
       freeHint: 'En ĉi tiuj retejoj vi elŝutas la dosieron de la libro, tiam malfermu ĝin per Slova:  Malfermu per  en elŝutoj aŭ la butono  Elŝutu de aparato supre.',
       openSiteA11y: (label) => `Malfermita retejo ${label}`,
       publicDomainHint: 'Ĉio ĉi estas publika havaĵo aŭ liberaj licencoj; formatoj  txt, epub. Malferma Biblioteko kaj Interreta Arkivo ofertas nur publikan posedaĵon por elŝuti  la resto de la libroj tie estas nur por lui.',
+      readPercent: (percent) => `${percent}% legita`,
+      continue: 'Daŭrigu',
+      continueA11y: (title) => `Daŭrigu legi ${title}`,
+      continuePercentA11y: (title, percent) => `Daŭrigu legi ${title}, ${percent}% legi`
     },
     languagePicker: {
       rowA11y: (value) => `Teksta lingvo: ${value}`,
@@ -2745,6 +2782,7 @@ export const eo: TranslationSchema = {
       translateTitlesA11y: (label) => `Traduko de regulnomoj: ${label}`,
       translateTitlesLabel: 'traduku la nomojn',
     },
+    emptyReply: '(malplena)'
   },
   connect: {
     tokenRejected: 'Tokeno ne kongruas',
@@ -2781,6 +2819,9 @@ export const eo: TranslationSchema = {
       howToShare: 'Kiel dividi filmeton',
       close: 'Fermu',
       loadingHint: 'Tio daŭros kelkajn sekundojn',
+      videoWithSubtitles: 'Filmeto kun subtekstoj',
+      changeLanguage: 'Ŝanĝi lingvon',
+      chooseLanguage: 'Elektu lingvon'
     },
     captcha: {
       title: 'Konfirmu ke vi ne estas roboto',
@@ -3423,7 +3464,8 @@ export const eo: TranslationSchema = {
     explainTitle: 'Klarigo (AI)',
     explainReloadA11y: 'Petu klarigon denove',
     explainEmpty: 'Ĝi estas malplena',
-    seekToMomentA11y: 'Iru al ĉi tiu momento en la video'
+    seekToMomentA11y: 'Iru al ĉi tiu momento en la video',
+    contextTranslationA11y: 'Traduko kun kunteksto'
   },
   themeSwitcher: {
     dark: 'Malhela temo',
@@ -3590,6 +3632,7 @@ export const eo: TranslationSchema = {
     unknown: 'Nekonata eraro',
     retry: 'Provu denove',
     migrationFailed: 'Migrado eraro',
+    reload: 'Reŝarĝu'
   },
   grammarPackErrors: {
     empty: 'Malplena teksto',
@@ -3639,7 +3682,12 @@ export const eo: TranslationSchema = {
     speakOriginal: 'Legu la originalon laŭte',
     speakTranslation: 'Legu la tradukon laŭte',
     speakAiHint: 'Legu la AI-signon laŭte',
-    durationMs: 'Indico montras tempon sen parolado, ms'
+    durationMs: 'Indico montras tempon sen parolado, ms',
+    afterHint: 'Post la aludo',
+    afterHintClose: '✕ Proksime',
+    afterHintStudy: '\' Lernu',
+    afterHintKnow: 'Mi scias',
+    afterHintA11y: (option) => `Post la sugesto: ${option}`
   },
   reviewCard: {
     title: 'Via recenzo helpas Slova kreski',
@@ -3648,5 +3696,33 @@ export const eo: TranslationSchema = {
     later: 'Pli poste',
     laterA11y: 'Rememorigu min poste',
     never: 'Ne montru vin denove'
+  },
+  examplesPage: {
+    loading: 'Ŝarĝas ekzemplojn...',
+    empty: 'Neniu ekzemploj',
+    emptyFor: (word) => `por ${word}`,
+    swipeHint: '↕ svingi'
+  },
+  mediaReading: {
+    noMedia: 'Neniu amaskomunikilaro elektita.',
+    toFilters: 'Al filtriloj',
+    noText: 'Neniu teksto elektita.',
+    chooseText: 'Bonvolu elekti tekston sur la paĝo de filtriloj.',
+    goToFilters: 'Iru al filtriloj',
+    bookInfo: (book, edition) => `Libro ${book}, Eldono: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Tradukmodelo: ${model}`,
+    enginePreparing: (model) => `La ${model} modelo pretas: ĝi elŝutas aŭ komencas en la memoro de la aparato. Ne estas preciza procento ĉi tie — nur en progreso aŭ farita estas konata, do la cirklo simple turniĝas. Kiam ĝi malaperas, la modelo estas preta kaj la traduko funkcias sen paŭzoj. La modelo necesas por traduki sen interreto.`,
+    engineDownloading: (model) => `La ${model} modelaj dosieroj estas elŝutataj al la aparato por ke vi povu traduki sen interreto. La procento estas reala (kiel multe estas jam elŝutita) kaj ĝisdatigas ĉiujn 2 sekundojn.`,
+    lemasTitle: 'Lemoj',
+    lemasText: 'La datumbazo de lemmoj (bazformoj de vortoj) estas preparata. Per ĝi, malsamaj formoj de unu vorto (estis, estis, estu) estas grupigitaj en unu, tiel ke la kartoj kaj la vortaro funkcias ĝuste. La procento estas reala kaj ĝisdatigas ĉiun 2 sekundojn.',
+    dictTitle: 'Vortaro',
+    dictJa: 'Oni elŝutas vortaron por dividi japanan tekston en vortojn: sen ĝi, subtekstoj en ĉi tiu lingvo ne povas esti dividitaj en apartajn vortojn.',
+    dictZh: 'Oni elŝutas vortaron por disigi ĉinan tekston en vortojn: sen ĝi, subtekstoj en ĉi tiu lingvo ne povas esti disigitaj en apartajn vortojn.',
+    dictOther: 'Oni elŝutas vortaron por dividi tekston en vortojn: sen ĝi, subtekstoj en ĉi tiu lingvo ne povas esti dividitaj en apartajn vortojn.',
+    sizeUnknown: 'La grandeco ankoraŭ ne estas konata, do ne ekzistas procento.',
+    percentReal: 'La procento estas reala kaj ĝisdatigas ĉiun 2 sekundojn.',
+    showExplanationA11y: 'Montru klarigon'
   }
 }

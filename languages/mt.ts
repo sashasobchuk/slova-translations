@@ -86,7 +86,10 @@ export const mt: TranslationSchema = {
     translationLanguageLabel: 'Lingwa tat-traduzzjoni (il-lingwa li naf)',
     downloadingModel: 'Niżżel il-mudell...',
     downloadingModelPercent: (percent) => `Niżżel il-mudell... ${percent}%`,
-    swapLanguagesA11y: 'Ibdel il- lingwi'
+    swapLanguagesA11y: 'Ibdel il- lingwi',
+    learningLanguageSection: 'Il-lingwa li qed nitgħallem (il-lingwa ta\' studju)',
+    translationLanguageSection: 'Il-lingwa li naf (il-lingwa tat-traduzzjoni)',
+    translationModelLoading: 'Il-mudell tat-traduzzjoni huwa tagħbija'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const mt: TranslationSchema = {
         blurTranslation: {
           label: 'Blur is-sottotitli tradotti',
           hint: 'It-test tradott huwa mċajpra sakemm inti tikklikkja fuqha'
+        },
+        lemmatization: {
+          label: 'Lemmatizzazzjoni',
+          hint: 'Forom ta \' kelma waħda (imxi, imxi, imxi): il- popup juri kemm hemm, u s-salvataġġ iżomm il- forom kollha ċċekkjati',
+          unavailable: 'Forom tal-kelma huma disponibbli biss għall-Ingliż u l-Ġappuniż s\'issa',
+          loadFailed: 'Ma setgħetx titgħabba l-formola tal-kelma — ipprova mill-ġdid',
+          loading: (percent) => `It-tagħbija ta' forom ta' kliem... ${percent}%`,
+          jaIntlNote: 'Il-forom tal-kelma Ġappuniża jinġabru biss mit-tokenizer tad-dizzjunarju (kuromoji) — b\'Intl ma jiżdiedu l-ebda forom ġodda'
+        },
+        tokenizer: {
+          label: 'Segmentazzjoni tal-kliem',
+          hintJa: 'Id-dizzjunarju kuromoji (~ 17 MB, imniżżel bl-ewwel sottotitli Ġappuniżi): limiti ta \'kliem aktar preċiżi, furigana u forom ta\' kliem Ġappuniż. Intl hija mibnija fil-browser u teħtieġ l-ebda download',
+          hintZh: 'Id-dizzjunarju pinyin-pro (~ 19 MB, imniżżel bl-ewwel sottotitli Ċiniżi): pinyin fuq il-kliem. Intl hija mibnija fil-browser u teħtieġ l-ebda download',
+          dict: 'Dizzjunarju',
+          intl: 'Intl (brawżer)'
+        },
+        reading: {
+          furigana: 'Furiġana',
+          pinyin: 'Pinyin',
+          hint: 'Il-qari f\'ittra żgħira fuq il-kliem sottotitolu'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const mt: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova Applikazzjoni mobbli',
         caption: 'Slova fuq it-telefon tiegħek ukoll',
-      }
+      },
+      saveTranslationError: (error) => `Ma rnexxilux isalva t- traduzzjoni: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'Kelmiet sottotitolu:',
@@ -1697,6 +1721,14 @@ export const mt: TranslationSchema = {
       neighbors: 'Segmenti ġirien għall-kuntest',
       neighborsHint: 'Kemm segmenti ġirien fuq kull naħa jintużaw bħala kuntest (jeħtieġ "Ttraduċi bil-kuntest"). 0  ebda kuntest.',
       segmentsTitle: 'It-traduzzjoni segmenti meta l-track ma jkollu l-ebda traduzzjoni',
+    },
+    modelToast: {
+      title: 'Niżżel mudell ta\' traduzzjoni',
+      body: 'M\'hemm l-ebda mudell standard tat-traduzzjoni tas-sottotitli għal din il-par tal-lingwi, għalhekk qed jitniżżel mudell offline aktar tqil. Dan jiġri darba biss.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `Mudell ${model}: ${percent}%`,
+      ready: (model) => `Il-mudell ${model} huwa lest. Is-sottotitli huma tradotti miegħu.`,
+      failed: (errors) => `Ma setgħetx tniżżel il-mudell ta ' traduzzjoni. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const mt: TranslationSchema = {
       inProgress: 'It-traduzzjoni diġà għaddejja',
       unsupported: 'Mhux appoġġjat fuq dan l-apparat (iOS 18+)',
       invalidParams: (msg) => `Parametri invalidi: ${msg}`
-    }
+    },
+    engineLabel: 'Magni tat-traduzzjoni:'
   },
   appOpenReminder: {
     channelName: 'Tfakkar',
@@ -2116,6 +2149,10 @@ export const mt: TranslationSchema = {
       freeHint: 'F\'dawn is-siti inti tniżżel il-fajl tal-ktieb, imbagħad tiftaħh permezz ta\' Slova: Ftuħ b\' f\'tniżżil jew il-buttuna Tniżżel minn apparat hawn fuq.',
       openSiteA11y: (label) => `Sit miftuħ ${label}`,
       publicDomainHint: 'Dan kollu huwa d-dominju pubbliku jew liċenzji ħielsa; formati  txt, epub. Il-Librerija Miftuħa u l-Arkiv tal-Internet joffru biss dominju pubbliku għat-tniżżil  il-bqija tal-kotba hemm għall-kiri biss.',
+      readPercent: (percent) => `${percent}% taqra`,
+      continue: 'Kompli',
+      continueA11y: (title) => `Kompli aqra ${title}`,
+      continuePercentA11y: (title, percent) => `Continue reading ${title}, ${percent}% qrajt`
     },
     languagePicker: {
       rowA11y: (value) => `Lingwa tat-test: ${value}`,
@@ -2745,6 +2782,7 @@ export const mt: TranslationSchema = {
       translateTitlesA11y: (label) => `Traduzzjoni tal-ismijiet tar-regoli: ${label}`,
       translateTitlesLabel: 'ittraduċi l-ismijiet',
     },
+    emptyReply: '(vojt)'
   },
   connect: {
     tokenRejected: 'It-token ma jaqbilx',
@@ -2781,6 +2819,9 @@ export const mt: TranslationSchema = {
       howToShare: 'Kif taqsam vidjow',
       close: 'Qrib',
       loadingHint: 'Dan se jieħu ftit sekondi',
+      videoWithSubtitles: 'Vidjow bis-sottotitli',
+      changeLanguage: 'Tibdel il- lingwa',
+      chooseLanguage: 'Agħżel il-lingwa'
     },
     captcha: {
       title: 'Ikkonferma li m\'intix bot',
@@ -3423,7 +3464,8 @@ export const mt: TranslationSchema = {
     explainTitle: 'Spjegazzjoni (AI)',
     explainReloadA11y: 'Talba għal spjegazzjoni mill-ġdid',
     explainEmpty: 'Ħieles għal issa',
-    seekToMomentA11y: 'Mur għal dan il-mument fil-vidjo'
+    seekToMomentA11y: 'Mur għal dan il-mument fil-vidjo',
+    contextTranslationA11y: 'Traduzzjoni bil-kuntest'
   },
   themeSwitcher: {
     dark: 'Tema skura',
@@ -3590,6 +3632,7 @@ export const mt: TranslationSchema = {
     unknown: 'Żball mhux magħruf',
     retry: 'Ipprova mill-ġdid',
     migrationFailed: 'Żball fil-migrazzjoni',
+    reload: 'Ħaddam mill-ġdid'
   },
   grammarPackErrors: {
     empty: 'Test vojt',
@@ -3639,7 +3682,12 @@ export const mt: TranslationSchema = {
     speakOriginal: 'Aqra l-oriġinal bil-vuċi',
     speakTranslation: 'Aqra t- traduzzjoni bil- leħen',
     speakAiHint: 'Aqra l-parir tal-IA b\'leħen għoli',
-    durationMs: 'Il-ħin tal-wiri tal-indikatur mingħajr kelma, ms'
+    durationMs: 'Il-ħin tal-wiri tal-indikatur mingħajr kelma, ms',
+    afterHint: 'Wara l-gwida',
+    afterHintClose: '✕ Qrib',
+    afterHintStudy: 'Tgħallem',
+    afterHintKnow: 'Naf ›',
+    afterHintA11y: (option) => `Wara l-ħjiel: ${option}`
   },
   reviewCard: {
     title: 'Ir-reviżjoni tiegħek tgħin lil Slova tikber',
@@ -3648,5 +3696,33 @@ export const mt: TranslationSchema = {
     later: 'Iktar tard',
     laterA11y: 'Ifakkarni aktar tard',
     never: 'Ma juru mill-ġdid'
+  },
+  examplesPage: {
+    loading: 'Tgħabba eżempji...',
+    empty: 'L-ebda eżempji',
+    emptyFor: (word) => `għal ${word}`,
+    swipeHint: '↕ swipe'
+  },
+  mediaReading: {
+    noMedia: 'L-ebda medja ma ġiet magħżula.',
+    toFilters: 'Għal filtri',
+    noText: 'L-ebda test magħżul.',
+    chooseText: 'Jekk jogħġbok agħżel test fuq il-paġna tal-filtri.',
+    goToFilters: 'Mur fil- filtri',
+    bookInfo: (book, edition) => `Ktieb ${book}, Edizzjoni: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Mudell ta' traduzzjoni: ${model}`,
+    enginePreparing: (model) => `Il-mudell ${model} qed isir lest: qed jitniżżel jew jibda fil-memorja tal-apparat. M'hemm l-ebda perċentwal eżatt hawn — huwa magħruf biss in progress jew done, għalhekk iċ-ċirku sempliċement idur. Meta jisparixxi, il-mudell ikun lest u t-traduzzjoni timxi mingħajr waqfiet. Il-mudell huwa meħtieġ biex jittraduċi mingħajr l-internet.`,
+    engineDownloading: (model) => `Il-fajls tal-mudell ${model} qed jitniżżlu għall-apparat sabiex tkun tista' tittraduċi mingħajr l-internet. Il-persentaġġ huwa reali (kemm diġà tniżżel) u jiġi aġġornat kull 2 sekondi.`,
+    lemasTitle: 'Lemmi',
+    lemasText: 'Il-bażi tad-data tal-lemma (forom bażi tal-kliem) qed tiġi ppreparata. Permezz tagħha, forom differenti taʼ kelma waħda (kien, kienu, ikunu) jinġabru f\'kelma waħda, u b\'hekk il- karti u d- dizzjunarju jaħdmu sewwa. Il-persentaġġ huwa reali u jiġi aġġornat kull 2 sekondi.',
+    dictTitle: 'Dizzjunarju',
+    dictJa: 'Qiegħed jitniżżel dizzjunarju biex jinqasam it-test Ġappuniż f\'kliem: mingħajr dan, is-sottotitli f\'din il-lingwa ma jistgħux jinqasmu f\'kliem separati.',
+    dictZh: 'Qiegħed jitniżżel dizzjunarju għall-qsim tat-test Ċiniż f\'kliem: mingħajr dan, is-sottotitli f\'din il-lingwa ma jistgħux jinqasmu f\'kliem separat.',
+    dictOther: 'Qiegħed jitniżżel dizzjunarju għall-qsim tat-test f\'kliem: mingħajr dan, is-sottotitli f\'din il-lingwa ma jistgħux jinqasmu f\'kliem separat.',
+    sizeUnknown: 'Id-daqs għadu mhux magħruf, għalhekk m\'hemm l-ebda perċentwal.',
+    percentReal: 'Il-persentaġġ huwa reali u jiġi aġġornat kull 2 sekondi.',
+    showExplanationA11y: 'Ara spjegazzjoni'
   }
 }

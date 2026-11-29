@@ -90,7 +90,10 @@ export const am: TranslationSchema = {
     translationLanguageLabel: 'የትርጉም ቋንቋ (የማውቀው ቋንቋ)',
     downloadingModel: 'ሞዴሉን በመጫን ላይ…',
     downloadingModelPercent: (percent) => `ሞዴሉን በመጫን ላይ… ${percent}%`,
-    swapLanguagesA11y: 'Поміняти мови місцями'
+    swapLanguagesA11y: 'Поміняти мови місцями',
+    learningLanguageSection: 'የምማረው ቋንቋ (የመማሪያ ቋንቋ)',
+    translationLanguageSection: 'የማውቀው ቋንቋ (የትርጉም ቋንቋ)',
+    translationModelLoading: 'የትርጉም ሞዴሉ በመጫን ላይ ነው'
   },
 
   menu: {
@@ -928,6 +931,26 @@ export const am: TranslationSchema = {
         blurTranslation: {
           label: 'የተተረጎሙትን ንዑስ ርዕሶች ማደብዘዝ',
           hint: 'እርስዎ ጠቅ ድረስ የተተረጎመው ጽሁፍ ደብዛዛ ነው'
+        },
+        lemmatization: {
+          label: 'የቃል ቅርጾች ማቧደን',
+          hint: 'የአንድ ቃል ቅርጾች (run, runs, running)፦ ብቅ-ባዩ ብዛታቸውን ያሳያል፣ ሲቀመጥ ሁሉም ምልክት የተደረገባቸው ቅርጾች ይቀመጣሉ',
+          unavailable: 'የቃል ቅርጾች ለጊዜው ለእንግሊዝኛ እና ለጃፓንኛ ብቻ ናቸው',
+          loadFailed: 'የቃል ቅርጾችን መጫን አልተቻለም — እንደገና ይሞክሩ',
+          loading: (percent) => `የቃል ቅርጾች በመጫን ላይ… ${percent}%`,
+          jaIntlNote: 'የጃፓንኛ ቅርጾችን የሚሰበስበው የመዝገበ ቃላት ቶከናይዘር (kuromoji) ብቻ ነው — በIntl አዲስ ቅርጾች አይጨመሩም'
+        },
+        tokenizer: {
+          label: 'ወደ ቃላት መከፋፈል',
+          hintJa: 'የkuromoji መዝገበ ቃላት (~17 MB፣ ከመጀመሪያዎቹ የጃፓንኛ ንዑስ ርዕሶች ጋር ይወርዳል)፦ ይበልጥ ትክክለኛ የቃል ወሰኖች፣ ፉሪጋና፣ የጃፓንኛ የቃል ቅርጾች። Intl በአሳሹ ውስጥ የተሰራ ነው፣ ማውረድ አያስፈልገውም',
+          hintZh: 'የpinyin-pro መዝገበ ቃላት (~19 MB፣ ከመጀመሪያዎቹ የቻይንኛ ንዑስ ርዕሶች ጋር ይወርዳል)፦ ፒንዪን ከቃላቱ በላይ። Intl በአሳሹ ውስጥ የተሰራ ነው፣ ማውረድ አያስፈልገውም',
+          dict: 'መዝገበ ቃላት',
+          intl: 'Intl (አሳሽ)'
+        },
+        reading: {
+          furigana: 'ፉሪጋና',
+          pinyin: 'ፒንዪን',
+          hint: 'ንባቡ በትንሽ ፊደል ከንዑስ ርዕስ ቃላት በላይ'
         }
       },
       llmApi: {
@@ -988,7 +1011,8 @@ export const am: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova የሞባይል መተግበሪያ',
         caption: 'Slova በስልክዎም',
-      }
+      },
+      saveTranslationError: (error) => `ትርጉሙን ማስቀመጥ አልተቻለም: ${error}`
     },
     popup: {
       subtitleStatisticsLabel: 'የግርጌ ጽሑፍ ስታቲስቲክስ',
@@ -1502,6 +1526,14 @@ export const am: TranslationSchema = {
       neighborsHint: 'በእያንዳንዱ ጎን ስንት ጎረቤት ክፍሎች እንደ አውድ ይውላሉ («ከአውድ ጋር ተርጉም» ያስፈልጋል)። 0 — ያለ አውድ።',
       segmentsTitle: 'ትራኩ ትርጉም ከሌለው የክፍሎች ትርጉም',
     },
+    modelToast: {
+      title: 'የትርጉም ሞዴል በማውረድ ላይ',
+      body: 'ለዚህ የቋንቋ ጥንድ መደበኛ የንዑስ ርዕስ ትርጉም ሞዴል የለም፣ ስለዚህ ከበድ ያለ ከመስመር ውጭ ሞዴል እየወረደ ነው። ይህ አንድ ጊዜ ብቻ ነው።',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `ሞዴል ${model}: ${percent}%`,
+      ready: (model) => `ሞዴል ${model} ዝግጁ ነው። ንዑስ ርዕሶች በእሱ ይተረጎማሉ።`,
+      failed: (errors) => `የትርጉም ሞዴሉን ማውረድ አልተቻለም። ${errors}`
+    },
     wordPopup: {
       engineTitle: 'የትርጉም ሞተሩን ቀይር (ቅንብሮችን ይከፍታል)',
       engineOwn: 'ብጁ',
@@ -1803,7 +1835,8 @@ export const am: TranslationSchema = {
       inProgress: 'ትርጉም ቀድሞ በሂደት ላይ ነው',
       unsupported: 'በዚህ መሣሪያ ላይ አይደገፍም (iOS 18+)',
       invalidParams: (msg) => `ልክ ያልሆኑ መለኪያዎች፦ ${msg}`
-    }
+    },
+    engineLabel: 'የትርጉም ሞተር:'
   },
   appOpenReminder: {
     channelName: 'ማስታወሻዎች',
@@ -2074,6 +2107,10 @@ export const am: TranslationSchema = {
       freeHint: 'በእነዚህ ድረ-ገጾች የመጽሐፉን ፋይል ያወርዳሉ፣ ከዚያ በ Slova ይክፈቱት፦ በውርዶች ውስጥ «በመጠቀም ክፈት» ወይም ከላይ ያለው «ከመሣሪያ ጫን» ቁልፍ።',
       openSiteA11y: (label) => `ድረ-ገጹን ${label} ክፈት`,
       publicDomainHint: 'ይህ ሁሉ የህዝብ ንብረት ወይም ነጻ ፈቃድ ያለው ነው፤ ቅርጸቶቹ txt፣ epub ናቸው። በ Open Library እና Internet Archive ላይ የሚወርደው public domain ብቻ ነው — ሌሎቹ መጻሕፍት እዚያ ለኪራይ ብቻ ናቸው።',
+      readPercent: (percent) => `${percent}% ተነቧል`,
+      continue: 'ቀጥል',
+      continueA11y: (title) => `${title}ን ማንበብ ቀጥል`,
+      continuePercentA11y: (title, percent) => `${title}ን ማንበብ ቀጥል፣ ${percent}% ተነቧል`
     },
     languagePicker: {
       rowA11y: (value) => `የጽሑፍ ቋንቋ፦ ${value}`,
@@ -2703,6 +2740,7 @@ export const am: TranslationSchema = {
       translateTitlesA11y: (label) => `Переклад назв правил: ${label}`,
       translateTitlesLabel: 'перекласти назви',
     },
+    emptyReply: '(ባዶ)'
   },
   connect: {
     tokenRejected: 'Токен не підходить',
@@ -2739,6 +2777,9 @@ export const am: TranslationSchema = {
       howToShare: 'Як поділитися відео',
       close: 'Закрити',
       loadingHint: 'Це займе кілька секунд',
+      videoWithSubtitles: 'ንዑስ ርዕስ ያለው ቪዲዮ',
+      changeLanguage: 'ቋንቋ ቀይር',
+      chooseLanguage: 'ቋንቋ ምረጥ'
     },
     captcha: {
       title: 'Підтверди, що ти не бот',
@@ -3381,7 +3422,8 @@ export const am: TranslationSchema = {
     explainTitle: 'Пояснення (AI)',
     explainReloadA11y: 'Перезапитати пояснення',
     explainEmpty: 'Поки порожньо',
-    seekToMomentA11y: 'በቪዲዮው ውስጥ ወደዚህ ቅጽበት ሂድ'
+    seekToMomentA11y: 'በቪዲዮው ውስጥ ወደዚህ ቅጽበት ሂድ',
+    contextTranslationA11y: 'ትርጉም ከአውድ ጋር'
   },
   themeSwitcher: {
     dark: 'Темна тема',
@@ -3548,6 +3590,7 @@ export const am: TranslationSchema = {
     unknown: 'Невідома помилка',
     retry: 'Спробувати знову',
     migrationFailed: 'Помилка міграції',
+    reload: 'እንደገና ጫን'
   },
   grammarPackErrors: {
     empty: 'Порожній текст',
@@ -3597,7 +3640,12 @@ export const am: TranslationSchema = {
     speakOriginal: 'የመጀመሪያውን ጽሑፍ ጮክ ብለህ አንብብ',
     speakTranslation: 'ትርጉሙን ጮክ ብለህ አንብብ',
     speakAiHint: 'የ AI ፍንጭን ጮክ ብለው ያንብቡ',
-    durationMs: 'ፍንጭ ያለ ንግግር ማሳያ ጊዜ ፣ ms'
+    durationMs: 'ፍንጭ ያለ ንግግር ማሳያ ጊዜ ፣ ms',
+    afterHint: 'ከፍንጩ በኋላ',
+    afterHintClose: '✕ ዝጋ',
+    afterHintStudy: '‹ ተማር',
+    afterHintKnow: 'አውቃለሁ ›',
+    afterHintA11y: (option) => `ከፍንጩ በኋላ: ${option}`
   },
   swipeableCard: {
     nudgeSide: '← ወደ ግራ ጠረግ፦ የሚማር ቃል',
@@ -3610,5 +3658,33 @@ export const am: TranslationSchema = {
     later: 'በኋላ',
     laterA11y: 'በኋላ አስታውሰኝ',
     never: 'ዳግም አታሳይ',
+  },
+  examplesPage: {
+    loading: 'ምሳሌዎች በመጫን ላይ…',
+    empty: 'ምሳሌዎች የሉም',
+    emptyFor: (word) => `ለ«${word}»`,
+    swipeHint: '↕ ያንሸራትቱ'
+  },
+  mediaReading: {
+    noMedia: 'ምንም ሚዲያ አልተመረጠም።',
+    toFilters: 'ወደ ማጣሪያዎች',
+    noText: 'ምንም ጽሑፍ አልተመረጠም።',
+    chooseText: 'እባክዎ በማጣሪያዎች ገጽ ላይ ጽሑፍ ይምረጡ።',
+    goToFilters: 'ወደ ማጣሪያዎች ሂድ',
+    bookInfo: (book, edition) => `መጽሐፍ ${book}፣ እትም: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `የትርጉም ሞዴል: ${model}`,
+    enginePreparing: (model) => `ሞዴሉ «${model}» አሁን ለስራ እየተዘጋጀ ነው፦ እየወረደ ነው ወይም በመሣሪያው ማህደረ ትውስታ ውስጥ እየጀመረ ነው። ትክክለኛ መቶኛ እዚህ የለም — የሚታወቀው «በሂደት ላይ» ወይም «ተጠናቋል» ብቻ ነው፣ ስለዚህ ክቡ ዝም ብሎ ይሽከረከራል። ሲጠፋ ሞዴሉ ዝግጁ ነው፣ ትርጉሙም ያለ ማቋረጥ ይሄዳል። ሞዴሉ ያለ ኢንተርኔት ለመተርጎም ያስፈልጋል።`,
+    engineDownloading: (model) => `ያለ ኢንተርኔት ለመተርጎም የሞዴሉ «${model}» ፋይሎች ወደ መሣሪያው እየወረዱ ነው። መቶኛው እውነተኛ ነው (ምን ያህል እንደወረደ) እና በየ2 ሰከንዱ ይዘምናል።`,
+    lemasTitle: 'ሌማዎች',
+    lemasText: 'የሌማዎች (የቃላት መሰረታዊ ቅርጾች) የውሂብ ጎታ እየተዘጋጀ ነው። በእሱ የአንድ ቃል የተለያዩ ቅርጾች ወደ አንድ ይሰበሰባሉ፣ ካርዶቹና መዝገበ ቃላቱም በትክክል ይሰራሉ። መቶኛው እውነተኛ ነው እና በየ2 ሰከንዱ ይዘምናል።',
+    dictTitle: 'መዝገበ ቃላት',
+    dictJa: 'የጃፓንኛ ጽሑፍን ወደ ቃላት ለመከፋፈል መዝገበ ቃላት እየወረደ ነው፦ ያለ እሱ በዚህ ቋንቋ ያሉ ንዑስ ርዕሶችን ወደ ተለያዩ ቃላት መከፋፈል አይቻልም።',
+    dictZh: 'የቻይንኛ ጽሑፍን ወደ ቃላት ለመከፋፈል መዝገበ ቃላት እየወረደ ነው፦ ያለ እሱ በዚህ ቋንቋ ያሉ ንዑስ ርዕሶችን ወደ ተለያዩ ቃላት መከፋፈል አይቻልም።',
+    dictOther: 'ጽሑፍን ወደ ቃላት ለመከፋፈል መዝገበ ቃላት እየወረደ ነው፦ ያለ እሱ በዚህ ቋንቋ ያሉ ንዑስ ርዕሶችን ወደ ተለያዩ ቃላት መከፋፈል አይቻልም።',
+    sizeUnknown: 'መጠኑ ገና አይታወቅም፣ ስለዚህ መቶኛ የለም።',
+    percentReal: 'መቶኛው እውነተኛ ነው እና በየ2 ሰከንዱ ይዘምናል።',
+    showExplanationA11y: 'ማብራሪያ አሳይ'
   }
 }

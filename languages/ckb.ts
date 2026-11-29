@@ -86,7 +86,10 @@ export const ckb: TranslationSchema = {
     translationLanguageLabel: 'زمانی وەرگێڕان (ئەو زمانەی دەیزانم)',
     downloadingModel: 'داگرتنی مۆدێل...',
     downloadingModelPercent: (percent) => `داگرتنی مۆدێل... ${percent}%`,
-    swapLanguagesA11y: 'گۆڕینی زمانەکان'
+    swapLanguagesA11y: 'گۆڕینی زمانەکان',
+    learningLanguageSection: 'ئەو زمانەی کە دەیخوێنمەوە (زمانی خوێندن)',
+    translationLanguageSection: 'ئەو زمانەی کە دەیزانم (زمانەی وەرگێڕان)',
+    translationModelLoading: 'مۆدێلی وەرگێڕان بارکراوە'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const ckb: TranslationSchema = {
         blurTranslation: {
           label: 'ژێرنووسی وەرگێڕدراو بلۆر بکە',
           hint: 'دەقی وەرگێڕدراوەکە تا ئەو کاتەی لێدەکەیت نامۆ دەبێت'
+        },
+        lemmatization: {
+          label: 'لێماتیزاسیۆن',
+          hint: 'فۆرمەکانی یەک وشە (ڕێکردن، ڕێکردن، ڕێکردن): پەنجەرەکە نیشانی دەدات کە چەندیان هەن، و پاشەکەوتکردنی هەموو فۆرمەکانی پشکنراو دەهێڵێتەوە',
+          unavailable: 'فۆرمی وشە تەنها بۆ ئینگلیزی و ژاپۆنی بەردەستە تا ئێستا',
+          loadFailed: 'نەتوانرا فۆرمی وشە باربکرێت — دووبارە هەوڵبدە',
+          loading: (percent) => `بارکردنی فۆرمی وشە... ${percent}%`,
+          jaIntlNote: 'شێوەی وشەی ژاپۆنی تەنها لەلایەن توکینیزەری فەرهەنگەکەوە کۆدەکرێتەوە (kuromoji) — لەگەڵ Intl هیچ شێوازێکی نوێ زیاد ناکرێت'
+        },
+        tokenizer: {
+          label: 'دابەشکردنی وشە',
+          hintJa: 'فەرهەنگی کورۆمۆجی (~17 مێگابایت، داونلۆد کراوە لەگەڵ یەکەم ژێرنووسی ژاپۆنی): سنووری وشەی وردتر، فوریگانا و شێوەی وشەی ژاپۆنی. ئینتیل لە وێبگەڕەکەدا دروستکراوە و پێویستی بە داگرتن نییە',
+          hintZh: 'فەرهەنگی پیینین-پرۆ (~19 مێگابایت، داونلۆد کراوە لەگەڵ یەکەم ژێرنووسی چینی): پیینین لە سەرووی وشەکان. ئینتیل لە وێبگەڕەکەدا دروستکراوە و پێویستی بە داگرتن نییە',
+          dict: 'فەرهەنگ',
+          intl: 'Intl (بڕۆوسەر)'
+        },
+        reading: {
+          furigana: 'فوریگانا',
+          pinyin: 'پینیین',
+          hint: 'خوێندنەوە بە پیتی بچووک لە سەرووی وشەکانی ژێرنووس'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const ckb: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova بەرنامەی مۆبایل',
         caption: 'Slova لە مۆبایلەکەتدا',
-      }
+      },
+      saveTranslationError: (error) => `سەرکەوتوو نەبوو لە پاراستنی وەرگێڕانەکە: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'وشەی ژێرنووس:',
@@ -1697,6 +1721,14 @@ export const ckb: TranslationSchema = {
       neighbors: 'بەشە دراوسێکان بۆ چوارچێوە',
       neighborsHint: 'چەند بەشێکی دراوسێ لە هەر لایەکدا بەکاردەهێنرێت وەک کۆنتێکست (پێویستە "بە کۆنتێکست وەربگێڕێت"). 0  هیچ چوارچێوەیەک.',
       segmentsTitle: 'وەرگێڕانی بەشەکان کاتێک تراکەکە هیچ وەرگێڕانێکی نییە',
+    },
+    modelToast: {
+      title: 'داگرتنی مۆدێلی وەرگێڕان',
+      body: 'هیچ مۆدێلێکی ستاندارد بۆ وەرگێڕانی ژێرنووس بۆ ئەم جووت زمانە نییە، بۆیە مۆدێلێکی قورستر لە دەرەوەی ئۆفلاین داونلۆد دەکرێت. ئەمە تەنها یەکجار ڕوودەدات.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `مۆدێلی ${model}: ${percent}%`,
+      ready: (model) => `مۆدێلی ${model} ئامادەیە. ژێرنووسەکان لەگەڵیدا وەرگێڕدراون.`,
+      failed: (errors) => `نەیدەتوانی مۆدێلی وەرگێڕان دابەزێنیت. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const ckb: TranslationSchema = {
       inProgress: 'وەرگێڕان لە ئێستادا بەردەوامە',
       unsupported: 'لەسەر ئەم ئامێرە پشتگیری ناکرێت (iOS 18+)',
       invalidParams: (msg) => `پێوەرە هەڵەکان: ${msg}`
-    }
+    },
+    engineLabel: 'بزوێنەری وەرگێڕان:'
   },
   appOpenReminder: {
     channelName: 'بیرخستنەوە',
@@ -2116,6 +2149,10 @@ export const ckb: TranslationSchema = {
       freeHint: 'لەم ماڵپەڕانە پەڕگەی کتێبەکە داونلۆد دەکەیت، پاشان دەیکەیتەوە لە ڕێگەی Slova: Open with in downloads or the Download from device button above.',
       openSiteA11y: (label) => `ماڵپەڕی کراو ${label}`,
       publicDomainHint: 'هەموو ئەمانە کۆمەڵی گشتی یان مۆڵەتی ئازادن؛ فۆرماتەکان  txt, epub. کتێبخانەی کراوە و ئەرشیفی ئینتەرنێت تەنها کۆمەڵی گشتی بۆ داونلۆدکردن پێشکەش دەکەن  باقی کتێبەکان تەنها بۆ کرێدانن.',
+      readPercent: (percent) => `${percent}% خوێندراوەتەوە`,
+      continue: 'بەردەوامبە',
+      continueA11y: (title) => `بەردەوام بە خوێندنەوە ${title}`,
+      continuePercentA11y: (title, percent) => `بەردەوام بە خوێندنەوە ${title}، ${percent}% خوێندنەوە`
     },
     languagePicker: {
       rowA11y: (value) => `زمانی دەقەکە: ${value}`,
@@ -2745,6 +2782,7 @@ export const ckb: TranslationSchema = {
       translateTitlesA11y: (label) => `وەرگێڕانی ناوی یاسا: ${label}`,
       translateTitlesLabel: 'ناوەکان وەرگێڕە',
     },
+    emptyReply: '(خاڵە)'
   },
   connect: {
     tokenRejected: 'نیشانەکە ناگونجێت',
@@ -2781,6 +2819,9 @@ export const ckb: TranslationSchema = {
       howToShare: 'چۆنیەتی بڵاوکردنەوەی ڤیدیۆیەک',
       close: 'نزیکە',
       loadingHint: 'ئەمە چەند چرکەیەک دەخایەنێت',
+      videoWithSubtitles: 'ڤیدیۆ بە ژێرنووس',
+      changeLanguage: 'گۆڕینی زمان',
+      chooseLanguage: 'زمان هەڵبژێرە'
     },
     captcha: {
       title: 'دڵنیابە کە تۆ ڕۆبۆت نیت',
@@ -3423,7 +3464,8 @@ export const ckb: TranslationSchema = {
     explainTitle: 'ڕوونکردنەوە (AI)',
     explainReloadA11y: 'دووبارە داوای ڕوونکردنەوە بکە',
     explainEmpty: 'بۆ ئێستا بەتاڵە',
-    seekToMomentA11y: 'بڕۆ بۆ ئەم ساتە لە ڤیدیۆکە'
+    seekToMomentA11y: 'بڕۆ بۆ ئەم ساتە لە ڤیدیۆکە',
+    contextTranslationA11y: 'وەرگێڕان بە کۆنتێکست'
   },
   themeSwitcher: {
     dark: 'بابەتی تاریک',
@@ -3590,6 +3632,7 @@ export const ckb: TranslationSchema = {
     unknown: 'هەڵەی نەناسراو',
     retry: 'دووبارە هەوڵبدە',
     migrationFailed: 'هەڵەی گواستنەوە',
+    reload: 'دووبارە بارکردنەوە'
   },
   grammarPackErrors: {
     empty: 'دەقی بەتاڵ',
@@ -3639,7 +3682,12 @@ export const ckb: TranslationSchema = {
     speakOriginal: 'ڕەسەنەکە بەدەنگی بەرز بخوێنەوە',
     speakTranslation: 'وەرگێڕانەکە بەدەنگی بەرز بخوێنەوە',
     speakAiHint: 'ئاماژەی AI بەدەنگی بەرز بخوێنەوە',
-    durationMs: 'کاتی نیشاندانی ئاماژە بەبێ قسەکردن، ms'
+    durationMs: 'کاتی نیشاندانی ئاماژە بەبێ قسەکردن، ms',
+    afterHint: 'دوای ئاماژەکە',
+    afterHintClose: '✕ نزیک',
+    afterHintStudy: 'فێربە',
+    afterHintKnow: 'دەزانم ›',
+    afterHintA11y: (option) => `دوای ئاماژەکە: ${option}`
   },
   reviewCard: {
     title: 'پێداچوونەوەکەت یارمەتی Slova دەدات گەشە بکات',
@@ -3648,5 +3696,33 @@ export const ckb: TranslationSchema = {
     later: 'دواتر',
     laterA11y: 'دواتر بیردەکەمەوە',
     never: 'دیسانەوە دەرنەکەون'
+  },
+  examplesPage: {
+    loading: 'بارکردنی نموونەکان...',
+    empty: 'هیچ نموونەیەک',
+    emptyFor: (word) => `بۆ ${word}`,
+    swipeHint: '↕ سواپ بکە'
+  },
+  mediaReading: {
+    noMedia: 'هیچ میدیایەک هەڵنەبژێردراوە.',
+    toFilters: 'بۆ فلتەرەکان',
+    noText: 'هیچ دەقێک هەڵنەبژێردراوە.',
+    chooseText: 'تکایە دەقێک لە پەڕەی فلتەرەکان هەڵبژێرە.',
+    goToFilters: 'بڕۆ بۆ فلتەرەکان',
+    bookInfo: (book, edition) => `کتێب ${book}، چاپ: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `مۆدێلی وەرگێڕان: ${model}`,
+    enginePreparing: (model) => `مۆدێلی ${model} ئامادە دەبێت: داگرتن یان دەستپێکردنە لە بیرگەی ئامێرەکە. هیچ ڕێژەیەکی دیاریکراو نییە لێرە — تەنها  لەپێشدا یان  تەواو بووە زانراوە، بۆیە بازنەکە تەنها دەسوڕێتەوە. کاتێک نامێنێت، مۆدێلەکە ئامادەیە و وەرگێڕان بەبێ وەستان بەڕێوە دەچێت. مۆدێلەکە پێویستە بۆ وەرگێڕان بەبێ ئینتەرنێت.`,
+    engineDownloading: (model) => `فایلی مۆدێلی ${model} داونلۆد دەکرێت بۆ ئامێرەکە بۆ ئەوەی بتوانیت بەبێ ئینتەرنێت وەربگێڕیت. رێژەکە ڕاستەقینە (چەند جار داونلۆد کراوە) و هەموو دوو چرکەیەک نوێ دەبێتەوە.`,
+    lemasTitle: 'لێمەکان',
+    lemasText: 'داتابەیسی لێمای (فۆرمی بنەڕەتی وشەکان) ئامادە دەکرێت. لەگەڵیدا، شێوە جیاوازەکانی یەک وشە (بوو، بوون، بوون) بە یەکدا کۆدەکرێنەوە، بۆیە کاردەکان و فەرهەنگەکە بە دروستی کار دەکەن. رێژەکە ڕاستەقینە و هەر دوو چرکەیەک نوێ دەبێتەوە.',
+    dictTitle: 'فەرهەنگ',
+    dictJa: 'فەرهەنگێک بۆ دابەشکردنی دەقی ژاپۆنی بۆ وشەکان داونلۆد دەکرێت: بەبێ ئەو، ژێرنووسی ئەم زمانە ناتوانرێت دابەش بکرێت بۆ وشەی جیا.',
+    dictZh: 'فەرهەنگێک بۆ دابەشکردنی دەقی چینی بۆ وشەکان داونلۆد دەکرێت: بەبێ ئەو، ژێرنووسی ئەم زمانە ناتوانرێت دابەش بکرێت بۆ وشەی جیا.',
+    dictOther: 'فەرهەنگێک بۆ دابەشکردنی دەق بۆ وشەکان داونلۆد دەکرێت: بەبێ ئەم فەرهەنگە، ژێرنووسەکان لەم زمانەدا ناتوانن دابەشبکرێن بۆ وشەی جیا.',
+    sizeUnknown: 'قەبارەکەی هێشتا نەزانراوە، بۆیە هیچ ڕێژەیەکی نییە.',
+    percentReal: 'رێژەکە ڕاستەقینە و هەر دوو چرکەیەک نوێ دەبێتەوە.',
+    showExplanationA11y: 'ڕوونکردنەوە نیشان بدە'
   }
 }

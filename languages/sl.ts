@@ -86,7 +86,10 @@ export const sl: TranslationSchema = {
     translationLanguageLabel: 'Jezik prevoda (jezik, ki ga znam)',
     downloadingModel: 'Prenašanje modela …',
     downloadingModelPercent: (percent) => `Prenašanje modela … ${percent}%`,
-    swapLanguagesA11y: 'Zamenjaj jezika'
+    swapLanguagesA11y: 'Zamenjaj jezika',
+    learningLanguageSection: 'Jezik, ki ga se učim (jezik študija)',
+    translationLanguageSection: 'Jezik, ki ga znam (jezik prevajanja)',
+    translationModelLoading: 'Prevajalni model se naloži'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const sl: TranslationSchema = {
         blurTranslation: {
           label: 'Nejasni prevedeni podnapisi',
           hint: 'Prevedeno besedilo je zamegljen, dokler ga kliknete'
+        },
+        lemmatization: {
+          label: 'Lematizacija',
+          hint: 'Oblike ene besede (run, runs, running): pojavno okno prikazuje, koliko jih je, in shranjevanje ohranja vse preverjene oblike',
+          unavailable: 'Besedne oblike so zaenkrat na voljo samo za angleščino in japonščino',
+          loadFailed: 'Ni bilo mogoče naložiti besednih oblik — poskusite znova',
+          loading: (percent) => `Obremenitev besednih oblik ... ${percent}%`,
+          jaIntlNote: 'Japonske besedne oblike zbira le slovar tokenizer (kuromoji) — z Intl se ne dodajo nove oblike'
+        },
+        tokenizer: {
+          label: 'Segmentacija besed',
+          hintJa: 'Slovar kuromoji (~17 MB, prenesen z prvimi japonskimi podnapisi): natančnejše meje besed, furigana in japonske oblike besed. Intl je vgrajen v brskalnik in ne potrebuje prenosa',
+          hintZh: 'pinyin-pro slovar (~19 MB, prenesen z prvimi kitajskimi podnapisi): pinyin nad besedami. Intl je vgrajen v brskalnik in ne potrebuje prenosa',
+          dict: 'Slovar',
+          intl: 'Intl (pogledalnik)'
+        },
+        reading: {
+          furigana: 'Zdravo',
+          pinyin: 'Pinyin',
+          hint: 'Pisanje z majhnimi črkami nad besedami podnaslova'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const sl: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Mobilna aplikacija Slova',
         caption: 'Slova tudi v vašem telefonu',
-      }
+      },
+      saveTranslationError: (error) => `Prevod ni bil shranjen: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'Besede v podnapisih:',
@@ -1697,6 +1721,14 @@ export const sl: TranslationSchema = {
       neighbors: 'Sosednji odseki za kontekst',
       neighborsHint: 'Koliko sosednjih odsekov na vsaki strani se uporabi kot kontekst (zahteva »Prevedi s kontekstom«). 0 — brez konteksta.',
       segmentsTitle: 'Prevod odsekov, ko sled nima prevoda',
+    },
+    modelToast: {
+      title: 'Prenos modela za prevajanje',
+      body: 'Za ta jezikovni par ni standardnega modela prevoda podnapisov, zato se prenese težji offline model. To se zgodi samo enkrat.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `Model ${model}: ${percent}%`,
+      ready: (model) => `Model ${model} je pripravljen. Podnapisi so prevedeni z njim.`,
+      failed: (errors) => `Ne morem prenesti modela prevoda. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const sl: TranslationSchema = {
       inProgress: 'Prevajanje že poteka',
       unsupported: 'Ni podprto v tej napravi (iOS 18+)',
       invalidParams: (msg) => `Neveljavni parametri: ${msg}`
-    }
+    },
+    engineLabel: 'Prevajalski sistem:'
   },
   appOpenReminder: {
     channelName: 'Opomniki',
@@ -2116,6 +2149,10 @@ export const sl: TranslationSchema = {
       freeHint: 'Na teh spletnih mestih prenesete datoteko knjige, nato pa jo odprete prek Slova: »Odpri z« v prenosih ali z zgornjim gumbom »Prenesi iz naprave«.',
       openSiteA11y: (label) => `Odpri spletno mesto ${label}`,
       publicDomainHint: 'Vse to je v javni domeni ali pod prostimi licencami; oblike — txt, epub. Open Library in Internet Archive ponujata za prenos samo javno domeno — preostale knjige tam so na voljo le za izposojo.',
+      readPercent: (percent) => `${percent}% prebrano`,
+      continue: 'Nadaljuj',
+      continueA11y: (title) => `Nadaljujte z branjem ${title}`,
+      continuePercentA11y: (title, percent) => `Nadaljuj z branjem ${title}, ${percent}% prebran`
     },
     languagePicker: {
       rowA11y: (value) => `Jezik besedila: ${value}`,
@@ -2745,6 +2782,7 @@ export const sl: TranslationSchema = {
       translateTitlesA11y: (label) => `Prevod imen pravil: ${label}`,
       translateTitlesLabel: 'prevedi imena',
     },
+    emptyReply: '(prazno)'
   },
   connect: {
     tokenRejected: 'Žeton ne ustreza',
@@ -2781,6 +2819,9 @@ export const sl: TranslationSchema = {
       howToShare: 'Kako deliti videoposnetek',
       close: 'Zapri',
       loadingHint: 'To bo trajalo nekaj sekund',
+      videoWithSubtitles: 'Video s podnapisi',
+      changeLanguage: 'Spreminjanje jezika',
+      chooseLanguage: 'Izberite jezik'
     },
     captcha: {
       title: 'Potrdite, da niste robot',
@@ -3423,7 +3464,8 @@ export const sl: TranslationSchema = {
     explainTitle: 'Razlaga (AI)',
     explainReloadA11y: 'Znova zahtevaj razlago',
     explainEmpty: 'Za zdaj prazno',
-    seekToMomentA11y: 'Pojdi na ta trenutek v videu'
+    seekToMomentA11y: 'Pojdi na ta trenutek v videu',
+    contextTranslationA11y: 'Prevod s kontekstom'
   },
   themeSwitcher: {
     dark: 'Temna tema',
@@ -3590,6 +3632,7 @@ export const sl: TranslationSchema = {
     unknown: 'Neznana napaka',
     retry: 'Poskusi znova',
     migrationFailed: 'Napaka pri selitvi',
+    reload: 'Ponovno polnjenje'
   },
   grammarPackErrors: {
     empty: 'Prazno besedilo',
@@ -3639,7 +3682,12 @@ export const sl: TranslationSchema = {
     speakOriginal: 'Preberi izvirnik naglas',
     speakTranslation: 'Preberi prevod na glas',
     speakAiHint: 'Preberite namig AI na glas',
-    durationMs: 'Čas prikaza namigov brez govora, ms'
+    durationMs: 'Čas prikaza namigov brez govora, ms',
+    afterHint: 'Po namigih',
+    afterHintClose: '✕ Blizu',
+    afterHintStudy: '‹ Nauči se',
+    afterHintKnow: 'Vem ›',
+    afterHintA11y: (option) => `Po namig: ${option}`
   },
   reviewCard: {
     title: 'Vaša ocena pomaga Slova rasti',
@@ -3648,5 +3696,33 @@ export const sl: TranslationSchema = {
     later: 'Kasneje',
     laterA11y: 'Spomni me kasneje',
     never: 'Ne pokaži se več'
+  },
+  examplesPage: {
+    loading: 'Priložitev primerov ...',
+    empty: 'Brez primerov',
+    emptyFor: (word) => `za ${word}`,
+    swipeHint: '↕ potegnite'
+  },
+  mediaReading: {
+    noMedia: 'Noben medij ni izbran.',
+    toFilters: 'Za filtre',
+    noText: 'Ni izbranega besedila.',
+    chooseText: 'Prosimo, izberite besedilo na strani s filtri.',
+    goToFilters: 'Pojdite na filtre',
+    bookInfo: (book, edition) => `Knjiga ${book}, Izdaja: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Prevajalski model: ${model}`,
+    enginePreparing: (model) => `Model ${model} se pripravlja: prenese ali zažene v pomnilnik naprave. Tukaj ni natančnega odstotka — je znano samo "v teku" ali "končano", tako da se krog samo vrti. Ko izgine, je model pripravljen in prevod poteka brez prekinitev. Model je potreben za prevajanje brez interneta.`,
+    engineDownloading: (model) => `${model} datoteke modela se prenesejo v napravo, tako da lahko prevajate brez interneta. Odstotek je resničen (kakšna količina je že prenesena) in se posodobi vsaki dve sekundi.`,
+    lemasTitle: 'Leme',
+    lemasText: 'Pripravlja se zbirka podatkov o lemmah (osnovne oblike besed). Z njim so različne oblike ene besede (bil, bil, biti) združene v eno, tako da kartice in slovar delujejo pravilno. Odstotek je resničen in se posodablja vsaki dve sekundi.',
+    dictTitle: 'Slovar',
+    dictJa: 'Za prenos je slovar za razdelitev japonskega besedila v besede: brez njega podnapisi v tem jeziku ne morejo biti razdeljeni v ločene besede.',
+    dictZh: 'Za prenos je slovar za razdelitev kitajskega besedila v besede: brez njega podnapisi v tem jeziku ne morejo biti razdeljeni v ločene besede.',
+    dictOther: 'Za prenos je slovar za razdelitev besedila v besede: brez njega podnapisi v tem jeziku ne morejo biti razdeljeni v ločene besede.',
+    sizeUnknown: 'Velikost še ni znana, zato ni nobenega odstotka.',
+    percentReal: 'Odstotek je resničen in se posodablja vsaki dve sekundi.',
+    showExplanationA11y: 'Pokaži razlago'
   }
 }

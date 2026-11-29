@@ -86,7 +86,10 @@ export const lv: TranslationSchema = {
     translationLanguageLabel: 'Tulkojuma valoda ( valoda, ko es zinu)',
     downloadingModel: 'Modelis lejupielādēts...',
     downloadingModelPercent: (percent) => `Modelis lejupielādēts... ${percent}%`,
-    swapLanguagesA11y: 'Izmainīt valodu'
+    swapLanguagesA11y: 'Izmainīt valodu',
+    learningLanguageSection: 'Valoda, ko mācījos (studijas valoda)',
+    translationLanguageSection: 'Es zinu valodu (tulkošanas valoda)',
+    translationModelLoading: 'Tulkošanas modelis tiek uzpildīts'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const lv: TranslationSchema = {
         blurTranslation: {
           label: 'Neskaidri tulkoti subtitri',
           hint: 'Tulkots teksts ir neskaidrs, kamēr jūs noklikšķiniet uz to'
+        },
+        lemmatization: {
+          label: 'Lemmatizācija',
+          hint: 'Vienu vārdu formas (izslēgts, izslēgts, izslēgts): izkliedējošais rakstiņš norāda, cik daudz no tām ir, un saglabāšana saglabā visas pārbaudītās formas',
+          unavailable: 'Līdz šim vārda formas ir pieejamas tikai angļu un japāņu valodā',
+          loadFailed: 'Nav iespējams iekasēt vārdu formas —, mēģiniet vēlreiz',
+          loading: (percent) => `Vārdu formas iekraušana... ${percent}%`,
+          jaIntlNote: 'Japāņu vārdu formas savāktas tikai ar vārdnīcu tokenizatoru (kuromoji) — ar Intl nav pievienotas jaunas formas'
+        },
+        tokenizer: {
+          label: 'Vārdu segmentacija',
+          hintJa: 'Kuromoji vārdnīca (~17 MB, lejupielādēta ar pirmajiem japāņu subtitriem): precīzākas vārdu robežas, furigana un japāņu vārdu formas. Intl ir integrēts pārlūkā un nav nepieciešams lejupielādēt',
+          hintZh: 'Pinyin-pro vārdnīca (~19 MB, lejupielādēta ar pirmajiem ķīniešu subtitriem): pinyin virs vārdiem. Intl ir integrēts pārlūkā un nav nepieciešams lejupielādēt',
+          dict: 'Vārds',
+          intl: 'Intl (lūkotājs)'
+        },
+        reading: {
+          furigana: 'Furigana',
+          pinyin: 'Pinyin',
+          hint: 'Mazā burtiski rakstīts lasījums virs teksta vārdiem'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const lv: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova mobilo aplikāciju',
         caption: 'Slova uz jūsu tālruni arī',
-      }
+      },
+      saveTranslationError: (error) => `${error} Nav iespējams saglabāt tulkojumu`
     },
     sidePopup: {
       subtitlesWords: 'Subtitru vārdi:',
@@ -1697,6 +1721,14 @@ export const lv: TranslationSchema = {
       neighbors: 'Saistītie segmenti kontekstā',
       neighborsHint: 'Cik daudzie kaimiņu segmenti katrā pusē tiek izmantoti kā konteksts (vajadzīgs "Pārtulko ar kontekstu"). 0  bez konteksta.',
       segmentsTitle: 'Segmenta tulkojums, ja trasē nav tulkojuma',
+    },
+    modelToast: {
+      title: 'Tulkošanas modeļa lejupielādēšana',
+      body: 'Šai valodu pārai nav standarta subtitru tulkošanas modeļa, tāpēc tiek lejupielādēts smagāks offline modelis. Tas notiek tikai vienu reizi.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `${model} paraugs: ${percent}%`,
+      ready: (model) => `${model} modelis ir gatavs. Ar to tiek tulkoti subtitri.`,
+      failed: (errors) => `Nevar lejupielādēt tulkošanas modeli. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const lv: TranslationSchema = {
       inProgress: 'Jau notiek tulkošana',
       unsupported: 'Šī ierīce to neatbalsta (iOS 18+)',
       invalidParams: (msg) => `Neatbilstoši parametri: ${msg}`
-    }
+    },
+    engineLabel: 'Tulkošanas mehānisms:'
   },
   appOpenReminder: {
     channelName: 'Atgādinājumi',
@@ -2116,6 +2149,10 @@ export const lv: TranslationSchema = {
       freeHint: 'Šajās vietnēs jūs lejupielādējat grāmatas failu, tad atverat to, izmantojot Slova: Atver ar  lejupielādējumos vai  lejupielādē no ierīces pogu augšā.',
       openSiteA11y: (label) => `Atvērtā vietne ${label}`,
       publicDomainHint: 'Tas viss ir publiska domēna vai brīvas licences; formāti  txt, epub. Atvērtā bibliotēka un Interneta arhīvs piedāvā lejupielādēt tikai publiskās domēna grāmatas  pārējās grāmatas ir tikai iznomājamas.',
+      readPercent: (percent) => `${percent}% nolasīts`,
+      continue: 'Turpiniet',
+      continueA11y: (title) => `Turpiniet lasīt ${title}`,
+      continuePercentA11y: (title, percent) => `Turpiniet lasīt ${title}, ${percent}%`
     },
     languagePicker: {
       rowA11y: (value) => `Teksta valoda: ${value}`,
@@ -2745,6 +2782,7 @@ export const lv: TranslationSchema = {
       translateTitlesA11y: (label) => `Noteikumu nosaukumu tulkojums: ${label}`,
       translateTitlesLabel: 'tulkojiet vārdus',
     },
+    emptyReply: '(tuvs)'
   },
   connect: {
     tokenRejected: 'Marķējums neatbilst',
@@ -2781,6 +2819,9 @@ export const lv: TranslationSchema = {
       howToShare: 'Kā dalīties ar video',
       close: 'Aizvērs',
       loadingHint: 'Tas aizņems pāris sekundes',
+      videoWithSubtitles: 'Video ar subtitriem',
+      changeLanguage: 'Lauku maiņa',
+      chooseLanguage: 'Izvēlieties valodu'
     },
     captcha: {
       title: 'Apstipriniet, ka neesat bots',
@@ -3423,7 +3464,8 @@ export const lv: TranslationSchema = {
     explainTitle: 'Paskaidrojums (AI)',
     explainReloadA11y: 'Atkārtojiet paskaidrojumu',
     explainEmpty: 'Tagad tukšs',
-    seekToMomentA11y: 'Ejiet uz šo brīdi video'
+    seekToMomentA11y: 'Ejiet uz šo brīdi video',
+    contextTranslationA11y: 'Sakarā ar kontekstu'
   },
   themeSwitcher: {
     dark: 'Tumša tēma',
@@ -3590,6 +3632,7 @@ export const lv: TranslationSchema = {
     unknown: 'Nezināma kļūda',
     retry: 'Pamēģini vēlreiz',
     migrationFailed: 'Migrācijas kļūda',
+    reload: 'Pārkraušana'
   },
   grammarPackErrors: {
     empty: 'Tāds teksts',
@@ -3639,7 +3682,12 @@ export const lv: TranslationSchema = {
     speakOriginal: 'Izlasīt oriģinālu skaļi',
     speakTranslation: 'Lasīt tulkojumu skaļi',
     speakAiHint: 'Lasīt AI piezīmi skaļi',
-    durationMs: 'Hint displeja laiks bez runas, ms'
+    durationMs: 'Hint displeja laiks bez runas, ms',
+    afterHint: 'Pēc piezīmes',
+    afterHintClose: '✕ Tuvu',
+    afterHintStudy: '‹ Apmācība',
+    afterHintKnow: 'Es zinu ›',
+    afterHintA11y: (option) => `Pēc norādījuma: ${option}`
   },
   reviewCard: {
     title: 'Jūsu pārskats palīdz Slova augt',
@@ -3648,5 +3696,33 @@ export const lv: TranslationSchema = {
     later: 'Vēlāk',
     laterA11y: 'Atgādini man vēlāk',
     never: 'Vēlreiz nerunā'
+  },
+  examplesPage: {
+    loading: 'Uzlādē piemērus...',
+    empty: 'Nav piemēru',
+    emptyFor: (word) => `par ${word}`,
+    swipeHint: '↕ svīpēt'
+  },
+  mediaReading: {
+    noMedia: 'Medijs nav izvēlēts.',
+    toFilters: 'Uz filtriem',
+    noText: 'Teksts nav izvēlēts.',
+    chooseText: 'Lūdzu, izvēlieties tekstu no filtru lapas.',
+    goToFilters: 'Ejiet uz filtriem',
+    bookInfo: (book, edition) => `${book} grāmata, ${edition} izdevums`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Pārskats modelis ${model}`,
+    enginePreparing: (model) => `${model} modelis tiek gatavots: tas tiek lejupielādēts vai sākts ierīces atmiņā. Šeit nav precīza procentuālā daļa — ir zināma tikai "pārbaudāma" vai "pārbaudīta", tāpēc aplis vienkārši griežas. Kad tas izzūd, modelis ir gatavs un tulkošana notiek bez pārtraukumiem. Modelis ir vajadzīgs tulkošanai bez interneta.`,
+    engineDownloading: (model) => `${model} modeļa faili tiek lejupielādēti uz ierīci, lai jūs varētu tulkot bez interneta. Procents ir reāls (kā daudz jau ir lejupielādēts) un tiek atjaunināts ik pēc 2 sekundēm.`,
+    lemasTitle: 'Lemmas',
+    lemasText: 'Lema datu bāze (vārdu pamatformas) tiek sagatavots. Ar to vienu vārdu dažādas formas (bija, bija, būs) tiek grupētas vienā, lai kartiņas un vārdnīca darbotos pareizi. Procents ir reāls un tiek atjaunināts ik pēc 2 sekundēm.',
+    dictTitle: 'Vārds',
+    dictJa: 'Japāņu teksta sadalīšanas vārdos vārdnīca tiek lejupielādēta: bez tās šī valodas teksta apakštekstus nevar sadalīt atsevišķos vārdos.',
+    dictZh: 'Lūgums lejupielādēt vārdnīcu ķīniešu teksta sadalīšanai vārdos: bez tā šī valodas subtitrus nevar sadalīt atsevišķos vārdos.',
+    dictOther: 'Teksta sadalīšanas vārdos vārdnīca tiek lejupielādēta: bez tās šīs valodas subtitrus nevar sadalīt atsevišķos vārdos.',
+    sizeUnknown: 'Izmērs vēl nav zināms, tāpēc nav procentu.',
+    percentReal: 'Procents ir reāls un tiek atjaunināts ik pēc 2 sekundēm.',
+    showExplanationA11y: 'Paskaidrojums'
   }
 }

@@ -86,7 +86,10 @@ export const ru: TranslationSchema = {
     translationLanguageLabel: 'Язык перевода (язык, который я знаю)',
     downloadingModel: 'Загрузка модели…',
     downloadingModelPercent: (percent) => `Загрузка модели… ${percent}%`,
-    swapLanguagesA11y: 'Поменять местами языки'
+    swapLanguagesA11y: 'Поменять местами языки',
+    learningLanguageSection: 'Язык, который я изучаю (язык изучения)',
+    translationLanguageSection: 'Язык, который я знаю (язык перевода)',
+    translationModelLoading: 'Загружается модель перевода'
   },
 
   menu: {
@@ -1122,6 +1125,26 @@ export const ru: TranslationSchema = {
         blurTranslation: {
           label: 'Размыть переведенные субтитры',
           hint: 'Переведенный текст будет размытым, пока вы не нажмете на него'
+        },
+        lemmatization: {
+          label: 'Лемматизация',
+          hint: 'Однокоренные формы (run, runs, running): в попапе — их количество, при сохранении сохраняются все отмеченные формы',
+          unavailable: 'Формы слов пока есть только для английского и японского',
+          loadFailed: 'Не удалось загрузить леммы — попробуйте ещё раз',
+          loading: (percent) => `Загрузка лемм… ${percent}%`,
+          jaIntlNote: 'Японские формы собирает только словарный токенизатор (kuromoji) — с Intl новых форм не будет'
+        },
+        tokenizer: {
+          label: 'Разбиение на слова',
+          hintJa: 'Словарь kuromoji (~17 МБ, скачивается при первых японских субтитрах): более точные границы слов, фуригана, японские леммы. Intl встроен в браузер, без загрузки',
+          hintZh: 'Словарь pinyin-pro (~19 МБ, скачивается при первых китайских субтитрах): пиньинь над словами. Intl встроен в браузер, без загрузки',
+          dict: 'Словарь',
+          intl: 'Intl (браузер)'
+        },
+        reading: {
+          furigana: 'Фуригана',
+          pinyin: 'Пиньинь',
+          hint: 'Чтение мелким шрифтом над словами субтитров'
         }
       },
       llmApi: {
@@ -1166,7 +1189,8 @@ export const ru: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Мобильное приложение Slova',
         caption: 'Slova и на телефоне',
-      }
+      },
+      saveTranslationError: (error) => `Ошибка сохранения перевода: ${error}`
     },
 
     sidePopup: {
@@ -1709,6 +1733,14 @@ export const ru: TranslationSchema = {
       neighbors: 'Соседних сегментов для контекста',
       neighborsHint: 'Сколько соседних сегментов с каждой стороны идёт как контекст (нужно «Переводить с контекстом»). 0 — без контекста.',
       segmentsTitle: 'Перевод сегментов, если в треке нет перевода',
+    },
+    modelToast: {
+      title: 'Загружаю модель перевода',
+      body: 'Стандартной модели перевода субтитров для этой пары языков нет, поэтому загружаю более тяжёлую офлайн-модель. Это однократно.',
+      m2mLabel: 'M2M100 (~630 МБ)',
+      progress: (model, percent) => `Модель ${model}: ${percent}%`,
+      ready: (model) => `Модель ${model} готова. Субтитры переводятся ею.`,
+      failed: (errors) => `Не удалось загрузить модель перевода. ${errors}`
     }
   },
   translateFontSizePopup: {
@@ -1849,7 +1881,8 @@ export const ru: TranslationSchema = {
       inProgress: 'Перевод уже выполняется',
       unsupported: 'Не поддерживается на этом устройстве (iOS 18+)',
       invalidParams: (msg) => `Неверные параметры: ${msg}`
-    }
+    },
+    engineLabel: 'Движок перевода:'
   },
   appOpenReminder: {
     channelName: 'Напоминания',
@@ -2120,6 +2153,10 @@ export const ru: TranslationSchema = {
       freeHint: 'Скачайте файл книги с этих сайтов, а затем откройте через Slova: в загрузках «Открыть с помощью» либо верхняя кнопка «Скачать с устройства».',
       openSiteA11y: (label) => `Открыть сайт ${label}`,
       publicDomainHint: 'Всё это общественное достояние или свободные лицензии; форматы txt, epub. В Open Library и Internet Archive скачивается только public domain — остальные книги только напрокат.',
+      readPercent: (percent) => `Прочитано ${percent}%`,
+      continue: 'Продолжить',
+      continueA11y: (title) => `Продолжить читать ${title}`,
+      continuePercentA11y: (title, percent) => `Продолжить читать ${title}, прочитано ${percent}%`
     },
     languagePicker: {
       rowA11y: (value) => `Язык текста: ${value}`,
@@ -2749,6 +2786,7 @@ export const ru: TranslationSchema = {
       translateTitlesA11y: (label) => `Перевод имен правил: ${label}`,
       translateTitlesLabel: 'Переводить названия',
     },
+    emptyReply: '(пусто)'
   },
   connect: {
     tokenRejected: 'Токен не принят',
@@ -2785,6 +2823,9 @@ export const ru: TranslationSchema = {
       howToShare: 'Как поделиться видео',
       close: 'Закрыть',
       loadingHint: 'Это займет несколько секунд',
+      videoWithSubtitles: 'Видео с субтитрами',
+      changeLanguage: 'Сменить язык',
+      chooseLanguage: 'Выбрать язык'
     },
     captcha: {
       title: 'Докажите, что вы не бот',
@@ -3427,7 +3468,8 @@ export const ru: TranslationSchema = {
     explainTitle: 'Разбор (ИИ)',
     explainReloadA11y: 'Запросить разбор снова',
     explainEmpty: 'Пока пусто',
-    seekToMomentA11y: 'Перейти к этому моменту в видео'
+    seekToMomentA11y: 'Перейти к этому моменту в видео',
+    contextTranslationA11y: 'Перевод с контекстом'
   },
   themeSwitcher: {
     dark: 'Темная тема',
@@ -3594,6 +3636,7 @@ export const ru: TranslationSchema = {
     unknown: 'Неизвестная ошибка',
     retry: 'Попробовать снова',
     migrationFailed: 'Ошибка миграции',
+    reload: 'Перезагрузить'
   },
   grammarPackErrors: {
     empty: 'Пустой текст',
@@ -3643,7 +3686,12 @@ export const ru: TranslationSchema = {
     speakOriginal: 'Прочитай вслух оригинал',
     speakTranslation: 'Читайте перевод вслух',
     speakAiHint: 'Прочитай подсказку вслух',
-    durationMs: 'Время отображения подсказки без речи, мс'
+    durationMs: 'Время отображения подсказки без речи, мс',
+    afterHint: 'После подсказки',
+    afterHintClose: '✕ Закрыть',
+    afterHintStudy: '‹ Учить',
+    afterHintKnow: 'Знаю ›',
+    afterHintA11y: (option) => `После подсказки: ${option}`
   },
   reviewCard: {
     title: 'Ваш отзыв поможет Slova расти',
@@ -3652,5 +3700,33 @@ export const ru: TranslationSchema = {
     later: 'Позже',
     laterA11y: 'Напомнить позже',
     never: 'Больше не показывать',
+  },
+  examplesPage: {
+    loading: 'Загрузка примеров…',
+    empty: 'Примеров нет',
+    emptyFor: (word) => `для «${word}»`,
+    swipeHint: '↕ свайп'
+  },
+  mediaReading: {
+    noMedia: 'Медиа не выбрано.',
+    toFilters: 'К фильтрам',
+    noText: 'Не выбрано ни одного текста.',
+    chooseText: 'Пожалуйста, выберите текст на странице фильтров.',
+    goToFilters: 'Перейти к фильтрам',
+    bookInfo: (book, edition) => `Книга ${book}, Издание: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Модель перевода: ${model}`,
+    enginePreparing: (model) => `Модель «${model}» сейчас готовится к работе: загружается или запускается в памяти устройства. Точного процента здесь нет — известно лишь «идёт» или «готово», поэтому кружок просто крутится. Когда он исчезнет, модель готова и перевод пойдёт без пауз. Модель нужна, чтобы переводить без интернета.`,
+    engineDownloading: (model) => `На устройство загружаются файлы модели «${model}», чтобы переводить без интернета. Процент настоящий (сколько уже загружено) и обновляется каждые 2 секунды.`,
+    lemasTitle: 'Леммы',
+    lemasText: 'Готовится база лемм — начальных форм слов. Благодаря ей разные формы одного слова (был, будет, были) сводятся к одной, и карточки и словарь работают корректно. Процент настоящий и обновляется каждые 2 секунды.',
+    dictTitle: 'Словарь',
+    dictJa: 'Загружается словарь для разбиения японского текста на слова: без него субтитры на этом языке не разделить на отдельные слова.',
+    dictZh: 'Загружается словарь для разбиения китайского текста на слова: без него субтитры на этом языке не разделить на отдельные слова.',
+    dictOther: 'Загружается словарь для разбиения текста на слова: без него субтитры на этом языке не разделить на отдельные слова.',
+    sizeUnknown: 'Размер пока неизвестен, поэтому процента нет.',
+    percentReal: 'Процент настоящий и обновляется каждые 2 секунды.',
+    showExplanationA11y: 'Показать пояснение'
   }
 }

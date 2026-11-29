@@ -86,7 +86,10 @@ export const sn: TranslationSchema = {
     translationLanguageLabel: 'Mutauro wokushandura (mutauro wandinoziva)',
     downloadingModel: 'Kurodha pasi muenzaniso...',
     downloadingModelPercent: (percent) => `Kurodha pasi muenzaniso... ${percent}%`,
-    swapLanguagesA11y: 'Shandura mitauro yacho'
+    swapLanguagesA11y: 'Shandura mitauro yacho',
+    learningLanguageSection: 'Mutauro wandiri kudzidza (mutauro wandiri kudzidza)',
+    translationLanguageSection: 'Mutauro wandinoziva (mutauro wokushandura)',
+    translationModelLoading: 'Shanduro womuenzaniso iri vachizvitakudza'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const sn: TranslationSchema = {
         blurTranslation: {
           label: 'Blur rakashandurwa Subtitles',
           hint: 'The rakashandurwa rugwaro blurred kusvikira iwe baya nayo'
+        },
+        lemmatization: {
+          label: 'Kuremadza',
+          hint: 'Mafomu ezwi rimwe (kumhanya, kumhanya, kumhanya): popup inoratidza kuti mangani aripo, uye kuchengetedza kunochengeta mafomu ese akaongororwa',
+          unavailable: 'Mafomu emashoko anowanikwa chete muChirungu neJapan kusvika zvino',
+          loadFailed: 'Haikwanisi kurodha mafomu ezwi — edza zvakare',
+          loading: (percent) => `Kuisa mafomu emashoko... ${percent}%`,
+          jaIntlNote: 'Mafomu emashoko echiJapan anounganidzwa chete neduramazwi tokenizer (kuromoji) — neIntl hapana mafomu matsva anowedzerwa'
+        },
+        tokenizer: {
+          label: 'Shoko kupatsanura',
+          hintJa: 'Duramazwi re kuromoji (~ 17 MB, rakatorwa pasi nemashoko ekutanga echiJapanese): miganhu yeshoko yakanyatsojeka, furigana uye mafomu emazwi echiJapan. Intl yakavakirwa mubrowser uye haidi kurodha pasi',
+          hintZh: 'The pinyin-pro dictionary (~19 MB, downloaded with the first Chinese subtitles): pinyin pamusoro pemashoko. Intl yakavakirwa mubrowser uye haidi kurodha pasi',
+          dict: 'Duramazwi',
+          intl: 'Intl (bhurawuza)'
+        },
+        reading: {
+          furigana: 'Furigana',
+          pinyin: 'Pinyin',
+          hint: 'Kuverenga muzvinyorwa zviduku pamusoro pemashoko emashoko'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const sn: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova nharembozha',
         caption: 'Slova pafoni yakowo',
-      }
+      },
+      saveTranslationError: (error) => `Kukundikana kuchengeta shanduro: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'Mashoko emusoro wenyaya:',
@@ -1697,6 +1721,14 @@ export const sn: TranslationSchema = {
       neighbors: 'Zvikamu zvakavakidzana nokuda kwemamiriro ezvinhu',
       neighborsHint: 'Zvikamu zvingani zvakapoteredza kune rumwe rutivi zvinoshandiswa semamiriro ezvinhu (zvinoda "Dudziro nemamiriro ezvinhu"). 0  hapana mamiriro ezvinhu.',
       segmentsTitle: 'Segment shanduro kana njanji haana shanduro',
+    },
+    modelToast: {
+      title: 'Kudhanilodha muenzaniso weshanduro',
+      body: 'Hapana shanduro yemitauro yemitauro yemitauro yemitauro yemitauro yemitauro yemitauro iyi, saka shanduro yakakura isiri yepaIndaneti iri kutorwa pasi. Ikoku kunoitika kamwe bedzi.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `Muenzaniso ${model}: ${percent}%`,
+      ready: (model) => `Muenzaniso ${model} wakagadzirira. Mashoko omuzasi anoshandurwa nawo.`,
+      failed: (errors) => `Haikwanisi kudhanilodha muenzaniso wokushandura. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const sn: TranslationSchema = {
       inProgress: 'Shanduro iri kutoitwa',
       unsupported: 'Haitsigirwi pachigadzirwa ichi (iOS 18+)',
       invalidParams: (msg) => `Parameter dzisina kukodzera: ${msg}`
-    }
+    },
+    engineLabel: 'Injini yeshanduro:'
   },
   appOpenReminder: {
     channelName: 'Zviyeuchidzo',
@@ -2116,6 +2149,10 @@ export const sn: TranslationSchema = {
       freeHint: 'Panzvimbo idzi unotora faira rebhuku racho, wobva warizarura uchishandisa Slova: Open with in downloads kana kuti bhatani riri pamusoro apa rinonzi Download from device.',
       openSiteA11y: (label) => `Nzvimbo yakazaruka ${label}`,
       publicDomainHint: 'Zvose izvi ndezvevanhu vose kana kuti marezenisi akasununguka; mafomati  txt, epub. Raibhurari Yakavhurika neInternet Archive zvinopa bedzi nzvimbo yavose nokuda kwokudzikinura  mamwe mabhuku aripo nokuda kwokurenda bedzi.',
+      readPercent: (percent) => `${percent}% kurava`,
+      continue: 'Ramba',
+      continueA11y: (title) => `Ramba uchiverenga ${title}`,
+      continuePercentA11y: (title, percent) => `Ramba uchiverenga ${title}, ${percent}% verenga`
     },
     languagePicker: {
       rowA11y: (value) => `Mutauro wezvinyorwa: ${value}`,
@@ -2745,6 +2782,7 @@ export const sn: TranslationSchema = {
       translateTitlesA11y: (label) => `Shanduro yemazita emirau: ${label}`,
       translateTitlesLabel: 'kushandura mazita',
     },
+    emptyReply: '(isina chinhu)'
   },
   connect: {
     tokenRejected: 'Chiratidzo hachienderani',
@@ -2781,6 +2819,9 @@ export const sn: TranslationSchema = {
       howToShare: 'Nzira yekugovana vhidhiyo',
       close: 'Vhara',
       loadingHint: 'Ikoku kuchatora masekondi mashomanene',
+      videoWithSubtitles: 'Vhidhiyo ine subtitles',
+      changeLanguage: 'Chinja mutauro',
+      chooseLanguage: 'Sarudza mutauro'
     },
     captcha: {
       title: 'Simbisa kuti hausi bot',
@@ -3423,7 +3464,8 @@ export const sn: TranslationSchema = {
     explainTitle: 'Tsananguro (AI)',
     explainReloadA11y: 'Kumbira tsanangudzo zvakare',
     explainEmpty: 'Hapasisina pari zvino',
-    seekToMomentA11y: 'Enda kune ino nguva muvhidhiyo'
+    seekToMomentA11y: 'Enda kune ino nguva muvhidhiyo',
+    contextTranslationA11y: 'Shanduro ine mashoko akapoteredza'
   },
   themeSwitcher: {
     dark: 'Musoro wakasviba',
@@ -3590,6 +3632,7 @@ export const sn: TranslationSchema = {
     unknown: 'Chikanganiso chisingazivikanwe',
     retry: 'Edza zvakare',
     migrationFailed: 'Kukanganisa kwekutama',
+    reload: 'Reload'
   },
   grammarPackErrors: {
     empty: 'Rugwaro rusina chinhu',
@@ -3639,7 +3682,12 @@ export const sn: TranslationSchema = {
     speakOriginal: 'Verenga mashoko okutanga zvinonzwika',
     speakTranslation: 'Verenga shanduro yacho zvinonzwika',
     speakAiHint: 'Verenga zano reAI zvinonzwika',
-    durationMs: 'Kuratidza nguva pasina kutaura, ms'
+    durationMs: 'Kuratidza nguva pasina kutaura, ms',
+    afterHint: 'Pashure pokunge ndanzwisisa',
+    afterHintClose: '✕ Pedyo',
+    afterHintStudy: 'Dzidza',
+    afterHintKnow: 'Ndinoziva ›',
+    afterHintA11y: (option) => `Pashure pechiratidzo: ${option}`
   },
   reviewCard: {
     title: 'Ongororo yako inobatsira Slova kukura',
@@ -3648,5 +3696,33 @@ export const sn: TranslationSchema = {
     later: 'Gare gare',
     laterA11y: 'Ndiyeuchidze gare gare',
     never: 'Usaratidza zvakare'
+  },
+  examplesPage: {
+    loading: 'Kuisa mienzaniso...',
+    empty: 'Hapana mienzaniso',
+    emptyFor: (word) => `nokuda ${word}`,
+    swipeHint: '↕ kutsvaira'
+  },
+  mediaReading: {
+    noMedia: 'Hapana midhiya yakasarudzwa.',
+    toFilters: 'Mafirita',
+    noText: 'Hapana mashoko akasarudzwa.',
+    chooseText: 'Ndapota sarudza mashoko ari papeji refirita.',
+    goToFilters: 'Enda kumafirita',
+    bookInfo: (book, edition) => `Bhuku ${book}, Chinyorwa: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Muenzaniso wokushandura: ${model}`,
+    enginePreparing: (model) => `Iyo ${model} modhi iri kugadzirira: iri kurodha pasi kana kutanga mundangariro yechigadzirwa. Hapana muzana chaiyo pano — chete iri kuenderera mberi kana yakaitwa inozivikanwa, saka denderedzwa rinongotenderera. Apo inonyangarika, muenzaniso wacho wagadzirira uye shanduro inomhanya pasina kumbomira. Muenzaniso wacho unodiwa kushandura pasina Indaneti.`,
+    engineDownloading: (model) => `Mafaira e${model} emhando ari kudhanilodha pachigadzirwa kuitira kuti iwe ugone kushandura pasina internet. Peresenti yacho ndeyechokwadi (kuti yakawanda sei yakatorwa kare) uye inogadziridza masekondi maviri oga oga.`,
+    lemasTitle: 'Zvikanganiso',
+    lemasText: 'Dhatabhesi yelemma (mifananidzo inokosha yamashoko) iri kugadzirirwa. Nayo, zvimiro zvakasiyana-siyana zveshoko rimwe (zvakanga zviri, zvakanga zviri, zviri) zvakabatanidzwa kuva rimwe, naizvozvo makadhi neduramanzwi zvinoshanda zvakarurama. Chikamu chacho ndechechokwadi uye chinovandudzwa pamasekonzi maviri oga oga.',
+    dictTitle: 'Duramazwi',
+    dictJa: 'Duramazwi rokuparadzanisa mashoko echiJapan mumashoko riri kudhanilodha: pasina iro, zvinyorwa zviduku mumutauro uyu hazvigoni kuparadzaniswa mumashoko akaparadzana.',
+    dictZh: 'Duramazwi rokuparadzanisa mashoko echiChinese mumashoko riri kudhanilodha: pasina iro, zvinyorwa zviduku mumutauro uyu hazvigoni kuparadzaniswa mumashoko akaparadzana.',
+    dictOther: 'Duramazwi rokuparadzanisa mashoko mumashoko riri kudhanilodha: pasina iro, mashoko omuzasi mumutauro uyu haagoni kuparadzaniswa mumashoko akaparadzana.',
+    sizeUnknown: 'Kukura kwacho hakusati kwazivikanwa, naizvozvo hapana muzana.',
+    percentReal: 'Chikamu chacho ndechechokwadi uye chinovandudzwa pamasekonzi maviri oga oga.',
+    showExplanationA11y: 'Ratidza tsananguro'
   }
 }

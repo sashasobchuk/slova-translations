@@ -86,7 +86,10 @@ export const cy: TranslationSchema = {
     translationLanguageLabel: 'Iaith cyfieithu (iaith rwy\'n ei wybod)',
     downloadingModel: 'Llwytho i lawr model...',
     downloadingModelPercent: (percent) => `Llwytho i lawr model... ${percent}%`,
-    swapLanguagesA11y: 'Troi\'r ieithoedd'
+    swapLanguagesA11y: 'Troi\'r ieithoedd',
+    learningLanguageSection: 'Yr iaith rwy\'n ei ddysgu (iaith astudio)',
+    translationLanguageSection: 'Yr iaith rwy\'n ei wybod (iaith cyfieithu)',
+    translationModelLoading: 'Mae\'r model cyfieithu yn llwytho'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const cy: TranslationSchema = {
         blurTranslation: {
           label: 'Blur y isdeitlau wedi\'u cyfieithu',
           hint: 'Mae\'r testun wedi\'i gyfieithu yn blurred nes i chi glicio arno'
+        },
+        lemmatization: {
+          label: 'Lemmatization',
+          hint: 'Ffurflenni o un gair (yrru, yrru, yrru): mae\'r popup yn dangos faint sydd ganddyn nhw, ac mae arbed yn cadw\'r holl ffurflenni wedi\'u cofrestru',
+          unavailable: 'Mae ffurflenni geiriau ar gael ar gyfer Saesneg a Japaneg yn unig hyd yn hyn',
+          loadFailed: 'Ni ellid llwytho\'r ffurflenni geiriau — ceisiwch eto',
+          loading: (percent) => `Llwytho ffurflenni gair... ${percent}%`,
+          jaIntlNote: 'Mae ffurfiau geiriau Siapan yn cael eu casglu yn unig gan y tokenizer geiriadur (kuromoji) — gyda Intl dim ffurfiau newydd yn cael eu hychwanegu'
+        },
+        tokenizer: {
+          label: 'Rhannu geiriau',
+          hintJa: 'Y geiriadur kuromoji (~17 MB, wedi\'i lawrlwytho gyda\'r isdeitlau Siapan cyntaf): ffiniau geiriau mwy cywir, furigana a ffurfiau geiriau Siapan. Mae Intl wedi\'i adeiladu yn y porwr ac nid oes angen ei lawrlwytho',
+          hintZh: 'Mae\'r geiriadur pinyin-pro (~19 MB, wedi\'i lawrlwytho gyda\'r isdeitlau Tsieineaidd cyntaf): pinyin uwchben y geiriau. Mae Intl wedi\'i adeiladu yn y porwr ac nid oes angen ei lawrlwytho',
+          dict: 'Llyfrgell',
+          intl: 'Intl (y porwr)'
+        },
+        reading: {
+          furigana: 'Furigana',
+          pinyin: 'Pinyin',
+          hint: 'Y darlleniad mewn llythyren fach uwchben y geiriau is-deitl'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const cy: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova ap symudol',
         caption: 'Slova ar eich ffôn hefyd',
-      }
+      },
+      saveTranslationError: (error) => `Wedi methu â chadw'r cyfieithiad: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'geiriau is-deitl:',
@@ -1697,6 +1721,14 @@ export const cy: TranslationSchema = {
       neighbors: 'Rhannau cyfagos ar gyfer cyd-destun',
       neighborsHint: 'Faint o rannau cyfagos ar bob ochr sy\'n cael eu defnyddio fel cyd-destun (yn gofyn am "Traddodi gyda chyd-destun"). 0  dim cyd-destun.',
       segmentsTitle: 'cyfieithu segment pan nad oes cyfieithu ar y trac',
+    },
+    modelToast: {
+      title: 'Lawrlwytho model cyfieithu',
+      body: 'Nid oes model cyfieithu is-deitlau safonol ar gyfer y pâr iaith hwn, felly mae model offline mwy trwm yn cael ei lawrlwytho. Mae hyn yn digwydd dim ond unwaith.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `Model ${model}: ${percent}%`,
+      ready: (model) => `Mae'r model ${model} yn barod. Mae is-deitlau yn cael eu cyfieithu gydag ef.`,
+      failed: (errors) => `Ni ellid lawrlwytho'r model cyfieithu. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const cy: TranslationSchema = {
       inProgress: 'Mae cyfieithiad eisoes yn mynd rhagddo',
       unsupported: 'Nid yw\'n cael ei gefnogi ar y ddyfais hon (iOS 18+)',
       invalidParams: (msg) => `Paramedrau anghywir: ${msg}`
-    }
+    },
+    engineLabel: 'Peiriant cyfieithu:'
   },
   appOpenReminder: {
     channelName: 'Atgofion',
@@ -2116,6 +2149,10 @@ export const cy: TranslationSchema = {
       freeHint: 'Ar y safleoedd hyn rydych chi\'n llwytho i lawr y ffeil llyfr, ac yna\'n ei agor trwy Slova: Open with in downloads neu\'r botwm Download from device uchod.',
       openSiteA11y: (label) => `Safle agored ${label}`,
       publicDomainHint: 'Mae hyn i gyd yn eiddo cyhoeddus neu drwyddedau am ddim; fformatau  txt, epub. Mae\'r Llyfrgell Agored a\'r Archif Rhyngrwyd yn cynnig parth cyhoeddus yn unig i\'w lawrlwytho  mae\'r gweddill o\'r llyfrau yno i\'w rhentu yn unig.',
+      readPercent: (percent) => `${percent}% darllen`,
+      continue: 'Parhau',
+      continueA11y: (title) => `Parhau i ddarllen ${title}`,
+      continuePercentA11y: (title, percent) => `Parhau i ddarllen ${title}, ${percent}% darllen`
     },
     languagePicker: {
       rowA11y: (value) => `Iaith y testun: ${value}`,
@@ -2745,6 +2782,7 @@ export const cy: TranslationSchema = {
       translateTitlesA11y: (label) => `Cyfieithu enwau rheolau: ${label}`,
       translateTitlesLabel: 'cyfieithu\'r enwau',
     },
+    emptyReply: '(di bod yn wag)'
   },
   connect: {
     tokenRejected: 'Nid yw\'r tocyn yn ffitio',
@@ -2781,6 +2819,9 @@ export const cy: TranslationSchema = {
       howToShare: 'Sut i rannu fideo',
       close: 'Cludiwch',
       loadingHint: 'Bydd hyn yn cymryd ychydig eiliadau',
+      videoWithSubtitles: 'Fideo gyda isdeitlau',
+      changeLanguage: 'Newid iaith',
+      chooseLanguage: 'Dewiswch iaith'
     },
     captcha: {
       title: 'Cadarnhau nad ydych yn bot',
@@ -3423,7 +3464,8 @@ export const cy: TranslationSchema = {
     explainTitle: 'Eglurhad (AI)',
     explainReloadA11y: 'Gofynnwch am y esboniad eto',
     explainEmpty: 'Yn wag ar hyn o bryd',
-    seekToMomentA11y: 'Ewch i\'r eiliad hwn yn y fideo'
+    seekToMomentA11y: 'Ewch i\'r eiliad hwn yn y fideo',
+    contextTranslationA11y: 'Cyfieithu gyda chyd-destun'
   },
   themeSwitcher: {
     dark: 'Thema tywyll',
@@ -3590,6 +3632,7 @@ export const cy: TranslationSchema = {
     unknown: 'Camhred anhysbys',
     retry: 'Ceisiwch eto',
     migrationFailed: 'Cam symudol',
+    reload: 'Aildlwytho'
   },
   grammarPackErrors: {
     empty: 'Teitl gwag',
@@ -3639,7 +3682,12 @@ export const cy: TranslationSchema = {
     speakOriginal: 'Darllenwch y gwreiddiol yn uchel',
     speakTranslation: 'Darllenwch y cyfieithiad yn uchel',
     speakAiHint: 'Darllenwch yr awgrym AI yn uchel',
-    durationMs: 'Amser dangos awgrymiadau heb siarad, ms'
+    durationMs: 'Amser dangos awgrymiadau heb siarad, ms',
+    afterHint: 'Ar ôl yr awgrym',
+    afterHintClose: '✕ Yn agos',
+    afterHintStudy: 'Dysgu',
+    afterHintKnow: 'Rwy\'n gwybod ›',
+    afterHintA11y: (option) => `Ar ôl yr awgrym: ${option}`
   },
   reviewCard: {
     title: 'Mae eich adolygiad yn helpu Slova i dyfu',
@@ -3648,5 +3696,33 @@ export const cy: TranslationSchema = {
     later: 'Yn ddiweddarach',
     laterA11y: 'Atgoffa fi yn nes ymlaen',
     never: 'Peidiwch â dangos eto'
+  },
+  examplesPage: {
+    loading: 'Llwytho enghreifftiau...',
+    empty: 'Dim enghreifftiau',
+    emptyFor: (word) => `ar gyfer ${word}`,
+    swipeHint: '↕ swipe'
+  },
+  mediaReading: {
+    noMedia: 'Nid oes unrhyw gyfryngau wedi\'u dewis.',
+    toFilters: 'I hidlwyr',
+    noText: 'Dim testun wedi\'i ddewis.',
+    chooseText: 'Dewiswch testun ar y dudalen hidlo.',
+    goToFilters: 'Ewch at hidlwyr',
+    bookInfo: (book, edition) => `Llyfr ${book}, Cyfrif: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Model cyfieithu: ${model}`,
+    enginePreparing: (model) => `Mae'r model ${model} yn cael ei baratoi: mae'n llwytho i lawr neu'n dechrau mewn cof y ddyfais. Nid oes unrhyw ganran union yma — dim ond in progress neu done yw'n hysbys, felly mae'r cylch yn troi. Pan fydd yn diflannu, mae'r model yn barod ac mae'r cyfieithiad yn rhedeg heb orffwys. Mae angen y model i gyfieithu heb y rhyngrwyd.`,
+    engineDownloading: (model) => `Mae'r ffeiliau model ${model} yn cael eu llwytho i lawr i'r ddyfais fel y gallwch gyfieithu heb y rhyngrwyd. Mae'r canran yn wir ( faint sydd eisoes wedi'i lawrlwytho) ac mae'n cael ei ddiweddaru bob 2 eiliad.`,
+    lemasTitle: 'Lemmas',
+    lemasText: 'Mae\'r gronfa ddata lemma (formiau sylfaenol o eiriau) yn cael ei baratoi. Gyda hi, mae gwahanol ffurfiau un gair (yn, oedd, bod) yn cael eu grwpio i mewn i un, felly mae cardiau a\'r geiriadur yn gweithio\'n gywir. Mae\'r canran yn wir ac yn cael ei ddiweddaru bob 2 eiliad.',
+    dictTitle: 'Llyfrgell',
+    dictJa: 'Mae eiriol ar gyfer rhannu testun Siapan yn eiriau yn cael ei lawrlwytho: hebddo, ni ellir rhannu is-deitlau yn yr iaith hon yn eiriau ar wahân.',
+    dictZh: 'Mae llythyren ar gyfer rhannu testun Tsieineaidd yn eiriau yn cael ei lawrlwytho: hebddo, ni ellir rhannu isdeitlau yn yr iaith hon yn eiriau ar wahân.',
+    dictOther: 'Mae eiriol ar gyfer rhannu testun yn eiriau yn cael ei lawrlwytho: hebddo, ni ellir rhannu is-deitlau yn yr iaith hon yn eiriau ar wahân.',
+    sizeUnknown: 'Nid yw\'r maint yn hysbys eto, felly nid oes unrhyw ganran.',
+    percentReal: 'Mae\'r canran yn wir ac yn cael ei ddiweddaru bob 2 eiliad.',
+    showExplanationA11y: 'Dangos esboniad'
   }
 }

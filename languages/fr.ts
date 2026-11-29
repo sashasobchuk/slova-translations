@@ -92,7 +92,10 @@ export const fr: TranslationSchema = {
     translationLanguageLabel: 'Langue de traduction (langue que je connais)',
     downloadingModel: 'Téléchargement du modèle…',
     downloadingModelPercent: (percent) => `Téléchargement du modèle… ${percent} %`,
-    swapLanguagesA11y: 'Inverser les langues'
+    swapLanguagesA11y: 'Inverser les langues',
+    learningLanguageSection: 'La langue que j’apprends (langue d’étude)',
+    translationLanguageSection: 'La langue que je connais (langue de traduction)',
+    translationModelLoading: 'Le modèle de traduction se charge'
   },
 
   menu: {
@@ -1124,6 +1127,26 @@ export const fr: TranslationSchema = {
         blurTranslation: {
           label: 'Brouiller les sous-titres traduits',
           hint: 'Le texte traduit est flou jusqu\'à ce que vous cliquez dessus'
+        },
+        lemmatization: {
+          label: 'Lemmatisation',
+          hint: 'Formes d’un même mot (run, runs, running) : la fenêtre contextuelle en affiche le nombre, et l’enregistrement garde toutes les formes cochées',
+          unavailable: 'Les formes de mots ne sont pour l’instant disponibles qu’en anglais et en japonais',
+          loadFailed: 'Impossible de charger les formes de mots — réessayez',
+          loading: (percent) => `Chargement des formes de mots… ${percent}%`,
+          jaIntlNote: 'Les formes japonaises ne sont collectées que par le tokeniseur à dictionnaire (kuromoji) — avec Intl, aucune nouvelle forme n’est ajoutée'
+        },
+        tokenizer: {
+          label: 'Découpage en mots',
+          hintJa: 'Dictionnaire kuromoji (~17 Mo, téléchargé avec les premiers sous-titres japonais) : limites de mots plus précises, furigana, formes de mots japonaises. Intl est intégré au navigateur, sans téléchargement',
+          hintZh: 'Dictionnaire pinyin-pro (~19 Mo, téléchargé avec les premiers sous-titres chinois) : pinyin au-dessus des mots. Intl est intégré au navigateur, sans téléchargement',
+          dict: 'Dictionnaire',
+          intl: 'Intl (navigateur)'
+        },
+        reading: {
+          furigana: 'Furigana',
+          pinyin: 'Pinyin',
+          hint: 'La lecture en petits caractères au-dessus des mots des sous-titres'
         }
       },
       llmApi: {
@@ -1168,7 +1191,8 @@ export const fr: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Application mobile Slova',
         caption: 'Slova aussi sur téléphone',
-      }
+      },
+      saveTranslationError: (error) => `Impossible d’enregistrer la traduction : ${error}`
     },
     sidePopup: {
       subtitlesWords: 'Mots des sous-titres :',
@@ -1710,6 +1734,14 @@ export const fr: TranslationSchema = {
       neighbors: 'Segments voisins pour le contexte',
       neighborsHint: 'Combien de segments voisins de chaque côté servent de contexte (nécessite « Traduire avec le contexte »). 0 — sans contexte.',
       segmentsTitle: 'Traduction des segments si la piste n’a pas de traduction',
+    },
+    modelToast: {
+      title: 'Téléchargement d’un modèle de traduction',
+      body: 'Il n’existe pas de modèle standard de traduction des sous-titres pour cette paire de langues, un modèle hors ligne plus lourd est donc téléchargé. Cela n’arrive qu’une fois.',
+      m2mLabel: 'M2M100 (~630 Mo)',
+      progress: (model, percent) => `Modèle ${model} : ${percent}%`,
+      ready: (model) => `Le modèle ${model} est prêt. Les sous-titres sont traduits avec lui.`,
+      failed: (errors) => `Impossible de télécharger le modèle de traduction. ${errors}`
     }
   },
   translateFontSizePopup: {
@@ -1850,7 +1882,8 @@ export const fr: TranslationSchema = {
       inProgress: 'La traduction est déjà en cours',
       unsupported: 'Non pris en charge sur cet appareil (iOS 18+)',
       invalidParams: (msg) => `Paramètres non valides : ${msg}`
-    }
+    },
+    engineLabel: 'Moteur de traduction :'
   },
   appOpenReminder: {
     channelName: 'Rappels',
@@ -2121,6 +2154,10 @@ export const fr: TranslationSchema = {
       freeHint: 'Sur ces sites, téléchargez le fichier du livre, puis ouvrez-le via Slova : « Ouvrir avec » dans les téléchargements ou le bouton « Télécharger depuis l’appareil » ci-dessus.',
       openSiteA11y: (label) => `Ouvrir le site ${label}`,
       publicDomainHint: 'Tout ceci est dans le domaine public ou sous licence libre ; formats — txt, epub. Sur Open Library et Internet Archive, seul le domaine public est disponible ; le reste est en location uniquement.',
+      readPercent: (percent) => `${percent}% lu`,
+      continue: 'Continuer',
+      continueA11y: (title) => `Continuer la lecture de ${title}`,
+      continuePercentA11y: (title, percent) => `Continuer la lecture de ${title}, ${percent}% lu`
     },
     languagePicker: {
       rowA11y: (value) => `Langue du texte : ${value}`,
@@ -2750,6 +2787,7 @@ export const fr: TranslationSchema = {
       translateTitlesA11y: (label) => `Traduction des titres de règles : ${label}`,
       translateTitlesLabel: 'traduire les titres',
     },
+    emptyReply: '(vide)'
   },
   connect: {
     tokenRejected: 'Jeton invalide',
@@ -2786,6 +2824,9 @@ export const fr: TranslationSchema = {
       howToShare: 'Comment partager une vidéo',
       close: 'Fermer',
       loadingHint: 'Cela prend quelques secondes',
+      videoWithSubtitles: 'Vidéo avec sous-titres',
+      changeLanguage: 'Changer de langue',
+      chooseLanguage: 'Choisir la langue'
     },
     captcha: {
       title: 'Confirmez que vous n’êtes pas un bot',
@@ -3428,7 +3469,8 @@ export const fr: TranslationSchema = {
     explainTitle: 'Explication (IA)',
     explainReloadA11y: 'Redemander l\'Explication',
     explainEmpty: 'Vide pour l\'instant',
-    seekToMomentA11y: 'Aller à ce moment de la vidéo'
+    seekToMomentA11y: 'Aller à ce moment de la vidéo',
+    contextTranslationA11y: 'Traduction avec contexte'
   },
   themeSwitcher: {
     dark: 'Thème Sombre',
@@ -3595,6 +3637,7 @@ export const fr: TranslationSchema = {
     unknown: 'Erreur Inconnue',
     retry: 'Réessayer',
     migrationFailed: 'Erreur de Migration',
+    reload: 'Recharger'
   },
   grammarPackErrors: {
     empty: 'Texte Vide',
@@ -3644,7 +3687,12 @@ export const fr: TranslationSchema = {
     speakOriginal: 'Lire à haute voix l\'original',
     speakTranslation: 'Lire la traduction à haute voix',
     speakAiHint: 'Lire à haute voix l\'indice de l\'IA',
-    durationMs: 'Temps d\'affichage de l\'indicatif sans parole, ms'
+    durationMs: 'Temps d\'affichage de l\'indicatif sans parole, ms',
+    afterHint: 'Après l’astuce',
+    afterHintClose: '✕ Fermer',
+    afterHintStudy: '‹ Apprendre',
+    afterHintKnow: 'Je connais ›',
+    afterHintA11y: (option) => `Après l’astuce : ${option}`
   },
   reviewCard: {
     title: 'Votre avis aide Slova à grandir',
@@ -3653,5 +3701,33 @@ export const fr: TranslationSchema = {
     later: 'Plus tard',
     laterA11y: 'Me le rappeler plus tard',
     never: 'Ne plus afficher',
+  },
+  examplesPage: {
+    loading: 'Chargement des exemples…',
+    empty: 'Aucun exemple',
+    emptyFor: (word) => `pour « ${word} »`,
+    swipeHint: '↕ glisser'
+  },
+  mediaReading: {
+    noMedia: 'Aucun média sélectionné.',
+    toFilters: 'Vers les filtres',
+    noText: 'Aucun texte sélectionné.',
+    chooseText: 'Veuillez choisir un texte sur la page des filtres.',
+    goToFilters: 'Aller aux filtres',
+    bookInfo: (book, edition) => `Livre ${book}, Édition : ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Modèle de traduction : ${model}`,
+    enginePreparing: (model) => `Le modèle « ${model} » se prépare : il se télécharge ou démarre dans la mémoire de l’appareil. Il n’y a pas de pourcentage exact ici — on sait seulement « en cours » ou « terminé », c’est pourquoi le cercle tourne simplement. Quand il disparaît, le modèle est prêt et la traduction se fait sans pauses. Le modèle sert à traduire sans internet.`,
+    engineDownloading: (model) => `Les fichiers du modèle « ${model} » se téléchargent sur l’appareil pour traduire sans internet. Le pourcentage est réel (ce qui est déjà téléchargé) et se met à jour toutes les 2 secondes.`,
+    lemasTitle: 'Lemmes',
+    lemasText: 'La base des lemmes (formes de base des mots) est en préparation. Grâce à elle, les différentes formes d’un même mot (était, sera, sont) sont regroupées en une seule, et les cartes et le dictionnaire fonctionnent correctement. Le pourcentage est réel et se met à jour toutes les 2 secondes.',
+    dictTitle: 'Dictionnaire',
+    dictJa: 'Un dictionnaire pour découper le texte japonais en mots est en téléchargement : sans lui, les sous-titres dans cette langue ne peuvent pas être découpés en mots séparés.',
+    dictZh: 'Un dictionnaire pour découper le texte chinois en mots est en téléchargement : sans lui, les sous-titres dans cette langue ne peuvent pas être découpés en mots séparés.',
+    dictOther: 'Un dictionnaire pour découper le texte en mots est en téléchargement : sans lui, les sous-titres dans cette langue ne peuvent pas être découpés en mots séparés.',
+    sizeUnknown: 'La taille n’est pas encore connue, il n’y a donc pas de pourcentage.',
+    percentReal: 'Le pourcentage est réel et se met à jour toutes les 2 secondes.',
+    showExplanationA11y: 'Afficher l’explication'
   }
 }

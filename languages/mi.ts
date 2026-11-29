@@ -86,7 +86,10 @@ export const mi: TranslationSchema = {
     translationLanguageLabel: 'Te reo whakamāoritanga (te reo e mōhio ana ahau)',
     downloadingModel: 'Te tikiake tauira...',
     downloadingModelPercent: (percent) => `Te tikiake tauira... ${percent}%`,
-    swapLanguagesA11y: 'Hurihia ngā reo'
+    swapLanguagesA11y: 'Hurihia ngā reo',
+    learningLanguageSection: 'Te reo e ako ana ahau (te reo ako)',
+    translationLanguageSection: 'Te reo e mōhio ana ahau (te reo whakamāoritanga)',
+    translationModelLoading: 'Kei te utaina te tauira whakamāori'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const mi: TranslationSchema = {
         blurTranslation: {
           label: 'Whakamāramahia ngā hauraro kua whakamāoritia',
           hint: 'Ko te kuputuhi whakamāoritia he mārama tae noa ki te pāwhiri koe i te reira'
+        },
+        lemmatization: {
+          label: 'Te whakakorenga',
+          hint: 'Forms of one word (run, runs, running): the popup shows how many there are, and saving keeps all checked forms (Whakahaere, rere, rere): e whakaatu ana i te maha o reira, me te whakaora pupuri puka katoa tirohia',
+          unavailable: 'E wātea ana ngā puka kupu mō te reo Ingarihi me te reo Hapanihi anake i tēnei wā',
+          loadFailed: 'Kāore i taea te uta i ngā puka kupu — ngana anō',
+          loading: (percent) => `Te uta i ngā puka kupu... ${percent}%`,
+          jaIntlNote: 'Ko nga momo kupu Japanese ka kohia anake e te tokenizer papakupu (kuromoji) — me te Intl kaore he ahua hou e taapirihia ana'
+        },
+        tokenizer: {
+          label: 'Te wehenga kupu',
+          hintJa: 'Ko te papakupu kuromoji (~ 17 MB, i tangohia mai me nga hauraro Hapanihi tuatahi): nga rohe kupu tika ake, furigana me nga momo kupu Hapanihi. Kei te hanga-i roto i te pūtirotiro Intl me kahore hiahia tikiake',
+          hintZh: 'The pinyin-pro dictionary (~19 MB, downloaded with the first Chinese subtitles): pinyin i runga ake i nga kupu. Kei te hanga-i roto i te pūtirotiro Intl me kahore hiahia tikiake',
+          dict: 'Te papakupu',
+          intl: 'Intl (tirotiro)'
+        },
+        reading: {
+          furigana: 'Ko te Furigana',
+          pinyin: 'Ko te Pinyin',
+          hint: 'Ko te pānui i roto i te reta iti i runga ake i te kupu hauraro'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const mi: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova taupānga pūkoro',
         caption: 'Slova i runga i tou waea rawa',
-      }
+      },
+      saveTranslationError: (error) => `Kāore i taea te whakaora i te whakamāoritanga: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'Ngā kupu hauraro:',
@@ -1697,6 +1721,14 @@ export const mi: TranslationSchema = {
       neighbors: 'Nga waahanga tata mo te horopaki',
       neighborsHint: 'E hia nga waahanga tata i ia taha e whakamahia ana hei horopaki (e hiahia ana ki te "Whakawhiti me te horopaki"). 0  kahore he horopaki.',
       segmentsTitle: 'Whakamāoritanga wāhanga ina kahore he translation te ara',
+    },
+    modelToast: {
+      title: 'Tikiake i tētahi tauira whakamāoritanga',
+      body: 'Kāore he tauira whakamāoritanga hauraro paerewa mō tēnei tokorua reo, nō reira kei te tikiake i tētahi tauira ā-ipurangi taumaha ake. Kotahi noa iho tēnei.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `Tauira ${model}: ${percent}%`,
+      ready: (model) => `Kua rite te tauira ${model}. Ka whakamāoritia ngā hauraro ki a ia.`,
+      failed: (errors) => `Kāore i taea te tikiake i te tauira whakamaoritanga. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const mi: TranslationSchema = {
       inProgress: 'Kei te haere tonu te whakamāoritanga',
       unsupported: 'Kaore i te tautokohia i runga i tenei taputapu (iOS 18+)',
       invalidParams: (msg) => `Ngā tawhā hē: ${msg}`
-    }
+    },
+    engineLabel: 'Te pūkaha whakamāoritanga:'
   },
   appOpenReminder: {
     channelName: 'Ngā whakamaharatanga',
@@ -2116,6 +2149,10 @@ export const mi: TranslationSchema = {
       freeHint: 'I ēnei pae ka tikiake koe i te kōnae pukapuka, kātahi ka whakatuwheratia mā Slova: Open with in downloads or the Download from device button above.',
       openSiteA11y: (label) => `Pae tuwhera ${label}`,
       publicDomainHint: 'Ko enei katoa he rohe whanui, raihana koreutu ranei; whakatakotoranga  txt, epub. Ko te Whare Pukapuka Tuwhera me te Internet Archive anake e tuku ana i te rohe whanui mo te tango  ko te toenga o nga pukapuka kei reira ka utua noa.',
+      readPercent: (percent) => `${percent}% kua pānuihia`,
+      continue: 'Haere tonu',
+      continueA11y: (title) => `Haere tonu ki te pānui ${title}`,
+      continuePercentA11y: (title, percent) => `Continue reading ${title}, ${percent}% kua pānuihia`
     },
     languagePicker: {
       rowA11y: (value) => `Te reo kuputuhi: ${value}`,
@@ -2745,6 +2782,7 @@ export const mi: TranslationSchema = {
       translateTitlesA11y: (label) => `Whakamāoritanga o ngā ingoa ture: ${label}`,
       translateTitlesLabel: 'whakamāori i ngā ingoa',
     },
+    emptyReply: '(ngaro)'
   },
   connect: {
     tokenRejected: 'Kāore te tohu e ōrite ana',
@@ -2781,6 +2819,9 @@ export const mi: TranslationSchema = {
       howToShare: 'Me pēhea te tohatoha i tētahi ataata',
       close: 'Whakamutua',
       loadingHint: 'He torutoru hēkona pea te roa o tēnei',
+      videoWithSubtitles: 'Video ki te hauraro',
+      changeLanguage: 'Hurihia te reo',
+      chooseLanguage: 'Kōwhiria te reo'
     },
     captcha: {
       title: 'Whakaū mai ehara koe i te karetao',
@@ -3423,7 +3464,8 @@ export const mi: TranslationSchema = {
     explainTitle: 'Whakamāramatanga (AI)',
     explainReloadA11y: 'Tonoa anō te whakamārama',
     explainEmpty: 'Kāore he mea ināianei',
-    seekToMomentA11y: 'Haere ki tēnei wā i roto i te ataata'
+    seekToMomentA11y: 'Haere ki tēnei wā i roto i te ataata',
+    contextTranslationA11y: 'Te whakamāoritanga me te horopaki'
   },
   themeSwitcher: {
     dark: 'Kaupapa pouri',
@@ -3590,6 +3632,7 @@ export const mi: TranslationSchema = {
     unknown: 'Hapa kāore i mōhiotia',
     retry: 'Whakamātauria anō',
     migrationFailed: 'Hapa whakawhitinga',
+    reload: 'Whakahoki anō'
   },
   grammarPackErrors: {
     empty: 'He kuputuhi kau',
@@ -3639,7 +3682,12 @@ export const mi: TranslationSchema = {
     speakOriginal: 'Pānuihia te tuhinga taketake',
     speakTranslation: 'Pānuihia te whakamaoritanga ki te reo nui',
     speakAiHint: 'Pānuihia te tohu AI ki te reo nui',
-    durationMs: 'Te wa whakaatu tohu me te kore korero, ms'
+    durationMs: 'Te wa whakaatu tohu me te kore korero, ms',
+    afterHint: 'I muri i te tohu',
+    afterHintClose: '✕ Kua tata',
+    afterHintStudy: 'Ko te ako',
+    afterHintKnow: 'E mohio ana ahau ›',
+    afterHintA11y: (option) => `I muri i te tohu: ${option}`
   },
   reviewCard: {
     title: 'Ka āwhina tō arotake i te Slova ki te tipu',
@@ -3648,5 +3696,33 @@ export const mi: TranslationSchema = {
     later: 'I muri mai',
     laterA11y: 'Whakamaumahara mai ki ahau i muri mai',
     never: 'Kaua e whakaatu ano'
+  },
+  examplesPage: {
+    loading: 'Kei te utaina ngā tauira...',
+    empty: 'Kāore he tauira',
+    emptyFor: (word) => `mō ${word}`,
+    swipeHint: '↕ whakatere'
+  },
+  mediaReading: {
+    noMedia: 'Kāore he pāpāho i kōwhiria.',
+    toFilters: 'Ki ngā tātari',
+    noText: 'Kaore he kuputuhi i tohua.',
+    chooseText: 'Tēnā whiriwhiri i tētahi kuputuhi i te whārangi tātari.',
+    goToFilters: 'Haere ki ngā tātari',
+    bookInfo: (book, edition) => `Pukapuka ${book}, Putanga: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Tauira whakamāoritanga: ${model}`,
+    enginePreparing: (model) => `Kei te rite te tauira ${model}: kei te tango, kei te tiimata ranei i te mahara o te taputapu. Kāore he ōrau tika i konei — e mōhiotia ana ko  kei te haere tonu, ko  kua oti rānei, nō reira ka huri noa te porohita. Ina ngaro, kua rite te tauira, ā, ka rere te whakamāoritanga me te kore e tū. E hiahiatia ana te tauira hei whakamaori i waho o te ipurangi.`,
+    engineDownloading: (model) => `Kei te tikiake ngā kōnae tauira ${model} ki te pūrere kia taea ai e koe te whakamāori me te kore ipurangi. Ko te ōrau he tūturu (he aha te nui kua tīkina) me te whakahou i ia 2 hēkona.`,
+    lemasTitle: 'Ngā rerenga',
+    lemasText: 'Kei te whakahaeretia te pātengi raraunga lemma (nga momo taketake o nga kupu). Ki a ia, ka whakarōpūhia ngā momo rerekē o te kupu kotahi (was, were, be) ki te kotahi, kia tika ai te mahi a ngā kāri me te papakupu. He tūturu te ōrau, ā, ka whakahoutia ia 2 hēkona.',
+    dictTitle: 'Te papakupu',
+    dictJa: 'Kei te tikiake te papakupu hei wehe i te kuputuhi Hapanihi ki nga kupu: ki te kore, kaore e taea te wehe i nga hauraro i roto i tenei reo ki nga kupu motuhake.',
+    dictZh: 'Kei te tikiake te papakupu hei wehe i te kuputuhi Hainamana ki nga kupu: ki te kore, kaore e taea te wehe i nga hauraro i roto i tenei reo ki nga kupu motuhake.',
+    dictOther: 'Kei te tikiake te papakupu hei wehewehe i te kuputuhi ki nga kupu: ki te kore, kaore e taea te wehe i nga hauraro i roto i tenei reo ki nga kupu motuhake.',
+    sizeUnknown: 'Kāore i te mōhiotia te rahi, nō reira kāore he ōrau.',
+    percentReal: 'He tūturu te ōrau, ā, ka whakahoutia ia 2 hēkona.',
+    showExplanationA11y: 'Whakaaturia te whakamārama'
   }
 }

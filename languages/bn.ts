@@ -92,7 +92,10 @@ export const bn: TranslationSchema = {
     translationLanguageLabel: 'অনানুবাদের ভাষা (যে ভাষা আমি জানি)',
     downloadingModel: 'মডেল ডাউনলোড হচ্ছে…',
     downloadingModelPercent: (percent) => `মডেল ডাউনলোড হচ্ছে… ${percent}%`,
-    swapLanguagesA11y: 'ভাষা দুটি অদলবদল করুন'
+    swapLanguagesA11y: 'ভাষা দুটি অদলবদল করুন',
+    learningLanguageSection: 'যে ভাষা আমি শিখছি (শেখার ভাষা)',
+    translationLanguageSection: 'যে ভাষা আমি জানি (অনুবাদের ভাষা)',
+    translationModelLoading: 'অনুবাদ মডেল লোড হচ্ছে'
   },
 
   menu: {
@@ -1123,6 +1126,26 @@ export const bn: TranslationSchema = {
         blurTranslation: {
           label: 'অনুবাদ সাবটাইটেল অস্পষ্ট করুন',
           hint: 'আপনি এটি ক্লিক না হওয়া পর্যন্ত অনুবাদ টেক্সট অস্পষ্ট হয়'
+        },
+        lemmatization: {
+          label: 'শব্দরূপ একত্রীকরণ',
+          hint: 'একটি শব্দের রূপ (run, runs, running): পপআপে তাদের সংখ্যা দেখায়, সংরক্ষণ করলে সব চিহ্নিত রূপ সংরক্ষিত হয়',
+          unavailable: 'শব্দরূপ আপাতত শুধু ইংরেজি ও জাপানির জন্য আছে',
+          loadFailed: 'শব্দরূপ লোড করা যায়নি — আবার চেষ্টা করুন',
+          loading: (percent) => `শব্দরূপ লোড হচ্ছে… ${percent}%`,
+          jaIntlNote: 'জাপানি রূপ শুধু অভিধান টোকেনাইজার (kuromoji) সংগ্রহ করে — Intl দিয়ে নতুন রূপ যোগ হবে না'
+        },
+        tokenizer: {
+          label: 'শব্দে বিভাজন',
+          hintJa: 'kuromoji অভিধান (~17 MB, প্রথম জাপানি সাবটাইটেলের সাথে ডাউনলোড হয়): আরও নির্ভুল শব্দসীমা, ফুরিগানা, জাপানি শব্দরূপ। Intl ব্রাউজারে বিল্ট-ইন, ডাউনলোড লাগে না',
+          hintZh: 'pinyin-pro অভিধান (~19 MB, প্রথম চীনা সাবটাইটেলের সাথে ডাউনলোড হয়): শব্দের উপরে পিনইন। Intl ব্রাউজারে বিল্ট-ইন, ডাউনলোড লাগে না',
+          dict: 'অভিধান',
+          intl: 'Intl (ব্রাউজার)'
+        },
+        reading: {
+          furigana: 'ফুরিগানা',
+          pinyin: 'পিনইন',
+          hint: 'সাবটাইটেলের শব্দের উপরে ছোট অক্ষরে উচ্চারণ'
         }
       },
       llmApi: {
@@ -1167,7 +1190,8 @@ export const bn: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova মোবাইল অ্যাপ',
         caption: 'Slova ফোনেও',
-      }
+      },
+      saveTranslationError: (error) => `অনুবাদ সংরক্ষণ করা যায়নি: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'সাবটাইটেল শব্দ:',
@@ -1710,6 +1734,14 @@ export const bn: TranslationSchema = {
       neighbors: 'প্রসঙ্গের জন্য পাশের অংশ',
       neighborsHint: 'প্রতি পাশে কতগুলো পাশের অংশ প্রসঙ্গ হিসেবে যাবে («প্রসঙ্গসহ অনুবাদ করুন» দরকার)। 0 — প্রসঙ্গ নেই।',
       segmentsTitle: 'ট্র্যাকে অনুবাদ না থাকলে অংশের অনুবাদ',
+    },
+    modelToast: {
+      title: 'অনুবাদ মডেল ডাউনলোড হচ্ছে',
+      body: 'এই ভাষাজোড়ার জন্য সাবটাইটেল অনুবাদের কোনো আদর্শ মডেল নেই, তাই একটি ভারী অফলাইন মডেল ডাউনলোড হচ্ছে। এটি শুধু একবারই হয়।',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `মডেল ${model}: ${percent}%`,
+      ready: (model) => `মডেল ${model} প্রস্তুত। সাবটাইটেল এটি দিয়ে অনুবাদ হচ্ছে।`,
+      failed: (errors) => `অনুবাদ মডেল ডাউনলোড করা যায়নি। ${errors}`
     }
   },
   translateFontSizePopup: {
@@ -1850,7 +1882,8 @@ export const bn: TranslationSchema = {
       inProgress: 'অনুবাদ ইতিমধ্যে চলছে',
       unsupported: 'এই ডিভাইসে সমর্থিত নয় (iOS 18+)',
       invalidParams: (msg) => `অবৈধ প্যারামিটার: ${msg}`
-    }
+    },
+    engineLabel: 'অনুবাদ ইঞ্জিন:'
   },
   appOpenReminder: {
     channelName: 'রিমাইন্ডার',
@@ -2121,6 +2154,10 @@ export const bn: TranslationSchema = {
       freeHint: 'এই ওয়েবসাইটগুলো থেকে বইয়ের ফাইল ডাউনলোড করুন, তারপর Slova-তে খুলুন: ডাউনলোডে «এর মাধ্যমে খুলুন» অথবা উপরের «ডিভাইস থেকে আপলোড করুন» বোতাম ব্যবহার করুন।',
       openSiteA11y: (label) => `ওয়েবসাইট ${label} খুলুন`,
       publicDomainHint: 'এগুলো সবই পাবলিক ডোমেইন বা মুক্ত লাইসেন্সের; ফরম্যাট — txt, epub। Open Library ও Internet Archive-এ শুধু পাবলিক ডোমেইন বই ডাউনলোড করা যায় — বাকি বই সেখানে শুধু ভাড়া পাওয়া যায়।',
+      readPercent: (percent) => `${percent}% পড়া হয়েছে`,
+      continue: 'চালিয়ে যান',
+      continueA11y: (title) => `${title} পড়া চালিয়ে যান`,
+      continuePercentA11y: (title, percent) => `${title} পড়া চালিয়ে যান, ${percent}% পড়া হয়েছে`
     },
     languagePicker: {
       rowA11y: (value) => `লেখার ভাষা: ${value}`,
@@ -2750,6 +2787,7 @@ export const bn: TranslationSchema = {
       translateTitlesA11y: (label) => `নিয়মের নাম অনুবাদ: ${label}`,
       translateTitlesLabel: 'নাম অনুবাদ করুন',
     },
+    emptyReply: '(খালি)'
   },
   connect: {
     tokenRejected: 'টোকেনটি উপযুক্ত নয়',
@@ -2786,6 +2824,9 @@ export const bn: TranslationSchema = {
       howToShare: 'ভিডিও কীভাবে শেয়ার করবেন',
       close: 'বন্ধ করুন',
       loadingHint: 'এতে কয়েক সেকেন্ড সময় লাগবে',
+      videoWithSubtitles: 'সাবটাইটেলসহ ভিডিও',
+      changeLanguage: 'ভাষা পরিবর্তন করুন',
+      chooseLanguage: 'ভাষা বেছে নিন'
     },
     captcha: {
       title: 'নিশ্চিত করুন যে আপনি বট নন',
@@ -3428,7 +3469,8 @@ export const bn: TranslationSchema = {
     explainTitle: 'ব্যাখ্যা (AI)',
     explainReloadA11y: 'ব্যাখ্যা আবার জিজ্ঞাসা করুন',
     explainEmpty: 'এখনও খালি',
-    seekToMomentA11y: 'ভিডিওর এই মুহূর্তে যান'
+    seekToMomentA11y: 'ভিডিওর এই মুহূর্তে যান',
+    contextTranslationA11y: 'প্রসঙ্গসহ অনুবাদ'
   },
   themeSwitcher: {
     dark: 'গাঢ় থিম',
@@ -3595,6 +3637,7 @@ export const bn: TranslationSchema = {
     unknown: 'অজানা ত্রুটি',
     retry: 'আবার চেষ্টা করুন',
     migrationFailed: 'মাইগ্রেশনের ত্রুটি',
+    reload: 'আবার লোড করুন'
   },
   grammarPackErrors: {
     empty: 'লেখা খালি',
@@ -3644,7 +3687,12 @@ export const bn: TranslationSchema = {
     speakOriginal: 'মূলটি জোরে জোরে পড়ুন',
     speakTranslation: 'উচ্চস্বরে অনুবাদটি পড়ুন',
     speakAiHint: 'এআই ইঙ্গিত উচ্চস্বরে পড়ুন',
-    durationMs: 'স্পিচ ছাড়াই ইঙ্গিত প্রদর্শনের সময়, ms'
+    durationMs: 'স্পিচ ছাড়াই ইঙ্গিত প্রদর্শনের সময়, ms',
+    afterHint: 'ইঙ্গিতের পরে',
+    afterHintClose: '✕ বন্ধ করুন',
+    afterHintStudy: '‹ শিখুন',
+    afterHintKnow: 'জানি ›',
+    afterHintA11y: (option) => `ইঙ্গিতের পরে: ${option}`
   },
   reviewCard: {
     title: 'আপনার রিভিউ Slova-কে বড় হতে সাহায্য করে',
@@ -3653,5 +3701,33 @@ export const bn: TranslationSchema = {
     later: 'পরে',
     laterA11y: 'পরে মনে করিয়ে দিন',
     never: 'আর দেখাবেন না',
+  },
+  examplesPage: {
+    loading: 'উদাহরণ লোড হচ্ছে…',
+    empty: 'কোনো উদাহরণ নেই',
+    emptyFor: (word) => `«${word}»-এর জন্য`,
+    swipeHint: '↕ সোয়াইপ'
+  },
+  mediaReading: {
+    noMedia: 'কোনো মিডিয়া নির্বাচিত হয়নি।',
+    toFilters: 'ফিল্টারে',
+    noText: 'কোনো লেখা নির্বাচিত হয়নি।',
+    chooseText: 'অনুগ্রহ করে ফিল্টার পৃষ্ঠায় একটি লেখা বেছে নিন।',
+    goToFilters: 'ফিল্টারে যান',
+    bookInfo: (book, edition) => `বই ${book}, সংস্করণ: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `অনুবাদ মডেল: ${model}`,
+    enginePreparing: (model) => `«${model}» মডেলটি এখন কাজের জন্য প্রস্তুত হচ্ছে: ডাউনলোড হচ্ছে বা ডিভাইসের মেমরিতে চালু হচ্ছে। এখানে সঠিক শতাংশ নেই — শুধু «চলছে» বা «সম্পন্ন» জানা যায়, তাই বৃত্তটি শুধু ঘোরে। এটি মিলিয়ে গেলে মডেল প্রস্তুত এবং অনুবাদ বিরতি ছাড়াই চলবে। ইন্টারনেট ছাড়া অনুবাদ করতে মডেলটি দরকার।`,
+    engineDownloading: (model) => `ইন্টারনেট ছাড়া অনুবাদের জন্য «${model}» মডেলের ফাইল ডিভাইসে ডাউনলোড হচ্ছে। শতাংশটি আসল (কতটা ডাউনলোড হয়েছে) এবং প্রতি 2 সেকেন্ডে হালনাগাদ হয়।`,
+    lemasTitle: 'লেমা',
+    lemasText: 'লেমার (শব্দের মূল রূপ) ডেটাবেস প্রস্তুত হচ্ছে। এর ফলে একটি শব্দের বিভিন্ন রূপ (ছিল, আছে, থাকবে) একটিতে মিলে যায়, আর কার্ড ও অভিধান ঠিকভাবে কাজ করে। শতাংশটি আসল এবং প্রতি 2 সেকেন্ডে হালনাগাদ হয়।',
+    dictTitle: 'অভিধান',
+    dictJa: 'জাপানি লেখাকে শব্দে ভাগ করার অভিধান ডাউনলোড হচ্ছে: এটি ছাড়া এই ভাষার সাবটাইটেলকে আলাদা শব্দে ভাগ করা যায় না।',
+    dictZh: 'চীনা লেখাকে শব্দে ভাগ করার অভিধান ডাউনলোড হচ্ছে: এটি ছাড়া এই ভাষার সাবটাইটেলকে আলাদা শব্দে ভাগ করা যায় না।',
+    dictOther: 'লেখাকে শব্দে ভাগ করার অভিধান ডাউনলোড হচ্ছে: এটি ছাড়া এই ভাষার সাবটাইটেলকে আলাদা শব্দে ভাগ করা যায় না।',
+    sizeUnknown: 'আকার এখনও জানা নেই, তাই শতাংশ নেই।',
+    percentReal: 'শতাংশটি আসল এবং প্রতি 2 সেকেন্ডে হালনাগাদ হয়।',
+    showExplanationA11y: 'ব্যাখ্যা দেখান'
   }
 }

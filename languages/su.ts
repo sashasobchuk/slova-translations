@@ -86,7 +86,10 @@ export const su: TranslationSchema = {
     translationLanguageLabel: 'Basa panarjamahan (basa anu kuring terang)',
     downloadingModel: 'Ngundeur modél...',
     downloadingModelPercent: (percent) => `Ngundeur modél... ${percent}%`,
-    swapLanguagesA11y: 'Ganti basa'
+    swapLanguagesA11y: 'Ganti basa',
+    learningLanguageSection: 'Basa nu keur diajar (basa diajar)',
+    translationLanguageSection: 'Bahasa anu kuring terang (basa tarjamahan)',
+    translationModelLoading: 'Modél panarjamahan keur dimuat'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const su: TranslationSchema = {
         blurTranslation: {
           label: 'Blur tarjamah subjudul',
           hint: 'Téks nu ditarjamahkeun blurred nepi ka anjeun klik eta'
+        },
+        lemmatization: {
+          label: 'Lématisasi',
+          hint: 'Wangun hiji kecap (ngajalankeun, ngajalankeun, ngajalankeun): popup nembongkeun sabaraha aya, sarta nyimpen ngajaga sagala bentuk dipariksa',
+          unavailable: 'Formulir kecap ngan sadia pikeun basa Inggris jeung Jepang nepi ka ayeuna',
+          loadFailed: 'Teu bisa ngamuat bentuk kecap — coba deui',
+          loading: (percent) => `Loading bentuk kecap ... ${percent}%`,
+          jaIntlNote: 'Bentuk kecap Jepang dikumpulkeun ngan ku kamus tokenizer (kuromoji) — kalawan Intl no bentuk anyar anu ditambahkeun'
+        },
+        tokenizer: {
+          label: 'Segmentasi kecap',
+          hintJa: 'Kamus kuromoji (~17 MB, diunduh sareng subjudul Jepang anu munggaran): wates kecap anu langkung akurat, furigana sareng bentuk kecap Jepang. Intl diwangun kana panyungsi jeung teu kudu ngundeur',
+          hintZh: 'Kamus pinyin-pro (~19 MB, diunduh sareng terjemahan Cina anu munggaran): pinyin di luhur kecap. Intl diwangun kana panyungsi jeung teu kudu ngundeur',
+          dict: 'Kamus',
+          intl: 'Intl (browser)'
+        },
+        reading: {
+          furigana: 'Kelengkeng',
+          pinyin: 'Pinyin',
+          hint: 'Bacaan dina hurup leutik di luhur kecap subjudul'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const su: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova aplikasi mobile',
         caption: 'Slova dina telepon Anjeun teuing',
-      }
+      },
+      saveTranslationError: (error) => `Gagal pikeun nyimpen tarjamahan: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'Kecap subjudul:',
@@ -1697,6 +1721,14 @@ export const su: TranslationSchema = {
       neighbors: 'Segmen tatangga pikeun konteks',
       neighborsHint: 'Sabaraha bagéan tatangga dina unggal sisi anu dipaké salaku konteks (merlukeun "Translate with context"). 0  euweuh konteks.',
       segmentsTitle: 'Segmen panarjamahan lamun lagu teu boga panarjamahan',
+    },
+    modelToast: {
+      title: 'Ngundeur modél tarjamahan',
+      body: 'Teu aya modél tarjamahan subtitle standar pikeun pasangan basa ieu, jadi modél offline nu leuwih beurat keur diundeur. Ieu kajadian ngan sakali.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `Modél ${model}: ${percent}%`,
+      ready: (model) => `Model ${model} geus siap. Subtitle ditarjamahkeun jeung eta.`,
+      failed: (errors) => `Teu bisa ngundeur model panarjamahan. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const su: TranslationSchema = {
       inProgress: 'Tarjamahan geus lumangsung',
       unsupported: 'Teu dirojong dina alat ieu (iOS 18+)',
       invalidParams: (msg) => `Parameter anu teu valid: ${msg}`
-    }
+    },
+    engineLabel: 'Mesin panarjamahan:'
   },
   appOpenReminder: {
     channelName: 'Panginget',
@@ -2116,6 +2149,10 @@ export const su: TranslationSchema = {
       freeHint: 'Dina situs ieu Anjeun ngundeur file buku, teras muka eta ngaliwatan Slova: Buka jeung  di undeuran atawa Download ti alat tombol di luhur.',
       openSiteA11y: (label) => `Situs nu kabuka ${label}`,
       publicDomainHint: 'Sadaya ieu domain umum atawa lisénsi bébas; format  txt, epub. Open Library jeung Internet Archive ngan nyadiakeun domain umum pikeun diundeur  sésana buku aya pikeun nyewa wungkul.',
+      readPercent: (percent) => `${percent}% dibaca`,
+      continue: 'Neruskeun',
+      continueA11y: (title) => `Teras maca ${title}`,
+      continuePercentA11y: (title, percent) => `Continue reading ${title}, ${percent}% dibaca`
     },
     languagePicker: {
       rowA11y: (value) => `Basa téks: ${value}`,
@@ -2745,6 +2782,7 @@ export const su: TranslationSchema = {
       translateTitlesA11y: (label) => `Tarjamahan ngaran aturan: ${label}`,
       translateTitlesLabel: 'narjamahkeun ngaran',
     },
+    emptyReply: '(kosong)'
   },
   connect: {
     tokenRejected: 'Token henteu cocog',
@@ -2781,6 +2819,9 @@ export const su: TranslationSchema = {
       howToShare: 'Kumaha pikeun ngabagikeun video',
       close: 'Tutup',
       loadingHint: 'Ieu bakal nyandak sababaraha detik',
+      videoWithSubtitles: 'Video jeung subtitles',
+      changeLanguage: 'Ngarobah basa',
+      chooseLanguage: 'Pilih basa'
     },
     captcha: {
       title: 'Konfirmasi yén anjeun lain robot',
@@ -3423,7 +3464,8 @@ export const su: TranslationSchema = {
     explainTitle: 'Panjelasan (AI)',
     explainReloadA11y: 'Nyuhunkeun katerangan deui',
     explainEmpty: 'kosong keur ayeuna',
-    seekToMomentA11y: 'Pindah ka momen ieu dina video'
+    seekToMomentA11y: 'Pindah ka momen ieu dina video',
+    contextTranslationA11y: 'Tarjamahan jeung konteks'
   },
   themeSwitcher: {
     dark: 'Téma poék',
@@ -3590,6 +3632,7 @@ export const su: TranslationSchema = {
     unknown: 'Kasalahan anu teu dipikanyaho',
     retry: 'Coba deui',
     migrationFailed: 'Kasalahan migrasi',
+    reload: 'Ngeusian deui'
   },
   grammarPackErrors: {
     empty: 'Téks kosong',
@@ -3639,7 +3682,12 @@ export const su: TranslationSchema = {
     speakOriginal: 'Baca aslina nyaring',
     speakTranslation: 'Maca tarjamahanana nyaring',
     speakAiHint: 'Baca petunjuk AI nyaring',
-    durationMs: 'waktu mintonkeun hint tanpa ucapan, ms'
+    durationMs: 'waktu mintonkeun hint tanpa ucapan, ms',
+    afterHint: 'Sanggeus hint nu',
+    afterHintClose: '✕ nutup',
+    afterHintStudy: '‹ Diajar',
+    afterHintKnow: 'Kuring nyaho ›',
+    afterHintA11y: (option) => `Sanggeus hint: ${option}`
   },
   reviewCard: {
     title: 'Ulasan Anjeun mantuan Slova tumuwuh',
@@ -3648,5 +3696,33 @@ export const su: TranslationSchema = {
     later: 'Engké',
     laterA11y: 'Ngingetkeun kuring engké',
     never: 'Ulah némbongkeun deui'
+  },
+  examplesPage: {
+    loading: 'Ngamuat conto...',
+    empty: 'Teu aya conto',
+    emptyFor: (word) => `pikeun ${word}`,
+    swipeHint: '↕ ngageser'
+  },
+  mediaReading: {
+    noMedia: 'Teu aya média nu dipilih.',
+    toFilters: 'Pikeun saringan',
+    noText: 'Teu aya téks nu dipilih.',
+    chooseText: 'Mangga pilih téks dina kaca saringan.',
+    goToFilters: 'Buka saringan',
+    bookInfo: (book, edition) => `Buku ${book}, Édisi: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Modél tarjamahan: ${model}`,
+    enginePreparing: (model) => `Modél ${model} nuju siap: éta diunduh atanapi dimimitian dina mémori alat. Teu aya perséntase anu pasti di dieu — ngan in progress atawa done anu dipikanyaho, jadi bunderan ngan muter. Lamun leungit, modélna geus siap jeung tarjamahan ngajalankeun tanpa jeda. Modél diperlukeun pikeun narjamahkeun tanpa internét.`,
+    engineDownloading: (model) => `${model} file model anu ngundeur ka alat jadi Anjeun bisa narjamahkeun tanpa internét. Persentase nu nyata (sabaraha geus diundeur) jeung ngamutahirkeun unggal 2 detik.`,
+    lemasTitle: 'Lémmas',
+    lemasText: 'Database lemma (bentuk dasar kecap) nuju disiapkeun. Ku cara ieu, rupa-rupa wangun hiji kecap (was, were, be) dikelompokkeun jadi hiji, ku kituna kartu jeung kamus bisa dipaké sacara bener. Persentase nu nyata jeung ngamutahirkeun unggal 2 detik.',
+    dictTitle: 'Kamus',
+    dictJa: 'Kamus pikeun ngabagi téks Jepang kana kecap anu diunduh: tanpa éta, subjudul dina basa ieu moal tiasa dibagi kana kecap anu misah.',
+    dictZh: 'Kamus pikeun ngabagi téks Cina kana kecap anu diunduh: tanpa éta, subjudul dina basa ieu moal tiasa dibagi kana kecap anu misah.',
+    dictOther: 'Kamus pikeun ngabagi téks kana kecap diunduh: tanpa éta, subjudul dina basa ieu moal tiasa dibagi kana kecap anu misah.',
+    sizeUnknown: 'Ukuran teu dipikanyaho acan, jadi teu aya persentase.',
+    percentReal: 'Persentase nu nyata jeung ngamutahirkeun unggal 2 detik.',
+    showExplanationA11y: 'Témbongkeun katerangan'
   }
 }

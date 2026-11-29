@@ -86,7 +86,10 @@ export const eu: TranslationSchema = {
     translationLanguageLabel: 'Itzulpen hizkuntza ( ezagutzen dudan hizkuntza)',
     downloadingModel: 'Maketa deskargatzen...',
     downloadingModelPercent: (percent) => `Maketa deskargatzen... ${percent}%`,
-    swapLanguagesA11y: 'Hizkuntzak trukatzea'
+    swapLanguagesA11y: 'Hizkuntzak trukatzea',
+    learningLanguageSection: 'Ikasten ari naizen hizkuntza (ikaskuntza hizkuntza)',
+    translationLanguageSection: 'Ezagutzen dudan hizkuntza (itzulpena)',
+    translationModelLoading: 'Itzulpen eredua kargatzen ari da'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const eu: TranslationSchema = {
         blurTranslation: {
           label: 'Ezabatu hiztegia',
           hint: 'Itzulpena tolestuta dago, klikatu arte'
+        },
+        lemmatization: {
+          label: 'Lematizazioa',
+          hint: 'Hitz bakarreko formularioak (run, runs, running): pop-up-ak zenbat diren erakusten du, eta gordetzeak egiaztatutako formulario guztiak gordetzen ditu',
+          unavailable: 'Hitz-formak ingelesez eta japonieraz daude bakarrik',
+          loadFailed: 'Ezin izan du hitzen formularioa kargatu — berriz saiatu',
+          loading: (percent) => `Hitz-formak igortzen... ${percent}%`,
+          jaIntlNote: 'Japoniako hitzen formak hiztegiaren tokenizatzaileak bakarrik biltzen ditu (kuromoji) — Intl-rekin ez dira forma berriak gehitzen'
+        },
+        tokenizer: {
+          label: 'Hitz-segmentazioa',
+          hintJa: 'Kuromoji hiztegia (~17 MB, lehenengo japoniar azpitituluekin deskargatua): hitz-muga zehatzagoak, furigana eta japoniar hitzen formak. Intl nabigatzailean eraiki da, eta ez da deskarga bat behar',
+          hintZh: 'Pinyin-pro hiztegia (~19 MB, lehenengo txinatar azpitituluekin deskargatua): pinyin hitzen gainean. Intl nabigatzailean eraiki da, eta ez da deskarga bat behar',
+          dict: 'Hiztegia',
+          intl: 'Intl ( nabigatzailea)'
+        },
+        reading: {
+          furigana: 'Furikano',
+          pinyin: 'Pinyin izenarekin',
+          hint: 'Azpitituluko hitzen gainean idatzitako letra txikiak'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const eu: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova Mugikorretarako aplikazioa',
         caption: 'Slova Zure telefonoan ere bai',
-      }
+      },
+      saveTranslationError: (error) => `Ezin izan da itzulpena gorde: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'Azpitituluak:',
@@ -1697,6 +1721,14 @@ export const eu: TranslationSchema = {
       neighbors: 'Auzoko segmentuak testuinguruan',
       neighborsHint: 'Alde bakoitzean zenbat segmentu hurbil dauden testuinguru gisa erabiltzen dira ("Translate with context" behar du). Ez dago korrelaziorik.',
       segmentsTitle: 'Segmentuaren itzulpena ibilbideak itzulpenik ez duenean',
+    },
+    modelToast: {
+      title: 'Itzulpen eredua deskargatzen',
+      body: 'Ez dago azpitituluen itzulpen eredu estandarrik hizkuntza-bikote honetarako, beraz, offline eredu astunagoa deskargatzen ari da. Hau bizitzan behin gertatzen da.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `Ereduak ${model}: ${percent}%`,
+      ready: (model) => `${model} Makina prest dago. Azpitituluak itzultzen dira.`,
+      failed: (errors) => `Ezin izan da itzulpen eredua deskargatu. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const eu: TranslationSchema = {
       inProgress: 'Itzulpena hasi da',
       unsupported: 'Gailu honetan ez da onartzen (iOS 18+)',
       invalidParams: (msg) => `Parametro ezegonkorrak ${msg}`
-    }
+    },
+    engineLabel: 'Itzulpen-motor bat:'
   },
   appOpenReminder: {
     channelName: 'Gogorarazpenak',
@@ -2116,6 +2149,10 @@ export const eu: TranslationSchema = {
       freeHint: 'Webgune horietan liburuaren fitxategia deskargatzen da, eta ondoren Slova bidez irekitzen da: Ireki  deskargarekin edo goiko Deskargatu gailutik botoiaren bidez.',
       openSiteA11y: (label) => `Gune irekia ${label}`,
       publicDomainHint: 'Hori guztia domeinu publikoa da edo lizentzia libreak; formatuak  txt, epub. Liburutegi irekiak eta Interneteko Artxiboak domeinu publikoa baino ez dute eskeintzen deskargatzeko  gainerako liburuak alokatzeko bakarrik daude.',
+      readPercent: (percent) => `${percent} Irakurketa %`,
+      continue: 'Jarraitu',
+      continueA11y: (title) => `Irakurtzen jarraitu ${title}`,
+      continuePercentA11y: (title, percent) => `Jarraitu irakurtzen ${title}, ${percent}% irakurtzen`
     },
     languagePicker: {
       rowA11y: (value) => `Testuaren hizkuntza: ${value}`,
@@ -2745,6 +2782,7 @@ export const eu: TranslationSchema = {
       translateTitlesA11y: (label) => `Arau izenen itzulpena: ${label}`,
       translateTitlesLabel: 'Itzuli izenak',
     },
+    emptyReply: 'Hutsik dago'
   },
   connect: {
     tokenRejected: 'Ez da sartzen',
@@ -2781,6 +2819,9 @@ export const eu: TranslationSchema = {
       howToShare: 'Bideo bat nola partekatu',
       close: 'Itxi',
       loadingHint: 'Segundo batzuk izango dira',
+      videoWithSubtitles: 'Bideoa azpitituluekin',
+      changeLanguage: 'Hizkuntza aldatu',
+      chooseLanguage: 'Aukeratu hizkuntza'
     },
     captcha: {
       title: 'Baieztatu ez zarela robot bat',
@@ -3423,7 +3464,8 @@ export const eu: TranslationSchema = {
     explainTitle: 'Azalpena (AI)',
     explainReloadA11y: 'Eskatu berriz azalpen bat',
     explainEmpty: 'Hutsik dago orain',
-    seekToMomentA11y: 'Bideoaren une honetara joan:'
+    seekToMomentA11y: 'Bideoaren une honetara joan:',
+    contextTranslationA11y: 'Itzulpena testuinguruarekin'
   },
   themeSwitcher: {
     dark: 'Gaia iluna da',
@@ -3590,6 +3632,7 @@ export const eu: TranslationSchema = {
     unknown: 'Huts ezezaguna',
     retry: 'Saia zaitez berriro',
     migrationFailed: 'Migrazioaren akatsa',
+    reload: 'Berriz kargatzen'
   },
   grammarPackErrors: {
     empty: 'Testu hutsa',
@@ -3639,7 +3682,12 @@ export const eu: TranslationSchema = {
     speakOriginal: 'Irakurri ozen',
     speakTranslation: 'Irakurri ozen',
     speakAiHint: 'Irakurri ozen',
-    durationMs: 'Hitzik gabeko iradokizun denbora, ms'
+    durationMs: 'Hitzik gabeko iradokizun denbora, ms',
+    afterHint: 'Pistaren ondoren',
+    afterHintClose: '✕ Gertu dago',
+    afterHintStudy: 'Ikasi egin behar duzue',
+    afterHintKnow: '"Badakit" esaten da',
+    afterHintA11y: (option) => `Pistaren ondoren: ${option}`
   },
   reviewCard: {
     title: 'Zure berrikuspena lagungarria da Slova',
@@ -3648,5 +3696,33 @@ export const eu: TranslationSchema = {
     later: 'Beranduago',
     laterA11y: 'Gero gogoraraziko didazu',
     never: 'Ez etorri berriro'
+  },
+  examplesPage: {
+    loading: 'Adibideak kargatzen',
+    empty: 'Adibiderik ez',
+    emptyFor: (word) => `${word}-rentzat`,
+    swipeHint: '↕ Bultzatu'
+  },
+  mediaReading: {
+    noMedia: 'Ez dago euskarri hautatua.',
+    toFilters: 'Iragazkietarako',
+    noText: 'Ez dago testerik.',
+    chooseText: 'Mesedez, aukeratu testu bat filtro orrian.',
+    goToFilters: 'Sartu iragazkietan',
+    bookInfo: (book, edition) => `Liburua: ${book}, Edizioa: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Itzulpen eredua: ${model}`,
+    enginePreparing: (model) => `${model} eredua prest dago: gailuaren memorian deskargatzen edo abiatzen ari da. Hemen ez dago ehuneko zehatzik — bakarrik ezagutzen da "aurrera doan" edo "eginda", beraz, zirkuluak biratzen du. Desagertzen denean, eredua prest egongo da eta itzultze lanak ez du atsedenik hartuko. Makina internetik gabe itzultzeko beharrezkoa da.`,
+    engineDownloading: (model) => `${model} ereduaren fitxategiak deskargatzen ari dira gailuan, internetik gabe itzultzeko. Ehunekoa benetakoa da (orain zenbat deskargatu den) eta bi segunduro eguneratzen da.`,
+    lemasTitle: 'Lemak',
+    lemasText: 'Lemma datu-basea (hitzen oinarrizko formak) prestatzen ari da. Honekin, hitz beraren forma desberdinak (was, were, be) batean biltzen dira, horrela txartelek eta hiztegiak modu egokian funtzionatzen dute. Ehunekoa benetakoa da, eta egunero eguneratzen da.',
+    dictTitle: 'Hiztegia',
+    dictJa: 'Testu japoniarra hitzetan zatitzeko hiztegia deskargatzen ari da: hura gabe, hizkuntza honetako azpitituluak ezin dira hitzetan zatitu.',
+    dictZh: 'Txinako testua hitzetan zatitzeko hiztegia deskargatzen ari da: hura gabe, hizkuntza honetako azpitituluak ezin dira hitzetan zatitu.',
+    dictOther: 'Testuak hitzetan zatitzeko hiztegia deskargatzen ari da: hura gabe, hizkuntza honetako azpitituluak ezin dira hitzetan zatitu.',
+    sizeUnknown: 'Tamaina ezezaguna. Ez dago ehunekorik.',
+    percentReal: 'Ehunekoa benetakoa da, eta egunero eguneratzen da.',
+    showExplanationA11y: 'Erakutsi esplikazioa'
   }
 }

@@ -86,7 +86,10 @@ export const pnb: TranslationSchema = {
     translationLanguageLabel: 'ترجمے دی زبان (زبان جیہڑی میں جاندا واں)',
     downloadingModel: 'ماڈل ڈاؤنلوڈ ہو رہیا اے…',
     downloadingModelPercent: (percent) => `ماڈل ڈاؤنلوڈ ہو رہیا اے… ${percent}%`,
-    swapLanguagesA11y: 'زباناں دی جگہ بدلو'
+    swapLanguagesA11y: 'زباناں دی جگہ بدلو',
+    learningLanguageSection: 'اوہ زبان جیہڑی میں سکھ رہیا آں (سکھن دی زبان)',
+    translationLanguageSection: 'اوہ زبان جیہڑی مینوں آؤندی اے (ترجمے دی زبان)',
+    translationModelLoading: 'ترجمے دا ماڈل لوڈ ہو رہیا اے'
   },
 
   menu: {
@@ -1117,6 +1120,26 @@ export const pnb: TranslationSchema = {
         blurTranslation: {
           label: 'ترجمے والے سب ٹائٹل دھندلے کرو',
           hint: 'ترجمے دی لکھت اودوں تک دھندلی رہندی اے جدوں تک تسیں اوہدے تے کلک نہ کرو'
+        },
+        lemmatization: {
+          label: 'لفظی روپاں دی گروہ بندی',
+          hint: 'اک لفظ دے روپ (run, runs, running): پاپ اپ وچ اوہناں دی گنتی دسدی اے، تے محفوظ کرن تے سارے نشان لائے روپ محفوظ ہوندے نیں',
+          unavailable: 'لفظی روپ ہالے صرف انگریزی تے جاپانی لئی نیں',
+          loadFailed: 'لفظی روپ لوڈ نہیں ہو سکے — فیر کوشش کرو',
+          loading: (percent) => `لفظی روپ لوڈ ہو رہے نیں… ${percent}%`,
+          jaIntlNote: 'جاپانی روپ صرف لغت والا ٹوکنائزر (kuromoji) اکٹھے کردا اے — Intl نال نویں روپ نہیں جڑن گے'
+        },
+        tokenizer: {
+          label: 'لفظاں وچ ونڈ',
+          hintJa: 'kuromoji لغت (~17 MB، پہلے جاپانی سب ٹائٹلاں نال ڈاؤن لوڈ ہوندی اے): لفظاں دیاں ودھیرے ٹھیک حداں، فوریگانا، جاپانی لفظی روپ۔ Intl براؤزر وچ پہلوں ای موجود اے، ڈاؤن لوڈ دی لوڑ نہیں',
+          hintZh: 'pinyin-pro لغت (~19 MB، پہلے چینی سب ٹائٹلاں نال ڈاؤن لوڈ ہوندی اے): لفظاں اتے پن یِن۔ Intl براؤزر وچ پہلوں ای موجود اے، ڈاؤن لوڈ دی لوڑ نہیں',
+          dict: 'لغت',
+          intl: 'Intl (براؤزر)'
+        },
+        reading: {
+          furigana: 'فوریگانا',
+          pinyin: 'پن یِن',
+          hint: 'سب ٹائٹل دے لفظاں اتے نکے اکھراں وچ پڑھت'
         }
       },
       llmApi: {
@@ -1161,7 +1184,8 @@ export const pnb: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova موبائل ایپ',
         caption: 'Slova فون تے وی',
-      }
+      },
+      saveTranslationError: (error) => `ترجمہ محفوظ نہیں ہو سکیا: ${error}`
     },
 
     sidePopup: {
@@ -1703,6 +1727,14 @@ export const pnb: TranslationSchema = {
       neighbors: 'سیاق لئی نال دے حصے',
       neighborsHint: 'ہر پاسیوں کنے نال دے حصے سیاق وجوں ورتے جان («سیاق نال ترجمہ کرو» لوڑیندا اے)۔ 0 — سیاق نہیں۔',
       segmentsTitle: 'جے ٹریک وچ ترجمہ نہ ہووے تے حصیاں دا ترجمہ',
+    },
+    modelToast: {
+      title: 'ترجمے دا ماڈل ڈاؤن لوڈ ہو رہیا اے',
+      body: 'ایس زبان جوڑے لئی سب ٹائٹل ترجمے دا کوئی معیاری ماڈل نہیں، ایس لئی اک بھارا آف لائن ماڈل ڈاؤن لوڈ ہو رہیا اے۔ ایہہ صرف اک واری ہوندا اے۔',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `ماڈل ${model}: ${percent}%`,
+      ready: (model) => `ماڈل ${model} تیار اے۔ سب ٹائٹل ایسے نال ترجمہ ہوندے نیں۔`,
+      failed: (errors) => `ترجمے دا ماڈل ڈاؤن لوڈ نہیں ہو سکیا۔ ${errors}`
     }
   },
   translateFontSizePopup: {
@@ -1843,7 +1875,8 @@ export const pnb: TranslationSchema = {
       inProgress: 'ترجمہ پہلاں ای چل ریہا اے',
       unsupported: 'اس ڈیوائس تے سپورٹ نہیں اے (iOS 18+)',
       invalidParams: (msg) => `غلط پیرامیٹرز: ${msg}`
-    }
+    },
+    engineLabel: 'ترجمے دا انجن:'
   },
   appOpenReminder: {
     channelName: 'یاد دہانیاں',
@@ -2114,6 +2147,10 @@ export const pnb: TranslationSchema = {
       freeHint: 'ايناں ویب سائٹس توں کتاب دی فائل ڈاؤن لوڈ کرو، تے فیر Slova ਰਾਹੀਂ کھولو: ڈاؤن لوڈز وچ «ایس نال کھولو» یا اتے والا «ڈیوائس توں ڈاؤن لوڈ کرو» بٹن۔',
       openSiteA11y: (label) => `ویب سائٹ ${label} کھولو`,
       publicDomainHint: 'ایہہ سب پبلک ڈومین یا آزاد لائسنس نیں؛ فارمیٹ txt، epub نیں. Open Library تے Internet Archive وچ صرف public domain ڈاؤن لوڈ ہوندا اے — باقی کتاباں صرف کرائے تے نیں۔',
+      readPercent: (percent) => `${percent}% پڑھیا گیا`,
+      continue: 'جاری رکھو',
+      continueA11y: (title) => `${title} پڑھنا جاری رکھو`,
+      continuePercentA11y: (title, percent) => `${title} پڑھنا جاری رکھو، ${percent}% پڑھیا گیا`
     },
     languagePicker: {
       rowA11y: (value) => `متن دی زبان: ${value}`,
@@ -2743,6 +2780,7 @@ export const pnb: TranslationSchema = {
       translateTitlesA11y: (label) => `اصول ناواں دا ترجمہ: ${label}`,
       translateTitlesLabel: 'ناواں دا ترجمہ کرو',
     },
+    emptyReply: '(خالی)'
   },
   connect: {
     tokenRejected: 'ٹوکن ٹھیک نہیں اے',
@@ -2779,6 +2817,9 @@ export const pnb: TranslationSchema = {
       howToShare: 'ویڈیو کییں شیئر کریئے',
       close: 'بند کرو',
       loadingHint: 'ايس وچ کجھ سیکنڈ لگن گے',
+      videoWithSubtitles: 'سب ٹائٹلاں والی ویڈیو',
+      changeLanguage: 'زبان بدلو',
+      chooseLanguage: 'زبان چنو'
     },
     captcha: {
       title: 'ثابت کرو کہ تُسی بوٹ نہیں ہو',
@@ -3421,7 +3462,8 @@ export const pnb: TranslationSchema = {
     explainTitle: 'وضاحت (AI)',
     explainReloadA11y: 'وضاحت دوبارہ پُچھو',
     explainEmpty: 'فی الحال خالی',
-    seekToMomentA11y: 'ویڈیو دے اس لمحے تے جاؤ'
+    seekToMomentA11y: 'ویڈیو دے اس لمحے تے جاؤ',
+    contextTranslationA11y: 'پس منظر نال ترجمہ'
   },
   themeSwitcher: {
     dark: 'گہرا تھیم',
@@ -3588,6 +3630,7 @@ export const pnb: TranslationSchema = {
     unknown: 'نامعلوم غلطی',
     retry: 'دوباره کوشش کرو',
     migrationFailed: 'مائیگریشن دی غلطی',
+    reload: 'فیر لوڈ کرو'
   },
   grammarPackErrors: {
     empty: 'خالی متن',
@@ -3637,7 +3680,12 @@ export const pnb: TranslationSchema = {
     speakOriginal: 'اصل اُچی پڑھو',
     speakTranslation: 'ترجمہ اُچی پڑھو',
     speakAiHint: 'AI اشارہ اُچی پڑھو',
-    durationMs: 'آواز بغیر اشارہ وکھان دا ویلا، ms'
+    durationMs: 'آواز بغیر اشارہ وکھان دا ویلا، ms',
+    afterHint: 'اشارے توں بعد',
+    afterHintClose: '✕ بند کرو',
+    afterHintStudy: '‹ سکھو',
+    afterHintKnow: 'مینوں پتہ اے ›',
+    afterHintA11y: (option) => `اشارے توں بعد: ${option}`
   },
   reviewCard: {
     title: 'تہاڈا ریویو Slova نوں ودھن وچ مدد دیندا اے',
@@ -3646,5 +3694,33 @@ export const pnb: TranslationSchema = {
     later: 'بعد وچ',
     laterA11y: 'بعد وچ یاد کرانا',
     never: 'مڑ نہ وکھاؤ',
+  },
+  examplesPage: {
+    loading: 'مثالاں لوڈ ہو رہیاں نیں…',
+    empty: 'کوئی مثال نہیں',
+    emptyFor: (word) => `«${word}» لئی`,
+    swipeHint: '↕ سوائپ کرو'
+  },
+  mediaReading: {
+    noMedia: 'کوئی میڈیا نہیں چنیا گیا۔',
+    toFilters: 'فلٹراں ول',
+    noText: 'کوئی لکھت نہیں چنی گئی۔',
+    chooseText: 'مہربانی کر کے فلٹراں والے صفحے تے لکھت چنو۔',
+    goToFilters: 'فلٹراں تے جاؤ',
+    bookInfo: (book, edition) => `کتاب ${book}، ایڈیشن: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `ترجمے دا ماڈل: ${model}`,
+    enginePreparing: (model) => `ماڈل «${model}» ہن کم لئی تیار ہو رہیا اے: ڈاؤن لوڈ ہو رہیا اے یا ڈیوائس دی میموری وچ چل رہیا اے۔ ایتھے ٹھیک فیصد نہیں — صرف «جاری اے» یا «ہو گیا» پتہ ہوندا اے، ایس لئی گول دائرہ بس گھمدا اے۔ جدوں ایہہ غائب ہو جاوے، ماڈل تیار اے تے ترجمہ بنا رکے چلے گا۔ انٹرنیٹ بنا ترجمے لئی ماڈل دی لوڑ اے۔`,
+    engineDownloading: (model) => `انٹرنیٹ بنا ترجمے لئی ماڈل «${model}» دیاں فائلاں ڈیوائس تے ڈاؤن لوڈ ہو رہیاں نیں۔ فیصد اصلی اے (کنا ڈاؤن لوڈ ہو چکیا) تے ہر 2 سیکنڈ بعد نواں ہوندا اے۔`,
+    lemasTitle: 'لیما',
+    lemasText: 'لیماواں (لفظاں دے بنیادی روپ) دا ڈیٹا بیس تیار ہو رہیا اے۔ ایس نال اک لفظ دے وکھرے روپ اکو وچ رل جاندے نیں، تے کارڈ تے لغت ٹھیک کم کردے نیں۔ فیصد اصلی اے تے ہر 2 سیکنڈ بعد نواں ہوندا اے۔',
+    dictTitle: 'لغت',
+    dictJa: 'جاپانی لکھت نوں لفظاں وچ ونڈن لئی لغت ڈاؤن لوڈ ہو رہی اے: ایس توں بنا ایس زبان دے سب ٹائٹل وکھ وکھ لفظاں وچ نہیں ونڈے جا سکدے۔',
+    dictZh: 'چینی لکھت نوں لفظاں وچ ونڈن لئی لغت ڈاؤن لوڈ ہو رہی اے: ایس توں بنا ایس زبان دے سب ٹائٹل وکھ وکھ لفظاں وچ نہیں ونڈے جا سکدے۔',
+    dictOther: 'لکھت نوں لفظاں وچ ونڈن لئی لغت ڈاؤن لوڈ ہو رہی اے: ایس توں بنا ایس زبان دے سب ٹائٹل وکھ وکھ لفظاں وچ نہیں ونڈے جا سکدے۔',
+    sizeUnknown: 'سائز ہالے پتہ نہیں، ایس لئی فیصد نہیں۔',
+    percentReal: 'فیصد اصلی اے تے ہر 2 سیکنڈ بعد نواں ہوندا اے۔',
+    showExplanationA11y: 'وضاحت وکھاؤ'
   }
 }

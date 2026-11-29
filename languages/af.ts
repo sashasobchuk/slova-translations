@@ -86,7 +86,10 @@ export const af: TranslationSchema = {
     translationLanguageLabel: 'Vertalingstaal (taal wat ek ken)',
     downloadingModel: 'Aflaai model ...',
     downloadingModelPercent: (percent) => `Aflaai model ... ${percent}%`,
-    swapLanguagesA11y: 'Verander die tale'
+    swapLanguagesA11y: 'Verander die tale',
+    learningLanguageSection: 'Die taal wat ek leer (studie taal)',
+    translationLanguageSection: 'Die taal wat ek ken (vertalingstaal)',
+    translationModelLoading: 'Die vertaling model is laai'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const af: TranslationSchema = {
         blurTranslation: {
           label: 'Vervaag die vertaalde onderskrifte',
           hint: 'Die vertaalde teks is vaag totdat jy daarop klik'
+        },
+        lemmatization: {
+          label: 'Lemmatisering',
+          hint: 'Vorms van een woord (hardloop, hardloop, hardloop): die pop-up wys hoeveel daar is, en die stoor hou alle gekontroleerde vorms',
+          unavailable: 'Woord vorms is slegs beskikbaar vir Engels en Japannese tot dusver',
+          loadFailed: 'Kon nie die woord vorms laai nie — probeer weer',
+          loading: (percent) => `Laai woord vorms... ${percent}%`,
+          jaIntlNote: 'Japannese woordvorms word slegs versamel deur die woordeboek tokenizer (kuromoji) — met Intl geen nuwe vorms bygevoeg word nie'
+        },
+        tokenizer: {
+          label: 'Woord segmentasie',
+          hintJa: 'Die kuromoji-woordeboek (~17 MB, afgelaai met die eerste Japannese onderskrifte): meer akkurate woordgrense, furigana en Japannese woordvorms. Intl is gebou in die leser en hoef nie af te laai',
+          hintZh: 'Die pinyin-pro woordeboek (~19 MB, afgelaai met die eerste Chinese onderskrifte): pinyin bo die woorde. Intl is gebou in die leser en hoef nie af te laai',
+          dict: 'Woordeboek',
+          intl: 'Intl (blaaier)'
+        },
+        reading: {
+          furigana: 'Furikane',
+          pinyin: 'Pinyin',
+          hint: 'Die lees in kleinletters bo die ondertitel woorde'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const af: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova mobiele app',
         caption: 'Slova op jou selfoon ook',
-      }
+      },
+      saveTranslationError: (error) => `Kon nie die vertaling red nie: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'Ondertitel woorde:',
@@ -1697,6 +1721,14 @@ export const af: TranslationSchema = {
       neighbors: 'Aangrensende segmente vir konteks',
       neighborsHint: 'Hoeveel naburige segmente aan elke kant gebruik word as konteks (vereis "vertaal met konteks"). 0  geen konteks nie',
       segmentsTitle: 'Segment vertaling wanneer die spoor het geen vertaling',
+    },
+    modelToast: {
+      title: 'Aflaai van \'n vertaling model',
+      body: 'Daar is geen standaard ondertitelvertaling model vir hierdie taal paar, so \'n swaarder aflyn model word afgelaai. Dit gebeur net een keer.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `Model ${model}: ${percent}%`,
+      ready: (model) => `Die ${model} model is gereed. Ondertitels word daarmee vertaal.`,
+      failed: (errors) => `Kon nie die vertaling model aflaai. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const af: TranslationSchema = {
       inProgress: 'Vertaling is reeds aan die gang',
       unsupported: 'Nie ondersteun op hierdie toestel (iOS 18+)',
       invalidParams: (msg) => `Ongeldige parameters: ${msg}`
-    }
+    },
+    engineLabel: 'Vertaling enjin:'
   },
   appOpenReminder: {
     channelName: 'Herinnerings',
@@ -2116,6 +2149,10 @@ export const af: TranslationSchema = {
       freeHint: 'Op hierdie webwerwe laai jy die boeklêer af, en maak dit dan oop deur Slova: Open with in downloads of die Download from device knoppie hierbo.',
       openSiteA11y: (label) => `Oop webwerf ${label}`,
       publicDomainHint: 'Al hierdie is openbare domein of gratis lisensies; formate  txt, epub. Open Library en Internet Archive bied slegs openbare domein vir aflaai  die res van die boeke daar is slegs te huur.',
+      readPercent: (percent) => `${percent}% gelees`,
+      continue: 'Gaan voort',
+      continueA11y: (title) => `Lees verder ${title}`,
+      continuePercentA11y: (title, percent) => `Voortgesette lees ${title}, ${percent}% gelees`
     },
     languagePicker: {
       rowA11y: (value) => `Teksttaal: ${value}`,
@@ -2745,6 +2782,7 @@ export const af: TranslationSchema = {
       translateTitlesA11y: (label) => `Vertaling van reël name: ${label}`,
       translateTitlesLabel: 'vertaal die name',
     },
+    emptyReply: '(leë)'
   },
   connect: {
     tokenRejected: 'Token pas nie',
@@ -2781,6 +2819,9 @@ export const af: TranslationSchema = {
       howToShare: 'Hoe om \'n video te deel',
       close: 'Sluit',
       loadingHint: 'Dit sal \'n paar sekondes neem',
+      videoWithSubtitles: 'Video met onderskrifte',
+      changeLanguage: 'Verander taal',
+      chooseLanguage: 'Kies taal'
     },
     captcha: {
       title: 'Bevestig dat jy nie \'n bot is nie',
@@ -3423,7 +3464,8 @@ export const af: TranslationSchema = {
     explainTitle: 'Verduideliking (AI)',
     explainReloadA11y: 'Versoek die verduideliking weer',
     explainEmpty: 'Leeg vir nou',
-    seekToMomentA11y: 'Gaan na hierdie oomblik in die video'
+    seekToMomentA11y: 'Gaan na hierdie oomblik in die video',
+    contextTranslationA11y: 'Vertaling met konteks'
   },
   themeSwitcher: {
     dark: 'Donker tema',
@@ -3590,6 +3632,7 @@ export const af: TranslationSchema = {
     unknown: 'Onbekende fout',
     retry: 'Probeer weer',
     migrationFailed: 'Migrasiefout',
+    reload: 'Herlaai'
   },
   grammarPackErrors: {
     empty: 'Leë teks',
@@ -3639,7 +3682,12 @@ export const af: TranslationSchema = {
     speakOriginal: 'Lees die oorspronklike hardop',
     speakTranslation: 'Lees die vertaling hardop',
     speakAiHint: 'Lees die AI wenk hardop',
-    durationMs: 'Hint vertoon tyd sonder spraak, ms'
+    durationMs: 'Hint vertoon tyd sonder spraak, ms',
+    afterHint: 'Na die wenk',
+    afterHintClose: '✕ Sluit',
+    afterHintStudy: 'Leer',
+    afterHintKnow: 'Ek weet ›',
+    afterHintA11y: (option) => `Na die wenk: ${option}`
   },
   reviewCard: {
     title: 'Jou resensie help Slova groei',
@@ -3648,5 +3696,33 @@ export const af: TranslationSchema = {
     later: 'Later',
     laterA11y: 'Herinner my later',
     never: 'Moenie weer kom nie'
+  },
+  examplesPage: {
+    loading: 'Laai voorbeelde...',
+    empty: 'Geen voorbeelde nie',
+    emptyFor: (word) => `vir ${word}`,
+    swipeHint: '↕ veeg'
+  },
+  mediaReading: {
+    noMedia: 'Geen media gekies nie.',
+    toFilters: 'Vir filters',
+    noText: 'Geen teks gekies nie.',
+    chooseText: 'Kies asseblief \'n teks op die filter bladsy.',
+    goToFilters: 'Gaan na filters',
+    bookInfo: (book, edition) => `Boek ${book}, Uitgawe: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Vertalingsmodel: ${model}`,
+    enginePreparing: (model) => `Die ${model} model word gereed: dit word afgelaai of begin in die toestel geheue. Daar is geen presiese persentasie hier — net in vordering of done is bekend, so die sirkel draai net. Wanneer dit verdwyn, is die model gereed en loop die vertaling sonder pouses. Die model is nodig om sonder die internet te vertaal.`,
+    engineDownloading: (model) => `Die ${model} model lêers word afgelaai na die toestel sodat jy kan vertaal sonder die internet. Die persentasie is werklik (hoeveel is reeds afgelaai) en word elke 2 sekondes opgedateer.`,
+    lemasTitle: 'Lema\'s',
+    lemasText: 'Die lemma-databasis (basisvorme van woorde) word voorberei. Daarmee word verskillende vorme van een woord (was, was, wees) in een gegroepeer, sodat kaarte en die woordeboek korrek werk. Die persentasie is werklik en word elke 2 sekondes opgedateer.',
+    dictTitle: 'Woordeboek',
+    dictJa: '\'n Woordeboek om Japannese teks in woorde te verdeel word afgelaai: sonder dit kan onderskrifte in hierdie taal nie in afsonderlike woorde verdeel word nie.',
+    dictZh: '\'n Woordeboek vir die verdeling van Chinese teks in woorde word afgelaai: sonder dit kan onderskrifte in hierdie taal nie in afsonderlike woorde verdeel word nie.',
+    dictOther: '\'n Woordeboek vir die verdeling van teks in woorde word afgelaai: sonder dit, kan onderskrifte in hierdie taal nie in afsonderlike woorde verdeel word nie.',
+    sizeUnknown: 'Die grootte is nog nie bekend nie, so daar is geen persentasie nie.',
+    percentReal: 'Die persentasie is werklik en word elke 2 sekondes opgedateer.',
+    showExplanationA11y: 'Vertoon verduideliking'
   }
 }

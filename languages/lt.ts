@@ -86,7 +86,10 @@ export const lt: TranslationSchema = {
     translationLanguageLabel: 'Vertimo kalba (kalba, kurią moku)',
     downloadingModel: 'Atsisiunčiamas modelis…',
     downloadingModelPercent: (percent) => `Atsisiunčiamas modelis… ${percent}%`,
-    swapLanguagesA11y: 'Sukeisti kalbas vietomis'
+    swapLanguagesA11y: 'Sukeisti kalbas vietomis',
+    learningLanguageSection: 'Kalba, kurią mokosiu (studijos kalba)',
+    translationLanguageSection: 'Kalba, kurią žinau (vertimo kalba)',
+    translationModelLoading: 'Vertimo modelis įkeliamas'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const lt: TranslationSchema = {
         blurTranslation: {
           label: 'Neaiškus subtitrų vertimas',
           hint: 'Verčiamas tekstas yra neryškus, kol jūs spustelėkite jį'
+        },
+        lemmatization: {
+          label: 'Lemizacija',
+          hint: 'Vienos žodžio formos (eik, eik, eik): iššokantis langas parodo, kiek jų yra, o išsaugojimas išlaiko visas patikrintas formas',
+          unavailable: 'Žodžių formos kol kas prieinamos tik anglų ir japonų kalboms',
+          loadFailed: '— nesugebėjo įkelti žodžių formų bandykite dar kartą',
+          loading: (percent) => `Žodinių formų įkėlimas... ${percent}%`,
+          jaIntlNote: 'Japoniškų žodžių formas renka tik žodyno tokenizatorius (kuromoji) — su Intl nėra pridedamos naujos formos'
+        },
+        tokenizer: {
+          label: 'Žodžių segmentacija',
+          hintJa: 'Kuromoji žodynas (~17 MB, atsisiųstas su pirmais japonų subtitrais): tikslesnės žodžių ribos, furigana ir japonų žodžių formos. Intl yra įmontuotas į naršyklę ir nereikia atsisiųsti',
+          hintZh: 'Pinyin-pro žodynas (~19 MB, atsisiųstas su pirmais kinų subtitrais): pinyin virš žodžių. Intl yra įmontuotas į naršyklę ir nereikia atsisiųsti',
+          dict: 'Žodikas',
+          intl: 'Intl (naršyklė)'
+        },
+        reading: {
+          furigana: 'Furigana',
+          pinyin: 'Pinjinas',
+          hint: 'Mažų raidžių skaitymas virš subtitrų žodžių'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const lt: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Mobilioji programėlė „Slova“',
         caption: '„Slova“ ir jūsų telefone',
-      }
+      },
+      saveTranslationError: (error) => `${error} Nesugebėjo išsaugoti vertimo`
     },
     sidePopup: {
       subtitlesWords: 'Subtitrų žodžiai:',
@@ -1697,6 +1721,14 @@ export const lt: TranslationSchema = {
       neighbors: 'Gretimi segmentai kontekstui',
       neighborsHint: 'Kiek gretimų segmentų iš kiekvienos pusės naudojama kaip kontekstas (reikalinga parinktis „Versti su kontekstu“). 0 — be konteksto.',
       segmentsTitle: 'Segmentų vertimas, kai takelis neturi vertimo',
+    },
+    modelToast: {
+      title: 'Vertimo modelio atsisiuntimas',
+      body: 'Šioje kalbų poroje nėra standartinio subtitrų vertimo modelio, todėl yra atsisiųstas sunkesnis offline modelis. Tai atsitinka tik vieną kartą.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `${model} modelio: ${percent}%`,
+      ready: (model) => `${model} modelis paruoštas. Subtitrai yra verčiami kartu su juo.`,
+      failed: (errors) => `Negalima atsisiųsti vertimo modelio. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const lt: TranslationSchema = {
       inProgress: 'Vertimas jau vyksta',
       unsupported: 'Nepalaikoma šiame įrenginyje (iOS 18+)',
       invalidParams: (msg) => `Neteisingi parametrai: ${msg}`
-    }
+    },
+    engineLabel: 'Vertimo variklis:'
   },
   appOpenReminder: {
     channelName: 'Priminimai',
@@ -2116,6 +2149,10 @@ export const lt: TranslationSchema = {
       freeHint: 'Šiose svetainėse atsisiunčiate knygos failą, tada atidarote jį per „Slova“: atsisiuntimuose „Atidaryti naudojant“ arba viršuje esančiu mygtuku „Atsisiųsti iš įrenginio“.',
       openSiteA11y: (label) => `Atidaryti svetainę ${label}`,
       publicDomainHint: 'Visa tai yra viešoji nuosavybė arba laisvosios licencijos; formatai — txt, epub. „Open Library“ ir „Internet Archive“ atsisiuntimui siūlo tik viešąją nuosavybę — kitos knygos ten skirtos tik nuomai.',
+      readPercent: (percent) => `${percent}% skaityta`,
+      continue: 'Toliau',
+      continueA11y: (title) => `Skaityti toliau ${title}`,
+      continuePercentA11y: (title, percent) => `Skaityti toliau ${title}, ${percent}% skaityti`
     },
     languagePicker: {
       rowA11y: (value) => `Teksto kalba: ${value}`,
@@ -2745,6 +2782,7 @@ export const lt: TranslationSchema = {
       translateTitlesA11y: (label) => `Taisyklių pavadinimų vertimas: ${label}`,
       translateTitlesLabel: 'išversti pavadinimus',
     },
+    emptyReply: '(tuščias)'
   },
   connect: {
     tokenRejected: 'Prieigos raktas netinka',
@@ -2781,6 +2819,9 @@ export const lt: TranslationSchema = {
       howToShare: 'Kaip bendrinti vaizdo įrašą',
       close: 'Uždaryti',
       loadingHint: 'Tai užtruks kelias sekundes',
+      videoWithSubtitles: 'Video su subtitrais',
+      changeLanguage: 'Keisti kalbą',
+      chooseLanguage: 'Pasirinkite kalbą'
     },
     captcha: {
       title: 'Patvirtinkite, kad nesate robotas',
@@ -3423,7 +3464,8 @@ export const lt: TranslationSchema = {
     explainTitle: 'Paaiškinimas (DI)',
     explainReloadA11y: 'Užklausti paaiškinimą dar kartą',
     explainEmpty: 'Kol kas tuščia',
-    seekToMomentA11y: 'Eikite į šį momentą vaizdo įraše'
+    seekToMomentA11y: 'Eikite į šį momentą vaizdo įraše',
+    contextTranslationA11y: 'Vertimas su kontekstu'
   },
   themeSwitcher: {
     dark: 'Tamsi tema',
@@ -3590,6 +3632,7 @@ export const lt: TranslationSchema = {
     unknown: 'Nežinoma klaida',
     retry: 'Bandyti dar kartą',
     migrationFailed: 'Perkėlimo klaida',
+    reload: 'Perkrauti'
   },
   grammarPackErrors: {
     empty: 'Tuščias tekstas',
@@ -3639,7 +3682,12 @@ export const lt: TranslationSchema = {
     speakOriginal: 'Perskaitykite originalą garsiai',
     speakTranslation: 'Skaityti vertimą garsiai',
     speakAiHint: 'Perskaitykite AI užuominą garsiai',
-    durationMs: '"Hint" rodomas laikas be kalbos, ms'
+    durationMs: '"Hint" rodomas laikas be kalbos, ms',
+    afterHint: 'Po užuominos',
+    afterHintClose: '✕ Uždarykite',
+    afterHintStudy: '‹ Mokytis',
+    afterHintKnow: 'Žinau ›',
+    afterHintA11y: (option) => `Po užuominos: ${option}`
   },
   reviewCard: {
     title: 'Jūsų apžvalga padeda Slova augti',
@@ -3648,5 +3696,33 @@ export const lt: TranslationSchema = {
     later: 'Vėliau',
     laterA11y: 'Vėliau primink',
     never: 'Daugiau nepasirodyk'
+  },
+  examplesPage: {
+    loading: 'Įkelti pavyzdžius...',
+    empty: 'Nėra pavyzdžių',
+    emptyFor: (word) => `dėl ${word}`,
+    swipeHint: '↕ pertrauka'
+  },
+  mediaReading: {
+    noMedia: 'Nėra pasirinktos medijos.',
+    toFilters: 'Filtrai',
+    noText: 'Nėra pasirinkto teksto.',
+    chooseText: 'Prašome pasirinkti tekstą iš filtrų puslapio.',
+    goToFilters: 'Eik į filtrus',
+    bookInfo: (book, edition) => `${book} knyga, ${edition} leidimas`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Vertimo modelis: ${model}`,
+    enginePreparing: (model) => `${model} modelis yra pasirengęs: jis atsisiunčia arba pradeda įrenginio atmintyje. Čia nėra tikslaus procento — tik žinomas  vykdoma  arba  baigta , taigi ratas tiesiog sukasi. Kai jis išnyksta, modelis yra paruoštas ir vertimas vyksta be pertraukų. Modelis reikalingas vertimui be interneto.`,
+    engineDownloading: (model) => `${model} modelio failai atsisiunčiami į įrenginį, kad galėtumėte versti be interneto. Procentas yra realus (kiek jau yra atsisiųsta) ir atnaujinamas kas 2 sekundes.`,
+    lemasTitle: 'Lemos',
+    lemasText: 'Šiuo metu rengiama lemmų duomenų bazė (žodžių pagrindinės formos). Su juo skirtingos vieno žodžio formos (buvo, buvo, bus) suskirstomos į vieną, todėl kortelės ir žodynas veikia teisingai. Procentas yra tikras ir atnaujinamas kas 2 sekundes.',
+    dictTitle: 'Žodikas',
+    dictJa: 'Atsisiunčiamas žodynas, padedantis japonišką tekstą suskirstyti į žodžius: be jo, subtitrai šioje kalboje negali būti suskirstyti į atskirus žodžius.',
+    dictZh: 'Atsisiunčiamas žodynas, skirstantis kinų tekstą į žodžius: be jo, šio kalbos subtitrai negali būti skirstomi į atskirus žodžius.',
+    dictOther: 'Atsisiunčiamas žodynas, skirstantis tekstą į žodžius: be jo šios kalbos subtitrai negali būti skirstomi į atskirus žodžius.',
+    sizeUnknown: 'Jų dydis dar nežinomas, todėl procentinio skaičiaus nėra.',
+    percentReal: 'Procentas yra tikras ir atnaujinamas kas 2 sekundes.',
+    showExplanationA11y: 'Parodyti paaiškinimą'
   }
 }

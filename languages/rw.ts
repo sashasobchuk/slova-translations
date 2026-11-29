@@ -86,7 +86,10 @@ export const rw: TranslationSchema = {
     translationLanguageLabel: 'Ururimi rw\'ubuhinduzi (ururimi nzi)',
     downloadingModel: 'Gukuramo icyitegererezo...',
     downloadingModelPercent: (percent) => `Gukuramo icyitegererezo... ${percent}%`,
-    swapLanguagesA11y: 'Guhinduranya indimi'
+    swapLanguagesA11y: 'Guhinduranya indimi',
+    learningLanguageSection: 'Ururimi niga (ururimi rw\'icyigisho)',
+    translationLanguageSection: 'Ururimi nzi (ururimi rw\'ubuhinduzi)',
+    translationModelLoading: 'Icyitegererezo cyo guhindura kirimo gupakira'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const rw: TranslationSchema = {
         blurTranslation: {
           label: 'Gucishaho umusogongero w\'ubuhinduzi',
           hint: 'Umwandiko uhinduwe urahungabana kugeza uwukomojeho'
+        },
+        lemmatization: {
+          label: 'Ibinyabutabire',
+          hint: 'Uburyo bw\'ijambo rimwe (run, run, run): popup yerekana umubare wabyo, kandi kubika bikomeza uburyo bwose bwemejwe',
+          unavailable: 'Imyandikire y\'amagambo iboneka gusa mu cyongereza no mu kiyapani kugeza ubu',
+          loadFailed: 'Ntibyashobotse kwinjiza imiterere y\'ijambo — ongera ugerageze',
+          loading: (percent) => `Gushyira inyuguti z'amagambo... ${percent}%`,
+          jaIntlNote: 'Imyandikire y\'ijambo ry\'Ikiyapani ikusanywa gusa na dictionary tokenizer (kuromoji) — hamwe na Intl nta myandikire mishya yongeyeho'
+        },
+        tokenizer: {
+          label: 'Gutandukanya amagambo',
+          hintJa: 'Inkoranyamagambo ya kuromoji (~ 17 MB, yakuwe hamwe na subtitles za mbere zo mu kiyapani): imipaka y\'ijambo ryumvikana neza, furigana n\'imiterere y\'ijambo ry\'ikiyapani. Intl yubatswe muri mushakisha kandi ntikeneye gukuramo',
+          hintZh: 'Inkoranyamagambo ya pinyin-pro (~ 19 MB, yakuwe hamwe na subtitles ya mbere yo mu gishinwa): pinyin hejuru y\'amagambo. Intl yubatswe muri mushakisha kandi ntikeneye gukuramo',
+          dict: 'Inkoranyamagambo',
+          intl: 'Intl (mushakisha)'
+        },
+        reading: {
+          furigana: 'Furigana',
+          pinyin: 'Ikinyarwanda',
+          hint: 'Gusoma mu nyuguti nto hejuru y\'amagambo ya subtitle'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const rw: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova porogaramu igendanwa',
         caption: 'Slova kuri terefone yawe kandi',
-      }
+      },
+      saveTranslationError: (error) => `Kunanirwa kubika ubuhinduzi: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'Amagambo yo mu gisigo:',
@@ -1697,6 +1721,14 @@ export const rw: TranslationSchema = {
       neighbors: 'Ibice bituranyi kugirango usobanukirwe',
       neighborsHint: 'Ni ibice bingahe bituranye kuri buri ruhande bikoreshwa nk\'interuro (bisaba "Guhindura hamwe n\'interuro"). 0  nta murongo w\'ibyabaye.',
       segmentsTitle: 'Guhindura ibice mugihe umuhanda udafite guhindura',
+    },
+    modelToast: {
+      title: 'Gukuramo icyitegererezo cy\'ubuhinduzi',
+      body: 'Nta gishushanyo mbonera cy\'ubuhinduzi bw\'amagambo y\'inyongera kuri uru rurimi, bityo igishushanyo mbonera cyo hanze y\'urubuga kirimo gukururwa. Ibyo bibaho rimwe gusa.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `Icyitegererezo ${model}: ${percent}%`,
+      ready: (model) => `Icyitegererezo ${model} kirateguwe. Imirongo y'inyongera ihindurwa hamwe na yo.`,
+      failed: (errors) => `Ntabwo washobora gukuramo icyitegererezo cyo guhindura. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const rw: TranslationSchema = {
       inProgress: 'Guhindura byamaze gutangira',
       unsupported: 'Ntabwo ishyigikiwe kuri iki gikoresho (iOS 18+)',
       invalidParams: (msg) => `Ibipimo bidafite agaciro: ${msg}`
-    }
+    },
+    engineLabel: 'Imashini ihindura:'
   },
   appOpenReminder: {
     channelName: 'Ibyibutswa',
@@ -2116,6 +2149,10 @@ export const rw: TranslationSchema = {
       freeHint: 'Kuri izi mbuga, ukuramo dosiye y\'igitabo, hanyuma ukayugurura ukoresheje Slova:  Fungura na  mu gukuramo cyangwa buto  Kuramo mu gikoresho hejuru.',
       openSiteA11y: (label) => `Urubuga rufunguye ${label}`,
       publicDomainHint: 'Ibi byose ni domaine rusange cyangwa uruhushya rwubusa; imiterere  txt, epub. Ububiko bw\'ibitabo bwuguruye hamwe n\'ububiko bwa interineti bitanga gusa umutungo rusange wo gukuramo  ibindi bitabo bihari byo gukodesha gusa.',
+      readPercent: (percent) => `${percent}% basomye`,
+      continue: 'Gukomeza',
+      continueA11y: (title) => `Komeza gusoma ${title}`,
+      continuePercentA11y: (title, percent) => `Komeza gusoma ${title}, ${percent}% gusoma`
     },
     languagePicker: {
       rowA11y: (value) => `Ururimi rw'inyandiko: ${value}`,
@@ -2745,6 +2782,7 @@ export const rw: TranslationSchema = {
       translateTitlesA11y: (label) => `Ihindurwa ry'amazina y'amategeko: ${label}`,
       translateTitlesLabel: 'uhindure amazina',
     },
+    emptyReply: '(birimo ubusa)'
   },
   connect: {
     tokenRejected: 'Ikimenyetso ntabwo gihuye',
@@ -2781,6 +2819,9 @@ export const rw: TranslationSchema = {
       howToShare: 'Uburyo bwo gusangiza amashusho',
       close: 'Gufunga',
       loadingHint: 'Ibi bizatwara amasegonda make',
+      videoWithSubtitles: 'Videwo ifite ibisobanuro ahagana hasi',
+      changeLanguage: 'Guhindura ururimi',
+      chooseLanguage: 'Hitamo ururimi'
     },
     captcha: {
       title: 'Nyemeza ko utari robot',
@@ -3423,7 +3464,8 @@ export const rw: TranslationSchema = {
     explainTitle: 'Ibisobanuro (AI)',
     explainReloadA11y: 'Gusaba ibisobanuro bundi bushya',
     explainEmpty: 'Kugeza ubu nta kintu kirimo',
-    seekToMomentA11y: 'Jya kuri uyu mwanya muri videwo'
+    seekToMomentA11y: 'Jya kuri uyu mwanya muri videwo',
+    contextTranslationA11y: 'Ubuhinduzi bufite aho bushingiye'
   },
   themeSwitcher: {
     dark: 'Igishushanyo cy\'umwijima',
@@ -3590,6 +3632,7 @@ export const rw: TranslationSchema = {
     unknown: 'Ikosa ritazwi',
     retry: 'Ongera ugerageze',
     migrationFailed: 'Ikosa ryo kwimuka',
+    reload: 'Ongera ushyiremo'
   },
   grammarPackErrors: {
     empty: 'Umwandiko w\'ubusa',
@@ -3639,7 +3682,12 @@ export const rw: TranslationSchema = {
     speakOriginal: 'Soma umwandiko w\'umwimerere mu ijwi riranguruye',
     speakTranslation: 'Soma ubuhinduzi mu ijwi riranguruye',
     speakAiHint: 'Soma igitekerezo cya AI mu ijwi riranguruye',
-    durationMs: 'Igihe cyo kwerekana igitekerezo nta mvugo, ms'
+    durationMs: 'Igihe cyo kwerekana igitekerezo nta mvugo, ms',
+    afterHint: 'Nyuma y\'icyo gitekerezo',
+    afterHintClose: '✕ Gufunga',
+    afterHintStudy: 'Jya wiga',
+    afterHintKnow: 'Ndabizi ›',
+    afterHintA11y: (option) => `Nyuma y'ikimenyetso: ${option}`
   },
   reviewCard: {
     title: 'Gusuzuma kwawe bifasha Slova gukura',
@@ -3648,5 +3696,33 @@ export const rw: TranslationSchema = {
     later: 'Nyuma yaho',
     laterA11y: 'Uzanyibutse nyuma',
     never: 'Ntuzongere kugaragara'
+  },
+  examplesPage: {
+    loading: 'Gushyiraho ingero...',
+    empty: 'Nta ngero',
+    emptyFor: (word) => `kuri ${word}`,
+    swipeHint: '↕ guhanagura'
+  },
+  mediaReading: {
+    noMedia: 'Nta bikoresho byatoranijwe.',
+    toFilters: 'Ku byuma byo gupima',
+    noText: 'Nta nyandiko yatoranijwe.',
+    chooseText: 'Nyamuneka hitamo inyandiko kurupapuro rwibikoresho.',
+    goToFilters: 'Jya kuri filtres',
+    bookInfo: (book, edition) => `Igitabo ${book}, Inyandiko: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Icyitegererezo cy'ubuhinduzi: ${model}`,
+    enginePreparing: (model) => `Icyitegererezo cya ${model} kirimo kwitegura: iri gukuramo cyangwa gutangira mububiko bwigikoresho. Nta gipimo nyacyo hano — gusa "mu gikorwa" cyangwa "cyakozwe" birazwi, bityo umuzenguruko urazenguruka gusa. Iyo itakiriho, igishushanyo kiba cyateguwe kandi ubuhinduzi bukomeza gukora nta guhagarara. Icyitegererezo gikenewe kugirango uhindure udafite interineti.`,
+    engineDownloading: (model) => `${model} dosiye z'icyitegererezo zirimo gukururwa ku gikoresho kuburyo ushobora guhindura udafite interineti. Ijanisha ni iry'ukuri (ni bangahe bamaze gukurwaho) kandi rivugururwa buri masegonda 2.`,
+    lemasTitle: 'Ibice by\'amagambo',
+    lemasText: 'Ikigo cy\'ibarurishamibare cya lemma (uburyo bw\'ibanze bw\'amagambo) kirimo gutegurwa. Binyuriye kuri urwo rutonde, imiterere itandukanye y\'ijambo rimwe (yari, yari, izaba) ishyirwa mu itsinda rimwe, bityo amakarita n\'iyo nkoranyamagambo bigakora neza. Ijanisha ni iry\'ukuri kandi rivugururwa buri masegonda 2.',
+    dictTitle: 'Inkoranyamagambo',
+    dictJa: 'Inkoranyamagambo yo kugabanya inyandiko y\'Ikiyapani mu magambo iri gukururwa: ntayo, ibisobanuro biri muri uru rurimi ntibishobora kugabanywamo amagambo yihariye.',
+    dictZh: 'Ururimi rw\'Igishinwa rufite inkoranyamagambo ikoreshwa mu gusobanura amagambo: iyo idahari, ibisobanuro biri muri urwo rurimi ntibishobora gusobanurwa mu magambo.',
+    dictOther: 'Inkoranyamagambo yo kugabanya inyandiko mu magambo irimo gukuramo: idafite, ibisobanuro byanditse muri uru rurimi ntibishobora kugabanywamo amagambo yihariye.',
+    sizeUnknown: 'Ingano yayo ntiramenyekana, bityo nta na porogaramu ifite.',
+    percentReal: 'Ijanisha ni iry\'ukuri kandi rivugururwa buri masegonda 2.',
+    showExplanationA11y: 'Garagaza ibisobanuro'
   }
 }

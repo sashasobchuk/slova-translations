@@ -87,7 +87,10 @@ export const sw: TranslationSchema = {
     translationLanguageLabel: 'Lugha ya tafsiri (lugha ninayoijua)',
     downloadingModel: 'Inapakua modeli…',
     downloadingModelPercent: (percent) => `Inapakua modeli… ${percent}%`,
-    swapLanguagesA11y: 'Badilishana nafasi za lugha'
+    swapLanguagesA11y: 'Badilishana nafasi za lugha',
+    learningLanguageSection: 'Lugha ninayojifunza (lugha ya kujifunza)',
+    translationLanguageSection: 'Lugha ninayoijua (lugha ya tafsiri)',
+    translationModelLoading: 'Modeli ya tafsiri inapakiwa'
   },
 
   menu: {
@@ -1122,6 +1125,26 @@ export const sw: TranslationSchema = {
         blurTranslation: {
           label: 'Blur kutafsiriwa subtitles',
           hint: 'Nakala kutafsiriwa ni blurry mpaka bofya ni'
+        },
+        lemmatization: {
+          label: 'Kuweka maumbo ya neno pamoja',
+          hint: 'Maumbo ya neno moja (run, runs, running): dirisha ibukizi linaonyesha idadi yake, na ukihifadhi maumbo yote yaliyowekwa alama yanahifadhiwa',
+          unavailable: 'Kwa sasa maumbo ya maneno yapo kwa Kiingereza na Kijapani tu',
+          loadFailed: 'Imeshindwa kupakia maumbo ya maneno — jaribu tena',
+          loading: (percent) => `Inapakia maumbo ya maneno… ${percent}%`,
+          jaIntlNote: 'Maumbo ya Kijapani hukusanywa tu na kigawanyi cha kamusi (kuromoji) — kwa Intl hakuna maumbo mapya yatakayoongezwa'
+        },
+        tokenizer: {
+          label: 'Kugawanya katika maneno',
+          hintJa: 'Kamusi ya kuromoji (~17 MB, inapakuliwa pamoja na manukuu ya kwanza ya Kijapani): mipaka sahihi zaidi ya maneno, furigana, maumbo ya maneno ya Kijapani. Intl imo ndani ya kivinjari, haihitaji kupakuliwa',
+          hintZh: 'Kamusi ya pinyin-pro (~19 MB, inapakuliwa pamoja na manukuu ya kwanza ya Kichina): pinyin juu ya maneno. Intl imo ndani ya kivinjari, haihitaji kupakuliwa',
+          dict: 'Kamusi',
+          intl: 'Intl (kivinjari)'
+        },
+        reading: {
+          furigana: 'Furigana',
+          pinyin: 'Pinyin',
+          hint: 'Usomaji kwa herufi ndogo juu ya maneno ya manukuu'
         }
       },
       llmApi: {
@@ -1166,7 +1189,8 @@ export const sw: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Programu ya simu ya Slova',
         caption: 'Slova kwenye simu pia',
-      }
+      },
+      saveTranslationError: (error) => `Imeshindwa kuhifadhi tafsiri: ${error}`
     },
 
     sidePopup: {
@@ -1708,6 +1732,14 @@ export const sw: TranslationSchema = {
       neighbors: 'Sehemu jirani kwa muktadha',
       neighborsHint: 'Sehemu jirani ngapi kila upande hutumika kama muktadha (inahitaji «Tafsiri kwa muktadha»). 0 — bila muktadha.',
       segmentsTitle: 'Tafsiri ya sehemu ikiwa wimbo hauna tafsiri',
+    },
+    modelToast: {
+      title: 'Inapakua modeli ya tafsiri',
+      body: 'Hakuna modeli ya kawaida ya kutafsiri manukuu kwa jozi hii ya lugha, kwa hiyo modeli nzito zaidi ya nje ya mtandao inapakuliwa. Hii hutokea mara moja tu.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `Modeli ${model}: ${percent}%`,
+      ready: (model) => `Modeli ${model} iko tayari. Manukuu yanatafsiriwa nayo.`,
+      failed: (errors) => `Imeshindwa kupakua modeli ya tafsiri. ${errors}`
     }
   },
   translateFontSizePopup: {
@@ -1848,7 +1880,8 @@ export const sw: TranslationSchema = {
       inProgress: 'Tafsiri tayari inaendelea',
       unsupported: 'Haitumiki kwenye kifaa hiki (iOS 18+)',
       invalidParams: (msg) => `Vigezo visivyo sahihi: ${msg}`
-    }
+    },
+    engineLabel: 'Injini ya tafsiri:'
   },
   appOpenReminder: {
     channelName: 'Vikumbusho',
@@ -2119,6 +2152,10 @@ export const sw: TranslationSchema = {
       freeHint: 'Pakua faili ya kitabu kutoka tovuti hizi, kisha uifungue kupitia Slova: katika vipakuliwa «Fungua kwa» au kitufe cha juu «Pakua kutoka kwenye kifaa».',
       openSiteA11y: (label) => `Fungua tovuti ${label}`,
       publicDomainHint: 'Hizi zote ni mali ya umma (public domain) au leseni huru; miundo ni txt, epub. Katika Open Library na Internet Archive ni mali ya umma tu inayopakuliwa — vitabu vingine ni vya kukodi tu.',
+      readPercent: (percent) => `${percent}% imesomwa`,
+      continue: 'Endelea',
+      continueA11y: (title) => `Endelea kusoma ${title}`,
+      continuePercentA11y: (title, percent) => `Endelea kusoma ${title}, ${percent}% imesomwa`
     },
     languagePicker: {
       rowA11y: (value) => `Lugha ya maandishi: ${value}`,
@@ -2748,6 +2785,7 @@ export const sw: TranslationSchema = {
       translateTitlesA11y: (label) => `Tafsiri majina ya sheria: ${label}`,
       translateTitlesLabel: 'Tafsiri majina',
     },
+    emptyReply: '(tupu)'
   },
   connect: {
     tokenRejected: 'Tokeni haikukubaliwa',
@@ -2784,6 +2822,9 @@ export const sw: TranslationSchema = {
       howToShare: 'Jinsi ya kushiriki video',
       close: 'Funga',
       loadingHint: 'Hii itachukua sekunde chache',
+      videoWithSubtitles: 'Video yenye manukuu',
+      changeLanguage: 'Badilisha lugha',
+      chooseLanguage: 'Chagua lugha'
     },
     captcha: {
       title: 'Thibitisha kuwa wewe sio bot',
@@ -3426,7 +3467,8 @@ export const sw: TranslationSchema = {
     explainTitle: 'Uchambuzi (AI)',
     explainReloadA11y: 'Omba uchambuzi tena',
     explainEmpty: 'Tupu kwa sasa',
-    seekToMomentA11y: 'Nenda kwenye wakati huu kwenye video'
+    seekToMomentA11y: 'Nenda kwenye wakati huu kwenye video',
+    contextTranslationA11y: 'Tafsiri yenye muktadha'
   },
   themeSwitcher: {
     dark: 'Mandhari ya giza',
@@ -3593,6 +3635,7 @@ export const sw: TranslationSchema = {
     unknown: 'Kosa lisilojulikana',
     retry: 'Jaribu tena',
     migrationFailed: 'Kosa la uhamiaji (Migration)',
+    reload: 'Pakia upya'
   },
   grammarPackErrors: {
     empty: 'Maandishi tupu',
@@ -3642,7 +3685,12 @@ export const sw: TranslationSchema = {
     speakOriginal: 'Soma maandishi ya awali kwa sauti',
     speakTranslation: 'Soma tafsiri kwa sauti',
     speakAiHint: 'Soma kidokezo AI kwa sauti',
-    durationMs: 'Hint kuonyesha muda bila hotuba, ms'
+    durationMs: 'Hint kuonyesha muda bila hotuba, ms',
+    afterHint: 'Baada ya kidokezo',
+    afterHintClose: '✕ Funga',
+    afterHintStudy: '‹ Jifunze',
+    afterHintKnow: 'Najua ›',
+    afterHintA11y: (option) => `Baada ya kidokezo: ${option}`
   },
   reviewCard: {
     title: 'Maoni yako yanasaidia Slova kukua',
@@ -3651,5 +3699,33 @@ export const sw: TranslationSchema = {
     later: 'Baadaye',
     laterA11y: 'Nikumbushe baadaye',
     never: 'Usionyeshe tena',
+  },
+  examplesPage: {
+    loading: 'Inapakia mifano…',
+    empty: 'Hakuna mifano',
+    emptyFor: (word) => `kwa “${word}”`,
+    swipeHint: '↕ telezesha'
+  },
+  mediaReading: {
+    noMedia: 'Hakuna midia iliyochaguliwa.',
+    toFilters: 'Kwenye vichujio',
+    noText: 'Hakuna maandishi yaliyochaguliwa.',
+    chooseText: 'Tafadhali chagua maandishi kwenye ukurasa wa vichujio.',
+    goToFilters: 'Nenda kwenye vichujio',
+    bookInfo: (book, edition) => `Kitabu ${book}, Toleo: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Modeli ya tafsiri: ${model}`,
+    enginePreparing: (model) => `Modeli “${model}” sasa inaandaliwa: inapakuliwa au inaanzishwa kwenye kumbukumbu ya kifaa. Hapa hakuna asilimia kamili — kinachojulikana ni “inaendelea” au “imekamilika” tu, ndiyo maana duara linazunguka tu. Likitoweka, modeli iko tayari na tafsiri itaenda bila kusita. Modeli inahitajika ili kutafsiri bila intaneti.`,
+    engineDownloading: (model) => `Faili za modeli “${model}” zinapakuliwa kwenye kifaa ili kutafsiri bila intaneti. Asilimia ni halisi (kiasi kilichokwisha pakuliwa) na husasishwa kila sekunde 2.`,
+    lemasTitle: 'Mizizi ya maneno',
+    lemasText: 'Hifadhidata ya mizizi ya maneno (maumbo ya msingi ya maneno) inaandaliwa. Kwa hiyo maumbo tofauti ya neno moja huunganishwa kuwa moja, na kadi na kamusi hufanya kazi ipasavyo. Asilimia ni halisi na husasishwa kila sekunde 2.',
+    dictTitle: 'Kamusi',
+    dictJa: 'Kamusi ya kugawanya maandishi ya Kijapani katika maneno inapakuliwa: bila hiyo manukuu ya lugha hii hayawezi kugawanywa katika maneno tofauti.',
+    dictZh: 'Kamusi ya kugawanya maandishi ya Kichina katika maneno inapakuliwa: bila hiyo manukuu ya lugha hii hayawezi kugawanywa katika maneno tofauti.',
+    dictOther: 'Kamusi ya kugawanya maandishi katika maneno inapakuliwa: bila hiyo manukuu ya lugha hii hayawezi kugawanywa katika maneno tofauti.',
+    sizeUnknown: 'Ukubwa bado haujulikani, kwa hiyo hakuna asilimia.',
+    percentReal: 'Asilimia ni halisi na husasishwa kila sekunde 2.',
+    showExplanationA11y: 'Onyesha maelezo'
   }
 }

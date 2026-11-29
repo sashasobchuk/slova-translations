@@ -86,7 +86,10 @@ export const ht: TranslationSchema = {
     translationLanguageLabel: 'Lang tradiksyon (lang mwen konnen)',
     downloadingModel: 'Téléchargement modèl...',
     downloadingModelPercent: (percent) => `Téléchargement modèl... ${percent}%`,
-    swapLanguagesA11y: 'Chanje lang yo'
+    swapLanguagesA11y: 'Chanje lang yo',
+    learningLanguageSection: 'Lang mwen ap aprann (lang etid)',
+    translationLanguageSection: 'Lang mwen konnen an (lang tradiksyon)',
+    translationModelLoading: 'Modèl la tradiksyon se chaje'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const ht: TranslationSchema = {
         blurTranslation: {
           label: 'Blur tradui sous-titres yo',
           hint: 'Tèks la tradui se flou jiskaske ou klike sou li'
+        },
+        lemmatization: {
+          label: 'Lematizasyon',
+          hint: 'Fòm yon sèl mo (kouri, kouri, kouri): popup la montre konbyen gen, ak ekonomize kenbe tout fòm tcheke',
+          unavailable: 'Fòm mo yo disponib sèlman pou Anglè ak Japonè pou kounye a',
+          loadFailed: 'Pa ka chaje fòm mo — eseye ankò',
+          loading: (percent) => `Chaje fòm mo... ${percent}%`,
+          jaIntlNote: 'Fòm mo Japonè yo kolekte sèlman pa diksyonè tokenizer (kuromoji) — ak Intl pa gen nouvo fòm yo te ajoute'
+        },
+        tokenizer: {
+          label: 'Segmantasyon mo',
+          hintJa: 'Diksyonè kuromoji a (~ 17 MB, telechaje ak premye subtitles Japonè yo): pi egzat limit mo, furigana ak fòm mo Japonè yo. Intl se bati nan navigatè a epi li bezwen pa download',
+          hintZh: 'Diksyonè a pinyin-pro (~ 19 MB, telechaje ak premye Chinwa sous-titres): pinyin pi wo a mo yo. Intl se bati nan navigatè a epi li bezwen pa download',
+          dict: 'Diksyonè',
+          intl: 'Intl (navigatè)'
+        },
+        reading: {
+          furigana: 'Furigana',
+          pinyin: 'Pinyin',
+          hint: 'Lekti a nan ti ekri an lèt detache pi wo a mo yo subtitle'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const ht: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova mobil app',
         caption: 'Slova sou telefòn ou tou',
-      }
+      },
+      saveTranslationError: (error) => `Echwe pou sove tradiksyon: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'Subtitle mo:',
@@ -1697,6 +1721,14 @@ export const ht: TranslationSchema = {
       neighbors: 'Segman vwazen pou kontèks',
       neighborsHint: 'Konbyen segman vwazen sou chak bò yo itilize kòm kontèks (egzije "Translate with context"). 0  pa gen kontèks.',
       segmentsTitle: 'Segman tradiksyon lè tras la pa gen okenn tradiksyon',
+    },
+    modelToast: {
+      title: 'Téléchargement yon modèl tradiksyon',
+      body: 'Pa gen okenn modèl tradiksyon subtitle estanda pou pè lang sa a, se konsa yon modèl offline pi lou ap telechaje. Sa rive yon sèl fwa.',
+      m2mLabel: 'M2M100 (~ 630 MB)',
+      progress: (model, percent) => `Modèl ${model}: ${percent}%`,
+      ready: (model) => `Modèl la ${model} se pare. Subtitles yo tradui ak li.`,
+      failed: (errors) => `Pa t 'kapab telechaje modèl la tradiksyon. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const ht: TranslationSchema = {
       inProgress: 'Tradiksyon an deja an pwogrè',
       unsupported: 'Pa sipòte sou aparèy sa a (iOS 18+)',
       invalidParams: (msg) => `Envalid paramèt: ${msg}`
-    }
+    },
+    engineLabel: 'Motè tradiksyon:'
   },
   appOpenReminder: {
     channelName: 'Rapèl',
@@ -2116,6 +2149,10 @@ export const ht: TranslationSchema = {
       freeHint: 'Sou sit sa yo ou telechaje dosye a liv, Lè sa a, louvri li nan Slova:  Louvri ak  nan downloads oswa  Download soti nan aparèy  bouton pi wo a.',
       openSiteA11y: (label) => `Sit ouvè ${label}`,
       publicDomainHint: 'Tout sa se domèn piblik oswa lisans gratis; fòma  txt, epub. Bibliyotèk Ouvè ak Achiv Entènèt ofri sèlman domèn piblik pou telechaje  rès liv yo gen pou lwe sèlman.',
+      readPercent: (percent) => `${percent}% li`,
+      continue: 'Kontinye',
+      continueA11y: (title) => `Kontinye lekti ${title}`,
+      continuePercentA11y: (title, percent) => `Kontinye li ${title}, ${percent}% li`
     },
     languagePicker: {
       rowA11y: (value) => `Lang tèks: ${value}`,
@@ -2745,6 +2782,7 @@ export const ht: TranslationSchema = {
       translateTitlesA11y: (label) => `Tradiksyon nan non règ: ${label}`,
       translateTitlesLabel: 'tradui non yo',
     },
+    emptyReply: '(vwa)'
   },
   connect: {
     tokenRejected: 'Token pa anfòm',
@@ -2781,6 +2819,9 @@ export const ht: TranslationSchema = {
       howToShare: 'Kijan pou pataje yon videyo',
       close: 'Fèmen',
       loadingHint: 'Sa pral pran kèk segond',
+      videoWithSubtitles: 'Videyo ak sous-titres',
+      changeLanguage: 'Chanje lang',
+      chooseLanguage: 'Chwazi lang'
     },
     captcha: {
       title: 'Konfime ke ou pa yon bot',
@@ -3423,7 +3464,8 @@ export const ht: TranslationSchema = {
     explainTitle: 'Eksplikasyon (AI)',
     explainReloadA11y: 'Mande eksplikasyon an ankò',
     explainEmpty: 'Vide pou kounye a',
-    seekToMomentA11y: 'Ale nan moman sa a nan videyo a'
+    seekToMomentA11y: 'Ale nan moman sa a nan videyo a',
+    contextTranslationA11y: 'Tradiksyon ak kontèks'
   },
   themeSwitcher: {
     dark: 'Tèm nwa',
@@ -3590,6 +3632,7 @@ export const ht: TranslationSchema = {
     unknown: 'Erè enkoni',
     retry: 'Eseye ankò',
     migrationFailed: 'Erè migrasyon',
+    reload: 'Reload'
   },
   grammarPackErrors: {
     empty: 'Tèks vid',
@@ -3639,7 +3682,12 @@ export const ht: TranslationSchema = {
     speakOriginal: 'Li orijinal la byen fò',
     speakTranslation: 'Li tradiksyon an byen fò',
     speakAiHint: 'Li sijesyon AI la byen fò',
-    durationMs: 'Tan ekspozisyon endikasyon san pale, ms'
+    durationMs: 'Tan ekspozisyon endikasyon san pale, ms',
+    afterHint: 'Apre sijesyon',
+    afterHintClose: '✕ Fèmen',
+    afterHintStudy: '‹ Aprann',
+    afterHintKnow: 'Mwen konnen ›',
+    afterHintA11y: (option) => `Apre sijesyon: ${option}`
   },
   reviewCard: {
     title: 'Revizyon ou ede Slova grandi',
@@ -3648,5 +3696,33 @@ export const ht: TranslationSchema = {
     later: 'Pita',
     laterA11y: 'Sonje m pi ta',
     never: 'Pa montre ankò'
+  },
+  examplesPage: {
+    loading: 'Chaje egzanp...',
+    empty: 'Pa gen egzanp',
+    emptyFor: (word) => `pou ${word}`,
+    swipeHint: '↕ Swipe'
+  },
+  mediaReading: {
+    noMedia: 'Pa gen medya chwazi.',
+    toFilters: 'Pou filtè',
+    noText: 'Pa gen tèks chwazi.',
+    chooseText: 'Tanpri chwazi yon tèks nan paj filtre yo.',
+    goToFilters: 'Ale nan filtè',
+    bookInfo: (book, edition) => `Liv ${book}, Edisyon: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Modèl tradiksyon: ${model}`,
+    enginePreparing: (model) => `Modèl la ${model} ap resevwa pare: li se downloading oswa kòmanse nan memwa a aparèy. Pa gen okenn pousantaj egzak isit la — sèlman "an pwogrè" oswa "fè" li te ye, se konsa sèk la jis vire. Lè li disparèt, modèl la pare ak tradiksyon kouri san yo pa sispann. Modèl la nesesè pou tradui san entènèt.`,
+    engineDownloading: (model) => `Dosye modèl ${model} yo ap telechaje nan aparèy la pou ou ka tradui san entènèt. Pousantaj la se reyèl (konbyen se deja telechaje) ak mete ajou chak 2 segonn.`,
+    lemasTitle: 'Lèm',
+    lemasText: 'Se baz done a lemma (fòm debaz nan mo) ki te prepare. Avèk li, diferan fòm yon mo (te, te, dwe) yo gwoupe nan yon sèl, se konsa kat yo ak diksyonè a travay kòrèkteman. Pousantaj la se reyèl ak mete ajou chak 2 segonn.',
+    dictTitle: 'Diksyonè',
+    dictJa: 'Yon diksyonè pou divize tèks Japonè nan mo se téléchargement: san li, sous-titres nan lang sa a pa ka divize an mo separe.',
+    dictZh: 'Yon diksyonè pou divize tèks Chinwa nan mo se téléchargement: san li, sous-titres nan lang sa a pa ka divize an mo separe.',
+    dictOther: 'Yon diksyonè pou divize tèks nan mo se téléchargement: san li, sous-titres nan lang sa a pa ka divize an mo separe.',
+    sizeUnknown: 'Gwosè a pa konnen ankò, se konsa pa gen okenn pousantaj.',
+    percentReal: 'Pousantaj la se reyèl ak mete ajou chak 2 segonn.',
+    showExplanationA11y: 'Montre eksplikasyon'
   }
 }

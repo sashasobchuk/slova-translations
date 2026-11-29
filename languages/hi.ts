@@ -92,7 +92,10 @@ export const hi: TranslationSchema = {
     translationLanguageLabel: 'अनुवाद की भाषा (वह भाषा जो मैं जानता हूँ)',
     downloadingModel: 'मॉडल डाउनलोड हो रहा है…',
     downloadingModelPercent: (percent) => `मॉडल डाउनलोड हो रहा है… ${percent}%`,
-    swapLanguagesA11y: 'भाषाएं आपस में बदलें'
+    swapLanguagesA11y: 'भाषाएं आपस में बदलें',
+    learningLanguageSection: 'वह भाषा जो मैं सीख रहा हूँ (सीखने की भाषा)',
+    translationLanguageSection: 'वह भाषा जो मैं जानता हूँ (अनुवाद की भाषा)',
+    translationModelLoading: 'अनुवाद मॉडल लोड हो रहा है'
   },
 
   menu: {
@@ -1124,6 +1127,26 @@ export const hi: TranslationSchema = {
         blurTranslation: {
           label: 'अनुवादित उपशीर्षक को धुंधला करें',
           hint: 'अनुवादित पाठ धुंधला है जब तक आप इसे क्लिक करें'
+        },
+        lemmatization: {
+          label: 'शब्द-रूप समूहन',
+          hint: 'एक शब्द के रूप (run, runs, running): पॉपअप उनकी संख्या दिखाता है, और सहेजने पर सभी चुने हुए रूप सहेजे जाते हैं',
+          unavailable: 'शब्द-रूप अभी केवल अंग्रेज़ी और जापानी के लिए उपलब्ध हैं',
+          loadFailed: 'शब्द-रूप लोड नहीं हो सके — फिर से कोशिश करें',
+          loading: (percent) => `शब्द-रूप लोड हो रहे हैं… ${percent}%`,
+          jaIntlNote: 'जापानी रूप केवल शब्दकोश टोकनाइज़र (kuromoji) इकट्ठा करता है — Intl से नए रूप नहीं जुड़ेंगे'
+        },
+        tokenizer: {
+          label: 'शब्दों में बाँटना',
+          hintJa: 'kuromoji शब्दकोश (~17 MB, पहले जापानी सबटाइटल के साथ डाउनलोड होता है): शब्दों की ज़्यादा सटीक सीमाएँ, फ़ुरिगाना, जापानी शब्द-रूप। Intl ब्राउज़र में बना हुआ है, डाउनलोड नहीं चाहिए',
+          hintZh: 'pinyin-pro शब्दकोश (~19 MB, पहले चीनी सबटाइटल के साथ डाउनलोड होता है): शब्दों के ऊपर पिनयिन। Intl ब्राउज़र में बना हुआ है, डाउनलोड नहीं चाहिए',
+          dict: 'शब्दकोश',
+          intl: 'Intl (ब्राउज़र)'
+        },
+        reading: {
+          furigana: 'फ़ुरिगाना',
+          pinyin: 'पिनयिन',
+          hint: 'सबटाइटल के शब्दों के ऊपर छोटे अक्षरों में उच्चारण'
         }
       },
       llmApi: {
@@ -1168,7 +1191,8 @@ export const hi: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova मोबाइल ऐप',
         caption: 'Slova फ़ोन पर भी',
-      }
+      },
+      saveTranslationError: (error) => `अनुवाद सहेजा नहीं जा सका: ${error}`
     },
 
     sidePopup: {
@@ -1711,6 +1735,14 @@ export const hi: TranslationSchema = {
       neighbors: 'संदर्भ के लिए पड़ोसी खंड',
       neighborsHint: 'हर तरफ़ के कितने पड़ोसी खंड संदर्भ के रूप में जाते हैं («संदर्भ के साथ अनुवाद करें» ज़रूरी)। 0 — बिना संदर्भ।',
       segmentsTitle: 'ट्रैक में अनुवाद न होने पर खंडों का अनुवाद',
+    },
+    modelToast: {
+      title: 'अनुवाद मॉडल डाउनलोड हो रहा है',
+      body: 'इस भाषा-जोड़ी के लिए सबटाइटल अनुवाद का कोई मानक मॉडल नहीं है, इसलिए एक भारी ऑफ़लाइन मॉडल डाउनलोड हो रहा है। ऐसा केवल एक बार होता है।',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `मॉडल ${model}: ${percent}%`,
+      ready: (model) => `मॉडल ${model} तैयार है। सबटाइटल इसी से अनुवादित हो रहे हैं।`,
+      failed: (errors) => `अनुवाद मॉडल डाउनलोड नहीं हो सका। ${errors}`
     }
   },
   translateFontSizePopup: {
@@ -1851,7 +1883,8 @@ export const hi: TranslationSchema = {
       inProgress: 'अनुवाद पहले से चल रहा है',
       unsupported: 'इस डिवाइस पर समर्थित नहीं है (iOS 18+)',
       invalidParams: (msg) => `अमान्य पैरामीटर: ${msg}`
-    }
+    },
+    engineLabel: 'अनुवाद इंजन:'
   },
   appOpenReminder: {
     channelName: 'रिमाइंडर',
@@ -2122,6 +2155,10 @@ export const hi: TranslationSchema = {
       freeHint: 'इन साइटों से किताब की फ़ाइल डाउनलोड करें और फिर इसे Slova के ज़रिए खोलें: डाउनलोड्स में «इसके साथ खोलें» या ऊपर «डिवाइस से अपलोड करें» बटन से।',
       openSiteA11y: (label) => `साइट ${label} खोलें`,
       publicDomainHint: 'ये सभी पब्लिक डोमेन या मुक्त लाइसेंस हैं; फ़ॉर्मेट — txt, epub। Open Library और Internet Archive में केवल पब्लिक डोमेन ही डाउनलोड होता है — बाकी किताबें वहां केवल किराए पर मिलती हैं।',
+      readPercent: (percent) => `${percent}% पढ़ा गया`,
+      continue: 'जारी रखें',
+      continueA11y: (title) => `${title} पढ़ना जारी रखें`,
+      continuePercentA11y: (title, percent) => `${title} पढ़ना जारी रखें, ${percent}% पढ़ा गया`
     },
     languagePicker: {
       rowA11y: (value) => `टेक्स्ट की भाषा: ${value}`,
@@ -2751,6 +2788,7 @@ export const hi: TranslationSchema = {
       translateTitlesA11y: (label) => `नियमों के नामों का अनुवाद: ${label}`,
       translateTitlesLabel: 'नामों का अनुवाद करें',
     },
+    emptyReply: '(खाली)'
   },
   connect: {
     tokenRejected: 'टोकन अमान्य है',
@@ -2787,6 +2825,9 @@ export const hi: TranslationSchema = {
       howToShare: 'वीडियो कैसे शेयर करें',
       close: 'बंद करें',
       loadingHint: 'इसमें कुछ सेकंड लगेंगे',
+      videoWithSubtitles: 'सबटाइटल वाला वीडियो',
+      changeLanguage: 'भाषा बदलें',
+      chooseLanguage: 'भाषा चुनें'
     },
     captcha: {
       title: 'पुष्टि करें कि आप बॉट नहीं हैं',
@@ -3429,7 +3470,8 @@ export const hi: TranslationSchema = {
     explainTitle: 'व्याख्या (AI)',
     explainReloadA11y: 'व्याख्या फिर से पूछें',
     explainEmpty: 'अभी खाली है',
-    seekToMomentA11y: 'वीडियो में इस पल पर जाएँ'
+    seekToMomentA11y: 'वीडियो में इस पल पर जाएँ',
+    contextTranslationA11y: 'संदर्भ के साथ अनुवाद'
   },
   themeSwitcher: {
     dark: 'डार्क थीम',
@@ -3596,6 +3638,7 @@ export const hi: TranslationSchema = {
     unknown: 'अज्ञात त्रुटि',
     retry: 'पुनः प्रयास करें',
     migrationFailed: 'माइग्रेशन त्रुटि',
+    reload: 'फिर से लोड करें'
   },
   grammarPackErrors: {
     empty: 'खाली टेक्स्ट',
@@ -3645,7 +3688,12 @@ export const hi: TranslationSchema = {
     speakOriginal: 'मूल को ज़ोर से पढ़ें',
     speakTranslation: 'अनुवाद को ज़ोर से पढ़ें',
     speakAiHint: 'एआई संकेत ज़ोर से पढ़ें',
-    durationMs: 'बिना भाषण के संकेत प्रदर्शन समय, ms'
+    durationMs: 'बिना भाषण के संकेत प्रदर्शन समय, ms',
+    afterHint: 'संकेत के बाद',
+    afterHintClose: '✕ बंद करें',
+    afterHintStudy: '‹ सीखें',
+    afterHintKnow: 'जानता हूँ ›',
+    afterHintA11y: (option) => `संकेत के बाद: ${option}`
   },
   reviewCard: {
     title: 'आपकी समीक्षा Slova को बढ़ने में मदद करती है',
@@ -3654,5 +3702,33 @@ export const hi: TranslationSchema = {
     later: 'बाद में',
     laterA11y: 'बाद में याद दिलाएँ',
     never: 'फिर से न दिखाएँ',
+  },
+  examplesPage: {
+    loading: 'उदाहरण लोड हो रहे हैं…',
+    empty: 'कोई उदाहरण नहीं',
+    emptyFor: (word) => `«${word}» के लिए`,
+    swipeHint: '↕ स्वाइप करें'
+  },
+  mediaReading: {
+    noMedia: 'कोई मीडिया नहीं चुना गया।',
+    toFilters: 'फ़िल्टर पर',
+    noText: 'कोई टेक्स्ट नहीं चुना गया।',
+    chooseText: 'कृपया फ़िल्टर पेज पर कोई टेक्स्ट चुनें।',
+    goToFilters: 'फ़िल्टर पर जाएँ',
+    bookInfo: (book, edition) => `किताब ${book}, संस्करण: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `अनुवाद मॉडल: ${model}`,
+    enginePreparing: (model) => `मॉडल «${model}» अभी काम के लिए तैयार हो रहा है: डाउनलोड हो रहा है या डिवाइस की मेमोरी में शुरू हो रहा है। यहाँ सटीक प्रतिशत नहीं है — केवल «चल रहा है» या «हो गया» पता है, इसलिए गोला बस घूमता है। जब यह गायब हो जाए, मॉडल तैयार है और अनुवाद बिना रुकावट चलेगा। बिना इंटरनेट अनुवाद के लिए मॉडल चाहिए।`,
+    engineDownloading: (model) => `बिना इंटरनेट अनुवाद के लिए मॉडल «${model}» की फ़ाइलें डिवाइस पर डाउनलोड हो रही हैं। प्रतिशत असली है (कितना डाउनलोड हो चुका है) और हर 2 सेकंड में अपडेट होता है।`,
+    lemasTitle: 'लेमा',
+    lemasText: 'लेमा (शब्दों के मूल रूप) का डेटाबेस तैयार हो रहा है। इसकी मदद से एक शब्द के अलग-अलग रूप (था, है, होगा) एक में मिल जाते हैं, और कार्ड व शब्दकोश सही काम करते हैं। प्रतिशत असली है और हर 2 सेकंड में अपडेट होता है।',
+    dictTitle: 'शब्दकोश',
+    dictJa: 'जापानी टेक्स्ट को शब्दों में बाँटने के लिए शब्दकोश डाउनलोड हो रहा है: इसके बिना इस भाषा के सबटाइटल को अलग-अलग शब्दों में नहीं बाँटा जा सकता।',
+    dictZh: 'चीनी टेक्स्ट को शब्दों में बाँटने के लिए शब्दकोश डाउनलोड हो रहा है: इसके बिना इस भाषा के सबटाइटल को अलग-अलग शब्दों में नहीं बाँटा जा सकता।',
+    dictOther: 'टेक्स्ट को शब्दों में बाँटने के लिए शब्दकोश डाउनलोड हो रहा है: इसके बिना इस भाषा के सबटाइटल को अलग-अलग शब्दों में नहीं बाँटा जा सकता।',
+    sizeUnknown: 'आकार अभी पता नहीं है, इसलिए प्रतिशत नहीं है।',
+    percentReal: 'प्रतिशत असली है और हर 2 सेकंड में अपडेट होता है।',
+    showExplanationA11y: 'व्याख्या दिखाएँ'
   }
 }

@@ -86,7 +86,10 @@ export const ps: TranslationSchema = {
     translationLanguageLabel: 'د ژباړې ژبه (هغه ژبه چې زه پرې پوهېږم)',
     downloadingModel: 'د ډاونلوډ کولو ماډل...',
     downloadingModelPercent: (percent) => `د ډاونلوډ کولو ماډل... ${percent}%`,
-    swapLanguagesA11y: 'د ژبو بدلول'
+    swapLanguagesA11y: 'د ژبو بدلول',
+    learningLanguageSection: 'هغه ژبه چې زه یې زده کوم (د زده کړې ژبه)',
+    translationLanguageSection: 'ژبه چې زه پرې پوهېږم (د ژباړې ژبه)',
+    translationModelLoading: 'د ژباړې ماډل بارول کیږي'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const ps: TranslationSchema = {
         blurTranslation: {
           label: 'د ژباړل شویو فرعي سرلیکونو پټول',
           hint: 'ژباړل شوی متن تر هغه وخته پورې مبهم دی چې تاسو یې کلیک وکړئ'
+        },
+        lemmatization: {
+          label: 'لیماتيزه کول',
+          hint: 'د یوې کلمې فورمې (د چلولو، چلولو، چلولو): پاپ اپ ښیي چې څومره شتون لري، او خوندي کول ټول چیک شوي فورمې ساتي',
+          unavailable: 'د کلمې فورمې یوازې د انګلیسي او جاپاني ژبو لپاره شتون لري تر دې دمه',
+          loadFailed: 'د کلمې فورمې — نشي پورته کولی بیا هڅه وکړئ',
+          loading: (percent) => `د کلمې فورمې پورته کول... ${percent}%`,
+          jaIntlNote: 'د جاپاني کلمې ب formsې یوازې د لغت ټوکنایزر (kuromoji) لخوا راټول شوي دي — د Intl سره هیڅ نوي ب formsې نه اضافه کیږي'
+        },
+        tokenizer: {
+          label: 'د کلمو ویشل',
+          hintJa: 'د کوروموجي قاموس (~ 17 MB ، د لومړي جاپاني فرعي سرلیکونو سره ډاونلوډ شوی): د کلمو ډیر دقیق حدونه ، فوریګانا او د جاپاني کلمو ب .ې. Intl په براوزر کې جوړ شوی دی او ډاونلوډ ته اړتیا نلري',
+          hintZh: 'د پینین پرو قاموس (~ 19 MB ، د لومړي چینایي فرعي سرلیکونو سره ډاونلوډ شوی): د کلمو پورته پینین. Intl په براوزر کې جوړ شوی دی او ډاونلوډ ته اړتیا نلري',
+          dict: 'لغتونه',
+          intl: 'Intl (د لټونګر)'
+        },
+        reading: {
+          furigana: 'فرېګانا',
+          pinyin: 'د پينين نوم',
+          hint: 'د فرعي سرلیکونو پورته په کوچني چاپ کې لوستل'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const ps: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova د موبایل اپلیکیشن',
         caption: 'Slova ستاسو په تلیفون کې هم',
-      }
+      },
+      saveTranslationError: (error) => `د ژباړې خوندي کولو کې ناکامي: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'د فرعي سرلیکونو کلمې:',
@@ -1697,6 +1721,14 @@ export const ps: TranslationSchema = {
       neighbors: 'د شرایطو لپاره ګاونډي برخې',
       neighborsHint: 'په هر اړخ کې څومره ګاونډي برخې د شرایطو په توګه کارول کیږي ("د شرایطو سره ژباړه" ته اړتیا لري). 0  هیڅ شرایط نه لري.',
       segmentsTitle: 'د برخې ژباړه کله چې ټریک هیڅ ژباړه نلري',
+    },
+    modelToast: {
+      title: 'د ژباړې ماډل ډاونلوډ کول',
+      body: 'د دې ژبې جوړې لپاره د فرعي سرلیکونو د ژباړې معیاري ماډل نشته، نو له دې امله یو ډیر دروند آفلاین ماډل ډاونلوډ شوی دی. دا یوازې یو ځل پیښیږي.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `ماډل ${model}: ${percent}٪`,
+      ready: (model) => `د ${model} ماډل چمتو دی. فرعي سرلیکونه ورسره ژباړل شوي دي.`,
+      failed: (errors) => `د ژباړې ماډل نه شو ښکته کولای. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const ps: TranslationSchema = {
       inProgress: 'ژباړه لا تر اوسه روانه ده',
       unsupported: 'په دې وسیله کې ملاتړ نه کیږي (iOS 18+)',
       invalidParams: (msg) => `ناقانونه پیرامیټونه: ${msg}`
-    }
+    },
+    engineLabel: 'د ژباړې انجن:'
   },
   appOpenReminder: {
     channelName: 'یادونې',
@@ -2116,6 +2149,10 @@ export const ps: TranslationSchema = {
       freeHint: 'په دې سایټونو کې تاسو د کتاب فایل ډاونلوډ کړئ ، بیا یې د Slova له لارې خلاص کړئ:  په ډاونلوډونو کې د  سره خلاص کړئ یا پورته د  له وسیلې څخه ډاونلوډ کړئ  ت buttonۍ.',
       openSiteA11y: (label) => `پرانیستې سایټ ${label}`,
       publicDomainHint: 'دا ټول عامه ډومین یا وړیا جوازونه دي؛ فارمیټونه  txt ، epub. خلاص کتابتون او د انټرنیټ آرشیف یوازې د ډاونلوډ لپاره عامه ډومین وړاندیز کوي  پاتې کتابونه یوازې د کرایې لپاره دي.',
+      readPercent: (percent) => `${percent}٪ لوستل شوي`,
+      continue: 'دوام ورکړئ',
+      continueA11y: (title) => `لوستلو ته دوام ورکړئ ${title}`,
+      continuePercentA11y: (title, percent) => `لوستلو ته دوام ورکړئ ${title}، ${percent}٪ لوستل`
     },
     languagePicker: {
       rowA11y: (value) => `د متن ژبه: ${value}`,
@@ -2745,6 +2782,7 @@ export const ps: TranslationSchema = {
       translateTitlesA11y: (label) => `د قاعدې نومونو ژباړه: ${label}`,
       translateTitlesLabel: 'د نومونو ژباړه',
     },
+    emptyReply: '(خالي)'
   },
   connect: {
     tokenRejected: 'ټوکن سم نه دی',
@@ -2781,6 +2819,9 @@ export const ps: TranslationSchema = {
       howToShare: 'څنګه ویډیو شریک کړئ',
       close: 'نږدې',
       loadingHint: 'دا به څو ثانیې وخت ونیسي',
+      videoWithSubtitles: 'ویډیو د فرعي سرلیکونو سره',
+      changeLanguage: 'د ژبې بدلول',
+      chooseLanguage: 'ژبه غوره کړئ'
     },
     captcha: {
       title: 'تایید کړئ چې تاسو یو بوټ نه یاست',
@@ -3423,7 +3464,8 @@ export const ps: TranslationSchema = {
     explainTitle: 'تشریح (AI)',
     explainReloadA11y: 'د وضاحت غوښتنه بیا وکړئ',
     explainEmpty: 'د اوس لپاره خالي دی',
-    seekToMomentA11y: 'په ویډیو کې دې شیبې ته لاړ شئ'
+    seekToMomentA11y: 'په ویډیو کې دې شیبې ته لاړ شئ',
+    contextTranslationA11y: 'د متن سره ژباړه'
   },
   themeSwitcher: {
     dark: 'د تورې موضوع',
@@ -3590,6 +3632,7 @@ export const ps: TranslationSchema = {
     unknown: 'نامعلومه تېروتنه',
     retry: 'یو ځل بیا هڅه وکړئ',
     migrationFailed: 'د مهاجرت تېروتنه',
+    reload: 'بیا ډک کړئ'
   },
   grammarPackErrors: {
     empty: 'خالي متن',
@@ -3639,7 +3682,12 @@ export const ps: TranslationSchema = {
     speakOriginal: 'اصلي متن په لوړ غږ ولولئ',
     speakTranslation: 'ژباړه په لوړ غږ ولولئ',
     speakAiHint: 'د AI لارښود په لوړ غږ ولولئ',
-    durationMs: 'د خبرو پرته د اشارې ښودلو وخت، ms'
+    durationMs: 'د خبرو پرته د اشارې ښودلو وخت، ms',
+    afterHint: 'د اشارې وروسته',
+    afterHintClose: '✕ نږدې',
+    afterHintStudy: '‹ زده کړه',
+    afterHintKnow: 'زه پوهېږم ›',
+    afterHintA11y: (option) => `د اشارې وروسته: ${option}`
   },
   reviewCard: {
     title: 'ستاسو بیاکتنه د Slova وده کې مرسته کوي',
@@ -3648,5 +3696,33 @@ export const ps: TranslationSchema = {
     later: 'وروسته',
     laterA11y: 'ما ته يې وروسته يادونه وکړه',
     never: 'بیا مه ښکاره کیږئ'
+  },
+  examplesPage: {
+    loading: 'د مثالونو پورته کول...',
+    empty: 'بېلګې نشته',
+    emptyFor: (word) => `د ${word} لپاره`,
+    swipeHint: '↕ ځوړند کړئ'
+  },
+  mediaReading: {
+    noMedia: 'کومې رسنۍ نه دي ټاکل شوې.',
+    toFilters: 'د فلټرونو لپاره',
+    noText: 'کوم متن نه دی ټاکل شوی.',
+    chooseText: 'مهرباني وکړئ د فلټرونو په پاڼه کې یو متن غوره کړئ.',
+    goToFilters: 'فلټرونو ته لاړ شئ',
+    bookInfo: (book, edition) => `کتاب ${book}، خپرونه: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `د ژباړې ماډل: ${model}`,
+    enginePreparing: (model) => `د ${model} ماډل چمتو کیږي: دا د وسیلې په حافظه کې ډاونلوډ یا پیل کوي. دلته هیڅ دقیق فیصدي شتون نلري — یوازې  په پرمختګ کې  یا  بشپړ شوی  پیژندل شوی ، نو دایره یوازې ګرځي. کله چې دا ورک شي، ماډل چمتو دی او ژباړه پرته له وقفې پرمخ ځي. ماډل د انټرنیټ پرته د ژباړې لپاره اړین دی.`,
+    engineDownloading: (model) => `د ${model} ماډل فایلونه وسیله ته ډاونلوډ کیږي نو تاسو کولی شئ د انټرنیټ پرته ژباړه وکړئ. سلنه ریښتیني ده (څومره لا دمخه ډاونلوډ شوی) او په هرو 2 ثانیو کې تازه کیږي.`,
+    lemasTitle: 'لیمې',
+    lemasText: 'د لیما ډیټابیس (د کلمو لومړني شکلونه) چمتو کیږي. د دې سره ، د یوې کلمې مختلف ډولونه (ولې ، وې ، وي) په یو کې ګروپ شوي ، نو کارتونه او قاموس په سمه توګه کار کوي. سلنه ریښتیا ده او په هرو دوو ثانیو کې تازه کیږي.',
+    dictTitle: 'لغتونه',
+    dictJa: 'د جاپاني متن په کلمو ویشلو لپاره یو قاموس ډاونلوډ کیږي: پرته له دې ، پدې ژبه کې فرعي سرلیکونه په جلا کلمو ویشل کیدی نشي.',
+    dictZh: 'د چینایي متن په کلمو ویشلو لپاره یو قاموس ډاونلوډ کیږي: پرته له دې ، پدې ژبه کې فرعي سرلیکونه په جلا کلمو ویشل کیدی نشي.',
+    dictOther: 'په کلمو کې د متن ویشلو لپاره یو قاموس ډاونلوډ کیږي: پرته له دې ، پدې ژبه کې فرعي سرلیکونه په جلا کلمو ویشل کیدی نشي.',
+    sizeUnknown: 'اندازه لا تر اوسه نه ده معلومه، نو په سلو کې نه شته.',
+    percentReal: 'سلنه ریښتیا ده او په هرو دوو ثانیو کې تازه کیږي.',
+    showExplanationA11y: 'توضیحات ښکاره کړئ'
   }
 }

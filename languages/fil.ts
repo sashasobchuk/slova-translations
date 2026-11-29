@@ -90,7 +90,10 @@ export const fil: TranslationSchema = {
     translationLanguageLabel: 'Wika ng pagsasalin (wikang alam ko)',
     downloadingModel: 'Dina-download ang model…',
     downloadingModelPercent: (percent) => `Dina-download ang model… ${percent}%`,
-    swapLanguagesA11y: 'Swap languages'
+    swapLanguagesA11y: 'Swap languages',
+    learningLanguageSection: 'Ang wikang pinag-aaralan ko (wika ng pag-aaral)',
+    translationLanguageSection: 'Ang wikang alam ko (wika ng salin)',
+    translationModelLoading: 'Nilo-load ang modelo ng pagsasalin'
   },
 
   menu: {
@@ -1127,6 +1130,26 @@ export const fil: TranslationSchema = {
         blurTranslation: {
           label: 'I-blur ang isinalin na mga subtitle',
           hint: 'Ang isinalin na teksto ay blurred hanggang sa i-click mo ito'
+        },
+        lemmatization: {
+          label: 'Lemmatization',
+          hint: 'Mga anyo ng isang salita (run, runs, running): ipinapakita ng popup kung ilan, at sa pag-save ay sine-save ang lahat ng may tsek na anyo',
+          unavailable: 'Sa ngayon, may mga anyo ng salita lang para sa Ingles at Hapon',
+          loadFailed: 'Hindi na-load ang mga anyo ng salita — subukan ulit',
+          loading: (percent) => `Nilo-load ang mga anyo ng salita… ${percent}%`,
+          jaIntlNote: 'Ang mga anyong Hapon ay kinokolekta lang ng dictionary tokenizer (kuromoji) — sa Intl, walang bagong anyo'
+        },
+        tokenizer: {
+          label: 'Paghahati sa mga salita',
+          hintJa: 'Diksiyunaryong kuromoji (~17 MB, dina-download kasabay ng unang Japanese subtitles): mas eksaktong hangganan ng salita, furigana, mga anyo ng salitang Hapon. Nakapaloob ang Intl sa browser, walang download',
+          hintZh: 'Diksiyunaryong pinyin-pro (~19 MB, dina-download kasabay ng unang Chinese subtitles): pinyin sa itaas ng mga salita. Nakapaloob ang Intl sa browser, walang download',
+          dict: 'Diksiyunaryo',
+          intl: 'Intl (browser)'
+        },
+        reading: {
+          furigana: 'Furigana',
+          pinyin: 'Pinyin',
+          hint: 'Ang bigkas sa maliit na titik sa itaas ng mga salita ng subtitle'
         }
       },
       llmApi: {
@@ -1171,7 +1194,8 @@ export const fil: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Mobile app ng Slova',
         caption: 'Slova sa telepono rin',
-      }
+      },
+      saveTranslationError: (error) => `Hindi na-save ang salin: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'Mga salita sa subtitle:',
@@ -1713,6 +1737,14 @@ export const fil: TranslationSchema = {
       neighbors: 'Mga katabing segment para sa konteksto',
       neighborsHint: 'Ilang katabing segment sa bawat panig ang gagamiting konteksto (kailangan ang «Isalin na may konteksto»). 0 — walang konteksto.',
       segmentsTitle: 'Pagsasalin ng mga segment kung walang salin ang track',
+    },
+    modelToast: {
+      title: 'Dina-download ang modelo ng pagsasalin',
+      body: 'Walang karaniwang modelo ng pagsasalin ng subtitle para sa pares ng wikang ito, kaya isang mas mabigat na offline na modelo ang dina-download. Isang beses lang ito.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `Modelo ${model}: ${percent}%`,
+      ready: (model) => `Handa na ang modelong ${model}. Dito isinasalin ang mga subtitle.`,
+      failed: (errors) => `Hindi ma-download ang modelo ng pagsasalin. ${errors}`
     }
   },
   translateFontSizePopup: {
@@ -1853,7 +1885,8 @@ export const fil: TranslationSchema = {
       inProgress: 'Kasalukuyan nang isinasagawa ang pagsasalin',
       unsupported: 'Hindi suportado sa device na ito (iOS 18+)',
       invalidParams: (msg) => `Di-wastong mga parameter: ${msg}`
-    }
+    },
+    engineLabel: 'Engine ng pagsasalin:'
   },
   appOpenReminder: {
     channelName: 'Mga paalala',
@@ -2124,6 +2157,10 @@ export const fil: TranslationSchema = {
       freeHint: 'Sa mga site na ito, idinownload mo ang file ng libro, tapos binubuksan ito sa pamamagitan ng Slova: "Open with" sa downloads o ang "Download from Device" button sa itaas.',
       openSiteA11y: (label) => `Buksan ang site na ${label}`,
       publicDomainHint: 'Lahat ng ito ay public domain o may libreng license; formats — txt, epub. Sa Open Library at Internet Archive, public domain lang ang available; ang iba ay rental only.',
+      readPercent: (percent) => `${percent}% nabasa`,
+      continue: 'Ituloy',
+      continueA11y: (title) => `Ituloy ang pagbasa ng ${title}`,
+      continuePercentA11y: (title, percent) => `Ituloy ang pagbasa ng ${title}, ${percent}% nabasa`
     },
     languagePicker: {
       rowA11y: (value) => `Language ng teksto: ${value}`,
@@ -2753,6 +2790,7 @@ export const fil: TranslationSchema = {
       translateTitlesA11y: (label) => `Rule titles translation: ${label}`,
       translateTitlesLabel: 'translate titles',
     },
+    emptyReply: '(walang laman)'
   },
   connect: {
     tokenRejected: 'Invalid Token',
@@ -2789,6 +2827,9 @@ export const fil: TranslationSchema = {
       howToShare: 'How to Share Video',
       close: 'Close',
       loadingHint: 'This takes a few seconds',
+      videoWithSubtitles: 'Video na may subtitle',
+      changeLanguage: 'Palitan ang wika',
+      chooseLanguage: 'Pumili ng wika'
     },
     captcha: {
       title: 'Confirm You Are Not a Bot',
@@ -3431,7 +3472,8 @@ export const fil: TranslationSchema = {
     explainTitle: 'Explanation (AI)',
     explainReloadA11y: 'Reload Explanation',
     explainEmpty: 'Empty for now',
-    seekToMomentA11y: 'Pumunta sa sandaling ito sa video'
+    seekToMomentA11y: 'Pumunta sa sandaling ito sa video',
+    contextTranslationA11y: 'Salin na may konteksto'
   },
   themeSwitcher: {
     dark: 'Dark Theme',
@@ -3598,6 +3640,7 @@ export const fil: TranslationSchema = {
     unknown: 'Unknown Error',
     retry: 'Try Again',
     migrationFailed: 'Migration Error',
+    reload: 'I-reload'
   },
   grammarPackErrors: {
     empty: 'Empty Text',
@@ -3647,7 +3690,12 @@ export const fil: TranslationSchema = {
     speakOriginal: 'Basahin nang malakas ang orihinal',
     speakTranslation: 'Basahin nang malakas ang salin',
     speakAiHint: 'Basahin ang AI hint nang malakas',
-    durationMs: 'Hint oras ng pagpapakita nang walang pagsasalita, ms'
+    durationMs: 'Hint oras ng pagpapakita nang walang pagsasalita, ms',
+    afterHint: 'Pagkatapos ng hint',
+    afterHintClose: '✕ Isara',
+    afterHintStudy: '‹ Pag-aralan',
+    afterHintKnow: 'Alam ko ›',
+    afterHintA11y: (option) => `Pagkatapos ng hint: ${option}`
   },
   reviewCard: {
     title: 'Tinutulungan ng review mo na lumago ang Slova',
@@ -3656,5 +3704,33 @@ export const fil: TranslationSchema = {
     later: 'Mamaya',
     laterA11y: 'Ipaalala mamaya',
     never: 'Huwag nang ipakita',
+  },
+  examplesPage: {
+    loading: 'Nilo-load ang mga halimbawa…',
+    empty: 'Walang halimbawa',
+    emptyFor: (word) => `para sa “${word}”`,
+    swipeHint: '↕ mag-swipe'
+  },
+  mediaReading: {
+    noMedia: 'Walang napiling media.',
+    toFilters: 'Sa mga filter',
+    noText: 'Walang napiling teksto.',
+    chooseText: 'Pumili ng teksto sa pahina ng mga filter.',
+    goToFilters: 'Pumunta sa mga filter',
+    bookInfo: (book, edition) => `Aklat ${book}, Edisyon: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Modelo ng pagsasalin: ${model}`,
+    enginePreparing: (model) => `Inihahanda ngayon ang modelong “${model}”: dina-download ito o sinisimulan sa memorya ng device. Walang eksaktong porsiyento rito — “ginagawa” o “tapos” lang ang alam, kaya umiikot lang ang bilog. Kapag nawala ito, handa na ang modelo at tuloy-tuloy na ang pagsasalin. Kailangan ang modelo para makapagsalin nang walang internet.`,
+    engineDownloading: (model) => `Dina-download sa device ang mga file ng modelong “${model}” para makapagsalin nang walang internet. Totoo ang porsiyento (kung gaano na karami ang na-download) at nag-a-update tuwing 2 segundo.`,
+    lemasTitle: 'Mga lemma',
+    lemasText: 'Inihahanda ang database ng mga lemma (mga batayang anyo ng salita). Dahil dito, pinagsasama sa isa ang iba\'t ibang anyo ng isang salita (was, were, be), at tama ang paggana ng mga card at diksiyunaryo. Totoo ang porsiyento at nag-a-update tuwing 2 segundo.',
+    dictTitle: 'Diksiyunaryo',
+    dictJa: 'Dina-download ang diksiyunaryo para hatiin sa mga salita ang tekstong Hapon: kung wala ito, hindi mahahati sa magkakahiwalay na salita ang mga subtitle sa wikang ito.',
+    dictZh: 'Dina-download ang diksiyunaryo para hatiin sa mga salita ang tekstong Tsino: kung wala ito, hindi mahahati sa magkakahiwalay na salita ang mga subtitle sa wikang ito.',
+    dictOther: 'Dina-download ang diksiyunaryo para hatiin sa mga salita ang teksto: kung wala ito, hindi mahahati sa magkakahiwalay na salita ang mga subtitle sa wikang ito.',
+    sizeUnknown: 'Hindi pa alam ang laki, kaya walang porsiyento.',
+    percentReal: 'Totoo ang porsiyento at nag-a-update tuwing 2 segundo.',
+    showExplanationA11y: 'Ipakita ang paliwanag'
   }
 }

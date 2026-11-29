@@ -86,7 +86,10 @@ export const st: TranslationSchema = {
     translationLanguageLabel: 'Puo ea phetolelo (puo eo ke e tsebang)',
     downloadingModel: 'Ho jarolla mohlala...',
     downloadingModelPercent: (percent) => `Ho jarolla mohlala... ${percent}%`,
-    swapLanguagesA11y: 'Fetolela lipuo'
+    swapLanguagesA11y: 'Fetolela lipuo',
+    learningLanguageSection: 'Puo eo ke ithutang eona (puo eo ke ithutang eona)',
+    translationLanguageSection: 'Puo eo ke e tsebang (puo ea phetolelo)',
+    translationModelLoading: 'Phetolelo ea mohlala e ntse e jarisoa'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const st: TranslationSchema = {
         blurTranslation: {
           label: 'Hlakola li-subtitle tse fetoletsoeng',
           hint: 'Mongolo o fetoletsoeng o sothehile ho fihlela o o tobetsa'
+        },
+        lemmatization: {
+          label: 'Lemmatization',
+          hint: 'Mefuta ea lentsoe le le leng (ho matha, ho matha, ho matha): popup e bontša hore na ho na le tse kae, \'me ho boloka ho boloka mefuta eohle e hlahlojoang',
+          unavailable: 'Liforomo tsa mantsoe li fumaneha feela bakeng sa Senyesemane le Sejapane ho fihlela joale',
+          loadFailed: 'Ha e khone ho jarisa liforomo tsa mantsoe — leka hape',
+          loading: (percent) => `Ho kenya mefuta ea mantsoe... ${percent}%`,
+          jaIntlNote: 'Mefuta ea mantsoe a Sejapane e bokelloa feela ke tokenizer ea bukantswe (kuromoji) — ka Intl ha ho mefuta e mecha e eketsoang'
+        },
+        tokenizer: {
+          label: 'Ho arola mantsoe',
+          hintJa: 'Dikishinari ea kuromoji (~ 17 MB, e jarollotsoeng ka lihloohoana tsa pele tsa Majapane): meeli ea mantsoe e nepahetseng haholoanyane, furigana le mefuta ea mantsoe a Majapane. Intl e hahiloe ka har\'a sebatli \'me ha e hloke download',
+          hintZh: 'The pinyin-pro dictionary (~19 MB, e jarollotsoe ka lihloohoana tsa pele tsa Sechaena): pinyin ka holim\'a mantsoe. Intl e hahiloe ka har\'a sebatli \'me ha e hloke download',
+          dict: 'Dikishinari',
+          intl: 'Intl (sebatli)'
+        },
+        reading: {
+          furigana: 'Furigana',
+          pinyin: 'Pinyin',
+          hint: 'Ho bala ka mongolo o monyenyane ka holim\'a mantsoe a sehlooho'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const st: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova mobile app',
         caption: 'Slova le fonong ea hao',
-      }
+      },
+      saveTranslationError: (error) => `E hlolehile ho boloka phetolelo: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'Mantsoe a sehlooho:',
@@ -1697,6 +1721,14 @@ export const st: TranslationSchema = {
       neighbors: 'Likarolo tse haufi bakeng sa moelelo',
       neighborsHint: 'Ke likarolo tse kae tse haufi ka lehlakoreng le leng le le leng tse sebelisoang e le moelelo (o hloka "Fetolela ka moelelo"). 0  ha ho na moelelo.',
       segmentsTitle: 'Phetolelo ea karolo ha pina e se na phetolelo',
+    },
+    modelToast: {
+      title: 'Ho jarolla mohlala oa phetolelo',
+      body: 'Ha ho na mokhoa o tloaelehileng oa phetolelo ea li-subtitle bakeng sa lipuo tsena tse peli, kahoo mokhoa o boima oa offline o ntse o jarolleloa. Sena se etsahala hanngoe feela.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `Mohlala ${model}: ${percent}%`,
+      ready: (model) => `Moetso oa ${model} o se o loketse. Li-subtitle li fetoleloa le eona.`,
+      failed: (errors) => `Ha e khone ho jarolla mohlala oa phetolelo. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const st: TranslationSchema = {
       inProgress: 'Phetolelo e se e ntse e tsoela pele',
       unsupported: 'Ha e tšehetsoe sesebedisweng sena (iOS 18+)',
       invalidParams: (msg) => `Litekanyetso tse sa nepahalang: ${msg}`
-    }
+    },
+    engineLabel: 'Enjene ea phetolelo:'
   },
   appOpenReminder: {
     channelName: 'Likhopotso',
@@ -2116,6 +2149,10 @@ export const st: TranslationSchema = {
       freeHint: 'Liwebsaeteng tsena u kopitsa faele ea buka, ebe u e bula ka Slova: Open with in downloads kapa Download from device konopo e ka holimo.',
       openSiteA11y: (label) => `Sebaka se bulehileng ${label}`,
       publicDomainHint: 'Lintho tsena kaofela ke tsa sechaba kapa li-license tse sa lefelloeng; lifomate  txt, epub. Laebrari e Bulehileng le Internet Archive li fana feela ka boitsebiso ba sechaba bo ka kopitsoang  libuka tse ling kaofela li ka hirisoa feela.',
+      readPercent: (percent) => `${percent}% e baloa`,
+      continue: 'Tsoela Pele',
+      continueA11y: (title) => `Tsoela pele ho bala ${title}`,
+      continuePercentA11y: (title, percent) => `Tsoela pele ho bala ${title}, ${percent}% bala`
     },
     languagePicker: {
       rowA11y: (value) => `Puo ea mongolo: ${value}`,
@@ -2745,6 +2782,7 @@ export const st: TranslationSchema = {
       translateTitlesA11y: (label) => `Phetolelo ea mabitso a melao: ${label}`,
       translateTitlesLabel: 'fetolela mabitso',
     },
+    emptyReply: '(ha ho letho)'
   },
   connect: {
     tokenRejected: 'Token ha e lumellane',
@@ -2781,6 +2819,9 @@ export const st: TranslationSchema = {
       howToShare: 'Tsela ea ho arolelana video',
       close: 'Ho koala',
       loadingHint: 'Sena se tla nka metsotsoana e seng mekae',
+      videoWithSubtitles: 'Video e nang le li-subtitles',
+      changeLanguage: 'Fetola puo',
+      chooseLanguage: 'Khetha puo'
     },
     captcha: {
       title: 'Netefatsa hore ha u roboto',
@@ -3423,7 +3464,8 @@ export const st: TranslationSchema = {
     explainTitle: 'Tlhaloso (AI)',
     explainReloadA11y: 'Kopa tlhaloso hape',
     explainEmpty: 'Ha e na letho hona joale',
-    seekToMomentA11y: 'E-ea motsotsong ona oa video'
+    seekToMomentA11y: 'E-ea motsotsong ona oa video',
+    contextTranslationA11y: 'Phetolelo e nang le moelelo'
   },
   themeSwitcher: {
     dark: 'Sehlooho se lefifi',
@@ -3590,6 +3632,7 @@ export const st: TranslationSchema = {
     unknown: 'Phoso e sa tsejoeng',
     retry: 'Leka hape',
     migrationFailed: 'Phoso ea ho falla',
+    reload: 'Tlatsa hape'
   },
   grammarPackErrors: {
     empty: 'Mongolo o se nang letho',
@@ -3639,7 +3682,12 @@ export const st: TranslationSchema = {
     speakOriginal: 'Bala temana ea pele ka lentsoe le phahameng',
     speakTranslation: 'Bala phetolelo ka lentsoe le phahameng',
     speakAiHint: 'Bala tlhahiso ea AI ka lentsoe le phahameng',
-    durationMs: 'Nako ea ho bonts\'a leseli ntle le puo, ms'
+    durationMs: 'Nako ea ho bonts\'a leseli ntle le puo, ms',
+    afterHint: 'Ka mor\'a ho fana ka leseli',
+    afterHintClose: '✕ Haufi',
+    afterHintStudy: '‹ Ithute',
+    afterHintKnow: 'Kea tseba ›',
+    afterHintA11y: (option) => `Ka mor'a leselinyana: ${option}`
   },
   reviewCard: {
     title: 'Tlhahlobo ea hao e thusa Slova ho hōla',
@@ -3648,5 +3696,33 @@ export const st: TranslationSchema = {
     later: 'Hamorao',
     laterA11y: 'Nkhopotse hamorao',
     never: 'U se ke ua iponahatsa hape'
+  },
+  examplesPage: {
+    loading: 'Ho kenya mehlala...',
+    empty: 'Ha ho mehlala',
+    emptyFor: (word) => `bakeng sa ${word}`,
+    swipeHint: '↕ tšoaea'
+  },
+  mediaReading: {
+    noMedia: 'Ha ho mecha ea litaba e khethiloeng.',
+    toFilters: 'Ho li-filters',
+    noText: 'Ha ho mongolo o khethiloeng.',
+    chooseText: 'Ka kōpo khetha mongolo leqepheng la li-filter.',
+    goToFilters: 'Eya ho li-filters',
+    bookInfo: (book, edition) => `Buka ${book}, Khatiso: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Mohlala oa phetolelo: ${model}`,
+    enginePreparing: (model) => `Moetso oa ${model} oa itokisetsa: oa jarolla kapa oa qala mohopolong oa sesebelisoa. Ha ho na peresente e tobileng mona — e tsejoang feela e le e ntseng e tsoela pele kapa e phethiloe, kahoo selikalikoe sea potoloha. Ha e nyamela, mohlala o se o loketse' me phetolelo e tsoela pele e sa emise. Moetso ona oa hlokahala bakeng sa ho fetolela ntle le inthanete.`,
+    engineDownloading: (model) => `Lifaele tsa mohlala tsa ${model} li ntse li jarolleloa mochining e le hore u ka fetolela ntle le inthanete. Liphesente ke tsa sebele (ke bokae bo seng bo jarollotsoe) ' me li nchafatsoa metsotsoana e meng le e meng e 'meli.`,
+    lemasTitle: 'Li-lemmas',
+    lemasText: 'Ho ntse ho lokisetsoa polokelo ea boitsebiso ea lemma (mefuta ea motheo ea mantsoe). Ka eona, mefuta e sa tšoaneng ea lentsoe le le leng (e ne e le, e ne e le, e be) e bokelloa ho ba lentsoe le le leng, kahoo likarete le dikishinari li sebetsa hantle. Liphesente ke tsa sebele \'me li nchafatsoa metsotsoana e meng le e meng e \'meli.',
+    dictTitle: 'Dikishinari',
+    dictJa: 'U kopitsa bukantswe ea ho arola mongolo oa Sejapane ka mantsoe: ntle le eona, litlatsetso tsa puo ena li ke ke tsa aroloa ka mantsoe a arohaneng.',
+    dictZh: 'Ho jarollwa dikishinari bakeng sa ho arola mongolo oa Sechaena ka mantsoe: ntle le eona, litlatsetso tsa puo ena li ke ke tsa aroloa ka mantsoe a arohaneng.',
+    dictOther: 'U kopitsa bukantswe ea ho arola mongolo ka mantsoe: ntle le eona, li-subtitle tsa puo ena li ke ke tsa aroloa ka mantsoe a arohaneng.',
+    sizeUnknown: 'Boholo ba eona ha bo e-s\'o tsejoe, kahoo ha ho na peresente.',
+    percentReal: 'Liphesente ke tsa sebele \'me li nchafatsoa metsotsoana e meng le e meng e \'meli.',
+    showExplanationA11y: 'Bontša tlhaloso'
   }
 }

@@ -86,7 +86,10 @@ export const gl: TranslationSchema = {
     translationLanguageLabel: 'Lingua de tradución (lingua que sei)',
     downloadingModel: 'Descargando modelo...',
     downloadingModelPercent: (percent) => `Descargando modelo... ${percent}%`,
-    swapLanguagesA11y: 'Intercambiar as linguas'
+    swapLanguagesA11y: 'Intercambiar as linguas',
+    learningLanguageSection: 'A lingua que estou aprendendo (lingua de estudo)',
+    translationLanguageSection: 'A lingua que sei (lingua de tradución)',
+    translationModelLoading: 'O modelo de tradución está a cargarse'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const gl: TranslationSchema = {
         blurTranslation: {
           label: 'Desdibuxar os subtítulos traducidos',
           hint: 'O texto traducido é borroso ata que fai clic nel'
+        },
+        lemmatization: {
+          label: 'Lematización',
+          hint: 'Formas dunha palabra (correr, correr, correr): o popup mostra cantas hai, e gardar mantén todos os formularios comprobados',
+          unavailable: 'As formas de palabra só están dispoñibles para o inglés e o xaponés ata agora',
+          loadFailed: 'Non se puido cargar o formulario de palabras — proba de novo',
+          loading: (percent) => `Cargando formularios de palabras... ${percent}%`,
+          jaIntlNote: 'As formas das palabras xaponesas son recollidas só polo tokenizador do dicionario (kuromoji) — con Intl non se engaden novas formas'
+        },
+        tokenizer: {
+          label: 'Segmentación de palabras',
+          hintJa: 'O dicionario kuromoji (~17 MB, descargado cos primeiros subtítulos xaponeses): límites de palabras máis precisos, furigana e formas de palabras xaponesas. Intl está construído no navegador e non necesita descarga',
+          hintZh: 'O diccionario pinyin-pro (~19 MB, descargado cos primeiros subtítulos en chinés): pinyin por riba das palabras. Intl está construído no navegador e non necesita descarga',
+          dict: 'Dicionario',
+          intl: 'Intl (navegador)'
+        },
+        reading: {
+          furigana: 'Furigana',
+          pinyin: 'Pinyin',
+          hint: 'A lectura en letra pequena por riba das palabras subtítulos'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const gl: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova aplicación móbil',
         caption: 'Slova no teu teléfono tamén',
-      }
+      },
+      saveTranslationError: (error) => `Non se puido gardar a tradución: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'Subtítulos:',
@@ -1697,6 +1721,14 @@ export const gl: TranslationSchema = {
       neighbors: 'Segmentos veciños para o contexto',
       neighborsHint: 'Cantos segmentos veciños de cada lado se usan como contexto (require "Translate with context"). 0  sen contexto.',
       segmentsTitle: 'Tradución de segmentos cando a pista non ten tradución',
+    },
+    modelToast: {
+      title: 'Descargar un modelo de tradución',
+      body: 'Non hai un modelo estándar de tradución de subtítulos para este par de idiomas, polo que se está descargando un modelo offline máis pesado. Isto só pasa unha vez.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `Modelo ${model}: ${percent}%`,
+      ready: (model) => `O modelo ${model} está listo. Os subtítulos tradúcense con el.`,
+      failed: (errors) => `Non se puido descargar o modelo de tradución. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const gl: TranslationSchema = {
       inProgress: 'A tradución xa está en marcha',
       unsupported: 'Non é compatible con este dispositivo (iOS 18+)',
       invalidParams: (msg) => `Parámetros inválidos: ${msg}`
-    }
+    },
+    engineLabel: 'Motor de tradución:'
   },
   appOpenReminder: {
     channelName: 'Recordatorios',
@@ -2116,6 +2149,10 @@ export const gl: TranslationSchema = {
       freeHint: 'Nestes sitios descargas o arquivo do libro, e logo abrilo a través de Slova: Abrir con  en descargas ou o botón Descargar desde dispositivo de arriba.',
       openSiteA11y: (label) => `Sitio aberto ${label}`,
       publicDomainHint: 'Todo isto é dominio público ou licenzas libres; formatos  txt, epub. A Biblioteca Aberta e o Arquivo de Internet ofrecen só dominio público para descargar  o resto dos libros están só para alugar.',
+      readPercent: (percent) => `${percent}% lido`,
+      continue: 'Continuar',
+      continueA11y: (title) => `Seguir lendo ${title}`,
+      continuePercentA11y: (title, percent) => `Seguir lendo ${title}, ${percent}% lido`
     },
     languagePicker: {
       rowA11y: (value) => `Linguaxe do texto: ${value}`,
@@ -2745,6 +2782,7 @@ export const gl: TranslationSchema = {
       translateTitlesA11y: (label) => `Tradución dos nomes das regras: ${label}`,
       translateTitlesLabel: 'traducir os nomes',
     },
+    emptyReply: '(vacío)'
   },
   connect: {
     tokenRejected: 'A ficha non encaixa',
@@ -2781,6 +2819,9 @@ export const gl: TranslationSchema = {
       howToShare: 'Como compartir un vídeo',
       close: 'Pechado',
       loadingHint: 'Isto levará uns segundos',
+      videoWithSubtitles: 'Vídeo con subtítulos',
+      changeLanguage: 'Cambiar linguaxe',
+      chooseLanguage: 'Escolle o idioma'
     },
     captcha: {
       title: 'Confirma que non es un robot',
@@ -3423,7 +3464,8 @@ export const gl: TranslationSchema = {
     explainTitle: 'Explicación (AI)',
     explainReloadA11y: 'Solicitar a explicación de novo',
     explainEmpty: 'Vacío por agora',
-    seekToMomentA11y: 'Ir a este momento no vídeo'
+    seekToMomentA11y: 'Ir a este momento no vídeo',
+    contextTranslationA11y: 'Tradución con contexto'
   },
   themeSwitcher: {
     dark: 'Temática escura',
@@ -3590,6 +3632,7 @@ export const gl: TranslationSchema = {
     unknown: 'Erro descoñecido',
     retry: 'Intenta de novo',
     migrationFailed: 'Erro de migración',
+    reload: 'Recargar'
   },
   grammarPackErrors: {
     empty: 'Texto baleiro',
@@ -3639,7 +3682,12 @@ export const gl: TranslationSchema = {
     speakOriginal: 'Ler o orixinal en voz alta',
     speakTranslation: 'Ler a tradución en voz alta',
     speakAiHint: 'Ler a pista de IA en voz alta',
-    durationMs: 'Tempo de visualización sen fala, ms'
+    durationMs: 'Tempo de visualización sen fala, ms',
+    afterHint: 'Despois da pista',
+    afterHintClose: '✕ Aproximación',
+    afterHintStudy: '‹ Aprender',
+    afterHintKnow: 'Eu sei ›',
+    afterHintA11y: (option) => `Despois da pista: ${option}`
   },
   reviewCard: {
     title: 'A súa revisión axuda a Slova crecer',
@@ -3648,5 +3696,33 @@ export const gl: TranslationSchema = {
     later: 'Máis tarde',
     laterA11y: 'Lémbrame máis tarde',
     never: 'Non volvas aparecer'
+  },
+  examplesPage: {
+    loading: 'Cargando exemplos...',
+    empty: 'Sen exemplos',
+    emptyFor: (word) => `para ${word}`,
+    swipeHint: '↕ deslizar'
+  },
+  mediaReading: {
+    noMedia: 'Non se seleccionou ningún medio.',
+    toFilters: 'A filtros',
+    noText: 'Non se seleccionou ningún texto.',
+    chooseText: 'Por favor, elixa un texto na páxina de filtros.',
+    goToFilters: 'Ir a filtros',
+    bookInfo: (book, edition) => `Libro ${book}, Edición: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Modelo de tradución: ${model}`,
+    enginePreparing: (model) => `O modelo ${model} está preparado: está descargando ou iniciando na memoria do dispositivo. Non hai porcentaxe exacta aquí — só se coñece en progreso ou feito, polo que o círculo simplemente xira. Cando desaparece, o modelo está listo e a tradución corre sen pausas. O modelo é necesario para traducir sen Internet.`,
+    engineDownloading: (model) => `Os ficheiros do modelo ${model} están a descargarse no dispositivo para que poidas traducir sen Internet. A porcentaxe é real (cantos xa se descargaron) e actualízase cada 2 segundos.`,
+    lemasTitle: 'Lemmas',
+    lemasText: 'Está a prepararse a base de datos de lemmas (formas básicas de palabras). Con el, as diferentes formas dunha palabra (era, eran, ser) son agrupadas nunha, así que as tarxetas e o dicionario funcionan correctamente. A porcentaxe é real e actualízase cada 2 segundos.',
+    dictTitle: 'Dicionario',
+    dictJa: 'Está descargando un dicionario para dividir o texto xaponés en palabras: sen el, os subtítulos nesta lingua non poden ser divididos en palabras separadas.',
+    dictZh: 'Está descargando un dicionario para dividir o texto chinés en palabras: sen el, os subtítulos nesta lingua non poden ser divididos en palabras separadas.',
+    dictOther: 'Está descargando un dicionario para dividir o texto en palabras: sen el, os subtítulos nesta lingua non se poden dividir en palabras separadas.',
+    sizeUnknown: 'O tamaño aínda non se coñece, polo que non hai porcentaxe.',
+    percentReal: 'A porcentaxe é real e actualízase cada 2 segundos.',
+    showExplanationA11y: 'Mostrar explicación'
   }
 }

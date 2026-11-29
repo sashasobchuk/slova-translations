@@ -87,7 +87,10 @@ export const te: TranslationSchema = {
     translationLanguageLabel: 'అనువాద భాష (నాకు తెలిసిన భాష)',
     downloadingModel: 'మోడల్ డౌన్‌లోడ్ అవుతోంది…',
     downloadingModelPercent: (percent) => `మోడల్ డౌన్‌లోడ్ అవుతోంది… ${percent}%`,
-    swapLanguagesA11y: 'భాషలను మార్చుకోండి'
+    swapLanguagesA11y: 'భాషలను మార్చుకోండి',
+    learningLanguageSection: 'నేను నేర్చుకుంటున్న భాష (అభ్యాస భాష)',
+    translationLanguageSection: 'నాకు తెలిసిన భాష (అనువాద భాష)',
+    translationModelLoading: 'అనువాద మోడల్ లోడ్ అవుతోంది'
   },
 
   menu: {
@@ -1123,6 +1126,26 @@ export const te: TranslationSchema = {
         blurTranslation: {
           label: 'అనువదించబడిన ఉపశీర్షికలను అస్పష్టం చేయండి',
           hint: 'మీరు క్లిక్ వరకు అనువాదం టెక్స్ట్ అస్పష్టంగా ఉంది'
+        },
+        lemmatization: {
+          label: 'పద రూపాల సమూహం',
+          hint: 'ఒకే పదం యొక్క రూపాలు (run, runs, running): పాపప్ వాటి సంఖ్యను చూపుతుంది, సేవ్ చేస్తే గుర్తించిన అన్ని రూపాలు సేవ్ అవుతాయి',
+          unavailable: 'పద రూపాలు ప్రస్తుతం ఇంగ్లీష్, జపనీస్‌లకు మాత్రమే ఉన్నాయి',
+          loadFailed: 'పద రూపాలను లోడ్ చేయలేకపోయాం — మళ్లీ ప్రయత్నించండి',
+          loading: (percent) => `పద రూపాలు లోడ్ అవుతున్నాయి… ${percent}%`,
+          jaIntlNote: 'జపనీస్ రూపాలను నిఘంటువు టోకనైజర్ (kuromoji) మాత్రమే సేకరిస్తుంది — Intl తో కొత్త రూపాలు చేరవు'
+        },
+        tokenizer: {
+          label: 'పదాలుగా విభజన',
+          hintJa: 'kuromoji నిఘంటువు (~17 MB, మొదటి జపనీస్ ఉపశీర్షికలతో డౌన్‌లోడ్ అవుతుంది): మరింత కచ్చితమైన పద సరిహద్దులు, ఫురిగానా, జపనీస్ పద రూపాలు. Intl బ్రౌజర్‌లోనే ఉంది, డౌన్‌లోడ్ అవసరం లేదు',
+          hintZh: 'pinyin-pro నిఘంటువు (~19 MB, మొదటి చైనీస్ ఉపశీర్షికలతో డౌన్‌లోడ్ అవుతుంది): పదాల పైన పిన్‌యిన్. Intl బ్రౌజర్‌లోనే ఉంది, డౌన్‌లోడ్ అవసరం లేదు',
+          dict: 'నిఘంటువు',
+          intl: 'Intl (బ్రౌజర్)'
+        },
+        reading: {
+          furigana: 'ఫురిగానా',
+          pinyin: 'పిన్‌యిన్',
+          hint: 'ఉపశీర్షిక పదాల పైన చిన్న అక్షరాల్లో ఉచ్చారణ'
         }
       },
       llmApi: {
@@ -1167,7 +1190,8 @@ export const te: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova మొబైల్ యాప్',
         caption: 'Slova ఫోన్‌లో కూడా',
-      }
+      },
+      saveTranslationError: (error) => `అనువాదాన్ని సేవ్ చేయలేకపోయాం: ${error}`
     },
 
     sidePopup: {
@@ -1709,6 +1733,14 @@ export const te: TranslationSchema = {
       neighbors: 'సందర్భం కోసం పక్కనున్న విభాగాలు',
       neighborsHint: 'ప్రతి వైపు ఎన్ని పక్క విభాగాలు సందర్భంగా వాడాలి («సందర్భంతో అనువదించండి» అవసరం). 0 — సందర్భం లేదు.',
       segmentsTitle: 'ట్రాక్‌లో అనువాదం లేకపోతే విభాగాల అనువాదం',
+    },
+    modelToast: {
+      title: 'అనువాద మోడల్ డౌన్‌లోడ్ అవుతోంది',
+      body: 'ఈ భాషా జతకు ఉపశీర్షికల అనువాదానికి ప్రామాణిక మోడల్ లేదు, అందుకే బరువైన ఆఫ్‌లైన్ మోడల్ డౌన్‌లోడ్ అవుతోంది. ఇది ఒక్కసారి మాత్రమే జరుగుతుంది.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `మోడల్ ${model}: ${percent}%`,
+      ready: (model) => `మోడల్ ${model} సిద్ధంగా ఉంది. ఉపశీర్షికలు దీనితో అనువదించబడుతున్నాయి.`,
+      failed: (errors) => `అనువాద మోడల్‌ను డౌన్‌లోడ్ చేయలేకపోయాం. ${errors}`
     }
   },
   translateFontSizePopup: {
@@ -1849,7 +1881,8 @@ export const te: TranslationSchema = {
       inProgress: 'అనువాదం ఇప్పటికే జరుగుతోంది',
       unsupported: 'ఈ పరికరంలో మద్దతు లేదు (iOS 18+)',
       invalidParams: (msg) => `చెల్లని పారామితులు: ${msg}`
-    }
+    },
+    engineLabel: 'అనువాద ఇంజిన్:'
   },
   appOpenReminder: {
     channelName: 'రిమైండర్లు',
@@ -2120,6 +2153,10 @@ export const te: TranslationSchema = {
       freeHint: 'ఈ వెబ్‌సైట్ల నుండి పుస్తక ఫైల్‌ను డౌన్‌లోడ్ చేయండి, ఆపై Slova ద్వారా తెరవండి: డౌన్‌లోడ్స్‌లో «దీనితో తెరువు» లేదా పైన ఉన్న «పరికరాల నుండి డౌన్‌లోడ్ చేయి» బటన్.',
       openSiteA11y: (label) => `వెబ్‌సైట్ ${label} తెరువు`,
       publicDomainHint: 'ఇవన్నీ పబ్లిక్ డొమైన్ లేదా ఉచిత లైసెన్సులు; ఫార్మాట్‌లు txt, epub. Open Library మరియు Internet Archive లో కేవలం public domain మాత్రమే డౌన్‌లోడ్ అవుతుంది — మిగిలిన పుస్తకాలు కేవలం అద్దెకు మాత్రమే.',
+      readPercent: (percent) => `${percent}% చదివారు`,
+      continue: 'కొనసాగించు',
+      continueA11y: (title) => `${title} చదవడం కొనసాగించు`,
+      continuePercentA11y: (title, percent) => `${title} చదవడం కొనసాగించు, ${percent}% చదివారు`
     },
     languagePicker: {
       rowA11y: (value) => `టెక్స్ట్ భాష: ${value}`,
@@ -2749,6 +2786,7 @@ export const te: TranslationSchema = {
       translateTitlesA11y: (label) => `నియమ పేర్ల అనువాదం: ${label}`,
       translateTitlesLabel: 'పేర్లను అనువదించు',
     },
+    emptyReply: '(ఖాళీ)'
   },
   connect: {
     tokenRejected: 'టోకెన్ ఆమోదించబడలేదు',
@@ -2785,6 +2823,9 @@ export const te: TranslationSchema = {
       howToShare: 'వీడియోను ఎలా షేర్ చేయాలి',
       close: 'మూసివేయి',
       loadingHint: 'దీనికి కొన్ని సెకన్లు పడుతుంది',
+      videoWithSubtitles: 'ఉపశీర్షికలతో వీడియో',
+      changeLanguage: 'భాష మార్చు',
+      chooseLanguage: 'భాష ఎంచుకో'
     },
     captcha: {
       title: 'మీరు బాట్ కాదని నిరూపించండి',
@@ -3427,7 +3468,8 @@ export const te: TranslationSchema = {
     explainTitle: 'విశ్లేషణ (AI)',
     explainReloadA11y: 'విశ్లేషణను మళ్లీ అడుగు',
     explainEmpty: 'ప్రస్తుతానికి ఖాళీ',
-    seekToMomentA11y: 'వీడియోలో ఈ క్షణానికి వెళ్ళు'
+    seekToMomentA11y: 'వీడియోలో ఈ క్షణానికి వెళ్ళు',
+    contextTranslationA11y: 'సందర్భంతో అనువాదం'
   },
   themeSwitcher: {
     dark: 'చీకటి థీమ్',
@@ -3594,6 +3636,7 @@ export const te: TranslationSchema = {
     unknown: 'తెలియని లోపం',
     retry: 'మళ్లీ ప్రయత్నించు',
     migrationFailed: 'మైగ్రేషన్ లోపం',
+    reload: 'మళ్లీ లోడ్ చేయి'
   },
   grammarPackErrors: {
     empty: 'ఖాళీ టెక్స్ట్',
@@ -3643,7 +3686,12 @@ export const te: TranslationSchema = {
     speakOriginal: 'అసలు వాక్యాన్ని బిగ్గరగా చదవండి',
     speakTranslation: 'అనువాదాన్ని బిగ్గరగా చదవండి',
     speakAiHint: 'AI సూచనను బిగ్గరగా చదవండి',
-    durationMs: 'ప్రసంగం లేకుండా సూచన ప్రదర్శన సమయం, ms'
+    durationMs: 'ప్రసంగం లేకుండా సూచన ప్రదర్శన సమయం, ms',
+    afterHint: 'సూచన తర్వాత',
+    afterHintClose: '✕ మూసివేయి',
+    afterHintStudy: '‹ నేర్చుకో',
+    afterHintKnow: 'తెలుసు ›',
+    afterHintA11y: (option) => `సూచన తర్వాత: ${option}`
   },
   reviewCard: {
     title: 'మీ సమీక్ష Slova ఎదగడానికి సహాయపడుతుంది',
@@ -3652,5 +3700,33 @@ export const te: TranslationSchema = {
     later: 'తర్వాత',
     laterA11y: 'తర్వాత గుర్తు చేయండి',
     never: 'మళ్లీ చూపవద్దు',
+  },
+  examplesPage: {
+    loading: 'ఉదాహరణలు లోడ్ అవుతున్నాయి…',
+    empty: 'ఉదాహరణలు లేవు',
+    emptyFor: (word) => `«${word}» కోసం`,
+    swipeHint: '↕ స్వైప్'
+  },
+  mediaReading: {
+    noMedia: 'ఏ మీడియా ఎంచుకోలేదు.',
+    toFilters: 'ఫిల్టర్లకు',
+    noText: 'ఏ టెక్స్ట్ ఎంచుకోలేదు.',
+    chooseText: 'దయచేసి ఫిల్టర్ల పేజీలో ఒక టెక్స్ట్ ఎంచుకోండి.',
+    goToFilters: 'ఫిల్టర్లకు వెళ్లు',
+    bookInfo: (book, edition) => `పుస్తకం ${book}, ఎడిషన్: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `అనువాద మోడల్: ${model}`,
+    enginePreparing: (model) => `మోడల్ «${model}» ఇప్పుడు పనికి సిద్ధమవుతోంది: డౌన్‌లోడ్ అవుతోంది లేదా పరికరం మెమరీలో ప్రారంభమవుతోంది. ఇక్కడ కచ్చితమైన శాతం లేదు — «జరుగుతోంది» లేదా «పూర్తయింది» అని మాత్రమే తెలుస్తుంది, అందుకే వృత్తం తిరుగుతూ ఉంటుంది. అది కనిపించకపోతే మోడల్ సిద్ధం, అనువాదం ఆగకుండా సాగుతుంది. ఇంటర్నెట్ లేకుండా అనువదించడానికి మోడల్ అవసరం.`,
+    engineDownloading: (model) => `ఇంటర్నెట్ లేకుండా అనువదించడానికి మోడల్ «${model}» ఫైళ్లు పరికరంలోకి డౌన్‌లోడ్ అవుతున్నాయి. శాతం నిజమైనది (ఎంత డౌన్‌లోడ్ అయిందో) మరియు ప్రతి 2 సెకన్లకు నవీకరించబడుతుంది.`,
+    lemasTitle: 'లెమాలు',
+    lemasText: 'లెమాల (పదాల మూల రూపాలు) డేటాబేస్ సిద్ధమవుతోంది. దీని వల్ల ఒకే పదం యొక్క వేర్వేరు రూపాలు (ఉండెను, ఉంది, ఉంటుంది) ఒకటిగా కలుస్తాయి, కార్డులు మరియు నిఘంటువు సరిగ్గా పనిచేస్తాయి. శాతం నిజమైనది మరియు ప్రతి 2 సెకన్లకు నవీకరించబడుతుంది.',
+    dictTitle: 'నిఘంటువు',
+    dictJa: 'జపనీస్ టెక్స్ట్‌ను పదాలుగా విభజించే నిఘంటువు డౌన్‌లోడ్ అవుతోంది: అది లేకుండా ఈ భాషలోని ఉపశీర్షికలను వేర్వేరు పదాలుగా విభజించలేము.',
+    dictZh: 'చైనీస్ టెక్స్ట్‌ను పదాలుగా విభజించే నిఘంటువు డౌన్‌లోడ్ అవుతోంది: అది లేకుండా ఈ భాషలోని ఉపశీర్షికలను వేర్వేరు పదాలుగా విభజించలేము.',
+    dictOther: 'టెక్స్ట్‌ను పదాలుగా విభజించే నిఘంటువు డౌన్‌లోడ్ అవుతోంది: అది లేకుండా ఈ భాషలోని ఉపశీర్షికలను వేర్వేరు పదాలుగా విభజించలేము.',
+    sizeUnknown: 'పరిమాణం ఇంకా తెలియదు, అందుకే శాతం లేదు.',
+    percentReal: 'శాతం నిజమైనది మరియు ప్రతి 2 సెకన్లకు నవీకరించబడుతుంది.',
+    showExplanationA11y: 'వివరణ చూపు'
   }
 }

@@ -94,7 +94,10 @@ export const zhHant: TranslationSchema = {
     translationLanguageLabel: '翻譯語言（我懂的語言）',
     downloadingModel: '正在下載模型…',
     downloadingModelPercent: (percent) => `正在下載模型… ${percent}%`,
-    swapLanguagesA11y: '交換語言'
+    swapLanguagesA11y: '交換語言',
+    learningLanguageSection: '我在學的語言（學習語言）',
+    translationLanguageSection: '我會的語言（翻譯語言）',
+    translationModelLoading: '正在載入翻譯模型'
   },
 
   menu: {
@@ -1125,6 +1128,26 @@ export const zhHant: TranslationSchema = {
         blurTranslation: {
           label: '模糊翻譯的字幕',
           hint: '在您點擊它之前, 翻譯的文字是模糊的'
+        },
+        lemmatization: {
+          label: '詞形歸併',
+          hint: '同一個詞的詞形（run, runs, running）：彈出視窗顯示數量，儲存時會儲存所有勾選的詞形',
+          unavailable: '目前只有英語和日語有詞形',
+          loadFailed: '詞形載入失敗 — 請重試',
+          loading: (percent) => `正在載入詞形… ${percent}%`,
+          jaIntlNote: '日語詞形只有詞典斷詞器（kuromoji）會收集 — 使用 Intl 不會新增詞形'
+        },
+        tokenizer: {
+          label: '斷詞',
+          hintJa: 'kuromoji 詞典（約 17 MB，在首次遇到日語字幕時下載）：更準確的詞語邊界、振假名、日語詞形。Intl 內建於瀏覽器，無需下載',
+          hintZh: 'pinyin-pro 詞典（約 19 MB，在首次遇到中文字幕時下載）：在詞語上方顯示拼音。Intl 內建於瀏覽器，無需下載',
+          dict: '詞典',
+          intl: 'Intl（瀏覽器）'
+        },
+        reading: {
+          furigana: '振假名',
+          pinyin: '拼音',
+          hint: '在字幕詞語上方以小字顯示讀音'
         }
       },
       llmApi: {
@@ -1169,7 +1192,8 @@ export const zhHant: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova 行動應用程式',
         caption: 'Slova 手機版也有',
-      }
+      },
+      saveTranslationError: (error) => `無法儲存譯文：${error}`
     },
     sidePopup: {
       subtitlesWords: '字幕單字：',
@@ -1711,6 +1735,14 @@ export const zhHant: TranslationSchema = {
       neighbors: '作為上下文的相鄰片段數',
       neighborsHint: '每側使用多少個相鄰片段作為上下文（需要開啟「結合上下文翻譯」）。0 表示不使用上下文。',
       segmentsTitle: '軌道沒有譯文時的片段翻譯',
+    },
+    modelToast: {
+      title: '正在下載翻譯模型',
+      body: '這個語言組合沒有標準的字幕翻譯模型，因此正在下載更大的離線模型。只需下載一次。',
+      m2mLabel: 'M2M100（約 630 MB）',
+      progress: (model, percent) => `模型 ${model}：${percent}%`,
+      ready: (model) => `模型 ${model} 已就緒，字幕將使用它翻譯。`,
+      failed: (errors) => `無法下載翻譯模型。${errors}`
     }
   },
   translateFontSizePopup: {
@@ -1851,7 +1883,8 @@ export const zhHant: TranslationSchema = {
       inProgress: '翻譯已在進行中',
       unsupported: '此裝置不支援（iOS 18+）',
       invalidParams: (msg) => `參數無效：${msg}`
-    }
+    },
+    engineLabel: '翻譯引擎：'
   },
   appOpenReminder: {
     channelName: '提醒',
@@ -2122,6 +2155,10 @@ export const zhHant: TranslationSchema = {
       freeHint: '在這些網站上下載書籍檔案，然後透過 Slova 開啟：在下載列表中選擇“開啟方式”，或使用上方的“從裝置匯入”按鈕。',
       openSiteA11y: (label) => `開啟網站 ${label}`,
       publicDomainHint: '以上內容均為公共領域或自由許可作品；格式為 txt 和 epub。在 Open Library 和 Internet Archive 上，只能下載公共領域的書籍，其餘書籍僅供租借。',
+      readPercent: (percent) => `已讀 ${percent}%`,
+      continue: '繼續閱讀',
+      continueA11y: (title) => `繼續閱讀《${title}》`,
+      continuePercentA11y: (title, percent) => `繼續閱讀《${title}》，已讀 ${percent}%`
     },
     languagePicker: {
       rowA11y: (value) => `文字語言：${value}`,
@@ -2751,6 +2788,7 @@ export const zhHant: TranslationSchema = {
       translateTitlesA11y: (label) => `翻譯規則名稱：${label}`,
       translateTitlesLabel: '翻譯名稱',
     },
+    emptyReply: '（空）'
   },
   connect: {
     tokenRejected: '令牌不正確',
@@ -2787,6 +2825,9 @@ export const zhHant: TranslationSchema = {
       howToShare: '如何分享影片',
       close: '關閉',
       loadingHint: '這需要幾秒鐘',
+      videoWithSubtitles: '附字幕的影片',
+      changeLanguage: '變更語言',
+      chooseLanguage: '選擇語言'
     },
     captcha: {
       title: '請確認您不是機器人',
@@ -3429,7 +3470,8 @@ export const zhHant: TranslationSchema = {
     explainTitle: '解釋（AI）',
     explainReloadA11y: '重新請求解釋',
     explainEmpty: '暫無內容',
-    seekToMomentA11y: '跳轉到影片中的這一刻'
+    seekToMomentA11y: '跳轉到影片中的這一刻',
+    contextTranslationA11y: '結合上下文翻譯'
   },
   themeSwitcher: {
     dark: '深色主題',
@@ -3596,6 +3638,7 @@ export const zhHant: TranslationSchema = {
     unknown: '未知錯誤',
     retry: '重試',
     migrationFailed: '資料遷移失敗',
+    reload: '重新載入'
   },
   grammarPackErrors: {
     empty: '文字為空',
@@ -3645,7 +3688,12 @@ export const zhHant: TranslationSchema = {
     speakOriginal: '請大聲閱讀原始版本',
     speakTranslation: '請大聲閱讀翻譯',
     speakAiHint: '請大聲閱讀人工智能提示',
-    durationMs: '沒有語言的提示顯示時間,'
+    durationMs: '沒有語言的提示顯示時間,',
+    afterHint: '提示之後',
+    afterHintClose: '✕ 關閉',
+    afterHintStudy: '‹ 學習',
+    afterHintKnow: '認識 ›',
+    afterHintA11y: (option) => `提示之後：${option}`
   },
   reviewCard: {
     title: '您的評價能幫助 Slova 成長',
@@ -3654,5 +3702,33 @@ export const zhHant: TranslationSchema = {
     later: '以後再說',
     laterA11y: '稍後提醒我',
     never: '不再顯示',
+  },
+  examplesPage: {
+    loading: '正在載入例句…',
+    empty: '沒有例句',
+    emptyFor: (word) => `關於「${word}」`,
+    swipeHint: '↕ 滑動'
+  },
+  mediaReading: {
+    noMedia: '未選擇媒體。',
+    toFilters: '前往篩選',
+    noText: '未選擇任何文字。',
+    chooseText: '請在篩選頁面選擇文字。',
+    goToFilters: '前往篩選頁面',
+    bookInfo: (book, edition) => `書籍 ${book}，版本：${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `翻譯模型：${model}`,
+    enginePreparing: (model) => `模型「${model}」正在準備中：正在下載或在裝置記憶體中啟動。這裡沒有確切的百分比 — 只能知道「進行中」或「已完成」，所以圓圈只是在轉。圓圈消失後，模型就緒，翻譯會順暢進行。離線翻譯需要這個模型。`,
+    engineDownloading: (model) => `正在把模型「${model}」的檔案下載到裝置，以便離線翻譯。百分比是真實的（已下載多少），每 2 秒更新一次。`,
+    lemasTitle: '詞元',
+    lemasText: '正在準備詞元（詞的基本形式）資料庫。有了它，同一個詞的不同形式會歸為一個，卡片和詞典才能正常運作。百分比是真實的，每 2 秒更新一次。',
+    dictTitle: '詞典',
+    dictJa: '正在下載用於把日語文字切分成詞的詞典：沒有它，這種語言的字幕無法分成單獨的詞。',
+    dictZh: '正在下載用於把中文文字切分成詞的詞典：沒有它，這種語言的字幕無法分成單獨的詞。',
+    dictOther: '正在下載用於把文字切分成詞的詞典：沒有它，這種語言的字幕無法分成單獨的詞。',
+    sizeUnknown: '大小尚不清楚，所以沒有百分比。',
+    percentReal: '百分比是真實的，每 2 秒更新一次。',
+    showExplanationA11y: '顯示說明'
   }
 }

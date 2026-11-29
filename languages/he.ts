@@ -86,7 +86,10 @@ export const he: TranslationSchema = {
     translationLanguageLabel: 'שפת תרגום (השפה שאני מכיר/ה)',
     downloadingModel: 'מוריד את המודל…',
     downloadingModelPercent: (percent) => `מוריד את המודל… ${percent}%`,
-    swapLanguagesA11y: 'החלף שפות'
+    swapLanguagesA11y: 'החלף שפות',
+    learningLanguageSection: 'השפה שאני לומד (שפת הלימוד)',
+    translationLanguageSection: 'השפה שאני יודע (שפת התרגום)',
+    translationModelLoading: 'מודל התרגום נטען'
   },
 
   menu: {
@@ -1118,6 +1121,26 @@ export const he: TranslationSchema = {
         blurTranslation: {
           label: 'מטושטש את כתוביות המתורגמות',
           hint: 'הטקסט המתורגם מטושטש עד שתלחץ עליו'
+        },
+        lemmatization: {
+          label: 'למטיזציה',
+          hint: 'צורות של מילה אחת (run, runs, running): החלון הקופץ מציג כמה יש, ובשמירה נשמרות כל הצורות המסומנות',
+          unavailable: 'צורות מילים זמינות כרגע רק לאנגלית וליפנית',
+          loadFailed: 'לא ניתן לטעון את צורות המילים — נסו שוב',
+          loading: (percent) => `טוען צורות מילים… ${percent}%`,
+          jaIntlNote: 'צורות יפניות נאספות רק על ידי מפרק המילים המבוסס מילון (kuromoji) — עם Intl לא יתווספו צורות חדשות'
+        },
+        tokenizer: {
+          label: 'חלוקה למילים',
+          hintJa: 'מילון kuromoji (~17 MB, יורד עם הכתוביות היפניות הראשונות): גבולות מילים מדויקים יותר, פוריגנה, צורות מילים יפניות. Intl מובנה בדפדפן, בלי הורדה',
+          hintZh: 'מילון pinyin-pro (~19 MB, יורד עם הכתוביות הסיניות הראשונות): פיניין מעל המילים. Intl מובנה בדפדפן, בלי הורדה',
+          dict: 'מילון',
+          intl: 'Intl (דפדפן)'
+        },
+        reading: {
+          furigana: 'פוריגנה',
+          pinyin: 'פיניין',
+          hint: 'ההגייה באותיות קטנות מעל מילות הכתוביות'
         }
       },
       llmApi: {
@@ -1162,7 +1185,8 @@ export const he: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'אפליקציית Slova לנייד',
         caption: 'Slova גם בטלפון',
-      }
+      },
+      saveTranslationError: (error) => `לא ניתן לשמור את התרגום: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'מילות כתוביות:',
@@ -1704,6 +1728,14 @@ export const he: TranslationSchema = {
       neighbors: 'קטעים סמוכים להקשר',
       neighborsHint: 'כמה קטעים סמוכים מכל צד משמשים כהקשר (דורש «תרגום עם הקשר»). 0 — בלי הקשר.',
       segmentsTitle: 'תרגום קטעים אם אין תרגום ברצועה',
+    },
+    modelToast: {
+      title: 'מוריד מודל תרגום',
+      body: 'אין מודל רגיל לתרגום כתוביות לצמד השפות הזה, ולכן יורד מודל לא מקוון כבד יותר. זה קורה פעם אחת בלבד.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `מודל ${model}: ${percent}%`,
+      ready: (model) => `המודל ${model} מוכן. הכתוביות מתורגמות בעזרתו.`,
+      failed: (errors) => `לא ניתן להוריד את מודל התרגום. ${errors}`
     }
   },
   translateFontSizePopup: {
@@ -1844,7 +1876,8 @@ export const he: TranslationSchema = {
       inProgress: 'התרגום כבר מתבצע',
       unsupported: 'לא נתמך במכשיר זה (iOS 18+)',
       invalidParams: (msg) => `פרמטרים לא תקינים: ${msg}`
-    }
+    },
+    engineLabel: 'מנוע תרגום:'
   },
   appOpenReminder: {
     channelName: 'תזכורות',
@@ -2115,6 +2148,10 @@ export const he: TranslationSchema = {
       freeHint: 'באתרים האלה מורידים קובץ ספר, ואז פותחים אותו ב-Slova: «פתח באמצעות» בהורדות או הכפתור «העלאה מהמכשיר» שלמעלה.',
       openSiteA11y: (label) => `פתח את האתר ${label}`,
       publicDomainHint: 'כל אלה נחלת הכלל או רישיונות חופשיים; פורמטים — txt, epub. ב-Open Library וב-Internet Archive יורד רק public domain — שאר הספרים שם מושאלים בלבד.',
+      readPercent: (percent) => `נקרא ${percent}%`,
+      continue: 'המשך',
+      continueA11y: (title) => `להמשיך לקרוא את ${title}`,
+      continuePercentA11y: (title, percent) => `להמשיך לקרוא את ${title}, נקרא ${percent}%`
     },
     languagePicker: {
       rowA11y: (value) => `שפת הטקסט: ${value}`,
@@ -2744,6 +2781,7 @@ export const he: TranslationSchema = {
       translateTitlesA11y: (label) => `תרגום שמות כללים: ${label}`,
       translateTitlesLabel: 'תרגם שמות',
     },
+    emptyReply: '(ריק)'
   },
   connect: {
     tokenRejected: 'האסימון לא מתאים',
@@ -2780,6 +2818,9 @@ export const he: TranslationSchema = {
       howToShare: 'איך משתפים סרטון',
       close: 'סגור',
       loadingHint: 'זה ייקח כמה שניות',
+      videoWithSubtitles: 'סרטון עם כתוביות',
+      changeLanguage: 'שינוי שפה',
+      chooseLanguage: 'בחירת שפה'
     },
     captcha: {
       title: 'אשר שאינך בוט',
@@ -3422,7 +3463,8 @@ export const he: TranslationSchema = {
     explainTitle: 'הסבר (AI)',
     explainReloadA11y: 'בקש הסבר מחדש',
     explainEmpty: 'עדיין ריק',
-    seekToMomentA11y: 'מעבר לרגע הזה בסרטון'
+    seekToMomentA11y: 'מעבר לרגע הזה בסרטון',
+    contextTranslationA11y: 'תרגום עם הקשר'
   },
   themeSwitcher: {
     dark: 'ערכת נושא כהה',
@@ -3589,6 +3631,7 @@ export const he: TranslationSchema = {
     unknown: 'שגיאה לא ידועה',
     retry: 'נסה שוב',
     migrationFailed: 'שגיאת מיגרציה',
+    reload: 'טעינה מחדש'
   },
   grammarPackErrors: {
     empty: 'טקסט ריק',
@@ -3638,7 +3681,12 @@ export const he: TranslationSchema = {
     speakOriginal: 'קרא את המקורי בקול רם',
     speakTranslation: 'קרא את התרגום בקול רם',
     speakAiHint: 'קרא את רמז AI בקול רם',
-    durationMs: 'זמן הצגת רמזים ללא דיבור, ms'
+    durationMs: 'זמן הצגת רמזים ללא דיבור, ms',
+    afterHint: 'אחרי הרמז',
+    afterHintClose: '✕ סגירה',
+    afterHintStudy: '‹ ללמוד',
+    afterHintKnow: 'יודע ›',
+    afterHintA11y: (option) => `אחרי הרמז: ${option}`
   },
   reviewCard: {
     title: 'הביקורת שלך עוזרת ל-Slova לצמוח',
@@ -3647,5 +3695,33 @@ export const he: TranslationSchema = {
     later: 'אחר כך',
     laterA11y: 'הזכר לי אחר כך',
     never: 'אל תציג שוב',
+  },
+  examplesPage: {
+    loading: 'טוען דוגמאות…',
+    empty: 'אין דוגמאות',
+    emptyFor: (word) => `עבור „${word}”`,
+    swipeHint: '↕ החלקה'
+  },
+  mediaReading: {
+    noMedia: 'לא נבחרה מדיה.',
+    toFilters: 'למסננים',
+    noText: 'לא נבחר טקסט.',
+    chooseText: 'נא לבחור טקסט בדף המסננים.',
+    goToFilters: 'מעבר למסננים',
+    bookInfo: (book, edition) => `ספר ${book}, מהדורה: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `מודל תרגום: ${model}`,
+    enginePreparing: (model) => `המודל „${model}” מתכונן כעת לעבודה: הוא יורד או מופעל בזיכרון המכשיר. אין כאן אחוז מדויק — ידוע רק „בתהליך” או „הסתיים”, ולכן העיגול פשוט מסתובב. כשהוא ייעלם, המודל מוכן והתרגום יעבוד בלי עצירות. המודל נחוץ כדי לתרגם בלי אינטרנט.`,
+    engineDownloading: (model) => `קבצי המודל „${model}” יורדים למכשיר כדי לתרגם בלי אינטרנט. האחוז אמיתי (כמה כבר ירד) ומתעדכן כל 2 שניות.`,
+    lemasTitle: 'למות',
+    lemasText: 'מסד הלמות (צורות הבסיס של מילים) בהכנה. בזכותו צורות שונות של אותה מילה (היה, יהיה, היו) מתאחדות לאחת, והכרטיסים והמילון עובדים נכון. האחוז אמיתי ומתעדכן כל 2 שניות.',
+    dictTitle: 'מילון',
+    dictJa: 'יורד מילון לחלוקת טקסט יפני למילים: בלעדיו אי אפשר לחלק כתוביות בשפה הזו למילים נפרדות.',
+    dictZh: 'יורד מילון לחלוקת טקסט סיני למילים: בלעדיו אי אפשר לחלק כתוביות בשפה הזו למילים נפרדות.',
+    dictOther: 'יורד מילון לחלוקת טקסט למילים: בלעדיו אי אפשר לחלק כתוביות בשפה הזו למילים נפרדות.',
+    sizeUnknown: 'הגודל עדיין לא ידוע, ולכן אין אחוז.',
+    percentReal: 'האחוז אמיתי ומתעדכן כל 2 שניות.',
+    showExplanationA11y: 'הצגת הסבר'
   }
 }

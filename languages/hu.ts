@@ -86,7 +86,10 @@ export const hu: TranslationSchema = {
     translationLanguageLabel: 'Fordítási nyelv (amelyiket beszélem)',
     downloadingModel: 'Modell letöltése…',
     downloadingModelPercent: (percent) => `Modell letöltése… ${percent}%`,
-    swapLanguagesA11y: 'Nyelvek felcserélése'
+    swapLanguagesA11y: 'Nyelvek felcserélése',
+    learningLanguageSection: 'A nyelv, amelyet tanulok (a tanulási nyelv)',
+    translationLanguageSection: 'A nyelv, amit ismerek (fordítási nyelv)',
+    translationModelLoading: 'A fordítási modell betöltődik'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const hu: TranslationSchema = {
         blurTranslation: {
           label: 'Elmosni a lefordított feliratokat',
           hint: 'A lefordított szöveg homályos, amíg nem kattint rá'
+        },
+        lemmatization: {
+          label: 'Lematizáció',
+          hint: 'Egy szó (futás, futás, futás) formái: a felugró ablak megmutatja, hogy mennyi van, és a mentés megtartja az összes ellenőrzött formát',
+          unavailable: 'A szóformák jelenleg csak az angol és a japán nyelven érhetők el',
+          loadFailed: 'Nem sikerült betölteni a szóformát — próbáld újra',
+          loading: (percent) => `Szövegformák betöltése... ${percent}%`,
+          jaIntlNote: 'A japán szóformákat csak a szótártokenizáló (kuromoji) gyűjti — Intl-vel, új formák nem kerülnek hozzá'
+        },
+        tokenizer: {
+          label: 'Szavak szegmentálása',
+          hintJa: 'A kuromoji szótár (~17 MB, letöltve az első japán feliratokkal): pontosabb szóhatár, furigana és japán szóformák. Az intl be van építve a böngészőbe, és nem kell letölteni',
+          hintZh: 'A pinyin-pro szótár (~19 MB, letölthető az első kínai feliratokkal): pinyin a szavak felett. Az intl be van építve a böngészőbe, és nem kell letölteni',
+          dict: 'Szótár',
+          intl: 'Intl (böngésző)'
+        },
+        reading: {
+          furigana: 'Fúrigán',
+          pinyin: 'Pinyin',
+          hint: 'A kisbetűs szöveg a felirat szavai fölött'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const hu: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova mobilalkalmazás',
         caption: 'Slova a telefonodon is',
-      }
+      },
+      saveTranslationError: (error) => `Nem sikerült menteni a fordítást: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'Feliratszavak:',
@@ -1697,6 +1721,14 @@ export const hu: TranslationSchema = {
       neighbors: 'Szomszédos szegmensek a kontextushoz',
       neighborsHint: 'Hány szomszédos szegmens kerül felhasználásra mindkét oldalon kontextusként („Fordítás kontextussal” szükséges). 0 — nincs kontextus.',
       segmentsTitle: 'Szegmensfordítás, amikor a sávban nincs fordítás',
+    },
+    modelToast: {
+      title: 'Fordítási modell letöltése',
+      body: 'Ennek a nyelvpárnak nincs szabványos felirat-fordítási modellje, ezért egy nehezebb offline modellt töltünk le. Ez csak egyszer történik.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `${model} modell: ${percent}%`,
+      ready: (model) => `A ${model} modell készen áll. A feliratokat is lefordítják vele.`,
+      failed: (errors) => `Nem sikerült letölteni a fordítási modellt. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const hu: TranslationSchema = {
       inProgress: 'A fordítás már folyamatban van',
       unsupported: 'Ezen az eszközön nem támogatott (iOS 18+)',
       invalidParams: (msg) => `Érvénytelen paraméterek: ${msg}`
-    }
+    },
+    engineLabel: 'Fordítómotor:'
   },
   appOpenReminder: {
     channelName: 'Emlékeztetők',
@@ -2116,6 +2149,10 @@ export const hu: TranslationSchema = {
       freeHint: 'Ezeken az oldalakon letöltöd a könyvfájlt, majd a Slován keresztül nyitod meg: „Megnyitás ezzel” a letöltésekben vagy a fenti „Letöltés az eszközről” gombbal.',
       openSiteA11y: (label) => `${label} oldal megnyitása`,
       publicDomainHint: 'Mindez közkincs vagy szabad licencű; formátumok — txt, epub. Az Open Library és az Internet Archive csak közkincseket kínál letöltésre — a többi könyv ott csak kölcsönözhető.',
+      readPercent: (percent) => `${percent}% olvasás`,
+      continue: 'Folytassa!',
+      continueA11y: (title) => `Tovább olvasni ${title}`,
+      continuePercentA11y: (title, percent) => `További olvasás ${title}, ${percent}% olvasás`
     },
     languagePicker: {
       rowA11y: (value) => `Szöveg nyelve: ${value}`,
@@ -2745,6 +2782,7 @@ export const hu: TranslationSchema = {
       translateTitlesA11y: (label) => `Szabálynevek fordítása: ${label}`,
       translateTitlesLabel: 'nevek lefordítása',
     },
+    emptyReply: '(üres)'
   },
   connect: {
     tokenRejected: 'A token nem megfelelő',
@@ -2781,6 +2819,9 @@ export const hu: TranslationSchema = {
       howToShare: 'Hogyan ossz meg videót',
       close: 'Bezárás',
       loadingHint: 'Ez néhány másodpercet vesz igénybe',
+      videoWithSubtitles: 'Videó feliratokkal',
+      changeLanguage: 'Nyelvváltás',
+      chooseLanguage: 'Válasszon nyelvet'
     },
     captcha: {
       title: 'Igazold, hogy nem vagy robot',
@@ -3423,7 +3464,8 @@ export const hu: TranslationSchema = {
     explainTitle: 'Magyarázat (AI)',
     explainReloadA11y: 'Magyarázat újbóli kérése',
     explainEmpty: 'Jelenleg üres',
-    seekToMomentA11y: 'Menj a videóhoz'
+    seekToMomentA11y: 'Menj a videóhoz',
+    contextTranslationA11y: 'Fordítás a kontextussal'
   },
   themeSwitcher: {
     dark: 'Sötét téma',
@@ -3590,6 +3632,7 @@ export const hu: TranslationSchema = {
     unknown: 'Ismeretlen hiba',
     retry: 'Újra',
     migrationFailed: 'Migrációs hiba',
+    reload: 'Újratöltés'
   },
   grammarPackErrors: {
     empty: 'Üres szöveg',
@@ -3639,7 +3682,12 @@ export const hu: TranslationSchema = {
     speakOriginal: 'Olvasd fel hangosan az eredeti szöveget',
     speakTranslation: 'Olvassa fel hangosan a fordítást',
     speakAiHint: 'Olvasd el hangosan az AI jelet',
-    durationMs: 'Hint megjelenítési idő beszéd nélkül, ms'
+    durationMs: 'Hint megjelenítési idő beszéd nélkül, ms',
+    afterHint: 'A hint után',
+    afterHintClose: '✕ Közel',
+    afterHintStudy: '‹ Tanulj',
+    afterHintKnow: 'Tudom',
+    afterHintA11y: (option) => `A hint után: ${option}`
   },
   reviewCard: {
     title: 'A véleményed segít Slova növekedni',
@@ -3648,5 +3696,33 @@ export const hu: TranslationSchema = {
     later: 'Később',
     laterA11y: 'Majd később emlékeztetsz',
     never: 'Ne mutatkozz meg újra'
+  },
+  examplesPage: {
+    loading: 'Töltés példák...',
+    empty: 'Példa nélkül',
+    emptyFor: (word) => `${word} esetében`,
+    swipeHint: '↕ meghúzni'
+  },
+  mediaReading: {
+    noMedia: 'Nincs kiválasztva a média.',
+    toFilters: 'A szűrőkre',
+    noText: 'Nincs kiválasztott szöveg.',
+    chooseText: 'Kérjük, válasszon szöveget a szűrők oldalán.',
+    goToFilters: 'Menj a szűrőkbe',
+    bookInfo: (book, edition) => `Könyv ${book}, Kiadás: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Fordítási modell: ${model}`,
+    enginePreparing: (model) => `A ${model} modell készül: letölti vagy elindítja a készülék memóriáját. Itt nincs pontos százalékos arány — csak a "folyamatban" vagy a "végezett" ismert, így a kör csak forog. Amikor eltűnik, a modell készen áll, és a fordítás megállás nélkül halad. A modellre szükség van az internet nélküli fordításhoz.`,
+    engineDownloading: (model) => `A ${model} modellfájlok letöltődnek az eszközre, így internet nélkül is le tud fordítani. A százalékos arány valós (mennyi már letöltött) és 2 másodpercenként frissül.`,
+    lemasTitle: 'Lemmák',
+    lemasText: 'A lemma adatbázis (a szavak alapformái) elkészítése folyamatban van. Ezzel egy szó különböző formái (volt, volt, legyen) egybe csoportosulnak, így a kártyák és a szótár helyesen működnek. A százalékos arány valós és 2 másodpercenként frissül.',
+    dictTitle: 'Szótár',
+    dictJa: 'A japán szöveg szavakra való felosztására szolgáló szótár letölthető: nélküle a japán feliratok nem oszthatók külön szavakra.',
+    dictZh: 'A kínai szöveg szavakra való felosztására szolgáló szótár letölthető: nélküle a nyelv alcímeit nem lehet külön szavakra felosztani.',
+    dictOther: 'A szöveg szavakra való felosztására szolgáló szótár letölthető: nélküle a feliratok ezen a nyelven nem oszthatók el külön szavakra.',
+    sizeUnknown: 'A méret még nem ismert, tehát nincs százalékos arány.',
+    percentReal: 'A százalékos arány valós és 2 másodpercenként frissül.',
+    showExplanationA11y: 'Mutatni a magyarázatot'
   }
 }

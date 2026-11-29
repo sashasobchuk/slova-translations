@@ -86,7 +86,10 @@ export const lb: TranslationSchema = {
     translationLanguageLabel: 'Iwwersetzungssprooch (Sprooch déi ech weess)',
     downloadingModel: 'Modell eroflueden ...',
     downloadingModelPercent: (percent) => `Modell eroflueden ... ${percent}%`,
-    swapLanguagesA11y: 'Sproochen austauschen'
+    swapLanguagesA11y: 'Sproochen austauschen',
+    learningLanguageSection: 'D\'Sprooch, déi ech léieren (Sprooch vum Studium)',
+    translationLanguageSection: 'D\'Sprooch déi ech weess (Iwwersetzungssprooch)',
+    translationModelLoading: 'D\'Iwwersetzungsmodell gëtt gelueden'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const lb: TranslationSchema = {
         blurTranslation: {
           label: 'Blur déi iwwersat Ënnertitelen',
           hint: 'Den iwwersatene Text ass verschwommen bis Dir et klickt'
+        },
+        lemmatization: {
+          label: 'Lemmatiséierung',
+          hint: 'Formen vun engem Wuert (lafen, lafen, lafen): de Popup weist wéi vill et sinn, a spueren hält all kontrolléiert Formen',
+          unavailable: 'Wuertformen sinn bis elo nëmme fir Englesch a Japanesch verfügbar',
+          loadFailed: 'Konnt d\'Wortformen net lueden — probéiert nach eng Kéier',
+          loading: (percent) => `Loading Wuert Formen ... ${percent}%`,
+          jaIntlNote: 'Japanesch Wuertformen ginn nëmme vum Wörterbuch Tokenizer (kuromoji) gesammelt — mat Intl ginn keng nei Formen derbäi'
+        },
+        tokenizer: {
+          label: 'Segmentéierung vu Wierder',
+          hintJa: 'De kuromoji Wörterbuch (~ 17 MB, erofgeluede mat den éischte japanesche Ënnertitelen): méi präzis Wuertgrenzen, Furigana a japanesch Wuertformen. Intl ass an de Browser gebaut an brauch keen Download',
+          hintZh: 'De pinyin-pro Wörterbuch (~ 19 MB, erofgeluede mat den éischte chinesesche Ënnertitelen): pinyin iwwer de Wierder. Intl ass an de Browser gebaut an brauch keen Download',
+          dict: 'Wierderbuch',
+          intl: 'Intl (Browser)'
+        },
+        reading: {
+          furigana: 'Furigana',
+          pinyin: 'Pinyin',
+          hint: 'D\'Liesung am klenge Schrëtt iwwer de Ënnertitelen Wierder'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const lb: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova mobil Applikatioun',
         caption: 'Slova op Ärem Handy och',
-      }
+      },
+      saveTranslationError: (error) => `D'Iwwersetzung konnt net gespäichert ginn: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'Ënnertitel Wierder:',
@@ -1697,6 +1721,14 @@ export const lb: TranslationSchema = {
       neighbors: 'Nopesch Segmenter fir Kontext',
       neighborsHint: 'Wéi vill Nopeschsegmenter op all Säit ginn als Kontext benotzt (erfuerdert "Iwwersetzen mat Kontext"). 0  kee Kontext.',
       segmentsTitle: 'Segment Iwwersetzung wann d\'Streck keng Iwwersetzung huet',
+    },
+    modelToast: {
+      title: 'Download vun engem Iwwersetzungsmodell',
+      body: 'Et gëtt kee Standard Ënnertitel-Iwwersetzungsmodell fir dëst Sproochpaar, sou datt e méi schwéier Offline Modell erofgeluede gëtt. Dëst geschitt nëmmen eemol.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `Model ${model}: ${percent}%`,
+      ready: (model) => `De ${model} Modell ass prett. Ënnertitelen ginn domat iwwersat.`,
+      failed: (errors) => `Kann net d'Iwwersetzungsmodell eroflueden. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const lb: TranslationSchema = {
       inProgress: 'D\'Iwwersetzung ass schonn amgaang',
       unsupported: 'Net op dësem Apparat ënnerstëtzt (iOS 18+)',
       invalidParams: (msg) => `Ongëlteg Parameteren: ${msg}`
-    }
+    },
+    engineLabel: 'Iwwersetzungsmotor:'
   },
   appOpenReminder: {
     channelName: 'Erënnerungen',
@@ -2116,6 +2149,10 @@ export const lb: TranslationSchema = {
       freeHint: 'Op dëse Site kënnt Dir d\'Buchdatei eroflueden, dann et duerch Slova opmaachen: Open with in downloads oder de Download from device Knäppchen uewen.',
       openSiteA11y: (label) => `Open Site ${label}`,
       publicDomainHint: 'All dëst ass Public Domain oder gratis Lizenzen; Formater  txt, epub. Open Library an Internet Archive bidden nëmmen ëffentlech Domain fir erofzelueden  de Rescht vun de Bicher do sinn nëmme fir ze lounen.',
+      readPercent: (percent) => `${percent}% gelies`,
+      continue: 'Weiderfueren',
+      continueA11y: (title) => `Liest weider ${title}`,
+      continuePercentA11y: (title, percent) => `Continue reading ${title}, ${percent}% liesen`
     },
     languagePicker: {
       rowA11y: (value) => `Text Sprooch: ${value}`,
@@ -2745,6 +2782,7 @@ export const lb: TranslationSchema = {
       translateTitlesA11y: (label) => `Iwwersetzung vun de Regelenamen: ${label}`,
       translateTitlesLabel: 'd\'Nimm iwwersetzen',
     },
+    emptyReply: '(fräi)'
   },
   connect: {
     tokenRejected: 'Token passt net',
@@ -2781,6 +2819,9 @@ export const lb: TranslationSchema = {
       howToShare: 'Wéi een e Video deelt',
       close: 'Zesummen',
       loadingHint: 'Dëst wäert e puer Sekonnen daueren',
+      videoWithSubtitles: 'Video mat Ënnertitelen',
+      changeLanguage: 'Ännerung vun der Sprooch',
+      chooseLanguage: 'Wielt Sprooch'
     },
     captcha: {
       title: 'Bestätegt datt Dir kee Bot sidd',
@@ -3423,7 +3464,8 @@ export const lb: TranslationSchema = {
     explainTitle: 'Erklärung (AI)',
     explainReloadA11y: 'D\'Erklärung nach eng Kéier froen',
     explainEmpty: 'Leer fir de Moment',
-    seekToMomentA11y: 'Gitt op dëse Moment am Video'
+    seekToMomentA11y: 'Gitt op dëse Moment am Video',
+    contextTranslationA11y: 'Iwwersetzung mat Kontext'
   },
   themeSwitcher: {
     dark: 'Däischter Thema',
@@ -3590,6 +3632,7 @@ export const lb: TranslationSchema = {
     unknown: 'Onbekannt Feeler',
     retry: 'Probéiert nach eng Kéier',
     migrationFailed: 'Migréierungsfehler',
+    reload: 'Reload'
   },
   grammarPackErrors: {
     empty: 'Eidel Text',
@@ -3639,7 +3682,12 @@ export const lb: TranslationSchema = {
     speakOriginal: 'Liest d\'Original laut',
     speakTranslation: 'Liest d\'Iwwersetzung haart',
     speakAiHint: 'Liest den AI Hint lues',
-    durationMs: 'Hint Affichagezäit ouni Sprooch, ms'
+    durationMs: 'Hint Affichagezäit ouni Sprooch, ms',
+    afterHint: 'No dem Hinweis',
+    afterHintClose: '✕ Géint',
+    afterHintStudy: '‹ Léieren',
+    afterHintKnow: 'Ech weess ›',
+    afterHintA11y: (option) => `Nom Hint: ${option}`
   },
   reviewCard: {
     title: 'Är Bewäertung hëlleft Slova ze wuessen',
@@ -3648,5 +3696,33 @@ export const lb: TranslationSchema = {
     later: 'Méi spéit',
     laterA11y: 'Erënnert mech méi spéit',
     never: 'Weider net ze weisen'
+  },
+  examplesPage: {
+    loading: 'Beispiller lueden ...',
+    empty: 'Keng Beispiller',
+    emptyFor: (word) => `fir ${word}`,
+    swipeHint: '↕ wiesselen'
+  },
+  mediaReading: {
+    noMedia: 'Keng Medien ausgewielt.',
+    toFilters: 'Fir Filteren',
+    noText: 'Keen Text ausgewielt.',
+    chooseText: 'Wielt w.e.g. en Text op der Filter Säit.',
+    goToFilters: 'Gitt op Filteren',
+    bookInfo: (book, edition) => `Buch ${book}, Editioun: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Iwwersetzungsmodell: ${model}`,
+    enginePreparing: (model) => `De ${model} Modell gëtt prett: et downloadt oder start am Apparat Erënnerung. Et gëtt hei keen exakt Prozentsaz — nëmmen in progress oder done ass bekannt, sou datt de Krees just rotéiert. Wann et verschwënnt, ass de Modell prett an d'Iwwersetzung leeft ouni Paus. De Modell ass néideg fir ouni Internet ze iwwersetzen.`,
+    engineDownloading: (model) => `D'Modelldateien ${model} ginn op den Apparat erofgeluede sou datt Dir ouni Internet iwwersetzen kann. De Prozentsaz ass real (wéi vill ass scho erofgeluede ginn) an aktualiséiert all 2 Sekonnen.`,
+    lemasTitle: 'Lemm',
+    lemasText: 'D\'Lemma-Datebank (Basisformen vu Wierder) gëtt virbereet. Mat him ginn déi verschidde Forme vun engem Wuert (war, waren, sinn) zu engem zesummegesat, sou datt d\'Kaarten an de Wierderbuch korrekt funktionéieren. De Prozentsaz ass real an aktualiséiert all 2 Sekonnen.',
+    dictTitle: 'Wierderbuch',
+    dictJa: 'E Wörterbuch fir japanesche Text an Wierder opzedeelen ass eroflueden: ouni et kënnen Ënnertitelen an dëser Sprooch net an eenzel Wierder opgedeelt ginn.',
+    dictZh: 'E Wörterbuch fir Chinesesch Text an Wierder opzedeelen ass eroflueden: ouni et kënnen Ënnertitelen an dëser Sprooch net an eenzel Wierder opgedeelt ginn.',
+    dictOther: 'E Wierderbuch fir d\'Text an Wierder opzedeelen ass eroflueden: ouni et kënnen Ënnertitelen an dëser Sprooch net an eenzel Wierder opgedeelt ginn.',
+    sizeUnknown: 'D\'Gréisst ass nach net bekannt, sou datt et kee Prozentsaz gëtt.',
+    percentReal: 'De Prozentsaz ass real an aktualiséiert all 2 Sekonnen.',
+    showExplanationA11y: 'Erklärung weisen'
   }
 }

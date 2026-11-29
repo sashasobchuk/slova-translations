@@ -86,7 +86,10 @@ export const gu: TranslationSchema = {
     translationLanguageLabel: 'અનુવાદની ભાષા (હું જાણું છું તે ભાષા)',
     downloadingModel: 'મોડેલ ડાઉનલોડ કરી રહ્યું છે...',
     downloadingModelPercent: (percent) => `મોડેલ ડાઉનલોડ કરી રહ્યું છે... ${percent}%`,
-    swapLanguagesA11y: 'ભાષાઓને સ્વેપ કરો'
+    swapLanguagesA11y: 'ભાષાઓને સ્વેપ કરો',
+    learningLanguageSection: 'હું જે ભાષા શીખી રહ્યો છું (અભ્યાસ ભાષા)',
+    translationLanguageSection: 'હું જાણું છું તે ભાષા (અનુવાદની ભાષા)',
+    translationModelLoading: 'અનુવાદ મોડેલ લોડ કરી રહ્યું છે'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const gu: TranslationSchema = {
         blurTranslation: {
           label: 'અનુવાદિત સબટાઈટલ અસ્પષ્ટ કરો',
           hint: 'તમે તેને ક્લિક કરો ત્યાં સુધી અનુવાદિત લખાણ અસ્પષ્ટ છે'
+        },
+        lemmatization: {
+          label: 'લેમ્મેટિઝેશન',
+          hint: 'એક શબ્દના સ્વરૂપો (રન, રન, રન): પૉપઅપ બતાવે છે કે ત્યાં કેટલા છે, અને સેવિંગ બધા ચકાસાયેલ સ્વરૂપો રાખે છે',
+          unavailable: 'શબ્દ સ્વરૂપો ફક્ત અંગ્રેજી અને જાપાનીઝ માટે ઉપલબ્ધ છે',
+          loadFailed: 'શબ્દ સ્વરૂપો — લોડ કરી શકાતા નથી ફરી પ્રયાસ કરો',
+          loading: (percent) => `શબ્દ સ્વરૂપો લોડ કરી રહ્યું છે... ${percent}%`,
+          jaIntlNote: 'જાપાનીઝ શબ્દ સ્વરૂપો ફક્ત શબ્દકોશ ટોકેનાઇઝર (કુરોમોજી) દ્વારા એકત્રિત કરવામાં આવે છે — Intl સાથે કોઈ નવા સ્વરૂપો ઉમેરવામાં આવતા નથી'
+        },
+        tokenizer: {
+          label: 'શબ્દ વિભાજન',
+          hintJa: 'કુરોમોજી શબ્દકોશ (~ 17 એમબી, પ્રથમ જાપાનીઝ સબટાઈટલ સાથે ડાઉનલોડ): વધુ સચોટ શબ્દ સીમાઓ, ફુરીગાના અને જાપાનીઝ શબ્દ સ્વરૂપો. Intl બ્રાઉઝરમાં બનેલું છે અને કોઈ ડાઉનલોડની જરૂર નથી',
+          hintZh: 'પિનયિન-પ્રો શબ્દકોશ (~ 19 એમબી, પ્રથમ ચાઇનીઝ સબટાઈટલ સાથે ડાઉનલોડ): શબ્દો ઉપર પિનયિન. Intl બ્રાઉઝરમાં બનેલું છે અને કોઈ ડાઉનલોડની જરૂર નથી',
+          dict: 'શબ્દકોશ',
+          intl: 'ઇન્ટલ (બ્રાઉઝર)'
+        },
+        reading: {
+          furigana: 'ફુરીગાના',
+          pinyin: 'પિનયિન',
+          hint: 'સબટાઈટલ શબ્દો ઉપર નાના પ્રિન્ટમાં વાંચન'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const gu: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova મોબાઇલ એપ્લિકેશન',
         caption: 'Slova તમારા ફોન પર પણ',
-      }
+      },
+      saveTranslationError: (error) => `અનુવાદ સાચવવામાં નિષ્ફળ: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'સબટાઈટલ શબ્દોઃ',
@@ -1697,6 +1721,14 @@ export const gu: TranslationSchema = {
       neighbors: 'સંદર્ભ માટે પડોશી સેગમેન્ટ્સ',
       neighborsHint: 'દરેક બાજુ પર કેટલા પડોશી સેગમેન્ટ્સનો સંદર્ભ તરીકે ઉપયોગ થાય છે ("સંદર્ભ સાથે અનુવાદ કરો" જરૂરી છે). 0  કોઈ સંદર્ભ નથી',
       segmentsTitle: 'સેગમેન્ટ અનુવાદ જ્યારે ટ્રેક કોઈ અનુવાદ છે',
+    },
+    modelToast: {
+      title: 'અનુવાદ મોડેલ ડાઉનલોડ કરી રહ્યું છે',
+      body: 'આ ભાષાની જોડી માટે કોઈ પ્રમાણભૂત સબટાઈટલ અનુવાદ મોડેલ નથી, તેથી ભારે ઑફલાઇન મોડેલ ડાઉનલોડ કરવામાં આવી રહ્યું છે. આ માત્ર એક જ વાર થાય છે.',
+      m2mLabel: 'એમ 2 એમ 100 (~ 630 એમબી)',
+      progress: (model, percent) => `મોડલ ${model}: ${percent}%`,
+      ready: (model) => `${model} મોડેલ તૈયાર છે. સબટાઈટલ તેની સાથે અનુવાદિત થાય છે.`,
+      failed: (errors) => `અનુવાદ મોડેલ ડાઉનલોડ કરી શક્યું નથી. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const gu: TranslationSchema = {
       inProgress: 'અનુવાદ પહેલેથી જ ચાલુ છે',
       unsupported: 'આ ઉપકરણ પર સપોર્ટેડ નથી (iOS 18+)',
       invalidParams: (msg) => `અમાન્ય પરિમાણોઃ ${msg}`
-    }
+    },
+    engineLabel: 'અનુવાદ એન્જિન:'
   },
   appOpenReminder: {
     channelName: 'સ્મૃતિપત્રો',
@@ -2116,6 +2149,10 @@ export const gu: TranslationSchema = {
       freeHint: 'આ સાઇટ્સ પર તમે પુસ્તક ફાઇલ ડાઉનલોડ કરો છો, પછી તેને Slova દ્વારા ખોલોઃ ડાઉનલોડ્સમાં  સાથે ખોલો અથવા ઉપરોક્ત ઉપકરણમાંથી ડાઉનલોડ કરો બટન.',
       openSiteA11y: (label) => `ખુલ્લી સાઇટ ${label}`,
       publicDomainHint: 'આ બધું સાર્વજનિક ડોમેન અથવા મફત લાઇસન્સ છે; બંધારણો  txt, epub. ઓપન લાઇબ્રેરી અને ઈન્ટરનેટ આર્કાઇવ ડાઉનલોડ કરવા માટે માત્ર જાહેર ડોમેન ઓફર કરે છે  બાકીના પુસ્તકો માત્ર ભાડા માટે છે.',
+      readPercent: (percent) => `${percent}% વાંચ્યું`,
+      continue: 'ચાલુ રાખો',
+      continueA11y: (title) => `વાંચન ચાલુ રાખો ${title}`,
+      continuePercentA11y: (title, percent) => `વાંચન ચાલુ રાખો ${title}, ${percent}% વાંચ્યું`
     },
     languagePicker: {
       rowA11y: (value) => `ટેક્સ્ટ ભાષા: ${value}`,
@@ -2745,6 +2782,7 @@ export const gu: TranslationSchema = {
       translateTitlesA11y: (label) => `નિયમ નામોનું અનુવાદ: ${label}`,
       translateTitlesLabel: 'નામોનું ભાષાંતર કરો',
     },
+    emptyReply: '(ખાલી)'
   },
   connect: {
     tokenRejected: 'ટોકન બંધબેસતું નથી',
@@ -2781,6 +2819,9 @@ export const gu: TranslationSchema = {
       howToShare: 'વિડિઓ કેવી રીતે શેર કરવી',
       close: 'બંધ કરો',
       loadingHint: 'આ થોડા સેકંડ લેશે',
+      videoWithSubtitles: 'સબટાઈટલ સાથે વિડિઓ',
+      changeLanguage: 'ભાષા બદલો',
+      chooseLanguage: 'ભાષા પસંદ કરો'
     },
     captcha: {
       title: 'પુષ્ટિ કરો કે તમે બોટ નથી',
@@ -3423,7 +3464,8 @@ export const gu: TranslationSchema = {
     explainTitle: 'સમજૂતી (AI)',
     explainReloadA11y: 'ફરીથી સમજૂતીની વિનંતી કરો',
     explainEmpty: 'અત્યારે ખાલી',
-    seekToMomentA11y: 'વિડિઓમાં આ ક્ષણ પર જાઓ'
+    seekToMomentA11y: 'વિડિઓમાં આ ક્ષણ પર જાઓ',
+    contextTranslationA11y: 'સંદર્ભ સાથે અનુવાદ'
   },
   themeSwitcher: {
     dark: 'ડાર્ક થીમ',
@@ -3590,6 +3632,7 @@ export const gu: TranslationSchema = {
     unknown: 'અજ્ઞાત ભૂલ',
     retry: 'ફરી પ્રયાસ કરો',
     migrationFailed: 'સ્થળાંતર ભૂલ',
+    reload: 'ફરીથી લોડ કરો'
   },
   grammarPackErrors: {
     empty: 'ખાલી લખાણ',
@@ -3639,7 +3682,12 @@ export const gu: TranslationSchema = {
     speakOriginal: 'મૂળને મોટેથી વાંચો',
     speakTranslation: 'અનુવાદને મોટેથી વાંચો',
     speakAiHint: 'AI સંકેત મોટેથી વાંચો',
-    durationMs: 'ભાષણ વિના સંકેત પ્રદર્શન સમય, ms'
+    durationMs: 'ભાષણ વિના સંકેત પ્રદર્શન સમય, ms',
+    afterHint: 'સંકેત પછી',
+    afterHintClose: '✕ બંધ',
+    afterHintStudy: 'શીખવું',
+    afterHintKnow: 'મને ખબર છે ›',
+    afterHintA11y: (option) => `સંકેત પછીઃ ${option}`
   },
   reviewCard: {
     title: 'તમારી સમીક્ષા મદદ કરે છે Slova વધવા',
@@ -3648,5 +3696,33 @@ export const gu: TranslationSchema = {
     later: 'બાદમાં',
     laterA11y: 'મને પછી યાદ કરાવો',
     never: 'ફરીથી બતાવશો નહીં'
+  },
+  examplesPage: {
+    loading: 'ઉદાહરણો લોડ કરી રહ્યું છે...',
+    empty: 'કોઈ ઉદાહરણો નથી',
+    emptyFor: (word) => `${word} માટે`,
+    swipeHint: '↕ સ્વાઇપ કરો'
+  },
+  mediaReading: {
+    noMedia: 'કોઈ મીડિયા પસંદ કરેલ નથી.',
+    toFilters: 'ફિલ્ટર્સ માટે',
+    noText: 'કોઈ લખાણ પસંદ કરેલ નથી.',
+    chooseText: 'કૃપા કરીને ફિલ્ટર્સ પૃષ્ઠ પર ટેક્સ્ટ પસંદ કરો.',
+    goToFilters: 'ફિલ્ટર્સ પર જાઓ',
+    bookInfo: (book, edition) => `પુસ્તક ${book}, આવૃત્તિ: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `અનુવાદ મોડેલ: ${model}`,
+    enginePreparing: (model) => `${model} મોડેલ તૈયાર થઈ રહ્યું છેઃ તે ઉપકરણ મેમરીમાં ડાઉનલોડ અથવા શરૂ થઈ રહ્યું છે. અહીં કોઈ ચોક્કસ ટકાવારી નથી — માત્ર "પ્રગતિમાં" અથવા "પૂર્ણ" જાણીતું છે, તેથી વર્તુળ ફક્ત સ્પીન કરે છે. જ્યારે તે અદૃશ્ય થઈ જાય છે, મોડેલ તૈયાર છે અને અનુવાદ વિરામ વગર ચાલે છે. ઇન્ટરનેટ વિના અનુવાદ કરવા માટે આ મોડેલની જરૂર છે.`,
+    engineDownloading: (model) => `${model} મોડેલ ફાઇલો ઉપકરણ પર ડાઉનલોડ કરી રહી છે જેથી તમે ઇન્ટરનેટ વિના અનુવાદ કરી શકો. ટકાવારી વાસ્તવિક છે (કેટલું પહેલેથી ડાઉનલોડ કરવામાં આવ્યું છે) અને દર 2 સેકંડમાં અપડેટ થાય છે.`,
+    lemasTitle: 'લેમાસ',
+    lemasText: 'લેમ્મા ડેટાબેઝ (શબ્દોના મૂળભૂત સ્વરૂપો) તૈયાર કરવામાં આવી રહ્યા છે. તેની મદદથી, એક શબ્દના વિવિધ સ્વરૂપો (was, were, be) ને એકમાં જૂથબદ્ધ કરવામાં આવે છે, તેથી કાર્ડ્સ અને શબ્દકોશ યોગ્ય રીતે કાર્ય કરે છે. ટકાવારી વાસ્તવિક છે અને દર 2 સેકંડમાં અપડેટ થાય છે.',
+    dictTitle: 'શબ્દકોશ',
+    dictJa: 'જાપાનીઝ ટેક્સ્ટને શબ્દોમાં વિભાજીત કરવા માટે એક શબ્દકોશ ડાઉનલોડ કરી રહ્યું છેઃ તેના વિના, આ ભાષામાં સબટાઈટલ અલગ શબ્દોમાં વિભાજિત કરી શકાતા નથી.',
+    dictZh: 'ચાઇનીઝ ટેક્સ્ટને શબ્દોમાં વિભાજીત કરવા માટે એક શબ્દકોશ ડાઉનલોડ કરી રહ્યું છેઃ તેના વિના, આ ભાષામાં સબટાઈટલ અલગ શબ્દોમાં વિભાજીત કરી શકાતા નથી.',
+    dictOther: 'ટેક્સ્ટને શબ્દોમાં વિભાજીત કરવા માટે એક શબ્દકોશ ડાઉનલોડ કરી રહ્યું છેઃ તેના વિના, આ ભાષામાં સબટાઈટલ અલગ શબ્દોમાં વિભાજીત કરી શકાતા નથી.',
+    sizeUnknown: 'કદ હજુ સુધી જાણીતું નથી, તેથી કોઈ ટકાવારી નથી.',
+    percentReal: 'ટકાવારી વાસ્તવિક છે અને દર 2 સેકંડમાં અપડેટ થાય છે.',
+    showExplanationA11y: 'સમજૂતી બતાવો'
   }
 }

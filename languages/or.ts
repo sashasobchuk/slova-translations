@@ -86,7 +86,10 @@ export const or: TranslationSchema = {
     translationLanguageLabel: 'ଅନୁବାଦ ଭାଷା (ମୁଁ ଜାଣିଥିବା ଭାଷା)',
     downloadingModel: 'ମଡେଲ ଡାଉନଲୋଡ କରୁଛି...',
     downloadingModelPercent: (percent) => `ମଡେଲ ଡାଉନଲୋଡ କରୁଛି... ${percent}%`,
-    swapLanguagesA11y: 'ଭାଷା ବଦଳାନ୍ତୁ'
+    swapLanguagesA11y: 'ଭାଷା ବଦଳାନ୍ତୁ',
+    learningLanguageSection: 'ଯେଉଁ ଭାଷା ମୁଁ ଶିଖୁଛି (ଅଧ୍ୟୟନ ଭାଷା)',
+    translationLanguageSection: 'ମୁଁ ଜାଣିଥିବା ଭାଷା (ଅନୁବାଦ ଭାଷା)',
+    translationModelLoading: 'ଅନୁବାଦ ମଡେଲ ଲୋଡ ହେଉଛି'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const or: TranslationSchema = {
         blurTranslation: {
           label: 'ଅନୁବାଦିତ ସବଟାଇଟଲ୍ କୁ ଅସ୍ପଷ୍ଟ କରନ୍ତୁ',
           hint: 'ଆପଣ ଏହାକୁ କ୍ଲିକ୍ ନକରିବା ପର୍ଯ୍ୟନ୍ତ ଅନୁବାଦିତ ପାଠଟି ଅସ୍ପଷ୍ଟ ହୋଇଥାଏ'
+        },
+        lemmatization: {
+          label: 'ଲେମ୍ମାଟାଇଜେସନ୍',
+          hint: 'ଗୋଟିଏ ଶବ୍ଦର ଫର୍ମ (ଚାଳନା, ଚଳାଚଳ, ଚଳାଚଳ): ପପ୍ ଅପ୍ ଦର୍ଶାଏ କେତେ ଅଛି, ଏବଂ ସଂରକ୍ଷଣ ସମସ୍ତ ଚେକ୍ ହୋଇଥିବା ଫର୍ମକୁ ରଖେ',
+          unavailable: 'ବର୍ତ୍ତମାନ ପର୍ଯ୍ୟନ୍ତ କେବଳ ଇଂରାଜୀ ଏବଂ ଜାପାନୀ ପାଇଁ ୱାର୍ଡ ଫର୍ମ ଉପଲବ୍ଧ ଅଛି',
+          loadFailed: 'ୱାର୍ଡ ଫର୍ମ — କୁ ଲୋଡ କରିହେଲା ନାହିଁ ପୁଣିଥରେ ଚେଷ୍ଟା କରନ୍ତୁ',
+          loading: (percent) => `ଶବ୍ଦ ଫର୍ମଗୁଡ଼ିକୁ ଲୋଡ୍ କରିବା... ${percent}%`,
+          jaIntlNote: 'ଜାପାନୀ ଶଦ୍ଦ ରୂପରେଖ କେବଳ ଶବ୍ଦକୋଷ ଟୋକେନାଇଜର (କୁରୋମୋଜୀ) — ଦ୍ୱାରା ସଂଗ୍ରହ କରାଯାଇଥାଏ, Intl ସହିତ କୌଣସି ନୂଆ ରୂପରେଖ ଯୋଡା ଯାଇ ନଥାଏ'
+        },
+        tokenizer: {
+          label: 'ଶବ୍ଦ ବିଭାଜନ',
+          hintJa: 'କୁରୋମୋଜୀ ଶବ୍ଦକୋଷ (~୧୭ ଏମବି, ପ୍ରଥମ ଜାପାନୀ ସବଟାଇଟଲ ସହିତ ଡାଉନଲୋଡ): ଅଧିକ ସଠିକ ଶବ୍ଦ ସୀମା, ଫୁରିଗାନା ଏବଂ ଜାପାନୀ ଶବ୍ଦ ରୂପରେ । intl କୁ ବ୍ରାଉଜରରେ ଅନ୍ତର୍ନିହିତ କରାଯାଇଛି ଏବଂ କୌଣସି ଡାଉନଲୋଡ୍ ଆବଶ୍ୟକ ନାହିଁ',
+          hintZh: 'ପିନ୍-ଇନ୍-ପ୍ରୋ ଶବ୍ଦକୋଷ (~୧୯ ଏମବି, ପ୍ରଥମ ଚାଇନିଜ୍ ସବ୍ଟାଇଟଲ୍ ସହିତ ଡାଉନଲୋଡ୍ କରାଯାଇଛି): ଶବ୍ଦଗୁଡ଼ିକ ଉପରେ ପିନ୍-ଇନ୍ । intl କୁ ବ୍ରାଉଜରରେ ଅନ୍ତର୍ନିହିତ କରାଯାଇଛି ଏବଂ କୌଣସି ଡାଉନଲୋଡ୍ ଆବଶ୍ୟକ ନାହିଁ',
+          dict: 'ଶବ୍ଦକୋଷ',
+          intl: 'Intl (ବ୍ରାଉଜର)'
+        },
+        reading: {
+          furigana: 'ଫୁରିଗାନା',
+          pinyin: 'ପିନୟିନ',
+          hint: 'ସବଟାଇଟଲ ଶବ୍ଦ ଉପରେ ଛୋଟ ଅକ୍ଷରରେ ଲେଖାଥିବା ପାଠ'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const or: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova ମୋବାଇଲ ଆପ',
         caption: 'Slova ତୁମ ଫୋନରେ ବି',
-      }
+      },
+      saveTranslationError: (error) => `ଅନୁବାଦକୁ ସଂରକ୍ଷଣ କରିବାରେ ବିଫଳ: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'ସବଟାଇଟଲ୍ ଶବ୍ଦ:',
@@ -1697,6 +1721,14 @@ export const or: TranslationSchema = {
       neighbors: 'ପ୍ରସଙ୍ଗ ପାଇଁ ପଡୋଶୀ ସେଗମେଣ୍ଟ',
       neighborsHint: 'ପ୍ରତ୍ୟେକ ପାର୍ଶ୍ୱରେ କେତେ ପଡୋଶୀ ସେଗମେଣ୍ଟ ପ୍ରସଙ୍ଗ ଭାବରେ ବ୍ୟବହୃତ ହୁଏ (" ପ୍ରସଙ୍ଗ ସହିତ ଅନୁବାଦ " ଆବଶ୍ୟକ କରେ) । 0  କୌଣସି ପ୍ରସଙ୍ଗ ନାହିଁ',
       segmentsTitle: 'ଟ୍ରାକ୍ ରେ କୌଣସି ଅନୁବାଦ ନଥିବା ସମୟରେ ସେଗମେଣ୍ଟ ଅନୁବାଦ',
+    },
+    modelToast: {
+      title: 'ଏକ ଅନୁବାଦ ମଡେଲ ଡାଉନଲୋଡ କରୁଅଛି',
+      body: 'ଏହି ଭାଷା ଯୋଡି ପାଇଁ କୌଣସି ମାନକ ସବଟାଇଟଲ୍ ଅନୁବାଦ ମଡେଲ ନାହିଁ, ତେଣୁ ଏକ ଭାରୀ ଅଫଲାଇନ୍ ମଡେଲ ଡାଉନଲୋଡ୍ କରାଯାଉଛି । ଏହା କେବଳ ଥରେ ହୋଇଥାଏ ।',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `ମଡେଲ ${model}: ${percent}%`,
+      ready: (model) => `${model} ମଡେଲ ପ୍ରସ୍ତୁତ ଅଛି. ଏହା ସହିତ ସବଟାଇଟଲ ମଧ୍ୟ ଅନୁବାଦ କରାଯାଇଥାଏ ।`,
+      failed: (errors) => `ଅନୁବାଦ ମଡେଲକୁ ଆହରଣ କରିପାରିଲା ନାହିଁ. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const or: TranslationSchema = {
       inProgress: 'ଅନୁବାଦ ପ୍ରଗତି ପଥରେ ଅଛି',
       unsupported: 'ଏହି ଉପକରଣରେ ସମର୍ଥିତ ନୁହେଁ (iOS 18+)',
       invalidParams: (msg) => `ଅବୈଧ ପାରାମିଟର: ${msg}`
-    }
+    },
+    engineLabel: 'ଅନୁବାଦ ଇଞ୍ଜିନ:'
   },
   appOpenReminder: {
     channelName: 'ସ୍ମରଣ କରଣ',
@@ -2116,6 +2149,10 @@ export const or: TranslationSchema = {
       freeHint: 'ଏହି ସାଇଟରେ ଆପଣ ପୁସ୍ତକ ଫାଇଲକୁ ଡାଉନଲୋଡ କରିବେ, ତାପରେ ଏହାକୁ Slova: Open with in downloads ବା ଉପରୋକ୍ତ Download from device ବଟନ ଜରିଆରେ ଖୋଲିବେ ।',
       openSiteA11y: (label) => `ଖୋଲା ସାଇଟ ${label}`,
       publicDomainHint: 'ଏହା ସବୁ ପବ୍ଲିକ ଡୋମେନ ବା ମାଗଣା ଲାଇସେନ୍ସ; ଫର୍ମାଟ  txt, epub. ଓପନ୍ ଲାଇବ୍ରେରୀ ଏବଂ ଇଣ୍ଟରନେଟ୍ ଆର୍କାଇଭ୍ କେବଳ ଡାଉନଲୋଡ୍ ପାଇଁ ସର୍ବସାଧାରଣ ଡୋମେନ୍ ପ୍ରଦାନ କରିଥାଏ  ବାକି ପୁସ୍ତକଗୁଡ଼ିକ କେବଳ ଭଡ଼ାରେ ଦିଆଯାଏ ।',
+      readPercent: (percent) => `${percent}% ପଢା`,
+      continue: 'ଆଗକୁ ବଢ଼ନ୍ତୁ',
+      continueA11y: (title) => `ପଢିବା ଜାରି ରଖନ୍ତୁ ${title}`,
+      continuePercentA11y: (title, percent) => `${title}, ${percent}% ପଢିବା ଜାରି ରଖନ୍ତୁ`
     },
     languagePicker: {
       rowA11y: (value) => `ପାଠ୍ୟ ଭାଷା: ${value}`,
@@ -2745,6 +2782,7 @@ export const or: TranslationSchema = {
       translateTitlesA11y: (label) => `ନିୟମ ନାମର ଅନୁବାଦ: ${label}`,
       translateTitlesLabel: 'ନାମଗୁଡିକୁ ଅନୁବାଦ କରନ୍ତୁ',
     },
+    emptyReply: '(ଖାଲି)'
   },
   connect: {
     tokenRejected: 'ଟୋକନ ମେଳ ଖାଉନାହିଁ',
@@ -2781,6 +2819,9 @@ export const or: TranslationSchema = {
       howToShare: 'ଭିଡ଼ିଓ କିପରି ଅଂଶୀଦାର କରିବେ',
       close: 'ବନ୍ଦ କରିବା',
       loadingHint: 'ଏହା କିଛି ସେକେଣ୍ଡ ନେବ',
+      videoWithSubtitles: 'ସବ୍ଟାଇଟଲ ସହିତ ଭିଡ଼ିଓ',
+      changeLanguage: 'ଭାଷା ପରିବର୍ତ୍ତନ କରନ୍ତୁ',
+      chooseLanguage: 'ଭାଷା ବାଛନ୍ତୁ'
     },
     captcha: {
       title: 'ନିଶ୍ଚିତ କରନ୍ତୁ ଯେ ଆପଣ ରୋବଟ ନୁହଁନ୍ତି',
@@ -3423,7 +3464,8 @@ export const or: TranslationSchema = {
     explainTitle: 'ସ୍ପଷ୍ଟୀକରଣ (ଏଆଇ)',
     explainReloadA11y: 'ପୁଣିଥରେ ସ୍ପଷ୍ଟୀକରଣ ପାଇଁ ଅନୁରୋଧ କରନ୍ତୁ',
     explainEmpty: 'ବର୍ତ୍ତମାନ ପାଇଁ ଖାଲି ଅଛି',
-    seekToMomentA11y: 'ଭିଡ଼ିଓର ଏହି ମୁହୂର୍ତ୍ତକୁ ଯାଆନ୍ତୁ'
+    seekToMomentA11y: 'ଭିଡ଼ିଓର ଏହି ମୁହୂର୍ତ୍ତକୁ ଯାଆନ୍ତୁ',
+    contextTranslationA11y: 'ପ୍ରସଙ୍ଗ ସହିତ ଅନୁବାଦ'
   },
   themeSwitcher: {
     dark: 'ଅନ୍ଧକାର ଥିମ୍',
@@ -3590,6 +3632,7 @@ export const or: TranslationSchema = {
     unknown: 'ଅଜଣା ତ୍ରୁଟି',
     retry: 'ପୁଣିଥରେ ଚେଷ୍ଟା କରନ୍ତୁ',
     migrationFailed: 'ସ୍ଥାନାନ୍ତରଣ ତ୍ରୁଟି',
+    reload: 'ପୁନଃ ଭର୍ତ୍ତି କରନ୍ତୁ'
   },
   grammarPackErrors: {
     empty: 'ଖାଲି ଲେଖା',
@@ -3639,7 +3682,12 @@ export const or: TranslationSchema = {
     speakOriginal: 'ମୂଳ ଲେଖାକୁ ଉଚ୍ଚ ସ୍ବରରେ ପଢ଼ନ୍ତୁ',
     speakTranslation: 'ଉଚ୍ଚ ସ୍ବର ରେ ଅନୁବାଦ ପଢନ୍ତୁ',
     speakAiHint: 'ଏଆଇ ସୂଚକକୁ ଉଚ୍ଚ ସ୍ବରରେ ପଢ଼ନ୍ତୁ',
-    durationMs: 'ବିନା ଭାଷଣରେ ସୂଚକ ପ୍ରଦର୍ଶନର ସମୟ, ମି'
+    durationMs: 'ବିନା ଭାଷଣରେ ସୂଚକ ପ୍ରଦର୍ଶନର ସମୟ, ମି',
+    afterHint: 'ସଙ୍କେତ ପରେ',
+    afterHintClose: '✕ ବନ୍ଦ କରନ୍ତୁ',
+    afterHintStudy: '‹ ଜାଣନ୍ତୁ',
+    afterHintKnow: 'ମୁଁ ଜାଣେ ›',
+    afterHintA11y: (option) => `ସଙ୍କେତ ପରେ: ${option}`
   },
   reviewCard: {
     title: 'ଆପଣଙ୍କର ସମୀକ୍ଷା Slovaକୁ ବଢ଼ିବାରେ ସାହାଯ୍ୟ କରେ',
@@ -3648,5 +3696,33 @@ export const or: TranslationSchema = {
     later: 'ପରେ',
     laterA11y: 'ପରେ ମୋତେ ମନେ ପକାଇବ',
     never: 'ଆଉଥରେ ଦେଖାଅ ନାହିଁ'
+  },
+  examplesPage: {
+    loading: 'ଉଦାହରଣ ଲୋଡ ହେଉଛି...',
+    empty: 'କୌଣସି ଉଦାହରଣ ନାହିଁ',
+    emptyFor: (word) => `${word} ପାଇଁ`,
+    swipeHint: '↕ ସ୍ୱାଇପ କରନ୍ତୁ'
+  },
+  mediaReading: {
+    noMedia: 'କୌଣସି ଗଣମାଧ୍ୟମ ଚୟନ ହୋଇନାହିଁ.',
+    toFilters: 'ଫିଲ୍ଟର ପାଇଁ',
+    noText: 'କୌଣସି ଲେଖା ଚୟନ ହୋଇନାହିଁ.',
+    chooseText: 'ଦୟାକରି ଫିଲ୍ଟର ପୃଷ୍ଠାରେ ଏକ ଲେଖା ବାଛନ୍ତୁ.',
+    goToFilters: 'ଫିଲଟରକୁ ଯାଆନ୍ତୁ',
+    bookInfo: (book, edition) => `ପୁସ୍ତକ ${book}, ସଂସ୍କରଣ: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `ଅନୁବାଦ ମଡେଲ: ${model}`,
+    enginePreparing: (model) => `${model} ମଡେଲ ପ୍ରସ୍ତୁତ ହେଉଛି: ଏହା ଡାଉନଲୋଡ୍ ହେଉଛି କିମ୍ବା ଡିଭାଇସ୍ ମେମୋରୀରେ ଆରମ୍ଭ ହେଉଛି । ଏଠାରେ କୌଣସି ସଠିକ୍ ଶତକଡା ନାହିଁ — କେବଳ "ପ୍ରଗତିଶୀଳ" କିମ୍ବା "ସମ୍ପୂର୍ଣ୍ଣ" ଜଣା ଅଛି, ତେଣୁ ବୃତ୍ତଟି କେବଳ ବୁଲୁଛି । ଯେତେବେଳେ ଏହା ଅଦୃଶ୍ୟ ହୋଇଯାଏ, ମଡେଲ ପ୍ରସ୍ତୁତ ହୋଇଯାଏ ଏବଂ ଅନୁବାଦ ନିରବଚ୍ଛିନ୍ନ ଭାବରେ ଚାଲିଥାଏ । ଇଣ୍ଟରନେଟ୍ ବିନା ଅନୁବାଦ କରିବା ପାଇଁ ଏହି ମଡେଲର ଆବଶ୍ୟକତା ରହିଛି ।`,
+    engineDownloading: (model) => `${model} ମଡେଲ ଫାଇଲଗୁଡିକ ଡିଭାଇସକୁ ଡାଉନଲୋଡ ହେଉଛି ତେଣୁ ଆପଣ ଇଣ୍ଟରନେଟ୍ ବିନା ଅନୁବାଦ କରିପାରିବେ. ଏହି ଶତକଡା ବାସ୍ତବ ଅଟେ (କେତେ ଅଧିକ ଡାଉନଲୋଡ ହୋଇସାରିଛି) ଏବଂ ପ୍ରତି ୨ ସେକେଣ୍ଡରେ ଅପଡେଟ ହୋଇଥାଏ ।`,
+    lemasTitle: 'ଲେମ୍ମା',
+    lemasText: 'ଲେମ୍ମା ଡାଟାବେସ୍ (ଶବ୍ଦଗୁଡ଼ିକର ମୌଳିକ ରୂପ) ପ୍ରସ୍ତୁତ କରାଯାଉଛି । ଏହା ସାହାଯ୍ୟରେ ଗୋଟିଏ ଶବ୍ଦର ବିଭିନ୍ନ ରୂପ (was, were, be) କୁ ଏକତ୍ର କରାଯାଇଥାଏ, ତେଣୁ କାର୍ଡ ଓ ଶବ୍ଦକୋଷ ସଠିକ ଭାବରେ କାମ କରିଥାଏ । ଏହି ଶତକଡା ବାସ୍ତବ ଅଟେ ଏବଂ ପ୍ରତି ୨ ସେକେଣ୍ଡରେ ଅପଡେଟ ହୋଇଥାଏ ।',
+    dictTitle: 'ଶବ୍ଦକୋଷ',
+    dictJa: 'ଜାପାନୀ ଭାଷାର ପାଠ୍ୟକୁ ଶବ୍ଦରେ ବିଭକ୍ତ କରିବା ପାଇଁ ଏକ ଶବ୍ଦକୋଷ ଡାଉନଲୋଡ୍ ହେଉଛି: ଏହା ବିନା, ଏହି ଭାଷାରେ ସବଟାଇଟଲ୍ସକୁ ପୃଥକ ଶବ୍ଦ ଭାବରେ ବିଭକ୍ତ କରାଯାଇପାରିବ ନାହିଁ ।',
+    dictZh: 'ଚାଇନିଜ ଭାଷାର ପାଠ୍ୟକୁ ଶବ୍ଦରେ ବିଭକ୍ତ କରିବା ପାଇଁ ଏକ ଶବ୍ଦକୋଷ ଡାଉନଲୋଡ୍ ହେଉଛି: ଏହା ବିନା, ଏହି ଭାଷାରେ ସବଟାଇଟଲ୍ ଗୁଡ଼ିକୁ ପୃଥକ ଶବ୍ଦଗୁଡ଼ିକରେ ବିଭକ୍ତ କରାଯାଇପାରିବ ନାହିଁ ।',
+    dictOther: 'ପାଠ୍ୟକୁ ଶବ୍ଦରେ ବିଭକ୍ତ କରିବା ପାଇଁ ଏକ ଶବ୍ଦକୋଷ ଡାଉନଲୋଡ୍ ହେଉଛି: ଏହା ବିନା, ଏହି ଭାଷାରେ ସବଟାଇଟଲ୍ ଗୁଡ଼ିକୁ ପୃଥକ ଶବ୍ଦରେ ବିଭକ୍ତ କରାଯାଇପାରିବ ନାହିଁ ।',
+    sizeUnknown: 'ଏହାର ଆକାର ଏପର୍ଯ୍ୟନ୍ତ ଜଣା ପଡିନାହିଁ, ତେଣୁ କୌଣସି ପ୍ରତିଶତ ନାହିଁ ।',
+    percentReal: 'ଏହି ଶତକଡା ବାସ୍ତବ ଅଟେ ଏବଂ ପ୍ରତି ୨ ସେକେଣ୍ଡରେ ଅପଡେଟ ହୋଇଥାଏ ।',
+    showExplanationA11y: 'ବିବରଣୀ ଦର୍ଶାନ୍ତୁ'
   }
 }

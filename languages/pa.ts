@@ -86,7 +86,10 @@ export const pa: TranslationSchema = {
     translationLanguageLabel: 'ਅਨੁਵਾਦ ਭਾਸ਼ਾ (ਜੋ ਭਾਸ਼ਾ ਮੈਂ ਜਾਣਦਾ ਹਾਂ)',
     downloadingModel: 'ਮਾਡਲ ਡਾਊਨਲੋਡ ਕਰ ਰਿਹਾ ਹਾਂ...',
     downloadingModelPercent: (percent) => `ਮਾਡਲ ਡਾਊਨਲੋਡ ਕਰ ਰਿਹਾ ਹਾਂ... ${percent}%`,
-    swapLanguagesA11y: 'ਭਾਸ਼ਾਵਾਂ ਨੂੰ ਬਦਲੋ'
+    swapLanguagesA11y: 'ਭਾਸ਼ਾਵਾਂ ਨੂੰ ਬਦਲੋ',
+    learningLanguageSection: 'ਉਹ ਭਾਸ਼ਾ ਜੋ ਮੈਂ ਸਿੱਖ ਰਿਹਾ ਹਾਂ (ਅਧਿਐਨ ਭਾਸ਼ਾ)',
+    translationLanguageSection: 'ਉਹ ਭਾਸ਼ਾ ਜੋ ਮੈਂ ਜਾਣਦਾ ਹਾਂ (ਅਨੁਵਾਦ ਦੀ ਭਾਸ਼ਾ)',
+    translationModelLoading: 'ਅਨੁਵਾਦ ਮਾਡਲ ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const pa: TranslationSchema = {
         blurTranslation: {
           label: 'ਅਨੁਵਾਦਿਤ ਉਪਸਿਰਲੇਖਾਂ ਨੂੰ ਧੁੰਦਲਾ ਕਰੋ',
           hint: 'ਅਨੁਵਾਦ ਕੀਤਾ ਪਾਠ ਧੁੰਦਲਾ ਹੈ, ਜਦ ਤੱਕ ਤੁਹਾਨੂੰ ਇਸ \'ਤੇ ਕਲਿੱਕ ਕਰੋ'
+        },
+        lemmatization: {
+          label: 'ਲੈਮਟਾਈਜ਼ੇਸ਼ਨ',
+          hint: 'ਇੱਕ ਸ਼ਬਦ ਦੇ ਫਾਰਮ (ਰਨ, ਰਨ, ਰਨ): ਪੌਪਅਪ ਦਿਖਾਉਂਦਾ ਹੈ ਕਿ ਕਿੰਨੇ ਹਨ, ਅਤੇ ਸੇਵਿੰਗ ਸਾਰੇ ਚੈੱਕ ਕੀਤੇ ਫਾਰਮ ਰੱਖਦਾ ਹੈ',
+          unavailable: 'ਸ਼ਬਦ ਰੂਪ ਹੁਣ ਤੱਕ ਕੇਵਲ ਅੰਗਰੇਜ਼ੀ ਅਤੇ ਜਾਪਾਨੀ ਲਈ ਉਪਲੱਬਧ ਹਨ',
+          loadFailed: 'ਸ਼ਬਦ ਰੂਪ — ਨੂੰ ਲੋਡ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ',
+          loading: (percent) => `ਸ਼ਬਦ ਰੂਪਾਂ ਨੂੰ ਲੋਡ ਕਰਨਾ... ${percent}%`,
+          jaIntlNote: 'ਜਪਾਨੀ ਸ਼ਬਦਾਂ ਦੇ ਰੂਪਾਂ ਨੂੰ ਸਿਰਫ ਡਿਕਸ਼ਨਰੀ ਟੋਕਨਾਈਜ਼ਰ (ਕੁਰੋਮੋਜੀ) ਦੁਆਰਾ ਇਕੱਤਰ ਕੀਤਾ ਜਾਂਦਾ ਹੈ — Intl ਨਾਲ ਕੋਈ ਨਵੇਂ ਰੂਪ ਨਹੀਂ ਜੋੜੇ ਜਾਂਦੇ ਹਨ'
+        },
+        tokenizer: {
+          label: 'ਸ਼ਬਦ ਵਿਭਾਜਨ',
+          hintJa: 'ਕੁਰੋਮੋਜੀ ਸ਼ਬਦਕੋਸ਼ (~17 MB, ਪਹਿਲੇ ਜਪਾਨੀ ਉਪਸਿਰਲੇਖਾਂ ਨਾਲ ਡਾਊਨਲੋਡ ਕੀਤਾ ਗਿਆ): ਵਧੇਰੇ ਸਹੀ ਸ਼ਬਦ ਸੀਮਾਵਾਂ, ਫੁਰਿਗਾਨਾ ਅਤੇ ਜਪਾਨੀ ਸ਼ਬਦਾਂ ਦੇ ਰੂਪ. Intl ਬਰਾਊਜ਼ਰ ਵਿੱਚ ਬਣਾਇਆ ਗਿਆ ਹੈ ਅਤੇ ਕੋਈ ਡਾਊਨਲੋਡ ਦੀ ਲੋੜ ਹੈ',
+          hintZh: 'ਪਿਨਯਿਨ-ਪ੍ਰੋ ਡਿਕਸ਼ਨਰੀ (~19 MB, ਪਹਿਲੇ ਚੀਨੀ ਉਪਸਿਰਲੇਖਾਂ ਨਾਲ ਡਾਊਨਲੋਡ ਕੀਤੀ ਗਈ): ਸ਼ਬਦਾਂ ਦੇ ਉੱਪਰ ਪਿਨਯਿਨ. Intl ਬਰਾਊਜ਼ਰ ਵਿੱਚ ਬਣਾਇਆ ਗਿਆ ਹੈ ਅਤੇ ਕੋਈ ਡਾਊਨਲੋਡ ਦੀ ਲੋੜ ਹੈ',
+          dict: 'ਸ਼ਬਦਕੋਸ਼',
+          intl: 'Intl (ਬਰਾਊਜ਼ਰ)'
+        },
+        reading: {
+          furigana: 'ਫੁਰਿਗਾਨਾ',
+          pinyin: 'ਪਿਨਯਿਨ',
+          hint: 'ਉਪਸਿਰਲੇਖ ਸ਼ਬਦਾਂ ਦੇ ਉੱਪਰ ਛੋਟੇ ਪ੍ਰਿੰਟ ਵਿੱਚ ਪੜ੍ਹਨਾ'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const pa: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova ਮੋਬਾਈਲ ਐਪ',
         caption: 'Slova ਤੁਹਾਡੇ ਫੋਨ \'ਤੇ ਵੀ',
-      }
+      },
+      saveTranslationError: (error) => `ਅਨੁਵਾਦ ਸੰਭਾਲਣ ਵਿੱਚ ਅਸਫਲ: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'ਉਪਸਿਰਲੇਖ ਸ਼ਬਦਃ',
@@ -1697,6 +1721,14 @@ export const pa: TranslationSchema = {
       neighbors: 'ਸੰਦਰਭ ਲਈ ਗੁਆਂਢੀ ਹਿੱਸੇ',
       neighborsHint: 'ਹਰੇਕ ਪਾਸੇ ਕਿੰਨੇ ਗੁਆਂਢੀ ਹਿੱਸੇ ਪ੍ਰਸੰਗ ਵਜੋਂ ਵਰਤੇ ਜਾਂਦੇ ਹਨ ("ਸੰਦਰਭ ਦੇ ਨਾਲ ਅਨੁਵਾਦ ਕਰੋ" ਦੀ ਲੋੜ ਹੈ) । 0  ਕੋਈ ਪ੍ਰਸੰਗ ਨਹੀਂ',
       segmentsTitle: 'ਟ੍ਰੈਕ ਦਾ ਕੋਈ ਅਨੁਵਾਦ ਨਾ ਹੋਣ \'ਤੇ ਖੰਡ ਅਨੁਵਾਦ',
+    },
+    modelToast: {
+      title: 'ਇੱਕ ਅਨੁਵਾਦ ਮਾਡਲ ਡਾਊਨਲੋਡ ਕਰ ਰਿਹਾ ਹੈ',
+      body: 'ਇਸ ਭਾਸ਼ਾ ਜੋੜੀ ਲਈ ਕੋਈ ਮਿਆਰੀ ਉਪਸਿਰਲੇਖ ਅਨੁਵਾਦ ਮਾਡਲ ਨਹੀਂ ਹੈ, ਇਸ ਲਈ ਇੱਕ ਭਾਰੀ ਔਫਲਾਈਨ ਮਾਡਲ ਡਾਊਨਲੋਡ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ। ਇਹ ਸਿਰਫ਼ ਇੱਕ ਵਾਰ ਹੀ ਹੁੰਦਾ ਹੈ।',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `ਮਾਡਲ ${model}: ${percent}%`,
+      ready: (model) => `${model} ਮਾਡਲ ਤਿਆਰ ਹੈ। ਇਸ ਨਾਲ ਉਪਸਿਰਲੇਖਾਂ ਦਾ ਅਨੁਵਾਦ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।`,
+      failed: (errors) => `ਅਨੁਵਾਦ ਮਾਡਲ ਡਾਊਨਲੋਡ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const pa: TranslationSchema = {
       inProgress: 'ਅਨੁਵਾਦ ਪਹਿਲਾਂ ਹੀ ਜਾਰੀ ਹੈ',
       unsupported: 'ਇਸ ਡਿਵਾਈਸ (ਆਈਓਐਸ 18+) \'ਤੇ ਸਮਰਥਿਤ ਨਹੀਂ ਹੈ',
       invalidParams: (msg) => `ਅਵੈਧ ਪੈਰਾਮੀਟਰਃ ${msg}`
-    }
+    },
+    engineLabel: 'ਅਨੁਵਾਦ ਇੰਜਣ:'
   },
   appOpenReminder: {
     channelName: 'ਯਾਦ-ਪੱਤਰ',
@@ -2116,6 +2149,10 @@ export const pa: TranslationSchema = {
       freeHint: 'ਇਨ੍ਹਾਂ ਸਾਈਟਾਂ \'ਤੇ ਤੁਸੀਂ ਕਿਤਾਬ ਫਾਈਲ ਡਾਊਨਲੋਡ ਕਰਦੇ ਹੋ, ਫਿਰ ਇਸ ਨੂੰ Slova ਰਾਹੀਂ ਖੋਲ੍ਹੋਃ  ਡਾਉਨਲੋਡਸ ਵਿੱਚ  ਨਾਲ ਖੋਲ੍ਹੋ ਜਾਂ ਉਪਰੋਕਤ  ਡਿਵਾਈਸ ਤੋਂ ਡਾਊਨਲੋਡ ਕਰੋ ਬਟਨ।',
       openSiteA11y: (label) => `ਖੁੱਲੀ ਸਾਈਟ ${label}`,
       publicDomainHint: 'ਇਹ ਸਭ ਪਬਲਿਕ ਡੋਮੇਨ ਜਾਂ ਮੁਫਤ ਲਾਇਸੈਂਸ ਹਨ; ਫਾਰਮੈਟ  txt, epub. ਓਪਨ ਲਾਇਬ੍ਰੇਰੀ ਅਤੇ ਇੰਟਰਨੈਟ ਆਰਕਾਈਵ ਸਿਰਫ ਪਬਲਿਕ ਡੋਮੇਨ ਨੂੰ ਡਾਉਨਲੋਡ ਕਰਨ ਲਈ ਪੇਸ਼ ਕਰਦੇ ਹਨ  ਬਾਕੀ ਦੀਆਂ ਕਿਤਾਬਾਂ ਸਿਰਫ ਕਿਰਾਏ ਤੇ ਹਨ.',
+      readPercent: (percent) => `${percent}% ਪੜ੍ਹਿਆ`,
+      continue: 'ਜਾਰੀ ਰੱਖੋ',
+      continueA11y: (title) => `ਪੜ੍ਹਨਾ ਜਾਰੀ ਰੱਖੋ ${title}`,
+      continuePercentA11y: (title, percent) => `ਪੜ੍ਹਨਾ ਜਾਰੀ ਰੱਖੋ ${title}, ${percent}% ਪੜ੍ਹਿਆ`
     },
     languagePicker: {
       rowA11y: (value) => `ਪਾਠ ਭਾਸ਼ਾ: ${value}`,
@@ -2745,6 +2782,7 @@ export const pa: TranslationSchema = {
       translateTitlesA11y: (label) => `ਨਿਯਮ ਨਾਮਾਂ ਦਾ ਅਨੁਵਾਦ: ${label}`,
       translateTitlesLabel: 'ਨਾਂਵਾਂ ਦਾ ਅਨੁਵਾਦ ਕਰੋ',
     },
+    emptyReply: '(ਖਾਲੀ)'
   },
   connect: {
     tokenRejected: 'ਟੋਕਨ ਫਿੱਟ ਨਹੀਂ ਹੈ',
@@ -2781,6 +2819,9 @@ export const pa: TranslationSchema = {
       howToShare: 'ਵੀਡੀਓ ਨੂੰ ਕਿਵੇਂ ਸਾਂਝਾ ਕਰਨਾ ਹੈ',
       close: 'ਬੰਦ ਕਰੋ',
       loadingHint: 'ਇਸ ਵਿੱਚ ਕੁਝ ਸਕਿੰਟ ਲੱਗਣਗੇ',
+      videoWithSubtitles: 'ਉਪਸਿਰਲੇਖਾਂ ਵਾਲਾ ਵੀਡੀਓ',
+      changeLanguage: 'ਭਾਸ਼ਾ ਬਦਲੋ',
+      chooseLanguage: 'ਭਾਸ਼ਾ ਚੁਣੋ'
     },
     captcha: {
       title: 'ਪੁਸ਼ਟੀ ਕਰੋ ਕਿ ਤੁਸੀਂ ਬੋਟ ਨਹੀਂ ਹੋ',
@@ -3423,7 +3464,8 @@ export const pa: TranslationSchema = {
     explainTitle: 'ਵਿਆਖਿਆ (ਏਆਈ)',
     explainReloadA11y: 'ਸਪਸ਼ਟੀਕਰਨ ਦੁਬਾਰਾ ਮੰਗੋ',
     explainEmpty: 'ਹੁਣ ਲਈ ਖਾਲੀ',
-    seekToMomentA11y: 'ਵੀਡੀਓ ਵਿੱਚ ਇਸ ਪਲ ਤੇ ਜਾਓ'
+    seekToMomentA11y: 'ਵੀਡੀਓ ਵਿੱਚ ਇਸ ਪਲ ਤੇ ਜਾਓ',
+    contextTranslationA11y: 'ਪ੍ਰਸੰਗ ਦੇ ਨਾਲ ਅਨੁਵਾਦ'
   },
   themeSwitcher: {
     dark: 'ਡਾਰਕ ਥੀਮ',
@@ -3590,6 +3632,7 @@ export const pa: TranslationSchema = {
     unknown: 'ਅਣਜਾਣ ਗਲਤੀ',
     retry: 'ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ',
     migrationFailed: 'ਮਾਈਗਰੇਸ਼ਨ ਗਲਤੀ',
+    reload: 'ਮੁੜ ਲੋਡ ਕਰੋ'
   },
   grammarPackErrors: {
     empty: 'ਖਾਲੀ ਪਾਠ',
@@ -3639,7 +3682,12 @@ export const pa: TranslationSchema = {
     speakOriginal: 'ਮੂਲ ਨੂੰ ਉੱਚੀ ਆਵਾਜ਼ ਵਿੱਚ ਪੜ੍ਹੋ',
     speakTranslation: 'ਅਨੁਵਾਦ ਨੂੰ ਉੱਚੀ ਆਵਾਜ਼ ਵਿੱਚ ਪੜ੍ਹੋ',
     speakAiHint: 'ਏਆਈ ਸੰਕੇਤ ਉੱਚੀ ਆਵਾਜ਼ ਵਿੱਚ ਪੜ੍ਹੋ',
-    durationMs: 'ਸੰਕੇਤ ਬਿਨਾਂ ਬੋਲਣ ਦੇ ਵੇਖਾਉਣ ਦਾ ਸਮਾਂ, ms'
+    durationMs: 'ਸੰਕੇਤ ਬਿਨਾਂ ਬੋਲਣ ਦੇ ਵੇਖਾਉਣ ਦਾ ਸਮਾਂ, ms',
+    afterHint: 'ਸੰਕੇਤ ਤੋਂ ਬਾਅਦ',
+    afterHintClose: '✕ ਨੇੜੇ',
+    afterHintStudy: 'ਸਿੱਖੋ',
+    afterHintKnow: 'ਮੈਂ ਜਾਣਦਾ ਹਾਂ ›',
+    afterHintA11y: (option) => `ਸੰਕੇਤ ਤੋਂ ਬਾਅਦਃ ${option}`
   },
   reviewCard: {
     title: 'ਤੁਹਾਡੀ ਸਮੀਖਿਆ Slova ਨੂੰ ਵਧਣ ਵਿੱਚ ਮਦਦ ਕਰਦੀ ਹੈ',
@@ -3648,5 +3696,33 @@ export const pa: TranslationSchema = {
     later: 'ਬਾਅਦ ਵਿੱਚ',
     laterA11y: 'ਮੈਨੂੰ ਬਾਅਦ ਵਿੱਚ ਯਾਦ ਦਿਵਾਓ',
     never: 'ਦੁਬਾਰਾ ਨਾ ਦਿਖਾਓ'
+  },
+  examplesPage: {
+    loading: 'ਉਦਾਹਰਨਾਂ ਲੋਡ ਕਰ ਰਿਹਾ ਹੈ...',
+    empty: 'ਕੋਈ ਉਦਾਹਰਣ ਨਹੀਂ',
+    emptyFor: (word) => `${word} ਲਈ`,
+    swipeHint: '↕ ਸਵਾਈਪ ਕਰੋ'
+  },
+  mediaReading: {
+    noMedia: 'ਕੋਈ ਮੀਡੀਆ ਨਹੀਂ ਚੁਣਿਆ ਗਿਆ।',
+    toFilters: 'ਫਿਲਟਰਾਂ ਲਈ',
+    noText: 'ਕੋਈ ਪਾਠ ਨਹੀਂ ਚੁਣਿਆ ਗਿਆ।',
+    chooseText: 'ਕਿਰਪਾ ਕਰਕੇ ਫਿਲਟਰ ਪੰਨੇ \'ਤੇ ਕੋਈ ਪਾਠ ਚੁਣੋ।',
+    goToFilters: 'ਫਿਲਟਰਾਂ \'ਤੇ ਜਾਓ',
+    bookInfo: (book, edition) => `ਕਿਤਾਬ ${book}, ਐਡੀਸ਼ਨ: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `ਅਨੁਵਾਦ ਮਾਡਲ: ${model}`,
+    enginePreparing: (model) => `${model} ਮਾਡਲ ਤਿਆਰ ਹੋ ਰਿਹਾ ਹੈ: ਇਹ ਡਿਵਾਈਸ ਮੈਮੋਰੀ ਵਿੱਚ ਡਾਊਨਲੋਡ ਜਾਂ ਸ਼ੁਰੂ ਹੋ ਰਿਹਾ ਹੈ। ਇੱਥੇ ਕੋਈ ਸਹੀ ਪ੍ਰਤੀਸ਼ਤਤਾ ਨਹੀਂ ਹੈ — ਸਿਰਫ  ਪ੍ਰਗਤੀ ਵਿੱਚ  ਜਾਂ  ਕੀਤਾ ਗਿਆ  ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ, ਇਸ ਲਈ ਚੱਕਰ ਸਿਰਫ ਘੁੰਮਦਾ ਹੈ. ਜਦੋਂ ਇਹ ਗਾਇਬ ਹੋ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਮਾਡਲ ਤਿਆਰ ਹੋ ਜਾਂਦਾ ਹੈ ਅਤੇ ਅਨੁਵਾਦ ਬਿਨਾਂ ਰੁਕਾਵਟਾਂ ਦੇ ਚਲਦਾ ਹੈ। ਮਾਡਲ ਨੂੰ ਇੰਟਰਨੈੱਟ ਤੋਂ ਬਿਨਾਂ ਅਨੁਵਾਦ ਕਰਨ ਦੀ ਲੋੜ ਹੈ।`,
+    engineDownloading: (model) => `${model} ਮਾਡਲ ਫਾਈਲਾਂ ਡਿਵਾਈਸ ਉੱਤੇ ਡਾਊਨਲੋਡ ਕੀਤੀਆਂ ਜਾ ਰਹੀਆਂ ਹਨ ਤਾਂ ਜੋ ਤੁਸੀਂ ਇੰਟਰਨੈੱਟ ਤੋਂ ਬਿਨਾਂ ਅਨੁਵਾਦ ਕਰ ਸਕੋ। ਪ੍ਰਤੀਸ਼ਤਤਾ ਅਸਲ ਹੈ (ਕਿੰਨੀ ਪਹਿਲਾਂ ਹੀ ਡਾਊਨਲੋਡ ਕੀਤੀ ਗਈ ਹੈ) ਅਤੇ ਹਰ 2 ਸਕਿੰਟ ਵਿੱਚ ਅਪਡੇਟ ਕੀਤੀ ਜਾਂਦੀ ਹੈ।`,
+    lemasTitle: 'ਲੇਮਮਾਸ',
+    lemasText: 'ਲੇਮਮਾ ਡੇਟਾਬੇਸ (ਸ਼ਬਦਾਂ ਦੇ ਮੂਲ ਰੂਪ) ਤਿਆਰ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ। ਇਸ ਦੇ ਨਾਲ, ਇੱਕ ਸ਼ਬਦ ਦੇ ਵੱਖ-ਵੱਖ ਰੂਪਾਂ (was, were, be) ਨੂੰ ਇੱਕ ਵਿੱਚ ਗਰੁੱਪ ਕੀਤਾ ਜਾਂਦਾ ਹੈ, ਇਸ ਲਈ ਕਾਰਡ ਅਤੇ ਸ਼ਬਦਕੋਸ਼ ਸਹੀ ਢੰਗ ਨਾਲ ਕੰਮ ਕਰਦੇ ਹਨ। ਪ੍ਰਤੀਸ਼ਤ ਅਸਲ ਹੈ ਅਤੇ ਹਰ 2 ਸਕਿੰਟਾਂ ਵਿੱਚ ਅਪਡੇਟ ਹੁੰਦਾ ਹੈ।',
+    dictTitle: 'ਸ਼ਬਦਕੋਸ਼',
+    dictJa: 'ਜਾਪਾਨੀ ਟੈਕਸਟ ਨੂੰ ਸ਼ਬਦਾਂ ਵਿੱਚ ਵੰਡਣ ਲਈ ਇੱਕ ਸ਼ਬਦਕੋਸ਼ ਡਾਊਨਲੋਡ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ: ਇਸ ਤੋਂ ਬਿਨਾਂ, ਇਸ ਭਾਸ਼ਾ ਵਿੱਚ ਉਪਸਿਰਲੇਖਾਂ ਨੂੰ ਵੱਖਰੇ ਸ਼ਬਦਾਂ ਵਿੱਚ ਵੰਡਿਆ ਨਹੀਂ ਜਾ ਸਕਦਾ।',
+    dictZh: 'ਚੀਨੀ ਪਾਠ ਨੂੰ ਸ਼ਬਦਾਂ ਵਿੱਚ ਵੰਡਣ ਲਈ ਇੱਕ ਸ਼ਬਦਕੋਸ਼ ਡਾਊਨਲੋਡ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ: ਇਸ ਤੋਂ ਬਿਨਾਂ, ਇਸ ਭਾਸ਼ਾ ਵਿੱਚ ਉਪਸਿਰਲੇਖਾਂ ਨੂੰ ਵੱਖਰੇ ਸ਼ਬਦਾਂ ਵਿੱਚ ਵੰਡਿਆ ਨਹੀਂ ਜਾ ਸਕਦਾ।',
+    dictOther: 'ਟੈਕਸਟ ਨੂੰ ਸ਼ਬਦਾਂ ਵਿੱਚ ਵੰਡਣ ਲਈ ਇੱਕ ਸ਼ਬਦਕੋਸ਼ ਡਾਊਨਲੋਡ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ: ਇਸ ਤੋਂ ਬਿਨਾਂ, ਇਸ ਭਾਸ਼ਾ ਵਿੱਚ ਉਪਸਿਰਲੇਖਾਂ ਨੂੰ ਵੱਖਰੇ ਸ਼ਬਦਾਂ ਵਿੱਚ ਵੰਡਿਆ ਨਹੀਂ ਜਾ ਸਕਦਾ।',
+    sizeUnknown: 'ਇਸ ਦਾ ਆਕਾਰ ਅਜੇ ਤੱਕ ਪਤਾ ਨਹੀਂ ਹੈ, ਇਸ ਲਈ ਕੋਈ ਪ੍ਰਤੀਸ਼ਤਤਾ ਨਹੀਂ ਹੈ।',
+    percentReal: 'ਪ੍ਰਤੀਸ਼ਤ ਅਸਲ ਹੈ ਅਤੇ ਹਰ 2 ਸਕਿੰਟਾਂ ਵਿੱਚ ਅਪਡੇਟ ਹੁੰਦਾ ਹੈ।',
+    showExplanationA11y: 'ਵੇਰਵਾ ਦਿਖਾਓ'
   }
 }

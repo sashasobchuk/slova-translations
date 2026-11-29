@@ -92,7 +92,10 @@ export const zhHans: TranslationSchema = {
     translationLanguageLabel: '翻译语言（我懂的语言）',
     downloadingModel: '正在下载模型…',
     downloadingModelPercent: (percent) => `正在下载模型… ${percent}%`,
-    swapLanguagesA11y: '交换语言'
+    swapLanguagesA11y: '交换语言',
+    learningLanguageSection: '我在学的语言（学习语言）',
+    translationLanguageSection: '我会的语言（翻译语言）',
+    translationModelLoading: '正在加载翻译模型'
   },
 
   menu: {
@@ -1123,6 +1126,26 @@ export const zhHans: TranslationSchema = {
         blurTranslation: {
           label: '模糊翻译的字幕',
           hint: '翻译文本是模糊的,直到你点击它'
+        },
+        lemmatization: {
+          label: '词形归并',
+          hint: '同一个词的词形（run, runs, running）：弹窗显示数量，保存时会保存所有勾选的词形',
+          unavailable: '目前只有英语和日语有词形',
+          loadFailed: '词形加载失败 — 请重试',
+          loading: (percent) => `正在加载词形… ${percent}%`,
+          jaIntlNote: '日语词形只有词典分词器（kuromoji）会收集 — 使用 Intl 不会新增词形'
+        },
+        tokenizer: {
+          label: '分词',
+          hintJa: 'kuromoji 词典（约 17 MB，在首次遇到日语字幕时下载）：更准确的词语边界、振假名、日语词形。Intl 内置于浏览器，无需下载',
+          hintZh: 'pinyin-pro 词典（约 19 MB，在首次遇到中文字幕时下载）：在词语上方显示拼音。Intl 内置于浏览器，无需下载',
+          dict: '词典',
+          intl: 'Intl（浏览器）'
+        },
+        reading: {
+          furigana: '振假名',
+          pinyin: '拼音',
+          hint: '在字幕词语上方以小字显示读音'
         }
       },
       llmApi: {
@@ -1167,7 +1190,8 @@ export const zhHans: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova 移动应用',
         caption: 'Slova 手机版也有',
-      }
+      },
+      saveTranslationError: (error) => `无法保存译文：${error}`
     },
     sidePopup: {
       subtitlesWords: '字幕单词：',
@@ -1708,6 +1732,14 @@ export const zhHans: TranslationSchema = {
       neighbors: '作为上下文的相邻片段数',
       neighborsHint: '每侧使用多少个相邻片段作为上下文（需要开启“结合上下文翻译”）。0 表示不使用上下文。',
       segmentsTitle: '轨道没有译文时的片段翻译',
+    },
+    modelToast: {
+      title: '正在下载翻译模型',
+      body: '这个语言组合没有标准的字幕翻译模型，因此正在下载更大的离线模型。只需下载一次。',
+      m2mLabel: 'M2M100（约 630 MB）',
+      progress: (model, percent) => `模型 ${model}：${percent}%`,
+      ready: (model) => `模型 ${model} 已就绪，字幕将使用它翻译。`,
+      failed: (errors) => `无法下载翻译模型。${errors}`
     }
   },
   translateFontSizePopup: {
@@ -1848,7 +1880,8 @@ export const zhHans: TranslationSchema = {
       inProgress: '翻译已在进行中',
       unsupported: '此设备不支持（iOS 18+）',
       invalidParams: (msg) => `参数无效：${msg}`
-    }
+    },
+    engineLabel: '翻译引擎：'
   },
   appOpenReminder: {
     channelName: '提醒',
@@ -2119,6 +2152,10 @@ export const zhHans: TranslationSchema = {
       freeHint: '在这些网站上下载书籍文件，然后通过 Slova 打开：在下载列表中选择“打开方式”，或使用上方的“从设备导入”按钮。',
       openSiteA11y: (label) => `打开网站 ${label}`,
       publicDomainHint: '以上内容均为公共领域或自由许可作品；格式为 txt 和 epub。在 Open Library 和 Internet Archive 上，只能下载公共领域的书籍，其余书籍仅供租借。',
+      readPercent: (percent) => `已读 ${percent}%`,
+      continue: '继续阅读',
+      continueA11y: (title) => `继续阅读《${title}》`,
+      continuePercentA11y: (title, percent) => `继续阅读《${title}》，已读 ${percent}%`
     },
     languagePicker: {
       rowA11y: (value) => `文本语言：${value}`,
@@ -2748,6 +2785,7 @@ export const zhHans: TranslationSchema = {
       translateTitlesA11y: (label) => `翻译规则名称：${label}`,
       translateTitlesLabel: '翻译名称',
     },
+    emptyReply: '（空）'
   },
   connect: {
     tokenRejected: '令牌不正确',
@@ -2784,6 +2822,9 @@ export const zhHans: TranslationSchema = {
       howToShare: '如何分享视频',
       close: '关闭',
       loadingHint: '这需要几秒钟',
+      videoWithSubtitles: '带字幕的视频',
+      changeLanguage: '更改语言',
+      chooseLanguage: '选择语言'
     },
     captcha: {
       title: '请确认您不是机器人',
@@ -3426,7 +3467,8 @@ export const zhHans: TranslationSchema = {
     explainTitle: '解释（AI）',
     explainReloadA11y: '重新请求解释',
     explainEmpty: '暂无内容',
-    seekToMomentA11y: '跳转到视频中的这一刻'
+    seekToMomentA11y: '跳转到视频中的这一刻',
+    contextTranslationA11y: '结合上下文翻译'
   },
   themeSwitcher: {
     dark: '深色主题',
@@ -3593,6 +3635,7 @@ export const zhHans: TranslationSchema = {
     unknown: '未知错误',
     retry: '重试',
     migrationFailed: '数据迁移失败',
+    reload: '重新加载'
   },
   grammarPackErrors: {
     empty: '文本为空',
@@ -3642,7 +3685,12 @@ export const zhHans: TranslationSchema = {
     speakOriginal: '大声阅读原文',
     speakTranslation: '大声阅读翻译',
     speakAiHint: '大声阅读人工智能提示',
-    durationMs: '提示显示时间没有语音,ms'
+    durationMs: '提示显示时间没有语音,ms',
+    afterHint: '提示之后',
+    afterHintClose: '✕ 关闭',
+    afterHintStudy: '‹ 学习',
+    afterHintKnow: '认识 ›',
+    afterHintA11y: (option) => `提示之后：${option}`
   },
   reviewCard: {
     title: '您的评价能帮助 Slova 成长',
@@ -3651,5 +3699,33 @@ export const zhHans: TranslationSchema = {
     later: '以后再说',
     laterA11y: '稍后提醒我',
     never: '不再显示',
+  },
+  examplesPage: {
+    loading: '正在加载例句…',
+    empty: '没有例句',
+    emptyFor: (word) => `关于“${word}”`,
+    swipeHint: '↕ 滑动'
+  },
+  mediaReading: {
+    noMedia: '未选择媒体。',
+    toFilters: '前往筛选',
+    noText: '未选择任何文本。',
+    chooseText: '请在筛选页面选择文本。',
+    goToFilters: '前往筛选页面',
+    bookInfo: (book, edition) => `书籍 ${book}，版本：${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `翻译模型：${model}`,
+    enginePreparing: (model) => `模型“${model}”正在准备中：正在下载或在设备内存中启动。这里没有确切的百分比 — 只能知道“进行中”或“已完成”，所以圆圈只是在转。圆圈消失后，模型就绪，翻译会顺畅进行。离线翻译需要这个模型。`,
+    engineDownloading: (model) => `正在把模型“${model}”的文件下载到设备，以便离线翻译。百分比是真实的（已下载多少），每 2 秒更新一次。`,
+    lemasTitle: '词元',
+    lemasText: '正在准备词元（词的基本形式）数据库。有了它，同一个词的不同形式会归为一个，卡片和词典才能正常工作。百分比是真实的，每 2 秒更新一次。',
+    dictTitle: '词典',
+    dictJa: '正在下载用于把日语文本切分成词的词典：没有它，这种语言的字幕无法分成单独的词。',
+    dictZh: '正在下载用于把中文文本切分成词的词典：没有它，这种语言的字幕无法分成单独的词。',
+    dictOther: '正在下载用于把文本切分成词的词典：没有它，这种语言的字幕无法分成单独的词。',
+    sizeUnknown: '大小尚不清楚，所以没有百分比。',
+    percentReal: '百分比是真实的，每 2 秒更新一次。',
+    showExplanationA11y: '显示说明'
   }
 }

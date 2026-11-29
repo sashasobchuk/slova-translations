@@ -86,7 +86,10 @@ export const om: TranslationSchema = {
     translationLanguageLabel: 'Afaan hiikkaa (afaan ani beeku)',
     downloadingModel: 'Moodeelii fe\'uun...',
     downloadingModelPercent: (percent) => `Moodeelii fe'uun... ${percent}%`,
-    swapLanguagesA11y: 'Afaanota jijjiiruu'
+    swapLanguagesA11y: 'Afaanota jijjiiruu',
+    learningLanguageSection: 'Afaan ani barachaa jiru (afaan barachaa jiru)',
+    translationLanguageSection: 'Afaan ani beeku (afaan hiikkaa)',
+    translationModelLoading: 'Malli hiikkaa fe\'amaa jira'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const om: TranslationSchema = {
         blurTranslation: {
           label: 'Hiikkaa qubee gadii hin mul\'isu (blur)',
           hint: 'Barreeffamni hiikame hamma ati itti cuqqaltutti hin mul\'atu'
+        },
+        lemmatization: {
+          label: 'Lemmatisation',
+          hint: 'Forms of one word (run, runs, running): popup show how many there are, and saving keeps all checked forms',
+          unavailable: 'Foormiin jechootaa hanga ammaatti Afaan Ingilizii fi Jaappaaniin qofa argama',
+          loadFailed: 'Jecha foormii — fe\'uu hin dandeenye ammas yaali',
+          loading: (percent) => `Foormii jechootaa fe'uu... ${percent}%`,
+          jaIntlNote: 'Jechoonni afaan Jaappaan kan walitti qabaman tokeniizarii galmee jechootaa (kuromoji) — waliin yoo ta\'u, jechoonni haaraan hin dabalamne'
+        },
+        tokenizer: {
+          label: 'Dubbii qoqqooduu',
+          hintJa: 'Galmeen jechootaa kuromojii (~17 MB, jabannoo Jaappaan jalqabaatiin gadi lakkifameera): daangaa jechootaa, furigana fi bifa jechoota Jaappaan caalaatti sirriidha. Intl browser keessa kan ijaarame waan ta\'eef download hin barbaachisu',
+          hintZh: 'The pinyin-pro dictionary (~19 MB, downloaded with the first Chinese subtitles): pinyin above the words. Intl browser keessa kan ijaarame waan ta\'eef download hin barbaachisu',
+          dict: 'Galmee jechootaa',
+          intl: 'Intl (browser)'
+        },
+        reading: {
+          furigana: 'Furigana',
+          pinyin: 'Piiniin',
+          hint: 'Barreeffama qubee xiqqaa jechoota qubee gadii irra jiru dubbisuu'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const om: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova appii moobaayilii',
         caption: 'Slova bilbila keettis',
-      }
+      },
+      saveTranslationError: (error) => `Hiikkaa oolchuun hin milkoofne: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'Subtitle words:',
@@ -1697,6 +1721,14 @@ export const om: TranslationSchema = {
       neighbors: 'Seektaroota ollaa wal-qabsiisuuf',
       neighborsHint: 'Meeqa kutaalee ollaa (segments) gama tokkoon akka waltajjii (context) itti fayyadaman ( "Translate with context" gaafata). 0  haala hin qabu.',
       segmentsTitle: 'Seegmentii hiikkaa yoo tiraakiin hiikkaa hin qabaanne',
+    },
+    modelToast: {
+      title: 'Moodeelii hiikkaa baasuun',
+      body: 'Qabiyyee hiikkaa teessoo afaan lamaan kanaaf kan hin jirre waan ta\'eef, teessoo adda ta\'e irraa kan kaafamu ta\'a. Kun kan ta\'u al tokko qofadha.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `Model ${model}: ${percent}%`,
+      ready: (model) => `Malli ${model} qophaa'eera. Subtitles isaa wajjin hiikama.`,
+      failed: (errors) => `Maxxansa hiikkaa laachuu hin dandeenye. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const om: TranslationSchema = {
       inProgress: 'Hiikkaan ammayyuu adeemsifamaa jira',
       unsupported: 'Meeshaan kun hin deeggaramu (iOS 18+)',
       invalidParams: (msg) => `Parameters invalid: ${msg}`
-    }
+    },
+    engineLabel: 'Maashinii Hiikkaa:'
   },
   appOpenReminder: {
     channelName: 'Yaadachiisa',
@@ -2116,6 +2149,10 @@ export const om: TranslationSchema = {
       freeHint: 'Weebsaayitoota kanneeniin faayilii kitaaba kanaa download gootanii Slova: Open with in downloads ykn Download from device button olitti jiruun banaa.',
       openSiteA11y: (label) => `Weebsaayitii baname ${label}`,
       publicDomainHint: 'Kun hundi kan uummataa yookaan liisensii bilisaa dha; foormatii  txt, epub. Manni kitaabaa banameefi Intarneetii Arkive jedhamu, kitaabota kutaa ummataa ta\'an qofa download gochuu kan danda\'u yoo ta\'u, kitaabota hafan kan kireeffatan qofadha.',
+      readPercent: (percent) => `${percent}% dubbise`,
+      continue: 'Itti fufi',
+      continueA11y: (title) => `Dubbisu itti fufaa ${title}`,
+      continuePercentA11y: (title, percent) => `Dubbisuu itti fufaa ${title}, ${percent}% dubbise`
     },
     languagePicker: {
       rowA11y: (value) => `Afaan barreeffamaa: ${value}`,
@@ -2745,6 +2782,7 @@ export const om: TranslationSchema = {
       translateTitlesA11y: (label) => `Hiikkaa maqaa seeraa: ${label}`,
       translateTitlesLabel: 'Maqaalee hiikuu',
     },
+    emptyReply: '(Bakka duwwaa)'
   },
   connect: {
     tokenRejected: 'Token hin ta\'u',
@@ -2781,6 +2819,9 @@ export const om: TranslationSchema = {
       howToShare: 'Akkamitti viidiyoo qooddachuu',
       close: 'Dhihaachuu',
       loadingHint: 'Kun daqiiqaa muraasa fudhata',
+      videoWithSubtitles: 'Viidiyoo subtitle waliin',
+      changeLanguage: 'Qooqa jijjiiruu',
+      chooseLanguage: 'Afaan filadhu'
     },
     captcha: {
       title: 'Bot akka hin taane mirkaneeffadhu',
@@ -3423,7 +3464,8 @@ export const om: TranslationSchema = {
     explainTitle: 'Ibsa (AI)',
     explainReloadA11y: 'Ibsa kana ammas gaafadhu',
     explainEmpty: 'Ammaaf duwwaa',
-    seekToMomentA11y: 'Gara daqiiqaa viidiyoo kanaatti deemi'
+    seekToMomentA11y: 'Gara daqiiqaa viidiyoo kanaatti deemi',
+    contextTranslationA11y: 'Hiikkaa haala isaa wajjin'
   },
   themeSwitcher: {
     dark: 'Dhimma dukkanaa',
@@ -3590,6 +3632,7 @@ export const om: TranslationSchema = {
     unknown: 'Dogoggorri hin beekamne',
     retry: 'Ammas yaali',
     migrationFailed: 'Dogoggorri socho\'uu',
+    reload: 'Reload'
   },
   grammarPackErrors: {
     empty: 'Barreeffama duwwaa',
@@ -3639,7 +3682,12 @@ export const om: TranslationSchema = {
     speakOriginal: 'Barreeffama jalqabaa sagalee ol kaastee dubbisi',
     speakTranslation: 'Hiikkaa sagalee ol kaastee dubbisi',
     speakAiHint: 'Yaada AI sagalee ol ta\'een dubbisaa',
-    durationMs: 'Yeroo ibsi sagalee malee mul\'atu, ms'
+    durationMs: 'Yeroo ibsi sagalee malee mul\'atu, ms',
+    afterHint: 'Ergaa sana booda',
+    afterHintClose: '✕ Dhihaadhu',
+    afterHintStudy: '‹ Baradhu',
+    afterHintKnow: 'Ani beeka ›',
+    afterHintA11y: (option) => `Yaada sana booda: ${option}`
   },
   reviewCard: {
     title: 'Ilaalchi kee Slova guddisuuf ni gargaara',
@@ -3648,5 +3696,33 @@ export const om: TranslationSchema = {
     later: 'Booda',
     laterA11y: 'Boodammoo na yaadachiisi',
     never: 'Ammas hin mul\'atin'
+  },
+  examplesPage: {
+    loading: 'Fakkeenyota fe\'aa jira...',
+    empty: 'Fakkeenyi hin jiru',
+    emptyFor: (word) => `for ${word}`,
+    swipeHint: '↕ swipe'
+  },
+  mediaReading: {
+    noMedia: 'Miidiyaaleen hin filatamne.',
+    toFilters: 'To filters',
+    noText: 'Caqasni filatame hin jiru.',
+    chooseText: 'Fuula \'filters\' irratti barreeffama filadhu.',
+    goToFilters: 'Filter irra dhaqi',
+    bookInfo: (book, edition) => `Kitaaba ${book}, maxxansa: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Model hiikkaa: ${model}`,
+    enginePreparing: (model) => `Moodeliin ${model} qophaa'aa jira: yaadannoo meeshaa keessatti fe'amaa ykn jalqabamaa jira. Asitti %1 sirriin hin jiru — kan beekamu 'in progress' ykn 'done' qofa waan ta'eef marsaan kun ni socho'a. Yommuu inni badu, malli sun qophaa'eefi hiikkaanis utuu addaan hin kutin adeemsa. Moodelichi intarneetii malee hiikuuf barbaachisaadha.`,
+    engineDownloading: (model) => `${model} Faayiliin mallichaa gara meeshaatti gadi bu'a waan ta'eef intarneetii malee hiikuu dandeessa. Lakkoofsi kun dhugaa dha (hammam akka fe'ame) fi sa'aatii 2 keessatti ni haareffama.`,
+    lemasTitle: 'Leemmaa',
+    lemasText: '\'Lemma database\' (foormii bu\'uuraa jechootaa) qophaa\'aa jira. Jechoonni garagaraa (was, were, be) tokko taʼuudhaan kaardiifi galmeen jechootaa sirriitti akka hojjetan godha. Lakkoofsi dhibbantaa kun kan dhugaafi sa\'aatii 2 keessatti kan haareffamu dha.',
+    dictTitle: 'Galmee jechootaa',
+    dictJa: 'Galmeen jechoota Afaan Jaappaan jechootatti qooduuf qophaa\'e download godhamaa jira: yoo inni hin jiraanne, jechoonni qubee afaan kana keessa jiran jechoota adda ta\'anitti qoodamuu hin danda\'an.',
+    dictZh: 'Galmeen jechoota Afaan Chaayinaa gara jechootaatti qoqqooduuf qophaa\'e download godhamaa jira: yoo inni hin jiraanne, qubeen afaan kana keessa jiru gara jechoota addaatti qoqqoodamuu hin danda\'u.',
+    dictOther: 'Galmeen jechoota gara jechootaatti qooduuf download godhamaa jira: isa malee, mata dureewwan qubee afaan kana keessa jiran gara jechoota addaatti qoodamuu hin danda\'an.',
+    sizeUnknown: 'Guddinni isaa hanga ammaatti waan hin beekamneef, dhibbantaa hin qabu.',
+    percentReal: 'Lakkoofsi dhibbantaa kun kan dhugaafi sa\'aatii 2 keessatti kan haareffamu dha.',
+    showExplanationA11y: 'Ibsa agarsiisuu'
   }
 }

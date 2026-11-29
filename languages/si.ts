@@ -86,7 +86,10 @@ export const si: TranslationSchema = {
     translationLanguageLabel: 'පරිවර්තන භාෂාව (මා දන්නා භාෂාව)',
     downloadingModel: 'ආකෘතිය බාගත කරනවා...',
     downloadingModelPercent: (percent) => `ආකෘතිය බාගත කරනවා... ${percent}%`,
-    swapLanguagesA11y: 'භාෂා මාරු කරන්න'
+    swapLanguagesA11y: 'භාෂා මාරු කරන්න',
+    learningLanguageSection: 'මා ඉගෙන ගන්නා භාෂාව (අධ් යයන භාෂාව)',
+    translationLanguageSection: 'මම දන්න භාෂාව (පරිවර්තන භාෂාව)',
+    translationModelLoading: 'පරිවර්තන ආකෘතිය පටවනවා'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const si: TranslationSchema = {
         blurTranslation: {
           label: 'පරිවර්තනය කළ උපසිරැසි අඳුරු කරන්න',
           hint: 'ඔබ එය ක්ලික් කරන තුරු පරිවර්තනය පෙළ නොපැහැදිලි වේ'
+        },
+        lemmatization: {
+          label: 'ලෙමිටිකරණය',
+          hint: 'එක් වචනයක ආකෘති (රන්, රන්, රන්): උත්පතන කවුළුව පෙන්වන්නේ ඒවායින් කීයක් තිබේද යන්න සහ සුරැකීම මඟින් සියලුම පිරික්සූ ආකෘති රඳවා තබා ගනී',
+          unavailable: 'වර්ඩ් ෆෝම්ස් තියෙන්නේ ඉංග් රීසි සහ ජපන් භාෂාවලට විතරයි',
+          loadFailed: '— වචන ආකෘති පූරණය කල නොහැක නැවත උත්සාහ කරන්න',
+          loading: (percent) => `වචන ආකෘති පූරණය කරනවා... ${percent}%`,
+          jaIntlNote: 'ජපන් වචන ආකෘති එකතු කරනු ලබන්නේ ශබ්දකෝෂ සංකේතකරණය (කුරෝමොජි) මගින් පමණි — Intl සමඟ නව ආකෘති එකතු නොවේ'
+        },
+        tokenizer: {
+          label: 'වචන කොටස්කරණය',
+          hintJa: 'කුරෝමොජි ශබ්දකෝෂය (~ 17 MB, පළමු ජපන් උපසිරැසි සමඟ බාගත කර ඇත): වඩාත් නිවැරදි වචන සීමාවන්, ෆුරිගනා සහ ජපන් වචන ආකෘති. ඉන්ටෙල් බ් රවුසරයට ඇතුලත් කරලා තියෙනවා. බාගත කිරීමක් අවශ් ය නැහැ',
+          hintZh: 'පින්යින්-ප් රෝ ශබ්ද කෝෂය (~ 19 MB, පළමු චීන උපසිරැසි සමඟ බාගත කර ඇත): වචන වලට ඉහළින් පින්යින්. ඉන්ටෙල් බ් රවුසරයට ඇතුලත් කරලා තියෙනවා. බාගත කිරීමක් අවශ් ය නැහැ',
+          dict: 'ශබ්ද කෝෂය',
+          intl: 'Intl (බ් රවුසරය)'
+        },
+        reading: {
+          furigana: 'ෆුරිගනා',
+          pinyin: 'පින්යින්',
+          hint: 'උපසිරැසි වචන වලට ඉහළින් කුඩා අකුරින් කියවීම'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const si: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova ජංගම යෙදුම',
         caption: 'Slova ඔයාගේ ෆෝන් එකේත්',
-      }
+      },
+      saveTranslationError: (error) => `පරිවර්තනය සුරැකිය නොහැක: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'උපසිරැසි වචන:',
@@ -1697,6 +1721,14 @@ export const si: TranslationSchema = {
       neighbors: 'සන්දර්භය සඳහා අසල්වැසි කොටස්',
       neighborsHint: 'එක් එක් පැත්තේ ඇති අසල්වැසි කොටස් කොපමණ ප් රමාණයක් සන්දර්භය ලෙස භාවිතා කරන්නේද යන්න ("සන්දර්භය සමඟ පරිවර්තනය" අවශ් ය වේ). 0  සන්දර්භය නැහැ.',
       segmentsTitle: 'ට් රැක් එකේ ට් රැන්ස්ලේෂන් එකක් නැති කොටස් පරිවර්තනය',
+    },
+    modelToast: {
+      title: 'පරිවර්තන ආකෘතියක් බාගත කිරීම',
+      body: 'මෙම භාෂා යුගලය සඳහා සම්මත උපසිරැසි පරිවර්තන ආකෘතියක් නොමැත, එබැවින් වඩා බර නොබැඳි ආකෘතියක් බාගත කෙරේ. මේක වෙන්නේ එක පාරයි.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `ආකෘතිය ${model}: ${percent}%`,
+      ready: (model) => `${model} ආකෘතිය සූදානම්. උපසිරැසිත් පරිවර්තනය වෙනවා.`,
+      failed: (errors) => `පරිවර්තන ආකෘතිය බාගත කරන්න බෑ. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const si: TranslationSchema = {
       inProgress: 'පරිවර්තනය දැනටමත් සිදුවෙමින් පවතිනවා',
       unsupported: 'මෙම උපාංගයට සහය නොදක්වයි (iOS 18+)',
       invalidParams: (msg) => `අවලංගු පරාමිතීන්: ${msg}`
-    }
+    },
+    engineLabel: 'පරිවර්තන එන්ජිම:'
   },
   appOpenReminder: {
     channelName: 'මතක් කිරීම්',
@@ -2116,6 +2149,10 @@ export const si: TranslationSchema = {
       freeHint: 'මෙම වෙබ් අඩවි වලදී ඔබ පොත් ගොනුව බාගත කර, පසුව එය Slova හරහා විවෘත කරන්න: බාගැනීම් වලදී  සමඟ විවෘත කරන්න හෝ ඉහත  උපාංගයෙන් බාගන්න  බොත්තම.',
       openSiteA11y: (label) => `විවෘත අඩවිය ${label}`,
       publicDomainHint: 'මේ සියල්ල පොදු දේපල හෝ නිදහස් බලපත් ර; ආකෘති  txt, epub. විවෘත පුස්තකාලය සහ අන්තර්ජාල ලේඛනාගාරය ලබා දෙන්නේ පොදු දේපල බාගත කිරීම සඳහා පමණි  ඉතිරි පොත් ඇත්තේ කුලියට ගැනීම සඳහා පමණි.',
+      readPercent: (percent) => `${percent}% කියවලා`,
+      continue: 'දිගටම කරගෙන යන්න',
+      continueA11y: (title) => `දිගටම කියවන්න ${title}`,
+      continuePercentA11y: (title, percent) => `දිගටම කියවන්න ${title}, ${percent}% කියවන්න`
     },
     languagePicker: {
       rowA11y: (value) => `පෙළ භාෂාව ${value}`,
@@ -2745,6 +2782,7 @@ export const si: TranslationSchema = {
       translateTitlesA11y: (label) => `නීති නාම පරිවර්තනය: ${label}`,
       translateTitlesLabel: 'නම පරිවර්තනය කරන්න',
     },
+    emptyReply: '(හිස්)'
   },
   connect: {
     tokenRejected: 'ටෝකන් එක ගැලපෙන්නේ නෑ',
@@ -2781,6 +2819,9 @@ export const si: TranslationSchema = {
       howToShare: 'වීඩියෝවක් බෙදාගන්නේ කොහොමද?',
       close: 'වහන්න',
       loadingHint: 'ඒකට තත්පර කිහිපයක් යයි',
+      videoWithSubtitles: 'උපසිරැසි සහිත වීඩියෝව',
+      changeLanguage: 'භාෂාව වෙනස් කරන්න',
+      chooseLanguage: 'භාෂාව තෝරන්න'
     },
     captcha: {
       title: 'ඔබ රොබෝ කෙනෙක් නොවන බව තහවුරු කරන්න',
@@ -3423,7 +3464,8 @@ export const si: TranslationSchema = {
     explainTitle: 'පැහැදිලි කිරීම (AI)',
     explainReloadA11y: 'නැවත පැහැදිලි කිරීමක් ඉල්ලන්න',
     explainEmpty: 'දැනට හිස්',
-    seekToMomentA11y: 'වීඩියෝවේ මේ මොහොතට යන්න'
+    seekToMomentA11y: 'වීඩියෝවේ මේ මොහොතට යන්න',
+    contextTranslationA11y: 'සන්දර්භය සහිත පරිවර්තනය'
   },
   themeSwitcher: {
     dark: 'අඳුරු තේමාව',
@@ -3590,6 +3632,7 @@ export const si: TranslationSchema = {
     unknown: 'නොදන්නා දෝෂය',
     retry: 'ආයෙත් උත්සාහ කරන්න',
     migrationFailed: 'සංක් රමණ දෝෂය',
+    reload: 'නැවත පුරවන්න'
   },
   grammarPackErrors: {
     empty: 'හිස් පෙළ',
@@ -3639,7 +3682,12 @@ export const si: TranslationSchema = {
     speakOriginal: 'මුල් පිටපත ශබ්ද නගා කියවන්න',
     speakTranslation: 'පරිවර්තනය ශබ්ද නගා කියවන්න',
     speakAiHint: 'AI ඉඟිය හයියෙන් කියවන්න',
-    durationMs: 'ඉඟි දර්ශන කාලය කථනය නොමැතිව, ms'
+    durationMs: 'ඉඟි දර්ශන කාලය කථනය නොමැතිව, ms',
+    afterHint: 'ඉඟියෙන් පස්සේ',
+    afterHintClose: '✕ සමීපයි',
+    afterHintStudy: 'ඉගෙන ගන්න',
+    afterHintKnow: 'මම දන්නවා',
+    afterHintA11y: (option) => `ඉඟියෙන් පස්සේ: ${option}`
   },
   reviewCard: {
     title: 'ඔබේ සමාලෝචනය Slova වර්ධනය කිරීමට උපකාරී වේ',
@@ -3648,5 +3696,33 @@ export const si: TranslationSchema = {
     later: 'පස්සේ කියන්නම්',
     laterA11y: 'මට පස්සෙ මතක් කරන්න',
     never: 'ආයේ එන්න එපා'
+  },
+  examplesPage: {
+    loading: 'උදාහරණ පූරණය කරනවා...',
+    empty: 'උදාහරණ නැහැ',
+    emptyFor: (word) => `${word} සඳහා`,
+    swipeHint: '↕ ස්වයිප් කරන්න'
+  },
+  mediaReading: {
+    noMedia: 'මාධ් යයක් තෝරලා නෑ.',
+    toFilters: 'ෆිල්ටර් වලට',
+    noText: 'කිසිම පෙළක් තෝරාගෙන නැහැ.',
+    chooseText: 'කරුණාකර ෆිල්ටර් පිටුවෙන් පෙළක් තෝරන්න.',
+    goToFilters: 'ෆිල්ටර් වලට යන්න',
+    bookInfo: (book, edition) => `පොත ${book}, සංස්කරණය ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `පරිවර්තන මාදිලිය: ${model}`,
+    enginePreparing: (model) => `${model} ආකෘතිය සූදානම් වෙමින් පවතී: එය උපාංග මතකයේ බාගත කිරීම හෝ ආරම්භ කිරීමයි. මෙහි නිශ්චිත ප් රතිශතයක් නොමැත — කෙරෙමින් පවතින  හෝ ඉටු කළ  පමණි, එබැවින් රවුම සරලව භ් රමණය වේ. එය අතුරුදහන් වන විට, ආකෘතිය සූදානම් වන අතර පරිවර්තනය විරාමයකින් තොරව ක් රියාත්මක වේ. අන්තර්ජාලය නොමැතිව පරිවර්තනය කිරීමට මොඩලය අවශ් යයි.`,
+    engineDownloading: (model) => `${model} ආකෘති ගොනු උපාංගයට බාගත කර ඇති නිසා ඔබට අන්තර්ජාලය නොමැතිව පරිවර්තනය කළ හැකිය. ප් රතිශතය සත් ය වේ (දැනටමත් බාගත කර ඇති ප් රමාණය) සහ සෑම තත්පර 2 කට වරක් යාවත්කාලීන වේ.`,
+    lemasTitle: 'ලෙමාස්',
+    lemasText: 'ලීමා දත්ත ගබඩාව (වචන වල මූලික ස්වරූප) සකස් වෙමින් පවතී. [23වන පිටුවේ පින්තූරය] ප් රතිශතය ඇත්ත සහ සෑම තත්පර 2 කට වරක් යාවත්කාලීන වේ.',
+    dictTitle: 'ශබ්ද කෝෂය',
+    dictJa: 'ජපන් භාෂා පෙළ වචන වලට බෙදන ශබ්දකෝෂය බාගත කිරීම: එය නොමැතිව, මෙම භාෂාවේ උපසිරැසි වෙනම වචන වලට බෙදිය නොහැක.',
+    dictZh: 'චීන භාෂා පෙළ වචන වලට වෙන් කිරීම සඳහා ශබ්ද කෝෂයක් බාගත කිරීම: එය නොමැතිව, මෙම භාෂාවේ උපසිරැසි වෙනම වචන වලට බෙදිය නොහැක.',
+    dictOther: 'වචන වලට පෙළ බෙදීම සඳහා ශබ්ද කෝෂයක් බාගත කිරීම: එය නොමැතිව, මෙම භාෂාවේ උපසිරැසි වෙනම වචන වලට බෙදිය නොහැක.',
+    sizeUnknown: 'ප් රමාණය තාම දන්නේ නෑ, ඒ නිසා ප් රතිශතයක් නෑ.',
+    percentReal: 'ප් රතිශතය ඇත්ත සහ සෑම තත්පර 2 කට වරක් යාවත්කාලීන වේ.',
+    showExplanationA11y: 'පැහැදිලි කිරීම පෙන්වන්න'
   }
 }

@@ -86,7 +86,10 @@ export const fi: TranslationSchema = {
     translationLanguageLabel: 'Käännöskieli (kieli, jonka osaat)',
     downloadingModel: 'Ladataan mallia…',
     downloadingModelPercent: (percent) => `Ladataan mallia… ${percent}%`,
-    swapLanguagesA11y: 'Vaihda kielet keskenään'
+    swapLanguagesA11y: 'Vaihda kielet keskenään',
+    learningLanguageSection: 'Kieli, jota opiskelen (opiskelu kieli)',
+    translationLanguageSection: 'Kieli, jota osaan (kääntäjän kieli)',
+    translationModelLoading: 'Kääntämisen malli on lataamassa'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const fi: TranslationSchema = {
         blurTranslation: {
           label: 'Käännetyt tekstitykset hämärtyvät',
           hint: 'Käännetyn tekstin on hämärä, kunnes napsautat sitä'
+        },
+        lemmatization: {
+          label: 'Lemmatisointi',
+          hint: 'Yhden sanan muodot (run, runs, runs): ponnahdusikkunassa näkyy niiden lukumäärä, ja tallentaminen säilyttää kaikki tarkistetut muodot',
+          unavailable: 'Sananmuodot ovat toistaiseksi saatavilla vain englanniksi ja japaniksi',
+          loadFailed: 'Sananmuotoja ei voitu ladata — Yritä uudelleen',
+          loading: (percent) => `Laaditaan sanamuotoja... ${percent}%`,
+          jaIntlNote: 'Japanin sanamuotoja kerää vain sanakirja-tokenizer (kuromoji) —, eikä Intl:ään lisätä uusia muotoja'
+        },
+        tokenizer: {
+          label: 'Sanasegmentaatio',
+          hintJa: 'Kuromoji-sanakirja (~17 MB, ladattu ensimmäisten japanin tekstitysten kanssa): tarkemmat sanan rajat, furigana ja japanilainen sanamuoto. Intl on sisäänrakennettu selaimeen eikä sitä tarvitse ladata',
+          hintZh: 'Pinyin-pro-sanakirja (~19 MB, ladattu ensimmäisten kiinalaisten tekstitysten kanssa): pinyin sanojen yläpuolella. Intl on sisäänrakennettu selaimeen eikä sitä tarvitse ladata',
+          dict: 'Sanakirja',
+          intl: 'Intl (selain)'
+        },
+        reading: {
+          furigana: 'Porkkanat',
+          pinyin: 'Pinyin',
+          hint: 'Pienillä kirjaimilla kirjoitetun tekstin lukeminen'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const fi: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova-mobiilisovellus',
         caption: 'Slova myös puhelimessasi',
-      }
+      },
+      saveTranslationError: (error) => `Käännöksen tallentaminen epäonnistui: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'Tekstityksen sanat:',
@@ -1697,6 +1721,14 @@ export const fi: TranslationSchema = {
       neighbors: 'Vierekkäiset osiot kontekstia varten',
       neighborsHint: 'Kuinka monta vierekkäistä osiota kummaltakin puolelta käytetään kontekstina (vaatii asetuksen ”Käännä kontekstin kanssa”). 0 — ei kontekstia.',
       segmentsTitle: 'Osion kääntäminen, kun raidassa ei ole käännöstä',
+    },
+    modelToast: {
+      title: 'Kääntämisen mallin lataaminen',
+      body: 'Tätä kieliparia varten ei ole olemassa vakiotekstien käännösmallia, joten lataamme raskaamman offline-mallin. Tämä tapahtuu vain kerran.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `Malli ${model}: ${percent}%`,
+      ready: (model) => `Malli ${model} on valmis. Allekirjoitukset käännetään sen mukana.`,
+      failed: (errors) => `Käännösmallin lataaminen ei onnistunut. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const fi: TranslationSchema = {
       inProgress: 'Kääntäminen on jo käynnissä',
       unsupported: 'Ei tuettu tällä laitteella (iOS 18+)',
       invalidParams: (msg) => `Virheelliset parametrit: ${msg}`
-    }
+    },
+    engineLabel: 'Käännösmoottori:'
   },
   appOpenReminder: {
     channelName: 'Muistutukset',
@@ -2116,6 +2149,10 @@ export const fi: TranslationSchema = {
       freeHint: 'Näiltä sivustoilta lataat kirjatiedoston ja avaat sen sitten Slovan kautta: latauksissa ”Avaa sovelluksessa” tai yllä olevalla ”Lataa laitteesta” -painikkeella.',
       openSiteA11y: (label) => `Avaa sivusto ${label}`,
       publicDomainHint: 'Kaikki nämä ovat public domain -aineistoa tai avoimia lisenssejä; muodot — txt, epub. Open Library ja Internet Archive tarjoavat ladattavaksi vain public domain -teoksia — muut kirjat siellä ovat vain lainattavissa.',
+      readPercent: (percent) => `${percent}% luettu`,
+      continue: 'Jatketaan ',
+      continueA11y: (title) => `Lue lisää ${title}`,
+      continuePercentA11y: (title, percent) => `Jatka lukemista ${title}, ${percent}% luettu`
     },
     languagePicker: {
       rowA11y: (value) => `Tekstikieli: ${value}`,
@@ -2745,6 +2782,7 @@ export const fi: TranslationSchema = {
       translateTitlesA11y: (label) => `Sääntönimien käännös: ${label}`,
       translateTitlesLabel: 'käännä nimet',
     },
+    emptyReply: '(tyhjä)'
   },
   connect: {
     tokenRejected: 'Tunniste ei kelpaa',
@@ -2781,6 +2819,9 @@ export const fi: TranslationSchema = {
       howToShare: 'Videon jakaminen',
       close: 'Sulje',
       loadingHint: 'Tämä kestää muutaman sekunnin',
+      videoWithSubtitles: 'Video tekstityillä',
+      changeLanguage: 'Muutetaan kieltä',
+      chooseLanguage: 'Valitse kieli'
     },
     captcha: {
       title: 'Vahvista, ettet ole robotti',
@@ -3423,7 +3464,8 @@ export const fi: TranslationSchema = {
     explainTitle: 'Selitys (AI)',
     explainReloadA11y: 'Pyydä selitys uudelleen',
     explainEmpty: 'Toistaiseksi tyhjä',
-    seekToMomentA11y: 'Mene tähän hetkeen videossa'
+    seekToMomentA11y: 'Mene tähän hetkeen videossa',
+    contextTranslationA11y: 'Käännös asiayhteydessä'
   },
   themeSwitcher: {
     dark: 'Tumma teema',
@@ -3590,6 +3632,7 @@ export const fi: TranslationSchema = {
     unknown: 'Tuntematon virhe',
     retry: 'Yritä uudelleen',
     migrationFailed: 'Siirtovirhe',
+    reload: 'Uudelleenlataus'
   },
   grammarPackErrors: {
     empty: 'Tyhjä teksti',
@@ -3639,7 +3682,12 @@ export const fi: TranslationSchema = {
     speakOriginal: 'Lue alkuperäinen ääneen',
     speakTranslation: 'Lue käännös ääneen',
     speakAiHint: 'Lue tekoälyn vihje ääneen',
-    durationMs: 'Hint-näyttöaika ilman puhetta, ms'
+    durationMs: 'Hint-näyttöaika ilman puhetta, ms',
+    afterHint: 'Vihjeen jälkeen',
+    afterHintClose: '✕ Läheltä',
+    afterHintStudy: '‹ Opitaan',
+    afterHintKnow: 'Minä tiedän',
+    afterHintA11y: (option) => `Vihjeen jälkeen: ${option}`
   },
   reviewCard: {
     title: 'Arviosi auttaa Slova kasvaa',
@@ -3648,5 +3696,33 @@ export const fi: TranslationSchema = {
     later: 'Myöhemmin ',
     laterA11y: 'Muistuta minua myöhemmin ',
     never: 'Älä ilmesty enää'
+  },
+  examplesPage: {
+    loading: 'Lataa esimerkkejä...',
+    empty: 'Ei esimerkkejä',
+    emptyFor: (word) => `${word} varten`,
+    swipeHint: '↕ pyyhkäistä'
+  },
+  mediaReading: {
+    noMedia: 'Mediaa ei ole valittu.',
+    toFilters: 'Suodattimille',
+    noText: 'Ei tekstiä valittu.',
+    chooseText: 'Valitse teksti suodattimien sivulta.',
+    goToFilters: 'Mene suodattimiin ',
+    bookInfo: (book, edition) => `Kirja ${book}, Painos: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Käännösmalli: ${model}`,
+    enginePreparing: (model) => `${model} malli on valmistautumassa: se lataa tai käynnistyy laitteen muistiin. Tässä ei ole tarkkaa prosenttiosuutta — vain "kehitettynä" tai "tehty" on tiedossa, joten ympyrä vain pyörii. Kun se katoaa, malli on valmis, ja käännös etenee tauotta. Mallia tarvitaan käännettäessä ilman internetiä.`,
+    engineDownloading: (model) => `${model}-malli-tiedostot latautuvat laitteeseen, jotta voit kääntää ilman internetiä. Prosenttiosuus on todellinen (kuinka paljon on jo ladattu) ja se päivitetään joka toinen sekunti.`,
+    lemasTitle: 'Lemmat',
+    lemasText: 'Lemma-tietokanta (sanan perusmuodot) on valmistelussa. Sen avulla yhden sanan eri muodot (oli, oli, on) ryhmitellään yhteen, niin että kortit ja sanakirja toimivat oikein. Prosenttiosuus on todellinen ja päivitetään joka toinen sekunti.',
+    dictTitle: 'Sanakirja',
+    dictJa: 'Japaninkielisen tekstin sanoiksi jakavaa sanakirjaa ladattavissa: ilman sitä tämän kielen tekstityksiä ei voi jakaa erillisiksi sanoiksi.',
+    dictZh: 'Laaditaan sanakirja kiinankielisen tekstin jakamiseksi sanoiksi: ilman sitä tämän kielen tekstityksiä ei voi jakaa erillisiksi sanoiksi.',
+    dictOther: 'Laaditaan sanakirja tekstin jakamiseksi sanoiksi: ilman sitä tämän kielen tekstityöt eivät voi jakaa erillisiksi sanoiksi.',
+    sizeUnknown: 'Suuruus ei ole vielä tiedossa, joten prosenttiosuutta ei ole.',
+    percentReal: 'Prosenttiosuus on todellinen ja päivitetään joka toinen sekunti.',
+    showExplanationA11y: 'Näytä selitys'
   }
 }

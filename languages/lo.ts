@@ -86,7 +86,10 @@ export const lo: TranslationSchema = {
     translationLanguageLabel: 'ພາສາແປ (ພາສາທີ່ຂ້ອຍຮູ້)',
     downloadingModel: 'ການດາວໂຫລດແບບ...',
     downloadingModelPercent: (percent) => `ການດາວໂຫລດແບບ... ${percent}%`,
-    swapLanguagesA11y: 'ປ່ຽນພາສາ'
+    swapLanguagesA11y: 'ປ່ຽນພາສາ',
+    learningLanguageSection: 'ພາສາທີ່ຂ້ອຍຮຽນ (ພາສາທີ່ຮຽນ)',
+    translationLanguageSection: 'ພາສາທີ່ຂ້ອຍຮູ້ (ພາສາແປ)',
+    translationModelLoading: 'ຮູບແບບການແປແມ່ນການໂຫຼດ'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const lo: TranslationSchema = {
         blurTranslation: {
           label: 'Blur ຄໍາບັນຍາຍທີ່ແປ',
           hint: 'ຂໍ້ຄວາມທີ່ແປແມ່ນ blurred ຈົນກ່ວາທ່ານຄລິກມັນ'
+        },
+        lemmatization: {
+          label: 'Lemmatization',
+          hint: 'ຮູບແບບຂອງຫນຶ່ງຄໍາ (ແລ່ນ, ແລ່ນ, ແລ່ນ): popup ສະແດງໃຫ້ເຫັນວ່າມີຫຼາຍປານໃດ, ແລະການປະຢັດຮັກສາທຸກຮູບແບບທີ່ຖືກກວດສອບ',
+          unavailable: 'ຮູບແບບຄໍາແມ່ນມີພຽງແຕ່ສໍາລັບພາສາອັງກິດແລະຍີ່ປຸ່ນໃນເວລານີ້',
+          loadFailed: 'ບໍ່ສາມາດໂຫຼດແບບຟອມຄໍາໄດ້ — ພະຍາຍາມອີກຄັ້ງ',
+          loading: (percent) => `ການໂຫຼດແບບຟອມຄໍາ ... ${percent}%`,
+          jaIntlNote: 'ຮູບແບບຂອງ ຄໍາ ພາສາຍີ່ປຸ່ນແມ່ນຖືກເກັບ ກໍາ ໂດຍເຄື່ອງ ຫມາຍ ຫນັງ ສືຮິຣະງະນະ (kuromoji) — ໂດຍ Intl ບໍ່ເພີ່ມຮູບແບບ ໃຫມ່'
+        },
+        tokenizer: {
+          label: 'ການແບ່ງແຍກຄໍາສັບ',
+          hintJa: 'ຄໍາສັບ kuromoji (~ 17 MB, ດາວໂຫລດດ້ວຍ ຄໍາ ບັນຍາຍ ພາສາຍີ່ປຸ່ນ ທໍາ ອິດ): ຂອບເຂດ ຄໍາ ທີ່ຖືກຕ້ອງກວ່າ, furigana ແລະຮູບແບບ ຄໍາ ພາສາຍີ່ປຸ່ນ. Intl ຖືກສ້າງເຂົ້າໃນຕົວທ່ອງເວັບ ແລະ ບໍ່ຈໍາເປັນຕ້ອງດາວໂຫລດ',
+          hintZh: 'ວັຈນານຸກົມ pinyin-pro (~19 MB, ດາວໂຫລດດ້ວຍ ຄໍາ ບັນຍາຍພາສາຈີນ ທໍາ ອິດ): pinyin ເທິງ ຄໍາ ສັບ. Intl ຖືກສ້າງເຂົ້າໃນຕົວທ່ອງເວັບ ແລະ ບໍ່ຈໍາເປັນຕ້ອງດາວໂຫລດ',
+          dict: 'ຄໍານິຍາມ',
+          intl: 'Intl (ຕົວທ່ອງເວັບ)'
+        },
+        reading: {
+          furigana: 'Furigana',
+          pinyin: 'Pinyin',
+          hint: 'ການອ່ານໃນຕົວອັກສອນຂະຫນາດນ້ອຍຂ້າງເທິງ subtitle ຄໍາ'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const lo: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova app ໂທລະສັບມືຖື',
         caption: 'Slova ໃນໂທລະສັບຂອງທ່ານເຊັ່ນກັນ',
-      }
+      },
+      saveTranslationError: (error) => `ລົ້ມເຫລວໃນການບັນທຶກການແປ: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'ຄໍາບັນຍາຍ:',
@@ -1697,6 +1721,14 @@ export const lo: TranslationSchema = {
       neighbors: 'ຊິ້ນສ່ວນໃກ້ຄຽງ ສໍາ ລັບເນື້ອໃນ',
       neighborsHint: 'ຫຼາຍປານໃດພາກສ່ວນໃກ້ຄຽງໃນແຕ່ລະດ້ານຖືກ ນໍາ ໃຊ້ເປັນເນື້ອໃນ (ຮຽກຮ້ອງໃຫ້" ແປກັບເນື້ອໃນ"). 0  ບໍ່ມີເນື້ອໃນ.',
       segmentsTitle: 'ການແປພາກສ່ວນໃນເວລາທີ່ເສັ້ນທາງບໍ່ມີການແປ',
+    },
+    modelToast: {
+      title: 'ດາວໂຫລດຮູບແບບການແປພາສາ',
+      body: 'ບໍ່ມີຕົວແບບການແປພາສາແບບມາດຕະຖານ ສໍາ ລັບຄູ່ພາສານີ້, ສະນັ້ນຕົວແບບແບບອອນໄລນ໌ທີ່ ຫນັກ ກວ່າໄດ້ຖືກດາວໂຫລດ. ສິ່ງນີ້ເກີດຂຶ້ນພຽງຄັ້ງດຽວ.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `ຮູບແບບ ${model}: ${percent}%`,
+      ready: (model) => `ຮູບແບບ ${model} ແມ່ນພ້ອມແລ້ວ. Subtitles ຖືກແປກັບມັນ.`,
+      failed: (errors) => `ບໍ່ສາມາດດາວໂຫລດຮູບແບບການແປໄດ້. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const lo: TranslationSchema = {
       inProgress: 'ການແປພາສາແມ່ນໄດ້ດໍາເນີນໄປແລ້ວ',
       unsupported: 'ບໍ່ຮອງຮັບໃນອຸປະກອນນີ້ (iOS 18+)',
       invalidParams: (msg) => `ປັດໄຈທີ່ບໍ່ຖືກຕ້ອງ: ${msg}`
-    }
+    },
+    engineLabel: 'ເຄື່ອງແປພາສາ:'
   },
   appOpenReminder: {
     channelName: 'ການເຕືອນ',
@@ -2116,6 +2149,10 @@ export const lo: TranslationSchema = {
       freeHint: 'ໃນເວັບໄຊທ໌ເຫຼົ່ານີ້ທ່ານດາວໂຫລດເອກະສານປື້ມ, ຈາກນັ້ນເປີດມັນຜ່ານ Slova: ເປີດດ້ວຍ ໃນການດາວໂຫລດຫຼືປຸ່ມ  ດາວໂຫລດຈາກອຸປະກອນ ຂ້າງເທິງ.',
       openSiteA11y: (label) => `ເວັບໄຊທ໌ເປີດ ${label}`,
       publicDomainHint: 'ທັງ ຫມົດ ນີ້ ແມ່ນ ສາ ທາ ລະ ນະ ຫຼື ໃບ ອະ ນຸ ຍາດ ຟຣີ; ຮູບ ແບບ  txt, epub. ຫໍສະຫມຸດເປີດແລະອານາໄມອິນເຕີເນັດສະ ເຫນີ ຊັບສິນສາທາລະນະເທົ່ານັ້ນ ສໍາ ລັບການດາວໂຫລດ  ສ່ວນທີ່ເຫຼືອຂອງປື້ມທີ່ມີຢູ່ແມ່ນໃຫ້ເຊົ່າເທົ່ານັ້ນ.',
+      readPercent: (percent) => `${percent}% ອ່ານ`,
+      continue: 'ສືບຕໍ່',
+      continueA11y: (title) => `ສືບຕໍ່ອ່ານ ${title}`,
+      continuePercentA11y: (title, percent) => `Continue reading ${title}, ${percent}% ອ່ານ`
     },
     languagePicker: {
       rowA11y: (value) => `ພາສາຂໍ້ຄວາມ: ${value}`,
@@ -2745,6 +2782,7 @@ export const lo: TranslationSchema = {
       translateTitlesA11y: (label) => `ການແປພາສາຂອງຊື່ກົດລະບຽບ: ${label}`,
       translateTitlesLabel: 'ແປຊື່ຕ່າງໆ',
     },
+    emptyReply: '(ເປົ່າ)'
   },
   connect: {
     tokenRejected: 'Token ບໍ່ເຫມາະສົມ',
@@ -2781,6 +2819,9 @@ export const lo: TranslationSchema = {
       howToShare: 'ວິທີການແບ່ງປັນວິດີໂອ',
       close: 'ປິດ',
       loadingHint: 'ນີ້ຈະໃຊ້ເວລາສອງສາມວິນາທີ',
+      videoWithSubtitles: 'ວິດີໂອທີ່ມີຄໍາບັນຍາຍ',
+      changeLanguage: 'ປ່ຽນພາສາ',
+      chooseLanguage: 'ເລືອກພາສາ'
     },
     captcha: {
       title: 'ຢືນຢັນວ່າທ່ານບໍ່ແມ່ນໂບດ',
@@ -3423,7 +3464,8 @@ export const lo: TranslationSchema = {
     explainTitle: 'ຄໍາອະທິບາຍ (AI)',
     explainReloadA11y: 'ຂໍຄໍາອະທິບາຍອີກຄັ້ງ',
     explainEmpty: 'ເປົ່າສໍາລັບດຽວນີ້',
-    seekToMomentA11y: 'ໄປຫາຕອນນີ້ໃນວິດີໂອ'
+    seekToMomentA11y: 'ໄປຫາຕອນນີ້ໃນວິດີໂອ',
+    contextTranslationA11y: 'ການແປດ້ວຍເນື້ອໃນ'
   },
   themeSwitcher: {
     dark: 'ຫົວຂໍ້ມືດ',
@@ -3590,6 +3632,7 @@ export const lo: TranslationSchema = {
     unknown: 'ຄວາມຜິດພາດທີ່ບໍ່ຮູ້',
     retry: 'ພະຍາຍາມອີກຄັ້ງ',
     migrationFailed: 'ຄວາມຜິດພາດໃນການຍົກຍ້າຍ',
+    reload: 'ການໂຫຼດຄືນ'
   },
   grammarPackErrors: {
     empty: 'ຂໍ້ຄວາມເປົ່າ',
@@ -3639,7 +3682,12 @@ export const lo: TranslationSchema = {
     speakOriginal: 'ອ່ານຕົ້ນສະບັບອອກສຽງ',
     speakTranslation: 'ອ່ານຄໍາແປອອກສຽງ',
     speakAiHint: 'ອ່ານຄໍາແນະນໍາຂອງ AI ອອກສຽງ',
-    durationMs: 'Hint ສະແດງເວລາໂດຍບໍ່ມີການເວົ້າ, ms'
+    durationMs: 'Hint ສະແດງເວລາໂດຍບໍ່ມີການເວົ້າ, ms',
+    afterHint: 'ຫຼັງຈາກການແນະນໍາ',
+    afterHintClose: '✕ ໃກ້ຊິດ',
+    afterHintStudy: '‹ ຮຽນຮູ້',
+    afterHintKnow: 'ຂ້ອຍຮູ້ແລ້ວ ›',
+    afterHintA11y: (option) => `ຫຼັງຈາກການແນະນໍາ: ${option}`
   },
   reviewCard: {
     title: 'ການທົບທວນຂອງທ່ານຊ່ວຍໃຫ້ Slova ເຕີບໃຫຍ່',
@@ -3648,5 +3696,33 @@ export const lo: TranslationSchema = {
     later: 'ຕໍ່ໄປ',
     laterA11y: 'ຈື່ຂ້ອຍໃນເວລາຕໍ່ມາ',
     never: 'ບໍ່ໃຫ້ເຫັນອີກເທື່ອຫນຶ່ງ'
+  },
+  examplesPage: {
+    loading: 'ໂຫຼດຕົວຢ່າງ...',
+    empty: 'ບໍ່ມີຕົວຢ່າງ',
+    emptyFor: (word) => `ສໍາລັບ ${word}`,
+    swipeHint: '↕ ລວດ'
+  },
+  mediaReading: {
+    noMedia: 'ບໍ່ມີສື່ທີ່ຖືກເລືອກ.',
+    toFilters: 'ການກັ່ນຕອງ',
+    noText: 'ບໍ່ມີຂໍ້ຄວາມທີ່ເລືອກ.',
+    chooseText: 'ກະລຸນາເລືອກຂໍ້ຄວາມໃນຫນ້າການກັ່ນຕອງ.',
+    goToFilters: 'ໄປທີ່ Filters',
+    bookInfo: (book, edition) => `ປື້ມ ${book}, ສະບັບ: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `ຮູບແບບການແປ: ${model}`,
+    enginePreparing: (model) => `ຮູບແບບ ${model} ກໍາ ລັງກຽມພ້ອມ: ມັນ ກໍາ ລັງດາວໂຫລດຫລືເລີ່ມຕົ້ນໃນ ຫນ່ວຍ ຄວາມ ຈໍາ ຂອງອຸປະກອນ. ບໍ່ມີອັດຕາສ່ວນທີ່ແນ່ນອນຢູ່ທີ່ນີ້ — ພຽງແຕ່ "ຢູ່ໃນຂັ້ນຕອນ" ຫຼື "ເຮັດແລ້ວ" ແມ່ນເປັນທີ່ຮູ້ຈັກ, ສະນັ້ນວົງແຫວນພຽງແຕ່ຫມູນວຽນ. ເມື່ອມັນຫາຍໄປ, ຮູບແບບແມ່ນພ້ອມແລ້ວ ແລະການແປແມ່ນດໍາເນີນໄປໂດຍບໍ່ມີການຢຸດ. ຮູບແບບແມ່ນຈໍາເປັນທີ່ຈະແປໂດຍບໍ່ມີອິນເຕີເນັດ.`,
+    engineDownloading: (model) => `ໄຟລ໌ແບບ ${model} ຖືກດາວໂຫລດເຂົ້າໃນອຸປະກອນດັ່ງນັ້ນທ່ານສາມາດແປໄດ້ໂດຍບໍ່ມີອິນເຕີເນັດ. ອັດຕາສ່ວນແມ່ນແທ້ຈິງ (ເທົ່າໃດທີ່ຖືກດາວໂຫລດແລ້ວ) ແລະປັບປຸງທຸກໆ 2 ວິນາທີ.`,
+    lemasTitle: 'Lemmas',
+    lemasText: 'ຖານຂໍ້ມູນ lemma (ຮູບແບບພື້ນຖານຂອງ ຄໍາ ສັບ) ກໍາ ລັງຖືກກະກຽມ. ດ້ວຍມັນ, ຮູບແບບທີ່ແຕກຕ່າງກັນຂອງ ຄໍາ ສັບ ຫນຶ່ງ (ແມ່ນ, ແມ່ນ, ເປັນ) ຖືກຈັດເປັນກຸ່ມເປັນ ຫນຶ່ງ, ສະນັ້ນບັດແລະ ຫນັງ ສືຮິຣະງະນະເຮັດວຽກຢ່າງຖືກຕ້ອງ. ອັດຕາສ່ວນແມ່ນແທ້ແລະປັບປຸງທຸກໆ 2 ວິນາທີ.',
+    dictTitle: 'ຄໍານິຍາມ',
+    dictJa: 'ການດາວໂຫລດຈະນານຸກົມເພື່ອແບ່ງຂໍ້ຄວາມໃນພາສາຍີ່ປຸ່ນເປັນ ຄໍາ ສັບ: ໂດຍບໍ່ມີມັນ, ຄໍາ ບັນຍາຍໃນພາສານີ້ບໍ່ສາມາດແບ່ງອອກເປັນ ຄໍາ ສັບແຍກຕ່າງຫາກໄດ້.',
+    dictZh: 'ການດາວໂຫລດຄໍາສັບເພື່ອແບ່ງຂໍ້ຄວາມພາສາຈີນເປັນ ຄໍາ ສັບ: ໂດຍບໍ່ມີມັນ, ຄໍາ ບັນຍາຍໃນພາສານີ້ບໍ່ສາມາດແບ່ງອອກເປັນ ຄໍາ ສັບແຍກຕ່າງຫາກໄດ້.',
+    dictOther: 'ການດາວໂຫລດຄໍາສັບເພື່ອແບ່ງຂໍ້ຄວາມເປັນ ຄໍາ ສັບ: ໂດຍບໍ່ມີມັນ, ຄໍາ ບັນຍາຍໃນພາສານີ້ບໍ່ສາມາດແບ່ງອອກເປັນ ຄໍາ ສັບແຍກຕ່າງຫາກໄດ້.',
+    sizeUnknown: 'ຂະ ຫນາດ ຍັງບໍ່ທັນຮູ້ເທື່ອ, ສະນັ້ນບໍ່ມີອັດຕາສ່ວນ.',
+    percentReal: 'ອັດຕາສ່ວນແມ່ນແທ້ແລະປັບປຸງທຸກໆ 2 ວິນາທີ.',
+    showExplanationA11y: 'ສະແດງຄໍາອະທິບາຍ'
   }
 }

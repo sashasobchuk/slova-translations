@@ -86,7 +86,10 @@ export const sd: TranslationSchema = {
     translationLanguageLabel: 'ترجمو جي ٻولي (جيڪي ٻولي مان ڄاڻان ٿو)',
     downloadingModel: 'ماڊل ڊائونلوڊ ڪرڻ',
     downloadingModelPercent: (percent) => `ماڊل ڊائونلوڊ ڪرڻ ${percent}%`,
-    swapLanguagesA11y: 'ٻوليون مٽايو'
+    swapLanguagesA11y: 'ٻوليون مٽايو',
+    learningLanguageSection: 'جنهن ٻولي کي مان سکي رهيو آهيان (اسڪول ٻولي)',
+    translationLanguageSection: 'ٻولي مان ڄاڻان ٿو (ترجمو ٻولي)',
+    translationModelLoading: 'ترجمو ماڊل لوڊنگ ٿي رهي آهي'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const sd: TranslationSchema = {
         blurTranslation: {
           label: 'ترجمو ذيلي عنوان blur',
           hint: 'ترجمو متن blurred آهي جيستائين توهان ان کي ڪلڪ ڪريو'
+        },
+        lemmatization: {
+          label: 'ليمٽيزيشن',
+          hint: 'هڪ لفظ جا فارم (هلڻ ، هلڻ ، هلڻ): پاپ اپ ڏيکاري ٿو ته ڪيترا آهن ، ۽ بچت سڀني چڪاس ٿيل شڪلن کي برقرار رکي ٿي',
+          unavailable: 'لفظ فارم صرف انگريزي ۽ جاپاني لاءِ موجود آهن',
+          loadFailed: 'لفظ فارم — لوڊ نه ڪري سگھيو وري ڪوشش ڪريو',
+          loading: (percent) => `لفظن جا فارم لوڊ ڪرڻ ${percent}%`,
+          jaIntlNote: 'جاپاني لفظن جا فارم صرف ڊڪشنري ٽوڪنائزر (ڪوروموجي) — سان گڏ گڏ آهن Intl ڪابه نئين فارم شامل نه ڪئي وئي آهي'
+        },
+        tokenizer: {
+          label: 'لفظ سيگمنٽيشن',
+          hintJa: 'ڪوروموجي ڊڪشنري (~ 17 ايم بي ، پهرين جاپاني ذيلي عنوانن سان ڊائون لوڊ ٿيل): وڌيڪ صحيح لفظ جون حدون ، فوريگانا ۽ جاپاني لفظ جون شڪلون. intl برائوزر ۾ ٺهيل آهي ۽ ڊائون لوڊ ڪرڻ جي ضرورت ناهي',
+          hintZh: 'پنين-پرو ڊڪشنري (~ 19 ايم بي ، پهرين چيني ذيلي عنوانن سان ڊائون لوڊ ٿيل): لفظن جي مٿان پنين. intl برائوزر ۾ ٺهيل آهي ۽ ڊائون لوڊ ڪرڻ جي ضرورت ناهي',
+          dict: 'لغت',
+          intl: 'Intl (برائوزر)'
+        },
+        reading: {
+          furigana: 'فوريگانا',
+          pinyin: 'پنيئن',
+          hint: 'ذيلي عنوان لفظن جي مٿان ننڍي پرنٽ ۾ پڙهڻ'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const sd: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova موبائل ايپ',
         caption: 'Slova پنهنجي فون تي به',
-      }
+      },
+      saveTranslationError: (error) => `ترجمو محفوظ ڪرڻ ۾ ناڪام: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'ترجمو ڪيل لفظ:',
@@ -1697,6 +1721,14 @@ export const sd: TranslationSchema = {
       neighbors: 'تناظر لاءِ پاڙيسري ڀا segmentا',
       neighborsHint: 'هر پاسي تي ڪيترا پاڙيسري حصا استعمال ڪيا ويا آهن (مطلب آهي "مضمون سان ترجمو ڪريو"). 0  ڪوبه تناظر ناهي.',
       segmentsTitle: 'ٽريڪ جو ترجمو نه آهي جڏهن ته ٽڪرو ترجمو',
+    },
+    modelToast: {
+      title: 'ترجمو ماڊل ڊائونلوڊ ڪريو',
+      body: 'هن ٻولي جي جوڙي لاءِ ڪو معياري ترجمو ماڊل ناهي ، تنهنڪري هڪ ڳري آف لائن ماڊل ڊائونلوڊ ڪيو پيو وڃي. هي صرف هڪ دفعو ٿيندو آهي.',
+      m2mLabel: 'M2M100 (~ 630 ايم بي)',
+      progress: (model, percent) => `ماڊل ${model}: ${percent}٪`,
+      ready: (model) => `${model} ماڊل تيار آهي. ان سان گڏ ذيلي عنوان به ترجمو ڪيا ويندا آهن.`,
+      failed: (errors) => `ترجمو ماڊل ڊائونلوڊ نه ٿي سگھيو. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const sd: TranslationSchema = {
       inProgress: 'ترجمو اڳ ۾ ئي جاري آهي',
       unsupported: 'هن ڊوائيس تي معاونت نه آهي (iOS 18+)',
       invalidParams: (msg) => `غلط پيرا ميٽرز: ${msg}`
-    }
+    },
+    engineLabel: 'ترجمو ڪندڙ انجڻ:'
   },
   appOpenReminder: {
     channelName: 'ياد ڏياريندڙ',
@@ -2116,6 +2149,10 @@ export const sd: TranslationSchema = {
       freeHint: 'انهن سائيٽن تي توهان ڪتاب فائل ڊائونلوڊ ڪريو ، پوءِ ان کي Slova ذريعي کوليو:  ڊائون لوڊ ۾  سان کوليو يا مٿي  ڊوائيس تان ڊائون لوڊ ڪريو  بٽڻ.',
       openSiteA11y: (label) => `کليل سائيٽ ${label}`,
       publicDomainHint: 'هي سڀ عوامي ڊومين يا مفت لائسنس آهن؛ فارميٽ  txt، epub. اوپن لائبريري ۽ انٽرنيٽ آرڪائيو صرف ڊائون لوڊ لاءِ پبلڪ ڊومين پيش ڪن ٿا  باقي ڪتاب صرف ڪرائي تي آهن.',
+      readPercent: (percent) => `${percent}٪ پڙهيل`,
+      continue: 'جاري رکو',
+      continueA11y: (title) => `پڙهڻ جاري رکو ${title}`,
+      continuePercentA11y: (title, percent) => `پڙهڻ جاري رکو ${title}، ${percent}٪ پڙهڻ`
     },
     languagePicker: {
       rowA11y: (value) => `متن جي ٻولي: ${value}`,
@@ -2745,6 +2782,7 @@ export const sd: TranslationSchema = {
       translateTitlesA11y: (label) => `قاعدي جي نالن جو ترجمو: ${label}`,
       translateTitlesLabel: 'نالا ترجمو ڪريو',
     },
+    emptyReply: '(خالي)'
   },
   connect: {
     tokenRejected: 'ٽوڪن مناسب نه آهي',
@@ -2781,6 +2819,9 @@ export const sd: TranslationSchema = {
       howToShare: 'وڊيو ڪيئن شيئر ڪجي',
       close: 'بند ڪريو',
       loadingHint: 'اهو ڪجهه سيڪنڊ وٺندو',
+      videoWithSubtitles: 'وڊيو ذيلي عنوان سان',
+      changeLanguage: 'ٻولي تبديل ڪريو',
+      chooseLanguage: 'ٻولي چونڊيو'
     },
     captcha: {
       title: 'تصديق ڪريو ته توهان هڪ روبوٽ نه آهيو',
@@ -3423,7 +3464,8 @@ export const sd: TranslationSchema = {
     explainTitle: 'وضاحت (AI)',
     explainReloadA11y: 'ٻيهر وضاحت جي درخواست ڪريو',
     explainEmpty: 'ھاڻي لاءِ خالي',
-    seekToMomentA11y: 'وڊيو ۾ هن لمحي ڏانهن وڃو'
+    seekToMomentA11y: 'وڊيو ۾ هن لمحي ڏانهن وڃو',
+    contextTranslationA11y: 'تناظر سان ترجمو'
   },
   themeSwitcher: {
     dark: 'ڳاڙهو موضوع',
@@ -3590,6 +3632,7 @@ export const sd: TranslationSchema = {
     unknown: 'نامعلوم غلطي',
     retry: 'ٻيهر ڪوشش ڪريو',
     migrationFailed: 'لڏپلاڻ جي غلطي',
+    reload: 'ٻيهر لوڊ ڪريو'
   },
   grammarPackErrors: {
     empty: 'خالي متن',
@@ -3639,7 +3682,12 @@ export const sd: TranslationSchema = {
     speakOriginal: 'اصل کي وڏي آواز سان پڙهو',
     speakTranslation: 'ترجمو وڏي آواز سان پڙهو',
     speakAiHint: 'اي آءِ اشارو وڏي آواز سان پڙهو',
-    durationMs: 'لفظن کان سواءِ اشارو ڏيکارڻ جو وقت، ايم ايس'
+    durationMs: 'لفظن کان سواءِ اشارو ڏيکارڻ جو وقت، ايم ايس',
+    afterHint: 'اشاري کان پوءِ',
+    afterHintClose: '✕ ويجهو',
+    afterHintStudy: '‹ سکو',
+    afterHintKnow: 'مان ڄاڻان ٿو ›',
+    afterHintA11y: (option) => `اشاري کان پوءِ: ${option}`
   },
   reviewCard: {
     title: 'توھان جو جائزو مدد ڪري ٿو Slova وڌو',
@@ -3648,5 +3696,33 @@ export const sd: TranslationSchema = {
     later: 'بعد ۾',
     laterA11y: 'مون کي بعد ۾ ياد ڏياريو',
     never: 'ٻيهر نه ڏيکاريو'
+  },
+  examplesPage: {
+    loading: 'مثالن کي لوڊ ڪندي',
+    empty: 'ڪوبه مثال ناهي',
+    emptyFor: (word) => `${word} لاءِ`,
+    swipeHint: '↕ سوائپ ڪريو'
+  },
+  mediaReading: {
+    noMedia: 'ڪوبه ميڊيا چونڊيل نه آهي.',
+    toFilters: 'فلٽرن ڏانهن',
+    noText: 'ڪوبه متن چونڊيل نه آهي.',
+    chooseText: 'مھرباني ڪري فلٽر صفحي تي ھڪڙو متن چونڊيو.',
+    goToFilters: 'فلٽر ڏانهن وڃو',
+    bookInfo: (book, edition) => `ڪتاب ${book}، ايڊيشن: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `ترجمو ماڊل: ${model}`,
+    enginePreparing: (model) => `${model} ماڊل تيار ٿي رهيو آهي: اهو ڊوائيس ميموري ۾ ڊائون لوڊ يا شروع ڪري رهيو آهي. هتي ڪو به صحيح سيڪڙو نه آهي — صرف  جاري آهي  يا  ٿي چڪو آهي  is known، تنهنڪري دائرو صرف گھمندو آهي. جڏهن اهو غائب ٿي ويندو آهي، ماڊل تيار آهي ۽ ترجمو بغير روڪڻ جي هلندو آهي. ماڊل انٽرنيٽ کان سواءِ ترجمو ڪرڻ جي ضرورت آهي.`,
+    engineDownloading: (model) => `${model} ماڊل فائلون ڊوائيس تي ڊائون لوڊ ڪري رهيا آهن تنهن ڪري توهان انٽرنيٽ کان سواءِ ترجمو ڪري سگهو ٿا. اهو سيڪڙو حقيقي آهي (ڪيترو ڊائونلوڊ ڪيو ويو آهي) ۽ هر 2 سيڪنڊن ۾ اپڊيٽ ڪيو ويندو آهي.`,
+    lemasTitle: 'ليمس',
+    lemasText: 'lemma ڊيٽابيس (لفظن جي بنيادي شڪلن) کي تيار ڪيو پيو وڃي. ان سان هڪ لفظ جون مختلف صورتون (was، were، be) هڪ ۾ گروپ ڪيون ويون آهن، تنهنڪري ڪارڊ ۽ لغت صحيح طريقي سان ڪم ڪن ٿا. اهو سيڪڙو حقيقي آهي ۽ هر 2 سيڪنڊن ۾ اپڊيٽ ٿئي ٿو.',
+    dictTitle: 'لغت',
+    dictJa: 'جاپاني متن کي لفظن ۾ ورهائڻ لاءِ هڪ لغت ڊائونلوڊ ڪري رهي آهي: ان کان سواءِ ، هن ٻولي ۾ ذيلي عنوانن کي الڳ الڳ لفظن ۾ ورهائي نٿو سگهجي.',
+    dictZh: 'چيني متن کي لفظن ۾ ورهائڻ لاءِ هڪ لغت ڊائونلوڊ ڪري رهي آهي: ان کان سواءِ ، هن ٻولي ۾ ذيلي عنوانن کي الڳ الڳ لفظن ۾ ورهائي نٿو سگهجي.',
+    dictOther: 'متن کي لفظن ۾ ورهائڻ لاءِ هڪ لغت ڊائونلوڊ ڪري رهي آهي: ان کان سواءِ ، هن ٻولي ۾ ذيلي عنوانن کي الڳ الڳ لفظن ۾ ورهائي نٿو سگهجي.',
+    sizeUnknown: 'سائيز اڃا تائين معلوم نه آهي، تنهنڪري ڪوبه سيڪڙو ناهي.',
+    percentReal: 'اهو سيڪڙو حقيقي آهي ۽ هر 2 سيڪنڊن ۾ اپڊيٽ ٿئي ٿو.',
+    showExplanationA11y: 'وضاحت ڏيکاريو'
   }
 }

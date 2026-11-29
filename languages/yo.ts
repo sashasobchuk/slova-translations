@@ -86,7 +86,10 @@ export const yo: TranslationSchema = {
     translationLanguageLabel: 'Ede itumọ (ede ti mo mọ)',
     downloadingModel: 'Ń ṣe ìgbàsílẹ̀ àwòṣe…',
     downloadingModelPercent: (percent) => `Ń ṣe ìgbàsílẹ̀ àwòṣe… ${percent}%`,
-    swapLanguagesA11y: 'Yí àwọn èdè padà sí ipò ara wọn'
+    swapLanguagesA11y: 'Yí àwọn èdè padà sí ipò ara wọn',
+    learningLanguageSection: 'Èdè tí mò ń kọ́ (èdè ìkẹ́kọ̀ọ́)',
+    translationLanguageSection: 'Èdè tí mo mọ̀ (èdè ìtumọ̀)',
+    translationModelLoading: 'Àwòṣe ìtumọ̀ ń wọlé'
   },
 
   menu: {
@@ -1118,6 +1121,26 @@ export const yo: TranslationSchema = {
         blurTranslation: {
           label: 'Ṣe àdàkọ àwọn àdàkọ tí wọ́n túmọ̀',
           hint: 'Awọn túmọ ọrọ ti wa ni blurred titi ti o tẹ o'
+        },
+        lemmatization: {
+          label: 'Ìkójọ ìrísí ọ̀rọ̀',
+          hint: 'Àwọn ìrísí ọ̀rọ̀ kan (run, runs, running): fèrèsé tó ń yọ jáde ń fi iye wọn hàn, nígbà tí o bá fi pamọ́ gbogbo ìrísí tí o sàmì sí ni a ó fi pamọ́',
+          unavailable: 'Ìrísí ọ̀rọ̀ wà fún Gẹ̀ẹ́sì àti Japanese nìkan fún báyìí',
+          loadFailed: 'Kò ṣeé ṣe láti gbé ìrísí ọ̀rọ̀ wọlé — gbìyànjú lẹ́ẹ̀kan sí i',
+          loading: (percent) => `Ìrísí ọ̀rọ̀ ń wọlé… ${percent}%`,
+          jaIntlNote: 'Tokenizer ìwé-atúmọ̀ (kuromoji) nìkan ló ń kó ìrísí Japanese jọ — pẹ̀lú Intl kò ní sí ìrísí tuntun'
+        },
+        tokenizer: {
+          label: 'Pínpín sí ọ̀rọ̀',
+          hintJa: 'Ìwé-atúmọ̀ kuromoji (~17 MB, a ó gbà á sílẹ̀ pẹ̀lú àkọlé Japanese àkọ́kọ́): ààlà ọ̀rọ̀ tó péye jù, furigana, ìrísí ọ̀rọ̀ Japanese. Intl wà nínú aṣàwákiri, kò nílò gbígbà sílẹ̀',
+          hintZh: 'Ìwé-atúmọ̀ pinyin-pro (~19 MB, a ó gbà á sílẹ̀ pẹ̀lú àkọlé Chinese àkọ́kọ́): pinyin lórí àwọn ọ̀rọ̀. Intl wà nínú aṣàwákiri, kò nílò gbígbà sílẹ̀',
+          dict: 'Ìwé-atúmọ̀',
+          intl: 'Intl (aṣàwákiri)'
+        },
+        reading: {
+          furigana: 'Furigana',
+          pinyin: 'Pinyin',
+          hint: 'Kíkà ní lẹ́tà kékeré lórí àwọn ọ̀rọ̀ àkọlé'
         }
       },
       llmApi: {
@@ -1162,7 +1185,8 @@ export const yo: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Ìṣàfilọ́lẹ̀ alágbèéká Slova',
         caption: 'Slova lórí fóònù pẹ̀lú',
-      }
+      },
+      saveTranslationError: (error) => `Kò ṣeé ṣe láti fi ìtumọ̀ pamọ́: ${error}`
     },
 
     sidePopup: {
@@ -1704,6 +1728,14 @@ export const yo: TranslationSchema = {
       neighbors: 'Àwọn apá aládùúgbò fún àyíká ọ̀rọ̀',
       neighborsHint: 'Iye àwọn apá aládùúgbò ní ẹ̀gbẹ́ kọ̀ọ̀kan tí a ó lò gẹ́gẹ́ bí àyíká ọ̀rọ̀ (ó nílò «Túmọ̀ pẹ̀lú àyíká ọ̀rọ̀»). 0 — kò sí àyíká ọ̀rọ̀.',
       segmentsTitle: 'Ìtúmọ̀ àwọn apá bí orin kò bá ní ìtúmọ̀',
+    },
+    modelToast: {
+      title: 'À ń gba àwòṣe ìtumọ̀ sílẹ̀',
+      body: 'Kò sí àwòṣe ìtumọ̀ àkọlé tó wọ́pọ̀ fún èdè méjì yìí, nítorí náà à ń gba àwòṣe aláìsí-lórí-ayélujára tó wúwo jù sílẹ̀. Ẹ̀ẹ̀kan ṣoṣo ni èyí ń ṣẹlẹ̀.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `Àwòṣe ${model}: ${percent}%`,
+      ready: (model) => `Àwòṣe ${model} ti ṣetán. Òun ni a fi ń túmọ̀ àwọn àkọlé.`,
+      failed: (errors) => `Kò ṣeé ṣe láti gba àwòṣe ìtumọ̀ sílẹ̀. ${errors}`
     }
   },
   translateFontSizePopup: {
@@ -1844,7 +1876,8 @@ export const yo: TranslationSchema = {
       inProgress: 'Ìtúmọ̀ ti ń lọ lọ́wọ́ tẹ́lẹ̀',
       unsupported: 'Ẹ̀rọ yìí kò ṣètìlẹ́yìn rẹ̀ (iOS 18+)',
       invalidParams: (msg) => `Àwọn ìpín àìtọ́: ${msg}`
-    }
+    },
+    engineLabel: 'Ẹ̀rọ ìtumọ̀:'
   },
   appOpenReminder: {
     channelName: 'Àwọn ìránnilétí',
@@ -2115,6 +2148,10 @@ export const yo: TranslationSchema = {
       freeHint: 'Lórí àwọn ojú-wẹ̀bù wọ̀nyí, o ń gba àwọn fáìlì ìwé sílẹ̀, lẹ́yìn náà o ń ṣí wọn pẹ̀lú Slova: «Ṣí pẹ̀lú» nínú àwọn ohun tí a gba sílẹ̀ tàbí bọ́tìnnì «Gba láti ẹ̀rọ» lókè.',
       openSiteA11y: (label) => `Ṣí ojú-wẹ̀bù ${label}`,
       publicDomainHint: 'Gbogbo àwọn wọ̀nyí jẹ́ ohun-ini gbogbogbò tàbí ìwé-àṣẹ ọ̀fẹ́; ọ̀nà — txt, epub. Lórí Open Library àti Internet Archive, ohun-ini gbogbogbò nìkan ni a lè gba sílẹ̀ — àwọn ìyókù fún iyalo nìkan ni.',
+      readPercent: (percent) => `A ti ka ${percent}%`,
+      continue: 'Tẹ̀síwájú',
+      continueA11y: (title) => `Tẹ̀síwájú láti ka ${title}`,
+      continuePercentA11y: (title, percent) => `Tẹ̀síwájú láti ka ${title}, a ti ka ${percent}%`
     },
     languagePicker: {
       rowA11y: (value) => `Èdè ọ̀rọ̀: ${value}`,
@@ -2744,6 +2781,7 @@ export const yo: TranslationSchema = {
       translateTitlesA11y: (label) => `Túmọ̀ orúkọ ìlànà: ${label}`,
       translateTitlesLabel: 'túmọ̀ àkọlé',
     },
+    emptyReply: '(òfo)'
   },
   connect: {
     tokenRejected: 'Kọ́kọ́rọ́ kò wúlò (bad token)',
@@ -2780,6 +2818,9 @@ export const yo: TranslationSchema = {
       howToShare: 'Bẹ́ẹ̀ ni a ń pín fídíò',
       close: 'Pa',
       loadingHint: 'Èyí yóò gba ìṣẹ́jú-ààyá díẹ̀',
+      videoWithSubtitles: 'Fídíò pẹ̀lú àkọlé',
+      changeLanguage: 'Yí èdè padà',
+      chooseLanguage: 'Yan èdè'
     },
     captcha: {
       title: 'Jẹ́ kí a mọ̀ pé o kò jẹ́ ẹ̀rọ (robot)',
@@ -3422,7 +3463,8 @@ export const yo: TranslationSchema = {
     explainTitle: 'Àlàyé (AI)',
     explainReloadA11y: 'Tún àlàyé béèrè',
     explainEmpty: 'Ṣofo fún ìgbà díẹ̀',
-    seekToMomentA11y: 'Lọ sí àkókò yìí nínú fídíò'
+    seekToMomentA11y: 'Lọ sí àkókò yìí nínú fídíò',
+    contextTranslationA11y: 'Ìtumọ̀ pẹ̀lú àyíká ọ̀rọ̀'
   },
   themeSwitcher: {
     dark: 'Àwọ̀ Òkùnkùn (Dark)',
@@ -3589,6 +3631,7 @@ export const yo: TranslationSchema = {
     unknown: 'Àṣìṣe àìmọ̀',
     retry: 'Dán wò lẹ́ẹ̀kan si',
     migrationFailed: 'Àṣìṣe ìgbé data lọ sípò mìíràn',
+    reload: 'Tún un gbé'
   },
   grammarPackErrors: {
     empty: 'Ọ̀rọ̀ ṣofo',
@@ -3638,7 +3681,12 @@ export const yo: TranslationSchema = {
     speakOriginal: 'Ka àkọlé náà sókè',
     speakTranslation: 'Ka ìtumọ̀ náà sókè',
     speakAiHint: 'Ka àlàyé AI náà sókè',
-    durationMs: 'Akoko ifihan ti itọkasi laisi ọrọ, ms'
+    durationMs: 'Akoko ifihan ti itọkasi laisi ọrọ, ms',
+    afterHint: 'Lẹ́yìn ìtọ́kasí',
+    afterHintClose: '✕ Pa á dé',
+    afterHintStudy: '‹ Kọ́ ọ',
+    afterHintKnow: 'Mo mọ̀ ọ́ ›',
+    afterHintA11y: (option) => `Lẹ́yìn ìtọ́kasí: ${option}`
   },
   reviewCard: {
     title: 'Àyẹ̀wò rẹ ń ran Slova lọ́wọ́ láti dàgbà',
@@ -3647,5 +3695,33 @@ export const yo: TranslationSchema = {
     later: 'Nígbà míì',
     laterA11y: 'Rán mi létí nígbà míì',
     never: 'Má ṣe fihàn mọ́',
+  },
+  examplesPage: {
+    loading: 'Àwọn àpẹẹrẹ ń wọlé…',
+    empty: 'Kò sí àpẹẹrẹ',
+    emptyFor: (word) => `fún “${word}”`,
+    swipeHint: '↕ fà á'
+  },
+  mediaReading: {
+    noMedia: 'A kò yan mídíà kankan.',
+    toFilters: 'Sí àwọn àlẹ̀mọ́',
+    noText: 'A kò yan ọ̀rọ̀ kankan.',
+    chooseText: 'Jọ̀wọ́ yan ọ̀rọ̀ kan ní ojú-ìwé àwọn àlẹ̀mọ́.',
+    goToFilters: 'Lọ sí àwọn àlẹ̀mọ́',
+    bookInfo: (book, edition) => `Ìwé ${book}, Ẹ̀dà: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Àwòṣe ìtumọ̀: ${model}`,
+    enginePreparing: (model) => `Àwòṣe “${model}” ń múra sílẹ̀ fún iṣẹ́ báyìí: ó ń wọlé tàbí ó ń bẹ̀rẹ̀ nínú ìrántí ẹ̀rọ. Kò sí ìpín-ọgọ́rùn-ún pàtó níbí — “ó ń lọ” tàbí “ó ti parí” nìkan ni a mọ̀, ìdí nìyí tí òbìrí fi ń yí nìkan. Nígbà tí ó bá pòórá, àwòṣe ti ṣetán, ìtumọ̀ yóò sì lọ láìdúró. A nílò àwòṣe náà láti túmọ̀ láìsí ayélujára.`,
+    engineDownloading: (model) => `Àwọn fáìlì àwòṣe “${model}” ń wọ inú ẹ̀rọ kí o lè túmọ̀ láìsí ayélujára. Ìpín-ọgọ́rùn-ún náà jẹ́ òótọ́ (iye tí ó ti wọlé) ó sì ń yí padà ní gbogbo ìṣẹ́jú-àáyá 2.`,
+    lemasTitle: 'Àwọn gbòǹgbò ọ̀rọ̀',
+    lemasText: 'À ń pèsè àkójọ gbòǹgbò ọ̀rọ̀ (ìrísí ìpìlẹ̀ àwọn ọ̀rọ̀). Pẹ̀lú rẹ̀, àwọn ìrísí oríṣiríṣi ọ̀rọ̀ kan máa ń di ọ̀kan, àwọn káàdì àti ìwé-atúmọ̀ sì ń ṣiṣẹ́ dáadáa. Ìpín-ọgọ́rùn-ún náà jẹ́ òótọ́ ó sì ń yí padà ní gbogbo ìṣẹ́jú-àáyá 2.',
+    dictTitle: 'Ìwé-atúmọ̀',
+    dictJa: 'Ìwé-atúmọ̀ fún pínpín ọ̀rọ̀ Japanese sí ọ̀rọ̀ ń wọlé: láìsí rẹ̀, a kò lè pín àwọn àkọlé èdè yìí sí ọ̀rọ̀ ọ̀tọ̀ọ̀tọ̀.',
+    dictZh: 'Ìwé-atúmọ̀ fún pínpín ọ̀rọ̀ Chinese sí ọ̀rọ̀ ń wọlé: láìsí rẹ̀, a kò lè pín àwọn àkọlé èdè yìí sí ọ̀rọ̀ ọ̀tọ̀ọ̀tọ̀.',
+    dictOther: 'Ìwé-atúmọ̀ fún pínpín ọ̀rọ̀ sí ọ̀rọ̀ kọ̀ọ̀kan ń wọlé: láìsí rẹ̀, a kò lè pín àwọn àkọlé èdè yìí sí ọ̀rọ̀ ọ̀tọ̀ọ̀tọ̀.',
+    sizeUnknown: 'A kò tíì mọ ìwọ̀n rẹ̀, nítorí náà kò sí ìpín-ọgọ́rùn-ún.',
+    percentReal: 'Ìpín-ọgọ́rùn-ún náà jẹ́ òótọ́ ó sì ń yí padà ní gbogbo ìṣẹ́jú-àáyá 2.',
+    showExplanationA11y: 'Fi àlàyé hàn'
   }
 }

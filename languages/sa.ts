@@ -86,7 +86,10 @@ export const sa: TranslationSchema = {
     translationLanguageLabel: 'अनुवादभाषा (अहं ज्ञातुं शक्नोमि इति भाषा)',
     downloadingModel: 'नमुनायाः डाउनलोडः...',
     downloadingModelPercent: (percent) => `नमुनायाः डाउनलोडः... ${percent}%`,
-    swapLanguagesA11y: 'भाषायाः विनिमयः कुरुत'
+    swapLanguagesA11y: 'भाषायाः विनिमयः कुरुत',
+    learningLanguageSection: 'अहं यत् भाषां शिक्षयामि (अध्ययनभाषा)',
+    translationLanguageSection: 'मम ज्ञातं भाषा (अनुवादभाषा)',
+    translationModelLoading: 'अनुवादस्य प्रतिरूपं लोडं करोति'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const sa: TranslationSchema = {
         blurTranslation: {
           label: 'अनुवादित उपशीर्षकान् अप्राप्य कुरुत',
           hint: 'अनुवादितपाठः अस्पष्टः भवति यदा तु तस्मिन् क्लिकं न करोति'
+        },
+        lemmatization: {
+          label: 'लिम्माकरणम्',
+          hint: 'एकवचनस्य रूपं (रन्, रन्, रन्): पप्-अपः दर्शयति किमर्थं बहुवचनम् अस्ति, तथा च सर्वान् चैककृतान् रूपान् रक्षति',
+          unavailable: 'शब्दरूपाणि इदानीं केवलं आङ्ग्लभाषायां, जपानीभाषायां च उपलभ्यन्ते',
+          loadFailed: 'शब्दरूपाणि लोडं कर्तुं न शक्यते — पुनः प्रयच्छतु',
+          loading: (percent) => `शब्दरूपाणि लोडयति... ${percent}%`,
+          jaIntlNote: 'जापानीशब्दाः केवलम् शब्दकोशस्य टोकनीकरणेन (कुरोमोजी) — सङ्कलनं कुर्वन्ति'
+        },
+        tokenizer: {
+          label: 'शब्दविभाजनम्',
+          hintJa: 'कुरोमोजी शब्दकोशः (~१७ मेगाबाइटः, प्रथमं जपानी उपशीर्षकं सहितं डाउनलोडं कृतम्): अधिकं सटीकं शब्दसीमा, फुरिगाना तथा जपानी शब्दरूपाणि। Intl ब्राउजरमध्ये निर्मितम् अस्ति अतः डाउनलोडस्य आवश्यकता नास्ति',
+          hintZh: 'पिनयिन-प्रो शब्दकोशः (~१९ मेगाबाइटः, प्रथमं चीनी उपशीर्षकं सहितं डाउनलोडं कृतम्): पिनयिन शब्दानां उपरि। Intl ब्राउजरमध्ये निर्मितम् अस्ति अतः डाउनलोडस्य आवश्यकता नास्ति',
+          dict: 'शब्दकोशः',
+          intl: 'intl (ब्राउजर)'
+        },
+        reading: {
+          furigana: 'फुरगाना',
+          pinyin: 'पिनयिन',
+          hint: 'उपशीर्षकशब्देन उपरि लघुलिपिः पठ्यते'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const sa: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova मोबाइल अनुप्रयोग',
         caption: 'Slova तव दूरभाषम् अपि',
-      }
+      },
+      saveTranslationError: (error) => `अनुवादं सहेतुं नाशक्यः ${error}`
     },
     sidePopup: {
       subtitlesWords: 'उपशीर्षकशब्दः',
@@ -1697,6 +1721,14 @@ export const sa: TranslationSchema = {
       neighbors: 'संबन्धार्थम् समीपवर्गः',
       neighborsHint: 'प्रत्येकपार्श्वे कति आसन्नभागः प्रासङ्गिकरूपेण प्रयुक्ताः सन्ति ("प्रसङ्गिकरूपेण अनुवादः" इत्यस्य आवश्यकता अस्ति) । 0  न संबन्धः।',
       segmentsTitle: 'अनुभागस्य अनुवादः यदा ट्रैकस्य अनुवादः न भवति',
+    },
+    modelToast: {
+      title: 'अनुवादस्य नमुना डाउनलोडं करोति',
+      body: 'अस्मिन् भाषाद्वये उपशीर्षकानुवादस्य मानकीकरणं न भवति, अतः एकं अधिकम् अप्राप्यरूपं डाउनलोडं क्रियते। एवम् एकवारम् एव भवति।',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `प्रतिरूपः ${model}: ${percent}%`,
+      ready: (model) => `${model}मॉडेलः सज्जः अस्ति। उपशीर्षकं तेन सह अनुवादितम् अस्ति ।`,
+      failed: (errors) => `अनुवादस्य प्रतिरूपं डाउनलोडं कर्तुं न शक्यते. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const sa: TranslationSchema = {
       inProgress: 'अनुवादः प्रारब्धः अस्ति',
       unsupported: 'अस्मिन् उपकरणे न समर्थितः (iOS 18+)',
       invalidParams: (msg) => `अमान्य परिमितिः ${msg}`
-    }
+    },
+    engineLabel: 'अनुवादयन्त्रः'
   },
   appOpenReminder: {
     channelName: 'अनुस्मारकाः',
@@ -2116,6 +2149,10 @@ export const sa: TranslationSchema = {
       freeHint: 'एतेषु स्थलेषु भवता पुस्तकस्य फाईलः अपलोडः भवति, अनन्तरं सः Slova: Open with in downloads अथवा Download from device उपरि स्थिते बटनेन अपलोडः भवति ।',
       openSiteA11y: (label) => `खुला साइट ${label}`,
       publicDomainHint: 'एतानि सर्वाणि पब्लिक डोमेन्स् (public domain) अथवा मुक्तलिसेन्स् (free licenses) इति रूपेण (formats)  txt, epub. ओपेन लाइब्रेरी (Open Library) तथा इन्टरनेट आर्काइभ (Internet Archive) इत्यत्र केवलम् सार्वजनिक-क्षेत्रम् (Public Domain) इत्यस्य पुस्तकानां डाउनलोडम् (Download) च उपलब्धम् अस्ति ।',
+      readPercent: (percent) => `${percent}% पठितम्`,
+      continue: 'अग्रे गच्छतु',
+      continueA11y: (title) => `Continue reading ${title}`,
+      continuePercentA11y: (title, percent) => `Continue reading ${title}, ${percent}% पठितम्`
     },
     languagePicker: {
       rowA11y: (value) => `पाठभाषाः ${value}`,
@@ -2745,6 +2782,7 @@ export const sa: TranslationSchema = {
       translateTitlesA11y: (label) => `नियमानाम् अनुवादः ${label}`,
       translateTitlesLabel: 'नामानां अनुवादं कुरुत',
     },
+    emptyReply: '(खाली)'
   },
   connect: {
     tokenRejected: 'टोकनम् अनुकूलं नास्ति',
@@ -2781,6 +2819,9 @@ export const sa: TranslationSchema = {
       howToShare: 'विडियों कियत् प्रकारेण शेयर करणीयम् ?',
       close: 'समीपम्',
       loadingHint: 'अयं किञ्चित् क्षणं लभते',
+      videoWithSubtitles: 'उपशीर्षकं युक्तं दृश्यम्',
+      changeLanguage: 'भाषां परिवर्तय',
+      chooseLanguage: 'भाषां चयनं कुरुत'
     },
     captcha: {
       title: 'भवद् भवान् रोबोटः न अस्ति इति पुष्टिं कुरुत',
@@ -3423,7 +3464,8 @@ export const sa: TranslationSchema = {
     explainTitle: 'स्पष्टीकरणम् (AI)',
     explainReloadA11y: 'पुनः स्पष्टीकरणं निवेदयतु',
     explainEmpty: 'इदानीं रिक्तम् अस्ति',
-    seekToMomentA11y: 'अत्र विडियोः क्षणम् प्रविशतु'
+    seekToMomentA11y: 'अत्र विडियोः क्षणम् प्रविशतु',
+    contextTranslationA11y: 'अनुवादेन सह अनुवाद'
   },
   themeSwitcher: {
     dark: 'डार्क थीमः',
@@ -3590,6 +3632,7 @@ export const sa: TranslationSchema = {
     unknown: 'अज्ञात त्रुटि',
     retry: 'पुनः प्रयत्नं कुरुत',
     migrationFailed: 'प्रवासत्रुटिः',
+    reload: 'पुनः लोडं कुरुत'
   },
   grammarPackErrors: {
     empty: 'रिक्तपाठः',
@@ -3639,7 +3682,12 @@ export const sa: TranslationSchema = {
     speakOriginal: 'मूलम् उच्चैः पठेत्',
     speakTranslation: 'अनुवादं उच्चीकृत्य पठतु',
     speakAiHint: 'कृत्रिम बुद्धिमत्तायाः संकेतं उच्चैः पाठयतु',
-    durationMs: 'Hint प्रदर्शन समय भाषण के बिना, ms'
+    durationMs: 'Hint प्रदर्शन समय भाषण के बिना, ms',
+    afterHint: 'इन्द्रियाणां पश्चात्',
+    afterHintClose: '✕ समीपे',
+    afterHintStudy: '‹ सीखो',
+    afterHintKnow: 'अहं जानामि',
+    afterHintA11y: (option) => `इन्द्रियाणां पश्चात् ${option}`
   },
   reviewCard: {
     title: 'भवतः समीक्षणेन Slova वृद्धिः भवति',
@@ -3648,5 +3696,33 @@ export const sa: TranslationSchema = {
     later: 'पश्चात्',
     laterA11y: 'तदनन्तरं मम स्मरणं कुरुत',
     never: 'न पुनः दर्शनीयम्'
+  },
+  examplesPage: {
+    loading: 'उदाहरणानि लोडयति...',
+    empty: 'न किञ्चित् उदाहरणम्',
+    emptyFor: (word) => `${word} कृते`,
+    swipeHint: '↕ स्वाइप'
+  },
+  mediaReading: {
+    noMedia: 'न किञ्चिदपि माध्यमं चयनितम् ।',
+    toFilters: 'फिल्टर्स्',
+    noText: 'न पाठः चयनितः।',
+    chooseText: 'कृपया फिल्टर्स् पृष्ठात् पाठं चयनं कुरुत।',
+    goToFilters: 'फिल्टर्स् मध्ये गच्छतु',
+    bookInfo: (book, edition) => `पुस्तकम् ${book}, संस्करणः ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `अनुवादे नमुनाः ${model}`,
+    enginePreparing: (model) => `${model}-मॉडेलः तत्परः भवति, यन्त्रस्य स्मृतेः डाउनलोडं करोति अथवा आरम्भं करोति। अत्र कस्यापि सटीकः प्रतिशतः नास्ति — केवलम् "प्रगतेः" अथवा "कृतेः" इति ज्ञायते, अतः वृत्तं केवलम् घूर्णते । यदा सः विलुप्तः भवति, तदा प्रतिरूपं तत्परं भवति, अनुवादः च विरामं विना चलति। ईन्टरनेटः विना अनुवादं कर्तुं अस्य मॉडेलस्य आवश्यकता अस्ति ।`,
+    engineDownloading: (model) => `${model} इत्यस्य मोडलस्य फाईलानि यन्त्रस्य उपरि लोडयन्ति अतः भवन्तः इन्टरनेटं विना अनुवादं कर्तुं शक्नुवन्ति। प्रतिशतं वास्तविकम् अस्ति (किमर्थं डाउनलोडं कृतम् अस्ति) एवं प्रति २ सेकेण्डं अद्यतनं भवति ।`,
+    lemasTitle: 'लिम्स्',
+    lemasText: '\'लेम्मा डाटाबेस\' (शब्दानां मूलरूपं) निर्माणाधीनम् अस्ति । तस्मात् एका शब्दस्य विभिन् न रूपाणि (भवन् , आसन् , भवन्) एकं रूपं कृत्स्नं कुर्वन्ति, अतः कार्डस् च शब्दकोशः च उचितं कार्यं कुर्वन्ति । प्रतिशतं वास्तविकं भवति तथा प्रति द्विसकं अद्यतनं भवति।',
+    dictTitle: 'शब्दकोशः',
+    dictJa: 'जापानीभाषायाः पाठस्य शब्दानां विभक्तिं कर्त्तुम् एकं शब्दकोशम् अधुना डाउनलोडं क्रियते: तेन विना, अस्य भाषायाः उपशीर्षकं पृथक् शब्दानां विभक्तिं कर्त्तुं न शक्यते ।',
+    dictZh: 'अनेन विना चिनीभाषायाः उपशीर्षकाः पृथक्पृथक् शब्दाः न भवितुं शक्नुवन्ति।',
+    dictOther: 'अधोलिखितेषु भाषासु उपशीर्षकेषु शब्दानां विभक्तिः न सम्भवति।',
+    sizeUnknown: 'आकारः अद्यापि ज्ञातः न भवति, अतः प्रतिशतं न भवति।',
+    percentReal: 'प्रतिशतं वास्तविकं भवति तथा प्रति द्विसकं अद्यतनं भवति।',
+    showExplanationA11y: 'व्याख्यां दर्शयतु'
   }
 }

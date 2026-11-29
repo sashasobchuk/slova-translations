@@ -86,7 +86,10 @@ export const sv: TranslationSchema = {
     translationLanguageLabel: 'Översättningsspråk (språket jag kan)',
     downloadingModel: 'Laddar ner modell…',
     downloadingModelPercent: (percent) => `Laddar ner modell… ${percent} %`,
-    swapLanguagesA11y: 'Byt språk'
+    swapLanguagesA11y: 'Byt språk',
+    learningLanguageSection: 'Språket jag lär mig (studiespråk)',
+    translationLanguageSection: 'Språket jag kan (översättningsspråk)',
+    translationModelLoading: 'Översättningsmodellen läses in'
   },
 
   menu: {
@@ -1118,6 +1121,26 @@ export const sv: TranslationSchema = {
         blurTranslation: {
           label: 'Blur översatta undertexter',
           hint: 'Den översatta texten är suddig tills du klickar på den'
+        },
+        lemmatization: {
+          label: 'Lemmatisering',
+          hint: 'Former av ett ord (run, runs, running): popupen visar hur många det finns, och vid sparande sparas alla markerade former',
+          unavailable: 'Ordformer finns hittills bara för engelska och japanska',
+          loadFailed: 'Det gick inte att läsa in ordformerna — försök igen',
+          loading: (percent) => `Läser in ordformer… ${percent}%`,
+          jaIntlNote: 'Japanska former samlas bara av ordbokstokeniseraren (kuromoji) — med Intl tillkommer inga nya former'
+        },
+        tokenizer: {
+          label: 'Orduppdelning',
+          hintJa: 'Ordboken kuromoji (~17 MB, laddas ner med de första japanska undertexterna): exaktare ordgränser, furigana, japanska ordformer. Intl är inbyggt i webbläsaren, utan nedladdning',
+          hintZh: 'Ordboken pinyin-pro (~19 MB, laddas ner med de första kinesiska undertexterna): pinyin ovanför orden. Intl är inbyggt i webbläsaren, utan nedladdning',
+          dict: 'Ordbok',
+          intl: 'Intl (webbläsare)'
+        },
+        reading: {
+          furigana: 'Furigana',
+          pinyin: 'Pinyin',
+          hint: 'Uttalet med liten text ovanför orden i undertexterna'
         }
       },
       llmApi: {
@@ -1162,7 +1185,8 @@ export const sv: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova mobilapp',
         caption: 'Slova även i telefonen',
-      }
+      },
+      saveTranslationError: (error) => `Det gick inte att spara översättningen: ${error}`
     },
 
     sidePopup: {
@@ -1704,6 +1728,14 @@ export const sv: TranslationSchema = {
       neighbors: 'Närliggande segment för kontext',
       neighborsHint: 'Hur många närliggande segment på varje sida som används som kontext (kräver «Översätt med kontext»). 0 — ingen kontext.',
       segmentsTitle: 'Segmentöversättning om spåret saknar översättning',
+    },
+    modelToast: {
+      title: 'Laddar ner en översättningsmodell',
+      body: 'Det finns ingen standardmodell för översättning av undertexter för det här språkparet, därför laddas en tyngre offlinemodell ner. Det sker bara en gång.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `Modell ${model}: ${percent}%`,
+      ready: (model) => `Modellen ${model} är klar. Undertexterna översätts med den.`,
+      failed: (errors) => `Det gick inte att ladda ner översättningsmodellen. ${errors}`
     }
   },
   translateFontSizePopup: {
@@ -1844,7 +1876,8 @@ export const sv: TranslationSchema = {
       inProgress: 'Översättningen pågår redan',
       unsupported: 'Stöds inte på den här enheten (iOS 18+)',
       invalidParams: (msg) => `Ogiltiga parametrar: ${msg}`
-    }
+    },
+    engineLabel: 'Översättningsmotor:'
   },
   appOpenReminder: {
     channelName: 'Påminnelser',
@@ -2115,6 +2148,10 @@ export const sv: TranslationSchema = {
       freeHint: 'På dessa sidor laddar du ner bokfilen, sedan öppnar du den via Slova: "Öppna med" i nedladdningar eller knappen "Ladda ner från enhet" ovan.',
       openSiteA11y: (label) => `Öppna webbplatsen ${label}`,
       publicDomainHint: 'Allt detta är public domain eller fri licens; format — txt, epub. På Open Library och Internet Archive är bara public domain tillgänglig; resten är endast hyra.',
+      readPercent: (percent) => `${percent}% läst`,
+      continue: 'Fortsätt',
+      continueA11y: (title) => `Fortsätt läsa ${title}`,
+      continuePercentA11y: (title, percent) => `Fortsätt läsa ${title}, ${percent}% läst`
     },
     languagePicker: {
       rowA11y: (value) => `Textens språk: ${value}`,
@@ -2744,6 +2781,7 @@ export const sv: TranslationSchema = {
       translateTitlesA11y: (label) => `Översättning av regelnamn: ${label}`,
       translateTitlesLabel: 'översätt namn',
     },
+    emptyReply: '(tomt)'
   },
   connect: {
     tokenRejected: 'Ogiltig Token',
@@ -2780,6 +2818,9 @@ export const sv: TranslationSchema = {
       howToShare: 'Hur man delar video',
       close: 'Stäng',
       loadingHint: 'Detta tar några sekunder',
+      videoWithSubtitles: 'Video med undertexter',
+      changeLanguage: 'Byt språk',
+      chooseLanguage: 'Välj språk'
     },
     captcha: {
       title: 'Bekräfta att du inte är en bot',
@@ -3422,7 +3463,8 @@ export const sv: TranslationSchema = {
     explainTitle: 'Förklaring (AI)',
     explainReloadA11y: 'Ladda om Förklaring',
     explainEmpty: 'Tom för nu',
-    seekToMomentA11y: 'Gå till det här ögonblicket i videon'
+    seekToMomentA11y: 'Gå till det här ögonblicket i videon',
+    contextTranslationA11y: 'Översättning med sammanhang'
   },
   themeSwitcher: {
     dark: 'Mörkt Tema',
@@ -3589,6 +3631,7 @@ export const sv: TranslationSchema = {
     unknown: 'Okänt Fel',
     retry: 'Försök Igen',
     migrationFailed: 'Migreringsfel',
+    reload: 'Ladda om'
   },
   grammarPackErrors: {
     empty: 'Tom Text',
@@ -3638,7 +3681,12 @@ export const sv: TranslationSchema = {
     speakOriginal: 'Läs originalet högt',
     speakTranslation: 'Läs översättningen högt',
     speakAiHint: 'Läs AI-hintet högt',
-    durationMs: 'Hint visningstid utan tal, ms'
+    durationMs: 'Hint visningstid utan tal, ms',
+    afterHint: 'Efter tipset',
+    afterHintClose: '✕ Stäng',
+    afterHintStudy: '‹ Lär dig',
+    afterHintKnow: 'Kan det ›',
+    afterHintA11y: (option) => `Efter tipset: ${option}`
   },
   reviewCard: {
     title: 'Ditt omdöme hjälper Slova att växa',
@@ -3647,5 +3695,33 @@ export const sv: TranslationSchema = {
     later: 'Senare',
     laterA11y: 'Påminn mig senare',
     never: 'Visa inte igen',
+  },
+  examplesPage: {
+    loading: 'Läser in exempel…',
+    empty: 'Inga exempel',
+    emptyFor: (word) => `för ”${word}”`,
+    swipeHint: '↕ svep'
+  },
+  mediaReading: {
+    noMedia: 'Inget medium valt.',
+    toFilters: 'Till filtren',
+    noText: 'Ingen text vald.',
+    chooseText: 'Välj en text på filtersidan.',
+    goToFilters: 'Gå till filtren',
+    bookInfo: (book, edition) => `Bok ${book}, Utgåva: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Översättningsmodell: ${model}`,
+    enginePreparing: (model) => `Modellen ”${model}” förbereds nu: den laddas ner eller startas i enhetens minne. Här finns ingen exakt procent — bara ”pågår” eller ”klar” är känt, därför snurrar cirkeln bara. När den försvinner är modellen klar och översättningen går utan pauser. Modellen behövs för att översätta utan internet.`,
+    engineDownloading: (model) => `Filerna för modellen ”${model}” laddas ner till enheten för att översätta utan internet. Procenten är verklig (hur mycket som redan laddats ner) och uppdateras varannan sekund.`,
+    lemasTitle: 'Lemman',
+    lemasText: 'Lemmadatabasen (grundformer av ord) förbereds. Med den slås olika former av ett ord (var, blir, är) ihop till en, och kort och ordbok fungerar korrekt. Procenten är verklig och uppdateras varannan sekund.',
+    dictTitle: 'Ordbok',
+    dictJa: 'En ordbok för att dela upp japansk text i ord laddas ner: utan den kan undertexter på det här språket inte delas upp i enskilda ord.',
+    dictZh: 'En ordbok för att dela upp kinesisk text i ord laddas ner: utan den kan undertexter på det här språket inte delas upp i enskilda ord.',
+    dictOther: 'En ordbok för att dela upp text i ord laddas ner: utan den kan undertexter på det här språket inte delas upp i enskilda ord.',
+    sizeUnknown: 'Storleken är inte känd än, därför finns ingen procent.',
+    percentReal: 'Procenten är verklig och uppdateras varannan sekund.',
+    showExplanationA11y: 'Visa förklaring'
   }
 }

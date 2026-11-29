@@ -86,7 +86,10 @@ export const ks: TranslationSchema = {
     translationLanguageLabel: 'ترجمُک زبأنی (مےٚ چُھ زانان زبٲنی)',
     downloadingModel: 'ماڈل ڈاؤن لوڈ...',
     downloadingModelPercent: (percent) => `ماڈل ڈاؤن لوڈ... ${percent}%`,
-    swapLanguagesA11y: 'زبٲنۍ تبدیٖل کٔرو'
+    swapLanguagesA11y: 'زبٲنۍ تبدیٖل کٔرو',
+    learningLanguageSection: 'زبٲنۍ یِم مےٚ زبٲنۍ (مطالعہٕ زبٲنۍ)',
+    translationLanguageSection: 'زبٲنۍ یِم مےٚ زانٛہہ (ترجمہٕ زبٲنۍ)',
+    translationModelLoading: 'ترجمہ ماڈل چُھ لوڈ گژھان'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const ks: TranslationSchema = {
         blurTranslation: {
           label: 'ترجمہ ذیلی عنوان چُھ مسخ کران',
           hint: 'ترجمہ کرنہٕ آمُت متن چُھ امہٕ وقتہٕ تام غٲر واضح گژھان یوتام نہٕ توہیہ یہٕ کٔرِتھ'
+        },
+        lemmatization: {
+          label: 'لیمٹائزیشن',
+          hint: 'اکھ لفظچ شکلہٕ (رن، رن، رن): پاپ اپ چُھ ہاوان کیہہ چِھ، تہٕ محفوظ کرُن چُھ تمام چیک شدہ شکلہٕ تھاوان',
+          unavailable: 'ورڈ فارم چِھ صرف انگریزی تہٕ جاپانی خٲطرٕہ دستیاب',
+          loadFailed: 'ورڈ فارم — لوڈ کر نہٕ یِتھ',
+          loading: (percent) => `لفظن ہنز شکلہٕ لوڈ کرُن... ${percent}%`,
+          jaIntlNote: 'جاپانی لفظن ہنز شکلہٕ چِھ صرف ڈکشنری ٹوکنائزر (کوروماجی) کہِ ذریعہِ جمع کرنہٕ یوان — Intl سٕتۍ چِھ نہٕ نٲئی شکلہٕ دنہٕ یوان'
+        },
+        tokenizer: {
+          label: 'لفظن ہنز تقسیم',
+          hintJa: 'Kuromoji ڈکشنری (~17 MB، گوڑنک جاپانی سب ٹائٹلزس سۭتۍ ڈاؤن لوڈ): زیادٕ درست لفظ حدود، furigana تہٕ جاپانی لفظک شکلہٕ۔ intl چُھ براؤزرس منز بناونہٕ آمُت تہٕ اتھ چُھ نہٕ ڈاؤن لوڈ کرنٕچ ضرورت',
+          hintZh: 'پنین پرو ڈکشنری (~19 ایم بی، گوڑنک چینی سب ٹائٹلزس سۭتۍ ڈاؤن لوڈ آمت کرنہٕ): پنین چُھ الفاظن پیٹھ۔ intl چُھ براؤزرس منز بناونہٕ آمُت تہٕ اتھ چُھ نہٕ ڈاؤن لوڈ کرنٕچ ضرورت',
+          dict: 'ڈکشنری',
+          intl: 'Intl (براؤزر)'
+        },
+        reading: {
+          furigana: 'فوریگانا',
+          pinyin: 'پینیٖن',
+          hint: 'سب ٹائٹل کہِ لفظن ہنزِ پیٹھہٕ چُھ لکٕٹۍ لکٕٹۍ متن'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const ks: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova موبایِل اپلیکیشن',
         caption: 'Slova توہہِ فونہس پیٹھ تہِ چُھہ',
-      }
+      },
+      saveTranslationError: (error) => `ترجمہ بچاونس منز چُھ ناکام: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'ذیلی عنوانہٕ لفظ:',
@@ -1697,6 +1721,14 @@ export const ks: TranslationSchema = {
       neighbors: 'سیاق و سباق خاطرٕ ہمسایہٕ طبقہٕ',
       neighborsHint: 'ہر کُنہِ طرفہٕ کیتیاہ ہمسایہٕ طبقہٕ چِھ سیاق و سباق کہِ طورس پیٹھ استعمال گژھان ("سیاق و سباقس سٕتۍ ترجمہٕ کرُن چُھ درکار") ۔ 0  کانٛہہ تہِ سیاق و سباق نہٕ',
       segmentsTitle: 'ٹریکس منٛز ترجمہٕ ییلہٕ نہٕ ٹریکس منٛز کہہ ترجمہٕ آسہٕ',
+    },
+    modelToast: {
+      title: 'ترجمہٕ کِس اکھ ماڈلس ڈاؤن لوڈ کَرُن',
+      body: 'اتھ زبانہِ ہندِ جوڑٕ خٲطرٕہ چُھ نہٕ کنٛہہ معیٲری سب ٹائٹل ترجمہٕ ماڈل کینٛہہ، توٲی چُھ اکھ بوڑ آف لائن ماڈل ڈاؤن لوڈ یوان کرنہٕ۔ یہٕ چُھ سیٛو یُس زینون ثابت یژھ کرن۔',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `ماڈل ${model}: ${percent}٪`,
+      ready: (model) => `${model} ماڈل چُھ تیار۔ ذیلی عنوان چِھ یِمو سۭتۍ ترجمہٕ گژھان۔`,
+      failed: (errors) => `ترجمُک ماڈل ہیکہِ نہٕ ڈاؤن لوڈ کٔرِتھ۔ ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const ks: TranslationSchema = {
       inProgress: 'ترجمہ کار چھِ از تام جٲری',
       unsupported: 'اتھ ڈیوائسس پیٹھ چھنہ سپورٹ کرنہٕ آمت (iOS 18+)',
       invalidParams: (msg) => `غلط پیرامیٹرز: ${msg}`
-    }
+    },
+    engineLabel: 'ترجمہ انجن:'
   },
   appOpenReminder: {
     channelName: 'یاد دہانیہٕ',
@@ -2116,6 +2149,10 @@ export const ks: TranslationSchema = {
       freeHint: 'یمن سایٹہٕ پیٹھ چھِ توہیہ کتابہٕ ڈاؤن لوڈ کران، پَتہٕ چھِ توہیہ Slova: Open with in downloads یا Download from device بٹنہٕ ذٔریع کھولان۔',
       openSiteA11y: (label) => `کھُلہٕ صفہٕ ${label}`,
       publicDomainHint: 'یہٕ چُھ تمام پبلک ڈومین یا آزاد لائسنس؛ فارمیٹس  txt، epub۔ اوپن لائبریری تہٕ انٹرنیٹ آرکائیو چھ صرف ڈاؤن لوڈ خٲطرٕ عوٲمی ڈومین پیش کران  باقٕے کتابہٕ چھ صرف کرایہ خٲطرٕ دستیاب۔',
+      readPercent: (percent) => `${percent}٪ چُھ پڑھیے`,
+      continue: 'جٲری چُھ',
+      continueA11y: (title) => `${title} جَرمَن جَرمَن`,
+      continuePercentA11y: (title, percent) => `Continue reading ${title}, ${percent}% چُھ پڑان`
     },
     languagePicker: {
       rowA11y: (value) => `ٹیکسٹ زبان: ${value}`,
@@ -2745,6 +2782,7 @@ export const ks: TranslationSchema = {
       translateTitlesA11y: (label) => `قواعدک ناوک ترجمہٕ: ${label}`,
       translateTitlesLabel: 'ناون ترجمہ کرُن',
     },
+    emptyReply: '(خالی) چُھ'
   },
   connect: {
     tokenRejected: 'ٹوکن چُھ نْہ فٹ',
@@ -2781,6 +2819,9 @@ export const ks: TranslationSchema = {
       howToShare: 'ویڈیوہِ کِتھٕ کٔنی چھِ بَناونہٕ یوان؟',
       close: 'بند چِھ گژھان',
       loadingHint: 'یہ چھُ اَکھ لۄکُٹ اؠڑِٹ',
+      videoWithSubtitles: 'ویڈیو ذیلی عنوانس سٕتۍ',
+      changeLanguage: 'زبٲنۍ تبدیٖل کرنہٕ',
+      chooseLanguage: 'زبٲنۍ منتخب کٔرو'
     },
     captcha: {
       title: 'تصدیق کرُن زِ توہہ چُھنہ روبوٹ',
@@ -3423,7 +3464,8 @@ export const ks: TranslationSchema = {
     explainTitle: 'وضاحت (AI)',
     explainReloadA11y: 'وضاحتہٕ خٲطرٕ کٔرِو دوبارہ درخواست',
     explainEmpty: 'از تام چھَن ہتھ پیٹھی',
-    seekToMomentA11y: 'وِڈیوہس منز چِھ'
+    seekToMomentA11y: 'وِڈیوہس منز چِھ',
+    contextTranslationA11y: 'ترجمہ کرنہٕ آمُت'
   },
   themeSwitcher: {
     dark: 'ڈارک تھیم',
@@ -3590,6 +3632,7 @@ export const ks: TranslationSchema = {
     unknown: 'نامعلوم چُھ غلط',
     retry: 'دوبارہ کوشش کریں',
     migrationFailed: 'ہجرتچ غلطی',
+    reload: 'دوبارٕ لوڈ کرُن'
   },
   grammarPackErrors: {
     empty: 'خالی متن',
@@ -3639,7 +3682,12 @@ export const ks: TranslationSchema = {
     speakOriginal: 'اصلی متن بڑی آواز سے پڑھیے',
     speakTranslation: 'ترجمہ کرُن لوٗکھ',
     speakAiHint: 'اے آۓ یُک اشارہ بوزِتھ پڑھیو',
-    durationMs: 'Hint ڈسپلے وقت بغیر تقریر، ms'
+    durationMs: 'Hint ڈسپلے وقت بغیر تقریر، ms',
+    afterHint: 'اشارٕ پتہٕ',
+    afterHintClose: '✕ بند چُھ گژھان',
+    afterHintStudy: '‹ ہیچھنہٕ آمُت',
+    afterHintKnow: 'میہ چِھ کینٛہہ زانان۔"',
+    afterHintA11y: (option) => `اشارٕ پتہٕ: ${option}`
   },
   reviewCard: {
     title: 'توہہ ہکو بَحَژ کَرنہٕ آمُت Slova',
@@ -3648,5 +3696,33 @@ export const ks: TranslationSchema = {
     later: 'پتہٕ ہاوِ کانہہ نورُک',
     laterA11y: 'مےٚ پونٛس بہ یاد',
     never: 'کٔرِتھ لُطف تُلنٔچ کُوشِش'
+  },
+  examplesPage: {
+    loading: 'مثالہٕ پورٕ کرُن...',
+    empty: 'مثالہٕ چِھ نہٕ',
+    emptyFor: (word) => `${word} خٲطرٕ`,
+    swipeHint: '↕ سوائپ کٔرِتھ'
+  },
+  mediaReading: {
+    noMedia: 'میڈیم چُھنہ منتخب آمت کرنہٕ۔',
+    toFilters: 'فلٹرس پیٹھ',
+    noText: 'کانہہ متن چُھنہ منتخب آمُت کرنہٕ۔',
+    chooseText: 'مہربٲنی کٔرِتھ چِھ توہیہ اکھ متن فلٹر صفحس پیٹھ منتخب کٔرِتھ۔',
+    goToFilters: 'فلٹرس پیٹھ وچھیو',
+    bookInfo: (book, edition) => `کتاب ${book}، ایڈیشن: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `ترجمہٕ ماڈل: ${model}`,
+    enginePreparing: (model) => `${model} ماڈل چُھ تیار گژھان: یہٕ چُھ ڈیوائس میموری منٛز ڈاؤن لوڈ یا شروع گژھان۔ اتھ منز چُھ نہٕ صحیح فیصد کینٛہہ — صرف "in progress" یا "done" چُھ زاننہٕ یوان، توٲی چُھ دائرٕ صرف گردش کران۔ ییلہٕ یہٕ غٲب چُھ گژان تیلہٕ چُھ ماڈل تیار تہٕ ترجمہ چُھ یوان کرنہٕ۔ یہٕ ماڈل چُھ انٹرنیٹس پیٹھ دستیاب۔`,
+    engineDownloading: (model) => `${model} ماڈل فائلہٕ چھِ آلس پیٹھ ڈاؤن لوڈ گژھان تاکہ تُہٕ ہیکیو انٹرنیٹس وراۓ ترجمہٕ کٔرِتھ۔ یہٕ فیصد چُھ حقیقی (کیتھ حدس تام چُھ یہٕ گوڈٕ ہیچھنہٕ آمُت) تہٕ ہر 2 سیکنڈس منٛز چُھ اپ ڈیٹ گژان۔`,
+    lemasTitle: 'لیمہٕ',
+    lemasText: 'لیما ڈیٹا بیس چِھ تیار یوان کرنہٕ (لفظن ہنٛز بنیادی شکلہٕ) ۔ ایمہِ سٕتۍ چِھ ایکہِ لفظٕچ مختلف شکلہٕ (was, were, be) ایکِس منز گروپ یوان کرنہٕ، تاکہ کارڈز تہٕ لغت چِھ صحیح طورس پیٹھ کٲم کران۔ یہٕ فیصد چُھ حقیقی تہٕ ہر دوٛن سیکنڈن منٛز چُھ اپ ڈیٹ گژان۔',
+    dictTitle: 'ڈکشنری',
+    dictJa: 'جاپانی متن لفظن منٛز تقسیم کرنہٕ خاطرٕ چھ اکھ لغت ڈاؤن لوڈ کران۔ امہٕ ورایٔے، ہیکو نہٕ امہٕ زبانہٕ منٛز سب ٹائٹلز الگ الگ الفاظن منٛز تقسیم کرتھ۔',
+    dictZh: 'لفظن منٛز چینی متن تقسیم کرنہٕ خاطرٕ چھ اکھ لغت ڈاؤن لوڈ کران۔ امہٕ ورایٔے چھنہٕ امہٕ زبانہٕ منٛز سب ٹائٹلز الگ الگ الفاظن منٛز تقسیم یوان کرنہٕ۔',
+    dictOther: 'لفظن منٛز متن تقسیم کرنہٕ خاطرٕ چھ اکھ لغت ڈاؤن لوڈ کران۔ امہٕ ورایٔے چھنہٕ امہٕ زبانہٕ منٛز سب ٹائٹلز الگ الگ لفظن منٛز تقسیم یوان کرنہٕ۔',
+    sizeUnknown: 'سائز چُھنہٕ وننہٕ آمُت، لہذا چُھنہٕ کنہہ فیصد۔',
+    percentReal: 'یہٕ فیصد چُھ حقیقی تہٕ ہر دوٛن سیکنڈن منٛز چُھ اپ ڈیٹ گژان۔',
+    showExplanationA11y: 'وضاحت کٔرِتھ'
   }
 }

@@ -86,7 +86,10 @@ export const mg: TranslationSchema = {
     translationLanguageLabel: 'Fiteny fandikan-teny (fiteny fantatro)',
     downloadingModel: 'Fampidinana modely...',
     downloadingModelPercent: (percent) => `Fampidinana modely... ${percent}%`,
-    swapLanguagesA11y: 'Ampifamadiho ny fiteny'
+    swapLanguagesA11y: 'Ampifamadiho ny fiteny',
+    learningLanguageSection: 'Ny fiteny ianarako (teny ianarana)',
+    translationLanguageSection: 'Ny fiteny fantatro (fitenin\'ny fandikan-teny)',
+    translationModelLoading: 'Fandefasana ny môdely fandikan-teny'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const mg: TranslationSchema = {
         blurTranslation: {
           label: 'Hanamaivana ny dikanteny voadika',
           hint: 'Ny lahatsoratra nadika dia manjavozavo mandra-tsindrio izany'
+        },
+        lemmatization: {
+          label: 'Famaritana malagasy',
+          hint: 'Endriky ny teny iray (mihazakazaka, mihazakazaka, mihazakazaka): ny popup dia mampiseho ny isan\'ny misy, ary ny fitehirizana dia mitazona ny endrika rehetra voamarina',
+          unavailable: 'Ny endrika teny dia tsy misy afa-tsy amin\'ny teny Anglisy sy Japoney hatreto',
+          loadFailed: 'Tsy afaka nampiditra ny endrika teny — andramo indray',
+          loading: (percent) => `Fandefasana endrika teny... ${percent}%`,
+          jaIntlNote: 'Ny endriky ny teny Japoney dia angonin\'ny rakibolana tokenizer (kuromoji) — miaraka amin\'ny Intl tsy misy endrika vaovao ampiana'
+        },
+        tokenizer: {
+          label: 'Fizarana ny teny',
+          hintJa: 'Ny rakibolana kuromoji (~17 MB, alaina miaraka amin\'ny dikanteny Japoney voalohany): fetran\'ny teny marina kokoa, furigana ary endrika teny Japoney. Intl dia natsangana tao amin\'ny navigateur ary tsy mila fampidinana',
+          hintZh: 'Ny rakibolana pinyin-pro (~19 MB, alaina miaraka amin\'ny dikanteny sinoa voalohany): pinyin eo ambonin\'ny teny. Intl dia natsangana tao amin\'ny navigateur ary tsy mila fampidinana',
+          dict: 'Rakibolana',
+          intl: 'Intl (mpitety tranonkala)'
+        },
+        reading: {
+          furigana: 'Firigana',
+          pinyin: 'Pinyin',
+          hint: 'Ny famakiana amin\'ny fanoratana kely eo ambonin\'ny teny amin\'ny dikanteny'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const mg: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova fampiharana amin\'ny finday',
         caption: 'Slova amin\'ny findainao koa',
-      }
+      },
+      saveTranslationError: (error) => `Tsy nahomby ny fitehirizana ny fandikan-teny: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'Teny fanazavana:',
@@ -1697,6 +1721,14 @@ export const mg: TranslationSchema = {
       neighbors: 'Fizarana mifanakaiky ho an\'ny toe-javatra',
       neighborsHint: 'Firy ny ampahany mifanakaiky amin\'ny andaniny sy ny ankilany no ampiasaina ho toy ny teny manodidina (mitaky ny "Fandikana miaraka amin\'ny teny manodidina"). 0  tsy misy toe-javatra.',
       segmentsTitle: 'Segment fandikan-teny raha ny lalana tsy manana fandikan-teny',
+    },
+    modelToast: {
+      title: 'Fampidinana ny môdely fandikan-teny',
+      body: 'Tsy misy maodely fandikana dikanteny mahazatra ho an\'ity mpivady fiteny ity, ka maodely ivelan\'ny aterineto mavesatra kokoa no alaina. Indray mandeha ihany no mitranga izany.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `Modely ${model}: ${percent}%`,
+      ready: (model) => `Vonona ny modely ${model}. Ny dikanteny dia adika miaraka aminy.`,
+      failed: (errors) => `Tsy afaka misintona ny modely fandikan-teny. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const mg: TranslationSchema = {
       inProgress: 'Efa mandeha ny fandikan-teny',
       unsupported: 'Tsy tohanana amin\'ity fitaovana ity (iOS 18+)',
       invalidParams: (msg) => `Famaritana tsy mety: ${msg}`
-    }
+    },
+    engineLabel: 'Masinina fandikan-teny:'
   },
   appOpenReminder: {
     channelName: 'Fampahatsiahivana',
@@ -2116,6 +2149,10 @@ export const mg: TranslationSchema = {
       freeHint: 'Ao amin\'ireo tranonkala ireo ianao dia misintona ny rakitra boky, avy eo manokatra azy amin\'ny alàlan\'ny Slova: Sokafy amin\'ny  amin\'ny fisintomana na ny bokotra Download avy amin\'ny fitaovana etsy ambony.',
       openSiteA11y: (label) => `Toerana misokatra ${label}`,
       publicDomainHint: 'Ireo rehetra ireo dia fananan\'ny daholobe na fahazoan-dàlana malalaka; endrika  txt, epub. Ny Open Library sy ny Internet Archive dia manome ny sehatra ho an\'ny daholobe ihany ho an\'ny fampidinana  ny sisa amin\'ireo boky dia ho an\'ny fanofana ihany.',
+      readPercent: (percent) => `${percent}% vakiana`,
+      continue: 'Tohizo',
+      continueA11y: (title) => `Tohizo ny famakiana ${title}`,
+      continuePercentA11y: (title, percent) => `Tohizo ny famakiana ${title}, ${percent}% vakiana`
     },
     languagePicker: {
       rowA11y: (value) => `Fiteny an-tsoratra: ${value}`,
@@ -2745,6 +2782,7 @@ export const mg: TranslationSchema = {
       translateTitlesA11y: (label) => `Fandikana ny anaran'ny fitsipika: ${label}`,
       translateTitlesLabel: 'adikao ny anarana',
     },
+    emptyReply: '(foana)'
   },
   connect: {
     tokenRejected: 'Tsy mifanaraka ny marika',
@@ -2781,6 +2819,9 @@ export const mg: TranslationSchema = {
       howToShare: 'Ahoana no hizarana lahatsary',
       close: 'Manakaiky',
       loadingHint: 'Haharitra segondra vitsy izany',
+      videoWithSubtitles: 'Lahatsary misy dikanteny',
+      changeLanguage: 'Manova ny fiteny',
+      chooseLanguage: 'Fidio ny fiteny'
     },
     captcha: {
       title: 'Hamarino fa tsy robot ianao',
@@ -3423,7 +3464,8 @@ export const mg: TranslationSchema = {
     explainTitle: 'Fanazavana (AI)',
     explainReloadA11y: 'Angataho indray ny fanazavana',
     explainEmpty: 'Foana aloha izao',
-    seekToMomentA11y: 'Mandehana any amin\'io fotoana io ao amin\'ny lahatsary'
+    seekToMomentA11y: 'Mandehana any amin\'io fotoana io ao amin\'ny lahatsary',
+    contextTranslationA11y: 'Fandikan-teny miaraka amin\'ny teny manodidina'
   },
   themeSwitcher: {
     dark: 'Lohahevitra maizina',
@@ -3590,6 +3632,7 @@ export const mg: TranslationSchema = {
     unknown: 'Hadisoana tsy fantatra',
     retry: 'Andramo indray',
     migrationFailed: 'Hadisoana amin\'ny fifindrana',
+    reload: 'Famenoana indray'
   },
   grammarPackErrors: {
     empty: 'Lahatsoratra tsy misy',
@@ -3639,7 +3682,12 @@ export const mg: TranslationSchema = {
     speakOriginal: 'Vakio mafy ilay lahatsoratra tany am-boalohany',
     speakTranslation: 'Vakio mafy ny fandikan-teny',
     speakAiHint: 'Vakio amin\'ny feo avo ny toro-hevitra AI',
-    durationMs: 'Fampisehoana fotoana tsy misy fitenenana, ms'
+    durationMs: 'Fampisehoana fotoana tsy misy fitenenana, ms',
+    afterHint: 'Taorian\'ny sosokevitra',
+    afterHintClose: '✕ Manakaiky',
+    afterHintStudy: '‹ Mianara',
+    afterHintKnow: 'Fantatro izany ›',
+    afterHintA11y: (option) => `Taorian'ny sosokevitra: ${option}`
   },
   reviewCard: {
     title: 'Manampy ny Slova hitombo ny famerenanao',
@@ -3648,5 +3696,33 @@ export const mg: TranslationSchema = {
     later: 'Any aoriana',
     laterA11y: 'Ampahatsiahivo ahy any aoriana',
     never: 'Aza miseho intsony'
+  },
+  examplesPage: {
+    loading: 'Mampiditra ohatra...',
+    empty: 'Tsy misy ohatra',
+    emptyFor: (word) => `ho an'ny ${word}`,
+    swipeHint: '↕ manitsaka'
+  },
+  mediaReading: {
+    noMedia: 'Tsy misy haino aman-jery voafantina.',
+    toFilters: 'Ho an\'ny sivana',
+    noText: 'Tsy misy lahatsoratra voafantina.',
+    chooseText: 'Misafidiana lahatsoratra ao amin\'ny pejin\'ny sivana.',
+    goToFilters: 'Mandehana any amin\'ny sivana',
+    bookInfo: (book, edition) => `Boky ${book}, Fanontana: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Modely fandikan-teny: ${model}`,
+    enginePreparing: (model) => `Miomana ny maodely ${model}: misintona na manomboka ao amin'ny fitadidian'ny fitaovana. Tsy misy ny isan-jato marina eto — afa-tsy ny  in progress na done no fantatra, ka mihodina fotsiny ny faribolana. Rehefa nanjavona izy io, dia efa vonona ny modely ary mandeha tsy misy fiatoana ny fandikan-teny. Ilaina ny maodely handikana tsy misy aterineto.`,
+    engineDownloading: (model) => `Ny rakitra modely ${model} dia alaina ao amin'ny fitaovana mba hahafahanao mandika tsy misy aterineto. Ny isan-jato dia tena izy (firy no efa nakarina) ary havaozina isaky ny 2 segondra.`,
+    lemasTitle: 'Lemmas',
+    lemasText: 'Efa eo am-panomanana ny angon-drakitra momba ny lemma (endriky ny teny fototra). Amin\'ny alalan\'izy io, ny endrika samihafa amin\'ny teny iray (was, were, be) dia mivondrona ho iray, ka miasa tsara ny karatra sy ny rakibolana. Ny isan-jato dia tena izy ary havaozina isaky ny 2 segondra.',
+    dictTitle: 'Rakibolana',
+    dictJa: 'Misy rakibolana ho an\'ny fizarazarana ny lahatsoratra Japoney ho teny ao amin\'ny fampidinana: raha tsy misy izany, ny dikanteny amin\'ity fiteny ity dia tsy azo zaraina ho teny misaraka.',
+    dictZh: 'Misy rakibolana ho an\'ny fizarazarana ny lahatsoratra Shinoa ho teny ao amin\'ny fampidinana: raha tsy misy izany, dikanteny amin\'io fiteny io dia tsy azo zaraina ho teny misaraka.',
+    dictOther: 'Misy rakibolana ho an\'ny fizarazarana ny lahatsoratra ho teny ao amin\'ny fampidinana: raha tsy misy izany, dikanteny ao amin\'io fiteny io dia tsy azo zaraina ho teny misaraka.',
+    sizeUnknown: 'Tsy mbola fantatra ny habeny, ka tsy misy ny isan-jato.',
+    percentReal: 'Ny isan-jato dia tena izy ary havaozina isaky ny 2 segondra.',
+    showExplanationA11y: 'Asehoy ny fanazavana'
   }
 }

@@ -86,7 +86,10 @@ export const ur: TranslationSchema = {
     translationLanguageLabel: 'ترجمے کی زبان (جو زبان میں جانتا ہوں)',
     downloadingModel: 'ماڈل ڈاؤن لوڈ ہو رہا ہے…',
     downloadingModelPercent: (percent) => `ماڈل ڈاؤن لوڈ ہو رہا ہے… ${percent}%`,
-    swapLanguagesA11y: 'زبانیں آپس میں بدلیں'
+    swapLanguagesA11y: 'زبانیں آپس میں بدلیں',
+    learningLanguageSection: 'وہ زبان جو میں سیکھ رہا ہوں (مطالعہ کی زبان)',
+    translationLanguageSection: 'وہ زبان جو میں جانتا ہوں (ترجمہ کی زبان)',
+    translationModelLoading: 'ترجمہ ماڈل لوڈ ہو رہا ہے'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const ur: TranslationSchema = {
         blurTranslation: {
           label: 'ترجمہ سب ٹائٹلز دھندلا',
           hint: 'آپ اس پر کلک کریں جب تک ترجمہ متن دھندلا ہے'
+        },
+        lemmatization: {
+          label: 'لیمٹائزیشن',
+          hint: 'ایک لفظ کی شکلیں (چلائیں ، چلائیں ، چلائیں): پاپ اپ سے پتہ چلتا ہے کہ کتنے ہیں ، اور بچت تمام چیک شدہ شکلوں کو برقرار رکھتی ہے',
+          unavailable: 'لفظ فارم اب تک صرف انگریزی اور جاپانی کے لئے دستیاب ہیں',
+          loadFailed: 'ورڈ فارم — لوڈ نہیں ہو سکا دوبارہ کوشش کریں',
+          loading: (percent) => `ورڈ فارم لوڈ کر رہا ہے... ${percent}%`,
+          jaIntlNote: 'جاپانی لفظ کی شکلیں صرف لغت ٹوکنائزر (کوروماجی) — کے ذریعہ جمع کی جاتی ہیں Intl کے ساتھ کوئی نئی شکلیں شامل نہیں کی جاتی ہیں'
+        },
+        tokenizer: {
+          label: 'لفظ تقسیم',
+          hintJa: 'کوروموجی لغت (~ 17 ایم بی ، پہلے جاپانی سب ٹائٹلز کے ساتھ ڈاؤن لوڈ کی گئی): زیادہ درست الفاظ کی حدود ، فوریگانا اور جاپانی الفاظ کی شکلیں۔ Intl براؤزر میں تعمیر کیا جاتا ہے اور کوئی ڈاؤن لوڈ کی ضرورت ہے',
+          hintZh: 'پنین پرو ڈکشنری (~ 19 ایم بی ، پہلے چینی سب ٹائٹلز کے ساتھ ڈاؤن لوڈ کی گئی): الفاظ کے اوپر پنین۔ Intl براؤزر میں تعمیر کیا جاتا ہے اور کوئی ڈاؤن لوڈ کی ضرورت ہے',
+          dict: 'لغت',
+          intl: 'Intl (براؤزر)'
+        },
+        reading: {
+          furigana: 'فوریگانا',
+          pinyin: 'پینیئن',
+          hint: 'ذیلی عنوان الفاظ کے اوپر چھوٹے پرنٹ میں پڑھنے'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const ur: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova موبائل ایپ',
         caption: 'Slova آپ کے فون پر بھی',
-      }
+      },
+      saveTranslationError: (error) => `ترجمہ محفوظ کرنے میں ناکام: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'سب ٹائٹل کے الفاظ:',
@@ -1697,6 +1721,14 @@ export const ur: TranslationSchema = {
       neighbors: 'سیاق و سباق کے لیے ملحقہ حصے',
       neighborsHint: 'ہر طرف کتنے ملحقہ حصے سیاق و سباق کے طور پر استعمال کیے جاتے ہیں ("سیاق و سباق کے ساتھ ترجمہ کریں" درکار ہے)۔ 0 — کوئی سیاق و سباق نہیں۔',
       segmentsTitle: 'حصے کا ترجمہ جب ٹریک میں کوئی ترجمہ نہ ہو',
+    },
+    modelToast: {
+      title: 'ترجمہ ماڈل ڈاؤن لوڈ کرنا',
+      body: 'اس زبان کے جوڑے کے لئے کوئی معیاری سب ٹائٹل ترجمہ ماڈل نہیں ہے، لہذا ایک بھاری آف لائن ماڈل ڈاؤن لوڈ کیا جا رہا ہے. یہ صرف ایک بار ہوتا ہے.',
+      m2mLabel: 'M2M100 (~ 630 MB)',
+      progress: (model, percent) => `ماڈل ${model}: ${percent}٪`,
+      ready: (model) => `${model} ماڈل تیار ہے. سب ٹائٹلز اس کے ساتھ ترجمہ کر رہے ہیں.`,
+      failed: (errors) => `ترجمہ ماڈل ڈاؤن لوڈ نہیں کیا جا سکا. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const ur: TranslationSchema = {
       inProgress: 'ترجمہ پہلے ہی جاری ہے',
       unsupported: 'اس آلے پر تعاون یافتہ نہیں (iOS 18+)',
       invalidParams: (msg) => `غلط پیرامیٹرز: ${msg}`
-    }
+    },
+    engineLabel: 'ترجمے کا انجن:'
   },
   appOpenReminder: {
     channelName: 'یاد دہانیاں',
@@ -2116,6 +2149,10 @@ export const ur: TranslationSchema = {
       freeHint: 'ان سائٹس پر آپ کتاب کی فائل ڈاؤن لوڈ کرتے ہیں، پھر اسے Slova کے ذریعے کھولتے ہیں: ڈاؤن لوڈز میں “اس کے ساتھ کھولیں” یا اوپر والا “آلے سے ڈاؤن لوڈ کریں” بٹن۔',
       openSiteA11y: (label) => `سائٹ ${label} کھولیں`,
       publicDomainHint: 'یہ سب عوامی ڈومین یا مفت لائسنس ہیں؛ فارمیٹس — txt, epub۔ Open Library اور Internet Archive ڈاؤن لوڈ کے لیے صرف عوامی ڈومین پیش کرتے ہیں — وہاں باقی کتابیں صرف کرائے کے لیے ہیں۔',
+      readPercent: (percent) => `${percent}٪ پڑھا`,
+      continue: 'جاری رکھیں',
+      continueA11y: (title) => `پڑھنا جاری رکھیں ${title}`,
+      continuePercentA11y: (title, percent) => `پڑھنا جاری رکھیں ${title}، ${percent}٪ پڑھا`
     },
     languagePicker: {
       rowA11y: (value) => `متن کی زبان: ${value}`,
@@ -2745,6 +2782,7 @@ export const ur: TranslationSchema = {
       translateTitlesA11y: (label) => `قاعدے کے ناموں کا ترجمہ: ${label}`,
       translateTitlesLabel: 'ناموں کا ترجمہ کریں',
     },
+    emptyReply: '(خالی)'
   },
   connect: {
     tokenRejected: 'ٹوکن فٹ نہیں بیٹھتا',
@@ -2781,6 +2819,9 @@ export const ur: TranslationSchema = {
       howToShare: 'ویڈیو کیسے شیئر کریں',
       close: 'بند کریں',
       loadingHint: 'اس میں چند سیکنڈ لگیں گے',
+      videoWithSubtitles: 'سب ٹائٹلز کے ساتھ ویڈیو',
+      changeLanguage: 'زبان تبدیل کریں',
+      chooseLanguage: 'زبان منتخب کریں'
     },
     captcha: {
       title: 'تصدیق کریں کہ آپ روبوٹ نہیں ہیں',
@@ -3423,7 +3464,8 @@ export const ur: TranslationSchema = {
     explainTitle: 'وضاحت (AI)',
     explainReloadA11y: 'وضاحت کی دوبارہ درخواست کریں',
     explainEmpty: 'ابھی کے لیے خالی ہے',
-    seekToMomentA11y: 'ویڈیو میں اس لمحے پر جائیں'
+    seekToMomentA11y: 'ویڈیو میں اس لمحے پر جائیں',
+    contextTranslationA11y: 'سیاق و سباق کے ساتھ ترجمہ'
   },
   themeSwitcher: {
     dark: 'تاریک تھیم',
@@ -3590,6 +3632,7 @@ export const ur: TranslationSchema = {
     unknown: 'نامعلوم خرابی',
     retry: 'دوبارہ کوشش کریں',
     migrationFailed: 'منتقلی میں خرابی',
+    reload: 'دوبارہ لوڈ کریں'
   },
   grammarPackErrors: {
     empty: 'خالی متن',
@@ -3639,7 +3682,12 @@ export const ur: TranslationSchema = {
     speakOriginal: 'اصل کو بلند آواز سے پڑھیں',
     speakTranslation: 'ترجمہ بلند آواز سے پڑھیں',
     speakAiHint: 'اے آئی اشارہ بلند آواز سے پڑھیں',
-    durationMs: 'اشارہ تقریر کے بغیر ڈسپلے وقت، ms'
+    durationMs: 'اشارہ تقریر کے بغیر ڈسپلے وقت، ms',
+    afterHint: 'اشارہ کے بعد',
+    afterHintClose: '✕ قریب',
+    afterHintStudy: '‹ سیکھیں',
+    afterHintKnow: 'میں جانتا ہوں ›',
+    afterHintA11y: (option) => `اشارہ کے بعد: ${option}`
   },
   reviewCard: {
     title: 'آپ کا جائزہ Slova بڑھنے میں مدد کرتا ہے',
@@ -3648,5 +3696,33 @@ export const ur: TranslationSchema = {
     later: 'بعد میں',
     laterA11y: 'مجھے بعد میں یاد دلائیں',
     never: 'ایک بار پھر ظاہر نہیں کرتے'
+  },
+  examplesPage: {
+    loading: 'مثالیں لوڈ ہورہی ہیں...',
+    empty: 'کوئی مثال نہیں',
+    emptyFor: (word) => `${word} کے لئے`,
+    swipeHint: '↕ سوائپ کریں'
+  },
+  mediaReading: {
+    noMedia: 'کوئی میڈیا منتخب نہیں ہوا۔',
+    toFilters: 'فلٹرز کے لئے',
+    noText: 'کوئی متن منتخب نہیں ہوا۔',
+    chooseText: 'براہ کرم فلٹرز کے صفحے پر کوئی متن منتخب کریں۔',
+    goToFilters: 'فلٹرز پر جائیں',
+    bookInfo: (book, edition) => `کتاب ${book}، ایڈیشن ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `ترجمہ ماڈل: ${model}`,
+    enginePreparing: (model) => `${model} ماڈل تیار ہو رہا ہے: یہ آلہ میموری میں ڈاؤن لوڈ یا شروع کر رہا ہے. یہاں کوئی صحیح فی صد نہیں ہے — صرف  جاری ہے یا  کیا گیا ہے معلوم ہے، لہذا دائرہ صرف گھومتا ہے. جب یہ غائب ہوجاتا ہے تو ماڈل تیار ہوجاتا ہے اور ترجمہ بغیر کسی وقفے کے چلتا ہے۔ ماڈل انٹرنیٹ کے بغیر ترجمہ کرنے کی ضرورت ہے.`,
+    engineDownloading: (model) => `${model} ماڈل فائلیں آلہ پر ڈاؤن لوڈ کر رہے ہیں لہذا آپ انٹرنیٹ کے بغیر ترجمہ کر سکتے ہیں. فی صد حقیقی ہے (کتنا پہلے ہی ڈاؤن لوڈ کیا گیا ہے) اور ہر 2 سیکنڈ میں اپ ڈیٹ ہوتا ہے۔`,
+    lemasTitle: 'لیمس',
+    lemasText: 'lemma ڈیٹا بیس (لفظ کی بنیادی شکلیں) تیار کی جا رہی ہے. اس کے ساتھ، ایک لفظ کی مختلف شکلیں (was، were، be) ایک میں گروپ کی جاتی ہیں، لہذا کارڈ اور لغت صحیح طریقے سے کام کرتی ہے۔ فی صد حقیقی ہے اور ہر 2 سیکنڈ کو اپ ڈیٹ کرتا ہے.',
+    dictTitle: 'لغت',
+    dictJa: 'جاپانی متن کو الفاظ میں تقسیم کرنے کے لئے ایک لغت ڈاؤن لوڈ کر رہا ہے: اس کے بغیر ، اس زبان میں سب ٹائٹلز کو الگ الگ الفاظ میں تقسیم نہیں کیا جاسکتا ہے۔',
+    dictZh: 'چینی متن کو الفاظ میں تقسیم کرنے کے لئے ایک لغت ڈاؤن لوڈ کر رہا ہے: اس کے بغیر ، اس زبان میں سب ٹائٹلز کو الگ الگ الفاظ میں تقسیم نہیں کیا جاسکتا ہے۔',
+    dictOther: 'متن کو الفاظ میں تقسیم کرنے کے لئے ایک لغت ڈاؤن لوڈ کر رہا ہے: اس کے بغیر ، اس زبان میں سب ٹائٹلز کو الگ الگ الفاظ میں تقسیم نہیں کیا جاسکتا ہے۔',
+    sizeUnknown: 'سائز ابھی تک معلوم نہیں ہے، لہذا کوئی فیصد نہیں ہے.',
+    percentReal: 'فی صد حقیقی ہے اور ہر 2 سیکنڈ کو اپ ڈیٹ کرتا ہے.',
+    showExplanationA11y: 'وضاحت دکھائیں'
   }
 }

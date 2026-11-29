@@ -86,7 +86,10 @@ export const ha: TranslationSchema = {
     translationLanguageLabel: 'Harshen fassara (harshen da na sani)',
     downloadingModel: 'Ana saukar da samfurin…',
     downloadingModelPercent: (percent) => `Ana saukar da samfurin… ${percent}%`,
-    swapLanguagesA11y: 'Musanya harsuna'
+    swapLanguagesA11y: 'Musanya harsuna',
+    learningLanguageSection: 'Harshen da nake koyo (harshen koyo)',
+    translationLanguageSection: 'Harshen da na sani (harshen fassara)',
+    translationModelLoading: 'Ana loda samfurin fassara'
   },
 
   menu: {
@@ -1118,6 +1121,26 @@ export const ha: TranslationSchema = {
         blurTranslation: {
           label: 'Blur da aka fassara subtitles',
           hint: 'Da aka fassara rubutu ne blurry har ka danna shi'
+        },
+        lemmatization: {
+          label: 'Haɗa siffofin kalma',
+          hint: 'Siffofin kalma ɗaya (run, runs, running): taga mai bayyana tana nuna adadinsu, kuma idan an ajiye ana ajiye duk siffofin da aka zaɓa',
+          unavailable: 'Siffofin kalmomi a yanzu suna akwai don Turanci da Jafananci kawai',
+          loadFailed: 'Ba a iya loda siffofin kalmomi ba — sake gwadawa',
+          loading: (percent) => `Ana loda siffofin kalmomi… ${percent}%`,
+          jaIntlNote: 'Siffofin Jafananci mai raba kalmomi na ƙamus (kuromoji) ne kawai ke tattara su — da Intl ba za a ƙara sababbin siffofi ba'
+        },
+        tokenizer: {
+          label: 'Raba zuwa kalmomi',
+          hintJa: 'Ƙamus na kuromoji (~17 MB, ana sauke shi tare da fassarar ƙasa ta Jafananci ta farko): iyakokin kalmomi mafi daidai, furigana, siffofin kalmomin Jafananci. Intl yana cikin burauza, ba ya buƙatar saukewa',
+          hintZh: 'Ƙamus na pinyin-pro (~19 MB, ana sauke shi tare da fassarar ƙasa ta Sinanci ta farko): pinyin a saman kalmomi. Intl yana cikin burauza, ba ya buƙatar saukewa',
+          dict: 'Ƙamus',
+          intl: 'Intl (burauza)'
+        },
+        reading: {
+          furigana: 'Furigana',
+          pinyin: 'Pinyin',
+          hint: 'Karatun da ƙaramin rubutu a saman kalmomin fassarar ƙasa'
         }
       },
       llmApi: {
@@ -1162,7 +1185,8 @@ export const ha: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Manhajar wayar hannu ta Slova',
         caption: 'Slova a wayarka ma',
-      }
+      },
+      saveTranslationError: (error) => `Ba a iya ajiye fassarar ba: ${error}`
     },
 
     sidePopup: {
@@ -1705,6 +1729,14 @@ export const ha: TranslationSchema = {
       neighbors: 'Sassa maƙwabta don mahallin rubutu',
       neighborsHint: 'Sassa maƙwabta nawa a kowane gefe ake amfani da su a matsayin mahallin rubutu (yana buƙatar «Fassara da mahallin rubutu»). 0 — babu mahallin.',
       segmentsTitle: 'Fassarar sassa idan waƙar ba ta da fassara',
+    },
+    modelToast: {
+      title: 'Ana sauke samfurin fassara',
+      body: 'Babu daidaitaccen samfurin fassarar ƙasa don wannan haɗin harsuna, don haka ana sauke samfurin da ba ya buƙatar intanet mafi nauyi. Sau ɗaya kawai ake yin haka.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `Samfurin ${model}: ${percent}%`,
+      ready: (model) => `Samfurin ${model} ya shirya. Da shi ake fassara fassarar ƙasa.`,
+      failed: (errors) => `Ba a iya sauke samfurin fassara ba. ${errors}`
     }
   },
   translateFontSizePopup: {
@@ -1845,7 +1877,8 @@ export const ha: TranslationSchema = {
       inProgress: 'Fassara tana gudana tuni',
       unsupported: 'Ba a goyi bayan wannan na\'ura ba (iOS 18+)',
       invalidParams: (msg) => `Sigogi marasa inganci: ${msg}`
-    }
+    },
+    engineLabel: 'Injin fassara:'
   },
   appOpenReminder: {
     channelName: 'Tunatarwa',
@@ -2116,6 +2149,10 @@ export const ha: TranslationSchema = {
       freeHint: 'A waɗannan shafuka kana sauke fayil ɗin littafi, sannan ka buɗe shi ta Slova: «Buɗe da» a saukewa ko maɓallin «Sauke daga na’ura» da ke sama.',
       openSiteA11y: (label) => `Buɗe shafin ${label}`,
       publicDomainHint: 'Duk wannan mallakar jama’a ce ko lasisi kyauta; tsari — txt, epub. A Open Library da Internet Archive ana sauke public domain kawai — sauran littattafai a can ana bayar da su ne kawai da haya.',
+      readPercent: (percent) => `An karanta ${percent}%`,
+      continue: 'Ci gaba',
+      continueA11y: (title) => `Ci gaba da karanta ${title}`,
+      continuePercentA11y: (title, percent) => `Ci gaba da karanta ${title}, an karanta ${percent}%`
     },
     languagePicker: {
       rowA11y: (value) => `Harshen rubutu: ${value}`,
@@ -2745,6 +2782,7 @@ export const ha: TranslationSchema = {
       translateTitlesA11y: (label) => `Fassarar sunayen dokoki: ${label}`,
       translateTitlesLabel: 'fassara sunaye',
     },
+    emptyReply: '(babu komai)'
   },
   connect: {
     tokenRejected: 'Alamar ba ta dace ba',
@@ -2781,6 +2819,9 @@ export const ha: TranslationSchema = {
       howToShare: 'Yadda ake raba bidiyo',
       close: 'Rufe',
       loadingHint: 'Wannan zai ɗauki ƴan daƙiƙu',
+      videoWithSubtitles: 'Bidiyo mai fassarar ƙasa',
+      changeLanguage: 'Canja harshe',
+      chooseLanguage: 'Zaɓi harshe'
     },
     captcha: {
       title: 'Tabbatar cewa ba bot ba ne',
@@ -3423,7 +3464,8 @@ export const ha: TranslationSchema = {
     explainTitle: 'Bayani (AI)',
     explainReloadA11y: 'Sake tambayar bayani',
     explainEmpty: 'Har yanzu fanko ne',
-    seekToMomentA11y: 'Tafi zuwa wannan lokaci a bidiyo'
+    seekToMomentA11y: 'Tafi zuwa wannan lokaci a bidiyo',
+    contextTranslationA11y: 'Fassara tare da mahallin'
   },
   themeSwitcher: {
     dark: 'Jigon duhu',
@@ -3590,6 +3632,7 @@ export const ha: TranslationSchema = {
     unknown: 'Kuskure ba a sani ba',
     retry: 'Sake gwadawa',
     migrationFailed: 'Kuskuren canja-wuri',
+    reload: 'Sake lodawa'
   },
   grammarPackErrors: {
     empty: 'Rubutu fanko',
@@ -3639,7 +3682,12 @@ export const ha: TranslationSchema = {
     speakOriginal: 'Karanta ainihinsa da ƙarfi',
     speakTranslation: 'Karanta fassarar da ƙarfi',
     speakAiHint: 'Karanta alamar AI da ƙarfi',
-    durationMs: 'Hint nuna lokaci ba tare da magana ba, ms'
+    durationMs: 'Hint nuna lokaci ba tare da magana ba, ms',
+    afterHint: 'Bayan alamar',
+    afterHintClose: '✕ Rufe',
+    afterHintStudy: '‹ Koya',
+    afterHintKnow: 'Na sani ›',
+    afterHintA11y: (option) => `Bayan alamar: ${option}`
   },
   reviewCard: {
     title: 'Ra\'ayinku yana taimaka wa Slova ta girma',
@@ -3648,5 +3696,33 @@ export const ha: TranslationSchema = {
     later: 'Daga baya',
     laterA11y: 'Tunatar da ni daga baya',
     never: 'Kada a sake nunawa',
+  },
+  examplesPage: {
+    loading: 'Ana loda misalai…',
+    empty: 'Babu misalai',
+    emptyFor: (word) => `don “${word}”`,
+    swipeHint: '↕ goga'
+  },
+  mediaReading: {
+    noMedia: 'Ba a zaɓi kafofin watsa labarai ba.',
+    toFilters: 'Zuwa matattara',
+    noText: 'Ba a zaɓi wani rubutu ba.',
+    chooseText: 'Da fatan za a zaɓi rubutu a shafin matattara.',
+    goToFilters: 'Je zuwa matattara',
+    bookInfo: (book, edition) => `Littafi ${book}, Bugu: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Samfurin fassara: ${model}`,
+    enginePreparing: (model) => `Ana shirya samfurin “${model}” don aiki yanzu: ana sauke shi ko ana kunna shi a ƙwaƙwalwar na'urar. Babu ainihin kashi a nan — ana sanin “ana yi” ko “an gama” kawai, don haka da'irar tana juyawa kawai. Idan ta ɓace, samfurin ya shirya kuma fassara za ta gudana ba tare da tsayawa ba. Ana buƙatar samfurin don fassara ba tare da intanet ba.`,
+    engineDownloading: (model) => `Ana sauke fayilolin samfurin “${model}” zuwa na'urar don fassara ba tare da intanet ba. Kashin na gaskiya ne (nawa aka riga aka sauke) kuma yana sabuntawa kowane daƙiƙa 2.`,
+    lemasTitle: 'Asalin kalmomi',
+    lemasText: 'Ana shirya rumbun asalin kalmomi (siffofin tushe na kalmomi). Da shi ana haɗa siffofi daban-daban na kalma ɗaya zuwa ɗaya, kuma katunan da ƙamus suna aiki daidai. Kashin na gaskiya ne kuma yana sabuntawa kowane daƙiƙa 2.',
+    dictTitle: 'Ƙamus',
+    dictJa: 'Ana sauke ƙamus don raba rubutun Jafananci zuwa kalmomi: idan babu shi, ba za a iya raba fassarar ƙasa a wannan harshe zuwa kalmomi daban-daban ba.',
+    dictZh: 'Ana sauke ƙamus don raba rubutun Sinanci zuwa kalmomi: idan babu shi, ba za a iya raba fassarar ƙasa a wannan harshe zuwa kalmomi daban-daban ba.',
+    dictOther: 'Ana sauke ƙamus don raba rubutu zuwa kalmomi: idan babu shi, ba za a iya raba fassarar ƙasa a wannan harshe zuwa kalmomi daban-daban ba.',
+    sizeUnknown: 'Ba a san girman ba tukuna, don haka babu kashi.',
+    percentReal: 'Kashin na gaskiya ne kuma yana sabuntawa kowane daƙiƙa 2.',
+    showExplanationA11y: 'Nuna bayani'
   }
 }

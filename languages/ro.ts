@@ -86,7 +86,10 @@ export const ro: TranslationSchema = {
     translationLanguageLabel: 'Limba de traducere (limba pe care o știu)',
     downloadingModel: 'Se descarcă modelul…',
     downloadingModelPercent: (percent) => `Se descarcă modelul… ${percent}%`,
-    swapLanguagesA11y: 'Schimbă limbile între ele'
+    swapLanguagesA11y: 'Schimbă limbile între ele',
+    learningLanguageSection: 'Limba pe care o învăț (limba de studiu)',
+    translationLanguageSection: 'Limba pe care o știu (limba de traducere)',
+    translationModelLoading: 'Se încarcă modelul de traducere'
   },
 
   menu: {
@@ -1117,6 +1120,26 @@ export const ro: TranslationSchema = {
         blurTranslation: {
           label: 'Subtitrări neclare',
           hint: 'Textul tradus este neclar până când faceți clic pe ea'
+        },
+        lemmatization: {
+          label: 'Lematizare',
+          hint: 'Formele unui cuvânt (run, runs, running): fereastra pop-up arată câte sunt, iar la salvare se salvează toate formele bifate',
+          unavailable: 'Formele de cuvinte sunt deocamdată disponibile doar pentru engleză și japoneză',
+          loadFailed: 'Formele de cuvinte nu au putut fi încărcate — încearcă din nou',
+          loading: (percent) => `Se încarcă formele de cuvinte… ${percent}%`,
+          jaIntlNote: 'Formele japoneze le colectează doar tokenizatorul cu dicționar (kuromoji) — cu Intl nu se adaugă forme noi'
+        },
+        tokenizer: {
+          label: 'Împărțire în cuvinte',
+          hintJa: 'Dicționarul kuromoji (~17 MB, se descarcă la primele subtitrări în japoneză): limite de cuvinte mai precise, furigana, forme de cuvinte japoneze. Intl e integrat în browser, fără descărcare',
+          hintZh: 'Dicționarul pinyin-pro (~19 MB, se descarcă la primele subtitrări în chineză): pinyin deasupra cuvintelor. Intl e integrat în browser, fără descărcare',
+          dict: 'Dicționar',
+          intl: 'Intl (browser)'
+        },
+        reading: {
+          furigana: 'Furigana',
+          pinyin: 'Pinyin',
+          hint: 'Citirea cu litere mici deasupra cuvintelor din subtitrări'
         }
       },
       llmApi: {
@@ -1161,7 +1184,8 @@ export const ro: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Aplicația mobilă Slova',
         caption: 'Slova și pe telefon',
-      }
+      },
+      saveTranslationError: (error) => `Traducerea nu a putut fi salvată: ${error}`
     },
 
     sidePopup: {
@@ -1703,6 +1727,14 @@ export const ro: TranslationSchema = {
       neighbors: 'Segmente vecine pentru context',
       neighborsHint: 'Câte segmente vecine din fiecare parte servesc drept context (necesită «Traduce cu context»). 0 — fără context.',
       segmentsTitle: 'Traducerea segmentelor dacă pista nu are traducere',
+    },
+    modelToast: {
+      title: 'Se descarcă un model de traducere',
+      body: 'Pentru această pereche de limbi nu există un model standard de traducere a subtitrărilor, așa că se descarcă un model offline mai greu. Se întâmplă o singură dată.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `Modelul ${model}: ${percent}%`,
+      ready: (model) => `Modelul ${model} este gata. Subtitrările sunt traduse cu el.`,
+      failed: (errors) => `Modelul de traducere nu a putut fi descărcat. ${errors}`
     }
   },
   translateFontSizePopup: {
@@ -1843,7 +1875,8 @@ export const ro: TranslationSchema = {
       inProgress: 'Traducerea este deja în curs',
       unsupported: 'Nu este acceptat pe acest dispozitiv (iOS 18+)',
       invalidParams: (msg) => `Parametri nevalizi: ${msg}`
-    }
+    },
+    engineLabel: 'Motor de traducere:'
   },
   appOpenReminder: {
     channelName: 'Mementouri',
@@ -2114,6 +2147,10 @@ export const ro: TranslationSchema = {
       freeHint: 'Descarci fișierul cărții de pe aceste site-uri și apoi îl deschizi prin Slova: „Deschide cu” în descărcări sau butonul „Descarcă de pe dispozitiv” de mai sus.',
       openSiteA11y: (label) => `Deschide site-ul ${label}`,
       publicDomainHint: 'Toate acestea sunt din domeniul public sau licențe libere; formate — txt, epub. În Open Library și Internet Archive se descarcă doar domeniul public — toate celelalte cărți de acolo sunt doar pentru închiriere.',
+      readPercent: (percent) => `Citit ${percent}%`,
+      continue: 'Continuă',
+      continueA11y: (title) => `Continuă lectura: ${title}`,
+      continuePercentA11y: (title, percent) => `Continuă lectura: ${title}, citit ${percent}%`
     },
     languagePicker: {
       rowA11y: (value) => `Limba textului: ${value}`,
@@ -2743,6 +2780,7 @@ export const ro: TranslationSchema = {
       translateTitlesA11y: (label) => `Traducere titluri reguli: ${label}`,
       translateTitlesLabel: 'Traduce titlurile',
     },
+    emptyReply: '(gol)'
   },
   connect: {
     tokenRejected: 'Token invalid',
@@ -2779,6 +2817,9 @@ export const ro: TranslationSchema = {
       howToShare: 'Cum se partajează un videoclip',
       close: 'Închide',
       loadingHint: 'Va dura câteva secunde',
+      videoWithSubtitles: 'Videoclip cu subtitrări',
+      changeLanguage: 'Schimbă limba',
+      chooseLanguage: 'Alege limba'
     },
     captcha: {
       title: 'Dovedește că nu ești un robot',
@@ -3421,7 +3462,8 @@ export const ro: TranslationSchema = {
     explainTitle: 'Explicație (AI)',
     explainReloadA11y: 'Întreabă din nou despre explicație',
     explainEmpty: 'Gol încă',
-    seekToMomentA11y: 'Mergi la acest moment din video'
+    seekToMomentA11y: 'Mergi la acest moment din video',
+    contextTranslationA11y: 'Traducere cu context'
   },
   themeSwitcher: {
     dark: 'Temă întunecată',
@@ -3588,6 +3630,7 @@ export const ro: TranslationSchema = {
     unknown: 'Eroare necunoscută',
     retry: 'Încearcă din nou',
     migrationFailed: 'Eroare de migrare',
+    reload: 'Reîncarcă'
   },
   grammarPackErrors: {
     empty: 'Text gol',
@@ -3637,7 +3680,12 @@ export const ro: TranslationSchema = {
     speakOriginal: 'Citeşte originalul cu voce tare',
     speakTranslation: 'Citeşte traducerea cu voce tare',
     speakAiHint: 'Citeşte cu voce tare indiciul AI',
-    durationMs: 'Timpul de afișare a indicațiilor fără vorbire, ms'
+    durationMs: 'Timpul de afișare a indicațiilor fără vorbire, ms',
+    afterHint: 'După indiciu',
+    afterHintClose: '✕ Închide',
+    afterHintStudy: '‹ Învață',
+    afterHintKnow: 'Știu ›',
+    afterHintA11y: (option) => `După indiciu: ${option}`
   },
   reviewCard: {
     title: 'Recenzia dvs. ajută Slova să crească',
@@ -3646,5 +3694,33 @@ export const ro: TranslationSchema = {
     later: 'Mai târziu',
     laterA11y: 'Amintiți-mi mai târziu',
     never: 'Nu mai afișa',
+  },
+  examplesPage: {
+    loading: 'Se încarcă exemplele…',
+    empty: 'Niciun exemplu',
+    emptyFor: (word) => `pentru „${word}”`,
+    swipeHint: '↕ glisează'
+  },
+  mediaReading: {
+    noMedia: 'Niciun conținut media selectat.',
+    toFilters: 'La filtre',
+    noText: 'Niciun text selectat.',
+    chooseText: 'Alege un text pe pagina de filtre.',
+    goToFilters: 'Mergi la filtre',
+    bookInfo: (book, edition) => `Cartea ${book}, Ediția: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Model de traducere: ${model}`,
+    enginePreparing: (model) => `Modelul „${model}” se pregătește acum: se descarcă sau pornește în memoria dispozitivului. Aici nu există un procent exact — se știe doar „în curs” sau „gata”, de aceea cercul doar se rotește. Când dispare, modelul este gata și traducerea merge fără pauze. Modelul e necesar pentru a traduce fără internet.`,
+    engineDownloading: (model) => `Fișierele modelului „${model}” se descarcă pe dispozitiv pentru a traduce fără internet. Procentul este real (cât s-a descărcat deja) și se actualizează la fiecare 2 secunde.`,
+    lemasTitle: 'Leme',
+    lemasText: 'Se pregătește baza de leme (formele de bază ale cuvintelor). Datorită ei, formele diferite ale unui cuvânt (era, va fi, sunt) se reunesc într-una singură, iar cardurile și dicționarul funcționează corect. Procentul este real și se actualizează la fiecare 2 secunde.',
+    dictTitle: 'Dicționar',
+    dictJa: 'Se descarcă un dicționar pentru împărțirea textului japonez în cuvinte: fără el, subtitrările în această limbă nu pot fi împărțite în cuvinte separate.',
+    dictZh: 'Se descarcă un dicționar pentru împărțirea textului chinezesc în cuvinte: fără el, subtitrările în această limbă nu pot fi împărțite în cuvinte separate.',
+    dictOther: 'Se descarcă un dicționar pentru împărțirea textului în cuvinte: fără el, subtitrările în această limbă nu pot fi împărțite în cuvinte separate.',
+    sizeUnknown: 'Dimensiunea nu se cunoaște încă, de aceea nu există procent.',
+    percentReal: 'Procentul este real și se actualizează la fiecare 2 secunde.',
+    showExplanationA11y: 'Arată explicația'
   }
 }

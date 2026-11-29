@@ -86,7 +86,10 @@ export const ku: TranslationSchema = {
     translationLanguageLabel: 'Zimanê wergerê (zimanê ku ez dizanim)',
     downloadingModel: 'Model tê daxistin…',
     downloadingModelPercent: (percent) => `Model tê daxistin… ${percent}%`,
-    swapLanguagesA11y: 'Cihê zimanan biguherîne'
+    swapLanguagesA11y: 'Cihê zimanan biguherîne',
+    learningLanguageSection: 'Zimanê ku ez hîn dibim (zimanê hînbûnê)',
+    translationLanguageSection: 'Zimanê ku ez dizanim (zimanê wergerê)',
+    translationModelLoading: 'Modela wergerê tê barkirin'
   },
 
   menu: {
@@ -1106,6 +1109,26 @@ export const ku: TranslationSchema = {
         blurTranslation: {
           label: 'Subtitles wergerandî Blur',
           hint: 'The text wergerandî ye blurred heta ku tu li ser wê bitikîne'
+        },
+        lemmatization: {
+          label: 'Komkirina formên peyvan',
+          hint: 'Formên peyveke yekane (run, runs, running): pencereya vebûyî hejmara wan nîşan dide, û dema tomarkirinê hemû formên nîşankirî tên tomarkirin',
+          unavailable: 'Formên peyvan niha tenê ji bo îngilîzî û japonî hene',
+          loadFailed: 'Formên peyvan nehatin barkirin — dîsa biceribîne',
+          loading: (percent) => `Formên peyvan tên barkirin… ${percent}%`,
+          jaIntlNote: 'Formên japonî tenê tokenîzatora ferhengê (kuromoji) kom dike — bi Intl formên nû nayên zêdekirin'
+        },
+        tokenizer: {
+          label: 'Dabeşkirina li peyvan',
+          hintJa: 'Ferhenga kuromoji (~17 MB, bi binnivîsên japonî yên yekem re tê daxistin): sînorên peyvan rasttir, furigana, formên peyvên japonî. Intl di gerokê de heye, daxistin naxwaze',
+          hintZh: 'Ferhenga pinyin-pro (~19 MB, bi binnivîsên çînî yên yekem re tê daxistin): pinyin li ser peyvan. Intl di gerokê de heye, daxistin naxwaze',
+          dict: 'Ferheng',
+          intl: 'Intl (gerok)'
+        },
+        reading: {
+          furigana: 'Furigana',
+          pinyin: 'Pinyin',
+          hint: 'Xwendin bi tîpên biçûk li ser peyvên binnivîsan'
         }
       },
       llmApi: {
@@ -1150,7 +1173,8 @@ export const ku: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Sepana mobîl a Slova',
         caption: 'Slova li ser telefonê jî',
-      }
+      },
+      saveTranslationError: (error) => `Werger nehat tomarkirin: ${error}`
     },
 
     sidePopup: {
@@ -1692,6 +1716,14 @@ export const ku: TranslationSchema = {
       neighbors: 'Beşên cîran ji bo çarçoveyê',
       neighborsHint: 'Ji her aliyî çend beşên cîran wekî çarçove tên bikaranîn («Bi çarçoveyê werge» pêwîst e). 0 — bê çarçove.',
       segmentsTitle: 'Wergera beşan heke di trekê de werger tune be',
+    },
+    modelToast: {
+      title: 'Modela wergerê tê daxistin',
+      body: 'Ji bo vê cotzimanê modeleke standard a wergera binnivîsan tune, ji ber vê yekê modeleke offline a girantir tê daxistin. Ev tenê carekê dibe.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `Modela ${model}: ${percent}%`,
+      ready: (model) => `Modela ${model} amade ye. Binnivîs bi wê tên wergerandin.`,
+      failed: (errors) => `Modela wergerê nehat daxistin. ${errors}`
     }
   },
   t: {
@@ -1840,7 +1872,8 @@ export const ku: TranslationSchema = {
       inProgress: 'Werger jixwe didome',
       unsupported: 'Li ser vî cihazî nayê piştgirîkirin (iOS 18+)',
       invalidParams: (msg) => `Parametreyên nederbasdar: ${msg}`
-    }
+    },
+    engineLabel: 'Motora wergerê:'
   },
   appOpenReminder: {
     channelName: 'Bîrxistin',
@@ -2111,6 +2144,10 @@ export const ku: TranslationSchema = {
       freeHint: 'Li ser van malperan pelê pirtûkê daxe û paşê bi Slova veke: di daxistinan de «Bi vê veke» an bi bişkoka «Ji amûrê bar bike» li jor.',
       openSiteA11y: (label) => `Malpera ${label} veke`,
       publicDomainHint: 'Ev hemû milkê giştî an lîsansên azad in; format — txt, epub. Li Open Library û Internet Archive tenê public domain tê daxistin — pirtûkên din li wir tenê bi kirê ne.',
+      readPercent: (percent) => `${percent}% hat xwendin`,
+      continue: 'Bidomîne',
+      continueA11y: (title) => `Xwendina ${title} bidomîne`,
+      continuePercentA11y: (title, percent) => `Xwendina ${title} bidomîne, ${percent}% hat xwendin`
     },
     languagePicker: {
       rowA11y: (value) => `Zimanê nivîsê: ${value}`,
@@ -2740,6 +2777,7 @@ export const ku: TranslationSchema = {
       translateTitlesA11y: (label) => `Wergera navên rêzikan: ${label}`,
       translateTitlesLabel: 'navan wergerîne',
     },
+    emptyReply: '(vala)'
   },
   connect: {
     tokenRejected: 'Token ne guncav e',
@@ -2776,6 +2814,9 @@ export const ku: TranslationSchema = {
       howToShare: 'Çawa vîdyoyê parve bikî',
       close: 'Bigire',
       loadingHint: 'Ev ê çend çirkeyan bigire',
+      videoWithSubtitles: 'Vîdyo bi binnivîs',
+      changeLanguage: 'Zimên biguherîne',
+      chooseLanguage: 'Ziman hilbijêre'
     },
     captcha: {
       title: 'Piştrast bike ku tu ne robot î',
@@ -3418,7 +3459,8 @@ export const ku: TranslationSchema = {
     explainTitle: 'Şîrove (AI)',
     explainReloadA11y: 'Şîroveyê ji nû ve bipirse',
     explainEmpty: 'Hîn vala ye',
-    seekToMomentA11y: 'Biçe vê gavê ya vîdyoyê'
+    seekToMomentA11y: 'Biçe vê gavê ya vîdyoyê',
+    contextTranslationA11y: 'Werger bi çarçoveyê'
   },
   themeSwitcher: {
     dark: 'Moda tarî',
@@ -3585,6 +3627,7 @@ export const ku: TranslationSchema = {
     unknown: 'Çewtiya nenas',
     retry: 'Careke din biceribîne',
     migrationFailed: 'Çewtiya koçkirinê',
+    reload: 'Ji nû ve bar bike'
   },
   grammarPackErrors: {
     empty: 'Nivîsa vala',
@@ -3634,7 +3677,12 @@ export const ku: TranslationSchema = {
     speakOriginal: 'Destpêkê bi dengê bilind bixwîne',
     speakTranslation: 'Wergerê bi dengê bilind bixwîne',
     speakAiHint: 'Pêşnîyara AI bi dengê bilind bixwîne',
-    durationMs: 'Hint display time bêyî axaftin, ms'
+    durationMs: 'Hint display time bêyî axaftin, ms',
+    afterHint: 'Piştî şîretê',
+    afterHintClose: '✕ Bigire',
+    afterHintStudy: '‹ Hîn bibe',
+    afterHintKnow: 'Dizanim ›',
+    afterHintA11y: (option) => `Piştî şîretê: ${option}`
   },
   reviewCard: {
     title: 'Nirxandina te alîkariya mezinbûna Slova dike',
@@ -3643,5 +3691,33 @@ export const ku: TranslationSchema = {
     later: 'Paşê',
     laterA11y: 'Paşê bîne bîra min',
     never: 'Êdî nîşan nede',
+  },
+  examplesPage: {
+    loading: 'Mînak tên barkirin…',
+    empty: 'Mînak tune',
+    emptyFor: (word) => `ji bo “${word}”`,
+    swipeHint: '↕ bikişîne'
+  },
+  mediaReading: {
+    noMedia: 'Ti medya nehatiye hilbijartin.',
+    toFilters: 'Ber bi parzûnan',
+    noText: 'Ti nivîs nehatiye hilbijartin.',
+    chooseText: 'Ji kerema xwe li rûpela parzûnan nivîsekê hilbijêre.',
+    goToFilters: 'Here parzûnan',
+    bookInfo: (book, edition) => `Pirtûk ${book}, Çap: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Modela wergerê: ${model}`,
+    enginePreparing: (model) => `Modela “${model}” niha ji bo xebatê tê amadekirin: tê daxistin an jî di bîra amûrê de dest pê dike. Li vir rêjeya rast tune — tenê “dewam dike” an “qediya” tê zanîn, ji ber vê yekê xelek tenê dizivire. Dema ku winda bibe, model amade ye û werger bê rawestan dimeşe. Model ji bo wergerandina bê înternet pêwîst e.`,
+    engineDownloading: (model) => `Pelên modela “${model}” li amûrê tên daxistin da ku bê înternet were wergerandin. Rêje rast e (çiqas hatiye daxistin) û her 2 çirkeyan tê nûkirin.`,
+    lemasTitle: 'Lema',
+    lemasText: 'Danegeha lemayan (formên bingehîn ên peyvan) tê amadekirin. Bi saya wê formên cuda yên peyveke yekane dibin yek, û kart û ferheng rast dixebitin. Rêje rast e û her 2 çirkeyan tê nûkirin.',
+    dictTitle: 'Ferheng',
+    dictJa: 'Ferhengek ji bo dabeşkirina nivîsa japonî li peyvan tê daxistin: bê wê binnivîsên bi vî zimanî nikarin li peyvên cuda werin dabeşkirin.',
+    dictZh: 'Ferhengek ji bo dabeşkirina nivîsa çînî li peyvan tê daxistin: bê wê binnivîsên bi vî zimanî nikarin li peyvên cuda werin dabeşkirin.',
+    dictOther: 'Ferhengek ji bo dabeşkirina nivîsê li peyvan tê daxistin: bê wê binnivîsên bi vî zimanî nikarin li peyvên cuda werin dabeşkirin.',
+    sizeUnknown: 'Mezinahî hêj nayê zanîn, ji ber vê yekê rêje tune.',
+    percentReal: 'Rêje rast e û her 2 çirkeyan tê nûkirin.',
+    showExplanationA11y: 'Ravekirinê nîşan bide'
   }
 }

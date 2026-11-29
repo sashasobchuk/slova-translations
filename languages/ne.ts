@@ -86,7 +86,10 @@ export const ne: TranslationSchema = {
     translationLanguageLabel: 'अनुवादको भाषा (मैले जानेको भाषा)',
     downloadingModel: 'मोडेल डाउनलोड गर्दै...',
     downloadingModelPercent: (percent) => `मोडेल डाउनलोड गर्दै... ${percent}%`,
-    swapLanguagesA11y: 'भाषाहरू बदल्नुहोस्'
+    swapLanguagesA11y: 'भाषाहरू बदल्नुहोस्',
+    learningLanguageSection: 'मैले सिकिरहेको भाषा (अध्ययन भाषा)',
+    translationLanguageSection: 'मलाई थाहा भएको भाषा (अनुवाद गरिएको भाषा)',
+    translationModelLoading: 'अनुवाद मोडेल लोड हुँदैछ'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const ne: TranslationSchema = {
         blurTranslation: {
           label: 'अनुवादित उपशीर्षकहरू धुंधला',
           hint: 'तपाईं यसलाई क्लिक सम्म अनुवाद पाठ धमिलो छ'
+        },
+        lemmatization: {
+          label: 'लिम्मेटिजेसन',
+          hint: 'एक शब्दका फारामहरू (चलाउनुहोस्, चलाउनुहोस्, चलाउनुहोस्): पपअपले देखाउँदछ कि त्यहाँ कति छन्, र बचतले सबै जाँच गरिएका फारामहरू राख्दछ',
+          unavailable: 'शब्द रूपहरू हालसम्म अंग्रेजी र जापानी भाषाका लागि मात्र उपलब्ध छन्',
+          loadFailed: 'शब्द फारमहरू लोड गर्न सकिएन — फेरि प्रयास गर्नुहोस्',
+          loading: (percent) => `शब्द ढाँचाहरू लोड गर्दै... ${percent}%`,
+          jaIntlNote: 'जापानी शब्द रूपहरू केवल शब्दकोश टोकनाइजर (कुरोमोजी) द्वारा संकलन गरिन्छ — Intl संग कुनै नयाँ रूपहरू थपिएका छैनन्'
+        },
+        tokenizer: {
+          label: 'शब्द विभाजन',
+          hintJa: 'कुरोमोजी शब्दकोश (~१ MB एमबी, पहिलो जापानी उपशीर्षकहरूको साथ डाउनलोड गरिएको): अधिक सटीक शब्द सीमाहरू, फुरिगाना र जापानी शब्द रूपहरू। Intl ब्राउजरमा निर्मित छ र कुनै डाउनलोड आवश्यक छैन',
+          hintZh: 'पिनयिन-प्रो शब्दकोश (~१९ एमबी, पहिलो चिनियाँ उपशीर्षकहरूको साथ डाउनलोड गरिएको): शब्दहरूको माथि पिनयिन। Intl ब्राउजरमा निर्मित छ र कुनै डाउनलोड आवश्यक छैन',
+          dict: 'शब्दकोश',
+          intl: 'Intl (ब्राउजर)'
+        },
+        reading: {
+          furigana: 'फुरिगाना',
+          pinyin: 'पिनयिन',
+          hint: 'उपशीर्षक शब्दहरू माथि सानो मुद्रणमा पढ्ने'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const ne: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova मोबाइल अनुप्रयोग',
         caption: 'Slova तपाईंको फोनमा पनि',
-      }
+      },
+      saveTranslationError: (error) => `अनुवाद बचत गर्न असफल: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'उपशीर्षक शब्दहरू:',
@@ -1697,6 +1721,14 @@ export const ne: TranslationSchema = {
       neighbors: 'सन्दर्भको लागि छिमेकी खण्डहरू',
       neighborsHint: 'प्रत्येक पक्षमा कति छिमेकी खण्डहरू सन्दर्भको रूपमा प्रयोग गरिन्छ ("सन्दर्भको साथ अनुवाद" आवश्यक छ) । 0  कुनै सन्दर्भ छैन।',
       segmentsTitle: 'ट्रयाक कुनै अनुवाद छ जब खण्ड अनुवाद',
+    },
+    modelToast: {
+      title: 'अनुवाद मोडेल डाउनलोड गर्दै',
+      body: 'यस भाषा जोडीको लागि कुनै मानक उपशीर्षक अनुवाद मोडेल छैन, त्यसैले एक भारी अफलाइन मोडेल डाउनलोड भइरहेको छ। यो एक पटक मात्र हुन्छ।',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `मोडेल ${model}: ${percent}%`,
+      ready: (model) => `${model} मोडेल तयार छ। उपशीर्षकहरू यसको साथ अनुवाद गरिएको छ।`,
+      failed: (errors) => `अनुवाद मोडेल डाउनलोड गर्न सकेन. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const ne: TranslationSchema = {
       inProgress: 'अनुवादको काम सुरु भइसकेको छ',
       unsupported: 'यस उपकरणमा समर्थित छैन (आईओएस १ 18+)',
       invalidParams: (msg) => `अमान्य प्यारामिटरहरू: ${msg}`
-    }
+    },
+    engineLabel: 'अनुवाद इन्जिन:'
   },
   appOpenReminder: {
     channelName: 'अनुस्मारकहरू',
@@ -2116,6 +2149,10 @@ export const ne: TranslationSchema = {
       freeHint: 'यी साइटहरूमा तपाईं पुस्तक फाईल डाउनलोड गर्नुहुन्छ, त्यसपछि यसलाई Slova मार्फत खोल्नुहोस्ः  डाउनलोडमा  खोल्नुहोस् वा माथिको  उपकरणबाट डाउनलोड गर्नुहोस्  बटन।',
       openSiteA11y: (label) => `खुला साइट ${label}`,
       publicDomainHint: 'यी सबै सार्वजनिक डोमेन वा निःशुल्क इजाजतपत्रहरू हुन्; ढाँचाहरू  txt, epub। ओपन लाइब्रेरी र इन्टरनेट आर्काइभले डाउनलोडका लागि मात्र सार्वजनिक डोमेन प्रदान गर्दछ  बाँकी पुस्तकहरू केवल भाडामा छन्।',
+      readPercent: (percent) => `${percent}% पढिएको`,
+      continue: 'जारी राख्नुहोस्',
+      continueA11y: (title) => `पढाइ जारी राख्न ${title}`,
+      continuePercentA11y: (title, percent) => `पढाइ जारी राख्न ${title}, ${percent}% पढिएको`
     },
     languagePicker: {
       rowA11y: (value) => `पाठ भाषा: ${value}`,
@@ -2745,6 +2782,7 @@ export const ne: TranslationSchema = {
       translateTitlesA11y: (label) => `नियम नामहरूको अनुवाद: ${label}`,
       translateTitlesLabel: 'नामहरूको अनुवाद',
     },
+    emptyReply: '(खाली)'
   },
   connect: {
     tokenRejected: 'टोकन फिट छैन',
@@ -2781,6 +2819,9 @@ export const ne: TranslationSchema = {
       howToShare: 'भिडियो कसरी साझेदारी गर्ने',
       close: 'बन्द गर्नुहोस्',
       loadingHint: 'यसले केही सेकेन्ड लिनेछ',
+      videoWithSubtitles: 'उपशीर्षक सहितको भिडियो',
+      changeLanguage: 'भाषा परिवर्तन गर्नुहोस्',
+      chooseLanguage: 'भाषा चयन गर्नुहोस्'
     },
     captcha: {
       title: 'तपाईँ बोट नभएको पुष्टि गर्नुहोस्',
@@ -3423,7 +3464,8 @@ export const ne: TranslationSchema = {
     explainTitle: 'स्पष्टीकरण (एआई)',
     explainReloadA11y: 'स्पष्टीकरण पुनः अनुरोध गर्नुहोस्',
     explainEmpty: 'अहिलेका लागि खाली',
-    seekToMomentA11y: 'भिडियोमा यो क्षणमा जानुहोस्'
+    seekToMomentA11y: 'भिडियोमा यो क्षणमा जानुहोस्',
+    contextTranslationA11y: 'सन्दर्भसहितको अनुवाद'
   },
   themeSwitcher: {
     dark: 'अँध्यारो विषयवस्तु',
@@ -3590,6 +3632,7 @@ export const ne: TranslationSchema = {
     unknown: 'अज्ञात त्रुटि',
     retry: 'फेरि प्रयास गर्नुहोस्',
     migrationFailed: 'माइग्रेसन त्रुटि',
+    reload: 'पुनः लोड गर्नुहोस्'
   },
   grammarPackErrors: {
     empty: 'खाली पाठ',
@@ -3639,7 +3682,12 @@ export const ne: TranslationSchema = {
     speakOriginal: 'मूल पाठ ठूलो स्वरमा पढ्नुहोस्',
     speakTranslation: 'अनुवाद ठूलो स्वरमा पढ्नुहोस्',
     speakAiHint: 'एआई संकेत ठूलो स्वरमा पढ्नुहोस्',
-    durationMs: 'संकेत प्रदर्शन समय बिना भाषण, ms'
+    durationMs: 'संकेत प्रदर्शन समय बिना भाषण, ms',
+    afterHint: 'संकेत पछि',
+    afterHintClose: '✕ नजिक',
+    afterHintStudy: '‹ सिक्नुहोस्',
+    afterHintKnow: 'मलाई थाहा छ ›',
+    afterHintA11y: (option) => `संकेत पछि: ${option}`
   },
   reviewCard: {
     title: 'तपाईंको समीक्षाले Slova बढ्न मद्दत गर्दछ',
@@ -3648,5 +3696,33 @@ export const ne: TranslationSchema = {
     later: 'पछि',
     laterA11y: 'मलाई पछि सम्झाउनुहोस्',
     never: 'फेरि नदेखाउनुहोस्'
+  },
+  examplesPage: {
+    loading: 'उदाहरणहरू लोड गर्दै ...',
+    empty: 'कुनै उदाहरण छैन',
+    emptyFor: (word) => `${word} को लागि`,
+    swipeHint: '↕ स्वाइप गर्नुहोस्'
+  },
+  mediaReading: {
+    noMedia: 'कुनै मिडिया चयन गरिएको छैन.',
+    toFilters: 'फिल्टरहरू',
+    noText: 'कुनै पाठ चयन गरिएको छैन.',
+    chooseText: 'कृपया फिल्टर पृष्ठमा पाठ चयन गर्नुहोस्।',
+    goToFilters: 'फिल्टरहरूमा जानुहोस्',
+    bookInfo: (book, edition) => `पुस्तक ${book}, संस्करण ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `अनुवाद मोडेल: ${model}`,
+    enginePreparing: (model) => `${model} मोडेल तयार हुँदैछ: यो उपकरण मेमोरीमा डाउनलोड वा सुरू हुँदैछ। यहाँ कुनै सटीक प्रतिशत छैन — केवल "प्रगतिमा" वा "गरेको" ज्ञात छ, त्यसैले सर्कल केवल घुम्छ। जब यो हराउँछ, मोडेल तयार हुन्छ र अनुवाद पज बिना चल्छ। मोडेल इन्टरनेट बिना अनुवाद गर्न आवश्यक छ।`,
+    engineDownloading: (model) => `${model} मोडेल फाइलहरू यन्त्रमा डाउनलोड गर्दै छन् ताकि तपाईं इन्टरनेट बिना अनुवाद गर्न सक्नुहुनेछ। प्रतिशत वास्तविक छ (कति पहिले नै डाउनलोड गरिएको छ) र हरेक २ सेकेन्डमा अपडेट हुन्छ।`,
+    lemasTitle: 'लिम्मा',
+    lemasText: 'लेम्मा डेटाबेस (शब्दहरूको आधारभूत रूपहरू) तयार पारिएको छ। [पृष्ठ २३-मा भएको चित्र] प्रतिशत वास्तविक छ र हरेक २ सेकेन्डमा अपडेट हुन्छ।',
+    dictTitle: 'शब्दकोश',
+    dictJa: 'जापानी पाठलाई शब्दहरूमा विभाजन गर्नका लागि एउटा शब्दकोश डाउनलोड गरिँदैछ: यो बिना, यस भाषामा उपशीर्षकहरूलाई अलग-अलग शब्दहरूमा विभाजन गर्न सकिँदैन।',
+    dictZh: 'चिनियाँ पाठलाई शब्दहरूमा विभाजन गर्नका लागि एउटा शब्दकोश डाउनलोड गर्दैछ: यो बिना, यस भाषामा उपशीर्षकहरूलाई अलग-अलग शब्दहरूमा विभाजन गर्न सकिँदैन।',
+    dictOther: 'पाठलाई शब्दमा विभाजन गर्ने शब्दकोश डाउनलोड गर्दैछ: यो बिना, यस भाषामा उपशीर्षकहरू छुट्टै शब्दहरूमा विभाजन गर्न सकिँदैन।',
+    sizeUnknown: 'आकार अझै थाहा छैन, त्यसैले कुनै प्रतिशत छैन।',
+    percentReal: 'प्रतिशत वास्तविक छ र हरेक २ सेकेन्डमा अपडेट हुन्छ।',
+    showExplanationA11y: 'स्पष्टीकरण देखाउनुहोस्'
   }
 }

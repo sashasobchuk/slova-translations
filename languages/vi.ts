@@ -87,7 +87,10 @@ export const vi: TranslationSchema = {
     translationLanguageLabel: 'Ngôn ngữ dịch (ngôn ngữ tôi biết)',
     downloadingModel: 'Đang tải mô hình…',
     downloadingModelPercent: (percent) => `Đang tải mô hình… ${percent}%`,
-    swapLanguagesA11y: 'Đổi chỗ các ngôn ngữ'
+    swapLanguagesA11y: 'Đổi chỗ các ngôn ngữ',
+    learningLanguageSection: 'Ngôn ngữ tôi đang học (ngôn ngữ học)',
+    translationLanguageSection: 'Ngôn ngữ tôi biết (ngôn ngữ dịch)',
+    translationModelLoading: 'Đang tải mô hình dịch'
   },
 
   menu: {
@@ -1123,6 +1126,26 @@ export const vi: TranslationSchema = {
         blurTranslation: {
           label: 'Mờ các phụ đề được dịch',
           hint: 'Các văn bản được dịch là mờ cho đến khi bạn nhấp vào nó'
+        },
+        lemmatization: {
+          label: 'Gom dạng từ',
+          hint: 'Các dạng của một từ (run, runs, running): cửa sổ bật lên hiển thị số lượng, và khi lưu thì mọi dạng đã đánh dấu đều được lưu',
+          unavailable: 'Hiện chỉ có dạng từ cho tiếng Anh và tiếng Nhật',
+          loadFailed: 'Không tải được dạng từ — hãy thử lại',
+          loading: (percent) => `Đang tải dạng từ… ${percent}%`,
+          jaIntlNote: 'Dạng từ tiếng Nhật chỉ do bộ tách từ dùng từ điển (kuromoji) thu thập — với Intl sẽ không có dạng mới'
+        },
+        tokenizer: {
+          label: 'Tách từ',
+          hintJa: 'Từ điển kuromoji (~17 MB, tải xuống khi gặp phụ đề tiếng Nhật đầu tiên): ranh giới từ chính xác hơn, furigana, dạng từ tiếng Nhật. Intl có sẵn trong trình duyệt, không cần tải',
+          hintZh: 'Từ điển pinyin-pro (~19 MB, tải xuống khi gặp phụ đề tiếng Trung đầu tiên): pinyin phía trên từ. Intl có sẵn trong trình duyệt, không cần tải',
+          dict: 'Từ điển',
+          intl: 'Intl (trình duyệt)'
+        },
+        reading: {
+          furigana: 'Furigana',
+          pinyin: 'Pinyin',
+          hint: 'Cách đọc chữ nhỏ phía trên các từ phụ đề'
         }
       },
       llmApi: {
@@ -1167,7 +1190,8 @@ export const vi: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Ứng dụng di động Slova',
         caption: 'Slova cả trên điện thoại',
-      }
+      },
+      saveTranslationError: (error) => `Không thể lưu bản dịch: ${error}`
     },
 
     sidePopup: {
@@ -1709,6 +1733,14 @@ export const vi: TranslationSchema = {
       neighbors: 'Số đoạn lân cận làm ngữ cảnh',
       neighborsHint: 'Số đoạn lân cận ở mỗi phía được dùng làm ngữ cảnh (cần bật «Dịch kèm ngữ cảnh»). 0 — không dùng ngữ cảnh.',
       segmentsTitle: 'Dịch các đoạn khi bản phụ đề không có bản dịch',
+    },
+    modelToast: {
+      title: 'Đang tải mô hình dịch',
+      body: 'Cặp ngôn ngữ này không có mô hình dịch phụ đề tiêu chuẩn, nên đang tải một mô hình ngoại tuyến nặng hơn. Việc này chỉ diễn ra một lần.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `Mô hình ${model}: ${percent}%`,
+      ready: (model) => `Mô hình ${model} đã sẵn sàng. Phụ đề được dịch bằng mô hình này.`,
+      failed: (errors) => `Không tải được mô hình dịch. ${errors}`
     }
   },
   translateFontSizePopup: {
@@ -1849,7 +1881,8 @@ export const vi: TranslationSchema = {
       inProgress: 'Đang dịch rồi',
       unsupported: 'Không được hỗ trợ trên thiết bị này (iOS 18+)',
       invalidParams: (msg) => `Tham số không hợp lệ: ${msg}`
-    }
+    },
+    engineLabel: 'Công cụ dịch:'
   },
   appOpenReminder: {
     channelName: 'Nhắc nhở',
@@ -2120,6 +2153,10 @@ export const vi: TranslationSchema = {
       freeHint: 'Trên các trang web này, bạn tải tệp sách xuống, sau đó mở bằng Slova: «Mở bằng» trong mục tải xuống hoặc nút «Tải từ thiết bị» ở trên.',
       openSiteA11y: (label) => `Mở trang web ${label}`,
       publicDomainHint: 'Tất cả những thứ này là tài sản chung hoặc giấy phép tự do; định dạng — txt, epub. Trên Open Library và Internet Archive chỉ tải được tài sản công cộng — phần còn lại chỉ cho thuê.',
+      readPercent: (percent) => `Đã đọc ${percent}%`,
+      continue: 'Tiếp tục',
+      continueA11y: (title) => `Đọc tiếp ${title}`,
+      continuePercentA11y: (title, percent) => `Đọc tiếp ${title}, đã đọc ${percent}%`
     },
     languagePicker: {
       rowA11y: (value) => `Ngôn ngữ văn bản: ${value}`,
@@ -2749,6 +2786,7 @@ export const vi: TranslationSchema = {
       translateTitlesA11y: (label) => `Dịch tên quy tắc: ${label}`,
       translateTitlesLabel: 'dịch tiêu đề',
     },
+    emptyReply: '(trống)'
   },
   connect: {
     tokenRejected: 'Mã thông báo không hợp lệ',
@@ -2785,6 +2823,9 @@ export const vi: TranslationSchema = {
       howToShare: 'Cách chia sẻ video',
       close: 'Đóng',
       loadingHint: 'Việc này sẽ mất vài giây',
+      videoWithSubtitles: 'Video có phụ đề',
+      changeLanguage: 'Đổi ngôn ngữ',
+      chooseLanguage: 'Chọn ngôn ngữ'
     },
     captcha: {
       title: 'Xác nhận bạn không phải là robot',
@@ -3427,7 +3468,8 @@ export const vi: TranslationSchema = {
     explainTitle: 'Giải thích (AI)',
     explainReloadA11y: 'Hỏi lại giải thích',
     explainEmpty: 'Tạm thời trống',
-    seekToMomentA11y: 'Chuyển đến khoảnh khắc này trong video'
+    seekToMomentA11y: 'Chuyển đến khoảnh khắc này trong video',
+    contextTranslationA11y: 'Dịch theo ngữ cảnh'
   },
   themeSwitcher: {
     dark: 'Chủ đề tối',
@@ -3594,6 +3636,7 @@ export const vi: TranslationSchema = {
     unknown: 'Lỗi không xác định',
     retry: 'Thử lại',
     migrationFailed: 'Lỗi di chuyển dữ liệu',
+    reload: 'Tải lại'
   },
   grammarPackErrors: {
     empty: 'Văn bản trống',
@@ -3643,7 +3686,12 @@ export const vi: TranslationSchema = {
     speakOriginal: 'Đọc to bản gốc',
     speakTranslation: 'Đọc bản dịch lên',
     speakAiHint: 'Đọc ra lời gợi ý của AI',
-    durationMs: 'Thời gian hiển thị gợi ý mà không có lời nói, ms'
+    durationMs: 'Thời gian hiển thị gợi ý mà không có lời nói, ms',
+    afterHint: 'Sau gợi ý',
+    afterHintClose: '✕ Đóng',
+    afterHintStudy: '‹ Học',
+    afterHintKnow: 'Đã biết ›',
+    afterHintA11y: (option) => `Sau gợi ý: ${option}`
   },
   reviewCard: {
     title: 'Đánh giá của bạn giúp Slova phát triển',
@@ -3652,5 +3700,33 @@ export const vi: TranslationSchema = {
     later: 'Để sau',
     laterA11y: 'Nhắc tôi sau',
     never: 'Không hiển thị lại',
+  },
+  examplesPage: {
+    loading: 'Đang tải ví dụ…',
+    empty: 'Không có ví dụ',
+    emptyFor: (word) => `cho “${word}”`,
+    swipeHint: '↕ vuốt'
+  },
+  mediaReading: {
+    noMedia: 'Chưa chọn phương tiện.',
+    toFilters: 'Tới bộ lọc',
+    noText: 'Chưa chọn văn bản nào.',
+    chooseText: 'Vui lòng chọn văn bản trên trang bộ lọc.',
+    goToFilters: 'Đi tới bộ lọc',
+    bookInfo: (book, edition) => `Sách ${book}, Ấn bản: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Mô hình dịch: ${model}`,
+    enginePreparing: (model) => `Mô hình “${model}” đang được chuẩn bị: đang tải xuống hoặc khởi động trong bộ nhớ thiết bị. Ở đây không có phần trăm chính xác — chỉ biết “đang chạy” hoặc “xong”, nên vòng tròn chỉ quay. Khi nó biến mất, mô hình đã sẵn sàng và việc dịch sẽ không bị ngắt quãng. Cần mô hình này để dịch khi không có internet.`,
+    engineDownloading: (model) => `Các tệp của mô hình “${model}” đang được tải vào thiết bị để dịch khi không có internet. Phần trăm là thật (đã tải được bao nhiêu) và cập nhật mỗi 2 giây.`,
+    lemasTitle: 'Bổ đề',
+    lemasText: 'Đang chuẩn bị cơ sở dữ liệu bổ đề (dạng gốc của từ). Nhờ đó các dạng khác nhau của một từ được gộp thành một, thẻ và từ điển hoạt động đúng. Phần trăm là thật và cập nhật mỗi 2 giây.',
+    dictTitle: 'Từ điển',
+    dictJa: 'Đang tải từ điển để tách văn bản tiếng Nhật thành từ: không có nó, phụ đề bằng ngôn ngữ này không thể tách thành các từ riêng.',
+    dictZh: 'Đang tải từ điển để tách văn bản tiếng Trung thành từ: không có nó, phụ đề bằng ngôn ngữ này không thể tách thành các từ riêng.',
+    dictOther: 'Đang tải từ điển để tách văn bản thành từ: không có nó, phụ đề bằng ngôn ngữ này không thể tách thành các từ riêng.',
+    sizeUnknown: 'Chưa biết kích thước, nên không có phần trăm.',
+    percentReal: 'Phần trăm là thật và cập nhật mỗi 2 giây.',
+    showExplanationA11y: 'Hiện giải thích'
   }
 }

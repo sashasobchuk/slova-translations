@@ -86,7 +86,10 @@ export const ast: TranslationSchema = {
     translationLanguageLabel: 'Idioma de traducción (idioma que sé)',
     downloadingModel: 'Descargando modelu...',
     downloadingModelPercent: (percent) => `Descargando modelu... ${percent}%`,
-    swapLanguagesA11y: 'Cambiar los idiomes'
+    swapLanguagesA11y: 'Cambiar los idiomes',
+    learningLanguageSection: 'La llingua qu\'estoy aprendiendo (lengua d\'estudiu)',
+    translationLanguageSection: 'L\'idioma que sé (idioma de traducción)',
+    translationModelLoading: 'El modelu de traducción ta cargando'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const ast: TranslationSchema = {
         blurTranslation: {
           label: 'Blur los subtítulos traducíos',
           hint: 'El testu traducíu ye borrosa hasta que fai clic nel'
+        },
+        lemmatization: {
+          label: 'Lemmatización',
+          hint: 'Formes d\'una sola palabra (run, runs, running): la ventana emergente amuesa cuántes hai, y l\'almacenamientu guarda toles formes comprobadas',
+          unavailable: 'Les formes de palabres solo tán disponibles pa l\'inglés y el xaponés hasta agora',
+          loadFailed: 'Nun pudo cargar los formularios de palabres — intente otra vegada',
+          loading: (percent) => `Cargando formes de palabres... ${percent}%`,
+          jaIntlNote: 'Les formes de les palabres xaponeses son recoyíes solo pol tokenizador del diccionariu (kuromoji) — con Intl nun s\'añeden nueves formes'
+        },
+        tokenizer: {
+          label: 'Segmentación de palabres',
+          hintJa: 'El diccionariu kuromoji (~17 MB, descargáu colos primeros subtítulos xaponeses): llendes de palabres más precises, furigana y formes de palabres xaponeses. Intl ta integráu nel navegador y nun necesita descarga',
+          hintZh: 'El diccionariu pinyin-pro (~19 MB, descargáu colos primeros subtítulos chinos): pinyin por riba de les palabres. Intl ta integráu nel navegador y nun necesita descarga',
+          dict: 'Dicionariu',
+          intl: 'Intl (navegador)'
+        },
+        reading: {
+          furigana: 'El furigán',
+          pinyin: 'Ye Pinyin',
+          hint: 'La llectura en letra pequeña por riba de les palabres del subtítulu'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const ast: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova aplicación móvil',
         caption: 'Slova nel to teléfonu tamién',
-      }
+      },
+      saveTranslationError: (error) => `Faló guardar la traducción: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'Los subtítulos son:',
@@ -1697,6 +1721,14 @@ export const ast: TranslationSchema = {
       neighbors: 'Segmentos vecinos pa contextu',
       neighborsHint: 'Cuántos segmentos vecinos de cada llau son usaos como contestu (requerir "Traduce col contestu"). 0  ensin cuntestu.',
       segmentsTitle: 'La traducción del segmentu cuando la pista nun tien traducción',
+    },
+    modelToast: {
+      title: 'Descargando un modelu de traducción',
+      body: 'Nun hai un modelu estándar de traducción de subtítulos pa esti par de llingües, polo que se descarga un modelu offline más pesáu. Esto pasa una sola vegada.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `Modelu ${model}: ${percent}%`,
+      ready: (model) => `El modelu ${model} ta preparáu. Los subtítulos traducir con él.`,
+      failed: (errors) => `Nun pudo descargar el modelu de traducción. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const ast: TranslationSchema = {
       inProgress: 'La traducción yá ta en cursu',
       unsupported: 'Nun ye compatible con esti dispositivu (iOS 18+)',
       invalidParams: (msg) => `Parámetros inválidos: ${msg}`
-    }
+    },
+    engineLabel: 'El motor de traducción:'
   },
   appOpenReminder: {
     channelName: 'Los recordatorios',
@@ -2116,6 +2149,10 @@ export const ast: TranslationSchema = {
       freeHint: 'En estos sitios descargar el ficheru del llibru, y depués abri-y al traviés de Slova: Abrir con  en descargues o col botón Descargar dende dispositivu de riba.',
       openSiteA11y: (label) => `Páxina abierta ${label}`,
       publicDomainHint: 'Tolos estos son de dominiu públicu o llicencies llibres; formatu  txt, epub. La Biblioteca Abierta y l\'Archivu d\'Internet ofrécense solo como dominios públicos pa descarga  el restu de los llibros son solo pa alquiler.',
+      readPercent: (percent) => `${percent}% lleíu`,
+      continue: 'Continuar',
+      continueA11y: (title) => `Sigue lleendo ${title}`,
+      continuePercentA11y: (title, percent) => `↑ "Continúa leyendo ${title}, ${percent}% lleíu"`
     },
     languagePicker: {
       rowA11y: (value) => `L'idioma del testu: ${value}`,
@@ -2745,6 +2782,7 @@ export const ast: TranslationSchema = {
       translateTitlesA11y: (label) => `Traducción de los nomes de les regles: ${label}`,
       translateTitlesLabel: 'Traducir los nomes',
     },
+    emptyReply: '(vacíu)'
   },
   connect: {
     tokenRejected: 'La ficha nun encaxa',
@@ -2781,6 +2819,9 @@ export const ast: TranslationSchema = {
       howToShare: 'Como compartir un vídeu',
       close: 'Cerrar',
       loadingHint: 'Esto va tardar unos segundos',
+      videoWithSubtitles: 'Video con subtítulos',
+      changeLanguage: 'Cambiar idioma',
+      chooseLanguage: 'Escueya idioma'
     },
     captcha: {
       title: 'Confirme que nun ye un robot',
@@ -3423,7 +3464,8 @@ export const ast: TranslationSchema = {
     explainTitle: 'Explicación (AI)',
     explainReloadA11y: 'Solicitar la esplicación otra vegada',
     explainEmpty: 'Nun hai nada por agora',
-    seekToMomentA11y: 'Vamos a esti momentu nel video'
+    seekToMomentA11y: 'Vamos a esti momentu nel video',
+    contextTranslationA11y: 'Traducción col contestu'
   },
   themeSwitcher: {
     dark: 'El tema escuru',
@@ -3590,6 +3632,7 @@ export const ast: TranslationSchema = {
     unknown: 'Error desconocíu',
     retry: 'Inténtalo otra vegada',
     migrationFailed: 'Error de migración',
+    reload: 'Recargar'
   },
   grammarPackErrors: {
     empty: 'Testu vacíu',
@@ -3639,7 +3682,12 @@ export const ast: TranslationSchema = {
     speakOriginal: 'Lleer el orixinal en voz alta',
     speakTranslation: 'Lleer la traducción en voz alta',
     speakAiHint: 'Llueu la pista de la IA en voz alta',
-    durationMs: 'El tiempu de visualización de la pista ensin falar, ms'
+    durationMs: 'El tiempu de visualización de la pista ensin falar, ms',
+    afterHint: 'Dempués de la pista',
+    afterHintClose: '✕ Fecha',
+    afterHintStudy: '" Aprender',
+    afterHintKnow: 'Yo sé',
+    afterHintA11y: (option) => `Dempués de la pista: ${option}`
   },
   reviewCard: {
     title: 'La to revisión ayuda a Slova a crecer',
@@ -3648,5 +3696,33 @@ export const ast: TranslationSchema = {
     later: 'Más tarde',
     laterA11y: 'Recorda-y más tarde',
     never: 'Nun vuelva apaecer'
+  },
+  examplesPage: {
+    loading: 'Cargando exemplos...',
+    empty: 'Nun hai exemplos',
+    emptyFor: (word) => `Pa ${word}`,
+    swipeHint: '↕ deslizar'
+  },
+  mediaReading: {
+    noMedia: 'Nun se seleccionaron medios.',
+    toFilters: 'A los filtros',
+    noText: 'Nun se selecciona testu.',
+    chooseText: 'Por favor escueya un testu na páxina de filtros.',
+    goToFilters: 'Vamos a los filtros',
+    bookInfo: (book, edition) => `El llibru ${book}, Edición: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Modelu de traducción: ${model}`,
+    enginePreparing: (model) => `El modelu ${model} ta preparándose: ta descargándose o empezando na memoria del dispositivu. Nun hai un porcentaxe exactu — solo se conoz en progresu o done, polo que'l círculu xire. Cuando desaparez, el modelu ta preparáu y la traducción corre ensin pauses. El modelu ye necesariu pa traducir ensin Internet.`,
+    engineDownloading: (model) => `Los archivos del modelu ${model} son descargaos al dispositivu pa que puedas traducir ensin Internet. El porcentaxe ye real (la cantidá que yá se descargó) y actualiza cada 2 segundos.`,
+    lemasTitle: 'Lemaes',
+    lemasText: 'La base de datos de lemma (formas básiques de palabres) ta siendo preparada. Con ella, les distintes formes d\'una palabra (era, fueron, ser) son agrupaes en una sola, polo que les tarxetes y el diccionariu funcionen correchamente. El porcentaxe ye real y actualiza cada 2 segundos.',
+    dictTitle: 'Dicionariu',
+    dictJa: 'Un diccionariu pa dividir el testu xaponés en palabres ta descargando: ensin él, los subtítulos nesta llingua nun se pueden dividir en palabres separaes.',
+    dictZh: 'Un diccionariu pa dividir el testu chinu en palabres ta descargando: ensin él, los subtítulos d\'esta llingua nun se pueden dividir en palabres separaes.',
+    dictOther: 'Un diccionariu pa dividir testu en palabres ta descargando: ensin él, los subtítulos d\'esta llingua nun se pueden dividir en palabres separaes.',
+    sizeUnknown: 'El tamañu nun se conoz, polo que nun hai porcentaxe.',
+    percentReal: 'El porcentaxe ye real y actualiza cada 2 segundos.',
+    showExplanationA11y: 'Mostrar esplicación'
   }
 }

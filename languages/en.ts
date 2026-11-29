@@ -97,7 +97,10 @@ export const en: TranslationSchema = {
     translationLanguageLabel: 'Translation language (language I know)',
     downloadingModel: 'Downloading model…',
     downloadingModelPercent: (percent) => `Downloading model… ${percent}%`,
-    swapLanguagesA11y: 'Swap the languages'
+    swapLanguagesA11y: 'Swap the languages',
+    learningLanguageSection: 'The language I am learning (study language)',
+    translationLanguageSection: 'The language I know (translation language)',
+    translationModelLoading: 'The translation model is loading'
   },
 
   menu: {
@@ -1122,6 +1125,26 @@ export const en: TranslationSchema = {
         blurTranslation: {
           label: 'Blur the translated subtitles',
           hint: 'The translated text is blurred until you click it',
+        },
+        lemmatization: {
+          label: 'Lemmatization',
+          hint: 'Forms of one word (run, runs, running): the popup shows how many there are, and saving keeps all checked forms',
+          unavailable: 'Word forms are only available for English and Japanese so far',
+          loadFailed: 'Could not load the word forms — try again',
+          loading: (percent) => `Loading word forms… ${percent}%`,
+          jaIntlNote: 'Japanese word forms are collected only by the dictionary tokenizer (kuromoji) — with Intl no new forms are added'
+        },
+        tokenizer: {
+          label: 'Word segmentation',
+          hintJa: 'The kuromoji dictionary (~17 MB, downloaded with the first Japanese subtitles): more accurate word boundaries, furigana and Japanese word forms. Intl is built into the browser and needs no download',
+          hintZh: 'The pinyin-pro dictionary (~19 MB, downloaded with the first Chinese subtitles): pinyin above the words. Intl is built into the browser and needs no download',
+          dict: 'Dictionary',
+          intl: 'Intl (browser)'
+        },
+        reading: {
+          furigana: 'Furigana',
+          pinyin: 'Pinyin',
+          hint: 'The reading in small print above the subtitle words'
         }
       },
       llmApi: {
@@ -1166,7 +1189,8 @@ export const en: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova mobile app',
         caption: 'Slova on your phone too',
-      }
+      },
+      saveTranslationError: (error) => `Failed to save the translation: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'Subtitle words:',
@@ -1708,6 +1732,14 @@ export const en: TranslationSchema = {
       neighbors: 'Neighboring segments for context',
       neighborsHint: 'How many neighboring segments on each side are used as context (requires "Translate with context"). 0 — no context.',
       segmentsTitle: 'Segment translation when the track has no translation',
+    },
+    modelToast: {
+      title: 'Downloading a translation model',
+      body: 'There is no standard subtitle translation model for this language pair, so a heavier offline model is being downloaded. This happens only once.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `Model ${model}: ${percent}%`,
+      ready: (model) => `The ${model} model is ready. Subtitles are translated with it.`,
+      failed: (errors) => `Could not download the translation model. ${errors}`
     }
   },
   t: {
@@ -1856,7 +1888,8 @@ export const en: TranslationSchema = {
       inProgress: 'Translation is already in progress',
       unsupported: 'Not supported on this device (iOS 18+)',
       invalidParams: (msg) => `Invalid parameters: ${msg}`
-    }
+    },
+    engineLabel: 'Translation engine:'
   },
   appOpenReminder: {
     channelName: 'Reminders',
@@ -2127,6 +2160,10 @@ export const en: TranslationSchema = {
       freeHint: 'On these sites you download the book file, then open it through Slova: “Open with” in downloads or the “Download from device” button above.',
       openSiteA11y: (label) => `Open site ${label}`,
       publicDomainHint: 'All of this is public domain or free licenses; formats — txt, epub. Open Library and Internet Archive offer only public domain for download — the rest of the books there are for rent only.',
+      readPercent: (percent) => `${percent}% read`,
+      continue: 'Continue',
+      continueA11y: (title) => `Continue reading ${title}`,
+      continuePercentA11y: (title, percent) => `Continue reading ${title}, ${percent}% read`
     },
     languagePicker: {
       rowA11y: (value) => `Text language: ${value}`,
@@ -2756,6 +2793,7 @@ export const en: TranslationSchema = {
       translateTitlesA11y: (label) => `Translation of rule names: ${label}`,
       translateTitlesLabel: 'translate the names',
     },
+    emptyReply: '(empty)'
   },
   connect: {
     tokenRejected: 'Token does not fit',
@@ -2792,6 +2830,9 @@ export const en: TranslationSchema = {
       howToShare: 'How to share a video',
       close: 'Close',
       loadingHint: 'This will take a few seconds',
+      videoWithSubtitles: 'Video with subtitles',
+      changeLanguage: 'Change language',
+      chooseLanguage: 'Choose language'
     },
     captcha: {
       title: 'Confirm that you are not a bot',
@@ -3434,7 +3475,8 @@ export const en: TranslationSchema = {
     explainTitle: 'Explanation (AI)',
     explainReloadA11y: 'Request the explanation again',
     explainEmpty: 'Empty for now',
-    seekToMomentA11y: 'Go to this moment in the video'
+    seekToMomentA11y: 'Go to this moment in the video',
+    contextTranslationA11y: 'Translation with context'
   },
   themeSwitcher: {
     dark: 'Dark theme',
@@ -3601,6 +3643,7 @@ export const en: TranslationSchema = {
     unknown: 'Unknown error',
     retry: 'Try again',
     migrationFailed: 'Migration error',
+    reload: 'Reload'
   },
   grammarPackErrors: {
     empty: 'Empty text',
@@ -3651,6 +3694,11 @@ export const en: TranslationSchema = {
     speakTranslation: 'Read the translation aloud',
     speakAiHint: 'Read the AI hint aloud',
     durationMs: 'Hint display time without speech, ms',
+    afterHint: 'After the hint',
+    afterHintClose: '✕ Close',
+    afterHintStudy: '‹ Learn',
+    afterHintKnow: 'I know ›',
+    afterHintA11y: (option) => `After the hint: ${option}`
   },
   reviewCard: {
     title: 'Your review helps Slova grow',
@@ -3659,5 +3707,33 @@ export const en: TranslationSchema = {
     later: 'Later',
     laterA11y: 'Remind me later',
     never: 'Don\'t show again',
+  },
+  examplesPage: {
+    loading: 'Loading examples…',
+    empty: 'No examples',
+    emptyFor: (word) => `for “${word}”`,
+    swipeHint: '↕ swipe'
+  },
+  mediaReading: {
+    noMedia: 'No media selected.',
+    toFilters: 'To filters',
+    noText: 'No text selected.',
+    chooseText: 'Please choose a text on the filters page.',
+    goToFilters: 'Go to filters',
+    bookInfo: (book, edition) => `Book ${book}, Edition: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Translation model: ${model}`,
+    enginePreparing: (model) => `The “${model}” model is getting ready: it is downloading or starting in the device memory. There is no exact percentage here — only “in progress” or “done” is known, so the circle just spins. When it disappears, the model is ready and translation runs without pauses. The model is needed to translate without the internet.`,
+    engineDownloading: (model) => `The “${model}” model files are downloading to the device so you can translate without the internet. The percentage is real (how much is already downloaded) and updates every 2 seconds.`,
+    lemasTitle: 'Lemmas',
+    lemasText: 'The lemma database (base forms of words) is being prepared. With it, different forms of one word (was, were, be) are grouped into one, so cards and the dictionary work correctly. The percentage is real and updates every 2 seconds.',
+    dictTitle: 'Dictionary',
+    dictJa: 'A dictionary for splitting Japanese text into words is downloading: without it, subtitles in this language cannot be split into separate words.',
+    dictZh: 'A dictionary for splitting Chinese text into words is downloading: without it, subtitles in this language cannot be split into separate words.',
+    dictOther: 'A dictionary for splitting text into words is downloading: without it, subtitles in this language cannot be split into separate words.',
+    sizeUnknown: 'The size is not known yet, so there is no percentage.',
+    percentReal: 'The percentage is real and updates every 2 seconds.',
+    showExplanationA11y: 'Show explanation'
   }
 }

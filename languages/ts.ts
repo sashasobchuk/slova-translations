@@ -86,7 +86,10 @@ export const ts: TranslationSchema = {
     translationLanguageLabel: 'Ririmi ra vuhundzuluxeri (ririmi leri ndzi ri tivaka)',
     downloadingModel: 'Ku kopa xifaniso...',
     downloadingModelPercent: (percent) => `Ku kopa xifaniso... ${percent}%`,
-    swapLanguagesA11y: 'Cinca Tindzimi'
+    swapLanguagesA11y: 'Cinca Tindzimi',
+    learningLanguageSection: 'Ririmi leri ndzi ri dyondzaka (ririmi ro dyondza)',
+    translationLanguageSection: 'Ririmi leri ndzi ri tivaka (ririmi ra vuhundzuluxeri)',
+    translationModelLoading: 'Xikombiso xa vuhundzuluxeri xa nghenisiwa'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const ts: TranslationSchema = {
         blurTranslation: {
           label: 'Hundzuluxela swihlokwana hi ndlela leyi nga vonakiki',
           hint: 'Tsalwa leri hundzuluxeriweke a ri vonaki kahle ku fikela loko u ri thayipa'
+        },
+        lemmatization: {
+          label: 'Vuvabyi bya Lemmatization',
+          hint: 'Swivumbeko swa rito rin\'we (ku tsutsuma, ku tsutsuma, ku tsutsuma): xibokisana xi komba leswaku i swingani, naswona ku hlayisa swi hlayisa swivumbeko hinkwaswo leswi kamberiweke',
+          unavailable: 'Swivumbeko swa marito swa kumeka ntsena eka Xinghezi na Xijapani ku fikela sweswi',
+          loadFailed: 'Ku tsandzeka ku nghenisa tifomo ta marito — ringeta nakambe',
+          loading: (percent) => `Ku nghenisa tifomo ta marito... ${percent}%`,
+          jaIntlNote: 'Swivumbeko swa marito ya Xijapani swi hlengeletiwa ntsena hi dictionary tokenizer (kuromoji) — na Intl ku hava swivumbeko swintshwa leswi engeteriwaka'
+        },
+        tokenizer: {
+          label: 'Ku avanyisiwa ka marito',
+          hintJa: 'Xihlamusela-marito xa kuromoji (~17 MB, yi kopiwa yi ri ni marito yo sungula ya Xijapani): marito lama kongomeke, furigana ni swivumbeko swa marito ya Xijapani. Intl yi akiwile eka browser naswona a yi lavi ku nghenisiwa',
+          hintZh: 'Xihlamusela-marito xa pinyin-pro (~19 MB, yi kopiwa yi ri ni marito yo sungula ya Xichayina): pinyin ehenhla ka marito. Intl yi akiwile eka browser naswona a yi lavi ku nghenisiwa',
+          dict: 'Xihlamusela marito',
+          intl: 'Intl (browser)'
+        },
+        reading: {
+          furigana: 'Furigana',
+          pinyin: 'Pinyin',
+          hint: 'Leswi tsariweke hi maletere lamatsongo ehenhla ka marito ya le hansi'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const ts: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova app ya selfoni',
         caption: 'Slova ni le ka riqingho ra wena',
-      }
+      },
+      saveTranslationError: (error) => `Ku tsandzeka ku hlayisa vuhundzuluxeri: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'Marito lama nge:',
@@ -1697,6 +1721,14 @@ export const ts: TranslationSchema = {
       neighbors: 'Swiphemu-phemu leswi vandzamaneke',
       neighborsHint: 'I swiphemu swingani leswi nga ekusuhi eka tlhelo rin\'wana ni rin\'wana leswi tirhisiwaka tanihi mongo (swi lava "Hundzuluxa hi mongo"). 0  a ku na mongo.',
       segmentsTitle: 'Vuhundzuluxeri bya swiphemu loko risimu ri nga ri na vuhundzuluxeri',
+    },
+    modelToast: {
+      title: 'Kopa kopi ya nkandziyiso',
+      body: 'A ku na mpfampfarhuto wa le hansi lowu tirhisiwaka eka mpatswa lowu wa tindzimi, kutani mpfampfarhuto lowu rharhanganeke wa le handle ka inthanete wa nghenisiwa. Leswi swi humelela kan\'we ntsena.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `Xikombiso ${model}: ${percent}%`,
+      ready: (model) => `Xikombiso xa ${model} xi lunghile. Ti-subtitle ti hundzuluxeriwa na yona.`,
+      failed: (errors) => `A swi koteki ku kopa mpfapfarhuto wa vuhundzuluxeri. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const ts: TranslationSchema = {
       inProgress: 'Vuhundzuluxeri se byi sungurile',
       unsupported: 'A yi seketeriwi eka xitirhisiwa lexi (iOS 18+)',
       invalidParams: (msg) => `Mimpimanyeto leyi nga tirhiki: ${msg}`
-    }
+    },
+    engineLabel: 'Movha wo hundzuluxela:'
   },
   appOpenReminder: {
     channelName: 'Switsundzuxo',
@@ -2116,6 +2149,10 @@ export const ts: TranslationSchema = {
       freeHint: 'Eka ti-website leti u kopa fayili ya buku, kutani u yi pfula hi ku tirhisa Slova: Pfula hi ku tirhisa  in downloads kumbe Download from device button leyi nga laha henhla.',
       openSiteA11y: (label) => `Ndhawu leyi pfulekeke ${label}`,
       publicDomainHint: 'Hinkwaswo leswi i swa vanhu hinkwavo kumbe i tilayisense ta mahala; ti-format i  txt, epub. Layiburari ya Open Library na Internet Archive ti nyikela tibuku ta mani na mani ntsena leswaku ti kopiwa  tibuku letin\'wana ti kona leswaku ti hirhiwa ntsena.',
+      readPercent: (percent) => `${percent}% yi hlayiwile`,
+      continue: 'Hambeta',
+      continueA11y: (title) => `Hambeta u hlaya ${title}`,
+      continuePercentA11y: (title, percent) => `Hambeta u hlaya ${title}, ${percent}% hlaya`
     },
     languagePicker: {
       rowA11y: (value) => `Ririmi ra tsalwa: ${value}`,
@@ -2745,6 +2782,7 @@ export const ts: TranslationSchema = {
       translateTitlesA11y: (label) => `Vuhundzuluxeri bya mavito ya milawu: ${label}`,
       translateTitlesLabel: 'hundzuluxela mavito',
     },
+    emptyReply: '(a ri na nchumu)'
   },
   connect: {
     tokenRejected: 'Mfungho a wu ringani',
@@ -2781,6 +2819,9 @@ export const ts: TranslationSchema = {
       howToShare: 'Ndlela yo avelana vhidiyo',
       close: 'Ku pfala',
       loadingHint: 'Leswi swi ta teka tisekoni ti nga ri tingani',
+      videoWithSubtitles: 'Vhidiyo leyi nga ni tinhlamuselo ta le hansi',
+      changeLanguage: 'Ku cinca ririmi',
+      chooseLanguage: 'Hlawula ririmi'
     },
     captcha: {
       title: 'Tiyisisa leswaku a wu roboti',
@@ -3423,7 +3464,8 @@ export const ts: TranslationSchema = {
     explainTitle: 'Nhlamuselo (AI)',
     explainReloadA11y: 'Kombela nhlamuselo nakambe',
     explainEmpty: 'A ku na nchumu sweswi',
-    seekToMomentA11y: 'Nghena eka xiyenge lexi xa vhidiyo'
+    seekToMomentA11y: 'Nghena eka xiyenge lexi xa vhidiyo',
+    contextTranslationA11y: 'Vuhundzuluxeri lebyi nga ni mongo'
   },
   themeSwitcher: {
     dark: 'Nhloko mhaka ya munyama',
@@ -3590,6 +3632,7 @@ export const ts: TranslationSchema = {
     unknown: 'Xihoxo lexi nga tiviwiki',
     retry: 'Ringeta nakambe',
     migrationFailed: 'Xihoxo xa ku rhurha',
+    reload: 'Tlhela u hoxa'
   },
   grammarPackErrors: {
     empty: 'Tsalwa leri nga riki na nchumu',
@@ -3639,7 +3682,12 @@ export const ts: TranslationSchema = {
     speakOriginal: 'Hlaya tsalwa ra kona hi rito ra le henhla',
     speakTranslation: 'Hlaya vuhundzuluxeri hi rito leri twalaka',
     speakAiHint: 'Hlayela ehenhla xitsundzuxo xa AI',
-    durationMs: 'Ku kombisa nkarhi handle ko vulavula, ms'
+    durationMs: 'Ku kombisa nkarhi handle ko vulavula, ms',
+    afterHint: 'Endzhaku ka xiringanyeto',
+    afterHintClose: '✕ Ku pfala',
+    afterHintStudy: '‹ Dyondza',
+    afterHintKnow: 'Ndza swi tiva ›',
+    afterHintA11y: (option) => `Endzhaku ka vuthala: ${option}`
   },
   reviewCard: {
     title: 'Nkambisiso wa wena wu pfuna Slova ku kula',
@@ -3648,5 +3696,33 @@ export const ts: TranslationSchema = {
     later: 'Endzhaku ka nkarhi',
     laterA11y: 'Ndzi tsundzuxe endzhaku',
     never: 'U nga ha vuyi'
+  },
+  examplesPage: {
+    loading: 'Ku nghenisa swikombiso...',
+    empty: 'A ku na swikombiso',
+    emptyFor: (word) => `eka ${word}`,
+    swipeHint: '↕ swipe'
+  },
+  mediaReading: {
+    noMedia: 'A ku na xitirhisiwa lexi hlawuriweke.',
+    toFilters: 'Swihlovo',
+    noText: 'A ku na tsalwa leri hlawuriweke.',
+    chooseText: 'Hi kombela u hlawula tsalwa eka tluka ra swihlovo.',
+    goToFilters: 'Famba eka tifiltara',
+    bookInfo: (book, edition) => `Buku ${book}, Nkandziyiso: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Xikombiso xa ku hundzuluxela: ${model}`,
+    enginePreparing: (model) => `Xikombiso xa ${model} xi le ku lulamiseni: xi le ku lahleriweni kumbe ku sunguriwa eka xitshuriwa xa xitirhisiwa. A ku na phesentexini leyi kongomeke laha — ku tiviwa ntsena "leyi nga eku endliweni" kumbe "leyi hetiweke", kutani xirhendzevutana xa rhendzeleka. Loko xi nyamalala, xifaniso xi va xi lunghekile naswona ku hundzuluxela ku ya emahlweni handle ko kavanyetiwa. Ntila lowu wa laveka ku hundzuluxela handle ka inthanete.`,
+    engineDownloading: (model) => `Tifilimi ta ${model} ta mpfampfarhuto ta nghenisiwa eka xitirhisiwa leswaku u ta kota ku hundzuluxela handle ko tirhisa Internet. Tiphesente ta kona i ta xiviri (i tingani leti se ti kopiweke) naswona ti pfuxetiwa eka tisekene tin'wana ni tin'wana timbirhi.`,
+    lemasTitle: 'Ti-lemma',
+    lemasText: 'Nxaxamelo wa ti-lemma (mixaka ya xisekelo ya marito) wa karhi wa lunghiseleriwa. Hi ku tirhisa yona, swivumbeko swo hambana-hambana swa rito rin\'we (was, were, be) swi hlanganisiwa swi va rito rin\'we, kutani makhadi ni xihlamusela-marito swi tirha kahle. Tiphesente ta kona i ta xiviri naswona ti cinciwa eka tisekoni tin\'wana ni tin\'wana timbirhi.',
+    dictTitle: 'Xihlamusela marito',
+    dictJa: 'U nga kopa xihlamusela-marito lexi pfunaka ku hambanisa marito ya Xijapani: handle ka xona, swihlokwana swa ririmi leri a swi nge avanyisiwi swi va marito lama hambaneke.',
+    dictZh: 'U nga kopa xihlamusela-marito xo avanyisa marito ya Xichayina: handle ka xona, swihlokwana swa ririmi leri a swi nge avanyisiwi swi va marito lama hambaneke.',
+    dictOther: 'U nga kopa xihlamusela-marito lexi hambanisaka marito: handle ka xona, swihlokwana swa ririmi leri a swi nge hambanisiwi swi va marito lama hambaneke.',
+    sizeUnknown: 'Mpimo wa kona a wu si tiviwa, hikwalaho a ku na tiphesente ta kona.',
+    percentReal: 'Tiphesente ta kona i ta xiviri naswona ti cinciwa eka tisekoni tin\'wana ni tin\'wana timbirhi.',
+    showExplanationA11y: 'Kombisa nhlamuselo'
   }
 }

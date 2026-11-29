@@ -86,7 +86,10 @@ export const no: TranslationSchema = {
     translationLanguageLabel: 'Oversettelsesspråk (språket jeg kan)',
     downloadingModel: 'Laster ned modell…',
     downloadingModelPercent: (percent) => `Laster ned modell… ${percent} %`,
-    swapLanguagesA11y: 'Bytt om på språkene'
+    swapLanguagesA11y: 'Bytt om på språkene',
+    learningLanguageSection: 'Språket jeg lærer (læringsspråk)',
+    translationLanguageSection: 'Språket jeg kan (oversettelsesspråk)',
+    translationModelLoading: 'Oversettelsesmodellen lastes inn'
   },
 
   menu: {
@@ -1117,6 +1120,26 @@ export const no: TranslationSchema = {
         blurTranslation: {
           label: 'Blur oversettede undertekster',
           hint: 'Den oversatte teksten er uskarp til du klikker den'
+        },
+        lemmatization: {
+          label: 'Lemmatisering',
+          hint: 'Former av ett ord (run, runs, running): popup-vinduet viser hvor mange det er, og ved lagring lagres alle avkryssede former',
+          unavailable: 'Ordformer finnes foreløpig bare for engelsk og japansk',
+          loadFailed: 'Kunne ikke laste ordformene — prøv igjen',
+          loading: (percent) => `Laster ordformer… ${percent}%`,
+          jaIntlNote: 'Japanske former samles bare av ordbok-tokenizeren (kuromoji) — med Intl kommer det ingen nye former'
+        },
+        tokenizer: {
+          label: 'Orddeling',
+          hintJa: 'Ordboken kuromoji (~17 MB, lastes ned med de første japanske undertekstene): mer nøyaktige ordgrenser, furigana, japanske ordformer. Intl er innebygd i nettleseren, uten nedlasting',
+          hintZh: 'Ordboken pinyin-pro (~19 MB, lastes ned med de første kinesiske undertekstene): pinyin over ordene. Intl er innebygd i nettleseren, uten nedlasting',
+          dict: 'Ordbok',
+          intl: 'Intl (nettleser)'
+        },
+        reading: {
+          furigana: 'Furigana',
+          pinyin: 'Pinyin',
+          hint: 'Uttalen med liten skrift over ordene i undertekstene'
         }
       },
       llmApi: {
@@ -1161,7 +1184,8 @@ export const no: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova mobilapp',
         caption: 'Slova også på mobilen',
-      }
+      },
+      saveTranslationError: (error) => `Kunne ikke lagre oversettelsen: ${error}`
     },
 
     sidePopup: {
@@ -1703,6 +1727,14 @@ export const no: TranslationSchema = {
       neighbors: 'Nabosegmenter for kontekst',
       neighborsHint: 'Hvor mange nabosegmenter på hver side som brukes som kontekst (krever «Oversett med kontekst»). 0 — ingen kontekst.',
       segmentsTitle: 'Segmentoversettelse hvis sporet ikke har oversettelse',
+    },
+    modelToast: {
+      title: 'Laster ned en oversettelsesmodell',
+      body: 'Det finnes ingen standardmodell for oversettelse av undertekster for dette språkparet, derfor lastes en tyngre frakoblet modell ned. Dette skjer bare én gang.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `Modell ${model}: ${percent}%`,
+      ready: (model) => `Modellen ${model} er klar. Undertekstene oversettes med den.`,
+      failed: (errors) => `Kunne ikke laste ned oversettelsesmodellen. ${errors}`
     }
   },
   translateFontSizePopup: {
@@ -1843,7 +1875,8 @@ export const no: TranslationSchema = {
       inProgress: 'Oversettelsen pågår allerede',
       unsupported: 'Støttes ikke på denne enheten (iOS 18+)',
       invalidParams: (msg) => `Ugyldige parametere: ${msg}`
-    }
+    },
+    engineLabel: 'Oversettelsesmotor:'
   },
   appOpenReminder: {
     channelName: 'Påminnelser',
@@ -2114,6 +2147,10 @@ export const no: TranslationSchema = {
       freeHint: 'Last ned bokfilen fra disse nettstedene, og åpne den deretter via Slova: «Åpne i» i nedlastinger eller knappen «Last opp fra enhet» ovenfor.',
       openSiteA11y: (label) => `Åpne nettstedet ${label}`,
       publicDomainHint: 'Alt dette er i det fri eller har frie lisenser; formatene er txt og epub. Hos Open Library og Internet Archive kan du bare laste ned public domain — resten kan kun lånes.',
+      readPercent: (percent) => `${percent}% lest`,
+      continue: 'Fortsett',
+      continueA11y: (title) => `Fortsett å lese ${title}`,
+      continuePercentA11y: (title, percent) => `Fortsett å lese ${title}, ${percent}% lest`
     },
     languagePicker: {
       rowA11y: (value) => `Tekstspråk: ${value}`,
@@ -2743,6 +2780,7 @@ export const no: TranslationSchema = {
       translateTitlesA11y: (label) => `Oversettelse av regelnavn: ${label}`,
       translateTitlesLabel: 'oversett titler',
     },
+    emptyReply: '(tomt)'
   },
   connect: {
     tokenRejected: 'Ugyldig token',
@@ -2779,6 +2817,9 @@ export const no: TranslationSchema = {
       howToShare: 'Slik deler du en video',
       close: 'Lukk',
       loadingHint: 'Dette tar noen sekunder',
+      videoWithSubtitles: 'Video med undertekster',
+      changeLanguage: 'Bytt språk',
+      chooseLanguage: 'Velg språk'
     },
     captcha: {
       title: 'Bekreft at du ikke er en robot',
@@ -3421,7 +3462,8 @@ export const no: TranslationSchema = {
     explainTitle: 'Forklaring (AI)',
     explainReloadA11y: 'Hent forklaring på nytt',
     explainEmpty: 'Foreløpig tomt',
-    seekToMomentA11y: 'Gå til dette øyeblikket i videoen'
+    seekToMomentA11y: 'Gå til dette øyeblikket i videoen',
+    contextTranslationA11y: 'Oversettelse med kontekst'
   },
   themeSwitcher: {
     dark: 'Mørkt tema',
@@ -3588,6 +3630,7 @@ export const no: TranslationSchema = {
     unknown: 'Ukjent feil',
     retry: 'Prøv på nytt',
     migrationFailed: 'Migreringsfeil',
+    reload: 'Last inn på nytt'
   },
   grammarPackErrors: {
     empty: 'Tom tekst',
@@ -3637,7 +3680,12 @@ export const no: TranslationSchema = {
     speakOriginal: 'Les originalen høyt',
     speakTranslation: 'Les oversettelsen høyt',
     speakAiHint: 'Les AI hint høyt',
-    durationMs: 'Hint visningstid uten tale, ms'
+    durationMs: 'Hint visningstid uten tale, ms',
+    afterHint: 'Etter hintet',
+    afterHintClose: '✕ Lukk',
+    afterHintStudy: '‹ Lær',
+    afterHintKnow: 'Kan det ›',
+    afterHintA11y: (option) => `Etter hintet: ${option}`
   },
   reviewCard: {
     title: 'Anmeldelsen din hjelper Slova å vokse',
@@ -3646,5 +3694,33 @@ export const no: TranslationSchema = {
     later: 'Senere',
     laterA11y: 'Minn meg på senere',
     never: 'Ikke vis igjen',
+  },
+  examplesPage: {
+    loading: 'Laster eksempler…',
+    empty: 'Ingen eksempler',
+    emptyFor: (word) => `for «${word}»`,
+    swipeHint: '↕ sveip'
+  },
+  mediaReading: {
+    noMedia: 'Ingen medier valgt.',
+    toFilters: 'Til filtrene',
+    noText: 'Ingen tekst valgt.',
+    chooseText: 'Velg en tekst på filtersiden.',
+    goToFilters: 'Gå til filtrene',
+    bookInfo: (book, edition) => `Bok ${book}, Utgave: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Oversettelsesmodell: ${model}`,
+    enginePreparing: (model) => `Modellen «${model}» gjøres klar: den lastes ned eller startes i enhetens minne. Her finnes ingen nøyaktig prosent — bare «pågår» eller «ferdig» er kjent, derfor snurrer sirkelen bare. Når den forsvinner, er modellen klar og oversettelsen går uten pauser. Modellen trengs for å oversette uten internett.`,
+    engineDownloading: (model) => `Filene til modellen «${model}» lastes ned til enheten for å oversette uten internett. Prosenten er ekte (hvor mye som allerede er lastet ned) og oppdateres hvert 2. sekund.`,
+    lemasTitle: 'Lemmaer',
+    lemasText: 'Lemmadatabasen (grunnformer av ord) gjøres klar. Med den samles ulike former av ett ord (var, blir, er) til én, og kort og ordbok fungerer riktig. Prosenten er ekte og oppdateres hvert 2. sekund.',
+    dictTitle: 'Ordbok',
+    dictJa: 'En ordbok for å dele japansk tekst i ord lastes ned: uten den kan ikke undertekster på dette språket deles i enkeltord.',
+    dictZh: 'En ordbok for å dele kinesisk tekst i ord lastes ned: uten den kan ikke undertekster på dette språket deles i enkeltord.',
+    dictOther: 'En ordbok for å dele tekst i ord lastes ned: uten den kan ikke undertekster på dette språket deles i enkeltord.',
+    sizeUnknown: 'Størrelsen er ikke kjent ennå, derfor er det ingen prosent.',
+    percentReal: 'Prosenten er ekte og oppdateres hvert 2. sekund.',
+    showExplanationA11y: 'Vis forklaring'
   }
 }

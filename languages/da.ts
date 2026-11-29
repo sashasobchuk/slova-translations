@@ -86,7 +86,10 @@ export const da: TranslationSchema = {
     translationLanguageLabel: 'Oversættelsessprog (sproget jeg kan)',
     downloadingModel: 'Downloader model…',
     downloadingModelPercent: (percent) => `Downloader model… ${percent}%`,
-    swapLanguagesA11y: 'Byt om på sprogene'
+    swapLanguagesA11y: 'Byt om på sprogene',
+    learningLanguageSection: 'Det sprog, jeg lærer (studerende sprog)',
+    translationLanguageSection: 'Det sprog, jeg kender (oversættelsessprog)',
+    translationModelLoading: 'Oversættelsesmodellen indlæses'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const da: TranslationSchema = {
         blurTranslation: {
           label: 'Blur de oversatte undertekster',
           hint: 'Den oversatte tekst er sløret, indtil du klikker på det'
+        },
+        lemmatization: {
+          label: 'Lemmatisering',
+          hint: 'Former af et ord (kør, kør, kør): popup viser, hvor mange der er, og gemme holder alle kontrollerede former',
+          unavailable: 'Ordformer er kun tilgængelige for engelsk og japansk indtil videre',
+          loadFailed: 'Kunne ikke indlæse ordformularen — prøv igen',
+          loading: (percent) => `Indlæsning af ordformer... ${percent}%`,
+          jaIntlNote: 'Japanske ordformer indsamles kun af ordbogens tokenizer (kuromoji) — med Intl ingen nye former tilføjes'
+        },
+        tokenizer: {
+          label: 'Ordsegmentering',
+          hintJa: 'Kuromoji ordbogen (~17 MB, downloadet med de første japanske undertekster): mere præcise ordgrænser, furigana og japanske ordformer. Intl er indbygget i browseren og behøver ingen download',
+          hintZh: 'The pinyin-pro dictionary (~19 MB, downloadet med de første kinesiske undertekster): pinyin over ordene. Intl er indbygget i browseren og behøver ingen download',
+          dict: 'Ordbog',
+          intl: 'Intl (browser)'
+        },
+        reading: {
+          furigana: 'Furiga',
+          pinyin: 'Pinyin',
+          hint: 'Den læsning i små print over underteksten ord'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const da: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova-mobilapp',
         caption: 'Slova også på din telefon',
-      }
+      },
+      saveTranslationError: (error) => `Fejl med at gemme oversættelsen: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'Undertekstord:',
@@ -1697,6 +1721,14 @@ export const da: TranslationSchema = {
       neighbors: 'Tilstødende segmenter til kontekst',
       neighborsHint: 'Hvor mange tilstødende segmenter på hver side der bruges som kontekst (kræver "Oversæt med kontekst"). 0 — ingen kontekst.',
       segmentsTitle: 'Segmentoversættelse, når sporet ikke har nogen oversættelse',
+    },
+    modelToast: {
+      title: 'Download af en oversættelsesmodel',
+      body: 'Der er ingen standard undertekst oversættelsesmodel for dette sprogpar, så en tungere offline model er ved at blive downloadet. Det sker kun én gang.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `Model ${model}: ${percent}%`,
+      ready: (model) => `${model}-modellen er klar. Undertekster er oversat med det.`,
+      failed: (errors) => `Kunne ikke downloade oversættelsesmodellen. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const da: TranslationSchema = {
       inProgress: 'Oversættelse er allerede i gang',
       unsupported: 'Understøttes ikke på denne enhed (iOS 18+)',
       invalidParams: (msg) => `Ugyldige parametre: ${msg}`
-    }
+    },
+    engineLabel: 'Oversættelsesmotor:'
   },
   appOpenReminder: {
     channelName: 'Påmindelser',
@@ -2116,6 +2149,10 @@ export const da: TranslationSchema = {
       freeHint: 'På disse websteder downloader du bogfilen og åbner den derefter gennem Slova: “Åbn med” i downloads eller knappen “Download fra enhed” ovenfor.',
       openSiteA11y: (label) => `Åbn websted ${label}`,
       publicDomainHint: 'Alt dette er offentligt domæne eller frie licenser; formater — txt, epub. Open Library og Internet Archive tilbyder kun offentligt domæne til download — resten af bøgerne der er kun til leje.',
+      readPercent: (percent) => `${percent}% læst`,
+      continue: 'Fortsæt',
+      continueA11y: (title) => `Fortsæt med at læse ${title}`,
+      continuePercentA11y: (title, percent) => `Fortsæt med at læse ${title}, ${percent}% læst`
     },
     languagePicker: {
       rowA11y: (value) => `Tekstsprog: ${value}`,
@@ -2745,6 +2782,7 @@ export const da: TranslationSchema = {
       translateTitlesA11y: (label) => `Oversættelse af regelnavne: ${label}`,
       translateTitlesLabel: 'oversæt navnene',
     },
+    emptyReply: '(tomt)'
   },
   connect: {
     tokenRejected: 'Token passer ikke',
@@ -2781,6 +2819,9 @@ export const da: TranslationSchema = {
       howToShare: 'Sådan deler du en video',
       close: 'Luk',
       loadingHint: 'Dette tager et par sekunder',
+      videoWithSubtitles: 'Video med undertekster',
+      changeLanguage: 'Ændre sprog',
+      chooseLanguage: 'Vælg sprog'
     },
     captcha: {
       title: 'Bekræft, at du ikke er en robot',
@@ -3423,7 +3464,8 @@ export const da: TranslationSchema = {
     explainTitle: 'Forklaring (AI)',
     explainReloadA11y: 'Anmod om forklaringen igen',
     explainEmpty: 'Tom for nu',
-    seekToMomentA11y: 'Gå til dette øjeblik i videoen'
+    seekToMomentA11y: 'Gå til dette øjeblik i videoen',
+    contextTranslationA11y: 'Oversættelse med kontekst'
   },
   themeSwitcher: {
     dark: 'Mørkt tema',
@@ -3590,6 +3632,7 @@ export const da: TranslationSchema = {
     unknown: 'Ukendt fejl',
     retry: 'Prøv igen',
     migrationFailed: 'Migreringsfejl',
+    reload: 'Genopladning'
   },
   grammarPackErrors: {
     empty: 'Tom tekst',
@@ -3639,7 +3682,12 @@ export const da: TranslationSchema = {
     speakOriginal: 'Læs originalen højt',
     speakTranslation: 'Læs oversættelsen højt',
     speakAiHint: 'Læs AI-hintet højt',
-    durationMs: 'Hint visningstid uden tale, ms'
+    durationMs: 'Hint visningstid uden tale, ms',
+    afterHint: 'Efter hint',
+    afterHintClose: '✕ Tæt',
+    afterHintStudy: '‹ Lære',
+    afterHintKnow: 'Jeg ved det',
+    afterHintA11y: (option) => `Efter hint: ${option}`
   },
   reviewCard: {
     title: 'Din anmeldelse hjælper Slova med at vokse',
@@ -3648,5 +3696,33 @@ export const da: TranslationSchema = {
     later: 'Senere',
     laterA11y: 'Mind mig om det senere',
     never: 'Kom ikke igen'
+  },
+  examplesPage: {
+    loading: 'Indlæser eksempler...',
+    empty: 'Ingen eksempler',
+    emptyFor: (word) => `for ${word}`,
+    swipeHint: '↕ swipe'
+  },
+  mediaReading: {
+    noMedia: 'Ingen medier er valgt.',
+    toFilters: 'Til filter',
+    noText: 'Der er ikke valgt tekst.',
+    chooseText: 'Vælg venligst en tekst på filtersiden.',
+    goToFilters: 'Gå til filtre',
+    bookInfo: (book, edition) => `Bog ${book}, Udgave: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Oversættelsesmodel: ${model}`,
+    enginePreparing: (model) => `${model}-modellen bliver klar: den downloader eller starter i enhedens hukommelse. Der er ingen nøjagtig procentdel her — kun "i gang" eller "færdigt" er kendt, så cirklen drejer sig bare. Når det forsvinder, er modellen klar, og oversættelsen kører uden pauser. Modellen er nødvendig for at oversætte uden internet.`,
+    engineDownloading: (model) => `${model} modelfilerne downloades til enheden, så du kan oversætte uden internet. Procentdelen er reel (hvor meget der allerede er downloadet) og opdateres hvert 2. sekund.`,
+    lemasTitle: 'Lemmaer',
+    lemasText: 'Lemma-databasen (grundformer for ord) er ved at blive udarbejdet. Med den er forskellige former for ét ord (var, var, være) grupperet i ét, så kortene og ordbogen fungerer korrekt. Procentandelen er reel og opdateres hvert 2. sekund.',
+    dictTitle: 'Ordbog',
+    dictJa: 'En ordbog til opdeling af japansk tekst i ord downloades: uden den kan undertekster på dette sprog ikke opdeles i separate ord.',
+    dictZh: 'En ordbog til opdeling af kinesisk tekst i ord downloades: uden den kan undertekster på dette sprog ikke opdeles i separate ord.',
+    dictOther: 'En ordbog til opdeling af tekst i ord downloades: uden den kan undertekster på dette sprog ikke opdeles i separate ord.',
+    sizeUnknown: 'Størrelsen er endnu ikke kendt, så der er ingen procentsats.',
+    percentReal: 'Procentandelen er reel og opdateres hvert 2. sekund.',
+    showExplanationA11y: 'Vis forklaring'
   }
 }

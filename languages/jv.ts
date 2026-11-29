@@ -86,7 +86,10 @@ export const jv: TranslationSchema = {
     translationLanguageLabel: 'Basa terjemahan (basa sing tak ngerteni)',
     downloadingModel: 'Ngundhuh model…',
     downloadingModelPercent: (percent) => `Ngundhuh model… ${percent}%`,
-    swapLanguagesA11y: 'Ganti posisi basa'
+    swapLanguagesA11y: 'Ganti posisi basa',
+    learningLanguageSection: 'Basa sing lagi aku sinau (basa sinau)',
+    translationLanguageSection: 'Basa sing aku ngerti (basa terjemahan)',
+    translationModelLoading: 'Model terjemahan lagi dimuat'
   },
 
   menu: {
@@ -1118,6 +1121,26 @@ export const jv: TranslationSchema = {
         blurTranslation: {
           label: 'Blur subtitles sing diterjemahaké',
           hint: 'Tèks diterjemahaké wis kabur nganti sampeyan klik'
+        },
+        lemmatization: {
+          label: 'Lematisasi',
+          hint: 'Wujud saka siji tembung (run, runs, running): popup nuduhake cacahe, lan nalika disimpen kabeh wujud sing dicenthang uga disimpen',
+          unavailable: 'Wujud tembung saiki mung ana kanggo basa Inggris lan Jepang',
+          loadFailed: 'Wujud tembung ora bisa dimuat — coba maneh',
+          loading: (percent) => `Mbukak wujud tembung… ${percent}%`,
+          jaIntlNote: 'Wujud basa Jepang mung diklumpukake tokenizer kamus (kuromoji) — nganggo Intl ora ana wujud anyar'
+        },
+        tokenizer: {
+          label: 'Pamisahan dadi tembung',
+          hintJa: 'Kamus kuromoji (~17 MB, diundhuh bareng subtitel Jepang sing kapisan): wates tembung luwih pas, furigana, wujud tembung Jepang. Intl wis ana ing browser, ora perlu diundhuh',
+          hintZh: 'Kamus pinyin-pro (~19 MB, diundhuh bareng subtitel Cina sing kapisan): pinyin ing ndhuwur tembung. Intl wis ana ing browser, ora perlu diundhuh',
+          dict: 'Kamus',
+          intl: 'Intl (browser)'
+        },
+        reading: {
+          furigana: 'Furigana',
+          pinyin: 'Pinyin',
+          hint: 'Waosan nganggo aksara cilik ing ndhuwur tembung subtitel'
         }
       },
       llmApi: {
@@ -1162,7 +1185,8 @@ export const jv: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Aplikasi seluler Slova',
         caption: 'Slova uga ing ponsel',
-      }
+      },
+      saveTranslationError: (error) => `Terjemahan ora bisa disimpen: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'Tembung subtitel:',
@@ -1703,6 +1727,14 @@ export const jv: TranslationSchema = {
       neighbors: 'Segmen jejer kanggo konteks',
       neighborsHint: 'Pira segmen jejer saben sisih sing dienggo konteks (butuh «Terjemahake nganggo konteks»). 0 — tanpa konteks.',
       segmentsTitle: 'Terjemahan segmen yen trek ora duwe terjemahan',
+    },
+    modelToast: {
+      title: 'Ngundhuh model terjemahan',
+      body: 'Ora ana model standar kanggo nerjemahake subtitel kanggo pasangan basa iki, mula model offline sing luwih abot lagi diundhuh. Iki mung sapisan.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `Model ${model}: ${percent}%`,
+      ready: (model) => `Model ${model} wis siap. Subtitel diterjemahake nganggo model iki.`,
+      failed: (errors) => `Model terjemahan ora bisa diundhuh. ${errors}`
     }
   },
   translateFontSizePopup: {
@@ -1843,7 +1875,8 @@ export const jv: TranslationSchema = {
       inProgress: 'Terjemahan wis lagi mlaku',
       unsupported: 'Ora didhukung ing piranti iki (iOS 18+)',
       invalidParams: (msg) => `Parameter ora valid: ${msg}`
-    }
+    },
+    engineLabel: 'Mesin terjemahan:'
   },
   appOpenReminder: {
     channelName: 'Pangéling',
@@ -2114,6 +2147,10 @@ export const jv: TranslationSchema = {
       freeHint: 'Saka situs iki sampeyan ngundhuh file buku, banjur mbukak liwat Slova: «Bukak nganggo» ing undhuhan utawa tombol «Undhuh saka piranti» ing dhuwur.',
       openSiteA11y: (label) => `Bukak situs ${label}`,
       publicDomainHint: 'Kabeh iki domain publik utawa lisensi gratis; format — txt, epub. Ing Open Library lan Internet Archive mung domain publik sing diundhuh — liyane mung disewakake.',
+      readPercent: (percent) => `${percent}% wis diwaca`,
+      continue: 'Terusake',
+      continueA11y: (title) => `Terusake maca ${title}`,
+      continuePercentA11y: (title, percent) => `Terusake maca ${title}, ${percent}% wis diwaca`
     },
     languagePicker: {
       rowA11y: (value) => `Basa teks: ${value}`,
@@ -2743,6 +2780,7 @@ export const jv: TranslationSchema = {
       translateTitlesA11y: (label) => `Terjemahan jeneng aturan: ${label}`,
       translateTitlesLabel: 'terjemahake jeneng',
     },
+    emptyReply: '(kosong)'
   },
   connect: {
     tokenRejected: 'Token ora cocog',
@@ -2779,6 +2817,9 @@ export const jv: TranslationSchema = {
       howToShare: 'Cara parani video',
       close: 'Tutup',
       loadingHint: 'Iki butuh sawetara detik',
+      videoWithSubtitles: 'Video nganggo subtitel',
+      changeLanguage: 'Ganti basa',
+      chooseLanguage: 'Pilih basa'
     },
     captcha: {
       title: 'Buktekake sampeyan dudu bot',
@@ -3421,7 +3462,8 @@ export const jv: TranslationSchema = {
     explainTitle: 'Penjelasan (AI)',
     explainReloadA11y: 'Takon penjelasan maneh',
     explainEmpty: 'Durung ana apa-apa',
-    seekToMomentA11y: 'Menyang wektu iki ing video'
+    seekToMomentA11y: 'Menyang wektu iki ing video',
+    contextTranslationA11y: 'Terjemahan nganggo konteks'
   },
   themeSwitcher: {
     dark: 'Tema peteng',
@@ -3588,6 +3630,7 @@ export const jv: TranslationSchema = {
     unknown: 'Kesalahan ora dingerteni',
     retry: 'Coba maneh',
     migrationFailed: 'Kesalahan migrasi',
+    reload: 'Muat ulang'
   },
   grammarPackErrors: {
     empty: 'Teks kosong',
@@ -3637,7 +3680,12 @@ export const jv: TranslationSchema = {
     speakOriginal: 'Wacanen asliné kanthi banter',
     speakTranslation: 'Wacanen terjemahan kanthi banter',
     speakAiHint: 'Waca tandha AI kanthi banter',
-    durationMs: 'Tampilan wektu tanpa wicara, ms'
+    durationMs: 'Tampilan wektu tanpa wicara, ms',
+    afterHint: 'Sawise pitunjuk',
+    afterHintClose: '✕ Tutup',
+    afterHintStudy: '‹ Sinau',
+    afterHintKnow: 'Aku ngerti ›',
+    afterHintA11y: (option) => `Sawise pitunjuk: ${option}`
   },
   reviewCard: {
     title: 'Ulasan sampeyan mbantu Slova tuwuh',
@@ -3646,5 +3694,33 @@ export const jv: TranslationSchema = {
     later: 'Mengko',
     laterA11y: 'Elingna mengko',
     never: 'Aja ditampilake maneh',
+  },
+  examplesPage: {
+    loading: 'Mbukak conto…',
+    empty: 'Ora ana conto',
+    emptyFor: (word) => `kanggo “${word}”`,
+    swipeHint: '↕ geser'
+  },
+  mediaReading: {
+    noMedia: 'Ora ana media sing dipilih.',
+    toFilters: 'Menyang saringan',
+    noText: 'Ora ana teks sing dipilih.',
+    chooseText: 'Mangga pilih teks ing kaca saringan.',
+    goToFilters: 'Menyang saringan',
+    bookInfo: (book, edition) => `Buku ${book}, Edisi: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Model terjemahan: ${model}`,
+    enginePreparing: (model) => `Model “${model}” lagi disiapake: lagi diundhuh utawa diwiwiti ing memori piranti. Ing kene ora ana persentase sing pas — sing dingerteni mung “lagi mlaku” utawa “rampung”, mula bunderane mung muter. Yen wis ilang, model wis siap lan terjemahan mlaku tanpa leren. Model iki dibutuhake kanggo nerjemahake tanpa internet.`,
+    engineDownloading: (model) => `Berkas model “${model}” lagi diundhuh menyang piranti supaya bisa nerjemahake tanpa internet. Persentase iki nyata (pira sing wis diundhuh) lan dianyari saben 2 detik.`,
+    lemasTitle: 'Lema',
+    lemasText: 'Basis data lema (wujud dhasar tembung) lagi disiapake. Kanthi iki, wujud-wujud beda saka siji tembung digabung dadi siji, lan kertu lan kamus mlaku kanthi bener. Persentase iki nyata lan dianyari saben 2 detik.',
+    dictTitle: 'Kamus',
+    dictJa: 'Kamus kanggo misahake teks Jepang dadi tembung lagi diundhuh: tanpa iki subtitel ing basa iki ora bisa dipisah dadi tembung-tembung dhewe.',
+    dictZh: 'Kamus kanggo misahake teks Cina dadi tembung lagi diundhuh: tanpa iki subtitel ing basa iki ora bisa dipisah dadi tembung-tembung dhewe.',
+    dictOther: 'Kamus kanggo misahake teks dadi tembung lagi diundhuh: tanpa iki subtitel ing basa iki ora bisa dipisah dadi tembung-tembung dhewe.',
+    sizeUnknown: 'Ukurane durung dingerteni, mula ora ana persentase.',
+    percentReal: 'Persentase iki nyata lan dianyari saben 2 detik.',
+    showExplanationA11y: 'Tampilake panjelasan'
   }
 }

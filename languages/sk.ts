@@ -86,7 +86,10 @@ export const sk: TranslationSchema = {
     translationLanguageLabel: 'Jazyk prekladu (jazyk, ktorý ovládam)',
     downloadingModel: 'Sťahovanie modelu…',
     downloadingModelPercent: (percent) => `Sťahovanie modelu… ${percent}%`,
-    swapLanguagesA11y: 'Vymeniť jazyky'
+    swapLanguagesA11y: 'Vymeniť jazyky',
+    learningLanguageSection: 'Jazyk, ktorý sa učím (jazyk štúdia)',
+    translationLanguageSection: 'Jazyk, ktorý poznám (jazyk prekladu)',
+    translationModelLoading: 'Model prekladu sa načíta'
   },
 
   menu: {
@@ -1109,6 +1112,26 @@ extension: {
       blurTranslation: {
         label: 'Rozmazanie preložených titulkov',
         hint: 'Preložený text je rozmazaný , kým ho kliknete'
+      },
+      lemmatization: {
+        label: 'Lemmatizácia',
+        hint: 'Formy jedného slova (bežať, bežať, bežať): vyskakovacie okno zobrazuje, koľko ich je, a uloženie uchováva všetky skontrolované formy',
+        unavailable: 'Slovné formy sú zatiaľ k dispozícii len v angličtine a japončine',
+        loadFailed: 'Nemohol sa načítať slovný formulár — skúste to znova',
+        loading: (percent) => `Nabíjanie slovných foriem... ${percent}%`,
+        jaIntlNote: 'Japonské slovné formy sú zhromažďované len pomocou slovníka tokenizer (kuromoji) — s Intl žiadne nové formy nie sú pridané'
+      },
+      tokenizer: {
+        label: 'Segmentácia slov',
+        hintJa: 'Slovník kuromoji (~17 MB, stiahnutý s prvými japonskými titulkami): presnejšie hranice slov, furigana a japonské formy slov. Intl je zabudovaný do prehliadača a nevyžaduje stiahnutie',
+        hintZh: 'Slovník pinyin-pro (~19 MB, stiahnutý s prvými čínskymi titulkami): pinyin nad slovami. Intl je zabudovaný do prehliadača a nevyžaduje stiahnutie',
+        dict: 'Slovník',
+        intl: 'Intl (prehľadávač)'
+      },
+      reading: {
+        furigana: 'Pšenice',
+        pinyin: 'Pinyin',
+        hint: 'Čítanie v malom písme nad slovami titulku'
       }
     },
     llmApi: {
@@ -1153,7 +1176,8 @@ extension: {
     mobileAppPromo: {
       ariaLabel: 'Mobilná aplikácia Slova',
         caption: 'Slova aj vo vašom telefóne',
-    }
+    },
+    saveTranslationError: (error) => `Neschopnosť uložiť preklad: ${error}`
   },
   sidePopup: {
     subtitlesWords: 'Slová z titulkov:',
@@ -1695,6 +1719,14 @@ extension: {
       neighbors: 'Susedné segmenty pre kontext',
       neighborsHint: 'Koľko susedných segmentov na každej strane sa použije ako kontext (vyžaduje „Prekladať s kontextom“). 0 — bez kontextu.',
       segmentsTitle: 'Preklad segmentov, keď stopa nemá preklad',
+  },
+  modelToast: {
+    title: 'Stiahnutie modelu prekladu',
+    body: 'Neexistuje žiadny štandardný model prekladu titulkov pre tento jazykový pár, preto sa stiahne ťažší offline model. Toto sa stane len raz.',
+    m2mLabel: 'M2M100 (~630 MB)',
+    progress: (model, percent) => `Model ${model}: ${percent}%`,
+    ready: (model) => `Model ${model} je pripravený. Titulky sú s ním preložené.`,
+    failed: (errors) => `Nemohol stiahnuť prekladový model. ${errors}`
   }
 },
 t: {
@@ -1843,7 +1875,8 @@ translateEngine: {
       inProgress: 'Preklad už prebieha',
       unsupported: 'Na tomto zariadení nie je podporované (iOS 18+)',
       invalidParams: (msg) => `Neplatné parametre: ${msg}`
-  }
+  },
+  engineLabel: 'Prekladateľ:'
 },
 appOpenReminder: {
   channelName: 'Pripomienky',
@@ -2114,6 +2147,10 @@ book: {
       freeHint: 'Na týchto stránkach si stiahnete súbor knihy a potom ho otvoríte cez Slova: „Otvoriť v aplikácii“ v stiahnutých súboroch alebo tlačidlom „Stiahnuť zo zariadenia“ vyššie.',
       openSiteA11y: (label) => `Otvoriť stránku ${label}`,
       publicDomainHint: 'Toto všetko je public domain alebo voľné licencie; formáty — txt, epub. Open Library a Internet Archive ponúkajú na stiahnutie len public domain — ostatné knihy sú tam len na požičanie.',
+    readPercent: (percent) => `${percent}% čítané`,
+    continue: 'Pokračovať',
+    continueA11y: (title) => `Pokračovať v čítaní ${title}`,
+    continuePercentA11y: (title, percent) => `Pokračovať v čítaní ${title}, ${percent}% čítané`
   },
   languagePicker: {
     rowA11y: (value) => `Jazyk textu: ${value}`,
@@ -2743,6 +2780,7 @@ chat: {
       translateTitlesA11y: (label) => `Preklad názvov pravidiel: ${label}`,
       translateTitlesLabel: 'preložiť názvy',
   },
+  emptyReply: '(prázdne)'
 },
 connect: {
   tokenRejected: 'Token nesedí',
@@ -2779,6 +2817,9 @@ content: {
       howToShare: 'Ako zdieľať video',
       close: 'Zavrieť',
       loadingHint: 'Potrvá to niekoľko sekúnd',
+    videoWithSubtitles: 'Video s titulkami',
+    changeLanguage: 'Zmeniť jazyk',
+    chooseLanguage: 'Vyberte jazyk'
   },
   captcha: {
     title: 'Potvrďte, že nie ste bot',
@@ -3421,7 +3462,8 @@ tts: {
     explainTitle: 'Vysvetlenie (AI)',
     explainReloadA11y: 'Znova požiadať o vysvetlenie',
     explainEmpty: 'Zatiaľ prázdne',
-    seekToMomentA11y: 'Prejdite na tento moment vo videu'
+    seekToMomentA11y: 'Prejdite na tento moment vo videu',
+    contextTranslationA11y: 'Preklad s kontextom'
   },
   themeSwitcher: {
     dark: 'Tmavá téma',
@@ -3588,6 +3630,7 @@ tts: {
     unknown: 'Neznáma chyba',
     retry: 'Skúsiť znova',
     migrationFailed: 'Chyba migrácie',
+    reload: 'Preložiť'
   },
   grammarPackErrors: {
     empty: 'Prázdny text',
@@ -3637,7 +3680,12 @@ tts: {
     speakOriginal: 'Prečítajte si originál nahlas',
     speakTranslation: 'Prečítajte si preklad nahlas',
     speakAiHint: 'Čítajte AI náznak nahlas',
-    durationMs: 'Čas zobrazenia náznakov bez reči, ms'
+    durationMs: 'Čas zobrazenia náznakov bez reči, ms',
+    afterHint: 'Po náznaku',
+    afterHintClose: '✕ Blízko',
+    afterHintStudy: 'Učiť sa',
+    afterHintKnow: 'Ja viem',
+    afterHintA11y: (option) => `Po náznaku: ${option}`
   },
   reviewCard: {
     title: 'Vaša recenzia pomáha Slova rásť',
@@ -3646,5 +3694,33 @@ tts: {
     later: 'Neskôr ',
     laterA11y: 'Pripomeň mi to neskôr',
     never: 'Neukazuj sa znova'
+  },
+  examplesPage: {
+    loading: 'Nabíjanie príkladov...',
+    empty: 'Žiadne príklady',
+    emptyFor: (word) => `pre ${word}`,
+    swipeHint: '↕ šmyknúť'
+  },
+  mediaReading: {
+    noMedia: 'Nie sú vybraté žiadne médiá.',
+    toFilters: 'Na filtre ',
+    noText: 'Nie je vybratý žiadny text.',
+    chooseText: 'Prosím, vyberte text na stránke s filtrami.',
+    goToFilters: 'Prejdite na filtre',
+    bookInfo: (book, edition) => `Kniha ${book}, vydanie ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Model prekladu: ${model}`,
+    enginePreparing: (model) => `Model ${model} sa pripravuje: sťahuje alebo spúšťa v pamäti zariadenia. Nie je tu žiadne presné percento — len je známe "v procese" alebo "ukončené", takže kruh sa len otáča. Keď zmizne, model je pripravený a preklad beží bez prestávok. Model je potrebný na preklad bez internetu.`,
+    engineDownloading: (model) => `Modelové súbory ${model} sa stiahnu do zariadenia, takže môžete prekladať bez internetu. Percento je reálne (koľko je už stiahnuté) a aktualizuje sa každých 2 sekundy.`,
+    lemasTitle: 'Lémy',
+    lemasText: 'V súčasnosti sa pripravuje databáza lemm (základné formy slov). Pomocou neho sú rôzne formy jedného slova (bol, bol, bude) zoskupené do jedného, takže karty a slovník fungujú správne. Percento je reálne a aktualizuje sa každých 2 sekundy.',
+    dictTitle: 'Slovník',
+    dictJa: 'Stiahnite si slovník na rozdeľovanie japonského textu na slová: bez neho nie je možné rozdeliť titulky v tomto jazyku na samostatné slová.',
+    dictZh: 'Stiahnite slovník na rozdeľovanie čínskeho textu na slová: bez neho sa titulky v tomto jazyku nemôžu rozdeliť na samostatné slová.',
+    dictOther: 'Stiahnite si slovník na rozdeľovanie textu na slová: bez neho nie je možné rozdeliť titulky v tomto jazyku na samostatné slová.',
+    sizeUnknown: 'Veľkosť ešte nie je známa, takže nie je žiadne percento.',
+    percentReal: 'Percento je reálne a aktualizuje sa každých 2 sekundy.',
+    showExplanationA11y: 'Zobraziť vysvetlenie'
   }
 }

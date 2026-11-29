@@ -86,7 +86,10 @@ export const zu: TranslationSchema = {
     translationLanguageLabel: 'Ulimi lokuhumusha (ulimi engilwaziyo)',
     downloadingModel: 'Ukulanda imodeli...',
     downloadingModelPercent: (percent) => `Ukulanda imodeli... ${percent}%`,
-    swapLanguagesA11y: 'Shintsha Izilimi'
+    swapLanguagesA11y: 'Shintsha Izilimi',
+    learningLanguageSection: 'Ulimi engilufundayo (ulimi lokufunda)',
+    translationLanguageSection: 'Ulimi engilwaziyo (ulimi lokuhumusha)',
+    translationModelLoading: 'Ukulayisha imodeli yokuhumusha'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const zu: TranslationSchema = {
         blurTranslation: {
           label: 'Susa imibhalo engezansi ehunyushiwe',
           hint: 'Umbhalo elihunyushwe is blurred uze uchofoze it'
+        },
+        lemmatization: {
+          label: 'Ukwakheka kwe-lemma',
+          hint: 'Amafomu ngegama elilodwa (run, runs, running): i-popup ibonisa ukuthi mangaki, futhi ukulondoloza kugcina wonke amafomu ahloliwe',
+          unavailable: 'Amafomu wamagama atholakala kuphela ngesiNgisi nangesiJapane kuze kube manje',
+          loadFailed: 'Ayikwazanga ukulayisha amafomu wamagama — zama futhi',
+          loading: (percent) => `Ukulayisha amafomu wamagama... ${percent}%`,
+          jaIntlNote: 'Amafomu wamagama aseJapane aqoqwa kuphela yi-dictionary tokenizer (kuromoji) — nge-Intl awekho amafomu amasha afakwa'
+        },
+        tokenizer: {
+          label: 'Ukuhlukaniswa kwamagama',
+          hintJa: 'Isichazamazwi se-kuromoji (~ 17 MB, elandiwe ngemibhalo engezansi yokuqala yesiJapane): imingcele yamagama enembile, i-furigana nezindlela zamagama aseJapane. Intl yakhelwe kusiphequluli futhi ayidingi ukulanda',
+          hintZh: 'Isichazamazwi se-pinyin-pro (~ 19 MB, elandiwe ngemibhalo engezansi yokuqala yesiShayina): i-pinyin ngenhla kwamagama. Intl yakhelwe kusiphequluli futhi ayidingi ukulanda',
+          dict: 'Isichazamazwi',
+          intl: 'Intl (isiphequluli)'
+        },
+        reading: {
+          furigana: 'I-Furigana',
+          pinyin: 'I-Pinyin',
+          hint: 'Ukufundwa okubhalwe ngamagama amancane ngaphezu kwamagama ombhalo ongezansi'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const zu: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova uhlelo lokusebenza lweselula',
         caption: 'Slova futhi ocingweni lwakho',
-      }
+      },
+      saveTranslationError: (error) => `Uhlulekile ukugcina ukuhumusha: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'Amagama esihlokwana:',
@@ -1697,6 +1721,14 @@ export const zu: TranslationSchema = {
       neighbors: 'Izingxenye ezizungezile zomongo',
       neighborsHint: 'Zingaki izingxenye ezingomakhelwane ohlangothini ngalunye ezisetshenziswa njengomongo (kudinga "Ukuhumusha ngomongo"). 0  akukho umongo.',
       segmentsTitle: 'Ukuhumusha ingxenye uma ithrekhi ayinakho ukuhumusha',
+    },
+    modelToast: {
+      title: 'Ukulanda imodeli yokuhumusha',
+      body: 'Ayikho imodeli ejwayelekile yokuhumusha imibhalo engezansi yaleli qembu lezilimi, ngakho-ke imodeli enzima engaxhunyiwe ku-inthanethi iyalandwa. Lokhu kwenzeka kanye kuphela.',
+      m2mLabel: 'I-M2M100 (~630 MB)',
+      progress: (model, percent) => `Model ${model}: ${percent}%`,
+      ready: (model) => `Imodeli ${model} isilungile. Imibhalo engezansi ihunyushwa nayo.`,
+      failed: (errors) => `Ayikwazanga ukulanda imodeli yokuhumusha. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const zu: TranslationSchema = {
       inProgress: 'Ukuhumusha sekuvele kuqhubeka',
       unsupported: 'Ayisekelwa kule divayisi (iOS 18+)',
       invalidParams: (msg) => `Imingcele engavumelekile: ${msg}`
-    }
+    },
+    engineLabel: 'Injini yokuhumusha:'
   },
   appOpenReminder: {
     channelName: 'Izikhumbuzi',
@@ -2116,6 +2149,10 @@ export const zu: TranslationSchema = {
       freeHint: 'Kulezi zingosi ulanda ifayela lencwadi, bese uyivula nge-Slova: Vula nge- in downloads noma inkinobho ethi Download from device ngenhla.',
       openSiteA11y: (label) => `Indawo evulekile ${label}`,
       publicDomainHint: 'Konke lokhu kuyi-public domain noma amalayisense amahhala; amafomethi  txt, epub. Umtapo Wezincwadi Ovulekile ne-Internet Archive kunikeza kuphela indawo yomphakathi yokulanda  ezinye izincwadi ezikhona ziqashiswa kuphela.',
+      readPercent: (percent) => `${percent}% efundwayo`,
+      continue: 'Qhubeka',
+      continueA11y: (title) => `Qhubeka ufunda ${title}`,
+      continuePercentA11y: (title, percent) => `Qhubeka ufunda ${title}, ${percent}% funda`
     },
     languagePicker: {
       rowA11y: (value) => `Ulimi lombhalo: ${value}`,
@@ -2745,6 +2782,7 @@ export const zu: TranslationSchema = {
       translateTitlesA11y: (label) => `Ukuhunyushwa kwamagama omthetho: ${label}`,
       translateTitlesLabel: 'ukuhumusha amagama',
     },
+    emptyReply: '(ingenalutho)'
   },
   connect: {
     tokenRejected: 'Ithokheni ayilingani',
@@ -2781,6 +2819,9 @@ export const zu: TranslationSchema = {
       howToShare: 'Indlela yokwabelana ngevidiyo',
       close: 'Ukuvala',
       loadingHint: 'Lokhu kuzothatha imizuzwana embalwa',
+      videoWithSubtitles: 'Ividiyo enemifanekiso engezansi',
+      changeLanguage: 'Shintsha ulimi',
+      chooseLanguage: 'Khetha ulimi'
     },
     captcha: {
       title: 'Qinisekisa ukuthi awuyona i-bot',
@@ -3423,7 +3464,8 @@ export const zu: TranslationSchema = {
     explainTitle: 'Incazelo (AI)',
     explainReloadA11y: 'Cela incazelo futhi',
     explainEmpty: 'Ayinalutho okwamanje',
-    seekToMomentA11y: 'Iya kulo mzuzu kuvidiyo'
+    seekToMomentA11y: 'Iya kulo mzuzu kuvidiyo',
+    contextTranslationA11y: 'Ukuhumusha ngomongo'
   },
   themeSwitcher: {
     dark: 'Isihloko esimnyama',
@@ -3590,6 +3632,7 @@ export const zu: TranslationSchema = {
     unknown: 'Iphutha elingaziwa',
     retry: 'Zama futhi',
     migrationFailed: 'Iphutha lokufuduka',
+    reload: 'Ukulayisha kabusha'
   },
   grammarPackErrors: {
     empty: 'Umbhalo ongenalutho',
@@ -3639,7 +3682,12 @@ export const zu: TranslationSchema = {
     speakOriginal: 'Funda umbhalo wokuqala ngokuzwakalayo',
     speakTranslation: 'Funda inguqulo ngokuzwakalayo',
     speakAiHint: 'Funda isiphakamiso se-AI ngokuzwakalayo',
-    durationMs: 'Isikhathi sokubonisa i-hint ngaphandle kokukhuluma, ms'
+    durationMs: 'Isikhathi sokubonisa i-hint ngaphandle kokukhuluma, ms',
+    afterHint: 'Ngemva kokukhombisa',
+    afterHintClose: '✕ Vala',
+    afterHintStudy: '‹ Funda',
+    afterHintKnow: 'Ngiyazi ›',
+    afterHintA11y: (option) => `Ngemva kwesikhombisi: ${option}`
   },
   reviewCard: {
     title: 'Ukubuyekeza kwakho kusiza Slova ukukhula',
@@ -3648,5 +3696,33 @@ export const zu: TranslationSchema = {
     later: 'Kamuva',
     laterA11y: 'Ngikhumbuze kamuva',
     never: 'Ungaphinde ubonakale'
+  },
+  examplesPage: {
+    loading: 'Ukulayisha izibonelo...',
+    empty: 'Azikho izibonelo',
+    emptyFor: (word) => `ukuze ${word}`,
+    swipeHint: '↕ swayipha'
+  },
+  mediaReading: {
+    noMedia: 'Ayikho imidiya ekhethiwe.',
+    toFilters: 'Izihlungi',
+    noText: 'Akukho umbhalo okhethiwe.',
+    chooseText: 'Sicela ukhethe umbhalo ekhasini lezihlungi.',
+    goToFilters: 'Iya kuzihlungi',
+    bookInfo: (book, edition) => `Incwadi ${book}, Uhlelo: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Isibonelo sokuhumusha: ${model}`,
+    enginePreparing: (model) => `Imodeli ye-${model} iyazilungiselela: iyalandwa noma iqale kwimemori yedivayisi. Ayikho iphesenti eliqondile lapha — kuphela i- "in progress" noma i- "done" eyaziwayo, ngakho-ke umbuthano uvele ujikeleze. Lapho inyamalala, imodeli isilungile futhi ukuhumusha kuqhubeka ngaphandle kokuma isikhashana. Imodeli iyadingeka ukuze kuhunyushwe ngaphandle kwe-Internet.`,
+    engineDownloading: (model) => `Amafayela omodeli we-${model} ayalandwa kudivayisi ukuze ukwazi ukuhumusha ngaphandle kwe-inthanethi. Amaphesenti angokoqobo (ukuthi kungakanani okudawunilodiwe kakade) futhi avuselelwa njalo ngemizuzwana emibili.`,
+    lemasTitle: 'Ama-lemma',
+    lemasText: 'Kulungiswa i - lemma database (izindlela eziyisisekelo zamagama). Ngayo, izinhlobo ezihlukahlukene zegama elilodwa (was, were, be) zihlanganiswa zibe munye, ngakho amakhadi nesichazamazwi kusebenza ngendlela efanele. Amaphesenti ayiqiniso futhi avuselelwa njalo ngemizuzwana emibili.',
+    dictTitle: 'Isichazamazwi',
+    dictJa: 'Isichazamazwi sokuhlukanisa umbhalo wesiJapane sibe amagama siyalayishwa: ngaphandle kwaso, imibhalo engezansi kulolu limi ayikwazi ukuhlukaniswa ibe amagama ahlukene.',
+    dictZh: 'Isichazamazwi sokuhlukanisa umbhalo wesiShayina ngamagama siyalayishwa: ngaphandle kwaso, imibhalo engezansi yalolu limi ayikwazi ukuhlukaniswa ngamagama ahlukene.',
+    dictOther: 'Isichazamazwi sokuhlukanisa umbhalo ngamagama siyalayishwa: ngaphandle kwaso, imibhalo engezansi yalolu limi ayikwazi ukuhlukaniswa ngamagama ahlukene.',
+    sizeUnknown: 'Ubukhulu abukaziwa okwamanje, ngakho ayikho iphesenti.',
+    percentReal: 'Amaphesenti ayiqiniso futhi avuselelwa njalo ngemizuzwana emibili.',
+    showExplanationA11y: 'Bonisa incazelo'
   }
 }

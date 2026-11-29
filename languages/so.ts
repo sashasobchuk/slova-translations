@@ -86,7 +86,10 @@ export const so: TranslationSchema = {
     translationLanguageLabel: 'Luqadda turjumaadda (luuqad aan garanayo)',
     downloadingModel: 'Qaabka soo degsashada...',
     downloadingModelPercent: (percent) => `Qaabka soo degsashada... ${percent}%`,
-    swapLanguagesA11y: 'Ku bedel luqadaha'
+    swapLanguagesA11y: 'Ku bedel luqadaha',
+    learningLanguageSection: 'Luqadda aan baranayo (luuqada waxbarashada)',
+    translationLanguageSection: 'Luqadda aan aqaano (luuqada turjumaadda)',
+    translationModelLoading: 'Qaabka turjumaada ayaa la buuxinayaa'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const so: TranslationSchema = {
         blurTranslation: {
           label: 'Subtitles-ka la turjumay ka dhigo mid mugdi ah',
           hint: 'Qoraalka la turjumay waa mugdi ilaa aad guji'
+        },
+        lemmatization: {
+          label: 'Cagaaraynta',
+          hint: 'Foomamka hal erey (run, runs, running): popupku wuxuu muujinayaa inta ay jiraan, keydintu waxay haysaa dhammaan foomamka la hubiyay',
+          unavailable: 'Foomamka ereyada waxaa kaliya loogu talagalay Ingiriiska iyo Japan ilaa hadda',
+          loadFailed: 'Lama soo koobi karo foomamka ereyga — isku day mar kale',
+          loading: (percent) => `Ku dhejinta qaababka ereyada... ${percent}%`,
+          jaIntlNote: 'Noocyada ereyada Jabbaan waxaa ururiya oo keliya qaamuuska qaamuuska (kuromoji) — oo leh Intl ma jiraan qaabab cusub oo lagu daro'
+        },
+        tokenizer: {
+          label: 'Qaybinta ereyada',
+          hintJa: 'Qaamuuska kuromoji (~ 17 MB, oo lagu soo dejiyey qoraal-hoosaadyadii ugu horreeyay ee Jabbaan): xuduudaha ereyada oo sax ah, furigana iyo qaababka ereyada Jabbaan. Intl wuxuu ku dhisan yahay biraawsarka mana u baahna in la soo dejiyo',
+          hintZh: 'Qaamuuska pinyin-pro (~ 19 MB, oo lagu soo dejiyey cinwaan-hoosaadyadii ugu horreeyay ee Shiinaha): pinyin ka sarreeya ereyada. Intl wuxuu ku dhisan yahay biraawsarka mana u baahna in la soo dejiyo',
+          dict: 'Qaamuuska',
+          intl: 'Intl (barnaamijka)'
+        },
+        reading: {
+          furigana: 'Furigana',
+          pinyin: 'Luuqadda Pinyin',
+          hint: 'Akhriska qoraalka yar ee ka sarreeya erayada subtitle'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const so: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova barnaamijka moobaylka',
         caption: 'Slova telefoonkaaga sidoo kale',
-      }
+      },
+      saveTranslationError: (error) => `Waxaa ku guuldareystay in la badbaadiyo turjumaadda: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'Qoraalka hoosta ka daawo:',
@@ -1697,6 +1721,14 @@ export const so: TranslationSchema = {
       neighbors: 'Qaybaha deriska ah ee macnaha guud',
       neighborsHint: 'Imisa qaybood oo isku xiga oo dhinac walba ah ayaa loo isticmaalaa macnaha guud (waxay u baahan tahay "Translate with context"). 0 macnaha guud la\'aan.',
       segmentsTitle: 'Turjumaadda qeybta marka track uu leeyahay turjumaad lahayn',
+    },
+    modelToast: {
+      title: 'Soo dejinta tusaalaha turjumaadda',
+      body: 'Ma jiro nooc turjumaad subtitle ah oo caadi ah oo labadan luuqadood ah, sidaas darteed waxaa la soo degsanayaa nooc offline ah oo culus. Tani waxay dhacdaa hal mar oo kaliya.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `Qaabka ${model}: ${percent}%`,
+      ready: (model) => `Qaabka ${model} waa diyaar. Hoos waxaa ku qoran qoraal kooban.`,
+      failed: (errors) => `Lama soo degsan karo qaabka turjumaadda. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const so: TranslationSchema = {
       inProgress: 'Turjumaadda ayaa durba socota',
       unsupported: 'Qalabkan laguma taageeri karo (iOS 18+)',
       invalidParams: (msg) => `Calaamadaha aan sax aheyn: ${msg}`
-    }
+    },
+    engineLabel: 'Mashiinka turjumaadda:'
   },
   appOpenReminder: {
     channelName: 'Xasuusinta',
@@ -2116,6 +2149,10 @@ export const so: TranslationSchema = {
       freeHint: 'Goobahaas waxaad ka soo degsataa faylka buugga, ka dibna waxaad ku furtaa Slova: Ku fur  downloads ama Download from device badhanka kor ku xusan.',
       openSiteA11y: (label) => `Goob furan ${label}`,
       publicDomainHint: 'Dhamaan waxyaabahan waa Public Domain ama liisan lacag la\'aan ah; qaabab  txt, epub. Maktabada Furan iyo Diiwaanka Internetka ayaa bixiya kaliya hantida dadweynaha si loo soo dejiyo  inta kale ee buugaagta waxaa jira oo kaliya kirada.',
+      readPercent: (percent) => `${percent}% la aqriyay`,
+      continue: 'Sii wad',
+      continueA11y: (title) => `Sii wad akhriska ${title}`,
+      continuePercentA11y: (title, percent) => `Sii wad akhriska ${title}, ${percent}% akhriska`
     },
     languagePicker: {
       rowA11y: (value) => `Luqadda qoraalka: ${value}`,
@@ -2745,6 +2782,7 @@ export const so: TranslationSchema = {
       translateTitlesA11y: (label) => `Turjumaadda magacyada xeerarka: ${label}`,
       translateTitlesLabel: 'turjuma magacyada',
     },
+    emptyReply: '(faaruq ah)'
   },
   connect: {
     tokenRejected: 'Calaamaddu ma haboona',
@@ -2781,6 +2819,9 @@ export const so: TranslationSchema = {
       howToShare: 'Sida loo wadaago fiidiyow',
       close: 'Ku dhow',
       loadingHint: 'Tani waxay qaadan doontaa dhowr ilbiriqsiyo',
+      videoWithSubtitles: 'Muuqaal leh subtitles',
+      changeLanguage: 'Beddel luqadda',
+      chooseLanguage: 'Dooro luqadda'
     },
     captcha: {
       title: 'Xaqiiji in aadan robot ahayn',
@@ -3423,7 +3464,8 @@ export const so: TranslationSchema = {
     explainTitle: 'Faahfaahin (AI)',
     explainReloadA11y: 'Mar labaad codsashada sharaxaadda',
     explainEmpty: 'Waqtigan xaadirka ah',
-    seekToMomentA11y: 'Ku dhaji daqiiqaddan fiidiyowga ah'
+    seekToMomentA11y: 'Ku dhaji daqiiqaddan fiidiyowga ah',
+    contextTranslationA11y: 'Turjumaadda oo la tixraacayo'
   },
   themeSwitcher: {
     dark: 'Mawduuca mugdiga ah',
@@ -3590,6 +3632,7 @@ export const so: TranslationSchema = {
     unknown: 'Khalad aan la garanayn',
     retry: 'Isku day mar kale',
     migrationFailed: 'Khaladaadka guuritaanka',
+    reload: 'Dib u buuxinta'
   },
   grammarPackErrors: {
     empty: 'Qoraal aan waxba ka jirin',
@@ -3639,7 +3682,12 @@ export const so: TranslationSchema = {
     speakOriginal: 'Cod dheer ku akhri qoraalka asalka ah',
     speakTranslation: 'U akhri turjumaadda cod dheer',
     speakAiHint: 'Si cod dheer ugu akhri tilmaanta AI',
-    durationMs: 'Waqtiga la soo bandhigayo ee aan la hadlin, ms'
+    durationMs: 'Waqtiga la soo bandhigayo ee aan la hadlin, ms',
+    afterHint: 'Ka dib markii la tusay',
+    afterHintClose: '✕ dhow',
+    afterHintStudy: 'Wax ka baro',
+    afterHintKnow: 'Waan ogahay ›',
+    afterHintA11y: (option) => `Ka dib tilmaanta: ${option}`
   },
   reviewCard: {
     title: 'Dib u eegistaadu waxay caawisaa Slova koritaanka',
@@ -3648,5 +3696,33 @@ export const so: TranslationSchema = {
     later: 'Goor dambe',
     laterA11y: 'Dib ii soo xasuusi',
     never: 'Mar dambe ha soo muuqan'
+  },
+  examplesPage: {
+    loading: 'Tusaalooyin la soo dejinayo...',
+    empty: 'Tusaalooyin la\'aan',
+    emptyFor: (word) => `loogu talagalay ${word}`,
+    swipeHint: '↕ garaacid'
+  },
+  mediaReading: {
+    noMedia: 'Wax warbaahin ah laguma dooran.',
+    toFilters: 'Miirayaasha',
+    noText: 'Qoraal la doortay ma jiro.',
+    chooseText: 'Fadlan ka dooro qoraalka bogga shaandhada.',
+    goToFilters: 'U gudub goobaha shaandhada',
+    bookInfo: (book, edition) => `Buuga ${book}, Daabacaadda: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Qaabka turjumaadda: ${model}`,
+    enginePreparing: (model) => `Moodeelka ${model} waa la diyaarinayaa: waa la soo dejinayaa ama la bilaabayaa xasuusta qalabka. Ma jiro boqolkiiba saxda ah ee halkan — kaliya  socodka  ama done  waa la ogyahay, sidaa daraadeed wareegga kaliya ayaa wareegaya. Markii ay meesha ka baxdo, moodeelka waa la diyaariyay turjumaadkuna si toos ah ayuu u socdaa. Qaab-dhismeedka waxaa loo baahan yahay si loo turjumo iyada oo aan la isticmaalin internetka.`,
+    engineDownloading: (model) => `Faylasha tusaalaha ah ee ${model} ayaa lagu soo dejinayaa qalabka si aad u turjuntid adigoon internetka ku xirneyn. Boqolkiiba waa dhab (inta horay loo soo degsaday) waxaana la cusbooneysiiyaa 2 ilbidhiqsi kasta.`,
+    lemasTitle: 'Caqabadaha',
+    lemasText: 'Keydka macluumaadka ee lemma (noocyada aasaasiga ah ee ereyada) ayaa la diyaarinayaa. Iyadoo la adeegsanayo, noocyada kala duwan ee hal erey (waxay ahayd, waxay ahayd, waxay noqon doontaa) ayaa loo duubay hal, sidaa darteed kaararka iyo qaamuusku si sax ah ayey u shaqeeyaan. Boqolkiiba waa mid dhab ah waxaana la cusbooneysiiyaa 2 ilbiriqsi kasta.',
+    dictTitle: 'Qaamuuska',
+    dictJa: 'Qaamuus-qoraal lagu qaybinayo qoraalka Japanese-ka erayada ayaa la soo degsanayaa: la\'aanteed, subtitles-ka luuqadani looma qaybin karo ereyo gooni ah.',
+    dictZh: 'Qaamuus-qoraal lagu qaybinayo qoraalka Shiinaha erayada ayaa la soo degsanayaa: la\'aanteed, subtitles-ka luuqadani looma qaybin karo ereyo gooni ah.',
+    dictOther: 'Qaamuus si loo qaybiyo qoraalka ereyada waa la soo degsanayaa: la\'aanteed, subtitles-ka luuqadani looma qaybin karo ereyo gooni ah.',
+    sizeUnknown: 'Weli lama oga inta uu le\'eg yahay, marka boqolkiiba inta uu le\'eg yahay lama oga.',
+    percentReal: 'Boqolkiiba waa mid dhab ah waxaana la cusbooneysiiyaa 2 ilbiriqsi kasta.',
+    showExplanationA11y: 'Caddeynta tus'
   }
 }

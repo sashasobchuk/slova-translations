@@ -86,7 +86,10 @@ export const id: TranslationSchema = {
     translationLanguageLabel: 'Bahasa terjemahan (bahasa yang Anda kuasai)',
     downloadingModel: 'Mengunduh model…',
     downloadingModelPercent: (percent) => `Mengunduh model… ${percent}%`,
-    swapLanguagesA11y: 'Tukar bahasa'
+    swapLanguagesA11y: 'Tukar bahasa',
+    learningLanguageSection: 'Bahasa yang saya pelajari (bahasa studi)',
+    translationLanguageSection: 'Bahasa yang saya tahu (bahasa terjemahan)',
+    translationModelLoading: 'Model terjemahan sedang dimuat'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const id: TranslationSchema = {
         blurTranslation: {
           label: 'Blur terjemahan subtitle',
           hint: 'Teks yang diterjemahkan kabur sampai Anda mengkliknya'
+        },
+        lemmatization: {
+          label: 'Lematisasi',
+          hint: 'Bentuk satu kata (menjalankan, menjalankan, menjalankan): popup menunjukkan berapa banyak ada, dan menyimpan menyimpan semua bentuk yang diperiksa',
+          unavailable: 'Formulir kata hanya tersedia untuk bahasa Inggris dan Jepang sejauh ini',
+          loadFailed: 'Tidak dapat memuat bentuk kata — coba lagi',
+          loading: (percent) => `Mengisi formulir kata... ${percent}%`,
+          jaIntlNote: 'Bentuk kata Jepang hanya dikumpulkan oleh tokenizer kamus (kuromoji) — dengan Intl tidak ada bentuk baru yang ditambahkan'
+        },
+        tokenizer: {
+          label: 'Segmentasi kata',
+          hintJa: 'Kamus kuromoji (~17 MB, diunduh dengan subtitle Jepang pertama): batas kata yang lebih akurat, furigana dan bentuk kata Jepang. Intl dibangun ke dalam browser dan tidak perlu download',
+          hintZh: 'The pinyin-pro dictionary (~19 MB, diunduh dengan subtitle Cina pertama): pinyin di atas kata-kata. Intl dibangun ke dalam browser dan tidak perlu download',
+          dict: 'Kamus',
+          intl: 'Intl (browser)'
+        },
+        reading: {
+          furigana: 'Furigana',
+          pinyin: 'Pinyin',
+          hint: 'Bacaan dalam huruf kecil di atas kata-kata subtitle'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const id: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Aplikasi seluler Slova',
         caption: 'Slova juga ada di ponsel Anda',
-      }
+      },
+      saveTranslationError: (error) => `Gagal menyimpan terjemahan: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'Kata subtitel:',
@@ -1697,6 +1721,14 @@ export const id: TranslationSchema = {
       neighbors: 'Segmen tetangga untuk konteks',
       neighborsHint: 'Berapa banyak segmen tetangga di setiap sisi yang digunakan sebagai konteks (memerlukan "Terjemahkan dengan konteks"). 0 — tanpa konteks.',
       segmentsTitle: 'Terjemahan segmen saat trek tidak memiliki terjemahan',
+    },
+    modelToast: {
+      title: 'Mengunduh model terjemahan',
+      body: 'Tidak ada model terjemahan subtitle standar untuk pasangan bahasa ini, jadi model offline yang lebih berat sedang diunduh. Ini hanya terjadi sekali.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `Model ${model}: ${percent}%`,
+      ready: (model) => `Model ${model} sudah siap. Subtitle diterjemahkan dengan itu.`,
+      failed: (errors) => `Tidak dapat men-download model terjemahan. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const id: TranslationSchema = {
       inProgress: 'Terjemahan sedang berlangsung',
       unsupported: 'Tidak didukung di perangkat ini (iOS 18+)',
       invalidParams: (msg) => `Parameter tidak valid: ${msg}`
-    }
+    },
+    engineLabel: 'Mesin terjemahan:'
   },
   appOpenReminder: {
     channelName: 'Pengingat',
@@ -2116,6 +2149,10 @@ export const id: TranslationSchema = {
       freeHint: 'Di situs-situs ini Anda mengunduh file buku, lalu membukanya melalui Slova: “Buka dengan” di unduhan atau tombol “Unduh dari perangkat” di atas.',
       openSiteA11y: (label) => `Buka situs ${label}`,
       publicDomainHint: 'Semua ini adalah domain publik atau lisensi bebas; format — txt, epub. Open Library dan Internet Archive hanya menyediakan domain publik untuk diunduh — buku lainnya di sana hanya untuk disewa.',
+      readPercent: (percent) => `${percent}% dibaca`,
+      continue: 'Teruslah',
+      continueA11y: (title) => `Terus membaca ${title}`,
+      continuePercentA11y: (title, percent) => `Lanjutkan membaca ${title}, ${percent}% baca`
     },
     languagePicker: {
       rowA11y: (value) => `Bahasa teks: ${value}`,
@@ -2745,6 +2782,7 @@ export const id: TranslationSchema = {
       translateTitlesA11y: (label) => `Terjemahan nama aturan: ${label}`,
       translateTitlesLabel: 'terjemahkan nama',
     },
+    emptyReply: '(kosong)'
   },
   connect: {
     tokenRejected: 'Token tidak sesuai',
@@ -2781,6 +2819,9 @@ export const id: TranslationSchema = {
       howToShare: 'Cara membagikan video',
       close: 'Tutup',
       loadingHint: 'Ini akan memakan waktu beberapa detik',
+      videoWithSubtitles: 'Video dengan subtitle',
+      changeLanguage: 'Ubah bahasa',
+      chooseLanguage: 'Pilih bahasa'
     },
     captcha: {
       title: 'Konfirmasi bahwa Anda bukan bot',
@@ -3423,7 +3464,8 @@ export const id: TranslationSchema = {
     explainTitle: 'Penjelasan (AI)',
     explainReloadA11y: 'Minta penjelasan lagi',
     explainEmpty: 'Masih kosong',
-    seekToMomentA11y: 'Pergi ke saat ini dalam video'
+    seekToMomentA11y: 'Pergi ke saat ini dalam video',
+    contextTranslationA11y: 'Terjemahan dengan konteks'
   },
   themeSwitcher: {
     dark: 'Tema gelap',
@@ -3590,6 +3632,7 @@ export const id: TranslationSchema = {
     unknown: 'Kesalahan tidak diketahui',
     retry: 'Coba lagi',
     migrationFailed: 'Kesalahan migrasi',
+    reload: 'Mengisi ulang'
   },
   grammarPackErrors: {
     empty: 'Teks kosong',
@@ -3639,7 +3682,12 @@ export const id: TranslationSchema = {
     speakOriginal: 'Baca aslinya dengan keras',
     speakTranslation: 'Baca terjemahan dengan keras',
     speakAiHint: 'Baca petunjuk AI dengan keras',
-    durationMs: 'Hint waktu tampilan tanpa bicara, ms'
+    durationMs: 'Hint waktu tampilan tanpa bicara, ms',
+    afterHint: 'Setelah petunjuk',
+    afterHintClose: '✕ Dekat',
+    afterHintStudy: 'Belajarlah',
+    afterHintKnow: 'Aku tahu',
+    afterHintA11y: (option) => `Setelah petunjuk: ${option}`
   },
   reviewCard: {
     title: 'Ulasan Anda membantu Slova tumbuh',
@@ -3648,5 +3696,33 @@ export const id: TranslationSchema = {
     later: 'Nanti saja',
     laterA11y: 'Ingatkan aku nanti',
     never: 'Jangan muncul lagi'
+  },
+  examplesPage: {
+    loading: 'Mengunggah contoh...',
+    empty: 'Tidak ada contoh',
+    emptyFor: (word) => `untuk ${word}`,
+    swipeHint: '↕ geser'
+  },
+  mediaReading: {
+    noMedia: 'Tidak ada media yang dipilih.',
+    toFilters: 'Untuk filter',
+    noText: 'Tidak ada teks yang dipilih.',
+    chooseText: 'Silakan pilih teks pada halaman filter.',
+    goToFilters: 'Pergi ke filter',
+    bookInfo: (book, edition) => `Buku ${book}, Edisi: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Model terjemahan: ${model}`,
+    enginePreparing: (model) => `Model ${model} sedang bersiap: sedang mengunduh atau memulai dalam memori perangkat. Tidak ada persentase yang tepat di sini — hanya in progress atau done yang diketahui, jadi lingkaran hanya berputar. Ketika hilang, modelnya sudah siap dan terjemahan berjalan tanpa jeda. Model diperlukan untuk menerjemahkan tanpa internet.`,
+    engineDownloading: (model) => `File model ${model} sedang diunduh ke perangkat sehingga Anda dapat menerjemahkan tanpa internet. Persentase itu nyata (berapa banyak yang sudah diunduh) dan diperbarui setiap 2 detik.`,
+    lemasTitle: 'Lemma',
+    lemasText: 'Database lemma (bentuk dasar kata) sedang dipersiapkan. Dengan itu, bentuk-bentuk yang berbeda dari satu kata (was, were, be) dikelompokkan menjadi satu, sehingga kartu dan kamus bekerja dengan benar. Persentase ini nyata dan diperbarui setiap 2 detik.',
+    dictTitle: 'Kamus',
+    dictJa: 'Sebuah kamus untuk membagi teks Jepang menjadi kata-kata sedang diunduh: tanpa itu, subtitle dalam bahasa ini tidak dapat dibagi menjadi kata-kata terpisah.',
+    dictZh: 'Sebuah kamus untuk membagi teks Cina menjadi kata-kata sedang diunduh: tanpa itu, subtitle dalam bahasa ini tidak dapat dibagi menjadi kata-kata terpisah.',
+    dictOther: 'Sebuah kamus untuk membagi teks menjadi kata-kata adalah mengunduh: tanpa itu, subtitle dalam bahasa ini tidak dapat dibagi menjadi kata-kata terpisah.',
+    sizeUnknown: 'Ukuran belum diketahui, jadi tidak ada persentase.',
+    percentReal: 'Persentase ini nyata dan diperbarui setiap 2 detik.',
+    showExplanationA11y: 'Tampilkan penjelasan'
   }
 }

@@ -86,7 +86,10 @@ export const ti: TranslationSchema = {
     translationLanguageLabel: 'ናይ ምትርጓም ቋንቋ (ዝፈልጦ ቋንቋ)',
     downloadingModel: 'ሞዴል ምውራድ...',
     downloadingModelPercent: (percent) => `ሞዴል ምውራድ... ${percent}%`,
-    swapLanguagesA11y: 'ቋንቋታት ቀይር'
+    swapLanguagesA11y: 'ቋንቋታት ቀይር',
+    learningLanguageSection: 'እቲ ዝማሃረሉ ዘለኹ ቋንቋ (ናይ ትምህርቲ ቋንቋ)',
+    translationLanguageSection: 'እቲ ዝፈልጦ ቋንቋ (ናይ ትርጉም ቋንቋ)',
+    translationModelLoading: 'እቲ ናይ ምትርጓም ሞዴል ይጫን ኣሎ'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const ti: TranslationSchema = {
         blurTranslation: {
           label: 'ነቲ ዝተተርጎመ ንኡስ ኣርእስቲ ኣጥፍኦ',
           hint: 'እቲ ዝተተርጎመ ጽሑፍ ክሳብ ትጭብጥዎ ዝተደበደበ እዩ'
+        },
+        lemmatization: {
+          label: 'ልማቲዜሽን',
+          hint: 'ናይ ሓንቲ ቃል ቅጥዕታት (run, runs, running): እቲ ፖፕ-አፕ ክንደይ ከምዘለዉ የርእየካ፣ ምድሓን ድማ ኩሉ ዝተፈተሸ ቅጥዕታት ይዕቅቦ',
+          unavailable: 'ናይ ቃል ቅጥዕታት ክሳብ ሕጂ ንቋንቋ እንግሊዝን ጃፓንን ጥራይ እዩ ዝርከብ',
+          loadFailed: 'ናይ ቃል ቅጥዕታት — ክሰፍር ኣይከኣለን ዳግማይ ፈትኖ',
+          loading: (percent) => `ናይ ቃል ቅጥዕታት ምልዓል። ${percent}%`,
+          jaIntlNote: 'ናይ ጃፓን ናይ ቃል ቅርጽታት በቲ ናይ መዝገበ ቃላት ቶከናይዘር (kuromoji) — ጥራይ እዩ ዝእከብ ምስ Intl ሓድሽ ቅርጽታት ኣይውስኽን'
+        },
+        tokenizer: {
+          label: 'ቃል ምፍልላይ',
+          hintJa: 'እቲ ኩሮሞጂ መዝገበ-ቃላት (~17 ሜጋባይት፡ ምስ ናይ መጀመርታ ናይ ጃፓን ንኡስ ኣርእስትታት ተዘርጊሑ): ዝያዳ ቅኑዕ ናይ ቃል ዶባት፡ ፉሪጋናን ናይ ጃፓን ናይ ቃል ቅርጻታትን። intl ኣብ ብራውዘር ዝተሃንጸ እዩ እሞ ምውራድ ኣየድልዮን እዩ',
+          hintZh: 'እቲ ፒንይን-ፕሮ መዝገበ-ቃላት (~19 ሜጋባይት፡ ምስ ናይ መጀመርታ ቻይንኛ ንኡስ ኣርእስቲ ተዘርጊሑ): ፒንይን ኣብ ልዕሊ ቃላት። intl ኣብ ብራውዘር ዝተሃንጸ እዩ እሞ ምውራድ ኣየድልዮን እዩ',
+          dict: 'መዝገበ ቃላት',
+          intl: 'intl (ብራውዘር)'
+        },
+        reading: {
+          furigana: 'ፉሪጋና',
+          pinyin: 'ፒንዪን',
+          hint: 'እቲ ኣብ ላዕሊ ኣብ ትሕቲ ኣርእስቲ ዘሎ ቓላት ብነኣሽቱ ፊደላት ዝተጻሕፈ'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const ti: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova ሞባይል ኣፕሊኬሽን',
         caption: 'Slova ኣብ ሞባይልካ እውን',
-      }
+      },
+      saveTranslationError: (error) => `ምትርጓም ንምዕቃብ ኣይከኣለን: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'ናይ ንኡስ ኣርእስቲ ቃላት:',
@@ -1697,6 +1721,14 @@ export const ti: TranslationSchema = {
       neighbors: 'ጎረባብቲ ክፋላት',
       neighborsHint: 'ክንደይ ጎረባብቲ ክፋላት ኣብ ነፍስወከፍ ሸነኽ ከም ኮንተክስት ይጥቀሙ ("Translate with context" የድልይ) ። 0  ዋላ ሓንቲ ምትእስሳር የለን።',
       segmentsTitle: 'ትራክ ትራንስሌሽን ምስ ዘይህልዎ ናይ ክፋል ትራንስሌሽን',
+    },
+    modelToast: {
+      title: 'ናይ ትርጉም ሞዴል ምውራድ',
+      body: 'ኣብዚ ናይ ቋንቋ ጥምርቲ ስታንዳርድ ናይ ንኡስ ኣርእስቲ ናይ ምትርጓም ሞዴል ስለዘየለ፡ ሓደ ዝኸበደ ናይ ኦፍላይን ሞዴል ይወርዶ ኣሎ። እዚ ሓንሳብ ጥራይ እዩ ዝፍጸም።',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `ሞዴል ${model}: ${percent}%`,
+      ready: (model) => `እቲ ሞዴል ${model} ድሉው እዩ። ንኡስ ኣርእስቲ ምስኡ ተተርጒሙ ኣሎ።`,
+      failed: (errors) => `ነቲ ናይ ምትርጓም ሞዴል ክወርድ ኣይከኣለን። ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const ti: TranslationSchema = {
       inProgress: 'ምትርጓም ድሮ ኣብ መስርሕ ኣሎ',
       unsupported: 'ኣብዚ መሳርሒ እዚ ኣይድገፍን (iOS 18+)',
       invalidParams: (msg) => `ዘይቅቡል መለክዒታት: ${msg}`
-    }
+    },
+    engineLabel: 'ተርጓሚ ሞተር:'
   },
   appOpenReminder: {
     channelName: 'መዘኻኸሪታት',
@@ -2116,6 +2149,10 @@ export const ti: TranslationSchema = {
       freeHint: 'ኣብዞም ዌብሳይታት ናይ መጽሓፍ ፋይል ዳውንሎድ ትገብር፡ ብድሕሪኡ ድማ ብ Slova ትኸፍቶ፡ Open with  in downloads ወይ ድማ Download from device ኣብ ላዕሊ ዘሎ ጠውቕ።',
       openSiteA11y: (label) => `ክፉት ቦታ ${label}`,
       publicDomainHint: 'እዚ ኩሉ ናይ ሓፋሽ ንብረት ወይ ነጻ ፍቃድ እዩ፤ ቅርጸታት  txt, epub። ኦፕን ላይብረሪ (Open Library) ከምኡ\'ውን ኢንተርነት ኣርኪቭ (Internet Archive) ንናይ ህዝቢ ንብረት (public domain) ዝኾኑ መጻሕፍቲ ጥራይ ንምውራድ የቕርቡ  እቶም ዝተረፉ መጻሕፍቲ ድማ ንምኽራይ ጥራይ እዮም።',
+      readPercent: (percent) => `${percent}% ኣንቢበ`,
+      continue: 'ቀጽሎ',
+      continueA11y: (title) => `ንባብ ቀጽሉ ${title}`,
+      continuePercentA11y: (title, percent) => `Continue reading ${title}, ${percent}% ኣንቢበ`
     },
     languagePicker: {
       rowA11y: (value) => `ናይ ጽሑፍ ቋንቋ: ${value}`,
@@ -2745,6 +2782,7 @@ export const ti: TranslationSchema = {
       translateTitlesA11y: (label) => `ትርጉም ስማት ደንብታት: ${label}`,
       translateTitlesLabel: 'ኣስማት ተርጐም',
     },
+    emptyReply: '(ባዶ)'
   },
   connect: {
     tokenRejected: 'ምልክት ኣይሰማማዕን',
@@ -2781,6 +2819,9 @@ export const ti: TranslationSchema = {
       howToShare: 'ቪድዮ ከመይ ጌርካ ትካፈሎ',
       close: 'ምዕጻው',
       loadingHint: 'እዚ ሒደት ደቓይቕ እዩ ዝወስድ',
+      videoWithSubtitles: 'ቪድዮ ምስ ንኡስ ኣርእስቲ',
+      changeLanguage: 'ቋንቋ ምቕያር',
+      chooseLanguage: 'ቋንቋ ምረጽ'
     },
     captcha: {
       title: 'ቦት ከምዘይኮንካ ኣረጋግጽ',
@@ -3423,7 +3464,8 @@ export const ti: TranslationSchema = {
     explainTitle: 'መብርሂ (AI)',
     explainReloadA11y: 'ነቲ መብርሂ ደጊምካ ሓተት',
     explainEmpty: 'ንግዚኡ ባዶ',
-    seekToMomentA11y: 'ናብዚ ናይ ቪድዮ ቅጽበት ኪድ'
+    seekToMomentA11y: 'ናብዚ ናይ ቪድዮ ቅጽበት ኪድ',
+    contextTranslationA11y: 'ምትርጓም ምስ ኵነት'
   },
   themeSwitcher: {
     dark: 'ጸሊም ኣርእስቲ',
@@ -3590,6 +3632,7 @@ export const ti: TranslationSchema = {
     unknown: 'ዘይተፈልጠ ጌጋ',
     retry: 'እንደገና ፈትኖ',
     migrationFailed: 'ናይ ምስግጋር ጌጋ',
+    reload: 'ዳግማይ ምልኣኽ'
   },
   grammarPackErrors: {
     empty: 'ባዶ ጽሑፍ',
@@ -3639,7 +3682,12 @@ export const ti: TranslationSchema = {
     speakOriginal: 'ነቲ ኦሪጅናል ዓው ኢልካ ኣንብቦ',
     speakTranslation: 'ነቲ ትርጉም ዓው ኢልካ ኣንብቦ',
     speakAiHint: 'ነቲ ናይ AI መጠንቀቕታ ዓው ኢልካ ኣንብቦ',
-    durationMs: 'ብዘይ ዘረባ ዝረአ ግዜ፡ ms'
+    durationMs: 'ብዘይ ዘረባ ዝረአ ግዜ፡ ms',
+    afterHint: 'ድሕሪ እቲ መጠንቀቕታ',
+    afterHintClose: '✕ ቀረባ',
+    afterHintStudy: '‹ ተማሃር',
+    afterHintKnow: 'እፈልጥ እየ ›',
+    afterHintA11y: (option) => `${option} ድሕሪ እቲ ፍንጭ`
   },
   reviewCard: {
     title: 'ገምጋምካ Slova ንምዕባይ ይሕግዝ',
@@ -3648,5 +3696,33 @@ export const ti: TranslationSchema = {
     later: 'ደሓር',
     laterA11y: 'ጸኒሕካ ኣዘኻኽረኒ',
     never: 'ዳግማይ ኣይትርኣየኒ'
+  },
+  examplesPage: {
+    loading: 'ኣብነታት ምልኣኽ...',
+    empty: 'ኣብነታት የብሎምን',
+    emptyFor: (word) => `ን ${word}`,
+    swipeHint: '↕ ስሒብካ'
+  },
+  mediaReading: {
+    noMedia: 'ሚድያ ኣይተመርጸን።',
+    toFilters: 'ናብ ፍሊተራት',
+    noText: 'ጽሑፍ ኣይተመርጸን።',
+    chooseText: 'ብኽብረትካ ኣብ ናይ ፍሊተራት ገጽ ሓደ ጽሑፍ ምረጽ።',
+    goToFilters: 'ናብ ፍሊተራት ኪድ',
+    bookInfo: (book, edition) => `መጽሓፍ ${book}፣ ሕታም: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `ሞዴል ትርጉም: ${model}`,
+    enginePreparing: (model) => `እቲ ${model} ሞዴል ይዳሎ ኣሎ: ኣብ ማህደረ-ሓሳብ ናይ'ቲ መሳርሒ ይወርዶ ወይ ይጅምር ኣሎ። — ኣብ መስርሕ ዘሎ ወይ ዝተፈጸመ ጥራይ እዩ ዝፍለጥ፡ ስለዚ እቲ ዑደት ይዞር። ምስ ጠፍአ፡ እቲ ሞዴል ድሉው ይኸውን፡ ትርጉም ድማ ብዘይ ምቁራጽ ይካየድ። እቲ ሞዴል ብዘይ ኢንተርነት ንምትርጓም የድሊ።`,
+    engineDownloading: (model) => `እቲ ${model} ሞዴል ፋይላት ናብ'ቲ መሳርሒ ይወርዱ ኣለዉ እሞ ብዘይ ኢንተርነት ክትትርጉሙ ትኽእሉ ኢኹም። እቲ ሚእታዊት ሓቀኛ እዩ (ክንደይ እዩ ድሮ ዝተወረደ) ከምኡ'ውን ኣብ ነፍሲ ወከፍ 2 ካልኢታት ዝሕደስ እዩ።`,
+    lemasTitle: 'ሊማታት',
+    lemasText: 'ናይ ሌማ ዳታቤዝ (መሰረታዊ ቅርጺ ቃላት) ይዳሎ ኣሎ። ናይ ሓደ ቃል ዝተፈላለዩ መልክዓት (was, were, be) ናብ ሓደ ይጥርነፉ፣ ስለዚ ካርድን መዝገበ-ቓልን ብግቡእ ይሰርሑ። እቲ ሚእታዊት ሓቀኛን ኣብ ነፍሲ ወከፍ 2 ካልኢታት ዝሕደስን እዩ።',
+    dictTitle: 'መዝገበ ቃላት',
+    dictJa: 'ናይ ጃፓን ጽሑፍ ናብ ቃላት ንምክፍፋል ዝሕግዝ መዝገበ-ቃላት ኣብ ዳውንሎድ ይርከብ ኣሎ፡ ብዘይኡ፡ ናይ ጃፓን ትግርኛ ንኡስ ኣርእስትታት ናብ ዝተፈላለዩ ቃላት ክኽፈሉ ኣይክእሉን እዮም።',
+    dictZh: 'ናይ ቻይንኛ ጽሑፍ ናብ ቃላት ንምክፍፋል ዝሕግዝ መዝገበ-ቃላት ኣብ ዳውንሎድ ይግበር ኣሎ: ብዘይኡ ድማ ኣብ\'ዚ ቛንቛ\'ዚ ዝርከቡ ንኡስ ኣርእስትታት ናብ ዝተፈላለዩ ቃላት ክኽፈሉ ኣይክእሉን እዮም።',
+    dictOther: 'ንጽሑፍ ናብ ቃላት ንምክፍፋል ዝሕግዝ መዝገበ-ቃላት ኣብ ምውራድ ይርከብ፣ ብዘይኡ፣ ንኡስ ኣርእስትታት ናይዚ ቋንቋ ናብ ዝተፈላለዩ ቃላት ክኽፈሉ ኣይክእሉን እዮም።',
+    sizeUnknown: 'እቲ ዓቐን ገና ኣይተፈልጠን፡ ስለዚ ፐርሰንት የለን።',
+    percentReal: 'እቲ ሚእታዊት ሓቀኛን ኣብ ነፍሲ ወከፍ 2 ካልኢታት ዝሕደስን እዩ።',
+    showExplanationA11y: 'መግለጺ ምርኣይ'
   }
 }

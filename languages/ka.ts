@@ -86,7 +86,10 @@ export const ka: TranslationSchema = {
     translationLanguageLabel: 'თარგმანის ენა (ენა, რომელიც ვიცი)',
     downloadingModel: 'მოდელი იტვირთება…',
     downloadingModelPercent: (percent) => `მოდელი იტვირთება… ${percent}%`,
-    swapLanguagesA11y: 'ენების გაცვლა'
+    swapLanguagesA11y: 'ენების გაცვლა',
+    learningLanguageSection: 'ენა, რომელსაც ვსწავლობ (სწავლის ენა)',
+    translationLanguageSection: 'ენა, რომელიც ვიცი (თარგმნის ენა)',
+    translationModelLoading: 'თარგმანის მოდელი იტვირთება'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const ka: TranslationSchema = {
         blurTranslation: {
           label: 'დაბინდული თარგმნილი სუბტიტრები',
           hint: 'თარგმნილი ტექსტი blurred სანამ დააჭირეთ მას'
+        },
+        lemmatization: {
+          label: 'ლემატიზაცია',
+          hint: 'ერთი სიტყვის ფორმები (run, runs, running): popup აჩვენებს, თუ რამდენი არსებობს, და შენახვა ინახავს ყველა შემოწმებული ფორმები',
+          unavailable: 'სიტყვა ფორმები ხელმისაწვდომია მხოლოდ ინგლისური და იაპონური ჯერჯერობით',
+          loadFailed: 'ვერ ჩაიტვირთა სიტყვა ფორმები — სცადეთ კიდევ ერთხელ',
+          loading: (percent) => `ფორმების დატვირთვა... ${percent}%`,
+          jaIntlNote: 'იაპონური სიტყვის ფორმები შეგროვებულია მხოლოდ ლექსიკონის ტოკენიზატორის მიერ (kuromoji) — Intl- ით არ არის დამატებული ახალი ფორმები'
+        },
+        tokenizer: {
+          label: 'სიტყვების სეგმენტაცია',
+          hintJa: 'კურომოჯის ლექსიკონი (~17 მბ, გადმოწერილი პირველი იაპონური სუბტიტრებით): უფრო ზუსტი სიტყვის საზღვრები, ფურიგანი და იაპონური სიტყვის ფორმები. Intl ჩაშენებულია ბრაუზერში და არ საჭიროებს ჩამოტვირთვას',
+          hintZh: 'პინინ-პრო ლექსიკონი (~ 19 მბ, ჩამოტვირთულია პირველი ჩინური სუბტიტრებით): პინინ სიტყვების ზემოთ. Intl ჩაშენებულია ბრაუზერში და არ საჭიროებს ჩამოტვირთვას',
+          dict: 'ლექსიკონი',
+          intl: 'Intl (ბრაუზერი)'
+        },
+        reading: {
+          furigana: 'ფურიგანა',
+          pinyin: 'პინიინი',
+          hint: 'წაკითხვა პატარა შრიფტი ზემოთ სუბტიტრები სიტყვები'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const ka: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova მობილური აპლიკაცია',
         caption: 'Slova თქვენს ტელეფონშიც',
-      }
+      },
+      saveTranslationError: (error) => `თარგმანის შენახვა ვერ მოხერხდა: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'სუბტიტრების სიტყვები:',
@@ -1697,6 +1721,14 @@ export const ka: TranslationSchema = {
       neighbors: 'მეზობელი სეგმენტები კონტექსტისთვის',
       neighborsHint: 'რამდენი მეზობელი სეგმენტი გამოიყენება კონტექსტად თითოეულ მხარეს (საჭიროა „თარგმნა კონტექსტით"). 0 — კონტექსტის გარეშე.',
       segmentsTitle: 'სეგმენტების თარგმანი, როცა ტრეკს თარგმანი არ აქვს',
+    },
+    modelToast: {
+      title: 'თარგმანის მოდელის ჩამოტვირთვა',
+      body: 'ამ ენობრივი წყვილისთვის არ არსებობს სტანდარტული სუბტიტრების თარგმნის მოდელი, ამიტომ გადმოწერილია უფრო მძიმე ოფლაინ მოდელი. ეს მხოლოდ ერთხელ ხდება.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `მოდელი ${model}: ${percent}%`,
+      ready: (model) => `${model} მოდელი მზად არის. სუბტიტრები თარგმნილია მასთან ერთად.`,
+      failed: (errors) => `ვერ ჩამოტვირთეთ თარგმნის მოდელი. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const ka: TranslationSchema = {
       inProgress: 'თარგმანი უკვე მიმდინარეობს',
       unsupported: 'ამ მოწყობილობაზე არ მუშაობს (iOS 18+)',
       invalidParams: (msg) => `არასწორი პარამეტრები: ${msg}`
-    }
+    },
+    engineLabel: 'თარგმნის ძრავი:'
   },
   appOpenReminder: {
     channelName: 'შეხსენებები',
@@ -2116,6 +2149,10 @@ export const ka: TranslationSchema = {
       freeHint: 'ამ საიტებზე წიგნის ფაილს გადმოწერ, შემდეგ კი Slova-თი ხსნი: „გახსნა…“ ჩამოტვირთვებში ან ზემოთ მოცემული „გადმოწერა მოწყობილობიდან“ ღილაკით.',
       openSiteA11y: (label) => `საიტის გახსნა ${label}`,
       publicDomainHint: 'ყველაფერი საჯარო დომენია ან უფასო ლიცენზიებია; ფორმატები — txt, epub. Open Library და Internet Archive გადმოსაწერად მხოლოდ საჯარო დომენს გვთავაზობს — დანარჩენი იქ წიგნები მხოლოდ ქირაობით არის.',
+      readPercent: (percent) => `${percent}% წაკითხული`,
+      continue: 'გააგრძელე',
+      continueA11y: (title) => `განაგრძეთ კითხვა ${title}`,
+      continuePercentA11y: (title, percent) => `Continue reading ${title}, ${percent}% წაკითხული`
     },
     languagePicker: {
       rowA11y: (value) => `ტექსტის ენა: ${value}`,
@@ -2745,6 +2782,7 @@ export const ka: TranslationSchema = {
       translateTitlesA11y: (label) => `წესების სახელების თარგმანი: ${label}`,
       translateTitlesLabel: 'სახელების თარგმნა',
     },
+    emptyReply: '(ცარიელი)'
   },
   connect: {
     tokenRejected: 'ტოკენი არ ემთხვევა',
@@ -2781,6 +2819,9 @@ export const ka: TranslationSchema = {
       howToShare: 'როგორ გავუზიაროთ ვიდეო',
       close: 'დახურვა',
       loadingHint: 'ეს რამდენიმე წამს გასტანს',
+      videoWithSubtitles: 'ვიდეო სუბტიტრებით',
+      changeLanguage: 'ენის შეცვლა',
+      chooseLanguage: 'აირჩიეთ ენა'
     },
     captcha: {
       title: 'დაადასტურეთ, რომ ბოტი არ ხართ',
@@ -3423,7 +3464,8 @@ export const ka: TranslationSchema = {
     explainTitle: 'ახსნა (AI)',
     explainReloadA11y: 'ახსნის თავიდან მოთხოვნა',
     explainEmpty: 'ჯერ ცარიელია',
-    seekToMomentA11y: 'გადადით ამ მომენტში ვიდეოში'
+    seekToMomentA11y: 'გადადით ამ მომენტში ვიდეოში',
+    contextTranslationA11y: 'თარგმანი კონტექსტით'
   },
   themeSwitcher: {
     dark: 'მუქი თემა',
@@ -3590,6 +3632,7 @@ export const ka: TranslationSchema = {
     unknown: 'უცნობი შეცდომა',
     retry: 'თავიდან ცდა',
     migrationFailed: 'მიგრაციის შეცდომა',
+    reload: 'გადატვირთვა'
   },
   grammarPackErrors: {
     empty: 'ცარიელი ტექსტი',
@@ -3639,7 +3682,12 @@ export const ka: TranslationSchema = {
     speakOriginal: 'წაიკითხე ორიგინალი ხმამაღლა',
     speakTranslation: 'წაიკითხე თარგმანი ხმამაღლა',
     speakAiHint: 'წაიკითხეთ AI მინიშნება ხმამაღლა',
-    durationMs: 'მინიშნების ჩვენების დრო მეტყველების გარეშე, ms'
+    durationMs: 'მინიშნების ჩვენების დრო მეტყველების გარეშე, ms',
+    afterHint: 'ჟლვე ჟლვე',
+    afterHintClose: '✕ ახლოს',
+    afterHintStudy: '‹ ისწავლე',
+    afterHintKnow: 'ჱნამ',
+    afterHintA11y: (option) => `მინიშნების შემდეგ: ${option}`
   },
   reviewCard: {
     title: 'თქვენი მიმოხილვა ეხმარება Slova გაიზარდოს',
@@ -3648,5 +3696,33 @@ export const ka: TranslationSchema = {
     later: 'მოგვიანებით',
     laterA11y: 'ოჲმნწგაი მვ ოჲჟლვე',
     never: 'ნწმა ეა ჟვ ოჲკაზთქ'
+  },
+  examplesPage: {
+    loading: 'მაგალითების ჩატვირთვა...',
+    empty: 'მაგალითები არ არის',
+    emptyFor: (word) => `${word}-ისთვის`,
+    swipeHint: '↕ დაწკაპეთ'
+  },
+  mediaReading: {
+    noMedia: 'არ არის შერჩეული მედია.',
+    toFilters: 'ფილტრებზე',
+    noText: 'არ არის შერჩეული ტექსტი.',
+    chooseText: 'გთხოვთ აირჩიოთ ტექსტი ფილტრების გვერდზე.',
+    goToFilters: 'გადადით ფილტრებზე',
+    bookInfo: (book, edition) => `წიგნი ${book}, გამოცემა: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `თარგმნის მოდელი: ${model}`,
+    enginePreparing: (model) => `${model} მოდელი მზად არის: იგი ატვირთავს ან იწყებს მოწყობილობის მეხსიერებაში. აქ არ არსებობს ზუსტი პროცენტული მაჩვენებელი — ცნობილია მხოლოდ "მიმდინარეობს" ან "შესრულებულია", ასე რომ წრე უბრალოდ ბრუნავს. როდესაც ის ქრება, მოდელი მზადაა და თარგმანი პაუზების გარეშე მიდის. მოდელი საჭიროა ინტერნეტის გარეშე თარგმნისთვის.`,
+    engineDownloading: (model) => `${model} მოდელის ფაილები გადმოწერილია მოწყობილობაზე, ასე რომ თქვენ შეგიძლიათ თარგმნა ინტერნეტის გარეშე. პროცენტული მაჩვენებელი რეალურია (რამდენია უკვე ჩამოტვირთული) და განახლდება ყოველ 2 წამში.`,
+    lemasTitle: 'ლემები',
+    lemasText: 'ლემების მონაცემთა ბაზა (სიტყვის ძირითადი ფორმები) მზადდება. რუკა და ლექსიკონი სწორად მუშაობენ პროცენტული მაჩვენებელი რეალურია და განახლდება ყოველ 2 წამში.',
+    dictTitle: 'ლექსიკონი',
+    dictJa: 'იაპონური ტექსტის სიტყვებად დაყოფის ლექსიკონი გადმოწერილია: მის გარეშე, ამ ენაზე სუბტიტრები ცალკე სიტყვებად ვერ დაიყოფა.',
+    dictZh: 'ჩინური ტექსტის სიტყვებად დაყოფის ლექსიკონი გადმოწერილია: მის გარეშე, ამ ენაზე სუბტიტრები ცალკე სიტყვებად ვერ დაიყოფა.',
+    dictOther: 'გადმოწერილია ლექსიკონი ტექსტის სიტყვებად დაყოფისთვის: მის გარეშე ამ ენაზე სუბტიტრები ცალკე სიტყვებად ვერ დაიყოფა.',
+    sizeUnknown: 'ზომა ჯერჯერობით უცნობია, ამიტომ პროცენტული მაჩვენებელი არ არსებობს.',
+    percentReal: 'პროცენტული მაჩვენებელი რეალურია და განახლდება ყოველ 2 წამში.',
+    showExplanationA11y: 'აჩვენე ახსნა'
   }
 }

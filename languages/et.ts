@@ -86,7 +86,10 @@ export const et: TranslationSchema = {
     translationLanguageLabel: 'Tõlkekeel (keel, mida oskan)',
     downloadingModel: 'Mudeli allalaadimine…',
     downloadingModelPercent: (percent) => `Mudeli allalaadimine… ${percent}%`,
-    swapLanguagesA11y: 'Vaheta keeled'
+    swapLanguagesA11y: 'Vaheta keeled',
+    learningLanguageSection: 'Keel, mida õpin (õppe keel)',
+    translationLanguageSection: 'Keel, mida ma oskan (tõlke keel)',
+    translationModelLoading: 'Tõlke mudelit laaditakse'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const et: TranslationSchema = {
         blurTranslation: {
           label: 'Eemaldage tõlgitud subtiitrid',
           hint: 'Tõlgitud tekst on hägune, kuni sa klõpsad seda'
+        },
+        lemmatization: {
+          label: 'Lemmatiseerimine',
+          hint: 'Ühe sõna vormid (jooks, jookseb, jookseb): popup näitab, kui palju neid on, ja salvestamine hoiab kõik kontrollitud vormid',
+          unavailable: 'Sõnavormid on siiani saadaval ainult inglise ja jaapani keeles',
+          loadFailed: 'Sõnavorme — ei õnnestunud laadida',
+          loading: (percent) => `Sõnavorme laadimine... ${percent}%`,
+          jaIntlNote: 'Jaapani sõnade vorme kogub ainult sõnaraamat tokenizer (kuromoji) — koos Intl ei lisata uusi vorme'
+        },
+        tokenizer: {
+          label: 'Sõna segmenteerimine',
+          hintJa: 'Kuromoji sõnaraamat (~17 MB, allalaaditud esimese jaapani allkirjaga): täpsemad sõnade piirid, furigana ja jaapani sõnade vormid. Intl on sisseehitatud brauseris ja ei vaja allalaadimist',
+          hintZh: 'Pinyin-pro sõnaraamat (~19 MB, allalaaditud esimese hiina subtiitriga): pinyin sõnade kohal. Intl on sisseehitatud brauseris ja ei vaja allalaadimist',
+          dict: 'Sõnastik',
+          intl: 'Intl (brauser)'
+        },
+        reading: {
+          furigana: 'Furigana',
+          pinyin: 'Pinyin',
+          hint: 'Väikese trükiga tekst allkirja sõnade kohal'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const et: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova mobiilirakendus',
         caption: 'Slova ka sinu telefonis',
-      }
+      },
+      saveTranslationError: (error) => `Tõlke salvestamine ei õnnestunud: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'Subtiitrite sõnad:',
@@ -1697,6 +1721,14 @@ export const et: TranslationSchema = {
       neighbors: 'Naaberlõigud konteksti jaoks',
       neighborsHint: 'Mitu naaberlõiku kummaltki poolt kasutatakse kontekstina (nõuab valikut „Tõlgi kontekstiga“). 0 — ilma kontekstita.',
       segmentsTitle: 'Lõikude tõlkimine, kui rajal puudub tõlge',
+    },
+    modelToast: {
+      title: 'Tõlkimise mudeli allalaadimine',
+      body: 'Sellele keelepaarile pole standardset subtiitlite tõlkimise mudelit, nii et laaditakse alla raskem offline-mudelit. See juhtub ainult üks kord.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `Model ${model}: ${percent}%`,
+      ready: (model) => `${model} mudel on valmis. Tõlgitakse koos subtiitritega.`,
+      failed: (errors) => `Tõlkimismudel ei saa alla laadida. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const et: TranslationSchema = {
       inProgress: 'Tõlkimine on juba pooleli',
       unsupported: 'Selles seadmes ei toetata (iOS 18+)',
       invalidParams: (msg) => `Vigased parameetrid: ${msg}`
-    }
+    },
+    engineLabel: 'Tõlkimismotor:'
   },
   appOpenReminder: {
     channelName: 'Meeldetuletused',
@@ -2116,6 +2149,10 @@ export const et: TranslationSchema = {
       freeHint: 'Nendelt saitidelt laadid alla raamatufaili, seejärel avad selle Slova kaudu: allalaadimistes „Ava rakendusega“ või ülaloleva nupuga „Laadi seadmest“.',
       openSiteA11y: (label) => `Ava sait ${label}`,
       publicDomainHint: 'Kõik see on vabakasutuses või vabade litsentsidega; vormingud — txt, epub. Open Library ja Internet Archive pakuvad allalaadimiseks ainult vabakasutuses teoseid — ülejäänud raamatud on seal ainult laenutamiseks.',
+      readPercent: (percent) => `${percent}% loetud`,
+      continue: 'Jätka',
+      continueA11y: (title) => `Loe edasi ${title}`,
+      continuePercentA11y: (title, percent) => `Loe edasi ${title}, ${percent}%`
     },
     languagePicker: {
       rowA11y: (value) => `Teksti keel: ${value}`,
@@ -2745,6 +2782,7 @@ export const et: TranslationSchema = {
       translateTitlesA11y: (label) => `Reeglite nimede tõlge: ${label}`,
       translateTitlesLabel: 'tõlgi nimed',
     },
+    emptyReply: '(tühi)'
   },
   connect: {
     tokenRejected: 'Luba ei sobi',
@@ -2781,6 +2819,9 @@ export const et: TranslationSchema = {
       howToShare: 'Kuidas videot jagada',
       close: 'Sulge',
       loadingHint: 'See võtab mõne sekundi',
+      videoWithSubtitles: 'Video subtiitritega',
+      changeLanguage: 'Keele muutmine',
+      chooseLanguage: 'Valige keel'
     },
     captcha: {
       title: 'Kinnita, et sa pole robot',
@@ -3423,7 +3464,8 @@ export const et: TranslationSchema = {
     explainTitle: 'Selgitus (AI)',
     explainReloadA11y: 'Küsi selgitust uuesti',
     explainEmpty: 'Praegu tühi',
-    seekToMomentA11y: 'Mine sellele hetkele videost'
+    seekToMomentA11y: 'Mine sellele hetkele videost',
+    contextTranslationA11y: 'Kontekstne tõlge'
   },
   themeSwitcher: {
     dark: 'Tume teema',
@@ -3590,6 +3632,7 @@ export const et: TranslationSchema = {
     unknown: 'Tundmatu viga',
     retry: 'Proovi uuesti',
     migrationFailed: 'Migreerimise viga',
+    reload: 'Laadida uuesti'
   },
   grammarPackErrors: {
     empty: 'Tühi tekst',
@@ -3639,7 +3682,12 @@ export const et: TranslationSchema = {
     speakOriginal: 'Loe esialgne tekst kõvasti ette',
     speakTranslation: 'Loe tõlge kõvasti',
     speakAiHint: 'Loe AI vihjet valjusti',
-    durationMs: 'Hint kõnevaba näitusaeg, ms'
+    durationMs: 'Hint kõnevaba näitusaeg, ms',
+    afterHint: 'Pärast vihjet',
+    afterHintClose: '✕ Lähedalt',
+    afterHintStudy: 'Õppida',
+    afterHintKnow: 'Ma tean',
+    afterHintA11y: (option) => `Pärast vihjet: ${option}`
   },
   reviewCard: {
     title: 'Teie ülevaade aitab Slova kasvada',
@@ -3648,5 +3696,33 @@ export const et: TranslationSchema = {
     later: 'Hiljem',
     laterA11y: 'Meenuta mind hiljem',
     never: 'Ära enam tule'
+  },
+  examplesPage: {
+    loading: 'Loodetakse näiteid...',
+    empty: 'Näited puuduvad',
+    emptyFor: (word) => `kui ${word}`,
+    swipeHint: '↕ vajutada'
+  },
+  mediaReading: {
+    noMedia: 'Meedia pole valitud.',
+    toFilters: 'Filtrid',
+    noText: 'Tekst pole valitud.',
+    chooseText: 'Palun valige tekst filtrite leheküljel.',
+    goToFilters: 'Mine filtrite juurde',
+    bookInfo: (book, edition) => `Raamat ${book}, Edition: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Tõlkimismudel: ${model}`,
+    enginePreparing: (model) => `${model} mudel on valmis: see laadib alla või alustab seadme mälu. Siin ei ole täpset protsenti — ainult protsessi  või done  on teada, nii et ring lihtsalt pöörleb. Kui see kaob, on mudel valmis ja tõlge töötab ilma pausideta. Moodel on vajalik tõlkimiseks ilma internetita.`,
+    engineDownloading: (model) => `${model} mudelfailid laaditakse alla seadmesse, nii et saate tõlkida ilma internetita. See protsent on reaalne (kui palju on juba alla laaditud) ja uuendatakse iga 2 sekundi tagant.`,
+    lemasTitle: 'Lemmid',
+    lemasText: 'Lemaandmebaas (sõnade alusvormid) on ettevalmistamisel. Selle abil rühmitatakse ühe sõna erinevad vormid (oli, olid, on) ühte, nii et kaardid ja sõnaraamat töötavad õigesti. See protsent on reaalne ja uuendatakse iga kahe sekundi tagant.',
+    dictTitle: 'Sõnastik',
+    dictJa: 'Jaapani teksti sõnadeks jagamise sõnaraamat alla laaditakse: ilma selleta ei saa selle keele allkirju jagada eraldi sõnadeks.',
+    dictZh: 'Laadime alla sõnaraamat hiina teksti jagamiseks sõnadeks: ilma selleta ei saa selle keele allkirju jagada eraldi sõnadeks.',
+    dictOther: 'Tekstist sõnadesse jagamise sõnaraamat saab alla laadida: ilma selleta ei saa selle keele allkirju jagada eraldi sõnadesse.',
+    sizeUnknown: 'Suurus ei ole veel teada, seega ei ole protsendimäära.',
+    percentReal: 'See protsent on reaalne ja uuendatakse iga kahe sekundi tagant.',
+    showExplanationA11y: 'Selgitus'
   }
 }

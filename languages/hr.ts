@@ -86,7 +86,10 @@ export const hr: TranslationSchema = {
     translationLanguageLabel: 'Jezik prijevoda (jezik koji znam)',
     downloadingModel: 'Preuzimanje modela…',
     downloadingModelPercent: (percent) => `Preuzimanje modela… ${percent}%`,
-    swapLanguagesA11y: 'Zamijeni jezike'
+    swapLanguagesA11y: 'Zamijeni jezike',
+    learningLanguageSection: 'Jezik koji učim (jezik studija)',
+    translationLanguageSection: 'Jezik koji znam (jezik prijevoda)',
+    translationModelLoading: 'Prevodni model se učitava'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const hr: TranslationSchema = {
         blurTranslation: {
           label: 'Nejasno prevedene titlove',
           hint: 'Prevedeni tekst je mutan dok ga ne kliknete'
+        },
+        lemmatization: {
+          label: 'Lematizacija',
+          hint: 'Oblici jedne riječi (trčati, trčati, trčati): popup prikazuje koliko ih ima, a čuvanje zadržava sve provjerene oblike',
+          unavailable: 'Forme riječi su dostupan samo za engleski i japanski za sada',
+          loadFailed: 'Nije moguće učitati formulare riječi — pokušajte ponovno',
+          loading: (percent) => `Punjenje formulara riječi... ${percent}%`,
+          jaIntlNote: 'Forme japanskih riječi prikuplja samo slovnički tokenizer (kuromoji) — s Intl ne dodaju se novi oblici'
+        },
+        tokenizer: {
+          label: 'Segmentacija riječi',
+          hintJa: 'Kuromoji rječnik (~17 MB, preuzet s prvim japanskim titlovima): preciznije granice riječi, furigana i japanske oblike riječi. Intl je ugrađen u preglednik i ne treba ga preuzimati',
+          hintZh: 'The pinyin-pro dictionary (~19 MB, preuzeto s prvim kineskim titlovima): pinyin iznad riječi. Intl je ugrađen u preglednik i ne treba ga preuzimati',
+          dict: 'Riječnik',
+          intl: 'Intl (preglednik)'
+        },
+        reading: {
+          furigana: 'Drvo i životinje',
+          pinyin: 'Pinyin',
+          hint: 'Čitanje u malom tisku iznad riječi podnaslova'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const hr: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Mobilna aplikacija Slova',
         caption: 'Slova i na vašem telefonu',
-      }
+      },
+      saveTranslationError: (error) => `Nije uspjelo sačuvati prijevod: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'Riječi u titlovima:',
@@ -1697,6 +1721,14 @@ export const hr: TranslationSchema = {
       neighbors: 'Susjedni segmenti za kontekst',
       neighborsHint: 'Koliko susjednih segmenata sa svake strane se koristi kao kontekst (zahtijeva „Prevedi s kontekstom”). 0 — bez konteksta.',
       segmentsTitle: 'Prijevod segmenta kada zapis nema prijevod',
+    },
+    modelToast: {
+      title: 'Preuzimanje modela za prevod',
+      body: 'Ne postoji standardni model za prevod titlova za ovaj jezički par, pa se preuzima težak offline model. Ovo se događa samo jednom.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `Model ${model}: ${percent}%`,
+      ready: (model) => `Model ${model} je spreman. Podnaslovi su prevedeni s njim.`,
+      failed: (errors) => `Nije se mogao preuzeti prijevod model. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const hr: TranslationSchema = {
       inProgress: 'Prevođenje je već u tijeku',
       unsupported: 'Nije podržano na ovom uređaju (iOS 18+)',
       invalidParams: (msg) => `Neispravni parametri: ${msg}`
-    }
+    },
+    engineLabel: 'Prevodilac:'
   },
   appOpenReminder: {
     channelName: 'Podsjetnici',
@@ -2118,6 +2151,10 @@ export const hr: TranslationSchema = {
       freeHint: 'Na ovim stranicama preuzimate datoteku knjige, a zatim je otvorite putem aplikacije Slova: „Otvori u” u preuzimanjima ili gumbom „Preuzmi s uređaja” iznad.',
       openSiteA11y: (label) => `Otvori stranicu ${label}`,
       publicDomainHint: 'Sve to je javno dobro ili besplatne licence; formati — txt, epub. Open Library i Internet Archive nude samo javno dobro za preuzimanje — ostale knjige ondje su samo za posudbu.',
+      readPercent: (percent) => `${percent}% pročitano`,
+      continue: 'Nastavi',
+      continueA11y: (title) => `Nastavi čitati ${title}`,
+      continuePercentA11y: (title, percent) => `Nastavi čitati ${title}, ${percent}% čitati`
     },
     languagePicker: {
       rowA11y: (value) => `Jezik teksta: ${value}`,
@@ -2747,6 +2784,7 @@ export const hr: TranslationSchema = {
       translateTitlesA11y: (label) => `Prijevod naziva pravila: ${label}`,
       translateTitlesLabel: 'prevedi nazive',
     },
+    emptyReply: '(prazna)'
   },
   connect: {
     tokenRejected: 'Token ne odgovara',
@@ -2783,6 +2821,9 @@ export const hr: TranslationSchema = {
       howToShare: 'Kako podijeliti videozapis',
       close: 'Zatvori',
       loadingHint: 'Ovo će potrajati nekoliko sekundi',
+      videoWithSubtitles: 'Video s titlovima',
+      changeLanguage: 'Promjena jezika',
+      chooseLanguage: 'Izaberite jezik'
     },
     captcha: {
       title: 'Potvrdite da niste bot',
@@ -3426,7 +3467,8 @@ export const hr: TranslationSchema = {
     explainTitle: 'Objašnjenje (AI)',
     explainReloadA11y: 'Ponovno zatraži objašnjenje',
     explainEmpty: 'Zasad prazno',
-    seekToMomentA11y: 'Idite na ovaj trenutak u videu'
+    seekToMomentA11y: 'Idite na ovaj trenutak u videu',
+    contextTranslationA11y: 'Prevod s kontekstom'
   },
   themeSwitcher: {
     dark: 'Tamna tema',
@@ -3593,6 +3635,7 @@ export const hr: TranslationSchema = {
     unknown: 'Nepoznata pogreška',
     retry: 'Pokušaj ponovno',
     migrationFailed: 'Pogreška migracije',
+    reload: 'Ponovno punjenje'
   },
   grammarPackErrors: {
     empty: 'Prazan tekst',
@@ -3642,7 +3685,12 @@ export const hr: TranslationSchema = {
     speakOriginal: 'Pročitaj original naglas',
     speakTranslation: 'Pročitaj prevod naglas',
     speakAiHint: 'Pročitajte nagovještaj AI glasno',
-    durationMs: 'Vreme prikaza indicija bez govora, ms'
+    durationMs: 'Vreme prikaza indicija bez govora, ms',
+    afterHint: 'Nakon nagovještaja',
+    afterHintClose: '✕ Zatvori',
+    afterHintStudy: 'Uči',
+    afterHintKnow: 'Znam ›',
+    afterHintA11y: (option) => `Nakon naznake: ${option}`
   },
   reviewCard: {
     title: 'Vaša ocjena pomaže Slova rastu',
@@ -3651,6 +3699,34 @@ export const hr: TranslationSchema = {
     later: 'Kasnije',
     laterA11y: 'Podsjeti me kasnije',
     never: 'Nemoj se više pojaviti'
+  },
+  examplesPage: {
+    loading: 'Stavlja primjere...',
+    empty: 'Bez primjera',
+    emptyFor: (word) => `za ${word}`,
+    swipeHint: '↕ prebaci'
+  },
+  mediaReading: {
+    noMedia: 'Nema odabranih medija.',
+    toFilters: 'Za filtere',
+    noText: 'Nema izabranog teksta.',
+    chooseText: 'Molimo izaberite tekst na stranici filtera.',
+    goToFilters: 'Idi na filtere',
+    bookInfo: (book, edition) => `Knjiga ${book}, Izdavanje: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Prevodni model: ${model}`,
+    enginePreparing: (model) => `Model ${model} se sprema: preuzima ili pokreće u memoriji uređaja. Ovdje nema točnog postotka — samo je poznato u tijeku ili done, tako da se krug samo okreće. Kad nestane, model je spreman i prevod ide bez pauze. Model je potreban za prijevod bez interneta.`,
+    engineDownloading: (model) => `${model} datoteke modela se preuzimaju na uređaj tako da možete prevoditi bez interneta. Procenat je stvarni (koliko je već preuzeto) i ažurira se svake 2 sekunde.`,
+    lemasTitle: 'Lema',
+    lemasText: 'Priprema se baza podataka o lemama (osnovni oblici riječi). Uz njega se različiti oblici jedne riječi (bio, bio, biti) grupiraju u jednu, tako da karte i rječnik rade ispravno. Procenti su stvarni i ažuriraju se svake 2 sekunde.',
+    dictTitle: 'Riječnik',
+    dictJa: 'Preuzima se rječnik za razdvajanje japanskog teksta na riječi: bez njega, titlovi na ovom jeziku se ne mogu razdvojiti na odvojene riječi.',
+    dictZh: 'Snimak za razdvajanje kineskog teksta na riječi se preuzima: bez njega, titlovi na ovom jeziku se ne mogu razdvojiti na odvojene riječi.',
+    dictOther: 'Snimak za razdvajanje teksta na riječi se preuzima: bez njega, titlovi na ovom jeziku se ne mogu razdvojiti na odvojene riječi.',
+    sizeUnknown: 'Veličina još nije poznata, tako da nema postotka.',
+    percentReal: 'Procenti su stvarni i ažuriraju se svake 2 sekunde.',
+    showExplanationA11y: 'Pokaži objašnjenje'
   }
 }
 

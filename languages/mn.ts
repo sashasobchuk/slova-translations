@@ -86,7 +86,10 @@ export const mn: TranslationSchema = {
     translationLanguageLabel: 'Орчуулгын хэл (Би мэддэг хэл)',
     downloadingModel: 'Моделийг татаж авах ...',
     downloadingModelPercent: (percent) => `Моделийг татаж авах ... ${percent}%`,
-    swapLanguagesA11y: 'Хэлээ солих'
+    swapLanguagesA11y: 'Хэлээ солих',
+    learningLanguageSection: 'Сургаж байгаа хэл (сургалтын хэл)',
+    translationLanguageSection: 'Миний мэдэх хэл (ашиглах хэл)',
+    translationModelLoading: 'Орчуулгын загвар тавигдаж байна'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const mn: TranslationSchema = {
         blurTranslation: {
           label: 'Орчуулсан хөрвүүлэлтийг санамсаргүй болгох',
           hint: 'Та үүнийг дарж хүртэл орчуулсан текст нь тодруулахгүй байна'
+        },
+        lemmatization: {
+          label: 'Лемматиз',
+          hint: 'Нэг үгийн хэлбэрүүд (run, runs, running): дэлгэц нь хэд байгааг харуулж, хадгалах нь шалгасан бүх хэлбэрийг хадгална',
+          unavailable: 'Word form нь одоогоор зөвхөн Англи, Япон хэл дээр байдаг',
+          loadFailed: 'Үгийн хэлбэр — -ийг ачаалалгүй дахин туршаарай',
+          loading: (percent) => `Үгийн хэлбэрүүдийг татаж байна... ${percent}%`,
+          jaIntlNote: 'Япон хэлний үгийн хэлбэрүүдийг зөвхөн токенажуулагч (куроможи) — цуглуулдаг бөгөөд Intl-ээр шинэ хэлбэр нэмдэггүй'
+        },
+        tokenizer: {
+          label: 'Үгийн хуваагдал',
+          hintJa: 'Kuromoji толь бичиг (~17 MB, анхны япон субтитрүүдээр татаж авсан): илүү нарийн үгийн хил хязгаар, furigana болон япон үгийн хэлбэрүүд. Intl нь браузерт суурилуулсан бөгөөд татаж авах шаардлагагүй',
+          hintZh: 'The pinyin-pro dictionary (~19 MB, анхны хятад орчуулгатайгаар татаж авсан): үгсийн дээгүүр pinyin. Intl нь браузерт суурилуулсан бөгөөд татаж авах шаардлагагүй',
+          dict: 'Толь бичиг',
+          intl: 'Intl (браузер)'
+        },
+        reading: {
+          furigana: 'Фуригана',
+          pinyin: 'Пиньин',
+          hint: 'Субтитрийн үгийн дээгүүрх жижиг үсгээр бичсэн зүйл'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const mn: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova гар утасны апп',
         caption: 'Slova таны утас дээр ч гэсэн',
-      }
+      },
+      saveTranslationError: (error) => `Орчуулгыг хадгалж чадахгүй байна: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'Дэд хуудас:',
@@ -1697,6 +1721,14 @@ export const mn: TranslationSchema = {
       neighbors: 'Холбогдох сегментүүд',
       neighborsHint: 'Хоёр талд нь хэдэн хөрш сегмент контекстээр ашиглагддаг вэ ("Context-тэй орчуулах" шаарддаг) 0  ямар ч хүрээгүй.',
       segmentsTitle: 'Засвар нь ямар ч орчуулгын байхгүй бол хэсэг орчуулгын',
+    },
+    modelToast: {
+      title: 'Орчуулгын загварыг татаж авах',
+      body: 'Энэ хэлний хослолд стандарт орчуулгын загвар байхгүй тул илүү хүнд оффлайн загварыг татаж авч байна. Энэ бол нэг л удаа тохиолддог.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `${model} загвар: ${percent}%`,
+      ready: (model) => `${model} загвар бэлэн байна. Субтитр нь түүнтэй хамт орчуулагдана.`,
+      failed: (errors) => `Орчуулгын загварыг татаж авч чадахгүй байна. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const mn: TranslationSchema = {
       inProgress: 'Орчуулга аль хэдийн хийгдэж байна',
       unsupported: 'Энэ төхөөрөмжид дэмжлэггүй (iOS 18+)',
       invalidParams: (msg) => `Гэмт үзүүлэлтүүд: ${msg}`
-    }
+    },
+    engineLabel: 'Орчуулгын систем:'
   },
   appOpenReminder: {
     channelName: 'Санамж сануулга',
@@ -2116,6 +2149,10 @@ export const mn: TranslationSchema = {
       freeHint: 'Эдгээр сайт дээр та номын файлыг татаж аваад, дараа нь Slova: Downloads эсвэл Download from device товчлуудыг ашиглан нээнэ.',
       openSiteA11y: (label) => `Нээлттэй сайт ${label}`,
       publicDomainHint: 'Энэ бүх нь олон нийтийн эзэмшлийн эсвэл үнэгүй лиценз; формат  txt, epub. Нээлттэй номын сан болон Интернет архив нь зөвхөн олон нийтийн эзэмшлийн номыг татаж авах боломжийг олгодог.',
+      readPercent: (percent) => `${percent}% уншсан`,
+      continue: 'Цаашид',
+      continueA11y: (title) => `Цаашид унших ${title}`,
+      continuePercentA11y: (title, percent) => `Цаашид унших ${title}, ${percent}%`
     },
     languagePicker: {
       rowA11y: (value) => `Бичгийн хэл: ${value}`,
@@ -2745,6 +2782,7 @@ export const mn: TranslationSchema = {
       translateTitlesA11y: (label) => `Хуулийн нэрний орчуулга: ${label}`,
       translateTitlesLabel: 'нэрсийг орчуулах',
     },
+    emptyReply: '(дугааргүй)'
   },
   connect: {
     tokenRejected: 'Токен тохирохгүй байна',
@@ -2781,6 +2819,9 @@ export const mn: TranslationSchema = {
       howToShare: 'Видеог хэрхэн хуваалцах вэ',
       close: 'Ойролцоо',
       loadingHint: 'Энэ нь хэдхэн секунд болно',
+      videoWithSubtitles: 'Дэд хувилбартай видео',
+      changeLanguage: 'Хэл өөрчлөх',
+      chooseLanguage: 'Хэл сонгох'
     },
     captcha: {
       title: 'Та робот биш гэдгийг баталгаажуул',
@@ -3423,7 +3464,8 @@ export const mn: TranslationSchema = {
     explainTitle: 'Тайлбар (AI)',
     explainReloadA11y: 'Дахиж тайлбар гуй',
     explainEmpty: 'Одоохондоо хоосон байна',
-    seekToMomentA11y: 'Видеоны энэ мөч рүү ор'
+    seekToMomentA11y: 'Видеоны энэ мөч рүү ор',
+    contextTranslationA11y: 'Орчуулгатай орчуулга'
   },
   themeSwitcher: {
     dark: 'Хар сэдэв',
@@ -3590,6 +3632,7 @@ export const mn: TranslationSchema = {
     unknown: 'Мэдэгдээгүй алдаа',
     retry: 'Дахин туршаад үз',
     migrationFailed: 'Хөдөлгөөнт алдаа',
+    reload: 'Дахин ачаалах'
   },
   grammarPackErrors: {
     empty: 'Хугацаагүй текст',
@@ -3639,7 +3682,12 @@ export const mn: TranslationSchema = {
     speakOriginal: 'Нүүр хувилбарыг дуу хоолойгоор уншина уу',
     speakTranslation: 'Орчуулгыг дуу хоолойгоо уншина уу',
     speakAiHint: 'Хиймэл оюун ухааны ухааныг дуу хоолойгоор уншина уу',
-    durationMs: 'Хэл яриагүйгээр илтгэх хугацаа, ms'
+    durationMs: 'Хэл яриагүйгээр илтгэх хугацаа, ms',
+    afterHint: 'Ухаалгын дараа',
+    afterHintClose: '✕ Бараг',
+    afterHintStudy: '‹ Суралцах',
+    afterHintKnow: 'Би мэдэж байна ›',
+    afterHintA11y: (option) => `Нэрний дараа: ${option}`
   },
   reviewCard: {
     title: 'Таны үнэлгээ нь Slova өсөхөд тусалдаг',
@@ -3648,5 +3696,33 @@ export const mn: TranslationSchema = {
     later: 'Дараа нь',
     laterA11y: 'Дараа нь надад сануулаарай',
     never: 'Дахиж харагдахгүй бай'
+  },
+  examplesPage: {
+    loading: 'Жишээнүүдийг татаж байна...',
+    empty: 'Жишээлбэл байхгүй',
+    emptyFor: (word) => `${word}-д зориулсан`,
+    swipeHint: '↕ залгах'
+  },
+  mediaReading: {
+    noMedia: 'Хэвлэл мэдээллийн хэрэгсэл сонгогдсонгүй.',
+    toFilters: 'Филтрүүд',
+    noText: 'Ямар ч текст сонгогдоогүй.',
+    chooseText: 'Залгуур хуудаснаас бичгийг сонгоно уу.',
+    goToFilters: 'Филтр руу шилжих',
+    bookInfo: (book, edition) => `Ном ${book}, Барилга: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Орчуулгын загвар: ${model}`,
+    enginePreparing: (model) => `${model} загвар нь бэлэн болж байна: энэ нь төхөөрөмжийн санах ойд татаж эсвэл эхлүүлж байна. Энд нарийвчилсан хувь байдаггүй — зөвхөн "эрчимдэж байна" эсвэл "сүйцсэн" нь мэдэгдэж байгаа тул тойрог зүгээр л эргэж байна. Энэ нь алга бол загвар нь бэлэн болж, орчуулга нь зогсолтгүй явагдана. Интернэтгүйгээр орчуулахад загвар хэрэгтэй.`,
+    engineDownloading: (model) => `${model} загварын файлуудыг төхөөрөмж рүү татаж байгаа тул та интернэтгүйгээр орчуулж болно. Процентын хэмжээ нь бодит (алдахдаа татаж авсан хэмжээ) бөгөөд 2 секунд тутамд шинэчлэгддэг.`,
+    lemasTitle: 'Лемм',
+    lemasText: 'Леммагийн мэдээллийн сан (зууны суурь хэлбэр) -ыг бэлтгэж байна. Үүний тусламжтайгаар нэг үгийн янз бүрийн хэлбэрүүд ( байсан, байсан, байх) нэг хэсэгт бүлэглэглэгдсэн тул карт болон тайлбар толь зөв ажилладаг. Процент нь бодит бөгөөд 2 секунд тутамд шинэчлэгддэг.',
+    dictTitle: 'Толь бичиг',
+    dictJa: 'Япон хэлний бичгийг үгсээр хуваахад зориулсан толь бичгийг татаж авч байна.',
+    dictZh: 'Хятад хэлний бичгийг үгс болгон хуваахад зориулсан толь бичгийг татаж авч байна: энэгүйгээр энэ хэлний субтитрүүдийг тус тусдаа үгс болгон хувааж чадахгүй.',
+    dictOther: 'Текстийг үгс болгон хуваахад зориулсан толь бичиг татаж авч байна.',
+    sizeUnknown: 'Өндөр хэмжээ нь одоогоор тодорхойгүй тул хувь нь тодорхойгүй байна.',
+    percentReal: 'Процент нь бодит бөгөөд 2 секунд тутамд шинэчлэгддэг.',
+    showExplanationA11y: 'тайлбар үзүүлэх'
   }
 }

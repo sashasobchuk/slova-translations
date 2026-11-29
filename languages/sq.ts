@@ -86,7 +86,10 @@ export const sq: TranslationSchema = {
     translationLanguageLabel: 'Gjuha e përkthimit (gjuha që di)',
     downloadingModel: 'Shkarko modelin...',
     downloadingModelPercent: (percent) => `Shkarko modelin... ${percent}%`,
-    swapLanguagesA11y: 'Ndryshimi i gjuhëve'
+    swapLanguagesA11y: 'Ndryshimi i gjuhëve',
+    learningLanguageSection: 'Gjuha që po mësoj (gjuha e studimit)',
+    translationLanguageSection: 'Gjuha që di (gjuha e përkthimit)',
+    translationModelLoading: 'Modeli i përkthimit është duke u ngarkuar'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const sq: TranslationSchema = {
         blurTranslation: {
           label: 'Ndryshoni titrat e përkthyera',
           hint: 'Teksti i përkthyer është i paqartë deri sa ju klikoni atë'
+        },
+        lemmatization: {
+          label: 'Lemmatizimi',
+          hint: 'Format e një fjale (run, runs, running): dritarja tregon se sa janë, dhe ruajtja mban të gjitha format e kontrolluara',
+          unavailable: 'Format e fjalës janë në dispozicion vetëm për anglisht dhe japonez deri më tani',
+          loadFailed: 'Nuk mund të ngarkohet formulari i fjalës — provoni përsëri',
+          loading: (percent) => `Ngarkimi i formave të fjalës... ${percent}%`,
+          jaIntlNote: 'Format e fjalëve japoneze mblidhen vetëm nga tokenizatori i fjalorit (kuromoji) — me Intl nuk shtohen forma të reja'
+        },
+        tokenizer: {
+          label: 'Segmentimi i fjalës',
+          hintJa: 'Fjalori kuromoji (~17 MB, shkarkuar me titrat e parë japoneze): kufijtë e fjalëve më të saktë, furigana dhe format e fjalëve japoneze. Intl është e integruar në shfletues dhe nuk ka nevojë për shkarkim',
+          hintZh: 'Fjalori pinyin-pro (~ 19 MB, shkarkuar me titra të para kineze): pinyin mbi fjalët. Intl është e integruar në shfletues dhe nuk ka nevojë për shkarkim',
+          dict: 'Fjalor',
+          intl: 'Intl (shfletuesi)'
+        },
+        reading: {
+          furigana: 'Furigana',
+          pinyin: 'Pinyin',
+          hint: 'Leximi me shkronja të vogla mbi fjalët e titullit'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const sq: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova aplikacion mobil',
         caption: 'Slova edhe në telefonin tënd',
-      }
+      },
+      saveTranslationError: (error) => `Nuk arriti të ruante përkthimin: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'Fjalët e titullit:',
@@ -1697,6 +1721,14 @@ export const sq: TranslationSchema = {
       neighbors: 'Segmentet fqinje për kontekstin',
       neighborsHint: 'Sa segmente fqinje në secilën anë përdoren si kontekst (kërkon "Përkthe me kontekst"). 0  pa kontekst.',
       segmentsTitle: 'Përkthimi i segmenteve kur pista nuk ka përkthim',
+    },
+    modelToast: {
+      title: 'Shkarkimi i një modeli përkthimi',
+      body: 'Nuk ka një model standard për përkthimin e titrave për këtë çift gjuhësh, kështu që po shkarkohet një model më i rëndë offline. Kjo ndodh vetëm një herë.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `Modeli ${model}: ${percent}%`,
+      ready: (model) => `Modeli ${model} është gati. Subtitrat janë përkthyer me të.`,
+      failed: (errors) => `Nuk mund të shkarkohet modeli i përkthimit. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const sq: TranslationSchema = {
       inProgress: 'Përkthimi është tashmë në zhvillim',
       unsupported: 'Nuk mbështetet në këtë pajisje (iOS 18+)',
       invalidParams: (msg) => `Parametrat e pavlefshme: ${msg}`
-    }
+    },
+    engineLabel: 'Motori i përkthimit:'
   },
   appOpenReminder: {
     channelName: 'Kujtime',
@@ -2116,6 +2149,10 @@ export const sq: TranslationSchema = {
       freeHint: 'Në këto faqe ju shkarkoni dosjen e librit, pastaj e hapni atë përmes Slova:  Hapni me  në shkarkime ose butonin  Shkarko nga pajisja më lart.',
       openSiteA11y: (label) => `Faqja e hapur ${label}`,
       publicDomainHint: 'Të gjitha këto janë domain publik ose licenca të lira; format  txt, epub. Biblioteka e Hapur dhe Arkivi i Internetit ofrojnë vetëm domain publik për shkarkim  pjesa tjetër e librave atje janë vetëm për qira.',
+      readPercent: (percent) => `${percent}% lexuar`,
+      continue: 'Vazhdoni',
+      continueA11y: (title) => `Continue reading ${title}`,
+      continuePercentA11y: (title, percent) => `Vazhdoni të lexoni ${title}, ${percent}% lexoni`
     },
     languagePicker: {
       rowA11y: (value) => `Gjuha e teksti: ${value}`,
@@ -2745,6 +2782,7 @@ export const sq: TranslationSchema = {
       translateTitlesA11y: (label) => `Përkthimi i emrave të rregullave ${label}`,
       translateTitlesLabel: 'Përktheu emrat',
     },
+    emptyReply: '(e zbrazët)'
   },
   connect: {
     tokenRejected: 'Token nuk përshtatet',
@@ -2781,6 +2819,9 @@ export const sq: TranslationSchema = {
       howToShare: 'Si të ndani një video',
       close: 'Mbylle',
       loadingHint: 'Kjo do të marrë disa sekonda',
+      videoWithSubtitles: 'Video me titra',
+      changeLanguage: 'Ndryshoni gjuhën',
+      chooseLanguage: 'Zgjidh gjuhën'
     },
     captcha: {
       title: 'Konfirmo se nuk je robot',
@@ -3423,7 +3464,8 @@ export const sq: TranslationSchema = {
     explainTitle: 'Shpjegim (AI)',
     explainReloadA11y: 'Kërko sërish shpjegim',
     explainEmpty: 'E zbrazët për tani',
-    seekToMomentA11y: 'Shko tek ky moment në video'
+    seekToMomentA11y: 'Shko tek ky moment në video',
+    contextTranslationA11y: 'Përkthimi me kontekstin'
   },
   themeSwitcher: {
     dark: 'Tema e errët',
@@ -3590,6 +3632,7 @@ export const sq: TranslationSchema = {
     unknown: 'Gabim i panjohur',
     retry: 'Provoje sërish',
     migrationFailed: 'Gabim i migrimit',
+    reload: 'Rilokim'
   },
   grammarPackErrors: {
     empty: 'Teksti bosh',
@@ -3639,7 +3682,12 @@ export const sq: TranslationSchema = {
     speakOriginal: 'Lexoje me zë origjinalin',
     speakTranslation: 'Lexoni përkthimin me zë të lartë',
     speakAiHint: 'Lexoni me zë të lartë sugjerimin AI',
-    durationMs: 'Koha e shfaqjes së sugjerimit pa fjalë, ms'
+    durationMs: 'Koha e shfaqjes së sugjerimit pa fjalë, ms',
+    afterHint: 'Pas hijesës',
+    afterHintClose: '✕ Afër',
+    afterHintStudy: 'Mësoni',
+    afterHintKnow: 'E di',
+    afterHintA11y: (option) => `Pas sugjerimit: ${option}`
   },
   reviewCard: {
     title: 'Shqyrtimi yt ndihmon Slova të rritet',
@@ -3648,5 +3696,33 @@ export const sq: TranslationSchema = {
     later: 'Më vonë',
     laterA11y: 'Më kujto më vonë',
     never: 'Mos u shfaq më'
+  },
+  examplesPage: {
+    loading: 'Ngarkimi i shembujve...',
+    empty: 'Nuk ka shembuj',
+    emptyFor: (word) => `për ${word}`,
+    swipeHint: '↕ rrokullis'
+  },
+  mediaReading: {
+    noMedia: 'Nuk është zgjedhur asnjë media.',
+    toFilters: 'Për filtrat',
+    noText: 'Nuk është zgjedhur asnjë tekst.',
+    chooseText: 'Ju lutemi zgjidhni një tekst në faqen e filtrave.',
+    goToFilters: 'Shko tek filtrat',
+    bookInfo: (book, edition) => `Libri ${book}, Edicioni: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Modeli i përkthimit: ${model}`,
+    enginePreparing: (model) => `Modeli ${model} është duke u përgatitur: është duke u shkarkuar ose duke filluar në kujtesën e pajisjes. Nuk ka asnjë përqindje të saktë këtu — dihet vetëm "në zhvillim" ose "e bërë", kështu që rrethi thjesht rrotullohet. Kur ajo zhduket, modeli është i gatshëm dhe përkthimi shkon pa pushime. Modeli është i nevojshëm për të përkthyer pa internet.`,
+    engineDownloading: (model) => `Dosjet e modelit ${model} po shkarkohen në pajisje kështu që ju mund të përktheni pa internet. Përqindja është reale (sa është shkarkuar tashmë) dhe azhurnohet çdo 2 sekonda.`,
+    lemasTitle: 'Lema',
+    lemasText: 'Baza e të dhënave për lemmat (format bazë të fjalëve) po përgatitet. Me të, format e ndryshme të një fjale (ishte, ishin, do të jetë) grupohen në një, kështu që kartat dhe fjalori funksionojnë siç duhet. Përqindja është e vërtetë dhe azhurnohet çdo 2 sekonda.',
+    dictTitle: 'Fjalor',
+    dictJa: 'Një fjalor për ndarjen e tekstit japonez në fjalë po shkarkohet: pa të, titrat në këtë gjuhë nuk mund të ndahen në fjalë të veçanta.',
+    dictZh: 'Një fjalor për ndarjen e tekstit kinez në fjalë po shkarkohet: pa të, titrat në këtë gjuhë nuk mund të ndahen në fjalë të veçanta.',
+    dictOther: 'Një fjalor për ndarjen e tekstit në fjalë po shkarkohet: pa të, titrat në këtë gjuhë nuk mund të ndahen në fjalë të veçanta.',
+    sizeUnknown: 'Madhësia nuk dihet ende, kështu që nuk ka asnjë përqindje.',
+    percentReal: 'Përqindja është e vërtetë dhe azhurnohet çdo 2 sekonda.',
+    showExplanationA11y: 'Shfaqja e shpjegimit'
   }
 }

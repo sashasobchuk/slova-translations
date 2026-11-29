@@ -90,7 +90,10 @@ export const fa: TranslationSchema = {
     translationLanguageLabel: 'زبان ترجمه (زبانی که می‌دانم)',
     downloadingModel: 'در حال دانلود مدل…',
     downloadingModelPercent: (percent) => `در حال دانلود مدل… ${percent}٪`,
-    swapLanguagesA11y: 'جابه‌جا کردن زبان‌ها'
+    swapLanguagesA11y: 'جابه‌جا کردن زبان‌ها',
+    learningLanguageSection: 'زبانی که یاد می‌گیرم (زبان یادگیری)',
+    translationLanguageSection: 'زبانی که بلدم (زبان ترجمه)',
+    translationModelLoading: 'مدل ترجمه در حال بارگذاری است'
   },
 
   menu: {
@@ -1127,6 +1130,26 @@ export const fa: TranslationSchema = {
         blurTranslation: {
           label: 'زیرنویس های ترجمه شده را مبهم کنید',
           hint: 'متن ترجمه شده تا زمانی که شما آن را کلیک کنید مبهم است'
+        },
+        lemmatization: {
+          label: 'گروه‌بندی صورت‌های واژه',
+          hint: 'صورت‌های یک واژه (run, runs, running): پنجره بازشو تعدادشان را نشان می‌دهد و هنگام ذخیره همه صورت‌های علامت‌خورده ذخیره می‌شوند',
+          unavailable: 'صورت‌های واژه فعلاً فقط برای انگلیسی و ژاپنی هست',
+          loadFailed: 'بارگذاری صورت‌های واژه ممکن نشد — دوباره تلاش کنید',
+          loading: (percent) => `در حال بارگذاری صورت‌های واژه… ${percent}%`,
+          jaIntlNote: 'صورت‌های ژاپنی را فقط توکن‌ساز واژه‌نامه‌ای (kuromoji) جمع می‌کند — با Intl صورت جدیدی اضافه نمی‌شود'
+        },
+        tokenizer: {
+          label: 'تقسیم به واژه‌ها',
+          hintJa: 'واژه‌نامه kuromoji (~17 MB، با نخستین زیرنویس‌های ژاپنی دانلود می‌شود): مرز واژه‌های دقیق‌تر، فوریگانا، صورت‌های واژه ژاپنی. Intl در مرورگر داخلی است و دانلود نمی‌خواهد',
+          hintZh: 'واژه‌نامه pinyin-pro (~19 MB، با نخستین زیرنویس‌های چینی دانلود می‌شود): پین‌یین بالای واژه‌ها. Intl در مرورگر داخلی است و دانلود نمی‌خواهد',
+          dict: 'واژه‌نامه',
+          intl: 'Intl (مرورگر)'
+        },
+        reading: {
+          furigana: 'فوریگانا',
+          pinyin: 'پین‌یین',
+          hint: 'خوانش با قلم کوچک بالای واژه‌های زیرنویس'
         }
       },
       llmApi: {
@@ -1171,7 +1194,8 @@ export const fa: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'برنامه موبایل Slova',
         caption: 'Slova روی گوشی هم',
-      }
+      },
+      saveTranslationError: (error) => `ذخیره ترجمه ممکن نشد: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'کلمات زیرنویس:',
@@ -1713,6 +1737,14 @@ export const fa: TranslationSchema = {
       neighbors: 'بخش‌های مجاور برای بافت',
       neighborsHint: 'چند بخش مجاور از هر طرف به‌عنوان بافت استفاده شود (به «ترجمه با بافت» نیاز دارد). ۰ — بدون بافت.',
       segmentsTitle: 'ترجمه‌ی بخش‌ها اگر ترک ترجمه نداشته باشد',
+    },
+    modelToast: {
+      title: 'در حال دانلود مدل ترجمه',
+      body: 'برای این جفت زبان مدل استاندارد ترجمه زیرنویس وجود ندارد، به همین دلیل یک مدل آفلاین سنگین‌تر دانلود می‌شود. این کار فقط یک بار انجام می‌شود.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `مدل ${model}: ${percent}%`,
+      ready: (model) => `مدل ${model} آماده است. زیرنویس‌ها با آن ترجمه می‌شوند.`,
+      failed: (errors) => `دانلود مدل ترجمه ممکن نشد. ${errors}`
     }
   },
   translateFontSizePopup: {
@@ -1853,7 +1885,8 @@ export const fa: TranslationSchema = {
       inProgress: 'ترجمه از قبل در حال انجام است',
       unsupported: 'در این دستگاه پشتیبانی نمی‌شود (iOS 18+)',
       invalidParams: (msg) => `پارامترهای نامعتبر: ${msg}`
-    }
+    },
+    engineLabel: 'موتور ترجمه:'
   },
   appOpenReminder: {
     channelName: 'یادآوری‌ها',
@@ -2124,6 +2157,10 @@ export const fa: TranslationSchema = {
       freeHint: 'در این سایت‌ها فایل کتاب را دانلود می‌کنید و بعد از طریق Slova بازش می‌کنید: «باز کردن با» در دانلودها یا دکمهٔ «بارگذاری از دستگاه» بالا.',
       openSiteA11y: (label) => `باز کردن سایت ${label}`,
       publicDomainHint: 'همهٔ این‌ها دامنهٔ عمومی یا مجوزهای آزاد هستند؛ قالب‌ها txt و epub هستند. در Open Library و Internet Archive فقط کتاب‌های دامنهٔ عمومی دانلود می‌شوند و بقیهٔ کتاب‌ها فقط اجاره‌ای‌اند.',
+      readPercent: (percent) => `${percent}% خوانده شده`,
+      continue: 'ادامه',
+      continueA11y: (title) => `ادامه خواندن ${title}`,
+      continuePercentA11y: (title, percent) => `ادامه خواندن ${title}، ${percent}% خوانده شده`
     },
     languagePicker: {
       rowA11y: (value) => `زبان متن: ${value}`,
@@ -2753,6 +2790,7 @@ export const fa: TranslationSchema = {
       translateTitlesA11y: (label) => `ترجمهٔ نام قواعد: ${label}`,
       translateTitlesLabel: 'ترجمهٔ نام‌ها',
     },
+    emptyReply: '(خالی)'
   },
   connect: {
     tokenRejected: 'توکن درست نیست',
@@ -2789,6 +2827,9 @@ export const fa: TranslationSchema = {
       howToShare: 'چطور ویدیو را به اشتراک بگذاریم',
       close: 'بستن',
       loadingHint: 'این کار چند ثانیه طول می‌کشد',
+      videoWithSubtitles: 'ویدیو با زیرنویس',
+      changeLanguage: 'تغییر زبان',
+      chooseLanguage: 'انتخاب زبان'
     },
     captcha: {
       title: 'ثابت کنید ربات نیستید',
@@ -3431,7 +3472,8 @@ export const fa: TranslationSchema = {
     explainTitle: 'توضیح (AI)',
     explainReloadA11y: 'درخواست دوباره توضیح',
     explainEmpty: 'هنوز خالی است',
-    seekToMomentA11y: 'رفتن به این لحظه در ویدیو'
+    seekToMomentA11y: 'رفتن به این لحظه در ویدیو',
+    contextTranslationA11y: 'ترجمه با بافت'
   },
   themeSwitcher: {
     dark: 'تم تیره',
@@ -3598,6 +3640,7 @@ export const fa: TranslationSchema = {
     unknown: 'خطای ناشناخته',
     retry: 'دوباره امتحان کن',
     migrationFailed: 'خطای مهاجرت',
+    reload: 'بارگذاری دوباره'
   },
   grammarPackErrors: {
     empty: 'متن خالی است',
@@ -3647,7 +3690,12 @@ export const fa: TranslationSchema = {
     speakOriginal: 'متن اصلی رو بلند بخون',
     speakTranslation: 'ترجمه رو بلند بخون',
     speakAiHint: 'اشاره هوش مصنوعی رو با صدای بلند بخون',
-    durationMs: 'زمان نمایش Hint بدون گفتار، ms'
+    durationMs: 'زمان نمایش Hint بدون گفتار، ms',
+    afterHint: 'پس از راهنما',
+    afterHintClose: '✕ بستن',
+    afterHintStudy: '‹ یادگیری',
+    afterHintKnow: 'بلدم ›',
+    afterHintA11y: (option) => `پس از راهنما: ${option}`
   },
   reviewCard: {
     title: 'نظر شما به رشد Slova کمک می‌کند',
@@ -3656,5 +3704,33 @@ export const fa: TranslationSchema = {
     later: 'بعداً',
     laterA11y: 'بعداً یادآوری کن',
     never: 'دیگر نشان نده',
+  },
+  examplesPage: {
+    loading: 'در حال بارگذاری نمونه‌ها…',
+    empty: 'نمونه‌ای نیست',
+    emptyFor: (word) => `برای «${word}»`,
+    swipeHint: '↕ بکشید'
+  },
+  mediaReading: {
+    noMedia: 'هیچ رسانه‌ای انتخاب نشده.',
+    toFilters: 'به فیلترها',
+    noText: 'هیچ متنی انتخاب نشده.',
+    chooseText: 'لطفاً در صفحه فیلترها یک متن انتخاب کنید.',
+    goToFilters: 'رفتن به فیلترها',
+    bookInfo: (book, edition) => `کتاب ${book}، ویرایش: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `مدل ترجمه: ${model}`,
+    enginePreparing: (model) => `مدل «${model}» اکنون برای کار آماده می‌شود: در حال دانلود یا راه‌اندازی در حافظه دستگاه است. اینجا درصد دقیقی نیست — فقط «در جریان» یا «تمام» معلوم است، به همین دلیل دایره فقط می‌چرخد. وقتی ناپدید شود، مدل آماده است و ترجمه بدون مکث پیش می‌رود. مدل برای ترجمه بدون اینترنت لازم است.`,
+    engineDownloading: (model) => `فایل‌های مدل «${model}» برای ترجمه بدون اینترنت روی دستگاه دانلود می‌شوند. درصد واقعی است (چه مقدار دانلود شده) و هر ۲ ثانیه به‌روز می‌شود.`,
+    lemasTitle: 'ریشه‌ها',
+    lemasText: 'پایگاه ریشه‌ها (صورت‌های پایه واژه‌ها) آماده می‌شود. به کمک آن صورت‌های مختلف یک واژه (بود، هست، خواهد بود) به یکی تبدیل می‌شوند و کارت‌ها و واژه‌نامه درست کار می‌کنند. درصد واقعی است و هر ۲ ثانیه به‌روز می‌شود.',
+    dictTitle: 'واژه‌نامه',
+    dictJa: 'واژه‌نامه‌ای برای تقسیم متن ژاپنی به واژه‌ها دانلود می‌شود: بدون آن نمی‌توان زیرنویس‌های این زبان را به واژه‌های جدا تقسیم کرد.',
+    dictZh: 'واژه‌نامه‌ای برای تقسیم متن چینی به واژه‌ها دانلود می‌شود: بدون آن نمی‌توان زیرنویس‌های این زبان را به واژه‌های جدا تقسیم کرد.',
+    dictOther: 'واژه‌نامه‌ای برای تقسیم متن به واژه‌ها دانلود می‌شود: بدون آن نمی‌توان زیرنویس‌های این زبان را به واژه‌های جدا تقسیم کرد.',
+    sizeUnknown: 'اندازه هنوز معلوم نیست، به همین دلیل درصدی نیست.',
+    percentReal: 'درصد واقعی است و هر ۲ ثانیه به‌روز می‌شود.',
+    showExplanationA11y: 'نمایش توضیح'
   }
 }

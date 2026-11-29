@@ -86,7 +86,10 @@ export const cs: TranslationSchema = {
     translationLanguageLabel: 'Jazyk překladu (jazyk, který znám)',
     downloadingModel: 'Stahuje se model…',
     downloadingModelPercent: (percent) => `Stahuje se model… ${percent} %`,
-    swapLanguagesA11y: 'Prohodit jazyky'
+    swapLanguagesA11y: 'Prohodit jazyky',
+    learningLanguageSection: 'Jazyk, který se učím (studijní jazyk)',
+    translationLanguageSection: 'Jazyk, který umím (jazyk překladu)',
+    translationModelLoading: 'Načítá se model překladu'
   },
 
   menu: {
@@ -1117,6 +1120,26 @@ export const cs: TranslationSchema = {
         blurTranslation: {
           label: 'Rozmazat přeložené titulky',
           hint: 'Přeložený text je rozmazaný, dokud na něj nekliknete'
+        },
+        lemmatization: {
+          label: 'Lematizace',
+          hint: 'Tvary jednoho slova (run, runs, running): vyskakovací okno ukazuje jejich počet a při uložení se uloží všechny označené tvary',
+          unavailable: 'Tvary slov jsou zatím jen pro angličtinu a japonštinu',
+          loadFailed: 'Tvary slov se nepodařilo načíst — zkuste to znovu',
+          loading: (percent) => `Načítání tvarů slov… ${percent}%`,
+          jaIntlNote: 'Japonské tvary sbírá jen slovníkový tokenizér (kuromoji) — s Intl nové tvary nepřibudou'
+        },
+        tokenizer: {
+          label: 'Dělení na slova',
+          hintJa: 'Slovník kuromoji (~17 MB, stáhne se s prvními japonskými titulky): přesnější hranice slov, furigana, japonské tvary slov. Intl je vestavěný v prohlížeči, bez stahování',
+          hintZh: 'Slovník pinyin-pro (~19 MB, stáhne se s prvními čínskými titulky): pchin-jin nad slovy. Intl je vestavěný v prohlížeči, bez stahování',
+          dict: 'Slovník',
+          intl: 'Intl (prohlížeč)'
+        },
+        reading: {
+          furigana: 'Furigana',
+          pinyin: 'Pchin-jin',
+          hint: 'Čtení drobným písmem nad slovy titulků'
         }
       },
       llmApi: {
@@ -1161,7 +1184,8 @@ export const cs: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Mobilní aplikace Slova',
         caption: 'Slova i v telefonu',
-      }
+      },
+      saveTranslationError: (error) => `Překlad se nepodařilo uložit: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'Slova z titulků:',
@@ -1703,6 +1727,14 @@ export const cs: TranslationSchema = {
       neighbors: 'Sousední segmenty pro kontext',
       neighborsHint: 'Kolik sousedních segmentů z každé strany jde jako kontext (vyžaduje „Překládat s kontextem“). 0 — bez kontextu.',
       segmentsTitle: 'Překlad segmentů, pokud stopa nemá překlad',
+    },
+    modelToast: {
+      title: 'Stahuji model překladu',
+      body: 'Pro tuto jazykovou dvojici není standardní model pro překlad titulků, proto se stahuje těžší offline model. Stane se to jen jednou.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `Model ${model}: ${percent}%`,
+      ready: (model) => `Model ${model} je připraven. Titulky se překládají jím.`,
+      failed: (errors) => `Model překladu se nepodařilo stáhnout. ${errors}`
     }
   },
   translateFontSizePopup: {
@@ -1843,7 +1875,8 @@ export const cs: TranslationSchema = {
       inProgress: 'Překlad už probíhá',
       unsupported: 'Toto zařízení to nepodporuje (iOS 18+)',
       invalidParams: (msg) => `Neplatné parametry: ${msg}`
-    }
+    },
+    engineLabel: 'Překladač:'
   },
   appOpenReminder: {
     channelName: 'Připomínky',
@@ -2114,6 +2147,10 @@ export const cs: TranslationSchema = {
       freeHint: 'Na těchto webech stáhnete soubor knihy a pak ho otevřete ve Slově: „Otevřít pomocí“ ve stažených souborech nebo tlačítko „Nahrát ze zařízení“ výše.',
       openSiteA11y: (label) => `Otevřít web ${label}`,
       publicDomainHint: 'Vše jde o veřejné dílo nebo volné licence; formáty jsou txt a epub. V Open Library a Internet Archive se stahuje jen public domain — ostatní knihy tam jsou jen k zapůjčení.',
+      readPercent: (percent) => `Přečteno ${percent}%`,
+      continue: 'Pokračovat',
+      continueA11y: (title) => `Pokračovat ve čtení: ${title}`,
+      continuePercentA11y: (title, percent) => `Pokračovat ve čtení: ${title}, přečteno ${percent}%`
     },
     languagePicker: {
       rowA11y: (value) => `Jazyk textu: ${value}`,
@@ -2743,6 +2780,7 @@ export const cs: TranslationSchema = {
       translateTitlesA11y: (label) => `Překlad názvů pravidel: ${label}`,
       translateTitlesLabel: 'přeložit názvy',
     },
+    emptyReply: '(prázdné)'
   },
   connect: {
     tokenRejected: 'Token nevyhovuje',
@@ -2779,6 +2817,9 @@ export const cs: TranslationSchema = {
       howToShare: 'Jak video sdílet',
       close: 'Zavřít',
       loadingHint: 'Bude to trvat několik sekund',
+      videoWithSubtitles: 'Video s titulky',
+      changeLanguage: 'Změnit jazyk',
+      chooseLanguage: 'Vybrat jazyk'
     },
     captcha: {
       title: 'Potvrďte, že nejste robot',
@@ -3421,7 +3462,8 @@ export const cs: TranslationSchema = {
     explainTitle: 'Vysvětlení (AI)',
     explainReloadA11y: 'Znovu požádat o vysvětlení',
     explainEmpty: 'Zatím prázdné',
-    seekToMomentA11y: 'Přejít na tento okamžik ve videu'
+    seekToMomentA11y: 'Přejít na tento okamžik ve videu',
+    contextTranslationA11y: 'Překlad s kontextem'
   },
   themeSwitcher: {
     dark: 'Tmavý motiv',
@@ -3588,6 +3630,7 @@ export const cs: TranslationSchema = {
     unknown: 'Neznámá chyba',
     retry: 'Zkusit znovu',
     migrationFailed: 'Chyba migrace',
+    reload: 'Načíst znovu'
   },
   grammarPackErrors: {
     empty: 'Prázdný text',
@@ -3637,7 +3680,12 @@ export const cs: TranslationSchema = {
     speakOriginal: 'Přečtěte si originál nahlas',
     speakTranslation: 'Přečtěte si překlad nahlas',
     speakAiHint: 'Přečtěte si AI nápovědu nahlas',
-    durationMs: 'Čas zobrazení nápovědy bez řeči, ms'
+    durationMs: 'Čas zobrazení nápovědy bez řeči, ms',
+    afterHint: 'Po nápovědě',
+    afterHintClose: '✕ Zavřít',
+    afterHintStudy: '‹ Učit se',
+    afterHintKnow: 'Znám ›',
+    afterHintA11y: (option) => `Po nápovědě: ${option}`
   },
   reviewCard: {
     title: 'Vaše recenze pomůže Slova růst',
@@ -3646,5 +3694,33 @@ export const cs: TranslationSchema = {
     later: 'Později',
     laterA11y: 'Připomenout později',
     never: 'Už nezobrazovat',
+  },
+  examplesPage: {
+    loading: 'Načítání příkladů…',
+    empty: 'Žádné příklady',
+    emptyFor: (word) => `pro „${word}“`,
+    swipeHint: '↕ přejeďte'
+  },
+  mediaReading: {
+    noMedia: 'Není vybráno žádné médium.',
+    toFilters: 'Do filtrů',
+    noText: 'Není vybrán žádný text.',
+    chooseText: 'Vyberte prosím text na stránce filtrů.',
+    goToFilters: 'Přejít do filtrů',
+    bookInfo: (book, edition) => `Kniha ${book}, Vydání: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Model překladu: ${model}`,
+    enginePreparing: (model) => `Model „${model}“ se právě připravuje: stahuje se nebo spouští v paměti zařízení. Přesné procento tu není — známo je jen „probíhá“ nebo „hotovo“, proto se kroužek jen točí. Až zmizí, model je připraven a překlad poběží bez prodlev. Model je potřeba k překladu bez internetu.`,
+    engineDownloading: (model) => `Do zařízení se stahují soubory modelu „${model}“, aby šlo překládat bez internetu. Procento je skutečné (kolik je už staženo) a aktualizuje se každé 2 sekundy.`,
+    lemasTitle: 'Lemmata',
+    lemasText: 'Připravuje se databáze lemmat — základních tvarů slov. Díky ní se různé tvary jednoho slova (byl, bude, jsou) sloučí do jednoho a kartičky i slovník fungují správně. Procento je skutečné a aktualizuje se každé 2 sekundy.',
+    dictTitle: 'Slovník',
+    dictJa: 'Stahuje se slovník pro dělení japonského textu na slova: bez něj nelze titulky v tomto jazyce rozdělit na jednotlivá slova.',
+    dictZh: 'Stahuje se slovník pro dělení čínského textu na slova: bez něj nelze titulky v tomto jazyce rozdělit na jednotlivá slova.',
+    dictOther: 'Stahuje se slovník pro dělení textu na slova: bez něj nelze titulky v tomto jazyce rozdělit na jednotlivá slova.',
+    sizeUnknown: 'Velikost zatím není známa, proto procento chybí.',
+    percentReal: 'Procento je skutečné a aktualizuje se každé 2 sekundy.',
+    showExplanationA11y: 'Zobrazit vysvětlení'
   }
 }

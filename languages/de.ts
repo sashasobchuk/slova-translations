@@ -86,7 +86,10 @@ export const de: TranslationSchema = {
     translationLanguageLabel: 'Übersetzungssprache (Sprache, die ich kenne)',
     downloadingModel: 'Modell wird heruntergeladen…',
     downloadingModelPercent: (percent) => `Modell wird heruntergeladen… ${percent} %`,
-    swapLanguagesA11y: 'Sprachen tauschen'
+    swapLanguagesA11y: 'Sprachen tauschen',
+    learningLanguageSection: 'Sprache, die ich lerne (Lernsprache)',
+    translationLanguageSection: 'Sprache, die ich kann (Übersetzungssprache)',
+    translationModelLoading: 'Übersetzungsmodell wird geladen'
   },
 
   menu: {
@@ -1121,6 +1124,26 @@ export const de: TranslationSchema = {
         blurTranslation: {
           label: 'Verwischen Sie die übersetzten Untertitel',
           hint: 'Der übersetzte Text ist verschwommen, bis Sie darauf klicken'
+        },
+        lemmatization: {
+          label: 'Lemmatisierung',
+          hint: 'Formen eines Wortes (run, runs, running): Das Popup zeigt ihre Anzahl, beim Speichern werden alle markierten Formen gespeichert',
+          unavailable: 'Wortformen gibt es bisher nur für Englisch und Japanisch',
+          loadFailed: 'Wortformen konnten nicht geladen werden — versuche es erneut',
+          loading: (percent) => `Wortformen werden geladen… ${percent}%`,
+          jaIntlNote: 'Japanische Formen sammelt nur der Wörterbuch-Tokenizer (kuromoji) — mit Intl kommen keine neuen Formen hinzu'
+        },
+        tokenizer: {
+          label: 'Worttrennung',
+          hintJa: 'Wörterbuch kuromoji (~17 MB, wird mit den ersten japanischen Untertiteln geladen): genauere Wortgrenzen, Furigana, japanische Wortformen. Intl ist im Browser eingebaut, ohne Download',
+          hintZh: 'Wörterbuch pinyin-pro (~19 MB, wird mit den ersten chinesischen Untertiteln geladen): Pinyin über den Wörtern. Intl ist im Browser eingebaut, ohne Download',
+          dict: 'Wörterbuch',
+          intl: 'Intl (Browser)'
+        },
+        reading: {
+          furigana: 'Furigana',
+          pinyin: 'Pinyin',
+          hint: 'Lesung in kleiner Schrift über den Wörtern der Untertitel'
         }
       },
       llmApi: {
@@ -1165,7 +1188,8 @@ export const de: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova Mobile-App',
         caption: 'Slova auch auf dem Handy',
-      }
+      },
+      saveTranslationError: (error) => `Übersetzung konnte nicht gespeichert werden: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'Untertitel-Wörter:',
@@ -1707,6 +1731,14 @@ export const de: TranslationSchema = {
       neighbors: 'Benachbarte Segmente als Kontext',
       neighborsHint: 'Wie viele benachbarte Segmente auf jeder Seite als Kontext dienen (erfordert „Mit Kontext übersetzen“). 0 — kein Kontext.',
       segmentsTitle: 'Segmentübersetzung, wenn die Spur keine Übersetzung hat',
+    },
+    modelToast: {
+      title: 'Übersetzungsmodell wird geladen',
+      body: 'Für dieses Sprachpaar gibt es kein Standardmodell für die Untertitelübersetzung, daher wird ein größeres Offline-Modell geladen. Das passiert nur einmal.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `Modell ${model}: ${percent}%`,
+      ready: (model) => `Modell ${model} ist bereit. Die Untertitel werden damit übersetzt.`,
+      failed: (errors) => `Übersetzungsmodell konnte nicht geladen werden. ${errors}`
     }
   },
   translateFontSizePopup: {
@@ -1847,7 +1879,8 @@ export const de: TranslationSchema = {
       inProgress: 'Die Übersetzung läuft bereits',
       unsupported: 'Auf diesem Gerät nicht unterstützt (iOS 18+)',
       invalidParams: (msg) => `Ungültige Parameter: ${msg}`
-    }
+    },
+    engineLabel: 'Übersetzungsdienst:'
   },
   appOpenReminder: {
     channelName: 'Erinnerungen',
@@ -2118,6 +2151,10 @@ export const de: TranslationSchema = {
       freeHint: 'Auf diesen Seiten laden Sie die Buchdatei herunter und öffnen sie dann mit Slova: „Öffnen mit“ in den Downloads oder die Schaltfläche „Vom Gerät hochladen“ oben.',
       openSiteA11y: (label) => `Website ${label} öffnen`,
       publicDomainHint: 'Das alles ist gemeinfrei oder unter freien Lizenzen; Formate sind txt und epub. Bei Open Library und Internet Archive lädt man nur Public Domain herunter – die übrigen Bücher gibt es dort nur zum Ausleihen.',
+      readPercent: (percent) => `${percent}% gelesen`,
+      continue: 'Weiterlesen',
+      continueA11y: (title) => `${title} weiterlesen`,
+      continuePercentA11y: (title, percent) => `${title} weiterlesen, ${percent}% gelesen`
     },
     languagePicker: {
       rowA11y: (value) => `Textsprache: ${value}`,
@@ -2747,6 +2784,7 @@ export const de: TranslationSchema = {
       translateTitlesA11y: (label) => `Übersetzung der Regelnamen: ${label}`,
       translateTitlesLabel: 'Namen übersetzen',
     },
+    emptyReply: '(leer)'
   },
   connect: {
     tokenRejected: 'Token passt nicht',
@@ -2783,6 +2821,9 @@ export const de: TranslationSchema = {
       howToShare: 'So teilen Sie ein Video',
       close: 'Schließen',
       loadingHint: 'Das dauert einige Sekunden',
+      videoWithSubtitles: 'Video mit Untertiteln',
+      changeLanguage: 'Sprache ändern',
+      chooseLanguage: 'Sprache wählen'
     },
     captcha: {
       title: 'Bestätigen Sie, dass Sie kein Bot sind',
@@ -3425,7 +3466,8 @@ export const de: TranslationSchema = {
     explainTitle: 'Erklärung (KI)',
     explainReloadA11y: 'Erklärung erneut anfragen',
     explainEmpty: 'Noch leer',
-    seekToMomentA11y: 'Zu diesem Moment im Video springen'
+    seekToMomentA11y: 'Zu diesem Moment im Video springen',
+    contextTranslationA11y: 'Übersetzung mit Kontext'
   },
   themeSwitcher: {
     dark: 'Dunkles Design',
@@ -3592,6 +3634,7 @@ export const de: TranslationSchema = {
     unknown: 'Unbekannter Fehler',
     retry: 'Erneut versuchen',
     migrationFailed: 'Migrationsfehler',
+    reload: 'Neu laden'
   },
   grammarPackErrors: {
     empty: 'Leerer Text',
@@ -3641,7 +3684,12 @@ export const de: TranslationSchema = {
     speakOriginal: 'Lesen Sie das Original laut vor',
     speakTranslation: 'Lesen Sie die Übersetzung laut vor',
     speakAiHint: 'Lesen Sie den KI-Hinweis laut',
-    durationMs: 'Anzeigezeit ohne Sprache, ms'
+    durationMs: 'Anzeigezeit ohne Sprache, ms',
+    afterHint: 'Nach dem Hinweis',
+    afterHintClose: '✕ Schließen',
+    afterHintStudy: '‹ Lernen',
+    afterHintKnow: 'Kenne ich ›',
+    afterHintA11y: (option) => `Nach dem Hinweis: ${option}`
   },
   reviewCard: {
     title: 'Ihre Bewertung hilft Slova zu wachsen',
@@ -3650,5 +3698,33 @@ export const de: TranslationSchema = {
     later: 'Später',
     laterA11y: 'Später erinnern',
     never: 'Nicht mehr anzeigen',
+  },
+  examplesPage: {
+    loading: 'Beispiele werden geladen…',
+    empty: 'Keine Beispiele',
+    emptyFor: (word) => `für „${word}“`,
+    swipeHint: '↕ wischen'
+  },
+  mediaReading: {
+    noMedia: 'Kein Medium ausgewählt.',
+    toFilters: 'Zu den Filtern',
+    noText: 'Kein Text ausgewählt.',
+    chooseText: 'Bitte wähle einen Text auf der Filterseite.',
+    goToFilters: 'Zu den Filtern gehen',
+    bookInfo: (book, edition) => `Buch ${book}, Ausgabe: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `Übersetzungsmodell: ${model}`,
+    enginePreparing: (model) => `Das Modell „${model}“ wird gerade vorbereitet: Es wird heruntergeladen oder im Gerätespeicher gestartet. Einen genauen Prozentwert gibt es hier nicht — bekannt ist nur „läuft“ oder „fertig“, deshalb dreht sich der Kreis einfach. Wenn er verschwindet, ist das Modell bereit und die Übersetzung läuft ohne Pausen. Das Modell wird zum Übersetzen ohne Internet benötigt.`,
+    engineDownloading: (model) => `Die Dateien des Modells „${model}“ werden auf das Gerät geladen, damit ohne Internet übersetzt werden kann. Der Prozentwert ist echt (wie viel schon geladen ist) und wird alle 2 Sekunden aktualisiert.`,
+    lemasTitle: 'Lemmata',
+    lemasText: 'Die Lemma-Datenbank (Grundformen der Wörter) wird vorbereitet. Damit werden verschiedene Formen eines Wortes (war, wird, sind) zu einer zusammengefasst, und Karten und Wörterbuch funktionieren richtig. Der Prozentwert ist echt und wird alle 2 Sekunden aktualisiert.',
+    dictTitle: 'Wörterbuch',
+    dictJa: 'Ein Wörterbuch zum Aufteilen japanischer Texte in Wörter wird geladen: Ohne es lassen sich Untertitel in dieser Sprache nicht in einzelne Wörter teilen.',
+    dictZh: 'Ein Wörterbuch zum Aufteilen chinesischer Texte in Wörter wird geladen: Ohne es lassen sich Untertitel in dieser Sprache nicht in einzelne Wörter teilen.',
+    dictOther: 'Ein Wörterbuch zum Aufteilen von Text in Wörter wird geladen: Ohne es lassen sich Untertitel in dieser Sprache nicht in einzelne Wörter teilen.',
+    sizeUnknown: 'Die Größe ist noch unbekannt, daher gibt es keinen Prozentwert.',
+    percentReal: 'Der Prozentwert ist echt und wird alle 2 Sekunden aktualisiert.',
+    showExplanationA11y: 'Erklärung anzeigen'
   }
 }

@@ -90,7 +90,10 @@ export const th: TranslationSchema = {
     translationLanguageLabel: 'ภาษาแปล (ภาษาที่ฉันรู้)',
     downloadingModel: 'กำลังดาวน์โหลดโมเดล…',
     downloadingModelPercent: (percent) => `กำลังดาวน์โหลดโมเดล… ${percent}%`,
-    swapLanguagesA11y: 'สลับภาษา'
+    swapLanguagesA11y: 'สลับภาษา',
+    learningLanguageSection: 'ภาษาที่ฉันกำลังเรียน (ภาษาที่เรียน)',
+    translationLanguageSection: 'ภาษาที่ฉันรู้ (ภาษาสำหรับคำแปล)',
+    translationModelLoading: 'กำลังโหลดโมเดลแปลภาษา'
   },
 
   menu: {
@@ -1126,6 +1129,26 @@ export const th: TranslationSchema = {
         blurTranslation: {
           label: 'พับซับคําบรรยายที่แปล',
           hint: 'ข้อความที่แปลเป็น blurred จนกว่าคุณคลิกมัน'
+        },
+        lemmatization: {
+          label: 'การรวมรูปคำ',
+          hint: 'รูปต่าง ๆ ของคำเดียวกัน (run, runs, running): ป๊อปอัปแสดงจำนวน และเมื่อบันทึกจะบันทึกทุกรูปที่ทำเครื่องหมายไว้',
+          unavailable: 'ตอนนี้รูปคำมีเฉพาะภาษาอังกฤษและภาษาญี่ปุ่น',
+          loadFailed: 'โหลดรูปคำไม่ได้ — ลองอีกครั้ง',
+          loading: (percent) => `กำลังโหลดรูปคำ… ${percent}%`,
+          jaIntlNote: 'รูปคำภาษาญี่ปุ่นเก็บได้เฉพาะตัวตัดคำแบบพจนานุกรม (kuromoji) — ถ้าใช้ Intl จะไม่มีรูปใหม่เพิ่ม'
+        },
+        tokenizer: {
+          label: 'การตัดคำ',
+          hintJa: 'พจนานุกรม kuromoji (~17 MB ดาวน์โหลดเมื่อเจอคำบรรยายภาษาญี่ปุ่นครั้งแรก): ขอบเขตคำแม่นยำขึ้น ฟุริงานะ รูปคำภาษาญี่ปุ่น Intl มีในเบราว์เซอร์อยู่แล้ว ไม่ต้องดาวน์โหลด',
+          hintZh: 'พจนานุกรม pinyin-pro (~19 MB ดาวน์โหลดเมื่อเจอคำบรรยายภาษาจีนครั้งแรก): พินอินเหนือคำ Intl มีในเบราว์เซอร์อยู่แล้ว ไม่ต้องดาวน์โหลด',
+          dict: 'พจนานุกรม',
+          intl: 'Intl (เบราว์เซอร์)'
+        },
+        reading: {
+          furigana: 'ฟุริงานะ',
+          pinyin: 'พินอิน',
+          hint: 'คำอ่านตัวเล็กเหนือคำในคำบรรยาย'
         }
       },
       llmApi: {
@@ -1170,7 +1193,8 @@ export const th: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'แอปมือถือ Slova',
         caption: 'Slova บนโทรศัพท์ด้วย',
-      }
+      },
+      saveTranslationError: (error) => `บันทึกคำแปลไม่ได้: ${error}`
     },
 
     sidePopup: {
@@ -1712,6 +1736,14 @@ export const th: TranslationSchema = {
       neighbors: 'จำนวนส่วนข้างเคียงสำหรับบริบท',
       neighborsHint: 'จำนวนส่วนข้างเคียงในแต่ละด้านที่ใช้เป็นบริบท (ต้องเปิด «แปลพร้อมบริบท») 0 — ไม่ใช้บริบท',
       segmentsTitle: 'การแปลส่วนเมื่อแทร็กไม่มีคำแปล',
+    },
+    modelToast: {
+      title: 'กำลังดาวน์โหลดโมเดลแปลภาษา',
+      body: 'คู่ภาษานี้ไม่มีโมเดลมาตรฐานสำหรับแปลคำบรรยาย จึงกำลังดาวน์โหลดโมเดลออฟไลน์ที่ใหญ่กว่า ทำเพียงครั้งเดียว',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `โมเดล ${model}: ${percent}%`,
+      ready: (model) => `โมเดล ${model} พร้อมแล้ว คำบรรยายแปลด้วยโมเดลนี้`,
+      failed: (errors) => `ดาวน์โหลดโมเดลแปลภาษาไม่ได้ ${errors}`
     }
   },
   translateFontSizePopup: {
@@ -1852,7 +1884,8 @@ export const th: TranslationSchema = {
       inProgress: 'กำลังแปลอยู่แล้ว',
       unsupported: 'อุปกรณ์นี้ไม่รองรับ (iOS 18+)',
       invalidParams: (msg) => `พารามิเตอร์ไม่ถูกต้อง: ${msg}`
-    }
+    },
+    engineLabel: 'เอนจินแปลภาษา:'
   },
   appOpenReminder: {
     channelName: 'การแจ้งเตือน',
@@ -2123,6 +2156,10 @@ export const th: TranslationSchema = {
       freeHint: 'จากเว็บไซต์เหล่านี้ ให้ดาวน์โหลดไฟล์หนังสือ จากนั้นเปิดด้วย Slova ผ่าน «เปิดด้วย» ในรายการดาวน์โหลด หรือปุ่ม «ดาวน์โหลดจากอุปกรณ์» ด้านบน',
       openSiteA11y: (label) => `เปิดเว็บไซต์ ${label}`,
       publicDomainHint: 'ทั้งหมดนี้เป็นสาธารณสมบัติหรือใบอนุญาตอิสระ รูปแบบไฟล์คือ txt และ epub ใน Open Library และ Internet Archive ดาวน์โหลดได้เฉพาะสาธารณสมบัติ หนังสืออื่นมีให้เช่าเท่านั้น',
+      readPercent: (percent) => `อ่านแล้ว ${percent}%`,
+      continue: 'อ่านต่อ',
+      continueA11y: (title) => `อ่าน ${title} ต่อ`,
+      continuePercentA11y: (title, percent) => `อ่าน ${title} ต่อ อ่านแล้ว ${percent}%`
     },
     languagePicker: {
       rowA11y: (value) => `ภาษาของข้อความ: ${value}`,
@@ -2752,6 +2789,7 @@ export const th: TranslationSchema = {
       translateTitlesA11y: (label) => `แปลชื่อกฎ: ${label}`,
       translateTitlesLabel: 'แปลชื่อ',
     },
+    emptyReply: '(ว่าง)'
   },
   connect: {
     tokenRejected: 'โทเคนไม่ถูกต้อง',
@@ -2788,6 +2826,9 @@ export const th: TranslationSchema = {
       howToShare: 'วิธีแชร์วิดีโอ',
       close: 'ปิด',
       loadingHint: 'ใช้เวลาไม่กี่วินาที',
+      videoWithSubtitles: 'วิดีโอที่มีคำบรรยาย',
+      changeLanguage: 'เปลี่ยนภาษา',
+      chooseLanguage: 'เลือกภาษา'
     },
     captcha: {
       title: 'ยืนยันว่าคุณไม่ใช่บอต',
@@ -3430,7 +3471,8 @@ export const th: TranslationSchema = {
     explainTitle: 'คำอธิบาย (AI)',
     explainReloadA11y: 'ขอคำอธิบายใหม่',
     explainEmpty: 'ยังว่างเปล่า',
-    seekToMomentA11y: 'ไปที่ช่วงเวลานี้ในวิดีโอ'
+    seekToMomentA11y: 'ไปที่ช่วงเวลานี้ในวิดีโอ',
+    contextTranslationA11y: 'แปลพร้อมบริบท'
   },
   themeSwitcher: {
     dark: 'ธีมมืด',
@@ -3597,6 +3639,7 @@ export const th: TranslationSchema = {
     unknown: 'เกิดข้อผิดพลาดที่ไม่ทราบสาเหตุ',
     retry: 'ลองอีกครั้ง',
     migrationFailed: 'การย้ายข้อมูลล้มเหลว',
+    reload: 'โหลดใหม่'
   },
   grammarPackErrors: {
     empty: 'ข้อความว่างเปล่า',
@@ -3646,7 +3689,12 @@ export const th: TranslationSchema = {
     speakOriginal: 'อ่านต้นฉบับออกเสียง',
     speakTranslation: 'อ่านคําแปลออกเสียง',
     speakAiHint: 'อ่านคําแนะนํา AI ด้วยเสียงดัง',
-    durationMs: 'ระยะเวลาที่ใช้ในการแสดง Hint โดยไม่มีการพูด ms'
+    durationMs: 'ระยะเวลาที่ใช้ในการแสดง Hint โดยไม่มีการพูด ms',
+    afterHint: 'หลังคำใบ้',
+    afterHintClose: '✕ ปิด',
+    afterHintStudy: '‹ เรียน',
+    afterHintKnow: 'รู้แล้ว ›',
+    afterHintA11y: (option) => `หลังคำใบ้: ${option}`
   },
   reviewCard: {
     title: 'รีวิวของคุณช่วยให้ Slova เติบโต',
@@ -3655,5 +3703,33 @@ export const th: TranslationSchema = {
     later: 'ภายหลัง',
     laterA11y: 'เตือนภายหลัง',
     never: 'ไม่ต้องแสดงอีก',
+  },
+  examplesPage: {
+    loading: 'กำลังโหลดตัวอย่าง…',
+    empty: 'ไม่มีตัวอย่าง',
+    emptyFor: (word) => `สำหรับ “${word}”`,
+    swipeHint: '↕ ปัด'
+  },
+  mediaReading: {
+    noMedia: 'ยังไม่ได้เลือกสื่อ',
+    toFilters: 'ไปที่ตัวกรอง',
+    noText: 'ยังไม่ได้เลือกข้อความ',
+    chooseText: 'โปรดเลือกข้อความในหน้าตัวกรอง',
+    goToFilters: 'ไปที่ตัวกรอง',
+    bookInfo: (book, edition) => `หนังสือ ${book}, ฉบับ: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `โมเดลแปลภาษา: ${model}`,
+    enginePreparing: (model) => `กำลังเตรียมโมเดล “${model}” ให้พร้อมใช้งาน: กำลังดาวน์โหลดหรือเริ่มทำงานในหน่วยความจำของอุปกรณ์ ตรงนี้ไม่มีเปอร์เซ็นต์ที่แน่นอน — รู้เพียง “กำลังดำเนินการ” หรือ “เสร็จแล้ว” วงกลมจึงหมุนไปเรื่อย ๆ เมื่อวงกลมหายไป โมเดลก็พร้อมและการแปลจะไม่สะดุด ต้องใช้โมเดลนี้เพื่อแปลโดยไม่ใช้อินเทอร์เน็ต`,
+    engineDownloading: (model) => `กำลังดาวน์โหลดไฟล์ของโมเดล “${model}” ลงอุปกรณ์เพื่อแปลโดยไม่ใช้อินเทอร์เน็ต เปอร์เซ็นต์เป็นค่าจริง (ดาวน์โหลดไปแล้วเท่าไร) และอัปเดตทุก 2 วินาที`,
+    lemasTitle: 'คำหลัก',
+    lemasText: 'กำลังเตรียมฐานข้อมูลคำหลัก (รูปพื้นฐานของคำ) ช่วยให้รูปต่าง ๆ ของคำเดียวกันรวมเป็นหนึ่งเดียว และการ์ดกับพจนานุกรมทำงานได้ถูกต้อง เปอร์เซ็นต์เป็นค่าจริงและอัปเดตทุก 2 วินาที',
+    dictTitle: 'พจนานุกรม',
+    dictJa: 'กำลังดาวน์โหลดพจนานุกรมสำหรับตัดข้อความภาษาญี่ปุ่นเป็นคำ: หากไม่มี จะแบ่งคำบรรยายภาษานี้เป็นคำแยกกันไม่ได้',
+    dictZh: 'กำลังดาวน์โหลดพจนานุกรมสำหรับตัดข้อความภาษาจีนเป็นคำ: หากไม่มี จะแบ่งคำบรรยายภาษานี้เป็นคำแยกกันไม่ได้',
+    dictOther: 'กำลังดาวน์โหลดพจนานุกรมสำหรับตัดข้อความเป็นคำ: หากไม่มี จะแบ่งคำบรรยายภาษานี้เป็นคำแยกกันไม่ได้',
+    sizeUnknown: 'ยังไม่ทราบขนาด จึงไม่มีเปอร์เซ็นต์',
+    percentReal: 'เปอร์เซ็นต์เป็นค่าจริงและอัปเดตทุก 2 วินาที',
+    showExplanationA11y: 'แสดงคำอธิบาย'
   }
 }

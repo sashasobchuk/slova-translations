@@ -86,7 +86,10 @@ export const my: TranslationSchema = {
     translationLanguageLabel: 'ဘာသာပြန်ဘာသာစကား (ငါသိသောဘာသာစကား)',
     downloadingModel: 'မော်ဒယ်ကို ဒေါင်းလုပ်ဆွဲနေသည်...',
     downloadingModelPercent: (percent) => `မော်ဒယ်ကို ဒေါင်းလုပ်ဆွဲနေသည်... ${percent}%`,
-    swapLanguagesA11y: 'ဘာသာစကားများကို လဲလှယ်ပါ'
+    swapLanguagesA11y: 'ဘာသာစကားများကို လဲလှယ်ပါ',
+    learningLanguageSection: 'ငါသင်ယူနေသောဘာသာစကား (သင်ယူနေသောဘာသာစကား)',
+    translationLanguageSection: 'ကျွန်တော် သိတဲ့ ဘာသာစကား (ဘာသာပြန်)',
+    translationModelLoading: 'ဘာသာပြန်ပုံစံကို တင်နေသည်'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const my: TranslationSchema = {
         blurTranslation: {
           label: 'ဘာသာပြန်ထားသော စာတန်းထိုးများကို မှုန်ဝါးစေခြင်း',
           hint: 'သင်ကလစ်နှိပ်သည်အထိဘာသာပြန်စာသား blurred ဖြစ်သည်'
+        },
+        lemmatization: {
+          label: 'Lemmatization ကို',
+          hint: 'တစ်လုံးတည်းသောပုံစံများ (run, run, run): popup သည်မည်မျှရှိသည်ကိုပြသပြီးသိမ်းဆည်းခြင်းသည်စစ်ဆေးထားသောပုံစံအားလုံးကိုထိန်းထားသည်',
+          unavailable: 'စကားလုံးပုံစံများကို ယခုအချိန်အထိ အင်္ဂလိပ်နှင့် ဂျပန်ဘာသာစကားများအတွက်သာ ရရှိနိုင်ပါသည်။',
+          loadFailed: 'စာလုံးပုံစံ — ကို တင်၍ မရပါ။ နောက်တစ်ကြိမ် ကြိုးစားပါ။',
+          loading: (percent) => `စာလုံးပုံစံတွေကို တင်နေတာပါ။ ${percent}%`,
+          jaIntlNote: 'ဂျပန်စကားလုံးပုံစံများကို အဘိဓာန် tokenizer (kuromoji) — ဖြင့်သာစုဆောင်းထားပြီး Intl နှင့်အတူပုံစံအသစ်များထည့်သွင်းထားခြင်းမရှိပါ။'
+        },
+        tokenizer: {
+          label: 'စကားလုံးခွဲခြားခြင်း',
+          hintJa: 'Kuromoji အဘိဓာန် (~ 17 MB, ပထမဦးဆုံး ဂျပန်စာတန်းထိုးများနှင့်အတူ download လုပ်): ပိုတိကျသောစကားလုံးအကန့်အသတ်များ, furigana နှင့်ဂျပန်စကားလုံးပုံစံများ။ Intl ကို browser ထဲမွာ ထည့္သြင္းထားၿပီး download လုပ္စရာမလိုပါဘူး။',
+          hintZh: 'ပင်းယင်း-ပရို အဘိဓာန် (~19 MB, ပထမဦးဆုံး တရုတ်စာတန်းထိုးများနှင့်အတူ download လုပ်ထားသည်): စကားလုံးများအပေါ်တွင်ပင်းယင်း။ Intl ကို browser ထဲမွာ ထည့္သြင္းထားၿပီး download လုပ္စရာမလိုပါဘူး။',
+          dict: 'အဘိဓာန်',
+          intl: 'Intl (ရှာဖွေရေး)'
+        },
+        reading: {
+          furigana: 'ဖူရီဂါနာ',
+          pinyin: 'ပိန်ယင်း',
+          hint: 'စာတန်းထိုးစာလုံးများအထက်ရှိ စာလုံးသေးများကို ဖတ်ရှုရန်'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const my: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova မိုဘိုင်း app ကို',
         caption: 'Slova မင်းဖုန်းမှာလည်း',
-      }
+      },
+      saveTranslationError: (error) => `ဘာသာပြန်ကို သိမ်းရန် မအောင်မြင်: ${error}`
     },
     sidePopup: {
       subtitlesWords: 'စာတန်းထိုးစကားလုံးများ:',
@@ -1697,6 +1721,14 @@ export const my: TranslationSchema = {
       neighbors: 'ဆက်စပ်မှုအတွက် နီးစပ်တဲ့ အပိုင်းတွေ',
       neighborsHint: 'ဘောင်တစ်ခုစီတွင် အိမ်နီးချင်း အပိုင်းများစွာကို ဆက်စပ်မှုအဖြစ် အသုံးပြုသည် ("ဆက်စပ်မှုဖြင့် ဘာသာပြန်" လိုအပ်သည်) ။ 0 ဆက်စပ်မှု မရှိပါ။',
       segmentsTitle: 'လမ်းကြောင်းမှာ translation မရှိတဲ့အခါ အပိုင်းအခြား ဘာသာပြန်ခြင်း',
+    },
+    modelToast: {
+      title: 'ဘာသာပြန်ပုံစံကို ဒေါင်းလုပ်ဆွဲနေသည်',
+      body: 'ဤဘာသာစကားစုံအတွက် စံစာတန်းထိုးဘာသာပြန်ပုံစံမရှိသောကြောင့် ပိုမိုလေးလံသော အွန်လိုင်းပုံစံကို ဒေါင်းလုပ်ဆွဲနေပါသည်။ ဒါတစ်ကြိမ်ပဲဖြစ်တယ်။',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `ပုံစံ ${model}: ${percent}%`,
+      ready: (model) => `${model} မော်ဒယ်က အသင့်ပါ။ စာတန်းထိုးပေးထားတယ်။`,
+      failed: (errors) => `ဘာသာပြန်ပုံစံကို ကူးယူ၍ မရပါ။ ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const my: TranslationSchema = {
       inProgress: 'ဘာသာပြန်ခြင်းသည် စတင်နေပြီဖြစ်သည်။',
       unsupported: 'ဤကိရိယာတွင်မထောက်ပံ့ပါ (iOS 18+)',
       invalidParams: (msg) => `မမှန်သော parameter များ: ${msg}`
-    }
+    },
+    engineLabel: 'ဘာသာပြန်အင်ဂျင်:'
   },
   appOpenReminder: {
     channelName: 'သတိပေးချက်များ',
@@ -2116,6 +2149,10 @@ export const my: TranslationSchema = {
       freeHint: 'ဤဆိုက်များတွင် စာအုပ်ဖိုင်ကို ဒေါင်းလုဒ်ယူပြီး Slova: Open with in downloads သို့မဟုတ် အထက်ပါ Download from device ခလုတ်ဖြင့် ဖွင့်ပါ။',
       openSiteA11y: (label) => `ဖွင့်ထားသော ဝက်ဘ်ဆိုက် ${label}`,
       publicDomainHint: 'ဤအရာအားလုံးသည် အများပိုင် (သို့) အခမဲ့ လိုင်စင်ဖြစ်သည်၊ ပွင့်လင်းစာကြည့်တိုက်နှင့် အင်တာနက်မော်ကွန်းတိုက်သည် အများပြည်သူပိုင်ကိုသာ ဒေါင်းလုဒ်လုပ်ရန် ကမ်းလှမ်းသည်။ ကျန်စာအုပ်များကို ငှားရမ်းရန်သာဖြစ်သည်။',
+      readPercent: (percent) => `${percent}% ဖတ်ကြား`,
+      continue: 'ဆက်သွားပါ',
+      continueA11y: (title) => `ဆက်ဖတ်ပါ ${title}`,
+      continuePercentA11y: (title, percent) => `ဆက်ဖတ်ပါ ${title}, ${percent}% ဖတ်`
     },
     languagePicker: {
       rowA11y: (value) => `စာသားဘာသာစကား: ${value}`,
@@ -2745,6 +2782,7 @@ export const my: TranslationSchema = {
       translateTitlesA11y: (label) => `စည်းမျဉ်းအမည်များ၏ ဘာသာပြန်: ${label}`,
       translateTitlesLabel: 'အမည်တွေကို ဘာသာပြန်ပေးပါ',
     },
+    emptyReply: '(အလွတ်)'
   },
   connect: {
     tokenRejected: 'သင်္ကေတ မလိုက်ဖက်ပါ',
@@ -2781,6 +2819,9 @@ export const my: TranslationSchema = {
       howToShare: 'ဗီဒီယိုကို ဘယ်လိုမျှဝေမလဲ',
       close: 'ပိတ်လိုက်ပါ။',
       loadingHint: 'ဒါက စက္ကန့်အနည်းငယ်ကြာလိမ့်မယ်။',
+      videoWithSubtitles: 'စာတန်းထိုးဗီဒီယို',
+      changeLanguage: 'ဘာသာစကား ပြောင်းလဲခြင်း',
+      chooseLanguage: 'ဘာသာစကား ရွေးပါ'
     },
     captcha: {
       title: 'သင်ဟာ bot မဟုတ်ကြောင်း အတည်ပြုပါ',
@@ -3423,7 +3464,8 @@ export const my: TranslationSchema = {
     explainTitle: 'ရှင်းလင်းချက် (AI)',
     explainReloadA11y: 'ရှင်းလင်းချက်ကို ထပ်ပြီး တောင်းဆိုပါ',
     explainEmpty: 'လောလောဆယ် ဗလာကျင်းနေတယ်။',
-    seekToMomentA11y: 'ဗီဒီယိုထဲက ဒီကာလကို သွားပါ။'
+    seekToMomentA11y: 'ဗီဒီယိုထဲက ဒီကာလကို သွားပါ။',
+    contextTranslationA11y: 'နောက်ခံအကြောင်းအရာနှင့်အတူ ဘာသာပြန်ခြင်း'
   },
   themeSwitcher: {
     dark: 'မှောင်မိုက်သော အကြောင်းအရာ',
@@ -3590,6 +3632,7 @@ export const my: TranslationSchema = {
     unknown: 'မသိသော အမှား',
     retry: 'နောက်တစ်ခါ စမ်းကြည့်ပါ။',
     migrationFailed: 'ရွှေ့ပြောင်းမှုအမှား',
+    reload: 'Reload လုပ်ပါ'
   },
   grammarPackErrors: {
     empty: 'အလွတ်စာသား',
@@ -3639,7 +3682,12 @@ export const my: TranslationSchema = {
     speakOriginal: 'မူရင်းကို အသံထွက်ဖတ်ပါ။',
     speakTranslation: 'ဘာသာပြန်ကို အသံထွက်ဖတ်ပါ။',
     speakAiHint: 'AI အရိပ်အမြွက်ကို အသံထွက်ဖတ်ပါ',
-    durationMs: 'စကားမပြောဘဲ အရိပ်အမြွက်ပြတဲ့ အချိန်၊ ms'
+    durationMs: 'စကားမပြောဘဲ အရိပ်အမြွက်ပြတဲ့ အချိန်၊ ms',
+    afterHint: 'အရိပ်အယောင်နောက်မှာ',
+    afterHintClose: '✕ အနီးကပ်',
+    afterHintStudy: '‹ သင်ယူပါ',
+    afterHintKnow: 'ငါသိတယ်"',
+    afterHintA11y: (option) => `အရိပ်အယောင်နောက်မှာ: ${option}`
   },
   reviewCard: {
     title: 'သင်၏ သုံးသပ်ချက်သည် Slova ကို ကြီးထွားစေသည်။',
@@ -3648,5 +3696,33 @@ export const my: TranslationSchema = {
     later: 'နောက်မှ။',
     laterA11y: 'နောက်မှ ကျွန်တော့ကို သတိပေးပါ။',
     never: 'နောက်တစ်ခါ မလာပါနဲ့။'
+  },
+  examplesPage: {
+    loading: 'နမူနာများကို တင်နေသည်...',
+    empty: 'နမူနာတွေမရှိဘူး',
+    emptyFor: (word) => `${word} အတွက်`,
+    swipeHint: '↕ နှိပ်ပါ'
+  },
+  mediaReading: {
+    noMedia: 'မီဒီယာ ရွေးမထားပါ။',
+    toFilters: 'စိစစ်စရာများ',
+    noText: 'စာသားကို ရွေးမထားပါ။',
+    chooseText: 'ကျေးဇူးပြု၍ filter စာမျက်နှာပေါ်ရှိ စာသားကို ရွေးပါ။',
+    goToFilters: 'Filter များသို့ သွားပါ',
+    bookInfo: (book, edition) => `စာအုပ် ${book}၊ ထုတ်ဝေမှု: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `ဘာသာပြန်ပုံစံ: ${model}`,
+    enginePreparing: (model) => `${model} မော်ဒယ်က အဆင်သင့်ဖြစ်နေပြီ၊ ဒါက ကိရိယာရဲ့ မှတ်ဉာဏ်မှာ ဒေါင်းလုဒ် လုပ်နေတာ (သို့) စနေတယ်။ ဒီမှာ တိကျတဲ့ရာခိုင်နှုန်းမရှိပါဘူး။ — သိတာက "ဖြစ်ဆဲ" (သို့) "ပြီးပြီ" ဆိုတော့ စက်ဝန်းက လည်ပါတယ်။ ပျောက်သွားတဲ့အခါ ပုံစံက အသင့်ပြင်ပြီး ဘာသာပြန်က ရပ်မသွားဘူး။ ဒီပုံစံဟာ အင်တာနက်မပါပဲ ဘာသာပြန်ဖို့ လိုပါတယ်။`,
+    engineDownloading: (model) => `${model} မော်ဒယ်ဖိုင်တွေကို အင်တာနက်မပါပဲ ဘာသာပြန်လို့ရအောင် ကိရိယာမှာ ကူးယူထားပါတယ်။ ဒီရာခိုင်နှုန်းက တကယ်ပါ။ (ဘယ်လောက်ကို ဒေါင်းလုပ်ဆွဲပြီးပြီလဲ) ပြီးတော့ ၂ စက္ကန့်တိုင်းမှာ အသစ်ပြန်လုပ်တယ်။`,
+    lemasTitle: 'lemmas များ',
+    lemasText: 'lemma ဒေတာဘေ့စ် (စကားလုံးများ၏ အခြေခံပုံစံများ) ကို ပြင်ဆင်နေသည်။ [အောက်ခြေမှတ်ချက်များ] ဒီရာခိုင်နှုန်းက တကယ်ဖြစ်ပြီး စက္ကန့် ၂ စက္ကန့်တိုင်းမှာ အသစ်ပြင်ပေးတယ်။',
+    dictTitle: 'အဘိဓာန်',
+    dictJa: 'ဂျပန်စာသားကို စကားလုံးများခွဲခြားရန် အဘိဓာန်ကို ဒေါင်းလုဒ်ယူနေသည်၊',
+    dictZh: 'တရုတ်စာသားကို စကားလုံးများခွဲခြားရန် အဘိဓာန်ကို ဒေါင်းလုဒ်ယူနေပြီ၊',
+    dictOther: 'စာသားကို စကားလုံးများခွဲခြားရန် အဘိဓာန်ကို ဒေါင်းလုဒ်ယူနေသည်:',
+    sizeUnknown: 'အရွယ်အစားကို မသိရသေးတော့ ရာခိုင်နှုန်းတော့ မရှိသေးပါဘူး။',
+    percentReal: 'ဒီရာခိုင်နှုန်းက တကယ်ဖြစ်ပြီး စက္ကန့် ၂ စက္ကန့်တိုင်းမှာ အသစ်ပြင်ပေးတယ်။',
+    showExplanationA11y: 'ရှင်းလင်းချက်ကို ပြသပါ'
   }
 }

@@ -86,7 +86,10 @@ export const as: TranslationSchema = {
     translationLanguageLabel: 'অনুবাদৰ ভাষা (মই জনা ভাষা)',
     downloadingModel: 'মডেল ডাউনলোড কৰা হৈছে...',
     downloadingModelPercent: (percent) => `মডেল ডাউনলোড কৰা হৈছে... ${percent}%`,
-    swapLanguagesA11y: 'ভাষা সলনি কৰক'
+    swapLanguagesA11y: 'ভাষা সলনি কৰক',
+    learningLanguageSection: 'মই শিকিবলৈ লোৱা ভাষাটো (অধ্যয়ন ভাষা)',
+    translationLanguageSection: 'মই জনা ভাষা (অনুবাদৰ ভাষা)',
+    translationModelLoading: 'অনুবাদ মডেল লোড হৈ আছে'
   },
 
   menu: {
@@ -1111,6 +1114,26 @@ export const as: TranslationSchema = {
         blurTranslation: {
           label: 'অনুবাদিত ছাবটাইটলসমূহ অস্পষ্ট কৰক',
           hint: 'আপুনি ক্লিক নকৰা পৰ্যন্ত অনুবাদ কৰা পাঠটো অস্পষ্ট হৈ থাকে'
+        },
+        lemmatization: {
+          label: 'লেমটিজেশ্যন',
+          hint: 'এটা শব্দৰ ফৰ্মসমূহ (চালান, চালান, চালান): পপআপত দেখুওৱা হ\'ল কিমান আছে, আৰু সংৰক্ষণে সকলো পৰীক্ষা কৰা ফৰ্মসমূহ ৰাখে',
+          unavailable: 'ৱৰ্ড ফৰ্ম কেৱল ইংৰাজী আৰু জাপানী ভাষাৰ বাবেহে উপলব্ধ',
+          loadFailed: 'ৱৰ্ড ফৰ্ম — লোড কৰিব নোৱাৰি পুনৰ চেষ্টা কৰক',
+          loading: (percent) => `শব্দ প্ৰকাৰ লোড কৰা হৈছে... ${percent}%`,
+          jaIntlNote: 'জাপানী ভাষাৰ শব্দৰ ৰূপবোৰ কেৱল অভিধান টোকেনাইজাৰ (কুৰ\'ম\'জি) —ৰ দ্বাৰা সংগ্ৰহ কৰা হয় আৰু কোনো নতুন ৰূপ যোগ কৰা নহয়'
+        },
+        tokenizer: {
+          label: 'শব্দৰ বিভাজন',
+          hintJa: 'কুৰোমোজি অভিধান (~১৭ মেগাবাইট, প্ৰথম জাপানী ছাবটাইটলৰ সৈতে ডাউনলোড কৰা হৈছে): অধিক সঠিক শব্দৰ সীমা, ফুৰীগানা আৰু জাপানী শব্দৰ ৰূপ। Intl ব্ৰাউজাৰত অন্তৰ্ভুক্ত আৰু কোনো ডাউনলোডৰ প্ৰয়োজন নাই',
+          hintZh: 'পিনইন-প্ৰো অভিধান (~১৯ মেগাবাইট, প্ৰথম চীনা উপশ্ৰেণীৰ সৈতে ডাউনলোড): শব্দবোৰৰ ওপৰত পিনইন। Intl ব্ৰাউজাৰত অন্তৰ্ভুক্ত আৰু কোনো ডাউনলোডৰ প্ৰয়োজন নাই',
+          dict: 'অভিধান',
+          intl: 'Intl (ব্ৰাউজাৰ)'
+        },
+        reading: {
+          furigana: 'ফুৰিগানা',
+          pinyin: 'পিনয়িন',
+          hint: 'উপশিৰোনামৰ শব্দবোৰৰ ওপৰত সৰু আখৰেৰে লিখা পাঠ'
         }
       },
       llmApi: {
@@ -1155,7 +1178,8 @@ export const as: TranslationSchema = {
       mobileAppPromo: {
         ariaLabel: 'Slova ম\'বাইল এপ',
         caption: 'Slova তোমাৰ ফোনতো',
-      }
+      },
+      saveTranslationError: (error) => `অনুবাদ সংৰক্ষণ কৰিবলৈ ব্যৰ্থঃ ${error}`
     },
     sidePopup: {
       subtitlesWords: 'উপশীৰ্ষক শব্দসমূহঃ',
@@ -1697,6 +1721,14 @@ export const as: TranslationSchema = {
       neighbors: 'প্ৰেক্ষাপটৰ বাবে চুবুৰীয়া অংশসমূহ',
       neighborsHint: 'প্ৰতিটো ফালে কিমান চুবুৰীয়া খণ্ড প্ৰসংগ হিচাপে ব্যৱহাৰ কৰা হয় ("প্ৰসংগৰ সৈতে অনুবাদ"ৰ প্ৰয়োজন) । 0  কোনো প্ৰসংগ নাই।',
       segmentsTitle: 'ট্ৰেকৰ কোনো অনুবাদ নাই যেতিয়া ছেগমেণ্ট অনুবাদ',
+    },
+    modelToast: {
+      title: 'এটা অনুবাদ মডেল ডাউনলোড কৰি থকা হৈছে',
+      body: 'এই ভাষা জোড়াৰ বাবে কোনো মানসম্পন্ন ছাবটাইটেল অনুবাদ মডেল নাই, সেয়েহে এটা গুৰুতৰ অফলাইন মডেল ডাউনলোড কৰা হৈছে। এয়া মাত্ৰ এবাৰহে হ\'ব।',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `মডেল ${model}: ${percent}%`,
+      ready: (model) => `${model} মডেলটো প্ৰস্তুত। উপশীৰ্ষকবোৰ ইয়াৰ সৈতে অনুবাদ কৰা হয়।`,
+      failed: (errors) => `অনুবাদ মডেল ডাউনলোড কৰিব নোৱাৰিলে. ${errors}`
     }
   },
   t: {
@@ -1845,7 +1877,8 @@ export const as: TranslationSchema = {
       inProgress: 'অনুবাদ ইতিমধ্যে চলি আছে',
       unsupported: 'এই ডিভাইচত সমৰ্থিত নহয় (iOS 18+)',
       invalidParams: (msg) => `অবৈধ পৰিমাপকসমূহঃ ${msg}`
-    }
+    },
+    engineLabel: 'অনুবাদ ইঞ্জিনঃ'
   },
   appOpenReminder: {
     channelName: 'সোঁৱৰনীসমূহ',
@@ -2116,6 +2149,10 @@ export const as: TranslationSchema = {
       freeHint: 'এই ছাইটসমূহত আপুনি কিতাপৰ ফাইলটো ডাউনলোড কৰে, তাৰপিছত ইয়াক Slova: Open with in downloads বা Download from device বুটামৰ জৰিয়তে খোলক।',
       openSiteA11y: (label) => `মুকলি ছাইট ${label}`,
       publicDomainHint: 'এই সকলোবোৰ পাব্লিক ডমেইন বা মুক্ত অনুজ্ঞাপত্ৰ; বিন্যাস  txt, epub। অ\'পেন লাইব্ৰেৰী আৰু ইণ্টাৰনেট আৰ্কাইভে কেৱল ডাউনলোডৰ বাবে পাব্লিক ড\'মেইন আগবঢ়ায়  বাকীবোৰ কিতাপ কেৱল ভাড়াত দিয়া হয়।',
+      readPercent: (percent) => `${percent}% পঢ়া হৈছে`,
+      continue: 'অব্যাহত ৰাখা',
+      continueA11y: (title) => `Continue reading ${title}`,
+      continuePercentA11y: (title, percent) => `Continue reading ${title}, ${percent}% পঢ়া হৈছে`
     },
     languagePicker: {
       rowA11y: (value) => `পাঠৰ ভাষা: ${value}`,
@@ -2745,6 +2782,7 @@ export const as: TranslationSchema = {
       translateTitlesA11y: (label) => `নিয়মৰ নামৰ অনুবাদ: ${label}`,
       translateTitlesLabel: 'নামবোৰ অনুবাদ কৰক',
     },
+    emptyReply: '(খালি)'
   },
   connect: {
     tokenRejected: 'টোকেন খাপ নাখায়',
@@ -2781,6 +2819,9 @@ export const as: TranslationSchema = {
       howToShare: 'কেনেকৈ এটা ভিডিঅ\' শ্বেয়াৰ কৰিব',
       close: 'বন্ধ কৰক',
       loadingHint: 'এইটোৱে কেইটামান ছেকেণ্ড সময় ল\'ব',
+      videoWithSubtitles: 'উপশীৰ্ষক সহ ভিডিঅ\'',
+      changeLanguage: 'ভাষা সলনি কৰক',
+      chooseLanguage: 'ভাষা নিৰ্বাচন কৰক'
     },
     captcha: {
       title: 'আপুনি বট নহয় বুলি নিশ্চিত কৰক',
@@ -3423,7 +3464,8 @@ export const as: TranslationSchema = {
     explainTitle: 'ব্যাখ্যা (এ আই)',
     explainReloadA11y: 'পুনৰ ব্যাখ্যা বিচৰা',
     explainEmpty: 'এই মুহূৰ্তলৈ খালী',
-    seekToMomentA11y: 'ভিডিঅ\'টোৰ এই মুহূৰ্তলৈ যাওক'
+    seekToMomentA11y: 'ভিডিঅ\'টোৰ এই মুহূৰ্তলৈ যাওক',
+    contextTranslationA11y: 'বিষয়বস্তুৰ সৈতে অনুবাদ'
   },
   themeSwitcher: {
     dark: 'অন্ধকাৰ থিম',
@@ -3590,6 +3632,7 @@ export const as: TranslationSchema = {
     unknown: 'অজ্ঞাত ত্ৰুটি',
     retry: 'পুনৰ চেষ্টা কৰক',
     migrationFailed: 'স্থানান্তৰ ত্ৰুটি',
+    reload: 'পুনৰ লোড কৰক'
   },
   grammarPackErrors: {
     empty: 'খালী পাঠ',
@@ -3639,7 +3682,12 @@ export const as: TranslationSchema = {
     speakOriginal: 'মূলটো উচ্চস্বৰে পঢ়ক',
     speakTranslation: 'অনুবাদ উচ্চস্বৰে পঢ়ক',
     speakAiHint: 'AI ইঙ্গিত উচ্চস্বৰে পঢ়ক',
-    durationMs: 'ভাষাৰ অবিহনে ইঙ্গিত প্ৰদৰ্শনৰ সময়, ms'
+    durationMs: 'ভাষাৰ অবিহনে ইঙ্গিত প্ৰদৰ্শনৰ সময়, ms',
+    afterHint: 'ইঙ্গিতৰ পিছত',
+    afterHintClose: '✕ বন্ধ কৰক',
+    afterHintStudy: '‹ শিকক',
+    afterHintKnow: 'মই জানো',
+    afterHintA11y: (option) => `ইঙ্গিতৰ পিছতঃ ${option}`
   },
   reviewCard: {
     title: 'আপোনাৰ সমীক্ষাই Slova বৃদ্ধি কৰাত সহায় কৰে',
@@ -3648,5 +3696,33 @@ export const as: TranslationSchema = {
     later: 'পিছত',
     laterA11y: 'মোক পিছত মনত পেলাই দিবা',
     never: 'পুনৰ দেখা নাপাবা'
+  },
+  examplesPage: {
+    loading: 'উদাহৰণসমূহ লোড কৰি থকা হৈছে...',
+    empty: 'উদাহৰণ নাই',
+    emptyFor: (word) => `${word}ৰ বাবে`,
+    swipeHint: '↕ সোৱাইপ কৰক'
+  },
+  mediaReading: {
+    noMedia: 'কোনো মাধ্যম নিৰ্বাচন কৰা হোৱা নাই.',
+    toFilters: 'ফিল্টাৰলৈ',
+    noText: 'কোনো পাঠ নিৰ্বাচন কৰা হোৱা নাই',
+    chooseText: 'অনুগ্ৰহ কৰি ফিল্টাৰ পৃষ্ঠাত এটা পাঠ নিৰ্বাচন কৰক।',
+    goToFilters: 'ফিল্টাৰলৈ যাওক',
+    bookInfo: (book, edition) => `কিতাপ ${book}, সংস্কৰণ: ${edition}`
+  },
+  downloadBadges: {
+    engineTitle: (model) => `অনুবাদ মডেল: ${model}`,
+    enginePreparing: (model) => `${model} মডেল প্ৰস্তুত হৈছেঃ ই ডিভাইচ মেম'ৰিত ডাউনলোড বা আৰম্ভ হৈছে। ইয়াত কোনো সঠিক শতাংশ নাই — কেৱল "অগ্ৰগতিত" বা "সমাপ্ত" বুলি জনা যায়, গতিকে বৃত্তটো কেৱল ঘূৰি থাকে। যেতিয়া ই অদৃশ্য হৈ যায়, মডেলটো প্ৰস্তুত হয় আৰু অনুবাদ অবিহনে চলি থাকে। ইন্টাৰনেট অবিহনে অনুবাদ কৰিবলৈ এই মডেলৰ প্ৰয়োজন।`,
+    engineDownloading: (model) => `${model} মডেল ফাইলসমূহ ডিভাইচত ডাউনলোড কৰা হৈছে যাতে আপুনি ইণ্টাৰনেট অবিহনে অনুবাদ কৰিব পাৰে। এই শতাংশ প্ৰকৃত (ইতিমধ্যে কিমান ডাউনলোড হৈছে) আৰু প্ৰতি ২ ছেকেণ্ডত আপডেট হয়।`,
+    lemasTitle: 'লেমাছ',
+    lemasText: 'লেমমা ডাটাবেছ (শব্দৰ মৌলিক ৰূপ) প্ৰস্তুত কৰা হৈছে। ইয়াৰ সহায়ত, এটা শব্দৰ বিভিন্ন ৰূপ (was, were, be) এক গোটত গোট খোৱা হয়, যাতে কাৰ্ড আৰু অভিধান সঠিকভাৱে কাম কৰে। এই শতাংশ প্ৰকৃত আৰু প্ৰতি ২ ছেকেণ্ডত আপডেট হয়।',
+    dictTitle: 'অভিধান',
+    dictJa: 'এটা অভিধান ডাউনলোড কৰি থকা হৈছে যিয়ে জাপানী ভাষাৰ পাঠকক শব্দত বিভক্ত কৰিব: ইয়াৰ অবিহনে, এই ভাষাৰ উপশীৰ্ষকসমূহক পৃথক শব্দত বিভক্ত কৰিব নোৱাৰি।',
+    dictZh: 'চীনা ভাষাৰ পাঠকক শব্দত বিভক্ত কৰাৰ বাবে এখন অভিধান ডাউনলোড কৰি থকা হৈছে: ইয়াৰ অবিহনে, এই ভাষাৰ উপশীৰ্ষকসমূহক পৃথক শব্দত বিভক্ত কৰিব নোৱাৰি।',
+    dictOther: 'এটা অভিধান ডাউনলোড কৰি থকা হৈছে যাতে পাঠটো শব্দত বিভক্ত কৰিব পৰা যায়: ইয়াৰ অবিহনে, এই ভাষাৰ উপশীৰ্ষকসমূহক পৃথক শব্দত বিভক্ত কৰিব নোৱাৰি।',
+    sizeUnknown: 'আকাৰটো এতিয়াও জানিব পৰা হোৱা নাই, গতিকে কোনো শতাংশ নাই।',
+    percentReal: 'এই শতাংশ প্ৰকৃত আৰু প্ৰতি ২ ছেকেণ্ডত আপডেট হয়।',
+    showExplanationA11y: 'ব্যাখ্যা দেখুৱাওক'
   }
 }
