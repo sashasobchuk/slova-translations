@@ -483,8 +483,8 @@ export const om: TranslationSchema = {
         boxShadow: 'Shadow (Box-shadow)'
       }
     },
-    subtitleBookView: 'Subtitles/book view',
-    sectionsPopupView: 'Sections/translation popup view',
+    subtitleBookView: 'Mul\'ata qubee fi kitaabota',
+    sectionsPopupView: 'Kutaalee fi hiikkaa foddaa mul\'atu keessatti',
     linguistics: 'Barnoota afaanii (Hiikkaa)',
     showOriginal: 'Show original (off — subtitles are not loaded)',
     blurOriginal: 'Kutaa duraa dukkanaa\'i (mul\'isuuf tuqa\'i)',
@@ -601,7 +601,7 @@ export const om: TranslationSchema = {
     skip: 'SKIP',
     study: 'Galmee jechootaa STUDY',
     nudgeSide: '← Gara bitaatti socho\'i: jechoota barachuuf',
-    nudgeUp: '↑ Swaaip up: next word'
+    nudgeUp: '↑ quba kee ol kaa\'i: jechi itti aanu'
   },
   hint: {
     chooseLangOriginal: 'Afaan barachuu filachuuf asitti tuqaa',
@@ -728,13 +728,13 @@ export const om: TranslationSchema = {
       introLearningLanguage: 'Afaan barachaa jirtan tuquudhaan filadhaa: qubee gadii fi jechoonni ni argamu.',
       introTranslationLanguage: 'Hiikkaa agarsiisuuf afaan filadhu.',
       tokTopBar: 'Sadarkaa ol\'aanaa:\nprogress bar — bakka ati deekii keessa jirtu (dubbii tokko irra ce\'uuf tuqa\'i);\n▼ — Filter, search and sorting.',
-      tokBottomBar: 'Sadarkaa gadii:\n🔁 — word autoplay;\nkoodii afaanii 🔊 — hiikkaa / jalqabaa dubbachuu;\n▶️ — madda (kan jiru yoo ta\'e) dhaqi;\n💬 — Tatoeba fakkeenyota;\n📚 — itti fayyadama jechichaa kan biraa;\n⛶ / ↕️ — jijjiiruun jijjiiruun;\n↩️ — gocha isa dhumaa duubatti deebisi.',
+      tokBottomBar: 'Sadarkaa gadii:\n🔁 — jechoota saffisaan taphachuu;\nkoodii afaanii 🔊 — hiikkaa / jalqabaa dubbachuu;\n▶️ — madda (kan jiru yoo ta\'e) dhaqi;\n💬 — Tatoeba fakkeenyota;\n📚 — itti fayyadama jechichaa kan biraa;\n⛶ / ↕️ — jijjiiruun jijjiiruun;\n↩️ — gocha isa dhumaa duubatti deebisi.',
       bookHeaderButtons: 'Buttaalee mataa:\n文A — kitaaba hiikuu;\n⬍ — tooftaadhaan gara iddoo dubbisuu keetti socho\'a;\n⚙️ — Qophii dubbisuu.',
       bookSentenceActions: 'Buttoowwan jechootaa:\nhiikkaa — hiikkaa jechichaa agarsiisa;\naudio — jechicha dhaggeeffadhu.',
       bookCreateImport: 'Kitaaba kee itti dabal:\nkitaaba — uumu ykn ofuma keetiin barreessi;\nMeeshaa — irraa faayilii kitaaba bilbila keetii irraa fe\'i.',
       sheetTopControls: 'Fuula duraa:\nharkaa — olka\'ina jijjiiruuf harkisaa;\ntabs — motora hiikkaa;\n📄 — hiikkaa haalaan ykn haala malee.',
-      overlayControlsRow: 'Buttoowwan teessoo teessoo:\n⠿ — paaneelii sochoosuu\n⇱ — app keessatti banaa\n↻ — irra deebi\'ee yaali (dogoggorri yoo jiraate)\n⬍ — auto-scroll deebisi\n↗ — akkaataa viidiyoo itti qoodamu\n✕ — dhihoo\nBarri giddu galeessa jiru — olka\'ina ni jijjiira.',
-      overlayScrollThresholds: '↓ — bakka sararri hojjachaa jiru yeroo socho\'u dhaabbatu.\n↑ — yeroo sararri gara iddoo isaatti socho\'uu jalqabu.\nLamaanuu ol fi gadi harkisi; tuqi — qindaa\'ina.'
+      overlayControlsRow: 'Buttoowwan teessoo teessoo:\n⠿ — paaneelii sochoosuu\n⇱ — app keessatti banaa\n↻ — irra deebi\'ee yaali (dogoggorri yoo jiraate)\n⬍ — of-keessatti socho\'uu deebisi\n↗ — akkaataa viidiyoo itti qoodamu\n✕ — dhihoo\nBarri giddu galeessa jiru — olka\'ina ni jijjiira.',
+      overlayScrollThresholds: '↓ — bakka sararri hojjachaa jiru yeroo socho\'u dhaabbatu.\n↑ — yeroo sararri gara iddoo isaatti socho\'uu jalqabu.\nLamaan isaanii ol fi gadi deemi; tuqi — qindaa\'ina.'
     }
   },
   swiper: {
@@ -761,7 +761,7 @@ export const om: TranslationSchema = {
       studyLabel: 'galmee jechootaa',
       nothingFoundTitle: 'Wanti argame hin jiru',
       nothingFoundText: 'Kaardiiwwan filtara amma jiru waliin wal hin simanne',
-      noSubtitlesTitle: 'Viidiyoon kun subtitles hin qabu',
+      noSubtitlesTitle: 'Viidiyoon kun walaloo hin qabu',
       noSubtitlesText: 'Kanaaf jechoonni kaardii ittiin barreessan hin jiran',
       bookNotFound: 'Kitaaba hin argamne — galmee kitaabota irraa banaa'
     }
@@ -2742,7 +2742,7 @@ export const om: TranslationSchema = {
       close: 'Dhihaachuu',
       hint: 'YouTube yeroo gabaabaaf gaaffiiwwan network keerraa daangesse. Cheekicha darbuu  subtitle\'n ofuma isaaniitiin fe\'atu.',
     },
-    originalOff: 'Subtitle original is off',
+    originalOff: 'Ibsa waa\'ee suuraa jalqabaa dhabamsiise',
     enableOriginal: 'Ammas banaa',
     enableOriginalA11y: 'Subtitle Orijinaalaa banaa',
     showTextA11y: 'Caqasa agarsiisuu'

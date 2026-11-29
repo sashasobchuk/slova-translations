@@ -487,7 +487,7 @@ export const sd: TranslationSchema = {
     sectionsPopupView: 'سيڪشن/ترجمو پاپ اپ ڏيک',
     linguistics: 'لسانيات (ترجمو)',
     showOriginal: 'اصل ڏيکاريو (بند ٿيل — ذيلي عنوان لوڊ نه ڪيا ويا آهن)',
-    blurOriginal: 'اصل ٽڪرو ڌنڌلو ڪريو (ظاھر ڪرڻ لاءِ ٽيپ ڪريو)',
+    blurOriginal: 'اصل ٽڪرو ڌنڌلو ڪريو (ان کي ڏيکارڻ لاءِ ٽيپ ڪريو)',
     interactiveTranslation: 'انٽرايڪٽو ترجمو (ڪارڪردگي گھٽائي ٿو)',
     blurTranslation: 'ڀاڱي جي ترجمي کي غائب ڪريو (ظاھر ڪرڻ لاءِ ٽيپ ڪريو)'
   },

@@ -484,12 +484,12 @@ export const lb: TranslationSchema = {
       }
     },
     subtitleBookView: 'Ënnertitelen/Buch Vue',
-    sectionsPopupView: 'Sektiounen / Iwwersetzung Popup Vue',
+    sectionsPopupView: 'Sektiounen an Iwwersetzung an engem Pop-up Fënster',
     linguistics: 'Linguistik (Iwwersetzunge)',
     showOriginal: 'Original weisen (off — Ënnertitelen sinn net geladen)',
-    blurOriginal: 'Blur d\'Originalsegment (Tap fir ze weisen)',
+    blurOriginal: 'Maacht dat ursprénglecht Segment verschwommen (tap fir et ze weisen)',
     interactiveTranslation: 'Interaktiv Iwwersetzung (reduzéiert d\'Leeschtung)',
-    blurTranslation: 'Blur d\'Segment Iwwersetzung (Tap fir ze weisen)'
+    blurTranslation: 'Maacht d\'Segment Iwwersetzung verschwommen (Tap fir et ze weisen)'
   },
   protectedLayout: {
     profile: 'Heem',
@@ -600,8 +600,8 @@ export const lb: TranslationSchema = {
     superKnow: 'Wörterbuch KNOW',
     skip: 'SKIP',
     study: 'Wörterbuch STUDIE',
-    nudgeSide: '← Swipe left: Wuert fir ze léieren',
-    nudgeUp: '↑ Swipe up: nächst Wuert'
+    nudgeSide: '← Rutscht de Fanger no lénks: Wuert fir ze léieren',
+    nudgeUp: '↑ Rutscht de Fanger erop: nächst Wuert'
   },
   hint: {
     chooseLangOriginal: 'Klickt hei fir d\'Sprooch ze léieren',
@@ -728,13 +728,13 @@ export const lb: TranslationSchema = {
       introLearningLanguage: 'Klickt op an wielt d\'Sprooch déi Dir léiert: Ënnertitelen a Wierder sinn do.',
       introTranslationLanguage: 'Klickt op an wielt d\'Sprooch fir d\'Iwwersetzungen ze weisen.',
       tokTopBar: 'Top Bar:\nFortschrëtt Bar — wou Dir am Deck sidd (tappt fir op e Wuert ze sprangen);\n▼ — Filtere, Sich an Sortierung.',
-      tokBottomBar: 'Ënner Bar:\n🔁 — Wuert Autoplay;\nSproochcode 🔊 — d\'Iwwersetzung / d\'Original schwätzen;\n▶️ — geet op d\'Quell (wann et eng gëtt);\n💬 — Tatoeba Beispiller\n📚 — aner Gebrauch vum Wuert;\n⛶ / ↕️ — Schalter scrolling;\n↩️ — déi lescht Aktioun zréckzéien.',
-      bookHeaderButtons: 'Header Knäppchen:\n文A — d\'Buch iwwersetzen;\n⬍ — Auto-Scroll op Är Liespositioun;\n⚙️ — Liesen Astellungen.',
+      tokBottomBar: 'Ënner Bar:\n🔁 — automatesch Wiedergabe vu Wierder;\nSproochcode 🔊 — d\'Iwwersetzung / d\'Original schwätzen;\n▶️ — geet op d\'Quell (wann et eng gëtt);\n💬 — Tatoeba Beispiller\n📚 — aner Gebrauch vum Wuert;\n⛶ / ↕️ — ännert de Scrollmodus;\n↩️ — déi lescht Aktioun zréckzéien.',
+      bookHeaderButtons: 'Knäppercher uewen:\n文A — d\'Buch iwwersetzen;\n⬍ — scrollt automatesch op déi Plaz wou Dir liest;\n⚙️ — Liesen Astellungen.',
       bookSentenceActions: 'Sentenz Knäppchen:\ntranslation — weist d\'Satz Iwwersetzung;\nAudio — lauschtert op de Saz.',
-      bookCreateImport: 'Füügt Äert eegent Buch bäi:\nBuch — erstellen oder den Text selwer schreiwen;\nUpload vun Apparat — e Buch Datei vun Ärem Handy.',
+      bookCreateImport: 'Füügt Äert eegent Buch bäi:\nBuch — erstellen oder den Text selwer schreiwen;\nAus dem Telefon — e Buch Datei op Ärem Handy gespäichert.',
       sheetTopControls: 'Top vum Blat:\nHandgriff — Zitt fir d\'Héicht z\'änneren;\nTabs — Iwwersetzungsmotor;\n📄 — Iwwersetzung mat oder ouni Kontext.',
       overlayControlsRow: 'Ënnertitel Panel Knäppchen:\n⠿ — d\'Panel bewegen\n⇱ — an der App opmaachen\n↻ — nei probéieren (wann et e Feeler ass)\n⬍ — automatesch Scroll restauréieren\n↗ — wéi een e Video deelt\n✕ — zou\nDe Balk an der Mëtt — ännert d\'Héicht.',
-      overlayScrollThresholds: '↓ — wou déi aktiv Linn beim Scrollen stoppt.\n↑ — wann d\'Linn ufänkt op d\'Plaz ze scrollen.\nDrag souwuel erop an erof; Tap — Astellungen.'
+      overlayScrollThresholds: '↓ — wou déi aktiv Linn beim Scrollen stoppt.\n↑ — wann d\'Linn ufänkt op d\'Plaz ze scrollen.\nZéckt souwuel op an erof; dréckt — Astellungen.'
     }
   },
   swiper: {
@@ -751,7 +751,7 @@ export const lb: TranslationSchema = {
       toVideo: 'Zréck op de Video',
       openVideo: 'E Video opmaachen',
       bookWords: 'Wierder aus dem Buch',
-      resetFilters: 'Reset Filteren',
+      resetFilters: 'D\'Filter ze läschen',
       myWords: 'Meng Wierder',
       books: 'Bicher',
       allDoneTitle: 'All d\'Kaarten sinn gemaach',

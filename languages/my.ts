@@ -484,7 +484,7 @@ export const my: TranslationSchema = {
       }
     },
     subtitleBookView: 'စာတန်းထိုး/စာအုပ်မြင်ကွင်း',
-    sectionsPopupView: 'အပိုင်းများ / ဘာသာပြန် ပေါ့ပ်အပ် မြင်ကွင်း',
+    sectionsPopupView: 'စာပိုဒ်များနှင့်ဘာသာပြန်များ pop-up ပြတင်းပေါက်တွင်',
     linguistics: 'ဘာသာဗေဒ (ဘာသာပြန်)',
     showOriginal: 'မူရင်းကို ပြပါ (ပိတ်ထားသော — စာတန်းထိုးများ မတင်ထားပါ)',
     blurOriginal: 'မူရင်း အပိုင်းကို မှုန်ဝါးစေ (ဖေါ်ပြရန် နှိပ်ပါ)',
@@ -3572,7 +3572,7 @@ export const my: TranslationSchema = {
   translateEnginesPage: {
     title: 'ဘာသာပြန်မှု ဆက်တင်များ',
     defaultTitle: 'အဓိက ဘာသာပြန်မှု',
-    fallbackTitle: 'အရန် ဘာသာပြန်ခြင်း',
+    fallbackTitle: 'အပိုဘာသာပြန်',
     fallbackSubtitle: 'အဓိကတစ်ခု မရနိုင်တဲ့အခါ နောက်တစ်ခု သုံးတယ်။ Firefox မူလအားဖြင့်။'
   },
   engineContext: {

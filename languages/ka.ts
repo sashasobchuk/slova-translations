@@ -484,7 +484,7 @@ export const ka: TranslationSchema = {
       }
     },
     subtitleBookView: 'თარგები/წიგნის ხედი',
-    sectionsPopupView: 'სექციები / თარგმანი ამომხტარ ფანჯარაში',
+    sectionsPopupView: 'სექციები და თარგმანი ამომხტარ ფანჯარაში',
     linguistics: 'ენათმეცნიერება (თარგმანები)',
     showOriginal: 'აჩვენეთ ორიგინალი (ჩართული — სუბტიტრები არ არის ჩატვირთული)',
     blurOriginal: 'გაფუჭება ორიგინალური სეგმენტისათვის (გასახსნელად დააჭირეთ)',

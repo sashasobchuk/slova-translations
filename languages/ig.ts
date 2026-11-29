@@ -484,10 +484,10 @@ export const ig: TranslationSchema = {
       }
     },
     subtitleBookView: 'Ndepụta okwu/akwụkwọ',
-    sectionsPopupView: 'Nkebi / translation mmapụta echiche',
+    sectionsPopupView: 'Ngosipụta nke ngalaba na nsụgharị na windo mmapụta',
     linguistics: 'Asụsụ (nsụgharị)',
     showOriginal: 'Gosi mbụ (apụ — ndepụta okwu adịghị ebudata)',
-    blurOriginal: 'Blur nkebi mbụ (kpatụ iji kpughee)',
+    blurOriginal: 'Mebie ihe mbụ ahụ (pịa iji kpughee)',
     interactiveTranslation: 'Ntughari mmekọrịta (na-ebelata arụmọrụ)',
     blurTranslation: 'Gbanwee nsụgharị nkebi ahụ (pịa iji kpughee)'
   },
@@ -600,8 +600,8 @@ export const ig: TranslationSchema = {
     superKnow: 'Akwụkwọ ọkọwa okwu mara',
     skip: 'Ụgbọ mmiri',
     study: 'Akwụkwọ ọkọwa okwu STUDY',
-    nudgeSide: '← Swipe left: okwu iji mụta',
-    nudgeUp: '↑ Swipe elu: okwu ọzọ'
+    nudgeSide: '← Gaa n\'aka ekpe: okwu ị ga-amụta',
+    nudgeUp: '↑ Welite mkpịsị aka gị: okwu ọzọ'
   },
   hint: {
     chooseLangOriginal: 'Kpatụ ebe a iji họrọ asụsụ mmụta',
@@ -728,9 +728,9 @@ export const ig: TranslationSchema = {
       introLearningLanguage: 'Kpatụ ma họrọ asụsụ ị na-amụ: ndepụta okwu na okwu ga-adị na ya.',
       introTranslationLanguage: 'Kpatụ ma họrọ asụsụ ị chọrọ igosi nsụgharị ya.',
       tokTopBar: 'Ogwe elu:\nọganihu ọganihu — ebe ị nọ na oche (pịa ka ị banye n\'okwu);\n▼ — nzacha, ọchụchọ na nhazi.',
-      tokBottomBar: 'Ogwe ala:\n🔁 — okwu autoplay;\nkoodu asụsụ 🔊 — kwuo ntụgharị / mbụ;\n▶️ — gaa na isi iyi (ma ọ bụrụ na ọ bụla);\n💬 — Tatoeba ihe atụ;\n📚 — ojiji ndị ọzọ nke okwu ahụ;\n⛶ / ↕️ — mgba ọkụ na-agagharị;\n↩️ — megharịa ihe ikpeazụ e mere.',
+      tokBottomBar: 'Ogwe ala:\n🔁 — na-akpọ okwu na-akpaghị aka;\nkoodu asụsụ 🔊 — kwuo ntụgharị / mbụ;\n▶️ — gaa na isi iyi (ma ọ bụrụ na ọ bụla);\n💬 — Tatoeba ihe atụ;\n📚 — ojiji ndị ọzọ nke okwu ahụ;\n⛶ / ↕️ — mgba ọkụ na-agagharị;\n↩️ — megharịa ihe ikpeazụ e mere.',
       bookHeaderButtons: 'Bọtịnụ isi:\n文A — sụgharịa akwụkwọ ahụ;\n⬍ — na-akpaghị aka na-agagharị na ọnọdụ ọgụgụ gị;\n⚙️ — ntọala ọgụgụ.',
-      bookSentenceActions: 'Bọtịnụ ahịrịokwu:\ntranslation — na-egosi nsụgharị nke ahịrịokwu ahụ;\nọdịyo — gee ntị na ahịrịokwu.',
+      bookSentenceActions: 'Bọtịnụ ahịrịokwu:\nNsụgharị — na-egosi ntụgharị nke ahịrịokwu ahụ;\nọdịyo — gee ntị na ahịrịokwu.',
       bookCreateImport: 'Tinye akwụkwọ nke gị:\nMepụta akwụkwọ — mado ma ọ bụ dee ederede n\'onwe gị;\nBulite site na ngwaọrụ — faịlụ akwụkwọ site na ekwentị gị.',
       sheetTopControls: 'N\'elu mpempe akwụkwọ:\nhandle — ịdọrọ ịgbanwe elu;\ntabs — ntụgharị ntụgharị;\n📄 — nsụgharị na ma ọ bụ na-enweghị ihe gbara ya gburugburu.',
       overlayControlsRow: 'Bọtịnụ okpokoro ndepụta okwu:\n⠿ — bugharịa panel ahụ\n⇱ — mepee na ngwa ahụ\n↻ — gbalịa ọzọ (mgbe enwere njehie)\n⬍ — weghachite akwụkwọ mpịakọta akpaaka\n↗ — otu esi ekekọrịta vidiyo\n✕ — nso\nOgwe dị n\'etiti — gbanwere ịdị elu.',

@@ -483,8 +483,8 @@ export const so: TranslationSchema = {
         boxShadow: 'Hooska (Hooska sanduuqa)'
       }
     },
-    subtitleBookView: 'Subtitles/ muuqaalka buugga',
-    sectionsPopupView: 'Qaybaha / turjumaad muuqaalka popup',
+    subtitleBookView: 'Muuqaalka qoraalka iyo buugaagta',
+    sectionsPopupView: 'Qaybaha iyo turjumaad ee suuqa kala soo baxa',
     linguistics: 'Luuqadda (turjumaadda)',
     showOriginal: 'Muuji asalka (ka bax — subtitles ma jiraan)',
     blurOriginal: 'Muuji qeybta asalka ah (taab si aad u muujiso)',
@@ -761,7 +761,7 @@ export const so: TranslationSchema = {
       studyLabel: 'qaamuuska',
       nothingFoundTitle: 'Waxba lama helin',
       nothingFoundText: 'Wax kaarar ah oo ku habboon shaandhada hadda jirta ma jiraan',
-      noSubtitlesTitle: 'Muuqaalkan ma laha subtitles',
+      noSubtitlesTitle: 'Ma jiraan wax qoraal hoosaad ah oo loogu talagalay fiidiyowgaan',
       noSubtitlesText: 'Marka ma jiraan ereyo kaararka lagu qoro',
       bookNotFound: 'Buug aan la helin — ka fur liiska buugaagta'
     }
@@ -2742,7 +2742,7 @@ export const so: TranslationSchema = {
       close: 'Ku dhow',
       hint: 'YouTube wuxuu si ku meel gaar ah u xaddiday codsiyada shabakadaada. Fadhiiso jeegga  subtitlesku waxay iskood u soo gali doonaan.',
     },
-    originalOff: 'Subtitle asalka ah waa off',
+    originalOff: 'Cinwaanada asalka ah waa la tirtiray',
     enableOriginal: 'Daawashada',
     enableOriginalA11y: 'Ku dhaji qoraalka asalka ah',
     showTextA11y: 'Muuji qoraalka'

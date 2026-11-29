@@ -483,11 +483,11 @@ export const sn: TranslationSchema = {
         boxShadow: 'Mumvuri (Bhokisi-mumvuri)'
       }
     },
-    subtitleBookView: 'Subtitles/bhuku maonero',
-    sectionsPopupView: 'Zvikamu / shanduro Popup maonero',
+    subtitleBookView: 'Maonero ezvinyorwa zviduku nemabhuku',
+    sectionsPopupView: 'Zvikamu uye shanduro mune Pop-up hwindo',
     linguistics: 'Mitauro (shanduro)',
-    showOriginal: 'Show original (off — subtitles are not loaded)',
-    blurOriginal: 'Blur chikamu chepakutanga (tinya kuti uratidze)',
+    showOriginal: 'Ratidza chepakutanga (yakadzimwa — zvinyorwa zvidiki hazvina kuiswa)',
+    blurOriginal: 'Ita kuti chikamu chepakutanga chive chisina kujeka (tinya kuti uratidze)',
     interactiveTranslation: 'Shanduro yekudyidzana (inoderedza kuita)',
     blurTranslation: 'Bvisa shanduro yechikamu (tinya kuti uratidze)'
   },
@@ -600,8 +600,8 @@ export const sn: TranslationSchema = {
     superKnow: 'Duramazwi RINOZIVA',
     skip: 'KUSVIRA',
     study: 'Duramazwi STUDY',
-    nudgeSide: '← Swipe kuruboshwe: shoko rokudzidza',
-    nudgeUp: '↑ Swipe up: shoko rinotevera'
+    nudgeSide: '← Enda kuruboshwe: shoko rokudzidza',
+    nudgeUp: '↑ Isa munwe wako kumusoro: shoko rinotevera'
   },
   hint: {
     chooseLangOriginal: 'Tinya pano kuti usarudze mutauro wekudzidza',
@@ -729,11 +729,11 @@ export const sn: TranslationSchema = {
       introTranslationLanguage: 'Baya uye sarudza mutauro wokuratidza shanduro.',
       tokTopBar: 'Bhaa rokumusoro:\nkufambira mberi bar — apo iwe uri mudanga (tinya kusvetukira kune shoko);\n▼ — mafirita, kutsvaka uye kuronga.',
       tokBottomBar: 'Bhatani rezasi:\n🔁 — auto-kutamba kweshoko;\nkodhi yemutauro 🔊 — taura shanduro / yekutanga;\n▶️ — enda kumanyuko (kana pane);\n💬 — Tatoeba mienzaniso;\n📚 — kumwe kushandiswa kweshoko racho;\n⛶ / ↕️ — chinja chinotenderera;\n↩️ — bvisa chiito chokupedzisira.',
-      bookHeaderButtons: 'Mabhatani emusoro:\n文A — kushandura bhuku racho;\n⬍ — auto-scroll kunzvimbo yako yokuverenga;\n⚙️ — marongero okuverenga.',
+      bookHeaderButtons: 'Mabhatani emusoro:\n文A — kushandura bhuku racho;\n⬍ — inotsvedza zvoga kunzvimbo yauri kuverenga;\n⚙️ — marongero okuverenga.',
       bookSentenceActions: 'Mabhatani emitsara:\nshanduro — kuratidza shanduro mutongo;\ninzwi — teerera mutongo wacho.',
-      bookCreateImport: 'Wedzera bhuku rako pachako:\nGadzira bhuku — namatira kana kunyora rugwaro pachako;\nUpload kubva mudziyo — bhuku faira kubva foni yako.',
+      bookCreateImport: 'Wedzera bhuku rako pachako:\nGadzira bhuku — namatira kana kunyora rugwaro pachako;\nRodha kubva pachigadzirwa — faira rebhuku kubva pafoni yako.',
       sheetTopControls: 'Pamusoro pepepa:\nbata — kudhonza kuchinja kukwirira;\ntabs — injini yokushandura;\n📄 — shanduro ine kana isina mashoko akapoteredza.',
-      overlayControlsRow: 'Mabhatani epa subtitle panel:\n⠿ — fambisa pani\n⇱ — yakazaruka mu app\n↻ — edza zvakare (kana pane kukanganisa)\n⬍ — kudzorera auto-scroll\n↗ — nzira yokugoverana nayo vhidhiyo\n✕ — pedyo\nBhaa riri pakati — rinoshandura kukwirira.',
+      overlayControlsRow: 'Mabhatani ari pachikamu chemashoko:\n⠿ — fambisa pani\n⇱ — yakazaruka mu app\n↻ — edza zvakare (kana pane kukanganisa)\n⬍ — chinja otomatiki kupururudza shure\n↗ — nzira yokugoverana nayo vhidhiyo\n✕ — pedyo\nBhaa riri pakati — rinoshandura kukwirira.',
       overlayScrollThresholds: '↓ — apo mutsara unoshanda unomira paunotsvedza.\n↑ — apo mutsetse unovamba kupfuurira munzvimbo.\nDhonza zvose zviri zviviri kumusoro uye pasi; baya — pazvirongwa.'
     }
   },
@@ -2742,9 +2742,9 @@ export const sn: TranslationSchema = {
       close: 'Vhara',
       hint: 'YouTube yakaganhurira kwenguva pfupi zvikumbiro zvinobva kunetwork yenyu. Pfuura cheki  zvinyorwa zvidiki zvichazvitakura zvoga.',
     },
-    originalOff: 'Subtitle yepakutanga iri kure',
+    originalOff: 'Mitauro yapakuvamba yakadzimwa',
     enableOriginal: 'Vhura',
-    enableOriginalA11y: 'Vhura subtitle yepakutanga',
+    enableOriginalA11y: 'Vhura zvinyorwa zvidiki zvepakutanga',
     showTextA11y: 'Ratidza chinyorwa'
   },
   intro: {
@@ -3558,9 +3558,9 @@ export const sn: TranslationSchema = {
       title: 'Kubatsira kuvandudza Slova',
       body: 'Tinounganidza zviverengero zvisingazivikanwi: izvo zvikwangwani zvinovhurwa, apo zvikanganiso zvinoitika, mitauro ipi inosarudzwa. Mashoko akanyorwa, mavhidhiyo uye mashoko omunhu oga haaunganidzwi, uye hapana kushambadzira kunoshandiswa. Unogona kuchinja mvumo yako gare gare.',
       accept: 'Bvumira',
-      acceptA11y: 'Bvumira analytics',
+      acceptA11y: 'Kubvumira kuunganidzwa kwezviverengero',
       decline: 'Kwete zvino',
-      declineA11y: 'Usarega analytics'
+      declineA11y: 'Usarega kuunganidzwa kwezviverengero'
     },
     settings: {
       title: 'Kuongorora kusingazivikanwi',
@@ -3572,7 +3572,7 @@ export const sn: TranslationSchema = {
   translateEnginesPage: {
     title: 'Zvirongwa zveshanduro',
     defaultTitle: 'Shanduro huru',
-    fallbackTitle: 'Backup shanduro',
+    fallbackTitle: 'Shanduro yekuchengetedza',
     fallbackSubtitle: 'Inoshandiswa pashure apo huru isingawaniki. Firefox nokusaziva.'
   },
   engineContext: {

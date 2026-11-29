@@ -484,7 +484,7 @@ export const bs: TranslationSchema = {
       }
     },
     subtitleBookView: 'Podnaslovi/izgled knjige',
-    sectionsPopupView: 'Sekcije/prevod popup prikaz',
+    sectionsPopupView: 'Sekcije i prevod u pop-up prozoru',
     linguistics: 'Lingvistika (prevoditeljstvo)',
     showOriginal: 'Prikaži original (iz — podnaslovi nisu učitani)',
     blurOriginal: 'Nejasan originalni segment (tapnite da biste ga otkrili)',
@@ -751,7 +751,7 @@ export const bs: TranslationSchema = {
       toVideo: 'Vratimo se na video',
       openVideo: 'Otvori video',
       bookWords: 'Riječi iz knjige',
-      resetFilters: 'Reset filtera',
+      resetFilters: 'Očisti filtere',
       myWords: 'Moje reči',
       books: 'Knjige',
       allDoneTitle: 'Sve karte su gotove',
@@ -3572,7 +3572,7 @@ export const bs: TranslationSchema = {
   translateEnginesPage: {
     title: 'Postavke za prevod',
     defaultTitle: 'Glavni prevod',
-    fallbackTitle: 'Backup prevod',
+    fallbackTitle: 'Rezervni prevod',
     fallbackSubtitle: 'Koristi se kada glavni nije dostupan. Firefox po defaultu.'
   },
   engineContext: {

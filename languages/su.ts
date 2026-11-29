@@ -483,13 +483,13 @@ export const su: TranslationSchema = {
         boxShadow: 'Bayangan (Box-bayangan)'
       }
     },
-    subtitleBookView: 'Subtitles/view buku',
-    sectionsPopupView: 'Bagian / panarjamahan pintonan popup',
+    subtitleBookView: 'Témbongkeun subjudul jeung buku',
+    sectionsPopupView: 'Bagian jeung tarjamahan dina jandela pop-up',
     linguistics: 'Linguistik (tarjamahan)',
-    showOriginal: 'Témbongkeun aslina (off — subtitles are not loaded)',
-    blurOriginal: 'Blur segmen aslina (pencét pikeun nembongkeun)',
+    showOriginal: 'Témbongkeun aslina (ditumpurkeun — subjudul teu dimuat)',
+    blurOriginal: 'Jieun bagéan aslina kabur (ketok pikeun mintonkeunana)',
     interactiveTranslation: 'Interaktif panarjamahan (ngurangan kinerja)',
-    blurTranslation: 'Blur panarjamahan segmen (pencét pikeun nembongkeun)'
+    blurTranslation: 'Jieun tarjamahan segmen kabur (ketok pikeun mintonkeun eta)'
   },
   protectedLayout: {
     profile: 'Imah',
@@ -729,7 +729,7 @@ export const su: TranslationSchema = {
       introTranslationLanguage: 'Ketok tur pilih basa pikeun mintonkeun tarjamahan.',
       tokTopBar: 'Bar luhur:\nbar kamajuan — dimana anjeun dina dek (pencét pikeun luncat kana kecap);\n▼ — saringan, pilarian jeung nyortir.',
       tokBottomBar: 'Bar handap:\n🔁 — kecap otomatis;\nkode basa 🔊 — nyarita tarjamahan / aslina;\n▶️ — indit ka sumber (upami aya);\n💬 — Tatoeba conto;\n📚 — pamakéan séjén tina kecap;\n⛶ / ↕️ — saklar ngagulung;\n↩️ — ngabatalkeun aksi pamungkas.',
-      bookHeaderButtons: 'Tombol header:\n文A — narjamahkeun buku;\n⬍ — otomatis ngagulung ka posisi maca anjeun;\n⚙️ — pangaturan bacaan.',
+      bookHeaderButtons: 'Tombol di luhur:\n文A — narjamahkeun buku;\n⬍ — otomatis ngagulung ka posisi maca anjeun;\n⚙️ — pangaturan bacaan.',
       bookSentenceActions: 'Tombol kalimah:\npanarjamahan — mintonkeun panarjamahan kalimah;\naudio — ngadangukeun kalimah.',
       bookCreateImport: 'Tambahkeun buku anjeun sorangan:\nJieun buku — nempelkeun atawa nulis téks sorangan;\nUnggah ti alat — file buku tina telepon anjeun.',
       sheetTopControls: 'Luhureun lambaran:\ncecekelan — tarik pikeun ngarobah jangkungna;\ntab — mesin panarjamahan;\n📄 — tarjamahan jeung atawa tanpa konteks.',
@@ -751,7 +751,7 @@ export const su: TranslationSchema = {
       toVideo: 'Balik deui ka vidéo',
       openVideo: 'Buka hiji video',
       bookWords: 'Kecap-kecap tina buku',
-      resetFilters: 'Reset saringan',
+      resetFilters: 'Hapus saringan',
       myWords: 'Kecap kuring',
       books: 'Buku-buku',
       allDoneTitle: 'Sadaya kartu geus dipigawé',
@@ -2742,7 +2742,7 @@ export const su: TranslationSchema = {
       close: 'Tutup',
       hint: 'YouTube geus samentara diwatesan requests ti jaringan Anjeun. Lulus cek  subtitle bakal muka ku sorangan.',
     },
-    originalOff: 'Subtitle aslina anu kaluar',
+    originalOff: 'The terjemahan aslina anu dipareuman',
     enableOriginal: 'Ngahurungkeun',
     enableOriginalA11y: 'Hurungkeun subtitle aslina',
     showTextA11y: 'Témbongkeun téks'
@@ -3560,7 +3560,7 @@ export const su: TranslationSchema = {
       accept: 'Ngidinan',
       acceptA11y: 'Ngidinan analitik',
       decline: 'Teu ayeuna',
-      declineA11y: 'Ulah ngidinan analytics'
+      declineA11y: 'Ulah ngidinan ngumpulkeun statistik'
     },
     settings: {
       title: 'Analisis anonim',
@@ -3572,7 +3572,7 @@ export const su: TranslationSchema = {
   translateEnginesPage: {
     title: 'Setélan tarjamahan',
     defaultTitle: 'Tarjamahan utama',
-    fallbackTitle: 'Backup panarjamahan',
+    fallbackTitle: 'Panarjamahan cadangan',
     fallbackSubtitle: 'Dipaké saterusna lamun nu utama teu sadia. Firefox sacara standar.'
   },
   engineContext: {
@@ -3582,8 +3582,8 @@ export const su: TranslationSchema = {
     segmentsDescription: 'Segmen ditarjamahkeun babarengan jeung ségmen tatangga. Tarjamahan leuwih akurat, tapi leuwih lambat.'
   },
   reviewCard: {
-    title: 'review Anjeun mantuan Slova tumuwuh',
-    body: 'Slova dijieun ku hiji pamekar ti Ukraina. Lamun aplikasi anu mangpaat ka anjeun, ninggalkeun hiji rating jeung sababaraha kecap di app store — ieu mantuan siswa basa séjén manggihan eta. Lamun anjeun geus ninggalkeun hiji review, hatur nuhun!',
+    title: 'Ulasan Anjeun mantuan Slova tumuwuh',
+    body: 'Slova dijieun ku hiji pamekar ti Ukraina. Lamun aplikasi anu mangpaat ka anjeun, ninggalkeun hiji rating jeung sababaraha kecap di app store — ieu mantuan siswa basa séjén manggihan eta. Lamun geus ninggalkeun ulasan, hatur nuhun!',
     rate: 'Ongkos',
     later: 'Engké',
     laterA11y: 'Ngingetkeun kuring engké',

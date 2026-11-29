@@ -487,9 +487,9 @@ export const nn: TranslationSchema = {
     sectionsPopupView: 'Avsnitt/omsetjingar popup-visning',
     linguistics: 'Språkvitskap (omsetjingar)',
     showOriginal: 'Vis originalen (off — undertekstar er ikkje lasta)',
-    blurOriginal: 'Blur originalsegmentet (trekk for å avdekke)',
+    blurOriginal: 'Få det originale segmentet til å verta uskarpt (trekk for å visa det)',
     interactiveTranslation: 'Interaktive omsetjingar (reduserer ytelse)',
-    blurTranslation: 'Blur oversettinga av segmentet (trekk for å avdekke)'
+    blurTranslation: 'La segmentet verta uskarpt (trekk for å visa det)'
   },
   protectedLayout: {
     profile: 'Hjem',
@@ -728,10 +728,10 @@ export const nn: TranslationSchema = {
       introLearningLanguage: 'Ta og vel det språket du lærer: Det vert undertekstar og ord i det.',
       introTranslationLanguage: 'Ta og vel eit språk for å vise omsetjingar.',
       tokTopBar: 'Den øvste grensa:\nframdregningsbar — der du er i dekk (trekk for å hoppa til eit ord);\n▼ — filter, søk og sortering.',
-      tokBottomBar: 'Nedre rekkje:\n🔁 — ord autoplay;\nSpråkkode 🔊 — snakka omsetjinga / originalet;\n▶️ — gå til kjelda (om noko);\n💬 — Tatoeba døme\n📚 — andre brukar av ordet;\n⛶ / ↕️ — skiftar rulling;\n↩️ — Den siste handlinga mi gjekk tilbake.',
+      tokBottomBar: 'Nedre rekkje:\n🔁 — automatisk avspeling av ord;\nSpråkkode 🔊 — snakka omsetjinga / originalet;\n▶️ — gå til kjelda (om noko);\n💬 — Tatoeba døme\n📚 — andre brukar av ordet;\n⛶ / ↕️ — skiftar rulling;\n↩️ — Den siste handlinga mi gjekk tilbake.',
       bookHeaderButtons: 'Hovudknappar:\n文A — omsetja boka;\n⬍ — automatisk rulle til lesestad;\n⚙️ — lesingsinnstillingar.',
-      bookSentenceActions: 'Setningsknappar:\ntranslation — viser setninga som er omsett\nlyd — høyr setninga.',
-      bookCreateImport: 'Legg til din eigen bok:\nCreate book — paste eller skriv teksta sjølv;\nOpplast frå enhet — ein bokfil frå telefonen din.',
+      bookSentenceActions: 'Setningsknappar:\nOversettelse — viser omsetjinga av setninga\nlyd — høyr setninga.',
+      bookCreateImport: 'Legg til din eigen bok:\nLaga ein bok — paste inn teksta eller skriv den sjølv;\nOpplast frå enhet — ein bokfil frå telefonen din.',
       sheetTopControls: 'Øverst på laken:\nhandtak — trekk for å endra høgda;\nfaner — omsetjingsmaskin\n📄 — omsetjing med eller utan kontekst.',
       overlayControlsRow: 'Undertekstknappar:\n⠿ — flytta panelet\n⇱ — opnar i appen\n↻ — prøv på nytt (når det er ein feil)\n⬍ — gjenopprett automatisk rulle\n↗ — korleis ein deler videoar\n✕ — nær\nStangen i midten — endrar høgda.',
       overlayScrollThresholds: '↓ — der den aktive linja stoppar når du rullar.\n↑ — når vi startar på talet\nTrekk begge opp og ned; tryk — på innstillingar.'

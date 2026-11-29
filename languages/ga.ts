@@ -484,12 +484,12 @@ export const ga: TranslationSchema = {
       }
     },
     subtitleBookView: 'Fo-scríbhinní/amharc leabhair',
-    sectionsPopupView: 'Rannpháirtí / léargas popup aistriúcháin',
+    sectionsPopupView: 'Ranna agus aistriúchán i bhfuinneog pop-up',
     linguistics: 'Teangeolaíocht (aistrithe)',
     showOriginal: 'Taispeáin an bunaidh (ní chuirtear fo-theangacha — amach)',
-    blurOriginal: 'Blur an chuid bunaidh (cliceáil chun é a nochtadh)',
+    blurOriginal: 'Clúdaigh an rannán bunaidh faoi bhfolach (cliceáil air chun é a thaispeáint)',
     interactiveTranslation: 'Aistriúchán idirghníomhach (a laghdaíonn feidhmíocht)',
-    blurTranslation: 'Blur an t-aistriúchán codanna (taibhiú chun a nochtadh)'
+    blurTranslation: 'An t-aistriúchán codanna a mhacasamhlú (cliceáil chun é a nochtadh)'
   },
   protectedLayout: {
     profile: 'Baile',
@@ -600,8 +600,8 @@ export const ga: TranslationSchema = {
     superKnow: 'Foclóir a fhios',
     skip: 'SKIP',
     study: 'Teachtaireacht STUDY',
-    nudgeSide: '← Swipe ar chlé: focal a fhoghlaim',
-    nudgeUp: '↑ Swipe suas: an chéad fhocal eile'
+    nudgeSide: '← Sliotáil do mhéar ar chlé: focal a fhoghlaim',
+    nudgeUp: '↑ Gluais suas: an chéad fhocal eile'
   },
   hint: {
     chooseLangOriginal: 'Cliceáil anseo chun teanga foghlama a roghnú',
@@ -728,12 +728,12 @@ export const ga: TranslationSchema = {
       introLearningLanguage: 'Cliceáil agus roghnaigh an teanga atá á fhoghlaim agat: beidh fo-scríbhinní agus focail ann.',
       introTranslationLanguage: 'Tap agus roghnaigh an teanga le haistriúcháin a thaispeáint.',
       tokTopBar: 'Bar uachtarach:\nbarra dul chun cinn — áit a bhfuil tú sa deic (cliceáil chun léim chuig focal);\n▼ — scagairí, cuardach agus rangú.',
-      tokBottomBar: 'Bar thíos:\n🔁 — autoplay focal;\ncód teanga 🔊 — an t-aistriúchán / an bunaidh a labhairt;\n▶️ — téigh go dtí an foinse (más ann);\n💬 — Tatoeba samplaí;\n📚 — úsáidí eile an fhocail;\n⛶ / ↕️ — athrú scrollaithe;\n↩️ — an gníomh deireanach a chur ar ceal.',
+      tokBottomBar: 'Bar thíos:\n🔁 — athsheinm de na focail go huathoibríoch;\ncód teanga 🔊 — an t-aistriúchán / an bunaidh a labhairt;\n▶️ — téigh go dtí an foinse (más ann);\n💬 — Tatoeba samplaí;\n📚 — úsáidí eile an fhocail;\n⛶ / ↕️ — athrú scrollaithe;\n↩️ — an gníomh deireanach a chur ar ceal.',
       bookHeaderButtons: 'Cnaipí ceannteideal:\n文A — an leabhar a aistriú;\n⬍ — scrollaigh go huathoibríoch chuig do sheasamh léitheoireachta;\n⚙️ — socruithe léitheoireachta.',
       bookSentenceActions: 'Cnaipí abairt:\naistriúchán — an t-aistriúchán abairt a thaispeáint;\n— éisteacht leis an abairt.',
       bookCreateImport: 'Cuir do leabhar féin leis:\nleabhar — a chruthú nó an téacs a scríobh tú féin;\nÍoslódáil ó gléas — comhad leabhar ó do ghuthán.',
       sheetTopControls: 'Ar bharr na bileoga:\ntarraingt láimhseáil — chun an airde a athrú;\ncluaisíní — innill aistriúcháin;\n📄 — aistriúchán le comhthéacs nó gan.',
-      overlayControlsRow: 'Cnaipí painéal fo-theanga:\n⠿ — gluaiseacht an painéal\n⇱ — oscailte san aip\n↻ — athdhéanamh (nuair a bhíonn earráid ann)\n⬍ — auto-scroll a athbhunú\n↗ — conas físeán a roinnt\n✕ — dlúth\nAthraíonn an barra sa lár — an airde.',
+      overlayControlsRow: 'Cnaipí painéal fo-theanga:\n⠿ — gluaiseacht an painéal\n⇱ — oscailte san aip\n↻ — athdhéanamh (nuair a bhíonn earráid ann)\n⬍ — scrollaíocht uathoibríoch a chasadh ar ais\n↗ — conas físeán a roinnt\n✕ — dlúth\nAthraíonn an barra sa lár — an airde.',
       overlayScrollThresholds: '↓ — áit a stopann an líne ghníomhach nuair a scrollaítear.\n↑ — nuair a thosaíonn an líne ag scrollaíocht ina háit.\nTarraing an dá cheann suas agus síos; cliceáil ar — socruithe.'
     }
   },

@@ -484,12 +484,12 @@ export const da: TranslationSchema = {
       }
     },
     subtitleBookView: 'Undertekster/bogvisning',
-    sectionsPopupView: 'Afsnit/oversættelse popup-visning',
+    sectionsPopupView: 'Sektioner og oversættelse i et pop-up-vindue',
     linguistics: 'Lingvistik (oversættelser)',
     showOriginal: 'Vis original (off — undertekster er ikke indlæst)',
-    blurOriginal: 'Blur det oprindelige segment (træk på for at afsløre)',
+    blurOriginal: 'Gør det oprindelige segment sløret (træk på for at vise det)',
     interactiveTranslation: 'Interaktiv oversættelse (reducerer ydeevnen)',
-    blurTranslation: 'Blur segment oversættelse (træk for at afsløre)'
+    blurTranslation: 'Gør segment oversættelse sløret (træk på for at vise det)'
   },
   protectedLayout: {
     profile: 'Hjem',
@@ -600,8 +600,8 @@ export const da: TranslationSchema = {
     superKnow: 'Ordbog KENDER',
     skip: 'SPRING OVER',
     study: 'Ordbog LÆR',
-    nudgeSide: '← Swipe til venstre: ord at lære',
-    nudgeUp: '↑ Swipe op: næste ord'
+    nudgeSide: '← Flyt til venstre: ord at lære',
+    nudgeUp: '↑ Flyt op: næste ord'
   },
   hint: {
     chooseLangOriginal: 'Tryk her for at vælge sproget, du lærer',
@@ -728,10 +728,10 @@ export const da: TranslationSchema = {
       introLearningLanguage: 'Tryk på og vælg det sprog, du lærer: der vil være undertekster og ord i det.',
       introTranslationLanguage: 'Tryk på og vælg det sprog, hvor oversættelserne skal vises.',
       tokTopBar: 'Øverste streg:\nfremdriftslinje — hvor du befinder dig i kortet (træk for at springe til et ord)\n▼ — filtre, søgning og sortering.',
-      tokBottomBar: 'Bottom bar:\n🔁 — ord autoplay;\nsprogkode 🔊 — tale oversættelsen / originalen;\n▶️ — gå til kilden (hvis nogen);\n💬 — Tatoeba eksempler;\n📚 — andre anvendelser af ordet\n⛶ / ↕️ — skifter scrolling;\n↩️ — fortryde den sidste handling.',
+      tokBottomBar: 'Nederste streg:\n🔁 — automatisk afspilning af ord;\nsprogkode 🔊 — tale oversættelsen / originalen;\n▶️ — gå til kilden (hvis nogen);\n💬 — Tatoeba eksempler;\n📚 — andre anvendelser af ordet\n⛶ / ↕️ — ændre rulletilstand;\n↩️ — fortryde den sidste handling.',
       bookHeaderButtons: 'Overskriftsknapper:\n文A — oversætte bogen;\n⬍ — automatisk rulle til din læseposition;\n⚙️ — aflæsning indstillinger.',
       bookSentenceActions: 'Sætningsknapper:\noversættelse — viser sætningens oversættelse\n—hør på sætningen',
-      bookCreateImport: 'Tilføj din egen bog:\nOprette bog — indsætte eller skrive teksten selv;\nUpload fra enhed — en bogfil fra din telefon.',
+      bookCreateImport: 'Tilføj din egen bog:\nOprette bog — indsætte eller skrive teksten selv;\nLade fra enheden — en bogfil fra din telefon.',
       sheetTopControls: 'Øverst på ark:\nhåndtag — trækker for at ændre højden\nfaner — oversættelsesmaskine\n📄 — oversættelse med eller uden kontekst.',
       overlayControlsRow: 'Undertekstknapper:\n⠿ — flytte panelet\n⇱ — åbnet i appen\n↻ — genprøve (når der er en fejl)\n⬍ — genindsætte automatisk rulle\n↗ — hvordan man deler en video\n✕ — tæt\nStangen i midten — ændrer højden.',
       overlayScrollThresholds: '↓ — hvor den aktive linje stopper, når man ruller.\n↑ — når linjen begynder at rulle på plads.\nTræk begge op og ned; tryk på — indstillinger.'

@@ -731,7 +731,7 @@ export const fo: TranslationSchema = {
       tokBottomBar: 'Niðaru røð:\n🔁 — sjálvvirkandi at spæla orð;\nmálkód 🔊 — tosa umsetingina/originalið;\n▶️ — fara til keldu (um hon er til staðar);\n💬 — Tatoeba dømi;\n📚 — aðrar nýtslur av orðinum;\n⛶ / ↕️ — broyting í rulling;\n↩️ — avtaka seinastu tilgongdina.',
       bookHeaderButtons: 'Høvðuknappir:\n文A — týða bókina;\n⬍ — skrolla sjálvvirkandi til tína lestrarstøðu\n⚙️ — upplesturstillingar.',
       bookSentenceActions: 'Setningarknøppur:\ntýðing — vísa setningar týðing;\nljóð — lurta eftir setninginum.',
-      bookCreateImport: 'Legg til tína egnu bók:\nSkapa bók — ella skriva tekstin sjálv/ur\nUpload frá skipanini — eina bókafílu frá fartelefonini.',
+      bookCreateImport: 'Legg til tína egnu bók:\nSkapa bók — ella skriva tekstin sjálv/ur\nLadda frá skipanini — eina bókfílu frá fartelefonini.',
       sheetTopControls: 'Yvirst á bløðini:\nhandli — drag fyri at broyta hæddina;\ntabs — umsetingarmaskinur\n📄 — týðing við ella uttan samanhang.',
       overlayControlsRow: 'Undirskriftarpanel- knappir:\n⠿ — flyta panelið\n⇱ — opin í appini\n↻ — royn aftur (tá ið ein feilur er)\n⬍ — endurnýggja sjálvvirkandi rulling\n↗ — hvussu ein deilir video\n✕ — nærri\nBarrin í miðjuni — broytir hæddina.',
       overlayScrollThresholds: '↓ — har virkna linjan steðgar, tá ið skrollað verður.\n↑ — tá ið linjan byrjar at skrolla inn á pláss.\nTrýst bæði upp og niður; trýst á — innstillingar.'
@@ -3565,8 +3565,8 @@ export const fo: TranslationSchema = {
     settings: {
       title: 'Anonyma greining',
       body: 'Um tú hevur givið loyvi til tað, sendir appin anonymar hagtøl til Google Firebase: land, mál, tær skermar, tú letur upp, tíð, tú brúkar á teimum, og feilir ella niðurstøður. Tekstir við orðum og setningum, video og persónsupplýsingar verða ikki sendir. Sløkkið knøttin niðanfyri, og sendingin steðgar. Uppgávur, sum longu eru sendar, verða verandi á Google.',
-      toggle: 'Send anonymar hagtøl',
-      toggleA11y: 'Send anonymar hagtøl'
+      toggle: 'At senda anonymar hagtøl',
+      toggleA11y: 'At senda anonymar hagtøl'
     }
   },
   translateEnginesPage: {

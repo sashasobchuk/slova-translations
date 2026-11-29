@@ -484,7 +484,7 @@ export const sl: TranslationSchema = {
       }
     },
     subtitleBookView: 'Podnapisi/izgled knjige',
-    sectionsPopupView: 'Razdelek/prevod popup prikaz',
+    sectionsPopupView: 'Razdelek in prevod v pojavnem oknu',
     linguistics: 'Jezikoslovje (prevajanja)',
     showOriginal: 'Prikaži izvirnik (izključeni — podnapisi niso naloženi)',
     blurOriginal: 'Nejasen originalni segment (tapnite, da ga razkrijete)',

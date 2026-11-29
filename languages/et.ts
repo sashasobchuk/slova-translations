@@ -484,7 +484,7 @@ export const et: TranslationSchema = {
       }
     },
     subtitleBookView: 'Pealkirjad/raamatu vaade',
-    sectionsPopupView: 'Lõiked / tõlke popup-nägemus',
+    sectionsPopupView: 'Osad ja tõlge pop-up aknas',
     linguistics: 'Keeleteadus (tõlked)',
     showOriginal: 'Näita originaali (välja — subtiitrid ei ole laaditud)',
     blurOriginal: 'Pealkirjeldus:',

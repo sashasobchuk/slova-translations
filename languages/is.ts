@@ -484,12 +484,12 @@ export const is: TranslationSchema = {
       }
     },
     subtitleBookView: 'Undirtitlar/bók sýn',
-    sectionsPopupView: 'Þættir/þýðing popup sýn',
+    sectionsPopupView: 'Hluta og þýðingu í sprettiglugga',
     linguistics: 'Málfræði (þýðingar)',
     showOriginal: 'Sýna upprunalega (af — textar eru ekki hlaðnir)',
     blurOriginal: 'Óljós upphaflega hluti (smelltu til að sýna)',
     interactiveTranslation: 'Samvirk þýðing (dregur úr árangri)',
-    blurTranslation: 'Blur þýðingu hluta (smelltu á til að sýna)'
+    blurTranslation: 'Gerðu þýðingu hluta óskýr (smelltu á til að sýna það)'
   },
   protectedLayout: {
     profile: 'Heimilið',
@@ -734,7 +734,7 @@ export const is: TranslationSchema = {
       bookCreateImport: 'Bæta við eigin bók:\nBúa bók — líma eða skrifa texta sjálfur;\nHlaða upp bóka skrá frá símanum þínum frá tækinu —.',
       sheetTopControls: 'Efst á blaðinu:\nhandfangið — draga til að breyta hæð;\nflipar — þýðingarvél;\n📄 — þýðing með eða án samhengi.',
       overlayControlsRow: 'Smellur á textaborði:\n⠿ — færa panelið\n⇱ — opinn í appinu\n↻ — Reyndu aftur (þegar það er mistök)\n⬍ — endurreisa sjálfvirka rúllu\n↗ — hvernig á að deila myndbandi\n✕ — nálægt\nStangurinn í miðjunni — breytir hæðinni.',
-      overlayScrollThresholds: '↓ — þar sem virk lína stoppar þegar skrollað er.\n↑ — þegar lína byrjar að skrolla á staðinn.\nDragðu bæði upp og niður; smelltu á — stillingar.'
+      overlayScrollThresholds: '↓ — þar sem virk lína stoppar þegar skrollað er.\n↑ — þegar lína byrjar að skrolla á staðinn.\nFærðu báða upp og niður, snertu — stillingar.'
     }
   },
   swiper: {

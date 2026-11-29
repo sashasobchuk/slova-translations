@@ -484,7 +484,7 @@ export const mg: TranslationSchema = {
       }
     },
     subtitleBookView: 'Fanehoana dikanteny/boky',
-    sectionsPopupView: 'Fizarana / fandikan-teny popup fomba fijery',
+    sectionsPopupView: 'Fizarana sy ny fandikan-teny ao amin\'ny pop-up varavarankely',
     linguistics: 'Fiteny (fandikan-teny)',
     showOriginal: 'Asehoy ny tany am-boalohany (tsy misy dikanteny —)',
     blurOriginal: 'Afeno ny sombiny tany am-boalohany (tsindrio raha hanambara)',
@@ -600,8 +600,8 @@ export const mg: TranslationSchema = {
     superKnow: 'Diksionera FANTATRA',
     skip: 'SKIP',
     study: 'FAMPIANARANA ny rakibolana',
-    nudgeSide: '← Swipe ankavia: teny hianarana',
-    nudgeUp: '↑ Swipe up: teny manaraka'
+    nudgeSide: '← Alefaso miankavia ny rantsan-tànanao: teny ianarana',
+    nudgeUp: '↑ Alefaso ny rantsan-tànanao: teny manaraka'
   },
   hint: {
     chooseLangOriginal: 'Tsindrio eto raha hisafidy ny fiteny ianarana',
@@ -728,13 +728,13 @@ export const mg: TranslationSchema = {
       introLearningLanguage: 'Tsindrio ary safidio ny fiteny ianaranao: ho hita ao ny dikanteny sy ny teny.',
       introTranslationLanguage: 'Tsindrio ary safidio ny fiteny hanehoana ny dikanteny.',
       tokTopBar: 'Fitaovana ambony:\nbara fandrosoana — izay misy anao eo amin\'ny tokotanin-tsambo (tsindrio raha hitsambikina amin\'ny teny);\n▼ — sivana, fikarohana sy fanasokajiana.',
-      tokBottomBar: 'Farany ambany:\n🔁 — teny mandeha ho azy;\nfehezan-teny fiteny 🔊 — miteny ny dikanteny / tany am-boalohany;\n▶️ — mandeha any amin\'ny loharano (raha misy);\n💬 — Tatoeba ohatra;\n📚 — fampiasana hafa ny teny;\n⛶ / ↕️ — fifindran\'ny switch;\n↩️ — avereno ny hetsika farany.',
+      tokBottomBar: 'Farany ambany:\n🔁 — teny mandeha ho azy;\nfehezan-teny fiteny 🔊 — miteny ny dikanteny / tany am-boalohany;\n▶️ — mandeha any amin\'ny loharano (raha misy);\n💬 — Tatoeba ohatra;\n📚 — fampiasana hafa ny teny;\n⛶ / ↕️ — hanova ny fomba mivezivezy;\n↩️ — avereno ny hetsika farany.',
       bookHeaderButtons: 'Bokotra lohateny:\n文A — handika ny boky;\n⬍ — mandeha ho azy mankany amin\'ny toerana famakiana;\n⚙️ — ny toerana famakiana.',
       bookSentenceActions: 'Bokotra fehezanteny:\nfandikan-teny — mampiseho ny fandikan-teny fehezanteny;\nfeo — henoy ny fehezanteny.',
       bookCreateImport: 'Ampio ny bokinao manokana:\nMamorona boky — mametaka na manoratra ny lahatsoratra ny tenanao;\nAmpidiro avy amin\'ny fitaovana — ny rakitra boky avy amin\'ny findainao.',
       sheetTopControls: 'Ambonin\'ny taratasy:\nmitantana — hisintona hanova ny haavony;\ntabs — fitaovana fandikan-teny;\n📄 — fandikan-teny miaraka na tsy misy teny manodidina.',
       overlayControlsRow: 'Bokotra amin\'ny takelaka misy dikanteny:\n⠿ — mihetsika ny tontonana\n⇱ — misokatra ao amin\'ny app\n↻ — andramo indray (rehefa misy fahadisoana)\n⬍ — mamerina ny fihodinana mandeha ho azy\n↗ — ny fomba hizarana lahatsary\n✕ — akaiky\nManova ny haavony ny bara eo afovoany —.',
-      overlayScrollThresholds: '↓ — izay hijanonan\'ny tsipika mavitrika rehefa mivezivezy.\n↑ — rehefa manomboka mihetsika eo amin\'ny toerany ny tsipika.\nSoraty miakatra sy midina izy roa; tsindrio — fikirana.'
+      overlayScrollThresholds: '↓ — izay hijanonan\'ny tsipika mavitrika rehefa mivezivezy.\n↑ — rehefa manomboka mihetsika eo amin\'ny toerany ny tsipika.\nAlefaso miakatra sy midina izy roa; tsindrio — fikirana.'
     }
   },
   swiper: {
@@ -3560,7 +3560,7 @@ export const mg: TranslationSchema = {
       accept: 'Avelao',
       acceptA11y: 'Avelao ny fandalinana',
       decline: 'Tsy izao',
-      declineA11y: 'Aza avela ny analytics'
+      declineA11y: 'Aza avela ny fanangonana antontan\'isa'
     },
     settings: {
       title: 'Fanadihadiana tsy mitonona anarana',

@@ -489,7 +489,7 @@ export const ast: TranslationSchema = {
     showOriginal: 'Espectáculu orixinal (los subtítulos de — nun se cargaron)',
     blurOriginal: 'Enfoque\'l segmentu orixinal (tape pa revelar)',
     interactiveTranslation: 'La traducción interactiva (reduz el rendimientu)',
-    blurTranslation: 'Blur la traducción del segmentu (tape pa revelar)'
+    blurTranslation: 'Fai que la traducción del segmentu seya borrosa (tape pa amosala)'
   },
   protectedLayout: {
     profile: 'Na casa',
@@ -601,7 +601,7 @@ export const ast: TranslationSchema = {
     skip: 'Ye un SKIP',
     study: 'Estudiu del diccionariu',
     nudgeSide: '← Deslizar a la izquierda: palabra a aprender',
-    nudgeUp: '↑ Swipe up: siguiente palabra'
+    nudgeUp: '↑ Deslizar el dedo: la siguiente palabra'
   },
   hint: {
     chooseLangOriginal: 'Toque aquí pa escoyer el idioma d\'aprendizaxe',

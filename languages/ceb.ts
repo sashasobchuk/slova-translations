@@ -483,8 +483,8 @@ export const ceb: TranslationSchema = {
         boxShadow: 'Ang landong (Box-shadow)'
       }
     },
-    subtitleBookView: 'Subtitles/book view',
-    sectionsPopupView: 'Mga seksyon/paghubad popup view',
+    subtitleBookView: 'Pagtan-aw sa mga subtitle ug mga libro',
+    sectionsPopupView: 'Mga seksyon ug hubad sa usa ka pop-up nga bintana',
     linguistics: 'Linguistika (paghubad)',
     showOriginal: 'Ipakita ang orihinal (off — mga subtitle wala ma-load)',
     blurOriginal: 'I-blur ang orihinal nga segmento (tap aron ipakita)',
@@ -600,8 +600,8 @@ export const ceb: TranslationSchema = {
     superKnow: 'Diksiyonaryo',
     skip: 'SKIP',
     study: 'Pagtuon sa Diksiyonaryo',
-    nudgeSide: '← Pag-swipe sa wala: pulong sa pagkat-on',
-    nudgeUp: '↑ Pag-swipe: sunod nga pulong'
+    nudgeSide: '← Pagbalhin sa wala: pulong aron makakat-on',
+    nudgeUp: '↑ Pagbalhin: sunod nga pulong'
   },
   hint: {
     chooseLangOriginal: 'Pag-tap dinhi aron sa pagpili sa pinulongan sa pagkat-on',
@@ -728,13 +728,13 @@ export const ceb: TranslationSchema = {
       introLearningLanguage: 'I-tap ug pilia ang pinulongan nga imong gitun-an: ang mga subtitle ug mga pulong makita diha niini.',
       introTranslationLanguage: 'I-tap ug pilia ang pinulongan aron ipakita ang mga hubad.',
       tokTopBar: 'Labing taas nga bar:\npag-uswag bar — diin ikaw anaa sa deck (tap aron sa paglukso ngadto sa usa ka pulong);\n▼ — mga filter, pagpangita ug pag-ilis.',
-      tokBottomBar: 'Ibabaw nga bar:\n🔁 — word autoplay;\nkodigo sa pinulongan 🔊 — mosulti sa hubad / orihinal;\n▶️ — moadto sa tinubdan (kon adunay);\n💬 — Tatoeba mga pananglitan;\n📚 — ubang paggamit sa pulong;\n⛶ / ↕️ — pag-scroll sa switch;\n↩️ — balikon ang kataposang aksiyon.',
+      tokBottomBar: 'Ibabaw nga bar:\n🔁 — awtomatikong magpatokar ug mga pulong;\nkodigo sa pinulongan 🔊 — mosulti sa hubad / orihinal;\n▶️ — moadto sa tinubdan (kon adunay);\n💬 — Tatoeba mga pananglitan;\n📚 — ubang paggamit sa pulong;\n⛶ / ↕️ — pag-scroll sa switch;\n↩️ — balikon ang kataposang aksiyon.',
       bookHeaderButtons: 'Mga buton sa ulohan:\n文A — hubaron ang libro;\n⬍ — awtomatikong pag-scroll ngadto sa imong posisyon sa pagbasa;\n⚙️ — mga setting sa pagbasa.',
       bookSentenceActions: 'Mga butones sa mga pulong:\npaghubad — ipakita ang pulong nga hubad;\n— paminaw sa sentensiya.',
-      bookCreateImport: 'Idugang ang imong kaugalingong libro:\nPaghimo libro — pag-paste o pagsulat sa teksto sa imong kaugalingon;\nPag-upload gikan sa device — usa ka file sa libro gikan sa imong telepono.',
+      bookCreateImport: 'Idugang ang imong kaugalingong libro:\nPaghimo libro — pag-paste o pagsulat sa teksto sa imong kaugalingon;\nGikan sa telepono — usa ka file sa libro nga gitipigan sa imong telepono.',
       sheetTopControls: 'Sa ibabaw sa dahon:\nkuptanan — guyda aron usbon ang gitas-on;\nmga tab — engine sa paghubad;\n📄 — hubad uban o walay konteksto.',
-      overlayControlsRow: 'Mga buton sa subtitle panel:\n⠿ — pagbalhin sa panel\n⇱ — abli sa app\n↻ — pagsulay pag-usab (sa diha nga adunay usa ka sayop)\n⬍ — pagpahiuli sa auto-scroll\n↗ — unsaon pagpaambit sa usa ka video\n✕ — duol\nAng bar sa tunga-tunga — mag-usab sa gitas-on.',
-      overlayScrollThresholds: '↓ — diin ang aktibo nga linya mohunong sa pag-scroll.\n↑ — sa diha nga ang linya magsugod sa pag-scroll ngadto sa dapit.\nI-drag ang duha ngadto sa ibabaw ug sa ubos; i-tap — mga setting.'
+      overlayControlsRow: 'Mga buton sa subtitle panel:\n⠿ — pagbalhin sa panel\n⇱ — abli sa app\n↻ — pagsulay pag-usab (sa diha nga adunay usa ka sayop)\n⬍ — i-on ang awtomatikong pag-scroll balik\n↗ — unsaon pagpaambit sa usa ka video\n✕ — duol\nAng bar sa tunga-tunga — mag-usab sa gitas-on.',
+      overlayScrollThresholds: '↓ — diin ang aktibo nga linya mohunong sa pag-scroll.\n↑ — sa diha nga ang linya magsugod sa pag-scroll ngadto sa dapit.\nPagbalhin sa duha kanila sa ibabaw ug sa ubos; paghikap — setting.'
     }
   },
   swiper: {
@@ -761,7 +761,7 @@ export const ceb: TranslationSchema = {
       studyLabel: 'sa diksiyonaryo',
       nothingFoundTitle: 'Walay nakit-an',
       nothingFoundText: 'Walay mga kard nga katumbas sa kasamtangan nga mga filter',
-      noSubtitlesTitle: 'Kini nga video walay subtitles',
+      noSubtitlesTitle: 'Walay mga subtitle alang niini nga video',
       noSubtitlesText: 'Busa walay mga pulong gikan niini alang sa mga kard',
       bookNotFound: 'Ang libro wala makita — ablihi kini gikan sa listahan sa libro'
     }
@@ -2742,7 +2742,7 @@ export const ceb: TranslationSchema = {
       close: 'Sulod',
       hint: 'YouTube temporaryong naglimite sa mga hangyo gikan sa imong network. Pagpasa sa check  ang mga subtitle ma-load sa ilang kaugalingon.',
     },
-    originalOff: 'Subtitle orihinal mao ang off',
+    originalOff: 'Ang orihinal nga mga caption gi-off',
     enableOriginal: 'I-on',
     enableOriginalA11y: 'I-on ang orihinal nga subtitle',
     showTextA11y: 'Ipakita ang teksto'
@@ -3558,12 +3558,12 @@ export const ceb: TranslationSchema = {
       title: 'Pagtabang sa Pagpauswag Slova',
       body: 'Magtigom kami ug mga estadistika nga walay ngalan: unsang mga screen ang gibuksan, diin ang mga sayop nahitabo, unsang mga pinulongan ang gipili. Ang mga teksto sa mga pulong, mga video ug personal nga impormasyon wala kolektahi, ug walay advertising ang gigamit. Mahimo nimong usbon ang imong pagtugot sa ulahi.',
       accept: 'Pasagdi',
-      acceptA11y: 'Tugoti ang analytics',
+      acceptA11y: 'Tugoti ang pagkolekta sa mga estadistika',
       decline: 'Dili karon',
-      declineA11y: 'Ayaw tugoti ang analytics'
+      declineA11y: 'Ayaw tugoti ang pagkolekta sa mga estadistika'
     },
     settings: {
-      title: 'Anonymous analytics',
+      title: 'Dili-maila nga mga estadistika',
       body: 'Kon imong gitugotan kini, ang app magpadala sa dili-maila nga mga estadistika ngadto sa Google Firebase: nasod, mga pinulongan, ang mga screen nga imong gibuksan, panahon nga gigugol diha kanila, ug mga sayop o mga pag-crash. Ang mga teksto sa mga pulong ug mga pulong, mga video ug personal nga impormasyon dili ipadala. Patya ang switch sa ubos ug ang pagpadala mohunong. Data nga gipadala na magpabilin sa Google.',
       toggle: 'Ipadala ang dili-maila nga mga estadistika',
       toggleA11y: 'Ipadala ang dili-maila nga mga estadistika'
@@ -3583,8 +3583,8 @@ export const ceb: TranslationSchema = {
   },
   reviewCard: {
     title: 'Ang imong pagribyu makatabang sa Slova sa pag-uswag',
-    body: 'Slova gihimo sa usa ka developer gikan sa Ukraine. Kon ang app mapuslanon kanimo, ibilin ang usa ka rating ug pipila ka mga pulong sa app store — kini makatabang sa ubang mga estudyante sa pinulongan sa pagpangita niini. Kon nagbilin ka na ug komento, salamat!',
-    rate: 'Rate',
+    body: 'Slova giugmad sa usa ka tawo gikan sa Ukraine. Kon ang app mapuslanon kanimo, ibilin ang usa ka rating ug pipila ka mga pulong sa app store — kini makatabang sa ubang mga estudyante sa pinulongan sa pagpangita niini. Kon nagbilin ka na ug komento, salamat!',
+    rate: 'Sukod',
     later: 'Sa ulahi',
     laterA11y: 'Hinumdomi ako sa ulahi',
     never: 'Ayaw pagpakita pag-usab'

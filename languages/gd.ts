@@ -484,12 +484,12 @@ export const gd: TranslationSchema = {
       }
     },
     subtitleBookView: 'Fo-thiotalan/Sealladh leabhraichean',
-    sectionsPopupView: 'Earrannan / eadar-theangachadh sealladh popup',
+    sectionsPopupView: 'Earrannan agus eadar-theangachadh ann an uinneag pop-up',
     linguistics: 'Eòlas-cànain (eadar-theangachaidhean)',
     showOriginal: 'Sealltainn tùsail (a-mach — chan eil fo-thiotalan air an luchdachadh)',
-    blurOriginal: 'Blur an earrann tùsail (tapaich gus a nochdadh)',
+    blurOriginal: 'Dèan an earrann tùsail neo-shoilleir (buain gus a shealltainn)',
     interactiveTranslation: 'Eadar-theangachadh eadar-ghnìomhach (a \'lughdachadh coileanadh)',
-    blurTranslation: 'Blur an t-eadar-theangachadh earrann (tap gus a nochdadh)'
+    blurTranslation: 'Dèan eadar-theangachadh an earrann neo-shoilleir (tap gus a shealltainn)'
   },
   protectedLayout: {
     profile: 'Dachaigh',
@@ -600,8 +600,8 @@ export const gd: TranslationSchema = {
     superKnow: 'Faclair',
     skip: 'SKIP',
     study: 'Sgeulachd STUDY',
-    nudgeSide: '← Swipe left: facal ri ionnsachadh',
-    nudgeUp: '↑ Swipe suas: ath fhacal'
+    nudgeSide: '← Gluasad gu clì: facal ri ionnsachadh',
+    nudgeUp: '↑ Gluasad suas: ath fhacal'
   },
   hint: {
     chooseLangOriginal: 'Tap an seo gus cànan ionnsachaidh a thaghadh',
@@ -730,7 +730,7 @@ export const gd: TranslationSchema = {
       tokTopBar: 'Àrd-bhàr:\nbàr adhartas — far a bheil thu san deic (buain gus leum gu facal);\n▼ — criomagan, rannsachadh agus seòrsachadh.',
       tokBottomBar: 'Bàr ìosal:\n🔁 — fèin-ghluasad facal;\ncòd cànain 🔊 — bruidhinn an eadar-theangachadh / tùsail;\n▶️ — a \'dol chun stòr (ma tha);\n💬 — Tatoeba eisimpleirean;\n📚 — cleachdaidhean eile den fhacal;\n⛶ / ↕️ — atharrachadh scrollaidh;\n↩️ — cuir às don ghnìomh mu dheireadh.',
       bookHeaderButtons: 'Putanan ceann-cinn:\n文A — eadar-theangachadh an leabhair;\n⬍ — fèin-scrollaidh chun t-suidheachadh leughaidh agad;\n⚙️ — suidheachaidhean leughaidh.',
-      bookSentenceActions: 'Buttons abairt:\neadar-theangachadh — sealltainn eadar-theangachadh abairt;\nèisteachd — èisteachd ris an abairt.',
+      bookSentenceActions: 'Putanan abairt:\neadar-theangachadh — sealltainn eadar-theangachadh abairt;\nèisteachd — èisteachd ris an abairt.',
       bookCreateImport: 'Cuir an leabhar agad fhèin ris:\nCruthaich leabhar — cuir no sgrìobh an teacsa fhèin;\nLuchdaich suas bho inneal — faidhle leabhraichean bhon fhòn agad.',
       sheetTopControls: 'Uachdar na duilleige:\ntarraing — làimhseachadh gus an àirde atharrachadh;\ntabaichean — inneal eadar-theangachaidh;\n📄 — eadar-theangachadh le no às aonais co-theacsa.',
       overlayControlsRow: 'Puingean pannal fo-thiotalan:\n⠿ — gluais am pannal\n⇱ — fosgailte san app\n↻ — ath-fheuch (nuair a tha mearachd ann)\n⬍ — ath-thòiseachadh fèin-scrollaidh\n↗ — mar a roinn thu bhidio\n✕ — dlùth\nBidh am bàr sa mheadhan — ag atharrachadh an àirde.',

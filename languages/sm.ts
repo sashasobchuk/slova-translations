@@ -483,10 +483,10 @@ export const sm: TranslationSchema = {
         boxShadow: 'O le ata (Box-shadow)'
       }
     },
-    subtitleBookView: 'Subtitles/tusi vaaiga',
-    sectionsPopupView: 'Vaega / faaliliuga popup vaaiga',
+    subtitleBookView: 'Vaʻaiga o ulutala ma tusi',
+    sectionsPopupView: 'Vaega ma le faaliliuga i se faamalama oso ae',
     linguistics: 'Gagana (faaliliuga)',
-    showOriginal: 'Faaali atu uluai (ese — e le utaina subtitles)',
+    showOriginal: 'Faaali atu le uluai (faalēaogāina — e leʻi utaina le ulutala)',
     blurOriginal: 'Faʻapipiʻi le vaega muamua (paʻi e faʻaalia)',
     interactiveTranslation: 'Faaliliuga fesootai (faaitiitia faatinoga)',
     blurTranslation: 'Faʻapipiʻi le faʻaliliuga o vaega (paʻi e faʻaalia)'
@@ -600,8 +600,8 @@ export const sm: TranslationSchema = {
     superKnow: 'Upu Faamatala Upu MAI',
     skip: 'Faʻasalaga',
     study: 'Tusitusiga O LE TUSI PAIA',
-    nudgeSide: '← Swipe agavale: upu e aoao',
-    nudgeUp: '↑ Swipe up: isi upu'
+    nudgeSide: '← Faaseʻe lou tamatamaʻilima i le itu tauagavale: upu e aʻoaʻoina',
+    nudgeUp: '↑ Faaseʻe le tamatamaʻilima i luga: o le isi upu'
   },
   hint: {
     chooseLangOriginal: 'Kiliki iinei e filifili ai le gagana o loo aoaoina',
@@ -728,12 +728,12 @@ export const sm: TranslationSchema = {
       introLearningLanguage: 'Paʻi ma filifili le gagana o loo e aʻoaʻoina: o le a iai ulutala ma upu.',
       introTranslationLanguage: 'Paʻi ma filifili le gagana e faaali ai faaliliuga.',
       tokTopBar: 'Pa pito i luga:\nalualu i luma pa — o fea oei ai i le fata (taomi e oso i se upu);\n▼ — faamama, saʻili ma faavasega.',
-      tokBottomBar: 'Vaega pito i lalo:\n🔁 — upu autoplay;\ngagana code 🔊 — tautala i le faaliliuga / uluai;\n▶️ — alu i le puna (pe afai ei ai);\n💬 — Tatoeba faataitaiga;\n📚 — isi auala e faaaogā ai le upu;\n⛶ / ↕️ — fesuiaʻi fesuiaʻi;\n↩️ — faalēaogā le gaoioiga mulimuli.',
-      bookHeaderButtons: 'Faʻamau ulutala:\n文A — faaliliu le tusi;\n⬍ — auto-scroll i lou faitauga tulaga;\n⚙️ — faitauga faatulagaga.',
+      tokBottomBar: 'Vaega pito i lalo:\n🔁 — taina otometi o upu;\ngagana code 🔊 — tautala i le faaliliuga / uluai;\n▶️ — alu i le puna (pe afai ei ai);\n💬 — Tatoeba faataitaiga;\n📚 — isi auala e faaaogā ai le upu;\n⛶ / ↕️ — fesuiaʻi fesuiaʻi;\n↩️ — faalēaogā le gaoioiga mulimuli.',
+      bookHeaderButtons: 'Faʻamau ulutala:\n文A — faaliliu le tusi;\n⬍ — faaseʻe otometi i le nofoaga o loo e faitauina;\n⚙️ — faitauga faatulagaga.',
       bookSentenceActions: 'Faʻamau o fuaiupu:\nfaaliliuga — faaali atu le faaliliuga fuaiupu;\n— faalogologo i le fuaiupu.',
       bookCreateImport: 'Faaopoopo lau lava tusi:\nFausia le tusi — faapipii pe tusi le tusitusiga oe lava;\nFaʻapipiʻi mai le masini — se faila tusi mai lau telefoni.',
       sheetTopControls: 'Luga o le pepa:\nuu — toso e suia ai le maualuga;\ntabs — masini faaliliu;\n📄 — faaliliuga e iai pe leai foʻi se mataupu.',
-      overlayControlsRow: 'Faʻamau o le vaega o faʻamatalaga:\n⠿ — siitia le vaega\n⇱ — tatala i le app\n↻ — toe taumafai (pe afai ei ai se mea sese)\n⬍ — toe faʻafoʻi le auto-scroll\n↗ — auala e faasoa ai se vitio\n✕ — latalata\nO le pa i le ogatotonu — e suia ai le maualuga.',
+      overlayControlsRow: 'Faʻamau o le vaega o faʻamatalaga:\n⠿ — siitia le vaega\n⇱ — tatala i le app\n↻ — toe taumafai (pe afai ei ai se mea sese)\n⬍ — toe foʻi i le viliina otometi\n↗ — auala e faasoa ai se vitio\n✕ — latalata\nO le pa i le ogatotonu — e suia ai le maualuga.',
       overlayScrollThresholds: '↓ — i le mea e muta ai le laina o loo galue ai pe a viliina.\n↑ — pe a amata ona faaseʻe le laina i lona tulaga.\nToso uma i luga ma lalo; oomi — faatulagaga.'
     }
   },
@@ -2742,7 +2742,7 @@ export const sm: TranslationSchema = {
       close: 'Tapunia',
       hint: 'YouTube ua faatapulaa mo se taimi le tumau talosaga mai lau fesootaiga. Pasia le siaki  o le a utaina e le subtitles i latou lava.',
     },
-    originalOff: 'Subtitle uluai o ese',
+    originalOff: 'O le uluai ulutala ua liliu ese',
     enableOriginal: 'Liliu i luga',
     enableOriginalA11y: 'Liliu i luga o ulutala uluai',
     showTextA11y: 'Faaali atu tusitusiga'
@@ -3560,7 +3560,7 @@ export const sm: TranslationSchema = {
       accept: 'Faataga',
       acceptA11y: 'Faʻatagaina suʻesuʻega',
       decline: 'E lē o le taimi lenei',
-      declineA11y: 'Aua le faatagaina analytics'
+      declineA11y: 'Aua le faatagaina le aoina o fuainumera'
     },
     settings: {
       title: 'Suʻesuʻega e lē faailoaina igoa',

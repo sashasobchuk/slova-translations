@@ -484,7 +484,7 @@ export const zu: TranslationSchema = {
       }
     },
     subtitleBookView: 'Izihlokwana/ukubukwa kwencwadi',
-    sectionsPopupView: 'Izigaba / ukuhumusha popup view',
+    sectionsPopupView: 'Izigaba nokuhumusha ewindini pop-up',
     linguistics: 'Izilimi (ukuhumusha)',
     showOriginal: 'Bonisa okwangempela (off — imibhalo engezansi ayilayiswanga)',
     blurOriginal: 'Sula ingxenye yokuqala (thinta ukuze uveze)',

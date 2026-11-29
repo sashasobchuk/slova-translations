@@ -484,12 +484,12 @@ export const id: TranslationSchema = {
       }
     },
     subtitleBookView: 'Subtitle/tampilan buku',
-    sectionsPopupView: 'Bagian / tampilan terjemahan popup',
+    sectionsPopupView: 'Bagian dan terjemahan di jendela pop-up',
     linguistics: 'Linguistik (terjemahan)',
     showOriginal: 'Tampilkan asli (off — subtitle tidak dimuat)',
-    blurOriginal: 'Blur segmen asli (tutup untuk mengungkapkan)',
+    blurOriginal: 'Buat segmen asli kabur (tutup untuk menampilkannya)',
     interactiveTranslation: 'Terjemahan interaktif (mengurangi kinerja)',
-    blurTranslation: 'Blur terjemahan segmen (tutup untuk mengungkapkan)'
+    blurTranslation: 'Buat terjemahan segmen kabur (tutup untuk menampilkannya)'
   },
   protectedLayout: {
     profile: 'Beranda',
@@ -728,12 +728,12 @@ export const id: TranslationSchema = {
       introLearningLanguage: 'Ketuk dan pilih bahasa yang Anda pelajari: subtitle dan kata-kata akan ada di dalamnya.',
       introTranslationLanguage: 'Ketuk dan pilih bahasa untuk menampilkan terjemahan.',
       tokTopBar: 'Bar atas:\nbilah progres — di mana Anda berada di dek (ketuk untuk melompat ke kata);\n▼ — filter, mencari dan menyortir.',
-      tokBottomBar: 'Bar bawah:\n🔁 — kata autoplay;\nkode bahasa 🔊 — berbicara terjemahan / asli;\n▶️ — pergi ke sumber (jika ada);\n💬 — Tatoeba contoh;\n📚 — penggunaan lain dari kata;\n⛶ / ↕️ — menyalakan saklar;\n↩️ — membatalkan tindakan terakhir.',
-      bookHeaderButtons: 'Tombol header:\n文A — menerjemahkan buku;\n⬍ — auto-scroll ke posisi membaca Anda;\n⚙️ — pengaturan membaca.',
+      tokBottomBar: 'Bar bawah:\n🔁 — pemutaran otomatis kata-kata;\nkode bahasa 🔊 — berbicara terjemahan / asli;\n▶️ — pergi ke sumber (jika ada);\n💬 — Tatoeba contoh;\n📚 — penggunaan lain dari kata;\n⛶ / ↕️ — menyalakan saklar;\n↩️ — membatalkan tindakan terakhir.',
+      bookHeaderButtons: 'Tombol di atas:\n文A — menerjemahkan buku;\n⬍ — menggulir secara otomatis ke tempat di mana Anda membaca;\n⚙️ — pengaturan membaca.',
       bookSentenceActions: 'Tombol kalimat:\nterjemahan — menunjukkan terjemahan kalimat;\naudio — mendengarkan kalimat.',
-      bookCreateImport: 'Tambahkan buku Anda sendiri:\nBuat buku — paste atau tulis sendiri teksnya;\nUpload dari perangkat — file buku dari ponsel Anda.',
+      bookCreateImport: 'Tambahkan buku Anda sendiri:\nMembuat buku — menempelkan teks atau menulis sendiri;\nMuat dari perangkat — file buku dari ponsel Anda.',
       sheetTopControls: 'Bagian atas lembaran:\npegangan — seret untuk mengubah tinggi;\ntab — mesin terjemahan;\n📄 — terjemahan dengan atau tanpa konteks.',
-      overlayControlsRow: 'Tombol panel subtitle:\n⠿ — pindah panel\n⇱ — terbuka di aplikasi\n↻ — Ulangi (jika ada kesalahan)\n⬍ — mengembalikan auto-scroll\n↗ — cara berbagi video\n✕ — dekat\nBar di tengah — mengubah ketinggian.',
+      overlayControlsRow: 'Tombol panel subtitle:\n⠿ — pindah panel\n⇱ — terbuka di aplikasi\n↻ — Ulangi (jika ada kesalahan)\n⬍ — mengaktifkan scrolling otomatis kembali\n↗ — cara berbagi video\n✕ — dekat\nBar di tengah — mengubah ketinggian.',
       overlayScrollThresholds: '↓ — di mana baris aktif berhenti saat bergulir.\n↑ — ketika garis mulai menggulir ke tempatnya.\nSeret keduanya ke atas dan ke bawah; ketuk — pengaturan.'
     }
   },
@@ -751,7 +751,7 @@ export const id: TranslationSchema = {
       toVideo: 'Kembali ke video',
       openVideo: 'Buka video',
       bookWords: 'Kata-kata dari buku',
-      resetFilters: 'Reset filter',
+      resetFilters: 'Hapus filternya',
       myWords: 'Kata-kataku',
       books: 'Buku-buku',
       allDoneTitle: 'Semua kartu sudah selesai',
@@ -2742,7 +2742,7 @@ export const id: TranslationSchema = {
       close: 'Tutup',
       hint: 'YouTube membatasi permintaan sementara dari jaringan Anda. Lewati pemeriksaan — subtitel akan dimuat dengan sendirinya.',
     },
-    originalOff: 'Subtitle asli adalah off',
+    originalOff: 'Caption asli dimatikan',
     enableOriginal: 'Nyalakan',
     enableOriginalA11y: 'Hidupkan subtitle asli',
     showTextA11y: 'Tampilkan teks'
@@ -3572,7 +3572,7 @@ export const id: TranslationSchema = {
   translateEnginesPage: {
     title: 'Pengaturan terjemahan',
     defaultTitle: 'Terjemahan utama',
-    fallbackTitle: 'Backup terjemahan',
+    fallbackTitle: 'Terjemahan cadangan',
     fallbackSubtitle: 'Digunakan berikutnya ketika yang utama tidak tersedia. Firefox secara default.'
   },
   engineContext: {

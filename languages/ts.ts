@@ -600,8 +600,8 @@ export const ts: TranslationSchema = {
     superKnow: 'Xihlamusela-marito KNOW',
     skip: 'XIPHIQO',
     study: 'Xihlamusela-marito STUDY',
-    nudgeSide: '← Swipe left: word to learn',
-    nudgeUp: '↑ Swipe up: rito leri landzelaka'
+    nudgeSide: '← Fambisa rintiho ra wena ku ya eximatsini: rito ro dyondza',
+    nudgeUp: '↑ Tlakusela rintiho ehenhla: rito leri landzelaka'
   },
   hint: {
     chooseLangOriginal: 'Tlilika laha ku hlawula ririmi ro dyondza',
@@ -728,7 +728,7 @@ export const ts: TranslationSchema = {
       introLearningLanguage: 'Tlilika kutani u hlawula ririmi leri u ri dyondzaka: tinhlamuselo ta le hansi ni marito swi ta kumeka eka rona.',
       introTranslationLanguage: 'Tlilika kutani u hlawula ririmi leri u lavaka ku komba vuhundzuluxeri eka rona.',
       tokTopBar: 'Nxaxamelo wa le henhla:\nntila wa nhluvuko — laha u nga kona eka deke (kopa ku tlula u ya eka rito);\n▼ — ku sefa, ku lavisisa ni ku hlawula.',
-      tokBottomBar: 'Nxaxamelo wa le hansi:\n🔁 — rito ro tlanga hi roxe;\nkhodi ya ririmi 🔊 — vulavula vuhundzuluxeri / ro sungula;\n▶️ — ku ya eka xihlovo (loko xi ri kona);\n💬 — Tatoeba swikombiso;\n📚 — matirhiselo man\'wana ya rito;\n⛶ / ↕️ — switch scrolling;\n↩️ — tlherisela endlelo ro hetelela endzhaku.',
+      tokBottomBar: 'Nxaxamelo wa le hansi:\n🔁 — rito ro tlanga hi roxe;\nkhodi ya ririmi 🔊 — vulavula vuhundzuluxeri / ro sungula;\n▶️ — ku ya eka xihlovo (loko xi ri kona);\n💬 — Tatoeba swikombiso;\n📚 — matirhiselo man\'wana ya rito;\n⛶ / ↕️ — cinca ndlela yo rhelela;\n↩️ — tlherisela endlelo ro hetelela endzhaku.',
       bookHeaderButtons: 'Swikhweketo swa nhloko:\n文A — hundzuluxela buku;\n⬍ — yi famba-famba hi yoxe yi ya eka ndhawu leyi u yi hlayaka;\n⚙️ — matirhelo yo hlaya.',
       bookSentenceActions: 'Tikhodi ta xivulwa:\nvuhundzuluxeri — ku komba vuhundzuluxeri bya xivulwa;\n— yingisela xivulwa.',
       bookCreateImport: 'Engetela buku ya wena n\'wini:\nTsala buku — kumbe u tsala tsalwa hi wexe;\nKopa fayili ya buku eka selfoni ya wena ku suka eka xitirhisiwa xa —.',
@@ -3558,7 +3558,7 @@ export const ts: TranslationSchema = {
       title: 'Pfuna ku antswisa Slova',
       body: 'Hi hlengeleta tinhlayo-nhlayo leti nga tiviwiki: hi swihi swikrini leswi pfuriwaka, hi kwihi laha swihoxo swi humelelaka kona, hi tihi tindzimi leti hlawuriwaka. Matsalwa ya marito, tivhidiyo ni vuxokoxoko bya munhu hi yexe a swi hlengeletiwi, naswona a ku tirhisiwi vunavetisi. U nga cinca mpfumelelo wa wena endzhaku.',
       accept: 'Pfumelela',
-      acceptA11y: 'Pfumelela ti-analytics',
+      acceptA11y: 'Ku pfumelela ku hlengeletiwa ka tinhlayo-nhlayo',
       decline: 'Ku nga ri sweswi',
       declineA11y: 'U nga pfumeleli ku kambisisa'
     },

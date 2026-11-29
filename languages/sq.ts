@@ -600,8 +600,8 @@ export const sq: TranslationSchema = {
     superKnow: 'Fjalori KNOW',
     skip: 'SKIP',
     study: 'Studimi i fjalorit',
-    nudgeSide: '← Swipe majtas: fjalë për të mësuar',
-    nudgeUp: '↑ Swipe up: next word'
+    nudgeSide: '← Rrëshqit majtas: fjalë për të mësuar',
+    nudgeUp: '↑ Rrëshqit lart: fjala tjetër'
   },
   hint: {
     chooseLangOriginal: 'Klikoni këtu për të zgjedhur gjuhën e mësimit',
@@ -728,7 +728,7 @@ export const sq: TranslationSchema = {
       introLearningLanguage: 'Prekni dhe zgjidhni gjuhën që po mësoni: do të ketë titra dhe fjalë në të.',
       introTranslationLanguage: 'Shtypni dhe zgjidhni gjuhën për të treguar përkthimet.',
       tokTopBar: 'Shtresa e sipërme:\nbarra e përparimit — ku jeni në kuvertë (kliko për të kaluar në një fjalë);\n▼ — filtra, kërkim dhe klasifikim.',
-      tokBottomBar: 'Tabela e poshtme:\n🔁 — fjalë autoplay;\nkodi i gjuhës 🔊 — flasin përkthimin / origjinalin;\n▶️ — shkoni tek burimi (nëse ka);\n💬 — Tatoeba shembuj;\n📚 — përdorime të tjera të fjalës;\n⛶ / ↕️ — lëvizje e çelësit;\n↩️ — anuloje veprimin e fundit.',
+      tokBottomBar: 'Tabela e poshtme:\n🔁 — luajtje automatike e fjalëve;\nkodi i gjuhës 🔊 — flasin përkthimin / origjinalin;\n▶️ — shkoni tek burimi (nëse ka);\n💬 — Tatoeba shembuj;\n📚 — përdorime të tjera të fjalës;\n⛶ / ↕️ — lëvizje e çelësit;\n↩️ — anuloje veprimin e fundit.',
       bookHeaderButtons: 'Butonat e kokës:\n文A — përkthyer librin;\n⬍ — rrotullohet automatikisht në pozicionin tuaj të leximit;\n⚙️ — cilësimet e leximit.',
       bookSentenceActions: 'Butonat e fjalive:\npërkthim — tregojnë përkthimin e fjalimit;\n— Dëgjo fjalën.',
       bookCreateImport: 'Shto librin tënd:\nKrijimi i librit — ngjitja ose shkrimi i tekstit vetë;\nNgarkoni nga pajisja — një skedar libri nga telefoni juaj.',

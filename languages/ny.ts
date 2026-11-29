@@ -483,8 +483,8 @@ export const ny: TranslationSchema = {
         boxShadow: 'Mthunzi (mthunzi wa bokosi)'
       }
     },
-    subtitleBookView: 'Omasulira / Buku view',
-    sectionsPopupView: 'Magawo / kumasulira mphukira view',
+    subtitleBookView: 'Onani mawu omasulira ndi mabuku',
+    sectionsPopupView: 'Magawo ndi kumasulira mu mphukira zenera',
     linguistics: 'Ziyankhulo (kumasulira)',
     showOriginal: 'Onetsani choyambirira (mawu am\'munsi a — sali olembedwa)',
     blurOriginal: 'Chotsani gawo loyambirira (dinani kuti muulule)',
@@ -600,7 +600,7 @@ export const ny: TranslationSchema = {
     superKnow: 'Dikishonale KUDZIWA',
     skip: 'Kudziletsa',
     study: 'Kufufuza Mawu a M\'Tanthauzo',
-    nudgeSide: '← Swipe kumanzere: mawu kuphunzira',
+    nudgeSide: '← Pitani kulamanzere: mawu oti muphunzire',
     nudgeUp: '↑ Yendetsani mmwamba: mawu otsatira'
   },
   hint: {
@@ -728,12 +728,12 @@ export const ny: TranslationSchema = {
       introLearningLanguage: 'Dinani ndi kusankha chinenero chimene mukuphunziracho: m\'menemo mudzakhala mawu omasulira ndi mawu.',
       introTranslationLanguage: 'Dinani ndi kusankha chinenero chimene mukufuna kusonyeza matembenuzidwe.',
       tokTopBar: 'Mzere wapamwamba:\nndondomeko bar — kumene inu muli mu sitimayo (dinani kulumpha ku mawu);\n▼ — zosefera, kufufuza ndi kusanja.',
-      tokBottomBar: 'Mzere wapansi:\n🔁 — mawu autoplay;\nchinenero code 🔊 — kulankhula kumasulira / choyambirira;\n▶️ — kupita ku gwero (ngati alipo);\n💬 — Tatoeba zitsanzo;\n📚 — kugwiritsiridwa ntchito kwina kwa liwulo;\n⛶ / ↕️ — kusuntha kosinthika;\n↩️ — kuthetsa chochitika chotsiriza.',
-      bookHeaderButtons: 'Mabatani a mutu:\n文A — kumasulira bukulo;\n⬍ — auto-scroll ku malo anu oŵerenga;\n⚙️ — zoikamo zoŵerenga.',
+      tokBottomBar: 'Mzere wapansi:\n🔁 — kubwezeretsa mawu;\nchinenero code 🔊 — kulankhula kumasulira / choyambirira;\n▶️ — kupita ku gwero (ngati alipo);\n💬 — Tatoeba zitsanzo;\n📚 — kugwiritsiridwa ntchito kwina kwa liwulo;\n⛶ / ↕️ — kusuntha kosinthika;\n↩️ — kuthetsa chochitika chotsiriza.',
+      bookHeaderButtons: 'Mabatani a mutu:\n文A — kumasulira bukulo;\n⬍ — amangoyenda kumene mukuwerenga;\n⚙️ — zoikamo zoŵerenga.',
       bookSentenceActions: 'Mabatani a ziganizo:\nkumasulira — kusonyeza chiganizo kumasulira;\naudio — mvetserani chiganizocho.',
       bookCreateImport: 'Onjezani bukhu lanu:\nPangani bukhu — kuika kapena kulemba lemba nokha;\nKwezani kuchokera chipangizo — buku wapamwamba kuchokera foni yanu.',
       sheetTopControls: 'Pamwamba pa pepala:\nchogwirira — kukoka kusintha kutalika;\ntabs — makina otembenuza;\n📄 — kumasulira ndi nkhani kapena popanda.',
-      overlayControlsRow: 'Zolemba m\'munsi batani:\n⠿ — kusuntha gulu\n⇱ — lotseguka mu app\n↻ — kuyesa (pamene pali cholakwa)\n⬍ — kubwezeretsa auto-scroll\n↗ — mmene kugawana kanema\n✕ — pafupi\nBar pakati — kusintha kutalika.',
+      overlayControlsRow: 'Zolemba m\'munsi batani:\n⠿ — kusuntha gulu\n⇱ — lotseguka mu app\n↻ — kuyesa (pamene pali cholakwa)\n⬍ — kuyambitsanso kusuntha basi\n↗ — mmene kugawana kanema\n✕ — pafupi\nBar pakati — kusintha kutalika.',
       overlayScrollThresholds: '↓ — kumene mzere yogwira amasiya pamene scrolling.\n↑ — pamene mzere wayamba scrolling mu malo.\nKokani onse mmwamba ndi pansi; dinani — zoikamo.'
     }
   },
@@ -2742,7 +2742,7 @@ export const ny: TranslationSchema = {
       close: 'Kutseka',
       hint: 'YouTube ali ndi zopempha zochepa zosakhalitsa kuchokera ku netiweki yanu. Kupambana cheke  omasulira adzakhala kutsegula okha.',
     },
-    originalOff: 'Subtitle choyambirira ndi kutali',
+    originalOff: 'Zolemba m\'munsi zoyambirira zatsekedwa',
     enableOriginal: 'Yambitsani',
     enableOriginalA11y: 'Tsegulani mawu am\'munsi',
     showTextA11y: 'Onetsani mawu'
@@ -3558,12 +3558,12 @@ export const ny: TranslationSchema = {
       title: 'Thandizani kusintha Slova',
       body: 'Timasonkhanitsa ziŵerengero zosadziwika: ndi masikirini ati omwe amatsegulidwa, kumene zolakwika zimachitika, ndi zinenero ziti zomwe zimasankhidwa. Malemba a mawu, mavidiyo ndi deta yaumwini sizimasonkhanitsidwa, ndipo palibe malonda omwe amagwiritsidwa ntchito. Mungasinthe chilolezo chanu pambuyo pake.',
       accept: 'Lolani',
-      acceptA11y: 'Lolani analytics',
+      acceptA11y: 'Lolani kusonkhanitsa ziŵerengero',
       decline: 'Osati tsopano',
-      declineA11y: 'Musalole analytics'
+      declineA11y: 'Musalole kusonkhanitsa ziŵerengero'
     },
     settings: {
-      title: 'Ma analytics osadziwika',
+      title: 'Ziŵerengero zosadziwika',
       body: 'Ngati munaloleza, pulogalamuyi imatumiza ziwerengero zosadziwika ku Google Firebase: dziko, zilankhulo, zowonetsera zomwe mumatsegula, nthawi yomwe mumagwiritsa ntchito, ndi zolakwika kapena kuwonongeka. Malemba a mawu ndi ziganizo, mavidiyo ndi deta yaumwini sizitumizidwa. Tsekani chosinthira m\'munsi ndipo kutumiza kudzatha. Data kale anatumiza amakhala pa Google.',
       toggle: 'Kutumiza ziwerengero zosadziwika',
       toggleA11y: 'Kutumiza ziwerengero zosadziwika'

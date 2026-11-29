@@ -484,7 +484,7 @@ export const az: TranslationSchema = {
       }
     },
     subtitleBookView: 'Altyazı / kitab görünüşü',
-    sectionsPopupView: 'Bölmələr / tərcümə popup görünüşü',
+    sectionsPopupView: 'Bölmələr və pop-up pəncərədə tərcümə',
     linguistics: 'Dilçilik (tərcümə)',
     showOriginal: 'Orijinalı göstər (off — altyazıları yüklənməyib)',
     blurOriginal: 'Orijinal hissəni bulanıqlaşdır (açmaq üçün vurun)',

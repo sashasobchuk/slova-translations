@@ -484,7 +484,7 @@ export const st: TranslationSchema = {
       }
     },
     subtitleBookView: 'Litlhaloso-tlase/pono ea buka',
-    sectionsPopupView: 'Likarolo/phetolelo popup pono',
+    sectionsPopupView: 'Likarolo le phetolelo ka Pop-up fensetere',
     linguistics: 'Lipuo (liphetolelo)',
     showOriginal: 'Bontša ea pele (ho tima — li-subtitles ha li laetsoe)',
     blurOriginal: 'Tšoaea karolo ea mantlha (tobetsa ho e senola)',
@@ -600,8 +600,8 @@ export const st: TranslationSchema = {
     superKnow: 'Dikishinari ea KNOW',
     skip: 'SKIP',
     study: 'Thuto ea Dikishinari',
-    nudgeSide: '← Swipe left: lentsoe le lokelang ho ithutoa',
-    nudgeUp: '↑ Swipe up: lentsoe le latelang'
+    nudgeSide: '← Ho ea ka ho le letšehali: lentsoe le lokelang ho ithutoa',
+    nudgeUp: '↑ Tsamaea: lentsoe le latelang'
   },
   hint: {
     chooseLangOriginal: 'Tlanya mona ho khetha puo ea ho ithuta',
@@ -728,12 +728,12 @@ export const st: TranslationSchema = {
       introLearningLanguage: 'Tlanya \'me u khethe puo eo u ithutang eona: li-subtitle le mantsoe li tla ba ho eona.',
       introTranslationLanguage: 'Tlanya \'me u khethe puo eo u batlang ho bontša liphetolelo ka eona.',
       tokTopBar: 'Letlapa le ka holimo:\nlenane la tsoelo-pele — moo u leng teng mokatong (tlanya ho fetela lentsoeng);\n▼ — ho sefa, ho batla le ho hlophisa.',
-      tokBottomBar: 'Botlaaseng:\n🔁 — lentsoe autoplay;\nkhoutu ea puo 🔊 — bua phetolelo / ea pele;\n▶️ — ea mohloling (haeba ho le joalo);\n💬 — Tatoeba mehlala;\n📚 — tšebeliso e \'ngoe ea lentsoe;\n⛶ / ↕️ — ho phenya-phenya;\n↩️ — etsolla ketso ea ho qetela.',
-      bookHeaderButtons: 'Li-buttons tsa lihlooho:\n文A — fetolela buka;\n⬍ — jarolla ka ho iketsa ho boemo ba hao ba ho bala;\n⚙️ — maemo a ho bala.',
+      tokBottomBar: 'Botlaaseng:\n🔁 — ho bapala mantsoe ka tsela e iketsang;\nkhoutu ea puo 🔊 — bua phetolelo / ea pele;\n▶️ — ea mohloling (haeba ho le joalo);\n💬 — Tatoeba mehlala;\n📚 — tšebeliso e \'ngoe ea lentsoe;\n⛶ / ↕️ — ho phenya-phenya;\n↩️ — etsolla ketso ea ho qetela.',
+      bookHeaderButtons: 'Likonopo tsa lihlooho:\n文A — fetolela buka;\n⬍ — jarolla ka ho iketsa ho boemo ba hao ba ho bala;\n⚙️ — maemo a ho bala.',
       bookSentenceActions: 'Li-button tsa lipolelo:\nphetolelo — bontša phetolelo ea polelo;\n— mamela polelo ena.',
       bookCreateImport: 'Eketsa buka ea hao:\nEtsa buka — pata kapa u ngole mongolo u le mong;\nKenya faele ea buka fonong ea hao ho sesebelisoa —.',
       sheetTopControls: 'Bokaholimo ba lakane:\ntšoara — hula ho fetola bophahamo;\ntabs — mochine oa phetolelo;\n📄 — phetolelo e nang le moelelo kapa e se nang moelelo.',
-      overlayControlsRow: 'Li-buttons tsa sehlopha sa li-subtitle:\n⠿ — tsamaisa phanele\n⇱ — e bulehileng ho app\n↻ — leka hape (ha ho e-na le phoso)\n⬍ — khutlisetsa auto-scroll\n↗ — mokhoa oa ho arolelana video\n✕ — haufi\nSebaka se bohareng — se fetola bophahamo.',
+      overlayControlsRow: 'Likonopo tsa sehlopha sa lihlooho tse ka tlaase:\n⠿ — tsamaisa phanele\n⇱ — e bulehileng ho app\n↻ — leka hape (ha ho e-na le phoso)\n⬍ — khutlisetsa ho phetla ka boiketsetso\n↗ — mokhoa oa ho arolelana video\n✕ — haufi\nSebaka se bohareng — se fetola bophahamo.',
       overlayScrollThresholds: '↓ — moo mola o sebetsang o emang teng ha o ntse o phetla.\n↑ — ha mola o qala ho kena sebakeng sa oona.\nHula ka bobeli holimo le tlase; tlanya — litlhophiso.'
     }
   },
@@ -751,7 +751,7 @@ export const st: TranslationSchema = {
       toVideo: 'Khutlela video',
       openVideo: 'Bula video',
       bookWords: 'Mantsoe a tsoang bukeng',
-      resetFilters: 'Lisebelisoa tsa Reset',
+      resetFilters: 'Tlosa li-filter',
       myWords: 'Mantsoe a ka',
       books: 'Libuka',
       allDoneTitle: 'Likarete tsohle li entsoe',
@@ -2742,7 +2742,7 @@ export const st: TranslationSchema = {
       close: 'Ho koala',
       hint: 'YouTube o na le likōpo tse fokolang tsa nakoana tse tsoang ho netweke ea hao. Feta cheke  li-subtitles li tla jarisoa ka botsona.',
     },
-    originalOff: 'Subtitle ea pele ha e sebetse',
+    originalOff: 'Litlhaloso tsa pele li koetsoe',
     enableOriginal: 'Bulela',
     enableOriginalA11y: 'Bulela mongolo o ka tlase',
     showTextA11y: 'Bontša mongolo'
@@ -3558,9 +3558,9 @@ export const st: TranslationSchema = {
       title: 'Thusa ho ntlafatsa Slova',
       body: 'Re bokella lipalo-palo tse sa tsejoeng: ke li-skrini life tse buloang, ke liphoso life tse etsahalang, ke lipuo life tse khethiloeng. Litemana tsa mantsoe, livideo le boitsebiso ba botho ha li bokelloe, \'me ha ho lipapatso tse sebelisoang. U ka fetola tumello ea hao hamorao.',
       accept: 'Lumella',
-      acceptA11y: 'Lumella li-analytics',
+      acceptA11y: 'Lumella pokello ea lipalo-palo',
       decline: 'Eseng hona joale',
-      declineA11y: 'Se ke oa lumella li-analytics'
+      declineA11y: 'U se ke ua lumella pokello ea lipalo-palo'
     },
     settings: {
       title: 'Litlhahlobo tse sa tsejoeng',
@@ -3572,7 +3572,7 @@ export const st: TranslationSchema = {
   translateEnginesPage: {
     title: 'Litlhophiso tsa phetolelo',
     defaultTitle: 'Phetolelo e ka sehloohong',
-    fallbackTitle: 'Phetolelo ea Backup',
+    fallbackTitle: 'Phetolelo ea ho boloka',
     fallbackSubtitle: 'E sebelisoa ka mor\'a moo ha e ka sehloohong e sa fumanehe. Firefox ka boiketsetso.'
   },
   engineContext: {

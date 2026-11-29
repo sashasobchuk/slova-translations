@@ -484,7 +484,7 @@ export const hr: TranslationSchema = {
       }
     },
     subtitleBookView: 'Podnaslovi/izgled knjige',
-    sectionsPopupView: 'Sekcije/prevod popup prikaz',
+    sectionsPopupView: 'Dijelovi i prijevod u pop-up prozoru',
     linguistics: 'Lingvistička znanost (prijevodi)',
     showOriginal: 'Prikaži original (iz — podnaslovi nisu učitani)',
     blurOriginal: 'Nejasno originalni segment (tapnite da bi se otkrio)',
@@ -3586,7 +3586,7 @@ export const hr: TranslationSchema = {
   },
   reviewCard: {
     title: 'Vaša ocjena pomaže Slova rastu',
-    body: 'Slova je napravio jedan developer iz Ukrajine. Ako vam je aplikacija korisna, ostavite ocjenu i nekoliko riječi u trgovini aplikacija — to pomaže drugim učenicima jezika da je pronađu. Ako ste već ostavili recenziju, hvala!',
+    body: 'Slova je kreiran od strane jednog programera iz Ukrajine. Ako vam je aplikacija korisna, ostavite ocjenu i nekoliko riječi u trgovini aplikacija — to pomaže drugim učenicima jezika da je pronađu. Ako ste već ostavili recenziju, hvala!',
     rate: 'Količina',
     later: 'Kasnije',
     laterA11y: 'Podsjeti me kasnije',

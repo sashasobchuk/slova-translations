@@ -3572,7 +3572,7 @@ export const eo: TranslationSchema = {
   translateEnginesPage: {
     title: 'Agordo pri tradukado',
     defaultTitle: 'Ĉefa traduko',
-    fallbackTitle: 'Backup-traduko',
+    fallbackTitle: 'Subteksta traduko',
     fallbackSubtitle: 'Uzita poste kiam la ĉefa unu ne estas havebla. Firefox laŭ defaŭlto.'
   },
   engineContext: {

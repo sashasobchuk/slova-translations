@@ -484,10 +484,10 @@ export const cy: TranslationSchema = {
       }
     },
     subtitleBookView: 'Is-deitlau/olwg llyfr',
-    sectionsPopupView: 'Adolygiad popup adrannau / cyfieithiadau',
+    sectionsPopupView: 'Adrannau a chyfieithiad mewn ffenestr pop-up',
     linguistics: 'Ieithyddiaeth (trosiadau)',
     showOriginal: 'Dangos gwreiddiol (nid yw is-deitlau — wedi\'u llwytho)',
-    blurOriginal: 'Blur y segment gwreiddiol (tapio i ddatgelu)',
+    blurOriginal: 'Gwneud y segment gwreiddiol yn ddryslyd (tapio i\'w dangos)',
     interactiveTranslation: 'Mae cyfieithu rhyngweithiol (yn lleihau perfformiad)',
     blurTranslation: 'Blur y cyfieithiad segment (tapio i ddatgelu)'
   },
@@ -600,8 +600,8 @@ export const cy: TranslationSchema = {
     superKnow: 'Llyfrgell GWYN',
     skip: 'Gwisgwch',
     study: 'Sylwerydd STUDY',
-    nudgeSide: '← Swipe i\'r chwith: gair i\'w ddysgu',
-    nudgeUp: '↑ Swipe i fyny: gair nesaf'
+    nudgeSide: '← Symud i\'r chwith: gair i\'w ddysgu',
+    nudgeUp: '↑ Symud i fyny: gair nesaf'
   },
   hint: {
     chooseLangOriginal: 'Cliciwch yma i ddewis iaith dysgu',
@@ -728,12 +728,12 @@ export const cy: TranslationSchema = {
       introLearningLanguage: 'Cliciwch a dewiswch yr iaith rydych chi\'n ei ddysgu: bydd isdeitlau a geiriau ynddo.',
       introTranslationLanguage: 'Tapwch a dewiswch yr iaith i ddangos cyfieithiadau ynddo.',
       tokTopBar: 'Bar uchaf:\nbar cynnydd — lle rydych chi yn y deic (tapio i neidio i air);\n▼ — hidlwyr, chwilio a threfnu.',
-      tokBottomBar: 'Bar isod:\n🔁 — autoplay gair;\ncod iaith 🔊 — siarad y cyfieithiad / gwreiddiol;\n▶️ — mynd i\'r ffynhonnell (os oes);\n💬 — Tatoeba enghraifft;\n📚 — defnyddiau eraill o\'r gair;\n⛶ / ↕️ — newid symud;\n↩️ — adfer y camau diwethaf.',
-      bookHeaderButtons: 'Cwcis pennawd:\n文A — cyfieithu\'r llyfr;\n⬍ — auto-scroll i\'ch safle darllen;\n⚙️ — gosodiadau darllen.',
+      tokBottomBar: 'Bar isod:\n🔁 — chwarae geiriau yn awtomatig;\ncod iaith 🔊 — siarad y cyfieithiad / gwreiddiol;\n▶️ — mynd i\'r ffynhonnell (os oes);\n💬 — Tatoeba enghraifft;\n📚 — defnyddiau eraill o\'r gair;\n⛶ / ↕️ — newid symud;\n↩️ — adfer y camau diwethaf.',
+      bookHeaderButtons: 'Cwcis pennawd:\n文A — cyfieithu\'r llyfr;\n⬍ — symud yn awtomatig i\'r lle rydych chi\'n darllen;\n⚙️ — gosodiadau darllen.',
       bookSentenceActions: 'Cwcis brawddeg:\ncyfieithiad — dangos cyfieithiad y frawddeg;\n— gwrando ar y frawddeg.',
       bookCreateImport: 'Ychwanegwch eich llyfr eich hun:\nCreu llyfr — gludo neu ysgrifennu\'r testun eich hun;\nLlwytho i fyny o ddyfais — ffeil llyfr o\'ch ffôn.',
       sheetTopControls: 'Ar frig y dail:\nddal — tynnu i newid yr uchder;\ntabiau — peiriant cyfieithu;\n📄 — cyfieithiad gyda chyd-destun neu hebddo.',
-      overlayControlsRow: 'Botymau panel is-deitlau:\n⠿ — symud y panel\n⇱ — yn agor yn yr app\n↻ — trio eto (pan fo gwall)\n⬍ — adfer auto-scroll\n↗ — sut i rannu fideo\n✕ — yn agos\nMae\'r bar yn y canol — newid yr uchder.',
+      overlayControlsRow: 'Botymau panel is-deitlau:\n⠿ — symud y panel\n⇱ — yn agor yn yr app\n↻ — trio eto (pan fo gwall)\n⬍ — i droi symud awtomatig yn ôl ar\n↗ — sut i rannu fideo\n✕ — yn agos\nMae\'r bar yn y canol — newid yr uchder.',
       overlayScrollThresholds: '↓ — lle mae\'r llinell weithredol yn stopio wrth droi.\n↑ — pan fydd y llinell yn dechrau symud i\'w le.\nTynnwch y ddau i fyny ac i lawr; tapwch — gosodiadau.'
     }
   },
@@ -3555,7 +3555,7 @@ export const cy: TranslationSchema = {
   },
   analytics: {
     consent: {
-      title: 'Help i wella Slova',
+      title: 'Helpu i wella Slova',
       body: 'Rydym yn casglu ystadegau ddienw: pa sgriniau sy\'n cael eu hagor, lle mae camgymeriadau\'n digwydd, pa ieithoedd sy\'n cael eu dewis. Nid yw testunau geiriau, fideos a data personol yn cael eu casglu, ac nid oes unrhyw hysbyseb yn cael ei ddefnyddio. Gallwch newid eich caniatâd yn nes ymlaen.',
       accept: 'Caniatáu',
       acceptA11y: 'Caniatáu dadansoddi',

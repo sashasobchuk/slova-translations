@@ -484,7 +484,7 @@ export const uz: TranslationSchema = {
       }
     },
     subtitleBookView: 'Subtitrlar / kitob koʻrinishi',
-    sectionsPopupView: 'Boʻlimlar / tarjimalar popup koʻrinishi',
+    sectionsPopupView: 'Boʻlimlar va tarjima pop-up oynada',
     linguistics: 'Tilshunoslik (tarjima)',
     showOriginal: 'Asl nusxasini koʻrsatish (— subtitrlar yuklanmagan)',
     blurOriginal: 'Asl segmentni oʻchirish (oʻchirish uchun bosing)',

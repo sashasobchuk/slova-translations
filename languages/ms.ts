@@ -484,12 +484,12 @@ export const ms: TranslationSchema = {
       }
     },
     subtitleBookView: 'Subtitle/pemandangan buku',
-    sectionsPopupView: 'Bahagian / view terjemahan popup',
+    sectionsPopupView: 'Bahagian dan terjemahan dalam tetingkap timbul',
     linguistics: 'Linguistik (terjemahan)',
     showOriginal: 'Tunjukkan asal (off — sarikata tidak dimuat)',
-    blurOriginal: 'Blur segmen asal (tutup untuk mendedahkan)',
+    blurOriginal: 'Buat segmen asal kabur (tekuk untuk menunjukkannya)',
     interactiveTranslation: 'Terjemahan interaktif (mengurangkan prestasi)',
-    blurTranslation: 'Blur terjemahan segmen (tutup untuk mendedahkan)'
+    blurTranslation: 'Membuat terjemahan segmen kabur (tutup untuk menunjukkannya)'
   },
   protectedLayout: {
     profile: 'Utama',
@@ -729,11 +729,11 @@ export const ms: TranslationSchema = {
       introTranslationLanguage: 'Ketik dan pilih bahasa untuk menunjukkan terjemahan.',
       tokTopBar: 'Bar atas:\nbar kemajuan — di mana anda berada di geladak (tekuk untuk melompat ke perkataan);\n▼ — penapis, carian dan menyusun.',
       tokBottomBar: 'Bar bawah:\n🔁 — main automatik perkataan;\nkod bahasa 🔊 — bercakap terjemahan / asal;\n▶️ — pergi ke sumber (jika ada);\n💬 — Tatoeba contoh\n📚 — kegunaan lain perkataan;\n⛶ / ↕️ — beralih menggulir;\n↩️ — membatalkan tindakan terakhir.',
-      bookHeaderButtons: 'butang header:\n文A — menterjemahkan buku;\n⬍ — menggulir secara automatik ke kedudukan bacaan anda;\n⚙️ — tetapan bacaan.',
+      bookHeaderButtons: 'Butang di bahagian atas:\n文A — menterjemahkan buku;\n⬍ — menggulir secara automatik ke kedudukan bacaan anda;\n⚙️ — tetapan bacaan.',
       bookSentenceActions: 'Tombol ayat:\nterjemahan — menunjukkan terjemahan ayat;\n— dengar ayat.',
       bookCreateImport: 'Tambahkan buku anda sendiri:\nBuat buku — tampal atau tulis teks itu sendiri;\nMuat naik dari peranti — fail buku dari telefon anda.',
       sheetTopControls: 'bahagian atas lembaran:\ntangkap — seret untuk menukar ketinggian;\ntab — enjin terjemahan;\n📄 — terjemahan dengan atau tanpa konteks.',
-      overlayControlsRow: 'Butang panel sarikata:\n⠿ — bergerak panel\n⇱ — dibuka dalam aplikasi\n↻ — cuba semula (apabila terdapat ralat)\n⬍ — memulihkan auto-scroll\n↗ — cara berkongsi video\n✕ — hampir\nBar di tengah — mengubah ketinggian.',
+      overlayControlsRow: 'Butang panel sarikata:\n⠿ — bergerak panel\n⇱ — dibuka dalam aplikasi\n↻ — cuba semula (apabila terdapat ralat)\n⬍ — menghidupkan semula scrolling automatik\n↗ — cara berkongsi video\n✕ — hampir\nBar di tengah — mengubah ketinggian.',
       overlayScrollThresholds: '↓ — di mana baris aktif berhenti apabila menatal.\n↑ — apabila barisan mula menggulir ke tempatnya.\nSeret ke atas dan ke bawah; ketik — tetapan.'
     }
   },
@@ -2742,9 +2742,9 @@ export const ms: TranslationSchema = {
       close: 'Tutup',
       hint: 'YouTube mengehadkan permintaan daripada rangkaian anda buat sementara waktu. Luluskan semakan — sari kata akan dimuatkan dengan sendirinya.',
     },
-    originalOff: 'Subtitle asal adalah off',
+    originalOff: 'Kapsyen asal dimatikan',
     enableOriginal: 'Hidupkan',
-    enableOriginalA11y: 'Hidupkan subtitle asal',
+    enableOriginalA11y: 'Tunjukkan sarikata asal',
     showTextA11y: 'Tunjukkan teks'
   },
   intro: {

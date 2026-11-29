@@ -483,13 +483,13 @@ export const ht: TranslationSchema = {
         boxShadow: 'lonbraj (Box-lonbraj)'
       }
     },
-    subtitleBookView: 'Subtitles/liv gade',
-    sectionsPopupView: 'Seksyon/tradiksyon Popup View',
+    subtitleBookView: 'Sous-titres/liv gade',
+    sectionsPopupView: 'Seksyon ak tradiksyon nan yon fenèt pop-up',
     linguistics: 'Lengwistik (tradiksyon)',
-    showOriginal: 'Montre orijinal (off — subtitles are not loaded)',
-    blurOriginal: 'Blur segman orijinal la (tap pou revele)',
+    showOriginal: 'Montre orijinal la (fè — sous-titres yo pa te chaje)',
+    blurOriginal: 'Fè segman orijinal la flou (tape pou montre li)',
     interactiveTranslation: 'Tradiksyon entèaktif (diminye pèfòmans)',
-    blurTranslation: 'Blur segman tradiksyon (tap pou devwale)'
+    blurTranslation: 'Fè tradiksyon segman an flou (tape pou montre li)'
   },
   protectedLayout: {
     profile: 'Kay',
@@ -600,8 +600,8 @@ export const ht: TranslationSchema = {
     superKnow: 'Diksyonè konnen',
     skip: 'SKIP',
     study: 'Diksyonè STUDY',
-    nudgeSide: '← Swipe gòch: mo pou aprann',
-    nudgeUp: '↑ Swipe moute: pwochen mo'
+    nudgeSide: '← Glise dwèt ou sou bò gòch: mo pou aprann',
+    nudgeUp: '↑ Glise dwèt ou moute: pwochen mo'
   },
   hint: {
     chooseLangOriginal: 'Tape isit la pou chwazi lang aprantisaj',
@@ -728,12 +728,12 @@ export const ht: TranslationSchema = {
       introLearningLanguage: 'Tape epi chwazi lang ou ap aprann la: sous-titres ak mo yo ap nan li.',
       introTranslationLanguage: 'Tape epi chwazi lang pou montre tradiksyon yo.',
       tokTopBar: 'Bar anwo:\nba pwogrè — kote ou ye nan pak la (tap pou sote nan yon mo);\n▼ — filtre, rechèch ak tri.',
-      tokBottomBar: 'Bar anba:\n🔁 — mo otomatik jwe;\nlang kòd 🔊 — pale tradiksyon / orijinal la;\n▶️ — ale nan sous la (si genyen);\n💬 — Tatoeba egzanp;\n📚 — lòt itilizasyon mo a;\n⛶ / ↕️ — switch scrolling;\n↩️ — ranvèse dènye aksyon an.',
-      bookHeaderButtons: 'Bouton header:\n文A — tradui liv;\n⬍ — oto-defile nan pozisyon lekti ou;\n⚙️ — anviwònman lekti.',
+      tokBottomBar: 'Bar anba:\n🔁 — mo otomatik jwe;\nlang kòd 🔊 — pale tradiksyon / orijinal la;\n▶️ — ale nan sous la (si genyen);\n💬 — Tatoeba egzanp;\n📚 — lòt itilizasyon mo a;\n⛶ / ↕️ — chanje mòd scrolling;\n↩️ — ranvèse dènye aksyon an.',
+      bookHeaderButtons: 'Bouton nan tèt:\n文A — tradui liv;\n⬍ — oto-defile nan pozisyon lekti ou;\n⚙️ — anviwònman lekti.',
       bookSentenceActions: 'Bouton fraz:\ntradiksyon — montre tradiksyon fraz la;\nodyo — koute fraz la.',
-      bookCreateImport: 'Ajoute pwòp liv ou:\nKreye liv — kole oswa ekri tèks la tèt ou;\nUpload soti nan aparèy — yon dosye liv nan telefòn ou.',
+      bookCreateImport: 'Ajoute pwòp liv ou:\nKreye liv — kole oswa ekri tèks la tèt ou;\nChaje nan aparèy — yon dosye liv nan telefòn ou.',
       sheetTopControls: 'Tèt la nan fèy la:\nmanyen — trennen pou chanje wotè a;\nonglè yo — motè tradiksyon;\n📄 — tradiksyon ak oswa san kontèks.',
-      overlayControlsRow: 'Bouton panèl subtitles:\n⠿ — deplase panèl la\n⇱ — louvri nan app a\n↻ — réessayer (lè gen yon erè)\n⬍ — restore auto-scroll\n↗ — kijan pou pataje yon videyo\n✕ — fèmen\nBar nan mitan — chanje wotè a.',
+      overlayControlsRow: 'Bouton panèl subtitles:\n⠿ — deplase panèl la\n⇱ — louvri nan app a\n↻ — réessayer (lè gen yon erè)\n⬍ — vire otomatik scrolling tounen sou\n↗ — kijan pou pataje yon videyo\n✕ — fèmen\nBar nan mitan — chanje wotè a.',
       overlayScrollThresholds: '↓ — kote liy aktif la sispann lè scrolling.\n↑ — lè liy lan kòmanse woule nan plas.\nTrennen tou de anwo ak anba; frape — anviwònman.'
     }
   },
@@ -2742,7 +2742,7 @@ export const ht: TranslationSchema = {
       close: 'Fèmen',
       hint: 'YouTube gen tanporèman limite demann nan rezo ou. Pase chèk la  sous-titres yo pral chaje tèt yo.',
     },
-    originalOff: 'Subtitle orijinal se sou',
+    originalOff: 'Orijinal sous-titres yo fèmen',
     enableOriginal: 'Vire sou',
     enableOriginalA11y: 'Vire sou sous-titre orijinal',
     showTextA11y: 'Montre tèks'
@@ -3560,7 +3560,7 @@ export const ht: TranslationSchema = {
       accept: 'Pèmèt',
       acceptA11y: 'Pèmèt analiz',
       decline: 'Pa kounye a',
-      declineA11y: 'Pa pèmèt analytics'
+      declineA11y: 'Pa pèmèt koleksyon estatistik'
     },
     settings: {
       title: 'Analiz anonim',

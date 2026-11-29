@@ -601,7 +601,7 @@ export const ca: TranslationSchema = {
     skip: 'OMET',
     study: 'Diccionari ESTUDIA',
     nudgeSide: '← Desviar a l\'esquerra: paraula per aprendre',
-    nudgeUp: '↑ Swipe up: següent paraula'
+    nudgeUp: '↑ Llisca amunt: la següent paraula'
   },
   hint: {
     chooseLangOriginal: 'Toca aquí per seleccionar l\'idioma d\'aprenentatge',
@@ -751,7 +751,7 @@ export const ca: TranslationSchema = {
       toVideo: 'Torna al vídeo',
       openVideo: 'Obre un vídeo',
       bookWords: 'Parles del llibre',
-      resetFilters: 'Reset dels filtres',
+      resetFilters: 'Restableix els filtres',
       myWords: 'Les meves paraules',
       books: 'Llibres',
       allDoneTitle: 'Totes les cartes estan fetes',

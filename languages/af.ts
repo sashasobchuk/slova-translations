@@ -600,8 +600,8 @@ export const af: TranslationSchema = {
     superKnow: 'Woordeboek WEET',
     skip: 'SKIP',
     study: 'Woordeboekstudie',
-    nudgeSide: '← Swipe links: woord om te leer',
-    nudgeUp: '↑ Swipe up: volgende woord'
+    nudgeSide: '← Skuif jou vinger na links: woord om te leer',
+    nudgeUp: '↑ Skuif jou vinger op: volgende woord'
   },
   hint: {
     chooseLangOriginal: 'Tik hier om leer taal te kies',
@@ -3560,7 +3560,7 @@ export const af: TranslationSchema = {
       accept: 'Laat toe',
       acceptA11y: 'Laat analise toe',
       decline: 'Nie nou nie',
-      declineA11y: 'Moenie analytics toelaat nie'
+      declineA11y: 'Moenie toelaat dat statistieke versamel word nie'
     },
     settings: {
       title: 'Anonieme analise',
@@ -3572,7 +3572,7 @@ export const af: TranslationSchema = {
   translateEnginesPage: {
     title: 'Vertaling instellings',
     defaultTitle: 'Hoofvertaling',
-    fallbackTitle: 'Backup vertaling',
+    fallbackTitle: 'Rugsteunvertaling',
     fallbackSubtitle: 'Word volgende gebruik wanneer die hoof een nie beskikbaar is nie. Firefox by verstek.'
   },
   engineContext: {

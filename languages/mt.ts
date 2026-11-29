@@ -484,12 +484,12 @@ export const mt: TranslationSchema = {
       }
     },
     subtitleBookView: 'Is-sottotitli/ħarsa tal-ktieb',
-    sectionsPopupView: 'Sezzjonijiet/traduzzjoni popup view',
+    sectionsPopupView: 'Taqsimiet u traduzzjoni f\'tieqa pop-up',
     linguistics: 'Lingwistika (traduzzjonijiet)',
     showOriginal: 'Ara l-oriġinal (subtitli off — mhumiex mgħobbija)',
     blurOriginal: 'Iddgħajjef is-segment oriġinali (tapp biex tiżvela)',
     interactiveTranslation: 'It-traduzzjoni interattiva (tnaqqas il-prestazzjoni)',
-    blurTranslation: 'Blur it-traduzzjoni segment (tapp biex jiżvelaw)'
+    blurTranslation: 'Tagħmel it-traduzzjoni tas-segment mċajpra (tilgħab biex turiha)'
   },
   protectedLayout: {
     profile: 'Id-dar',
@@ -601,7 +601,7 @@ export const mt: TranslationSchema = {
     skip: 'SKIP',
     study: 'L-istudju tad-dizzjunarju',
     nudgeSide: '← Iċċaqlaq lejn ix-xellug: kelma biex titgħallem',
-    nudgeUp: '↑ Swipe up: kelma li jmiss'
+    nudgeUp: '↑ Imxi \'l fuq: kelma li jmiss'
   },
   hint: {
     chooseLangOriginal: 'Ikklikkja hawn biex tagħżel il-lingwa tat-tagħlim',
@@ -733,7 +733,7 @@ export const mt: TranslationSchema = {
       bookSentenceActions: 'Il- buttuni tas- sentenzi:\ntraduzzjoni — turi t-traduzzjoni tas-sentenza;\n— tisma\' s-sentenza.',
       bookCreateImport: 'Żid il-ktieb tiegħek:\nĦolqien tal-ktieb — Tgħaqqad jew ikteb it-test int stess;\nTniżżel mill-apparat — fajl tal-ktieb mit-telefon tiegħek.',
       sheetTopControls: 'Fuq il-folja:\nidrawli — biex tinbidel l-għoli;\ntabs — magna tat-traduzzjoni;\n📄 — traduzzjoni bil-kuntest jew mingħajr dan.',
-      overlayControlsRow: 'Il- buttuni tal- pannell tas- sottotitli:\n⠿ — jimxu l-pannell\n⇱ — miftuħa fl-app\n↻ — jerġa \' jipprova (meta jkun hemm żball)\n⬍ — jirrestawra l-awto-scroll\n↗ — kif taqsam vidjo\n✕ — qrib\nIl-bar fin-nofs — tibdel l-għoli.',
+      overlayControlsRow: 'Il- buttuni tal- pannell tas- sottotitli:\n⠿ — jimxu l-pannell\n⇱ — miftuħa fl-app\n↻ — jerġa \' jipprova (meta jkun hemm żball)\n⬍ — agħmel l- skrolljar awtomatiku lura fuq\n↗ — kif taqsam vidjo\n✕ — qrib\nIl-bar fin-nofs — tibdel l-għoli.',
       overlayScrollThresholds: '↓ — fejn tieqaf il-linja attiva meta tkun qed tiċċaqlaq.\n↑ — meta l-linja tibda tiċċaqlaq fil-post.\nIġbed it-tnejn \'il fuq u \'l isfel; agħfas — issettjar.'
     }
   },

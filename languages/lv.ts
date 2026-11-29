@@ -484,7 +484,7 @@ export const lv: TranslationSchema = {
       }
     },
     subtitleBookView: 'Subtitri/grāmatas skatījums',
-    sectionsPopupView: 'Sekcijas / tulkojums popup skatījums',
+    sectionsPopupView: 'Apakšdaļas un tulkojums kā pop-up logu',
     linguistics: 'Lingvistika (tulkojumi)',
     showOriginal: 'Parādīt oriģinālu (ne — subtitri nav uzlādēti)',
     blurOriginal: 'Neskaidrs oriģinālais segments (piestipriniet, lai atklātu)',
@@ -2742,7 +2742,7 @@ export const lv: TranslationSchema = {
       close: 'Aizvērs',
       hint: 'YouTube ir uz laiku ierobežojuši pieprasījumus no jūsu tīkla. Pārbaudiet  subtitri tiks uzlādēti paši.',
     },
-    originalOff: 'Subtitle oriģināls ir izslēgts',
+    originalOff: 'Oriģinālie subtitri ir izslēgti',
     enableOriginal: 'Izslēdz',
     enableOriginalA11y: 'Atvērti oriģinālo subtitri',
     showTextA11y: 'Teksts'

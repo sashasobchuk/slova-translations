@@ -484,11 +484,11 @@ export const rw: TranslationSchema = {
       }
     },
     subtitleBookView: 'Imirongo y\'inyongera/igitabo',
-    sectionsPopupView: 'Igice/ubuhinduzi popup isura',
+    sectionsPopupView: 'Ibice n\'ubuhinduzi mu idirishya',
     linguistics: 'Indimi (ubuhinduzi)',
     showOriginal: 'Erekana inyandiko y\'umwimerere (ibisobanuro by\'inyandiko y\'umwimerere — ntibirimo)',
     blurOriginal: 'Kumurika igice cy\'umwimerere (gukoraho kugirango ugaragaze)',
-    interactiveTranslation: 'Interactive translation (igabanya imikorere)',
+    interactiveTranslation: 'Ubuhinduzi buhuza (bugabanya imikorere)',
     blurTranslation: 'Gucura ubuhinduzi bw\'igice (gukoraho kugira ngo ugaragaze)'
   },
   protectedLayout: {
@@ -730,7 +730,7 @@ export const rw: TranslationSchema = {
       tokTopBar: 'Umurongo wo hejuru:\numurongo w\'iterambere — aho uri mu nkuta (kanda kugira ngo usimbuke ijambo);\n▼ — imirasire, gushakisha no gutondekanya.',
       tokBottomBar: 'Umurongo wo hasi:\n🔁 — ijambo ryikora;\nkode y\'ururimi 🔊 — kuvuga ubuhinduzi / umwimerere;\n▶️ — jya ku isoko (niba ihari);\n💬 — Tatoeba ingero;\n📚 — ubundi buryo iryo jambo rikoreshwamo;\n⛶ / ↕️ — guhinduranya guhinduranya;\n↩️ — gusiba igikorwa cya nyuma.',
       bookHeaderButtons: 'Imashini z\'umutwe:\n文A — guhindura igitabo;\n⬍ — guhinduranya mu buryo bwikora ku mwanya wo gusoma;\n⚙️ — imiterere yo gusoma.',
-      bookSentenceActions: 'Imyitozo y\'amagambo:\ntranslation — yerekana ubuhinduzi bw\'interuro;\namajwi — umva interuro.',
+      bookSentenceActions: 'Imyitozo y\'amagambo:\nGuhindura — yerekana ubuhinduzi bw\'interuro;\namajwi — umva interuro.',
       bookCreateImport: 'Ongeraho igitabo cyawe bwite:\nKora igitabo — ushyiremo cyangwa wandikire inyandiko ubwawe;\nKohereza kuri mudasobwa — dosiye y\'igitabo kuri terefone yawe.',
       sheetTopControls: 'Hejuru y\'urupapuro:\ngufata — gukwega kugirango uhindure uburebure;\ntabs — uburyo bwo guhindura;\n📄 — ubuhinduzi bufite cyangwa budafite aho buhuriye.',
       overlayControlsRow: 'Imikoreshereze y\'ibanga ry\'ibisobanuro:\n⠿ — kwimura urwego\n⇱ — ifunguye muri porogaramu\n↻ — kongera kugerageza (iyo habayeho ikosa)\n⬍ — kugarura guhinduranya mu buryo bwikora\n↗ — uburyo bwo gusangiza videwo\n✕ — hafi\nIbara riri hagati — rihindura uburebure.',

@@ -731,7 +731,7 @@ export const yue: TranslationSchema = {
       tokBottomBar: '下面嘅:\n🔁 — 單詞自動播放;\n語言代碼🔊 — 翻譯/原文;\n▶️ — 去到源頭 (如果有);\n💬 — Tatoeba 個例子;\n📚 —呢個詞嘅其他用法;\n⛶ / ↕️ — 轉;\n↩️ —取消上一個動作.',
       bookHeaderButtons: '標題按:\n文A —翻譯本書;\n⬍ — 自動移動到您的閱讀位置;\n⚙️ — 讀取設定',
       bookSentenceActions: '句子按:\ntranslation — 顯示句子嘅翻譯;\n錄音 — 聽下呢個句子',
-      bookCreateImport: '再加上你自己嘅書:\nCreate book — 粘贴或者自己写下文本;\n將一本書嘅檔案由手機上傳到 — 裝置.',
+      bookCreateImport: '再加上你自己嘅書:\n打造一本書 — 貼上文字或者自己寫;\n將一本書嘅檔案由手機上傳到 — 裝置.',
       sheetTopControls: '上面嘅:\n把手 — 拖動嚟改變高度;\n分頁 — 翻譯引擎;\n📄 — 包含或者冇內文嘅翻譯',
       overlayControlsRow: '字幕板按:\n⠿ —移動面板\n⇱ — 在應用程式中打開\n↻ — 重新嘗試 (當有錯誤時)\n⬍ — 恢复自动滚动\n↗ — 如何分享影片\n✕ —關閉\n中間嘅條係 — 改變高度',
       overlayScrollThresholds: '↓ — 當你轉動時,主動行會停止.\n↑ — 當行開始移動時\n拉上拉下; 點擊 — 設定.'

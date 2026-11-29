@@ -3558,7 +3558,7 @@ export const hu: TranslationSchema = {
       title: 'Slova javítani',
       body: 'Anonim statisztikákat gyűjtünk: mely képernyőket nyitnak meg, hol keletkeznek hibák, mely nyelveket választanak. Nem gyűjtenek szövegeket, videókat és személyes adatokat, és nem használnak reklámokat. Később megváltoztathatja a beleegyezését.',
       accept: 'Engedjék meg',
-      acceptA11y: 'Analytics engedélyezése',
+      acceptA11y: 'Statisztikai adatgyűjtés engedélyezése',
       decline: 'Most nem',
       declineA11y: 'Nem engedélyezi az elemzést'
     },
@@ -3583,7 +3583,7 @@ export const hu: TranslationSchema = {
   },
   reviewCard: {
     title: 'A véleményed segít Slova növekedni',
-    body: 'Slova egy ukrán fejlesztő készítette. Ha az alkalmazás hasznos számodra, hagyj egy értékelést és néhány szót az App Store-ban — ez segít más nyelvtanulóknak megtalálni. Ha már hagytál véleményt, köszönöm!',
+    body: 'Slova egy ukrán fejlesztő készítette. Ha az alkalmazás hasznos számodra, hagyj egy értékelést és néhány szót az alkalmazás áruházában — ez segít más nyelvtanulóknak megtalálni. Ha már hagytál véleményt, köszönöm!',
     rate: 'Átlag',
     later: 'Később',
     laterA11y: 'Majd később emlékeztetsz',

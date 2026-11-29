@@ -600,8 +600,8 @@ export const xh: TranslationSchema = {
     superKnow: 'Isichazi-magama SAZI',
     skip: 'I-SKIP',
     study: 'Isichazi-magama ISIFUNDO',
-    nudgeSide: '← Swipe ekhohlo: igama lokufunda',
-    nudgeUp: '↑ Swipe up: igama elilandelayo'
+    nudgeSide: '← Yiya ngasekhohlo: igama lokufunda',
+    nudgeUp: '↑ Nyukela phezulu: igama elilandelayo'
   },
   hint: {
     chooseLangOriginal: 'Cofa apha ukuze ukhethe ulwimi lokufunda',
@@ -729,7 +729,7 @@ export const xh: TranslationSchema = {
       introTranslationLanguage: 'Cofa uze ukhethe ulwimi ofuna ukubonisa iinguqulelo kulo.',
       tokTopBar: 'Ibha ephezulu:\nibha yenkqubela phambili — apho ukhoyo kumgangatho (cofa ukutsiba kwigama);\n▼ — iifilitha, ukukhangela nokwahlula.',
       tokBottomBar: 'Ibha esezantsi:\n🔁 — ukudlala ngokuzenzekelayo kwamagama;\nikhowudi yolwimi 🔊 — thetha inguqulelo / eyantlandlolo;\n▶️ — yiya kumthombo (ukuba ukho);\n💬 — Tatoeba imizekelo;\n📚 — ezinye iindlela eli gama elisetyenziswa ngazo;\n⛶ / ↕️ — iswitshi esijikelezayo;\n↩️ — phelisa isenzo sokugqibela.',
-      bookHeaderButtons: 'Amaqhosha entloko:\n文A — ukuguqulela incwadi;\n⬍ — auto-scroll kwindawo yakho yokufunda;\n⚙️ — izicwangciso zokufunda.',
+      bookHeaderButtons: 'Amaqhosha entloko:\n文A — ukuguqulela incwadi;\n⬍ — uhamba ngokuzenzekelayo ukuya kwindawo oyifundayo;\n⚙️ — izicwangciso zokufunda.',
       bookSentenceActions: 'Amaqhosha esivakalisi:\nukuguqulelwa — bonisa uguqulelo lwesivakalisi;\n— mamela isivakalisi.',
       bookCreateImport: 'Yongeza incwadi yakho:\nYenza incwadi — uncamathisele okanye ubhale umbhalo ngokwakho;\nKhuphela kwisixhobo — ifayile yencwadi kwifowuni yakho.',
       sheetTopControls: 'Phezulu kwiphepha:\nukulawula — ukutsala ukutshintsha ukuphakama;\ni-tabs — isixhobo sokuguqulela;\n📄 — ukuguqulelwa kunye okanye ngaphandle komongo.',
@@ -2742,7 +2742,7 @@ export const xh: TranslationSchema = {
       close: 'Ukuvala',
       hint: 'YouTube usikelwe umda okwethutyana kwizicelo ezivela kwinethiwekhi yakho. Khangela  izihlokwana ziza kuzilayisha ngokwazo.',
     },
-    originalOff: 'I-Subtitle yasekuqaleni ayisebenzi',
+    originalOff: 'Imibhalo engezantsi yoqobo icinywe',
     enableOriginal: 'Vula',
     enableOriginalA11y: 'Ukuvula umxholo wokuqala',
     showTextA11y: 'Bonisa umbhalo'

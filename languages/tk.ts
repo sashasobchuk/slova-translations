@@ -3583,7 +3583,7 @@ export const tk: TranslationSchema = {
   },
   reviewCard: {
     title: 'Siziň barlagyňyz Slova ösmäge kömek edýär',
-    body: 'SlovaUkrainaly bir developer tarapyndan edilýär. Eger app size peýdaly bolsa, app store —da bahasyz we birki söz goýuň, bu başga dil öwrenýänlere tapmaga kömek eder. Eger siz eýýäm ýazga geçiren bolsaňyz, sag boluň!',
+    body: 'SlovaUkrainaly bir programçy tarapyndan döredildi. Eger app size peýdaly bolsa, app store —da bahasyz we birki söz goýuň, bu başga dil öwrenýänlere tapmaga kömek eder. Eger siz eýýäm ýazga geçiren bolsaňyz, sag boluň!',
     rate: 'Hasyly',
     later: 'Soňra',
     laterA11y: 'Meni soňra ýatlat',

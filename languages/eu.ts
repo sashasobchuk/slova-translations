@@ -484,12 +484,12 @@ export const eu: TranslationSchema = {
       }
     },
     subtitleBookView: 'Azpitituluak / liburuaren ikuspegia',
-    sectionsPopupView: 'Atal / itzulpen popup bistarako',
+    sectionsPopupView: 'Atal eta itzulpenak pop-up leiho batean',
     linguistics: 'Hizkuntzalaritza (itzulpenak)',
     showOriginal: 'Erakutsi jatorrizkoa (— azpitituluak ez daude kargatuta)',
     blurOriginal: 'Mugitu jatorrizko sekuentzia',
     interactiveTranslation: 'Itzulpen interaktiboa (errendimendua murrizten du)',
-    blurTranslation: 'Lausoa zatiaren itzulpena (tap reveal)'
+    blurTranslation: 'Segmentuaren itzulpena lauso bihurtzea (sakatu erakusteko)'
   },
   protectedLayout: {
     profile: 'Nire etxea',
