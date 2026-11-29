@@ -1725,7 +1725,7 @@ export const th: TranslationSchema = {
       downloadingPct: (a) => `กำลังดาวน์โหลด… ${a}%`,
       deleteModel: 'ลบโมเดล',
       apiAddress: 'ที่อยู่ API',
-      apiAddressHint: 'URL แบบเต็ม เช่น http://192.168.0.5:11435/translate ส่วนขยายจะส่ง POST {text, source, target} และคาดหวัง {main} หรือ {translation}',
+      apiAddressHint: 'URL แบบเต็ม เช่น http://192.168.1.10:11435/translate ส่วนขยายจะส่ง POST {text, source, target} และคาดหวัง {main} หรือ {translation}',
       autoSwitched: 'สลับเอนจินอัตโนมัติแล้ว: Google ส่งข้อผิดพลาดกลับมา (อาจถูกบล็อก)',
       restoreGoogle: 'กลับไปใช้ Google',
       pairNote: 'เปลี่ยนคู่ภาษาได้ในส่วน «การตั้งค่าภาษา»',
@@ -3480,7 +3480,7 @@ export const th: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'ปิด',
-    hint: 'URL เต็มของ API การแปล เช่น http://192.168.0.5:11435/translate (คัดลอกที่อยู่จาก UI บนพีซีมาวางได้เลย) โทรศัพท์และพีซีต้องอยู่ในเครือข่ายเดียวกัน',
+    hint: 'URL เต็มของ API การแปล เช่น http://192.168.1.10:11435/translate (คัดลอกที่อยู่จาก UI บนพีซีมาวางได้เลย) โทรศัพท์และพีซีต้องอยู่ในเครือข่ายเดียวกัน',
     addressA11y: 'ที่อยู่ API ของตัวแปล',
     badUrl: 'ไม่ดูเหมือนที่อยู่',
     savedUrls: 'ที่อยู่ที่บันทึกไว้',

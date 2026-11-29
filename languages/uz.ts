@@ -1710,7 +1710,7 @@ export const uz: TranslationSchema = {
       downloadingPct: (a) => `Yuklab olish... ${a}%`,
       deleteModel: 'Modelni oʻchirish',
       apiAddress: 'API manzili',
-      apiAddressHint: 'Toʻliq URL, masalan: http://192.168.0.5:11435/tarjima qilish. Qo\'shimcha POST {matn, manba, maqsad} yuboradi va {asosiy} yoki {tarjima} ni kutadi.',
+      apiAddressHint: 'Toʻliq URL, masalan: http://192.168.1.10:11435/tarjima qilish. Qo\'shimcha POST {matn, manba, maqsad} yuboradi va {asosiy} yoki {tarjima} ni kutadi.',
       autoSwitched: 'Dvigatel avtomatik ravishda oʻchirildi: Google xatoliklarni qaytardi (ehtimol blok).',
       restoreGoogle: 'Qayta Google ga oʻtish',
       pairNote: 'Til juftligi "Til sozlamalari" bo\'limida o\'zgartiriladi.',
@@ -3473,7 +3473,7 @@ export const uz: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Yopish',
-    hint: 'Tarjima API-ning to\'liq URL-manzili, masalan http://192.168.0.5:11435/translate (kompyuterimizdagi foydalanuvchi interfeysining manzili shunday yopishtirilishi mumkin). Telefon va kompyuter bir xil tarmoqda.',
+    hint: 'Tarjima API-ning to\'liq URL-manzili, masalan http://192.168.1.10:11435/translate (kompyuterimizdagi foydalanuvchi interfeysining manzili shunday yopishtirilishi mumkin). Telefon va kompyuter bir xil tarmoqda.',
     addressA11y: 'Tarjimon API manzili',
     badUrl: 'Manzilga oʻxshamaydi',
     savedUrls: 'Saqlangan manzillar',

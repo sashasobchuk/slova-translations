@@ -1710,7 +1710,7 @@ export const lb: TranslationSchema = {
       downloadingPct: (a) => `Downloading ... ${a}%`,
       deleteModel: 'Modell läschen',
       apiAddress: 'API Adress',
-      apiAddressHint: 'Voll URL, z.B. http://192.168.0.5:11435/translate. D\'Extensioun schéckt e POST {Text, Quell, Zil} an erwaart {main} oder {translation}.',
+      apiAddressHint: 'Voll URL, z.B. http://192.168.1.10:11435/translate. D\'Extensioun schéckt e POST {Text, Quell, Zil} an erwaart {main} oder {translation}.',
       autoSwitched: 'De Motor gouf automatesch ageschalt: Google huet Feeler zréckginn (méiglech Block).',
       restoreGoogle: 'Wiesselt zréck op Google',
       pairNote: 'D\'Sproochpaar gëtt an der Sektioun "Sproocheinstellungen" geännert.',
@@ -3473,7 +3473,7 @@ export const lb: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Zesummen',
-    hint: 'Déi vollstänneg URL vun der Iwwersetzungs-API, zum Beispill http://192.168.0.5:11435/translate (d\'Adress vun eisem User-Interface vum PC kann esou wéi et ass gepasst ginn). Den Telefon an de PC sinn am selwechte Netzwierk.',
+    hint: 'Déi vollstänneg URL vun der Iwwersetzungs-API, zum Beispill http://192.168.1.10:11435/translate (d\'Adress vun eisem User-Interface vum PC kann esou wéi et ass gepasst ginn). Den Telefon an de PC sinn am selwechte Netzwierk.',
     addressA11y: 'Iwwersetzer API Adress',
     badUrl: 'Gesäit net aus wéi eng Adress',
     savedUrls: 'Gespäichert Adressen',

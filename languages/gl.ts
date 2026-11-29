@@ -1710,7 +1710,7 @@ export const gl: TranslationSchema = {
       downloadingPct: (a) => `Descargando... ${a}%`,
       deleteModel: 'Eliminar modelo',
       apiAddress: 'Dirección API',
-      apiAddressHint: 'URL completa, por exemplo: http://192.168.0.5:11435/translate. A extensión envía un POST {text, source, target} e agarda {main} ou {translation}.',
+      apiAddressHint: 'URL completa, por exemplo: http://192.168.1.10:11435/translate. A extensión envía un POST {text, source, target} e agarda {main} ou {translation}.',
       autoSwitched: 'O motor foi activado automaticamente: Google estaba devolvendo erros (posible bloqueo).',
       restoreGoogle: 'Volver a Google',
       pairNote: 'O par de idiomas cambia na sección "Configuración de idiomas".',
@@ -3473,7 +3473,7 @@ export const gl: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Pechado',
-    hint: 'A URL completa da API de tradución, por exemplo http://192.168.0.5:11435/translate (o enderezo da nosa UI desde o PC pódese pegar como está). O teléfono e o PC están na mesma rede.',
+    hint: 'A URL completa da API de tradución, por exemplo http://192.168.1.10:11435/translate (o enderezo da nosa UI desde o PC pódese pegar como está). O teléfono e o PC están na mesma rede.',
     addressA11y: 'Dirección da API do tradutor',
     badUrl: 'Non parece unha dirección',
     savedUrls: 'Direccións gardadas',

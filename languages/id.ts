@@ -1710,7 +1710,7 @@ export const id: TranslationSchema = {
       downloadingPct: (a) => `Mengunduh… ${a}%`,
       deleteModel: 'Hapus model',
       apiAddress: 'Alamat API',
-      apiAddressHint: 'URL lengkap, mis. http://192.168.0.5:11435/translate. Ekstensi mengirim POST {text, source, target} dan mengharapkan {main} atau {translation}.',
+      apiAddressHint: 'URL lengkap, mis. http://192.168.1.10:11435/translate. Ekstensi mengirim POST {text, source, target} dan mengharapkan {main} atau {translation}.',
       autoSwitched: 'Mesin dialihkan secara otomatis: Google mengembalikan kesalahan (kemungkinan pemblokiran).',
       restoreGoogle: 'Kembali ke Google',
       pairNote: 'Pasangan bahasa diubah di bagian "Pengaturan bahasa".',
@@ -3473,7 +3473,7 @@ export const id: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Tutup',
-    hint: 'URL lengkap API terjemahan, misalnya http://192.168.0.5:11435/translate (alamat UI kami dari PC dapat ditempel apa adanya). Ponsel dan PC berada di jaringan yang sama.',
+    hint: 'URL lengkap API terjemahan, misalnya http://192.168.1.10:11435/translate (alamat UI kami dari PC dapat ditempel apa adanya). Ponsel dan PC berada di jaringan yang sama.',
     addressA11y: 'Alamat API penerjemah',
     badUrl: 'Tidak terlihat seperti alamat',
     savedUrls: 'Alamat tersimpan',

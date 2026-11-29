@@ -1716,7 +1716,7 @@ export const cs: TranslationSchema = {
       downloadingPct: (a) => `Stahování… ${a} %`,
       deleteModel: 'Smazat model',
       apiAddress: 'Adresa API',
-      apiAddressHint: 'Úplná URL, např. http://192.168.0.5:11435/translate. Rozšíření odešle POST {text, source, target} a očekává {main} nebo {translation}.',
+      apiAddressHint: 'Úplná URL, např. http://192.168.1.10:11435/translate. Rozšíření odešle POST {text, source, target} a očekává {main} nebo {translation}.',
       autoSwitched: 'Nástroj byl přepnut automaticky: Google vracel chyby (možná blokace).',
       restoreGoogle: 'Vrátit Google',
       pairNote: 'Dvojice jazyků se mění v sekci „Nastavení jazyků“.',
@@ -3471,7 +3471,7 @@ export const cs: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Zavřít',
-    hint: 'Úplné URL API překladu, například http://192.168.0.5:11435/translate (adresu našeho UI z PC lze vložit tak, jak je). Telefon a PC musí být ve stejné síti.',
+    hint: 'Úplné URL API překladu, například http://192.168.1.10:11435/translate (adresu našeho UI z PC lze vložit tak, jak je). Telefon a PC musí být ve stejné síti.',
     addressA11y: 'Adresa API překladače',
     badUrl: 'Nepodobá se adrese',
     savedUrls: 'Uložené adresy',

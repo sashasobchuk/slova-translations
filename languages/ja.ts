@@ -1723,7 +1723,7 @@ export const ja: TranslationSchema = {
       downloadingPct: (a) => `ダウンロード中… ${a}%`,
       deleteModel: 'モデルを削除',
       apiAddress: 'APIアドレス',
-      apiAddressHint: '完全なURL（例: http://192.168.0.5:11435/translate）。拡張機能は POST {text, source, target} を送信し、{main} または {translation} を期待します。',
+      apiAddressHint: '完全なURL（例: http://192.168.1.10:11435/translate）。拡張機能は POST {text, source, target} を送信し、{main} または {translation} を期待します。',
       autoSwitched: 'エンジンを自動で切り替えました：Googleがエラーを返していました（ブロックの可能性）。',
       restoreGoogle: 'Googleに戻す',
       pairNote: '言語ペアは「言語設定」セクションで変更します。',
@@ -3478,7 +3478,7 @@ export const ja: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: '閉じる',
-    hint: '完全な翻訳API URL、例: http://192.168.0.5:11435/translate (PC UIのアドレスをそのまま貼り付け可)。スマホとPCは同じネットワークに。',
+    hint: '完全な翻訳API URL、例: http://192.168.1.10:11435/translate (PC UIのアドレスをそのまま貼り付け可)。スマホとPCは同じネットワークに。',
     addressA11y: '翻訳APIアドレス',
     badUrl: 'アドレスらしくありません',
     savedUrls: '保存済みアドレス',

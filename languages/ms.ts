@@ -1710,7 +1710,7 @@ export const ms: TranslationSchema = {
       downloadingPct: (a) => `Memuat turun… ${a}%`,
       deleteModel: 'Padam model',
       apiAddress: 'Alamat API',
-      apiAddressHint: 'URL penuh, cth. http://192.168.0.5:11435/translate. Sambungan menghantar POST {text, source, target} dan menjangkakan {main} atau {translation}.',
+      apiAddressHint: 'URL penuh, cth. http://192.168.1.10:11435/translate. Sambungan menghantar POST {text, source, target} dan menjangkakan {main} atau {translation}.',
       autoSwitched: 'Enjin ditukar secara automatik: Google mengembalikan ralat (kemungkinan sekatan).',
       restoreGoogle: 'Tukar kembali ke Google',
       pairNote: 'Pasangan bahasa ditukar dalam bahagian "Tetapan bahasa".',
@@ -3473,7 +3473,7 @@ export const ms: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Tutup',
-    hint: 'URL penuh API terjemahan, contohnya http://192.168.0.5:11435/translate (alamat UI kami daripada PC boleh ditampal seperti sedia ada). Telefon dan PC berada pada rangkaian yang sama.',
+    hint: 'URL penuh API terjemahan, contohnya http://192.168.1.10:11435/translate (alamat UI kami daripada PC boleh ditampal seperti sedia ada). Telefon dan PC berada pada rangkaian yang sama.',
     addressA11y: 'Alamat API penterjemah',
     badUrl: 'Tidak kelihatan seperti alamat',
     savedUrls: 'Alamat disimpan',

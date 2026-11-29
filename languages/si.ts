@@ -1710,7 +1710,7 @@ export const si: TranslationSchema = {
       downloadingPct: (a) => `බාගන්නවා... ${a}%`,
       deleteModel: 'ආකෘතිය මකන්න',
       apiAddress: 'API ලිපිනය',
-      apiAddressHint: 'සම්පූර්ණ URL එක, උදා. http://192.168.0.5:11435/පරිවර්තනය කරන්න. මෙම දිගුව POST {text, source, target} එකක් යවන අතර එය {main} හෝ {translation} එකක් බලාපොරොත්තු වෙනවා.',
+      apiAddressHint: 'සම්පූර්ණ URL එක, උදා. http://192.168.1.10:11435/පරිවර්තනය කරන්න. මෙම දිගුව POST {text, source, target} එකක් යවන අතර එය {main} හෝ {translation} එකක් බලාපොරොත්තු වෙනවා.',
       autoSwitched: 'එන්ජිම ස්වයංක් රීයව ක් රියා විරහිත විය: Google දෝෂ නැවත ලබා දුන්නේය (අනුමාන අවහිර කිරීම).',
       restoreGoogle: 'ආපසු Google වෙත මාරු කරන්න',
       pairNote: 'භාෂා යුගලය "භාෂා සැකසුම්" කොටසේදී වෙනස් වේ.',
@@ -3473,7 +3473,7 @@ export const si: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'වහන්න',
-    hint: 'පරිවර්තන API හි සම්පූර්ණ URL එක, උදාහරණයක් ලෙස http://192.168.0.5:11435/translate (පරිගණකයේ සිට අපගේ UI ලිපිනය පේස්ට් කළ හැකිය). දුරකථනය සහ පරිගණකය එකම ජාලයකට සම්බන්ධයි.',
+    hint: 'පරිවර්තන API හි සම්පූර්ණ URL එක, උදාහරණයක් ලෙස http://192.168.1.10:11435/translate (පරිගණකයේ සිට අපගේ UI ලිපිනය පේස්ට් කළ හැකිය). දුරකථනය සහ පරිගණකය එකම ජාලයකට සම්බන්ධයි.',
     addressA11y: 'පරිවර්තක API ලිපිනය',
     badUrl: 'ලිපිනයක් වගේ පේන්නෙ නෑ',
     savedUrls: 'ගබඩා කළ ලිපිනයන්',

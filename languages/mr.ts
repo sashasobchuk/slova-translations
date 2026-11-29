@@ -1723,7 +1723,7 @@ export const mr: TranslationSchema = {
       downloadingPct: (a) => `डाउनलोड होत आहे… ${a}%`,
       deleteModel: 'मॉडेल हटवा',
       apiAddress: 'API पत्ता',
-      apiAddressHint: 'पूर्ण URL, उदा. http://192.168.0.5:11435/translate. एक्स्टेंशन POST {text, source, target} पाठवते आणि {main} किंवा {translation} अपेक्षित धरते.',
+      apiAddressHint: 'पूर्ण URL, उदा. http://192.168.1.10:11435/translate. एक्स्टेंशन POST {text, source, target} पाठवते आणि {main} किंवा {translation} अपेक्षित धरते.',
       autoSwitched: 'इंजिन आपोआप बदलले: Google त्रुटी देत होता (ब्लॉक झालेला असू शकतो).',
       restoreGoogle: 'Google वर परत जा',
       pairNote: 'भाषा जोडी «भाषा सेटिंग्ज» विभागात बदलली जाते.',
@@ -1854,7 +1854,7 @@ export const mr: TranslationSchema = {
     alternativesA11y: 'भाषांतर पर्याय',
     pcAddress: 'PC पत्ता',
     notAnAddress: 'पत्त्यासारखे दिसत नाही',
-    pcUrlHint: 'पूर्ण भाषांतर API URL, उदाहरणार्थ http://192.168.0.5:11435/translate (आमच्या PC UI चा पत्ता जसा आहे तसा टाकता येतो). फोन आणि PC एकाच नेटवर्कमध्ये.',
+    pcUrlHint: 'पूर्ण भाषांतर API URL, उदाहरणार्थ http://192.168.1.10:11435/translate (आमच्या PC UI चा पत्ता जसा आहे तसा टाकता येतो). फोन आणि PC एकाच नेटवर्कमध्ये.',
     clearTextA11y: 'मजकूर साफ करा'
   },
   translateEngine: {
@@ -3478,7 +3478,7 @@ export const mr: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'बंद करा',
-    hint: 'पूर्ण भाषांतर API URL, उदाहरणार्थ http://192.168.0.5:11435/translate (PC मधील आमच्या UI चा पत्ता जसा आहे तसा टाकता येतो). फोन आणि PC एकाच नेटवर्कमध्ये.',
+    hint: 'पूर्ण भाषांतर API URL, उदाहरणार्थ http://192.168.1.10:11435/translate (PC मधील आमच्या UI चा पत्ता जसा आहे तसा टाकता येतो). फोन आणि PC एकाच नेटवर्कमध्ये.',
     addressA11y: 'भाषांतरकार API पत्ता',
     badUrl: 'पत्त्यासारखे दिसत नाही',
     savedUrls: 'जतन केलेले पत्ते',

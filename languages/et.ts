@@ -1710,7 +1710,7 @@ export const et: TranslationSchema = {
       downloadingPct: (a) => `Allalaadimine… ${a}%`,
       deleteModel: 'Kustuta mudel',
       apiAddress: 'API aadress',
-      apiAddressHint: 'Täielik URL, nt http://192.168.0.5:11435/translate. Laiendus saadab POST {text, source, target} ja ootab vastuseks {main} või {translation}.',
+      apiAddressHint: 'Täielik URL, nt http://192.168.1.10:11435/translate. Laiendus saadab POST {text, source, target} ja ootab vastuseks {main} või {translation}.',
       autoSwitched: 'Mootor vahetati automaatselt: Google tagastas vigu (võimalik blokeering).',
       restoreGoogle: 'Lülitu tagasi Google’ile',
       pairNote: 'Keelepaari muudetakse jaotises „Keeleseaded“.',
@@ -3473,7 +3473,7 @@ export const et: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Sulge',
-    hint: 'Tõlke-API täielik URL, näiteks http://192.168.0.5:11435/translate (arvuti kasutajaliidese aadressi saab kleepida muutmata kujul). Telefon ja arvuti peavad olema samas võrgus.',
+    hint: 'Tõlke-API täielik URL, näiteks http://192.168.1.10:11435/translate (arvuti kasutajaliidese aadressi saab kleepida muutmata kujul). Telefon ja arvuti peavad olema samas võrgus.',
     addressA11y: 'Tõlkija API aadress',
     badUrl: 'See ei paista olevat aadress',
     savedUrls: 'Salvestatud aadressid',

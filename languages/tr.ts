@@ -1726,7 +1726,7 @@ export const tr: TranslationSchema = {
       downloadingPct: (a) => `İndiriliyor… %${a}`,
       deleteModel: 'Modeli sil',
       apiAddress: 'API adresi',
-      apiAddressHint: 'Tam URL, ör. http://192.168.0.5:11435/translate. Uzantı POST {text, source, target} gönderir ve {main} veya {translation} bekler.',
+      apiAddressHint: 'Tam URL, ör. http://192.168.1.10:11435/translate. Uzantı POST {text, source, target} gönderir ve {main} veya {translation} bekler.',
       autoSwitched: 'Motor otomatik olarak değiştirildi: Google hata veriyordu (olası engel).',
       restoreGoogle: 'Google\'a geri dön',
       pairNote: 'Dil çifti «Dil ayarları» bölümünde değiştirilir.',
@@ -3481,7 +3481,7 @@ export const tr: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Kapat',
-    hint: 'Çeviri API\'ının tam URL\'si, örneğin http://192.168.0.5:11435/translate (PC\'deki arayüz adresimizi olduğu gibi yapıştırabilirsiniz). Telefon ve PC aynı ağda olmalıdır.',
+    hint: 'Çeviri API\'ının tam URL\'si, örneğin http://192.168.1.10:11435/translate (PC\'deki arayüz adresimizi olduğu gibi yapıştırabilirsiniz). Telefon ve PC aynı ağda olmalıdır.',
     addressA11y: 'Çevirmen API adresi',
     badUrl: 'Adrese benzemiyor',
     savedUrls: 'Kayıtlı adresler',

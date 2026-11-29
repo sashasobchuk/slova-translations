@@ -1726,7 +1726,7 @@ export const nl: TranslationSchema = {
       downloadingPct: (a) => `Downloaden… ${a}%`,
       deleteModel: 'Model verwijderen',
       apiAddress: 'API-adres',
-      apiAddressHint: 'Volledige URL, bijv. http://192.168.0.5:11435/translate. De extensie stuurt een POST {text, source, target} en verwacht {main} of {translation}.',
+      apiAddressHint: 'Volledige URL, bijv. http://192.168.1.10:11435/translate. De extensie stuurt een POST {text, source, target} en verwacht {main} of {translation}.',
       autoSwitched: 'De engine is automatisch omgeschakeld: Google gaf fouten (mogelijk geblokkeerd).',
       restoreGoogle: 'Terug naar Google',
       pairNote: 'Het taalpaar wijzig je in het onderdeel «Taalinstellingen».',
@@ -3481,7 +3481,7 @@ export const nl: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Sluiten',
-    hint: 'Volledige vertaal API URL, bv. http://192.168.0.5:11435/translate (adres van PC UI kan zo geplakt). Telefoon en PC opzelfde netwerk.',
+    hint: 'Volledige vertaal API URL, bv. http://192.168.1.10:11435/translate (adres van PC UI kan zo geplakt). Telefoon en PC opzelfde netwerk.',
     addressA11y: 'Vertaler API Adres',
     badUrl: 'Lijkt niet op adres',
     savedUrls: 'Opgeslagen Adressen',

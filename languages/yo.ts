@@ -1717,7 +1717,7 @@ export const yo: TranslationSchema = {
       downloadingPct: (a) => `Ń gbà… ${a}%`,
       deleteModel: 'Pa àwòṣe rẹ́',
       apiAddress: 'Àdírẹ́sì API',
-      apiAddressHint: 'URL kíkún, bíi http://192.168.0.5:11435/translate. Àfikún náà ń fi POST {text, source, target} ránṣẹ́, ó sì ń retí {main} tàbí {translation}.',
+      apiAddressHint: 'URL kíkún, bíi http://192.168.1.10:11435/translate. Àfikún náà ń fi POST {text, source, target} ránṣẹ́, ó sì ń retí {main} tàbí {translation}.',
       autoSwitched: 'A ti yí ẹ́ńjìnnì padà fúnra rẹ̀: Google ń da àṣìṣe padà (ó lè jẹ́ pé a dí i lọ́wọ́).',
       restoreGoogle: 'Pa dà sí Google',
       pairNote: 'A máa ń yí àwọn èdè méjì padà nínú apá «Ètò èdè».',
@@ -3472,7 +3472,7 @@ export const yo: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Pa',
-    hint: 'URL kíkún ti API ìtumọ̀, àpẹẹrẹ http://192.168.0.5:11435/translate (o lè lẹ mọ́ àdírẹ́sì UI wa láti PC rẹ tààràtà). Fóònù àti PC wà lórí nẹ́twọ̀kì kan náà.',
+    hint: 'URL kíkún ti API ìtumọ̀, àpẹẹrẹ http://192.168.1.10:11435/translate (o lè lẹ mọ́ àdírẹ́sì UI wa láti PC rẹ tààràtà). Fóònù àti PC wà lórí nẹ́twọ̀kì kan náà.',
     addressA11y: 'Àdírẹ́sì API olùtumọ̀',
     badUrl: 'Kò jọ àdírẹ́sì',
     savedUrls: 'Àwọn àdírẹ́sì tí a fi pamọ́',

@@ -1787,7 +1787,7 @@ export const uk = {
       downloadingPct: (a) => `Завантаження… ${a}%`,
       deleteModel: 'Видалити модель',
       apiAddress: 'Адреса API',
-      apiAddressHint: 'Повний URL, наприклад http://192.168.0.5:11435/translate. Розширення шле POST {text, source, target} і чекає {main} або {translation}.',
+      apiAddressHint: 'Повний URL, наприклад http://192.168.1.10:11435/translate. Розширення шле POST {text, source, target} і чекає {main} або {translation}.',
       autoSwitched: 'Рушій перемкнено автоматично: Google віддавав помилки (можливий блок).',
       restoreGoogle: 'Повернути Google',
       pairNote: 'Пара мов змінюється в розділі «Налаштування мов».',
@@ -3521,7 +3521,7 @@ export const uk = {
   },
   pcTranslateModal: {
     closeA11y: 'Закрити',
-    hint: 'Повний URL API перекладу, наприклад http://192.168.0.5:11435/translate (адресу нашого UI з ПК можна вставити як є). Телефон і ПК в одній мережі.',
+    hint: 'Повний URL API перекладу, наприклад http://192.168.1.10:11435/translate (адресу нашого UI з ПК можна вставити як є). Телефон і ПК в одній мережі.',
     addressA11y: 'Адреса API перекладача',
     badUrl: 'Не схоже на адресу',
     savedUrls: 'Збережені адреси',

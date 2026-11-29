@@ -1710,7 +1710,7 @@ export const su: TranslationSchema = {
       downloadingPct: (a) => `Ngundeur... ${a}%`,
       deleteModel: 'Pupuskeun modél',
       apiAddress: 'Alamat API',
-      apiAddressHint: 'URL lengkep, contona http://192.168.0.5:11435/narjamahkeun. Ekstensi ngirim POST {téks, sumber, target} jeung ekspektasi {main} atawa {translation}.',
+      apiAddressHint: 'URL lengkep, contona http://192.168.1.10:11435/narjamahkeun. Ekstensi ngirim POST {téks, sumber, target} jeung ekspektasi {main} atawa {translation}.',
       autoSwitched: 'Mesin ieu dipindahkeun otomatis: Google ieu balik kasalahan (mungkin blok).',
       restoreGoogle: 'Ngaganti deui ka Google',
       pairNote: 'Pasangan basa dirobah dina bagian "Setting Basa".',
@@ -3473,7 +3473,7 @@ export const su: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Tutup',
-    hint: 'URL lengkep tina API panarjamahan, contona http://192.168.0.5:11435/translate (alamat UI urang ti PC bisa napel sakumaha anu kasebut). Telepon jeung PC aya dina jaringan anu sarua.',
+    hint: 'URL lengkep tina API panarjamahan, contona http://192.168.1.10:11435/translate (alamat UI urang ti PC bisa napel sakumaha anu kasebut). Telepon jeung PC aya dina jaringan anu sarua.',
     addressA11y: 'Alamat API Panarjamah',
     badUrl: 'Teu kasampak kawas hiji alamat',
     savedUrls: 'Alamat nu disimpen',

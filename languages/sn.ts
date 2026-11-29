@@ -1710,7 +1710,7 @@ export const sn: TranslationSchema = {
       downloadingPct: (a) => `Kurodha pasi... ${a}%`,
       deleteModel: 'Bvisa muenzaniso',
       apiAddress: 'Kero yeAPI',
-      apiAddressHint: 'URL yakazara, semuenzaniso http://192.168.0.5:11435/translate. Kuwedzera kunotumira POST {chinyorwa, manyuko, chinangwa} uye kunotarisira {main} kana {translation}.',
+      apiAddressHint: 'URL yakazara, semuenzaniso http://192.168.1.10:11435/translate. Kuwedzera kunotumira POST {chinyorwa, manyuko, chinangwa} uye kunotarisira {main} kana {translation}.',
       autoSwitched: 'Injini yakachinjwa otomatiki: Google yakanga ichidzorera zvikanganiso (zvinobvira kuvhara).',
       restoreGoogle: 'Chinja kudzokera ku Google',
       pairNote: 'Mitauro miviri yacho inochinjwa muchikamu chinonzi "Language settings".',
@@ -3473,7 +3473,7 @@ export const sn: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Vhara',
-    hint: 'The URL zvizere rokushandura API, somuenzaniso http://192.168.0.5:11435/translate (kero yedu UI kubva PC inogona pasted sezvo ari). Runhare nePC zviri pamambure mamwe chetewo.',
+    hint: 'The URL zvizere rokushandura API, somuenzaniso http://192.168.1.10:11435/translate (kero yedu UI kubva PC inogona pasted sezvo ari). Runhare nePC zviri pamambure mamwe chetewo.',
     addressA11y: 'Mushanduri API kero',
     badUrl: 'Hakuratidziki sekero',
     savedUrls: 'Kero dzakachengetwa',

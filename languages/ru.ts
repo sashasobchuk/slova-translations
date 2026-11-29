@@ -1722,7 +1722,7 @@ export const ru: TranslationSchema = {
       downloadingPct: (a) => `Загрузка… ${a}%`,
       deleteModel: 'Удалить модель',
       apiAddress: 'Адрес API',
-      apiAddressHint: 'Полный URL, например http://192.168.0.5:11435/translate. Расширение шлёт POST {text, source, target} и ждёт {main} или {translation}.',
+      apiAddressHint: 'Полный URL, например http://192.168.1.10:11435/translate. Расширение шлёт POST {text, source, target} и ждёт {main} или {translation}.',
       autoSwitched: 'Движок переключён автоматически: Google отдавал ошибки (возможна блокировка).',
       restoreGoogle: 'Вернуть Google',
       pairNote: 'Пара языков меняется в разделе «Настройки языков».',
@@ -3477,7 +3477,7 @@ export const ru: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Закрыть',
-    hint: 'Полный перевод API URL, например http://192.168.0.5:11435/translate (адрес из нашего PC UI может подставиться автоматически). Телефон и ПК в одной сети.',
+    hint: 'Полный перевод API URL, например http://192.168.1.10:11435/translate (адрес из нашего PC UI может подставиться автоматически). Телефон и ПК в одной сети.',
     addressA11y: 'API адрес переводчика',
     badUrl: 'Не похоже на адрес',
     savedUrls: 'Сохраненные адреса',

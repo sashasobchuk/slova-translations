@@ -1710,7 +1710,7 @@ export const mn: TranslationSchema = {
       downloadingPct: (a) => `Татаж авах ... ${a}%`,
       deleteModel: 'Зургийг устгах',
       apiAddress: 'API хаяг',
-      apiAddressHint: 'Бүрэн URL, жишээ нь: http://192.168.0.5:11435/translate. Нэмэлт нь POST {text, source, target} -г илгээж, {main} эсвэл {translation} -г хүлээж байна.',
+      apiAddressHint: 'Бүрэн URL, жишээ нь: http://192.168.1.10:11435/translate. Нэмэлт нь POST {text, source, target} -г илгээж, {main} эсвэл {translation} -г хүлээж байна.',
       autoSwitched: 'Хөдөлгүүр нь автоматаар шилжсэн: Google алдааг буцааж байсан (боломжтой саад).',
       restoreGoogle: 'Google-д буцах',
       pairNote: 'Хэлний хос нь "Хэлний тохиргоо" хэсэгт өөрчлөгддөг.',
@@ -3473,7 +3473,7 @@ export const mn: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Ойролцоо',
-    hint: 'Орчуулгын API-ийн бүрэн URL, жишээ нь http://192.168.0.5:11435/translate (PC-ээс манай UI-ийн хаягийг байгаагаар нь хавсаргаж болно). Гар утас болон компьютер нь нэг сүлжээнд байдаг.',
+    hint: 'Орчуулгын API-ийн бүрэн URL, жишээ нь http://192.168.1.10:11435/translate (PC-ээс манай UI-ийн хаягийг байгаагаар нь хавсаргаж болно). Гар утас болон компьютер нь нэг сүлжээнд байдаг.',
     addressA11y: 'Орчуулагчийн API хаяг',
     badUrl: 'хаяг шиг харагдахгүй байна',
     savedUrls: 'хадгалагдсан хаяг',

@@ -1704,7 +1704,7 @@ export const ko: TranslationSchema = {
       downloadingPct: (a) => `다운로드 중… ${a}%`,
       deleteModel: '모델 삭제',
       apiAddress: 'API 주소',
-      apiAddressHint: '전체 URL(예: http://192.168.0.5:11435/translate). 확장 프로그램이 POST {text, source, target}를 보내고 {main} 또는 {translation}을 기대합니다.',
+      apiAddressHint: '전체 URL(예: http://192.168.1.10:11435/translate). 확장 프로그램이 POST {text, source, target}를 보내고 {main} 또는 {translation}을 기대합니다.',
       autoSwitched: '엔진이 자동으로 전환되었습니다. Google에서 오류가 발생했습니다(차단 가능성).',
       restoreGoogle: 'Google로 되돌리기',
       pairNote: '언어 쌍은 «언어 설정» 섹션에서 변경합니다.',
@@ -3467,7 +3467,7 @@ export const ko: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: '닫기',
-    hint: '전체 번역 API URL, 예: http://192.168.0.5:11435/translate (PC의 UI 주소를 그대로 붙여넣을 수 있습니다). 휴대폰과 PC는 동일 네트워크에 있습니다.',
+    hint: '전체 번역 API URL, 예: http://192.168.1.10:11435/translate (PC의 UI 주소를 그대로 붙여넣을 수 있습니다). 휴대폰과 PC는 동일 네트워크에 있습니다.',
     addressA11y: '번역기 API 주소',
     badUrl: '주소 형태가 아닙니다',
     savedUrls: '저장된 주소',

@@ -1721,7 +1721,7 @@ export const zhHans: TranslationSchema = {
       downloadingPct: (a) => `下载中… ${a}%`,
       deleteModel: '删除模型',
       apiAddress: 'API 地址',
-      apiAddressHint: '完整 URL，例如 http://192.168.0.5:11435/translate。扩展会发送 POST {text, source, target}，并期望返回 {main} 或 {translation}。',
+      apiAddressHint: '完整 URL，例如 http://192.168.1.10:11435/translate。扩展会发送 POST {text, source, target}，并期望返回 {main} 或 {translation}。',
       autoSwitched: '已自动切换引擎：Google 返回错误（可能被屏蔽）。',
       restoreGoogle: '切换回 Google',
       pairNote: '语言对可在“语言设置”部分更改。',
@@ -3476,7 +3476,7 @@ export const zhHans: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: '关闭',
-    hint: '翻译 API 的完整 URL，例如 http://192.168.0.5:11435/translate（可以直接粘贴电脑 UI 上的地址）。手机和电脑需在同一网络中。',
+    hint: '翻译 API 的完整 URL，例如 http://192.168.1.10:11435/translate（可以直接粘贴电脑 UI 上的地址）。手机和电脑需在同一网络中。',
     addressA11y: '翻译器 API 地址',
     badUrl: '看起来不是地址',
     savedUrls: '已保存的地址',

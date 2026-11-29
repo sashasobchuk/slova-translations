@@ -1710,7 +1710,7 @@ export const lo: TranslationSchema = {
       downloadingPct: (a) => `ການດາວໂຫລດ... ${a}%`,
       deleteModel: 'ລຶບຮູບແບບ',
       apiAddress: 'ທີ່ຢູ່ API',
-      apiAddressHint: 'URL ເຕັມ, ຕົວຢ່າງ: http://192.168.0.5:11435/translate. ການຂະຫຍາຍສົ່ງ POST {text, source, target} ແລະຄາດຫວັງ {main} ຫຼື {translation}.',
+      apiAddressHint: 'URL ເຕັມ, ຕົວຢ່າງ: http://192.168.1.10:11435/translate. ການຂະຫຍາຍສົ່ງ POST {text, source, target} ແລະຄາດຫວັງ {main} ຫຼື {translation}.',
       autoSwitched: 'ເຄື່ອງຈັກໄດ້ຖືກປ່ຽນໂດຍອັດຕະໂນມັດ: Google ໄດ້ສົ່ງຄືນຂໍ້ຜິດພາດ (ເປັນໄປໄດ້ຂັດຂວາງ).',
       restoreGoogle: 'ປ່ຽນກັບໄປທີ່ Google',
       pairNote: 'ຄູ່ພາສາຖືກປ່ຽນໃນພາກ "ການຕັ້ງຄ່າພາສາ".',
@@ -3473,7 +3473,7 @@ export const lo: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'ປິດ',
-    hint: 'URL ເຕັມຂອງ API ການແປພາສາ, ຍົກຕົວຢ່າງ http://192.168.0.5:11435/translate (ທີ່ຢູ່ຂອງ UI ຂອງພວກເຮົາຈາກ PC ສາມາດຖືກວາງໄວ້ໄດ້). ໂທລະສັບແລະຄອມພິວເຕີແມ່ນຢູ່ໃນເຄືອຂ່າຍດຽວກັນ.',
+    hint: 'URL ເຕັມຂອງ API ການແປພາສາ, ຍົກຕົວຢ່າງ http://192.168.1.10:11435/translate (ທີ່ຢູ່ຂອງ UI ຂອງພວກເຮົາຈາກ PC ສາມາດຖືກວາງໄວ້ໄດ້). ໂທລະສັບແລະຄອມພິວເຕີແມ່ນຢູ່ໃນເຄືອຂ່າຍດຽວກັນ.',
     addressA11y: 'ທີ່ຢູ່ API Translator',
     badUrl: 'ບໍ່ເບິ່ງຄືວ່າເປັນທີ່ຢູ່',
     savedUrls: 'ທີ່ຢູ່ທີ່ເກັບໄວ້',

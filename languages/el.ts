@@ -1711,7 +1711,7 @@ export const el: TranslationSchema = {
       downloadingPct: (a) => `Λήψη… ${a}%`,
       deleteModel: 'Διαγραφή μοντέλου',
       apiAddress: 'Διεύθυνση API',
-      apiAddressHint: 'Πλήρες URL, π.χ. [http://192.168.0.5:11435/translate](https://www.google.com/search?q=http://192.168.0.5:11435/translate). Η επέκταση στέλνει POST {text, source, target} και αναμένει {main} ή {translation}.',
+      apiAddressHint: 'Πλήρες URL, π.χ. [http://192.168.1.10:11435/translate](https://www.google.com/search?q=http://192.168.1.10:11435/translate). Η επέκταση στέλνει POST {text, source, target} και αναμένει {main} ή {translation}.',
       autoSwitched: 'Η μηχανή άλλαξε αυτόματα: το Google επέστρεφε σφάλματα (πιθανός αποκλεισμός).',
       restoreGoogle: 'Εναλλαγή πίσω στο Google',
       pairNote: 'Το ζεύγος γλωσσών αλλάζει στην ενότητα «Ρυθμίσεις γλώσσας».',
@@ -3474,7 +3474,7 @@ export const el: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Κλείσιμο',
-    hint: 'Το πλήρες URL του API μετάφρασης, για παράδειγμα [http://192.168.0.5:11435/translate](https://www.google.com/search?q=http://192.168.0.5:11435/translate) (η διεύθυνση του UI μας από τον υπολογιστή μπορεί να επικολληθεί ως έχει). Το τηλέφωνο και ο υπολογιστής βρίσκονται στο ίδιο δίκτυο.',
+    hint: 'Το πλήρες URL του API μετάφρασης, για παράδειγμα [http://192.168.1.10:11435/translate](https://www.google.com/search?q=http://192.168.1.10:11435/translate) (η διεύθυνση του UI μας από τον υπολογιστή μπορεί να επικολληθεί ως έχει). Το τηλέφωνο και ο υπολογιστής βρίσκονται στο ίδιο δίκτυο.',
     addressA11y: 'Διεύθυνση API μεταφραστή',
     badUrl: 'Δεν μοιάζει με διεύθυνση',
     savedUrls: 'Αποθηκευμένες διευθύνσεις',

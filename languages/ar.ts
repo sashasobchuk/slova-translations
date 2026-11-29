@@ -1724,7 +1724,7 @@ export const ar: TranslationSchema = {
       downloadingPct: (a) => `جارٍ التنزيل… ${a}%`,
       deleteModel: 'حذف النموذج',
       apiAddress: 'عنوان API',
-      apiAddressHint: 'عنوان URL كامل، مثل http://192.168.0.5:11435/translate. يرسل الامتداد طلب POST {text, source, target} وينتظر {main} أو {translation}.',
+      apiAddressHint: 'عنوان URL كامل، مثل http://192.168.1.10:11435/translate. يرسل الامتداد طلب POST {text, source, target} وينتظر {main} أو {translation}.',
       autoSwitched: 'تم تبديل المحرك تلقائيًا: كان Google يعيد أخطاء (قد يكون هناك حظر).',
       restoreGoogle: 'العودة إلى Google',
       pairNote: 'يتم تغيير زوج اللغات في قسم «إعدادات اللغات».',
@@ -3479,7 +3479,7 @@ export const ar: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'إغلاق',
-    hint: 'عنوان API الكامل للترجمة، مثلًا http://192.168.0.5:11435/translate (يمكن لصق عنوان واجهتنا من الكمبيوتر كما هو). يجب أن يكون الهاتف والكمبيوتر على الشبكة نفسها.',
+    hint: 'عنوان API الكامل للترجمة، مثلًا http://192.168.1.10:11435/translate (يمكن لصق عنوان واجهتنا من الكمبيوتر كما هو). يجب أن يكون الهاتف والكمبيوتر على الشبكة نفسها.',
     addressA11y: 'عنوان API المترجم',
     badUrl: 'لا يبدو كعنوان',
     savedUrls: 'العناوين المحفوظة',

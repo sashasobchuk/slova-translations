@@ -1710,7 +1710,7 @@ export const hu: TranslationSchema = {
       downloadingPct: (a) => `Letöltés… ${a}%`,
       deleteModel: 'Modell törlése',
       apiAddress: 'API-cím',
-      apiAddressHint: 'Teljes URL, pl. http://192.168.0.5:11435/translate. A bővítmény POST {text, source, target} kérést küld, és {main} vagy {translation} választ vár.',
+      apiAddressHint: 'Teljes URL, pl. http://192.168.1.10:11435/translate. A bővítmény POST {text, source, target} kérést küld, és {main} vagy {translation} választ vár.',
       autoSwitched: 'A motor automatikusan átváltott: a Google hibákat adott vissza (lehetséges blokkolás).',
       restoreGoogle: 'Visszaváltás a Google-ra',
       pairNote: 'A nyelvpár a „Nyelvi beállítások” szakaszban módosítható.',
@@ -3473,7 +3473,7 @@ export const hu: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Bezárás',
-    hint: 'A fordító-API teljes URL-je, például http://192.168.0.5:11435/translate (a PC-n lévő felületünk címe változtatás nélkül beilleszthető). A telefon és a PC ugyanazon a hálózaton van.',
+    hint: 'A fordító-API teljes URL-je, például http://192.168.1.10:11435/translate (a PC-n lévő felületünk címe változtatás nélkül beilleszthető). A telefon és a PC ugyanazon a hálózaton van.',
     addressA11y: 'Fordító-API címe',
     badUrl: 'Nem tűnik címnek',
     savedUrls: 'Mentett címek',

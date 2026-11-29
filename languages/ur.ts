@@ -1710,7 +1710,7 @@ export const ur: TranslationSchema = {
       downloadingPct: (a) => `ڈاؤن لوڈ ہو رہا ہے… ${a}%`,
       deleteModel: 'ماڈل حذف کریں',
       apiAddress: 'API پتہ',
-      apiAddressHint: 'مکمل URL، مثلاً http://192.168.0.5:11435/translate۔ ایکسٹینشن POST {text, source, target} بھیجتی ہے اور {main} یا {translation} کی توقع رکھتی ہے۔',
+      apiAddressHint: 'مکمل URL، مثلاً http://192.168.1.10:11435/translate۔ ایکسٹینشن POST {text, source, target} بھیجتی ہے اور {main} یا {translation} کی توقع رکھتی ہے۔',
       autoSwitched: 'انجن خودکار طور پر تبدیل ہو گیا: Google خرابیاں واپس کر رہا تھا (ممکنہ بلاک)۔',
       restoreGoogle: 'واپس Google پر سوئچ کریں',
       pairNote: 'زبان کا جوڑا "زبان کی ترتیبات" سیکشن میں تبدیل کیا جاتا ہے۔',
@@ -3473,7 +3473,7 @@ export const ur: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'بند کریں',
-    hint: 'ترجمہ API کا مکمل URL، مثال کے طور پر http://192.168.0.5:11435/translate (پی سی سے ہمارے UI کا پتہ جوں کا توں پیسٹ کیا جا سکتا ہے)۔ فون اور پی سی ایک ہی نیٹ ورک پر ہیں۔',
+    hint: 'ترجمہ API کا مکمل URL، مثال کے طور پر http://192.168.1.10:11435/translate (پی سی سے ہمارے UI کا پتہ جوں کا توں پیسٹ کیا جا سکتا ہے)۔ فون اور پی سی ایک ہی نیٹ ورک پر ہیں۔',
     addressA11y: 'مترجم API پتہ',
     badUrl: 'پتہ جیسا نہیں لگتا',
     savedUrls: 'محفوظ شدہ پتے',

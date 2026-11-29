@@ -1708,7 +1708,7 @@ extension: {
       downloadingPct: (a) => `Sťahuje sa… ${a}%`,
       deleteModel: 'Odstrániť model',
       apiAddress: 'Adresa API',
-      apiAddressHint: 'Úplná URL, napr. http://192.168.0.5:11435/translate. Rozšírenie pošle POST {text, source, target} a očakáva {main} alebo {translation}.',
+      apiAddressHint: 'Úplná URL, napr. http://192.168.1.10:11435/translate. Rozšírenie pošle POST {text, source, target} a očakáva {main} alebo {translation}.',
       autoSwitched: 'Nástroj bol prepnutý automaticky: Google vracal chyby (možné zablokovanie).',
       restoreGoogle: 'Prepnutie späť na Google',
       pairNote: 'Jazykový pár sa mení v sekcii „Nastavenia jazykov“.',
@@ -3471,7 +3471,7 @@ tts: {
   },
   pcTranslateModal: {
     closeA11y: 'Zavrieť',
-    hint: 'Úplná URL prekladového API, napríklad http://192.168.0.5:11435/translate (adresu nášho UI z PC možno vložiť tak, ako je). Telefón a PC sú na rovnakej sieti.',
+    hint: 'Úplná URL prekladového API, napríklad http://192.168.1.10:11435/translate (adresu nášho UI z PC možno vložiť tak, ako je). Telefón a PC sú na rovnakej sieti.',
     addressA11y: 'Adresa API prekladača',
     badUrl: 'Nevyzerá to ako adresa',
     savedUrls: 'Uložené adresy',

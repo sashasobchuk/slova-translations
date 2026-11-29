@@ -1710,7 +1710,7 @@ export const tk: TranslationSchema = {
       downloadingPct: (a) => `Ýükleýiş... ${a}%`,
       deleteModel: 'Modeli aýyr',
       apiAddress: 'API adresi',
-      apiAddressHint: 'Bütin URL, mysal üçin http://192.168.0.5:11435/translate. Uzynlama bir POST {text, source, target} iberýär we {main} ýa-da {translation} garaşýar.',
+      apiAddressHint: 'Bütin URL, mysal üçin http://192.168.1.10:11435/translate. Uzynlama bir POST {text, source, target} iberýär we {main} ýa-da {translation} garaşýar.',
       autoSwitched: 'Motoryň öz-özünden çalşyrylmagy: Google nähaklyklary gaýtaryp berýärdi (mümkin blok).',
       restoreGoogle: 'Google-e gaýd et',
       pairNote: 'Dil jübüti "Dil düzümleri" bölüminde çalşyrylýar.',
@@ -3473,7 +3473,7 @@ export const tk: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Ýapyk',
-    hint: 'Terjimeçi API-niň doly URL-i, mysal üçin http://192.168.0.5:11435/translate (kompýuterimizden UI-niň adresini edil bar ýaly ýapyşdyryp bolýar). Telefon we kompýuter bir şəbəkede.',
+    hint: 'Terjimeçi API-niň doly URL-i, mysal üçin http://192.168.1.10:11435/translate (kompýuterimizden UI-niň adresini edil bar ýaly ýapyşdyryp bolýar). Telefon we kompýuter bir şəbəkede.',
     addressA11y: 'Terjimeçi API Adresi',
     badUrl: 'Adres ýaly görünmeýär',
     savedUrls: 'Gaýd edilen adresler',

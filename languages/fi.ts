@@ -1710,7 +1710,7 @@ export const fi: TranslationSchema = {
       downloadingPct: (a) => `Ladataan… ${a}%`,
       deleteModel: 'Poista malli',
       apiAddress: 'API-osoite',
-      apiAddressHint: 'Koko URL, esim. http://192.168.0.5:11435/translate. Laajennus lähettää POST-pyynnön {text, source, target} ja odottaa vastausta {main} tai {translation}.',
+      apiAddressHint: 'Koko URL, esim. http://192.168.1.10:11435/translate. Laajennus lähettää POST-pyynnön {text, source, target} ja odottaa vastausta {main} tai {translation}.',
       autoSwitched: 'Moottori vaihdettiin automaattisesti: Google palautti virheitä (mahdollinen esto).',
       restoreGoogle: 'Vaihda takaisin Googleen',
       pairNote: 'Kieliparia vaihdetaan ”Kieliasetukset”-osiossa.',
@@ -3473,7 +3473,7 @@ export const fi: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Sulje',
-    hint: 'Käännös-API:n koko URL-osoite, esimerkiksi http://192.168.0.5:11435/translate (tietokoneen käyttöliittymämme osoitteen voi liittää sellaisenaan). Puhelin ja tietokone ovat samassa verkossa.',
+    hint: 'Käännös-API:n koko URL-osoite, esimerkiksi http://192.168.1.10:11435/translate (tietokoneen käyttöliittymämme osoitteen voi liittää sellaisenaan). Puhelin ja tietokone ovat samassa verkossa.',
     addressA11y: 'Kääntäjä-API:n osoite',
     badUrl: 'Ei näytä osoitteelta',
     savedUrls: 'Tallennetut osoitteet',

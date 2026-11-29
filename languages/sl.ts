@@ -1710,7 +1710,7 @@ export const sl: TranslationSchema = {
       downloadingPct: (a) => `Prenašanje … ${a}%`,
       deleteModel: 'Izbriši model',
       apiAddress: 'Naslov API',
-      apiAddressHint: 'Celoten URL, npr. http://192.168.0.5:11435/translate. Razširitev pošlje POST {text, source, target} in pričakuje {main} ali {translation}.',
+      apiAddressHint: 'Celoten URL, npr. http://192.168.1.10:11435/translate. Razširitev pošlje POST {text, source, target} in pričakuje {main} ali {translation}.',
       autoSwitched: 'Prevajalnik je bil samodejno preklopljen: Google je vračal napake (možna blokada).',
       restoreGoogle: 'Preklopi nazaj na Google',
       pairNote: 'Jezikovni par spremenite v razdelku »Nastavitve jezikov«.',
@@ -3473,7 +3473,7 @@ export const sl: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Zapri',
-    hint: 'Celoten URL prevajalskega API-ja, na primer http://192.168.0.5:11435/translate (naslov našega vmesnika iz računalnika lahko prilepite takšnega, kot je). Telefon in računalnik sta v istem omrežju.',
+    hint: 'Celoten URL prevajalskega API-ja, na primer http://192.168.1.10:11435/translate (naslov našega vmesnika iz računalnika lahko prilepite takšnega, kot je). Telefon in računalnik sta v istem omrežju.',
     addressA11y: 'Naslov prevajalskega API-ja',
     badUrl: 'Ni videti kot naslov',
     savedUrls: 'Shranjeni naslovi',

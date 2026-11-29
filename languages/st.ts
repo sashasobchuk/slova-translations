@@ -1710,7 +1710,7 @@ export const st: TranslationSchema = {
       downloadingPct: (a) => `Ho jarolla... ${a}%`,
       deleteModel: 'Tlosa mohlala',
       apiAddress: 'Aterese ea API',
-      apiAddressHint: 'URL e feletseng, mohlala: http://192.168.0.5:11435/translate. Keketso e romela POST {text, source, target} \'me e lebeletse {main} kapa {translation}.',
+      apiAddressHint: 'URL e feletseng, mohlala: http://192.168.1.10:11435/translate. Keketso e romela POST {text, source, target} \'me e lebeletse {main} kapa {translation}.',
       autoSwitched: 'Enjene e ile ea tima ka tsela e iketsang: Google e ne e khutlisa liphoso (ho thibeloa ho ka khonehang).',
       restoreGoogle: 'Khutlela ho Google',
       pairNote: 'Lipuo tse peli li fetoloa karolong ea "Lisebelisoa tsa Puo".',
@@ -3473,7 +3473,7 @@ export const st: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Ho koala',
-    hint: 'URL e feletseng ea API ea phetolelo, mohlala http://192.168.0.5:11435/translate (aterese ea UI ea rona e tsoang ho PC e ka kenngoa kamoo e leng kateng). Fono le PC li\' neteng e le\' ngoe.',
+    hint: 'URL e feletseng ea API ea phetolelo, mohlala http://192.168.1.10:11435/translate (aterese ea UI ea rona e tsoang ho PC e ka kenngoa kamoo e leng kateng). Fono le PC li\' neteng e le\' ngoe.',
     addressA11y: 'Aterese ea API ea Mofetoleli',
     badUrl: 'Ha e shebahale joaloka aterese',
     savedUrls: 'Liaterese tse bolokiloeng',

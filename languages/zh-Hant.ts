@@ -1724,7 +1724,7 @@ export const zhHant: TranslationSchema = {
       downloadingPct: (a) => `下載中… ${a}%`,
       deleteModel: '刪除模型',
       apiAddress: 'API 位址',
-      apiAddressHint: '完整 URL，例如 http://192.168.0.5:11435/translate。擴充功能會傳送 POST {text, source, target}，並期望回傳 {main} 或 {translation}。',
+      apiAddressHint: '完整 URL，例如 http://192.168.1.10:11435/translate。擴充功能會傳送 POST {text, source, target}，並期望回傳 {main} 或 {translation}。',
       autoSwitched: '已自動切換引擎：Google 回傳錯誤（可能被封鎖）。',
       restoreGoogle: '切換回 Google',
       pairNote: '語言對可在「語言設定」部分變更。',
@@ -3479,7 +3479,7 @@ export const zhHant: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: '關閉',
-    hint: '翻譯 API 的完整 URL，例如 http://192.168.0.5:11435/translate（可以直接貼上電腦 UI 上的地址）。手機和電腦需在同一網路中。',
+    hint: '翻譯 API 的完整 URL，例如 http://192.168.1.10:11435/translate（可以直接貼上電腦 UI 上的地址）。手機和電腦需在同一網路中。',
     addressA11y: '翻譯器 API 地址',
     badUrl: '看起來不是地址',
     savedUrls: '已儲存的地址',

@@ -1723,7 +1723,7 @@ export const bn: TranslationSchema = {
       downloadingPct: (a) => `ডাউনলোড হচ্ছে… ${a}%`,
       deleteModel: 'মডেল মুছুন',
       apiAddress: 'API ঠিকানা',
-      apiAddressHint: 'পূর্ণ URL, যেমন http://192.168.0.5:11435/translate। এক্সটেনশন POST {text, source, target} পাঠায় এবং {main} বা {translation} আশা করে।',
+      apiAddressHint: 'পূর্ণ URL, যেমন http://192.168.1.10:11435/translate। এক্সটেনশন POST {text, source, target} পাঠায় এবং {main} বা {translation} আশা করে।',
       autoSwitched: 'ইঞ্জিন স্বয়ংক্রিয়ভাবে বদলানো হয়েছে: Google ত্রুটি দিচ্ছিল (ব্লক হতে পারে)।',
       restoreGoogle: 'Google-এ ফিরে যান',
       pairNote: 'ভাষা জোড়া «ভাষার সেটিংস» বিভাগে বদলানো হয়।',
@@ -3478,7 +3478,7 @@ export const bn: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'বন্ধ করুন',
-    hint: 'অনুবাদ API-এর সম্পূর্ণ URL, যেমন http://192.168.0.5:11435/translate (কম্পিউটারের UI-এর ঠিকানা যেমন আছে তেমনই বসাতে পারেন)। ফোন ও কম্পিউটার একই নেটওয়ার্কে থাকতে হবে।',
+    hint: 'অনুবাদ API-এর সম্পূর্ণ URL, যেমন http://192.168.1.10:11435/translate (কম্পিউটারের UI-এর ঠিকানা যেমন আছে তেমনই বসাতে পারেন)। ফোন ও কম্পিউটার একই নেটওয়ার্কে থাকতে হবে।',
     addressA11y: 'অনুবাদকের API ঠিকানা',
     badUrl: 'ঠিকানার মতো মনে হচ্ছে না',
     savedUrls: 'সংরক্ষিত ঠিকানা',

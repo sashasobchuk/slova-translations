@@ -1710,7 +1710,7 @@ export const az: TranslationSchema = {
       downloadingPct: (a) => `Yükləmə... ${a}%`,
       deleteModel: 'Şablonu sil',
       apiAddress: 'API ünvanı',
-      apiAddressHint: 'Tam URL, məsələn. http://192.168.0.5:11435/translate. Uzantı bir POST {mətn, mənbə, hədəf} göndərir və {əsas} və ya {tərcümə} gözləyir.',
+      apiAddressHint: 'Tam URL, məsələn. http://192.168.1.10:11435/translate. Uzantı bir POST {mətn, mənbə, hədəf} göndərir və {əsas} və ya {tərcümə} gözləyir.',
       autoSwitched: 'Mühərrik avtomatik olaraq açıldı: Google səhvlər qaytarırdı (mümkün blok).',
       restoreGoogle: 'Google-ə qayıdın',
       pairNote: 'Dil cütlüyü "Dil parametrləri" bölməsində dəyişdirilir.',
@@ -3473,7 +3473,7 @@ export const az: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Yaxın',
-    hint: 'Tərcümə API-nin tam URL-si, məsələn http://192.168.0.5:11435/translate (PC-dən istifadəçi interfeysimizin ünvanı olduğu kimi yapışdırıla bilər). Telefon və kompüter eyni şəbəkədədir.',
+    hint: 'Tərcümə API-nin tam URL-si, məsələn http://192.168.1.10:11435/translate (PC-dən istifadəçi interfeysimizin ünvanı olduğu kimi yapışdırıla bilər). Telefon və kompüter eyni şəbəkədədir.',
     addressA11y: 'Tərcüməçi API ünvanı',
     badUrl: 'Bir ünvana bənzəmir',
     savedUrls: 'Saxlanılan ünvanlar',

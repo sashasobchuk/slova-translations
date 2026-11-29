@@ -1710,7 +1710,7 @@ export const so: TranslationSchema = {
       downloadingPct: (a) => `Soo dejinta ${a}%`,
       deleteModel: 'Sawirka la tirtiro',
       apiAddress: 'Cinwaanka API',
-      apiAddressHint: 'URL dhameystiran, tusaale ahaan http://192.168.0.5:11435/translate Waxaan rabaa in aan ogaado Extension-ku wuxuu diraa POST {text, source, target} wuxuuna filayaa {main} ama {translation}.',
+      apiAddressHint: 'URL dhameystiran, tusaale ahaan http://192.168.1.10:11435/translate Waxaan rabaa in aan ogaado Extension-ku wuxuu diraa POST {text, source, target} wuxuuna filayaa {main} ama {translation}.',
       autoSwitched: 'Mashiinka si otomaatig ah ayaa loo beddelay: Google wuxuu soo celinayay khaladaad (xannibaad suurtagal ah).',
       restoreGoogle: 'Dib ugu noqo Google',
       pairNote: 'Labada luuqadood waxaa lagu badalaa qeybta "Language settings".',
@@ -3473,7 +3473,7 @@ export const so: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Ku dhow',
-    hint: 'URL-ka buuxda ee turjumaadda API, tusaale ahaan http://192.168.0.5:11435/translate (cinwaanka UI-ga ee kombuyuutarkayaga ayaa loo dhejin karaa sida uu yahay). Telefoonka iyo kombuyuutarku waa isku shabakad.',
+    hint: 'URL-ka buuxda ee turjumaadda API, tusaale ahaan http://192.168.1.10:11435/translate (cinwaanka UI-ga ee kombuyuutarkayaga ayaa loo dhejin karaa sida uu yahay). Telefoonka iyo kombuyuutarku waa isku shabakad.',
     addressA11y: 'Cinwaanka turjubaanka API',
     badUrl: 'Uma muuqato cinwaan',
     savedUrls: 'Cinwaanada la keydiyay',

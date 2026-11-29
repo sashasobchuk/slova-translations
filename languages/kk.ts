@@ -1715,7 +1715,7 @@ export const kk: TranslationSchema = {
       downloadingPct: (a) => `Жүктелуде… ${a}%`,
       deleteModel: 'Модельді жою',
       apiAddress: 'API мекенжайы',
-      apiAddressHint: 'Толық URL, мысалы http://192.168.0.5:11435/translate. Кеңейтім POST {text, source, target} жібереді де, {main} немесе {translation} күтеді.',
+      apiAddressHint: 'Толық URL, мысалы http://192.168.1.10:11435/translate. Кеңейтім POST {text, source, target} жібереді де, {main} немесе {translation} күтеді.',
       autoSwitched: 'Қозғалтқыш автоматты түрде ауыстырылды: Google қате қайтарды (бұғатталуы мүмкін).',
       restoreGoogle: 'Google-ға қайтару',
       pairNote: 'Тіл жұбы «Тіл параметрлері» бөлімінде өзгертіледі.',
@@ -3470,7 +3470,7 @@ export const kk: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Жабу',
-    hint: 'Аударма API толық URL мекенжайы, мыс. http://192.168.0.5:11435/translate (ДК-дегі UI мекенжайын сол күйінде қоюға болады). Телефон мен ДК бір желіде.',
+    hint: 'Аударма API толық URL мекенжайы, мыс. http://192.168.1.10:11435/translate (ДК-дегі UI мекенжайын сол күйінде қоюға болады). Телефон мен ДК бір желіде.',
     addressA11y: 'Аудармашының API мекенжайы',
     badUrl: 'Мекенжайға ұқсамайды',
     savedUrls: 'Сақталған мекенжайлар',

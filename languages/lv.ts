@@ -1710,7 +1710,7 @@ export const lv: TranslationSchema = {
       downloadingPct: (a) => `Atslēgšana... ${a}%`,
       deleteModel: 'Izdzēst modeli',
       apiAddress: 'API adrese',
-      apiAddressHint: 'Pilns URL, piemēram: http://192.168.0.5:11435/translate. Paplašinājums nosūta POST {text, source, target} un gaida {main} vai {translation}.',
+      apiAddressHint: 'Pilns URL, piemēram: http://192.168.1.10:11435/translate. Paplašinājums nosūta POST {text, source, target} un gaida {main} vai {translation}.',
       autoSwitched: 'Motors tika ieslēgts automātiski: Google atgriezās kļūdas (varbūt bloķēts).',
       restoreGoogle: 'Atgriezies uz Google',
       pairNote: 'Valodu pāris tiek mainīts sadaļā "Valodu iestatījumi".',
@@ -3473,7 +3473,7 @@ export const lv: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Aizvērs',
-    hint: 'Pilns tulkošanas API URL, piemēram, http://192.168.0.5:11435/translate (mūsu lietotāja saskarnes adresi no datora var piestiprināt, kā tas ir). Telefons un dators ir vienā tīklā.',
+    hint: 'Pilns tulkošanas API URL, piemēram, http://192.168.1.10:11435/translate (mūsu lietotāja saskarnes adresi no datora var piestiprināt, kā tas ir). Telefons un dators ir vienā tīklā.',
     addressA11y: 'Tulkojuma API adrese',
     badUrl: 'Nešķiet kā adrese',
     savedUrls: 'Uzglabātas adreses',

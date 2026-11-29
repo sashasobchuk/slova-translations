@@ -1710,7 +1710,7 @@ export const cy: TranslationSchema = {
       downloadingPct: (a) => `Llwytho i lawr... ${a}%`,
       deleteModel: 'Dileu model',
       apiAddress: 'Cyfeiriad API',
-      apiAddressHint: 'URL llawn, e.e. http://192.168.0.5:11435/i gyfieithu. Mae\'r estyniad yn anfon POST {text, source, target} ac yn disgwyl {main} neu {translation}.',
+      apiAddressHint: 'URL llawn, e.e. http://192.168.1.10:11435/i gyfieithu. Mae\'r estyniad yn anfon POST {text, source, target} ac yn disgwyl {main} neu {translation}.',
       autoSwitched: 'Cafodd y peiriant ei newid yn awtomatig: roedd Google yn dychwelyd camgymeriadau (bloc posibl).',
       restoreGoogle: 'Trowch yn ôl i Google',
       pairNote: 'Mae\'r pâr iaith yn cael ei newid yn yr adran "Settings Language".',
@@ -3473,7 +3473,7 @@ export const cy: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Cludiwch',
-    hint: 'Y URL llawn o\'r API cyfieithu, er enghraifft http://192.168.0.5:11435/translate (gall cyfeiriad ein UI o\'r PC gael ei gludo fel y mae). Mae\'r ffôn a\'r cyfrifiadur ar yr un rhwydwaith.',
+    hint: 'Y URL llawn o\'r API cyfieithu, er enghraifft http://192.168.1.10:11435/translate (gall cyfeiriad ein UI o\'r PC gael ei gludo fel y mae). Mae\'r ffôn a\'r cyfrifiadur ar yr un rhwydwaith.',
     addressA11y: 'Cyfeiriad API y cyfieithydd',
     badUrl: 'Nid yw\'n edrych fel cyfeiriad',
     savedUrls: 'Cyfeiriadau wedi\'u cadw',

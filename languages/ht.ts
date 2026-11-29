@@ -1710,7 +1710,7 @@ export const ht: TranslationSchema = {
       downloadingPct: (a) => `Téléchargement... ${a}%`,
       deleteModel: 'Efase modèl',
       apiAddress: 'Adrès API',
-      apiAddressHint: 'URL konplè, eg. http://192.168.0.5:11435/transe. Ekstansyon an voye yon POST {tèks, sous, sib} ak ap tann {prensipal} oswa {tradiksyon}.',
+      apiAddressHint: 'URL konplè, eg. http://192.168.1.10:11435/transe. Ekstansyon an voye yon POST {tèks, sous, sib} ak ap tann {prensipal} oswa {tradiksyon}.',
       autoSwitched: 'Motè a te chanje otomatikman: Google te retounen erè (blòk posib).',
       restoreGoogle: 'Chanje tounen nan Google',
       pairNote: 'Paj lang lan chanje nan seksyon "paramèt lang".',
@@ -3473,7 +3473,7 @@ export const ht: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Fèmen',
-    hint: 'URL la plen nan API a tradiksyon, pou egzanp http://192.168.0.5:11435/translate (adrès la nan UI nou an soti nan PC a ka kole kòm se). Telefòn lan ak PC a sou menm rezo a.',
+    hint: 'URL la plen nan API a tradiksyon, pou egzanp http://192.168.1.10:11435/translate (adrès la nan UI nou an soti nan PC a ka kole kòm se). Telefòn lan ak PC a sou menm rezo a.',
     addressA11y: 'Adrès API tradiktè',
     badUrl: 'Pa sanble ak yon adrès',
     savedUrls: 'Adrès ki sove yo',

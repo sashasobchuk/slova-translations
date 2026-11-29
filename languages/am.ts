@@ -1514,7 +1514,7 @@ export const am: TranslationSchema = {
       downloadingPct: (a) => `በማውረድ ላይ… ${a}%`,
       deleteModel: 'ሞዴሉን ሰርዝ',
       apiAddress: 'የAPI አድራሻ',
-      apiAddressHint: 'ሙሉ URL፣ ለምሳሌ http://192.168.0.5:11435/translate። ቅጥያው POST {text, source, target} ይልካል እና {main} ወይም {translation} ይጠብቃል።',
+      apiAddressHint: 'ሙሉ URL፣ ለምሳሌ http://192.168.1.10:11435/translate። ቅጥያው POST {text, source, target} ይልካል እና {main} ወይም {translation} ይጠብቃል።',
       autoSwitched: 'ሞተሩ በራስ-ሰር ተቀይሯል፦ Google ስህተት ይመልስ ነበር (ሊታገድ ይችላል)።',
       restoreGoogle: 'ወደ Google መልስ',
       pairNote: 'የቋንቋ ጥንድ የሚቀየረው በ«የቋንቋ ቅንብሮች» ክፍል ነው።',
@@ -3431,7 +3431,7 @@ export const am: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Закрити',
-    hint: 'Повний URL API перекладу, наприклад http://192.168.0.5:11435/translate (адресу нашого UI з ПК можна вставити як є). Телефон і ПК в одній мережі.',
+    hint: 'Повний URL API перекладу, наприклад http://192.168.1.10:11435/translate (адресу нашого UI з ПК можна вставити як є). Телефон і ПК в одній мережі.',
     addressA11y: 'Адреса API перекладача',
     badUrl: 'Не схоже на адресу',
     savedUrls: 'Збережені адреси',

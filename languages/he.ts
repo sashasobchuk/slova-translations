@@ -1717,7 +1717,7 @@ export const he: TranslationSchema = {
       downloadingPct: (a) => `מוריד… ${a}%`,
       deleteModel: 'מחק מודל',
       apiAddress: 'כתובת API',
-      apiAddressHint: 'כתובת URL מלאה, למשל http://192.168.0.5:11435/translate. התוסף שולח POST {text, source, target} וממתין ל-{main} או ל-{translation}.',
+      apiAddressHint: 'כתובת URL מלאה, למשל http://192.168.1.10:11435/translate. התוסף שולח POST {text, source, target} וממתין ל-{main} או ל-{translation}.',
       autoSwitched: 'המנוע הוחלף אוטומטית: Google החזיר שגיאות (ייתכן חסימה).',
       restoreGoogle: 'החזר ל-Google',
       pairNote: 'זוג השפות משתנה בסעיף «הגדרות שפה».',
@@ -3472,7 +3472,7 @@ export const he: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'סגור',
-    hint: 'כתובת API תרגום מלאה, למשל http://192.168.0.5:11435/translate (כתובת ה-UI שלנו מהמחשב אפשר להדביק כמו שהיא). הטלפון והמחשב באותה רשת.',
+    hint: 'כתובת API תרגום מלאה, למשל http://192.168.1.10:11435/translate (כתובת ה-UI שלנו מהמחשב אפשר להדביק כמו שהיא). הטלפון והמחשב באותה רשת.',
     addressA11y: 'כתובת ה-API של המתרגם',
     badUrl: 'לא נראה ככתובת',
     savedUrls: 'כתובות שמורות',

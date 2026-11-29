@@ -3473,7 +3473,7 @@ export const zu: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Ukuvala',
-    hint: 'I-URL ephelele ye-API yokuhumusha, isibonelo http://192.168.0.5:11435/translate (ikheli le-UI yethu kusuka ku-PC linganamathiselwa njengoba linjalo). Ucingo ne-PC kunethiwekhi efanayo.',
+    hint: 'I-URL ephelele ye-API yokuhumusha, isibonelo http://192.168.1.10:11435/translate (ikheli le-UI yethu kusuka ku-PC linganamathiselwa njengoba linjalo). Ucingo ne-PC kunethiwekhi efanayo.',
     addressA11y: 'Ikheli le-API lomhumushi',
     badUrl: 'Akubukeki njengekheli',
     savedUrls: 'Amakheli alondoloziwe',

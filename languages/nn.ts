@@ -1710,7 +1710,7 @@ export const nn: TranslationSchema = {
       downloadingPct: (a) => `Eg la ned... ${a}%`,
       deleteModel: 'Ta bort modell',
       apiAddress: 'API-adressar',
-      apiAddressHint: 'Full URL, t.d. http://192.168.0.5:11435/translate. Utvidinga sender ein POST {tekst, kjelde, mål} og ventar på {hovud} eller {omsetjing}.',
+      apiAddressHint: 'Full URL, t.d. http://192.168.1.10:11435/translate. Utvidinga sender ein POST {tekst, kjelde, mål} og ventar på {hovud} eller {omsetjing}.',
       autoSwitched: 'Motoren vart slått på automatisk: Google var å returnere feil (mogleg blokkering).',
       restoreGoogle: 'Byt tilbake til Google',
       pairNote: 'Språkeparet blir endra i seksjonen "Språkeinnstillingar".',
@@ -3473,7 +3473,7 @@ export const nn: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Steng',
-    hint: 'Den fulle URL-adressen til oversettings-APIen, til dømes http://192.168.0.5:11435/translate (adressen til brukergrensesnittet vårt frå PC kan festast slik det er). Telefonen og PCen er på det same nettverket.',
+    hint: 'Den fulle URL-adressen til oversettings-APIen, til dømes http://192.168.1.10:11435/translate (adressen til brukergrensesnittet vårt frå PC kan festast slik det er). Telefonen og PCen er på det same nettverket.',
     addressA11y: 'Adressa til oversetjar-API',
     badUrl: 'Ikkje ser ut som ei adresse',
     savedUrls: 'Sparte adressar',

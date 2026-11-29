@@ -1710,7 +1710,7 @@ export const sa: TranslationSchema = {
       downloadingPct: (a) => `अपलोडं करोति... ${a}%`,
       deleteModel: 'प्रतिरूपं विसर्जयतु',
       apiAddress: 'API पतेः',
-      apiAddressHint: 'पूर्णं यू.आर.एल. http://192.168.0.5:11435/translate। विस्तारः एकं POST {text, source, target} प्रेषयति, तथा च {main} अथवा {translation} इति प्रत्याहारं करोति ।',
+      apiAddressHint: 'पूर्णं यू.आर.एल. http://192.168.1.10:11435/translate। विस्तारः एकं POST {text, source, target} प्रेषयति, तथा च {main} अथवा {translation} इति प्रत्याहारं करोति ।',
       autoSwitched: 'Google इत्यनेन त्रुटिः प्राप्तः (सम्भाव्यः अवरोधः) ।',
       restoreGoogle: 'Google इत्यनेन पुनः परिवर्तनीयम्',
       pairNote: 'भाषाद्वयस्य परिवर्तनं "भाषासंरचना" इत्यस्मिन् खण्डे भवति ।',
@@ -3473,7 +3473,7 @@ export const sa: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'समीपम्',
-    hint: 'अनुवाद एपीआईयाः पूर्णं यू.आर.एल. उदाहरणार्थम् http://192.168.0.5:11435/translate (पी.सी. से हमारे यू.आई का पता पेस्ट किया जा सकता है) । दूरभाषः कम्प्युटरः च एकस्मिन् जालसेवने वर्तते।',
+    hint: 'अनुवाद एपीआईयाः पूर्णं यू.आर.एल. उदाहरणार्थम् http://192.168.1.10:11435/translate (पी.सी. से हमारे यू.आई का पता पेस्ट किया जा सकता है) । दूरभाषः कम्प्युटरः च एकस्मिन् जालसेवने वर्तते।',
     addressA11y: 'अनुवादक एपीआई पता',
     badUrl: 'पतेः इव न दृश्यते',
     savedUrls: 'सुरक्षितानि पतेः',

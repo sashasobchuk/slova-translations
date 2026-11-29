@@ -1705,7 +1705,7 @@ export const ku: TranslationSchema = {
       downloadingPct: (a) => `Tê daxistin… ${a}%`,
       deleteModel: 'Modelê jê bibe',
       apiAddress: 'Navnîşana API',
-      apiAddressHint: 'URL-ya tam, mînak http://192.168.0.5:11435/translate. Pêvek POST {text, source, target} dişîne û {main} an {translation} dipê.',
+      apiAddressHint: 'URL-ya tam, mînak http://192.168.1.10:11435/translate. Pêvek POST {text, source, target} dişîne û {main} an {translation} dipê.',
       autoSwitched: 'Motor bi awayekî otomatîk hat guhertin: Google çewtî vedigerand (dibe ku hatibe bloke kirin).',
       restoreGoogle: 'Vegere Google',
       pairNote: 'Cota zimanan di beşa «Mîhengên ziman» de tê guhertin.',
@@ -3468,7 +3468,7 @@ export const ku: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Bigire',
-    hint: 'URL-ya temam a API ya wergerê, mînak http://192.168.0.5:11435/translate (navnîşana UI ya me ya ji PC dikare wekî xwe were pêvekirin). Telefon û PC di heman torê de ne.',
+    hint: 'URL-ya temam a API ya wergerê, mînak http://192.168.1.10:11435/translate (navnîşana UI ya me ya ji PC dikare wekî xwe were pêvekirin). Telefon û PC di heman torê de ne.',
     addressA11y: 'Navnîşana API ya wergêr',
     badUrl: 'Naşibe navnîşanekê',
     savedUrls: 'Navnîşanên tomarkirî',

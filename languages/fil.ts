@@ -1726,7 +1726,7 @@ export const fil: TranslationSchema = {
       downloadingPct: (a) => `Dina-download… ${a}%`,
       deleteModel: 'Burahin ang model',
       apiAddress: 'Address ng API',
-      apiAddressHint: 'Buong URL, hal. http://192.168.0.5:11435/translate. Nagpapadala ang extension ng POST {text, source, target} at inaasahan ang {main} o {translation}.',
+      apiAddressHint: 'Buong URL, hal. http://192.168.1.10:11435/translate. Nagpapadala ang extension ng POST {text, source, target} at inaasahan ang {main} o {translation}.',
       autoSwitched: 'Awtomatikong nalipat ang engine: nagbabalik ng mga error ang Google (posibleng na-block).',
       restoreGoogle: 'Ibalik ang Google',
       pairNote: 'Binabago ang pares ng wika sa seksyong «Mga setting ng wika».',
@@ -3481,7 +3481,7 @@ export const fil: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Close',
-    hint: 'Full translation API URL, e.g. http://192.168.0.5:11435/translate (address from PC UI pasted as-is). Phone and PC on same network.',
+    hint: 'Full translation API URL, e.g. http://192.168.1.10:11435/translate (address from PC UI pasted as-is). Phone and PC on same network.',
     addressA11y: 'Translator API Address',
     badUrl: 'Doesn\'t look like address',
     savedUrls: 'Saved Addresses',

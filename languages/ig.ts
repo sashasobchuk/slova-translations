@@ -1710,7 +1710,7 @@ export const ig: TranslationSchema = {
       downloadingPct: (a) => `Na-ebudata... ${a}%`,
       deleteModel: 'Kpochapụ ihe nlereanya',
       apiAddress: 'Adreesị API',
-      apiAddressHint: 'URL zuru ezu, dịka. http://192.168.0.5:11435/translate. Mgbatị ahụ na-eziga POST {ederede, isi, ihe mgbaru ọsọ} ma na-atụ anya {isi} ma ọ bụ {nsụgharị}.',
+      apiAddressHint: 'URL zuru ezu, dịka. http://192.168.1.10:11435/translate. Mgbatị ahụ na-eziga POST {ederede, isi, ihe mgbaru ọsọ} ma na-atụ anya {isi} ma ọ bụ {nsụgharị}.',
       autoSwitched: 'Igwe ahụ gbanwere na-akpaghị aka: Google na-alọghachi njehie (mgbochi nwere ike).',
       restoreGoogle: 'Gbanwee azụ na Google',
       pairNote: 'A na-agbanwe asụsụ abụọ ahụ na ngalaba "Ntọala asụsụ".',
@@ -3473,7 +3473,7 @@ export const ig: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Na-emechi',
-    hint: 'URL zuru ezu nke ntụgharị asụsụ API, dịka ọmụmaatụ http://192.168.0.5:11435/translate (adreesị nke UI anyị site na PC nwere ike itinye ya dịka ọ dị). Ekwentị na PC nọ n\'otu netwọkụ.',
+    hint: 'URL zuru ezu nke ntụgharị asụsụ API, dịka ọmụmaatụ http://192.168.1.10:11435/translate (adreesị nke UI anyị site na PC nwere ike itinye ya dịka ọ dị). Ekwentị na PC nọ n\'otu netwọkụ.',
     addressA11y: 'Adreesị API onye ntụgharị',
     badUrl: 'Ọ dịghị ka adreesị',
     savedUrls: 'Adreesị echekwara',

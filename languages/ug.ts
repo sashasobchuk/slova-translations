@@ -1710,7 +1710,7 @@ export const ug: TranslationSchema = {
       downloadingPct: (a) => `چۈشۈرۈش... ${a}%`,
       deleteModel: 'مودېلنى ئۆچۈرۈش',
       apiAddress: 'API ئادرېسى',
-      apiAddressHint: 'تولۇق تور ئادرېسى، مەسىلەن: http://192.168.0.5:11435/translate بۇ يازمىنى ئاخىرىدا ئۇلانما POST {text, source, target} نى ئەۋەتىدۇ ۋە {main} ياكى {translation} نى كۈتىدۇ.',
+      apiAddressHint: 'تولۇق تور ئادرېسى، مەسىلەن: http://192.168.1.10:11435/translate بۇ يازمىنى ئاخىرىدا ئۇلانما POST {text, source, target} نى ئەۋەتىدۇ ۋە {main} ياكى {translation} نى كۈتىدۇ.',
       autoSwitched: 'ماتور ئاپتوماتىك قوزغىتىلدى: Google خاتالىق كۆرۈلدى (بەلگىلەنگەن توسالغۇ).',
       restoreGoogle: 'Google غا قايتۇرىمىز',
       pairNote: 'تىل جۈپلىگى "تىل تەڭشىكى"دە ئۆزگەرتىلىدۇ.',
@@ -3473,7 +3473,7 @@ export const ug: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'يېپىش',
-    hint: 'تەرجىمە API نىڭ پۈتۈن ئادرېسى، مەسىلەن http://192.168.0.5:11435/translate (كومپيۇتېردىكى ئىشلەتكۈچى كۆرۈنمە يۈزىنىڭ ئادرېسىنى ئەسلىدىكىدەك چاپلىغىلى بولىدۇ). يانفون بىلەن كومپيۇتېر بىر توردا.',
+    hint: 'تەرجىمە API نىڭ پۈتۈن ئادرېسى، مەسىلەن http://192.168.1.10:11435/translate (كومپيۇتېردىكى ئىشلەتكۈچى كۆرۈنمە يۈزىنىڭ ئادرېسىنى ئەسلىدىكىدەك چاپلىغىلى بولىدۇ). يانفون بىلەن كومپيۇتېر بىر توردا.',
     addressA11y: 'تەرجىمان API ئادرېسى',
     badUrl: 'ئادرىسقا ئوخشىمايدۇ',
     savedUrls: 'ساقلانغان ئادرېسلار',

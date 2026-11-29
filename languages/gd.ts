@@ -1710,7 +1710,7 @@ export const gd: TranslationSchema = {
       downloadingPct: (a) => `A' luchdachadh sìos... ${a}%`,
       deleteModel: 'Modal a dhubhadh às',
       apiAddress: 'Seòladh API',
-      apiAddressHint: 'URL gu h-iomlan, m.e. http://192.168.0.5:11435/translate. Bidh an leudachadh a\' cur POST {teacsa, stòr, targaid} agus a\' feitheamh ri {prìomh} no {teangachadh}.',
+      apiAddressHint: 'URL gu h-iomlan, m.e. http://192.168.1.10:11435/translate. Bidh an leudachadh a\' cur POST {teacsa, stòr, targaid} agus a\' feitheamh ri {prìomh} no {teangachadh}.',
       autoSwitched: 'Chaidh an t-inneal a thionndadh gu fèin-ghluasadach: Google a \'tilleadh mearachdan (bacadh comasach).',
       restoreGoogle: 'Atharraich air ais gu Google',
       pairNote: 'Tha an càraid cànain air atharrachadh anns an roinn "Suidheachaidhean cànain".',
@@ -3473,7 +3473,7 @@ export const gd: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Dìreach',
-    hint: 'An URL iomlan den API eadar-theangachaidh, mar eisimpleir http://192.168.0.5:11435/translate (faodar seòladh an UI againn bhon PC a chuir mar a tha e). Tha am fòn agus am PC air an aon lìonra.',
+    hint: 'An URL iomlan den API eadar-theangachaidh, mar eisimpleir http://192.168.1.10:11435/translate (faodar seòladh an UI againn bhon PC a chuir mar a tha e). Tha am fòn agus am PC air an aon lìonra.',
     addressA11y: 'Seòladh API eadar-theangair',
     badUrl: 'Chan eil e coltach ri seòladh',
     savedUrls: 'Seòladh glèidhte',

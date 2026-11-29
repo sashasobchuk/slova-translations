@@ -1710,7 +1710,7 @@ export const da: TranslationSchema = {
       downloadingPct: (a) => `Downloader… ${a}%`,
       deleteModel: 'Slet model',
       apiAddress: 'API-adresse',
-      apiAddressHint: 'Fuld URL, f.eks. http://192.168.0.5:11435/translate. Udvidelsen sender en POST {text, source, target} og forventer {main} eller {translation}.',
+      apiAddressHint: 'Fuld URL, f.eks. http://192.168.1.10:11435/translate. Udvidelsen sender en POST {text, source, target} og forventer {main} eller {translation}.',
       autoSwitched: 'Motoren blev skiftet automatisk: Google returnerede fejl (mulig blokering).',
       restoreGoogle: 'Skift tilbage til Google',
       pairNote: 'Sprogparret ændres i sektionen "Sprogindstillinger".',
@@ -3473,7 +3473,7 @@ export const da: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Luk',
-    hint: 'Den fulde URL til oversættelses-API\'en, for eksempel http://192.168.0.5:11435/translate (adressen på vores brugergrænseflade fra pc\'en kan indsættes, som den er). Telefonen og pc\'en er på samme netværk.',
+    hint: 'Den fulde URL til oversættelses-API\'en, for eksempel http://192.168.1.10:11435/translate (adressen på vores brugergrænseflade fra pc\'en kan indsættes, som den er). Telefonen og pc\'en er på samme netværk.',
     addressA11y: 'Oversætter-API-adresse',
     badUrl: 'Ligner ikke en adresse',
     savedUrls: 'Gemte adresser',

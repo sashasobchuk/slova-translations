@@ -3473,7 +3473,7 @@ export const eu: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Itxi',
-    hint: 'Itzulpen APIaren URL osoa, adibidez http://192.168.0.5:11435/translate (PCko gure erabiltzaile interfazearen helbidea dagoen bezala itsatsi daiteke). Telefonoa eta ordenagailua sare berean daude.',
+    hint: 'Itzulpen APIaren URL osoa, adibidez http://192.168.1.10:11435/translate (PCko gure erabiltzaile interfazearen helbidea dagoen bezala itsatsi daiteke). Telefonoa eta ordenagailua sare berean daude.',
     addressA11y: 'Itzultzailearen API helbidea',
     badUrl: 'Ez dirudi helbide zuzena',
     savedUrls: 'Gorde diren helbideak',

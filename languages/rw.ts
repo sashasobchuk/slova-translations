@@ -3473,7 +3473,7 @@ export const rw: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Gufunga',
-    hint: 'URL yuzuye ya API yo guhindura, urugero http://192.168.0.5:11435/translate ( aderesi ya UI yacu kuva kuri PC irashobora gushyirwaho uko imeze). Telefoni na PC biri ku muyoboro umwe.',
+    hint: 'URL yuzuye ya API yo guhindura, urugero http://192.168.1.10:11435/translate ( aderesi ya UI yacu kuva kuri PC irashobora gushyirwaho uko imeze). Telefoni na PC biri ku muyoboro umwe.',
     addressA11y: 'Aderesi ya API yumusemuzi',
     badUrl: 'Ntabwo bisa nka aderesi',
     savedUrls: 'Aderesi zibitswe',

@@ -1710,7 +1710,7 @@ export const mg: TranslationSchema = {
       downloadingPct: (a) => `Fampidinana... ${a}%`,
       deleteModel: 'Esory ny maodely',
       apiAddress: 'Adiresy API',
-      apiAddressHint: 'Ny URL feno, ohatra. http://192.168.0.5:11435/mandika teny. Ny fanitarana dia mandefa POST {lahatsoratra, loharano, tanjona} ary manantena {main} na {fandikan-teny}.',
+      apiAddressHint: 'Ny URL feno, ohatra. http://192.168.1.10:11435/mandika teny. Ny fanitarana dia mandefa POST {lahatsoratra, loharano, tanjona} ary manantena {main} na {fandikan-teny}.',
       autoSwitched: 'Ny motera dia niova ho azy: Google dia niverina fahadisoana (mety sakana).',
       restoreGoogle: 'Miverena any amin\'ny Google',
       pairNote: 'Novana tao amin\'ny fizarana "Fikirana fiteny" ny tsiroaroa fiteny.',
@@ -3473,7 +3473,7 @@ export const mg: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Manakaiky',
-    hint: 'Ny URL feno an\'ny API fandikan-teny, ohatra http://192.168.0.5:11435/translate (ny adiresin\'ny UI avy amin\'ny PC dia azo apetaka toy ny misy). Ao amin\'ny tambajotra iray ihany ny finday sy ny solosaina.',
+    hint: 'Ny URL feno an\'ny API fandikan-teny, ohatra http://192.168.1.10:11435/translate (ny adiresin\'ny UI avy amin\'ny PC dia azo apetaka toy ny misy). Ao amin\'ny tambajotra iray ihany ny finday sy ny solosaina.',
     addressA11y: 'Adiresy API mpandika teny',
     badUrl: 'Tsy toy ny adiresy',
     savedUrls: 'Adiresy voatahiry',

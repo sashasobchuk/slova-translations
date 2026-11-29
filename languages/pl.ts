@@ -1725,7 +1725,7 @@ export const pl: TranslationSchema = {
       downloadingPct: (a) => `Pobieranie… ${a}%`,
       deleteModel: 'Usuń model',
       apiAddress: 'Adres API',
-      apiAddressHint: 'Pełny adres URL, np. http://192.168.0.5:11435/translate. Rozszerzenie wysyła POST {text, source, target} i oczekuje {main} lub {translation}.',
+      apiAddressHint: 'Pełny adres URL, np. http://192.168.1.10:11435/translate. Rozszerzenie wysyła POST {text, source, target} i oczekuje {main} lub {translation}.',
       autoSwitched: 'Silnik został przełączony automatycznie: Google zwracał błędy (możliwa blokada).',
       restoreGoogle: 'Przywróć Google',
       pairNote: 'Parę języków zmienia się w sekcji „Ustawienia języków”.',
@@ -1856,7 +1856,7 @@ export const pl: TranslationSchema = {
     alternativesA11y: 'Warianty tłumaczenia',
     pcAddress: 'Adres PC',
     notAnAddress: 'To nie wygląda na adres',
-    pcUrlHint: 'Pełny adres URL API tłumaczenia, np. http://192.168.0.5:11435/translate (adres z naszego interfejsu na PC można wkleić bez zmian). Telefon i PC muszą być w tej samej sieci.',
+    pcUrlHint: 'Pełny adres URL API tłumaczenia, np. http://192.168.1.10:11435/translate (adres z naszego interfejsu na PC można wkleić bez zmian). Telefon i PC muszą być w tej samej sieci.',
     clearTextA11y: 'Wyczyść tekst'
   },
   translateEngine: {
@@ -3480,7 +3480,7 @@ export const pl: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Zamknij',
-    hint: 'Pełny adres URL API tłumaczenia, np. http://192.168.0.5:11435/translate (adres z naszego interfejsu na PC można wkleić bez zmian). Telefon i PC muszą być w tej samej sieci.',
+    hint: 'Pełny adres URL API tłumaczenia, np. http://192.168.1.10:11435/translate (adres z naszego interfejsu na PC można wkleić bez zmian). Telefon i PC muszą być w tej samej sieci.',
     addressA11y: 'Adres API tłumacza',
     badUrl: 'To nie wygląda na adres',
     savedUrls: 'Zapisane adresy',

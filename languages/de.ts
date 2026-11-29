@@ -1720,7 +1720,7 @@ export const de: TranslationSchema = {
       downloadingPct: (a) => `Wird heruntergeladen … ${a} %`,
       deleteModel: 'Modell löschen',
       apiAddress: 'API-Adresse',
-      apiAddressHint: 'Vollständige URL, z. B. http://192.168.0.5:11435/translate. Die Erweiterung sendet ein POST {text, source, target} und erwartet {main} oder {translation}.',
+      apiAddressHint: 'Vollständige URL, z. B. http://192.168.1.10:11435/translate. Die Erweiterung sendet ein POST {text, source, target} und erwartet {main} oder {translation}.',
       autoSwitched: 'Die Engine wurde automatisch umgeschaltet: Google lieferte Fehler (möglicherweise gesperrt).',
       restoreGoogle: 'Zurück zu Google',
       pairNote: 'Das Sprachpaar wird im Abschnitt „Spracheinstellungen“ geändert.',
@@ -3475,7 +3475,7 @@ export const de: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Schließen',
-    hint: 'Vollständige URL der Übersetzungs-API, z. B. http://192.168.0.5:11435/translate (die Adresse unserer Oberfläche am PC kann unverändert eingefügt werden). Telefon und PC im selben Netzwerk.',
+    hint: 'Vollständige URL der Übersetzungs-API, z. B. http://192.168.1.10:11435/translate (die Adresse unserer Oberfläche am PC kann unverändert eingefügt werden). Telefon und PC im selben Netzwerk.',
     addressA11y: 'Adresse der Übersetzer-API',
     badUrl: 'Sieht nicht nach einer Adresse aus',
     savedUrls: 'Gespeicherte Adressen',

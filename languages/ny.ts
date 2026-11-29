@@ -1710,7 +1710,7 @@ export const ny: TranslationSchema = {
       downloadingPct: (a) => `Kutsitsa... ${a}%`,
       deleteModel: 'Chotsani chitsanzo',
       apiAddress: 'Adilesi ya API',
-      apiAddressHint: 'URL yonse, mwachitsanzo http://192.168.0.5:11435/kumasulira. Kuonjezera kutumiza POST {lemba, gwero, chandamale} ndi kuyembekezera {main} kapena {kutembenuza}.',
+      apiAddressHint: 'URL yonse, mwachitsanzo http://192.168.1.10:11435/kumasulira. Kuonjezera kutumiza POST {lemba, gwero, chandamale} ndi kuyembekezera {main} kapena {kutembenuza}.',
       autoSwitched: 'Injiniyo idasinthidwa yokha: Google inali kubwezera zolakwika (zotheka kutsekedwa).',
       restoreGoogle: 'Sinthani kubwerera ku Google',
       pairNote: 'Chilankhulocho chimasinthidwa m\'gawo la "Zikhazikiko za Chilankhulo".',
@@ -3473,7 +3473,7 @@ export const ny: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Kutseka',
-    hint: 'The URL zonse za API yomasulira, mwachitsanzo http://192.168.0.5:11435/translate (adiresi ya UI wathu ku PC akhoza pasted monga ali). Foni ndi PC zili pa netiweki imodzi.',
+    hint: 'The URL zonse za API yomasulira, mwachitsanzo http://192.168.1.10:11435/translate (adiresi ya UI wathu ku PC akhoza pasted monga ali). Foni ndi PC zili pa netiweki imodzi.',
     addressA11y: 'Adilesi ya API ya womasulira',
     badUrl: 'Sizikuwoneka ngati adilesi',
     savedUrls: 'Maadiresi osungidwa',

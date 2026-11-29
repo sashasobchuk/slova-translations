@@ -1710,7 +1710,7 @@ export const pa: TranslationSchema = {
       downloadingPct: (a) => `ਡਾਊਨਲੋਡ ਕਰ ਰਿਹਾ ਹਾਂ... ${a}%`,
       deleteModel: 'ਮਾਡਲ ਹਟਾਓ',
       apiAddress: 'API ਪਤਾ',
-      apiAddressHint: 'ਪੂਰਾ URL, ਉਦਾਹਰਨ ਲਈ http://192.168.0.5:11435/translate. ਐਕਸਟੈਂਸ਼ਨ ਇੱਕ POST {text, source, target} ਭੇਜਦਾ ਹੈ ਅਤੇ {main} ਜਾਂ {translation} ਦੀ ਉਮੀਦ ਕਰਦਾ ਹੈ।',
+      apiAddressHint: 'ਪੂਰਾ URL, ਉਦਾਹਰਨ ਲਈ http://192.168.1.10:11435/translate. ਐਕਸਟੈਂਸ਼ਨ ਇੱਕ POST {text, source, target} ਭੇਜਦਾ ਹੈ ਅਤੇ {main} ਜਾਂ {translation} ਦੀ ਉਮੀਦ ਕਰਦਾ ਹੈ।',
       autoSwitched: 'ਇੰਜਣ ਆਟੋਮੈਟਿਕਲੀ ਚਾਲੂ ਕੀਤਾ ਗਿਆ ਸੀ: Google ਗਲਤੀਆਂ ਵਾਪਸ ਕਰ ਰਿਹਾ ਸੀ (ਸੰਭਵ ਬਲਾਕ).',
       restoreGoogle: 'Google \'ਤੇ ਵਾਪਸ ਜਾਓ',
       pairNote: 'ਭਾਸ਼ਾ ਜੋੜੀ ਨੂੰ "ਭਾਸ਼ਾ ਸੈਟਿੰਗਾਂ" ਭਾਗ ਵਿੱਚ ਬਦਲਿਆ ਜਾਂਦਾ ਹੈ।',
@@ -3473,7 +3473,7 @@ export const pa: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'ਬੰਦ ਕਰੋ',
-    hint: 'ਅਨੁਵਾਦ ਏਪੀਆਈ ਦਾ ਪੂਰਾ ਯੂਆਰਐਲ, ਉਦਾਹਰਣ ਵਜੋਂ http://192.168.0.5:11435/translate (ਪੀਸੀ ਤੋਂ ਸਾਡੇ ਯੂਆਈ ਦਾ ਪਤਾ ਪੇਸਟ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ). ਫ਼ੋਨ ਅਤੇ ਪੀਸੀ ਇੱਕੋ ਨੈੱਟਵਰਕ ਉੱਤੇ ਹਨ।',
+    hint: 'ਅਨੁਵਾਦ ਏਪੀਆਈ ਦਾ ਪੂਰਾ ਯੂਆਰਐਲ, ਉਦਾਹਰਣ ਵਜੋਂ http://192.168.1.10:11435/translate (ਪੀਸੀ ਤੋਂ ਸਾਡੇ ਯੂਆਈ ਦਾ ਪਤਾ ਪੇਸਟ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ). ਫ਼ੋਨ ਅਤੇ ਪੀਸੀ ਇੱਕੋ ਨੈੱਟਵਰਕ ਉੱਤੇ ਹਨ।',
     addressA11y: 'ਅਨੁਵਾਦਕ API ਪਤਾ',
     badUrl: 'ਇੱਕ ਪਤੇ ਵਰਗਾ ਨਹੀਂ ਲੱਗਦਾ',
     savedUrls: 'ਸੁਰੱਖਿਅਤ ਕੀਤੇ ਪਤੇ',

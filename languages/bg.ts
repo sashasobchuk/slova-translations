@@ -1710,7 +1710,7 @@ export const bg: TranslationSchema = {
       downloadingPct: (a) => `Изтегляне… ${a}%`,
       deleteModel: 'Изтриване на модела',
       apiAddress: 'API адрес',
-      apiAddressHint: 'Пълен URL, напр. http://192.168.0.5:11435/translate. Разширението изпраща POST {text, source, target} и очаква {main} или {translation}.',
+      apiAddressHint: 'Пълен URL, напр. http://192.168.1.10:11435/translate. Разширението изпраща POST {text, source, target} и очаква {main} или {translation}.',
       autoSwitched: 'Машината беше превключена автоматично: Google връщаше грешки (възможно блокиране).',
       restoreGoogle: 'Връщане към Google',
       pairNote: 'Езиковата двойка се променя в секцията „Езикови настройки“.',
@@ -3473,7 +3473,7 @@ export const bg: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Затваряне',
-    hint: 'Пълният URL адрес на API за превод, например http://192.168.0.5:11435/translate (адресът на нашия интерфейс от компютъра може да се постави директно). Телефонът и компютърът са в една и съща мрежа.',
+    hint: 'Пълният URL адрес на API за превод, например http://192.168.1.10:11435/translate (адресът на нашия интерфейс от компютъра може да се постави директно). Телефонът и компютърът са в една и съща мрежа.',
     addressA11y: 'API адрес на преводача',
     badUrl: 'Не прилича на адрес',
     savedUrls: 'Запазени адреси',

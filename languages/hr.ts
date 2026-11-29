@@ -1710,7 +1710,7 @@ export const hr: TranslationSchema = {
       downloadingPct: (a) => `Preuzimanje… ${a}%`,
       deleteModel: 'Izbriši model',
       apiAddress: 'API adresa',
-      apiAddressHint: 'Puni URL, npr. http://192.168.0.5:11435/translate. Proširenje šalje POST {text, source, target} i očekuje {main} ili {translation}.',
+      apiAddressHint: 'Puni URL, npr. http://192.168.1.10:11435/translate. Proširenje šalje POST {text, source, target} i očekuje {main} ili {translation}.',
       autoSwitched: 'Mehanizam je automatski promijenjen: Google je vraćao pogreške (moguća blokada).',
       restoreGoogle: 'Vrati na Google',
       pairNote: 'Jezični par mijenja se u odjeljku „Postavke jezika”.',
@@ -3476,7 +3476,7 @@ export const hr: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Zatvori',
-    hint: 'Puni URL API-ja za prevođenje, na primjer http://192.168.0.5:11435/translate (adresa našeg sučelja s računala može se zalijepiti takva kakva jest). Telefon i računalo su na istoj mreži.',
+    hint: 'Puni URL API-ja za prevođenje, na primjer http://192.168.1.10:11435/translate (adresa našeg sučelja s računala može se zalijepiti takva kakva jest). Telefon i računalo su na istoj mreži.',
     addressA11y: 'Adresa API-ja prevoditelja',
     badUrl: 'Ne izgleda kao adresa',
     savedUrls: 'Spremljene adrese',

@@ -1710,7 +1710,7 @@ export const ceb: TranslationSchema = {
       downloadingPct: (a) => `Pag-download... ${a}%`,
       deleteModel: 'I-delete ang modelo',
       apiAddress: 'Address sa API',
-      apiAddressHint: 'Bug-os nga URL, e.g. http://192.168.0.5:11435/translate. Ang extension magpadala ug POST {text, source, target} ug magdahom ug {main} o {translation}.',
+      apiAddressHint: 'Bug-os nga URL, e.g. http://192.168.1.10:11435/translate. Ang extension magpadala ug POST {text, source, target} ug magdahom ug {main} o {translation}.',
       autoSwitched: 'Ang makina awtomatikong gi-switch: Google mibalik ug mga sayop (posible nga pag-block).',
       restoreGoogle: 'Balik sa Google',
       pairNote: 'Ang pares sa pinulongan mausab diha sa seksiyon nga "Mga Setting sa Pinulongan".',
@@ -3473,7 +3473,7 @@ export const ceb: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Sulod',
-    hint: 'Ang bug-os nga URL sa paghubad API, pananglitan http://192.168.0.5:11435/translate (ang adres sa atong UI gikan sa PC mahimong paste ingon nga mao). Ang telepono ug ang PC anaa sa samang network.',
+    hint: 'Ang bug-os nga URL sa paghubad API, pananglitan http://192.168.1.10:11435/translate (ang adres sa atong UI gikan sa PC mahimong paste ingon nga mao). Ang telepono ug ang PC anaa sa samang network.',
     addressA11y: 'Adres sa API sa maghuhubad',
     badUrl: 'Dili morag adres',
     savedUrls: 'Gi-save nga mga adres',

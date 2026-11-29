@@ -1710,7 +1710,7 @@ export const yue: TranslationSchema = {
       downloadingPct: (a) => `下載... ${a}%`,
       deleteModel: '除模型',
       apiAddress: 'API 地址',
-      apiAddressHint: '完整嘅網址,例如 http://192.168.0.5:11435/translate 翻譯系一個非常簡單嘅方法. 擴展程式會發送一個 POST {text, source, target} 函數,並期望 {main} 或 {translation}.',
+      apiAddressHint: '完整嘅網址,例如 http://192.168.1.10:11435/translate 翻譯系一個非常簡單嘅方法. 擴展程式會發送一個 POST {text, source, target} 函數,並期望 {main} 或 {translation}.',
       autoSwitched: 'Google 返回一個錯誤 (可能會被封鎖).',
       restoreGoogle: '返到Google',
       pairNote: '語言對嘅變化喺"語言設定"嘅部分.',
@@ -3473,7 +3473,7 @@ export const yue: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: '關閉',
-    hint: '翻譯API的完整網址,例如http://192.168.0.5:11435/translate (PC上的UI地址可以隨身貼上). 手機同電腦喺同一網絡上.',
+    hint: '翻譯API的完整網址,例如http://192.168.1.10:11435/translate (PC上的UI地址可以隨身貼上). 手機同電腦喺同一網絡上.',
     addressA11y: '翻譯者 API 地址',
     badUrl: '唔係好似一個地址',
     savedUrls: '儲存嘅地址',

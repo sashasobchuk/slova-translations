@@ -1710,7 +1710,7 @@ export const mt: TranslationSchema = {
       downloadingPct: (a) => `Niżżel... ${a}%`,
       deleteModel: 'Ħassar il-mudell',
       apiAddress: 'Indirizz tal-API',
-      apiAddressHint: 'URL sħiħ, eż. http://192.168.0.5:11435/traduċi. L-estensjoni tibgħat POST {test, sors, mira} u tistenna {main} jew {traduzzjoni}.',
+      apiAddressHint: 'URL sħiħ, eż. http://192.168.1.10:11435/traduċi. L-estensjoni tibgħat POST {test, sors, mira} u tistenna {main} jew {traduzzjoni}.',
       autoSwitched: 'Il-magna ġiet mibdula awtomatikament: Google kien qed jirritorna żbalji (blokka possibbli).',
       restoreGoogle: 'Bidla lura għal Google',
       pairNote: 'Il-koppja tal-lingwa tinbidel fit-taqsima "Settings tal-lingwa".',
@@ -3473,7 +3473,7 @@ export const mt: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Qrib',
-    hint: 'L-URL sħiħ tal-API tat-traduzzjoni, pereżempju http://192.168.0.5:11435/translate (l-indirizz tal-UI tagħna mill-PC jista\' jiġi mwaħħal kif inhu). It-telefon u l-kompjuter huma fuq l-istess netwerk.',
+    hint: 'L-URL sħiħ tal-API tat-traduzzjoni, pereżempju http://192.168.1.10:11435/translate (l-indirizz tal-UI tagħna mill-PC jista\' jiġi mwaħħal kif inhu). It-telefon u l-kompjuter huma fuq l-istess netwerk.',
     addressA11y: 'Indirizz tal-API tat-Traduttur',
     badUrl: 'Ma jidhirx li huwa indirizz',
     savedUrls: 'Indirizzi maħżuna',

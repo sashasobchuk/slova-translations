@@ -1710,7 +1710,7 @@ export const eo: TranslationSchema = {
       downloadingPct: (a) => `Mi elŝutas... ${a}%`,
       deleteModel: 'Forviŝu modelon',
       apiAddress: 'API-adreso',
-      apiAddressHint: 'Plena URL, ekz. http://192.168.0.5:11435/translate. La etendaĵo sendas POST {teksto, fonto, celo} kaj atendas {ĉefa} aŭ {traduko}.',
+      apiAddressHint: 'Plena URL, ekz. http://192.168.1.10:11435/translate. La etendaĵo sendas POST {teksto, fonto, celo} kaj atendas {ĉefa} aŭ {traduko}.',
       autoSwitched: 'La motoro estis ŝaltita aŭtomate: Google estis redonanta erarojn (ebla bloko).',
       restoreGoogle: 'Ŝanĝu reen al Google',
       pairNote: 'La lingva paro estas ŝanĝita en la sekcio "Lingvaj agordoj".',
@@ -3473,7 +3473,7 @@ export const eo: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Fermu',
-    hint: 'La plena URL de la traduko API, ekzemple http://192.168.0.5:11435/translate (la adreso de nia UI de la komputilo povas esti gluita kiel estas). La telefono kaj la komputilo estas en la sama reto.',
+    hint: 'La plena URL de la traduko API, ekzemple http://192.168.1.10:11435/translate (la adreso de nia UI de la komputilo povas esti gluita kiel estas). La telefono kaj la komputilo estas en la sama reto.',
     addressA11y: 'Tradukisto API-adreso',
     badUrl: 'Ne aspektas kiel adreso',
     savedUrls: 'Konservitaj adresoj',

@@ -3473,7 +3473,7 @@ export const ast: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Cerrar',
-    hint: 'La URL completa de la API de traducción, por casu http://192.168.0.5:11435/translate (l\'adreza de la nuestra interfaz d\'usuariu dende\'l PC puede pegar como ye). El teléfonu y el PC tán na mesma rede.',
+    hint: 'La URL completa de la API de traducción, por casu http://192.168.1.10:11435/translate (l\'adreza de la nuestra interfaz d\'usuariu dende\'l PC puede pegar como ye). El teléfonu y el PC tán na mesma rede.',
     addressA11y: 'Direición de la API del traductor',
     badUrl: 'Nun se ve como una dirección',
     savedUrls: 'Direcciones almacenaes',

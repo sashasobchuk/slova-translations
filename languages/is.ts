@@ -1710,7 +1710,7 @@ export const is: TranslationSchema = {
       downloadingPct: (a) => `Ég er að hlaða niður... ${a}%`,
       deleteModel: 'Að eyða fyrirmynd',
       apiAddress: 'API-tölustaður',
-      apiAddressHint: 'Fullur URL, t.d. http://192.168.0.5:11435/translate. Framlengingin sendir POST {text, source, target} og bíður eftir {main} eða {translation}.',
+      apiAddressHint: 'Fullur URL, t.d. http://192.168.1.10:11435/translate. Framlengingin sendir POST {text, source, target} og bíður eftir {main} eða {translation}.',
       autoSwitched: 'Vélin var skipt sjálfkrafa: Google var að skila villum (mögulegt blokk).',
       restoreGoogle: 'Skiptu aftur á Google',
       pairNote: 'Tungumálaparið er breytt í kaflanum "Tungumálastillingar".',
@@ -3473,7 +3473,7 @@ export const is: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Nærri',
-    hint: 'Fullur URL þýðingar API, til dæmis http://192.168.0.5:11435/translate (heitið á UI okkar frá PC er hægt að líma eins og er). Síminn og tölvan eru á sama netinu.',
+    hint: 'Fullur URL þýðingar API, til dæmis http://192.168.1.10:11435/translate (heitið á UI okkar frá PC er hægt að líma eins og er). Síminn og tölvan eru á sama netinu.',
     addressA11y: 'Netfang þýðanda',
     badUrl: 'Lítur ekki út eins og heimilisfang',
     savedUrls: 'Geymdir heimilisföng',

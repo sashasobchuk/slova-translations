@@ -3473,7 +3473,7 @@ export const bs: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Zatvori',
-    hint: 'Kompletni URL prevodilačkog API-ja, na primer http://192.168.0.5:11435/translate (adresa našeg korisničkog interfejsa sa računara može se ubaciti kako jeste). Telefon i računar su na istoj mreži.',
+    hint: 'Kompletni URL prevodilačkog API-ja, na primer http://192.168.1.10:11435/translate (adresa našeg korisničkog interfejsa sa računara može se ubaciti kako jeste). Telefon i računar su na istoj mreži.',
     addressA11y: 'Adresa API za prevodilac',
     badUrl: 'Ne liči na adresu',
     savedUrls: 'Sačuvane adrese',

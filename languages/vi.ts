@@ -1722,7 +1722,7 @@ export const vi: TranslationSchema = {
       downloadingPct: (a) => `Đang tải xuống… ${a}%`,
       deleteModel: 'Xóa mô hình',
       apiAddress: 'Địa chỉ API',
-      apiAddressHint: 'URL đầy đủ, ví dụ http://192.168.0.5:11435/translate. Tiện ích gửi POST {text, source, target} và chờ {main} hoặc {translation}.',
+      apiAddressHint: 'URL đầy đủ, ví dụ http://192.168.1.10:11435/translate. Tiện ích gửi POST {text, source, target} và chờ {main} hoặc {translation}.',
       autoSwitched: 'Công cụ đã được chuyển tự động: Google trả về lỗi (có thể bị chặn).',
       restoreGoogle: 'Quay lại Google',
       pairNote: 'Cặp ngôn ngữ được đổi trong mục «Cài đặt ngôn ngữ».',
@@ -3477,7 +3477,7 @@ export const vi: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Đóng',
-    hint: 'URL đầy đủ của API dịch, ví dụ http://192.168.0.5:11435/translate (bạn có thể dán nguyên văn địa chỉ UI của chúng tôi từ PC). Điện thoại và PC ở cùng mạng.',
+    hint: 'URL đầy đủ của API dịch, ví dụ http://192.168.1.10:11435/translate (bạn có thể dán nguyên văn địa chỉ UI của chúng tôi từ PC). Điện thoại và PC ở cùng mạng.',
     addressA11y: 'Địa chỉ API trình dịch',
     badUrl: 'Không giống một địa chỉ',
     savedUrls: 'Địa chỉ đã lưu',

@@ -1710,7 +1710,7 @@ export const ta: TranslationSchema = {
       downloadingPct: (a) => `பதிவிறக்குகிறது… ${a}%`,
       deleteModel: 'மாதிரியை நீக்கு',
       apiAddress: 'API முகவரி',
-      apiAddressHint: 'முழு URL, எ.கா. http://192.168.0.5:11435/translate. நீட்டிப்பு POST {text, source, target} அனுப்பி {main} அல்லது {translation} எதிர்பார்க்கிறது.',
+      apiAddressHint: 'முழு URL, எ.கா. http://192.168.1.10:11435/translate. நீட்டிப்பு POST {text, source, target} அனுப்பி {main} அல்லது {translation} எதிர்பார்க்கிறது.',
       autoSwitched: 'இயந்திரம் தானாகவே மாற்றப்பட்டது: Google பிழைகளைத் திருப்பி அனுப்பியது (தடை செய்யப்பட்டிருக்கலாம்).',
       restoreGoogle: 'மீண்டும் Google க்கு மாறு',
       pairNote: '"மொழி அமைப்புகள்" பிரிவில் மொழி இணை மாற்றப்படுகிறது.',
@@ -3473,7 +3473,7 @@ export const ta: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'மூடு',
-    hint: 'மொழிபெயர்ப்பு API இன் முழு URL, எடுத்துக்காட்டாக http://192.168.0.5:11435/translate (கணினியிலிருந்து எங்கள் UI இன் முகவரியை அப்படியே ஒட்டலாம்). தொலைபேசியும் கணினியும் ஒரே பிணையத்தில் உள்ளன.',
+    hint: 'மொழிபெயர்ப்பு API இன் முழு URL, எடுத்துக்காட்டாக http://192.168.1.10:11435/translate (கணினியிலிருந்து எங்கள் UI இன் முகவரியை அப்படியே ஒட்டலாம்). தொலைபேசியும் கணினியும் ஒரே பிணையத்தில் உள்ளன.',
     addressA11y: 'மொழிபெயர்ப்பாளர் API முகவரி',
     badUrl: 'முகவரி போல் தெரியவில்லை',
     savedUrls: 'சேமிக்கப்பட்ட முகவரிகள்',

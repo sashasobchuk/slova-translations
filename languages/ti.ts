@@ -1710,7 +1710,7 @@ export const ti: TranslationSchema = {
       downloadingPct: (a) => `ምውራድ... ${a}%`,
       deleteModel: 'ሞዴል ምጥፋእ',
       apiAddress: 'ናይ API ኣድራሻ',
-      apiAddressHint: 'ምሉእ ዩ-ረ-ኤል፡ ንኣብነት http://192.168.0.5:11435/translate. እቲ መወከሲ POST {text, source, target} ይልእኽ ከምኡ\'ውን {main} ወይ {translation} ይጽበ።',
+      apiAddressHint: 'ምሉእ ዩ-ረ-ኤል፡ ንኣብነት http://192.168.1.10:11435/translate. እቲ መወከሲ POST {text, source, target} ይልእኽ ከምኡ\'ውን {main} ወይ {translation} ይጽበ።',
       autoSwitched: 'Google ጌጋታት ይመልስ ነይሩ (ምናልባሽ ዕጽዋ) ።',
       restoreGoogle: 'ናብ Google ተመለስ',
       pairNote: 'እቲ ናይ ቋንቋ መጻምድቲ ኣብ "ናይ ቋንቋ ኣቀማምጣታት" ክፋል እዩ ዝቕየር።',
@@ -3473,7 +3473,7 @@ export const ti: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'ምዕጻው',
-    hint: 'ሙሉእ ዩ-ረ-ኤል ናይ ትራንስሌሽን ኤፒ-አይ፡ ንኣብነት http://192.168.0.5:11435/translate (ኣድራሻ ናይ ኢንተርነት ኣጠቓቕማና ካብ ኮምፕዩተር ከምቲ ዘለዎ ክለጠፍ ይከኣል) ። ተለፎንን ኮምፕዩተርን ኣብ ሓደ መርበብ እዮም።',
+    hint: 'ሙሉእ ዩ-ረ-ኤል ናይ ትራንስሌሽን ኤፒ-አይ፡ ንኣብነት http://192.168.1.10:11435/translate (ኣድራሻ ናይ ኢንተርነት ኣጠቓቕማና ካብ ኮምፕዩተር ከምቲ ዘለዎ ክለጠፍ ይከኣል) ። ተለፎንን ኮምፕዩተርን ኣብ ሓደ መርበብ እዮም።',
     addressA11y: 'ናይ ተርጓሚ ኤፒአይ ኣድራሻ',
     badUrl: 'ኣድራሻ ኣይመስልን',
     savedUrls: 'ዝተሓዙ ኣድራሻታት',

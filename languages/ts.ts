@@ -1710,7 +1710,7 @@ export const ts: TranslationSchema = {
       downloadingPct: (a) => `Ku kopa... ${a}%`,
       deleteModel: 'Susa mfungho',
       apiAddress: 'Adirese ya API',
-      apiAddressHint: 'URL leyi heleleke, e.g. http://192.168.0.5:11435/translate. Mpfuxeto wu rhumela POST {text, source, target} naswona wu langutela {main} kumbe {translation}.',
+      apiAddressHint: 'URL leyi heleleke, e.g. http://192.168.1.10:11435/translate. Mpfuxeto wu rhumela POST {text, source, target} naswona wu langutela {main} kumbe {translation}.',
       autoSwitched: 'Njhini a yi tirha hi yoxe: Google a yi ri karhi yi tlherisa swihoxo (swi nga endleka yi pfa yi pfaleka).',
       restoreGoogle: 'Cinca u tlhelela eka Google',
       pairNote: 'Mpatswa wa tindzimi wu cinciwa eka xiyenge lexi nge "Language settings".',
@@ -3473,7 +3473,7 @@ export const ts: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Ku pfala',
-    hint: 'URL leyi heleleke ya vuhundzuluxeri bya API, xikombiso http://192.168.0.5:11435/translate (adirese ya UI ya hina ku suka eka PC yi nga nameketiwa hi ndlela leyi yi nga xiswona). Riqingho ni khompyuta swi le ka khompyuta yin\'we.',
+    hint: 'URL leyi heleleke ya vuhundzuluxeri bya API, xikombiso http://192.168.1.10:11435/translate (adirese ya UI ya hina ku suka eka PC yi nga nameketiwa hi ndlela leyi yi nga xiswona). Riqingho ni khompyuta swi le ka khompyuta yin\'we.',
     addressA11y: 'Adirese ya API ya muhundzuluxeri',
     badUrl: 'A yi languteki ku fana na adirese',
     savedUrls: 'Tiadirese leti hlayisiweke',

@@ -1718,7 +1718,7 @@ export const ha: TranslationSchema = {
       downloadingPct: (a) => `Ana saukewa… ${a}%`,
       deleteModel: 'Share samfuri',
       apiAddress: 'Adireshin API',
-      apiAddressHint: 'Cikakken URL, misali http://192.168.0.5:11435/translate. Tsawaitawar tana aika POST {text, source, target} kuma tana jiran {main} ko {translation}.',
+      apiAddressHint: 'Cikakken URL, misali http://192.168.1.10:11435/translate. Tsawaitawar tana aika POST {text, source, target} kuma tana jiran {main} ko {translation}.',
       autoSwitched: 'An canza injin ta atomatik: Google yana dawo da kurakurai (ana iya toshe shi).',
       restoreGoogle: 'Koma kan Google',
       pairNote: 'Ana canza nau\'in harsuna a sashen «Saitunan harshe».',
@@ -3473,7 +3473,7 @@ export const ha: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Rufe',
-    hint: 'Cikakken URL na API na fassara, misali http://192.168.0.5:11435/translate (adireshin UI ɗinmu daga kwamfuta za a iya liƙa shi kamar yadda yake). Waya da kwamfuta suna cikin hanyar sadarwa ɗaya.',
+    hint: 'Cikakken URL na API na fassara, misali http://192.168.1.10:11435/translate (adireshin UI ɗinmu daga kwamfuta za a iya liƙa shi kamar yadda yake). Waya da kwamfuta suna cikin hanyar sadarwa ɗaya.',
     addressA11y: 'Adireshin API na mai fassara',
     badUrl: 'Ba kamar adireshi yake ba',
     savedUrls: 'Adiresoshin da aka adana',

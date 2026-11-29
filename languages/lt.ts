@@ -1710,7 +1710,7 @@ export const lt: TranslationSchema = {
       downloadingPct: (a) => `Atsisiunčiama… ${a}%`,
       deleteModel: 'Ištrinti modelį',
       apiAddress: 'API adresas',
-      apiAddressHint: 'Visas URL, pvz., http://192.168.0.5:11435/translate. Plėtinys siunčia POST {text, source, target} ir tikisi {main} arba {translation}.',
+      apiAddressHint: 'Visas URL, pvz., http://192.168.1.10:11435/translate. Plėtinys siunčia POST {text, source, target} ir tikisi {main} arba {translation}.',
       autoSwitched: 'Variklis buvo perjungtas automatiškai: „Google“ grąžino klaidas (galimas blokavimas).',
       restoreGoogle: 'Grąžinti į „Google“',
       pairNote: 'Kalbų pora keičiama skyriuje „Kalbų nustatymai“.',
@@ -3473,7 +3473,7 @@ export const lt: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Uždaryti',
-    hint: 'Visas vertimo API URL, pavyzdžiui, http://192.168.0.5:11435/translate (mūsų sąsajos adresą iš kompiuterio galima įklijuoti tokį, koks yra). Telefonas ir kompiuteris yra tame pačiame tinkle.',
+    hint: 'Visas vertimo API URL, pavyzdžiui, http://192.168.1.10:11435/translate (mūsų sąsajos adresą iš kompiuterio galima įklijuoti tokį, koks yra). Telefonas ir kompiuteris yra tame pačiame tinkle.',
     addressA11y: 'Vertėjo API adresas',
     badUrl: 'Nepanašu į adresą',
     savedUrls: 'Išsaugoti adresai',

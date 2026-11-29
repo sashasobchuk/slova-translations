@@ -1710,7 +1710,7 @@ export const ga: TranslationSchema = {
       downloadingPct: (a) => `Ag íoslódáil... ${a}%`,
       deleteModel: 'Múnla a scriosadh',
       apiAddress: 'Seoladh API',
-      apiAddressHint: 'URL iomlán, e.g. http://192.168.0.5:11435/translate. Seolann an síneadh POST {téacs, foinse, sprioc} agus tá sé ag súil le {príomh} nó {aistriúchán}.',
+      apiAddressHint: 'URL iomlán, e.g. http://192.168.1.10:11435/translate. Seolann an síneadh POST {téacs, foinse, sprioc} agus tá sé ag súil le {príomh} nó {aistriúchán}.',
       autoSwitched: 'Cuireadh an t-inneall ar ais go huathoibríoch: bhí Google ag filleadh earráidí (ba cheart go mbeadh bloc ann).',
       restoreGoogle: 'Téigh ar ais go Google',
       pairNote: 'Athraítear an péire teanga sa chuid "Suímh teanga".',
@@ -3473,7 +3473,7 @@ export const ga: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Dún',
-    hint: 'An URL iomlán den API aistriúcháin, mar shampla http://192.168.0.5:11435/translate (is féidir seoladh ár n-UI ón ríomhaire a ghreamú mar atá). Tá an fón agus an ríomhaire ar an líonra céanna.',
+    hint: 'An URL iomlán den API aistriúcháin, mar shampla http://192.168.1.10:11435/translate (is féidir seoladh ár n-UI ón ríomhaire a ghreamú mar atá). Tá an fón agus an ríomhaire ar an líonra céanna.',
     addressA11y: 'Seoladh API an Aistritheora',
     badUrl: 'Ní cosúil le seoladh',
     savedUrls: 'Seoltaí stóráilte',

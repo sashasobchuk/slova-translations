@@ -1722,7 +1722,7 @@ export const te: TranslationSchema = {
       downloadingPct: (a) => `డౌన్‌లోడ్ అవుతోంది… ${a}%`,
       deleteModel: 'మోడల్‌ను తొలగించండి',
       apiAddress: 'API చిరునామా',
-      apiAddressHint: 'పూర్తి URL, ఉదా. http://192.168.0.5:11435/translate. ఎక్స్‌టెన్షన్ POST {text, source, target} పంపి {main} లేదా {translation} ఆశిస్తుంది.',
+      apiAddressHint: 'పూర్తి URL, ఉదా. http://192.168.1.10:11435/translate. ఎక్స్‌టెన్షన్ POST {text, source, target} పంపి {main} లేదా {translation} ఆశిస్తుంది.',
       autoSwitched: 'ఇంజిన్ ఆటోమేటిక్‌గా మారింది: Google లోపాలు ఇస్తోంది (బ్లాక్ అయి ఉండవచ్చు).',
       restoreGoogle: 'Googleకు తిరిగి వెళ్లండి',
       pairNote: 'భాషా జంటను «భాషా సెట్టింగ్‌లు» విభాగంలో మార్చవచ్చు.',
@@ -3477,7 +3477,7 @@ export const te: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'మూసివేయి',
-    hint: 'పూర్తి అనువాదం API URL, ఉదాహరణకు http://192.168.0.5:11435/translate (మా PC UI నుండి చిరునామా స్వయంచాలకంగా ఇన్‌సర్ట్ చేయబడవచ్చు). ఫోన్ మరియు PC ఒకే నెట్‌వర్క్‌లో ఉన్నాయి.',
+    hint: 'పూర్తి అనువాదం API URL, ఉదాహరణకు http://192.168.1.10:11435/translate (మా PC UI నుండి చిరునామా స్వయంచాలకంగా ఇన్‌సర్ట్ చేయబడవచ్చు). ఫోన్ మరియు PC ఒకే నెట్‌వర్క్‌లో ఉన్నాయి.',
     addressA11y: 'అనువాదకుడి API చిరునామా',
     badUrl: 'చిరునామా లాగా లేదు',
     savedUrls: 'సేవ్ చేసిన చిరునామాలు',

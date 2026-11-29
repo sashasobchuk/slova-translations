@@ -1709,7 +1709,7 @@ export const ca: TranslationSchema = {
       downloadingPct: (a) => `S'està baixant… ${a}%`,
       deleteModel: 'Suprimeix el model',
       apiAddress: 'Adreça de l\'API',
-      apiAddressHint: 'URL completa, p. ex. http://192.168.0.5:11435/translate. L\'extensió envia un POST {text, source, target} i espera {main} o {translation}.',
+      apiAddressHint: 'URL completa, p. ex. http://192.168.1.10:11435/translate. L\'extensió envia un POST {text, source, target} i espera {main} o {translation}.',
       autoSwitched: 'El motor s\'ha canviat automàticament: Google retornava errors (possible bloqueig).',
       restoreGoogle: 'Torna a Google',
       pairNote: 'El parell d\'idiomes es canvia a la secció «Configuració d\'idiomes».',
@@ -3472,7 +3472,7 @@ export const ca: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Tanca',
-    hint: 'L\'URL completa de l\'API de traducció, per exemple http://192.168.0.5:11435/translate (l\'adreça de la nostra interfície des de l\'ordinador es pot enganxar tal qual). El telèfon i l\'ordinador són a la mateixa xarxa.',
+    hint: 'L\'URL completa de l\'API de traducció, per exemple http://192.168.1.10:11435/translate (l\'adreça de la nostra interfície des de l\'ordinador es pot enganxar tal qual). El telèfon i l\'ordinador són a la mateixa xarxa.',
     addressA11y: 'Adreça de l\'API del traductor',
     badUrl: 'No sembla una adreça',
     savedUrls: 'Adreces desades',

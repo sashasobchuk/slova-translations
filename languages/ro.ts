@@ -1716,7 +1716,7 @@ export const ro: TranslationSchema = {
       downloadingPct: (a) => `Se descarcă… ${a}%`,
       deleteModel: 'Șterge modelul',
       apiAddress: 'Adresa API',
-      apiAddressHint: 'URL complet, de ex. http://192.168.0.5:11435/translate. Extensia trimite un POST {text, source, target} și așteaptă {main} sau {translation}.',
+      apiAddressHint: 'URL complet, de ex. http://192.168.1.10:11435/translate. Extensia trimite un POST {text, source, target} și așteaptă {main} sau {translation}.',
       autoSwitched: 'Motorul a fost schimbat automat: Google returna erori (posibil blocaj).',
       restoreGoogle: 'Revino la Google',
       pairNote: 'Perechea de limbi se schimbă în secțiunea «Setări de limbă».',
@@ -1847,7 +1847,7 @@ export const ro: TranslationSchema = {
     alternativesA11y: 'Opțiuni de traducere',
     pcAddress: 'Adresă PC',
     notAnAddress: 'Nu arată a adresă',
-    pcUrlHint: 'URL complet API traducere, de ex. http://192.168.0.5:11435/translate (adresa din UI-ul nostru PC poate fi inserată așa cum este). Telefonul și PC-ul sunt în aceeași rețea.',
+    pcUrlHint: 'URL complet API traducere, de ex. http://192.168.1.10:11435/translate (adresa din UI-ul nostru PC poate fi inserată așa cum este). Telefonul și PC-ul sunt în aceeași rețea.',
     clearTextA11y: 'Golește textul'
   },
   translateEngine: {
@@ -3471,7 +3471,7 @@ export const ro: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Închide',
-    hint: 'URL complet API traducere, de ex. http://192.168.0.5:11435/translate (adresa din UI-ul nostru PC poate fi inserată așa cum este). Telefonul și PC-ul sunt în aceeași rețea.',
+    hint: 'URL complet API traducere, de ex. http://192.168.1.10:11435/translate (adresa din UI-ul nostru PC poate fi inserată așa cum este). Telefonul și PC-ul sunt în aceeași rețea.',
     addressA11y: 'Adresă API traducător',
     badUrl: 'Nu arată a adresă',
     savedUrls: 'Adrese salvate',

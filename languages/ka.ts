@@ -1710,7 +1710,7 @@ export const ka: TranslationSchema = {
       downloadingPct: (a) => `იტვირთება… ${a}%`,
       deleteModel: 'მოდელის წაშლა',
       apiAddress: 'API მისამართი',
-      apiAddressHint: 'სრული URL, მაგ. http://192.168.0.5:11435/translate. გაფართოება აგზავნის POST {text, source, target}-ს და ელოდება {main}-ს ან {translation}-ს.',
+      apiAddressHint: 'სრული URL, მაგ. http://192.168.1.10:11435/translate. გაფართოება აგზავნის POST {text, source, target}-ს და ელოდება {main}-ს ან {translation}-ს.',
       autoSwitched: 'ძრავი ავტომატურად გადაირთო: Google შეცდომებს აბრუნებდა (შესაძლოა დაბლოკვა).',
       restoreGoogle: 'Google-ზე უკან გადართვა',
       pairNote: 'ენათა წყვილი იცვლება განყოფილებაში „ენის პარამეტრები".',
@@ -3473,7 +3473,7 @@ export const ka: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'დახურვა',
-    hint: 'თარგმანის API-ს სრული URL, მაგალითად http://192.168.0.5:11435/translate (ჩვენი UI-ს მისამართი კომპიუტერიდან შეიძლება პირდაპირ ჩასვათ). ტელეფონი და კომპიუტერი ერთ ქსელში არიან.',
+    hint: 'თარგმანის API-ს სრული URL, მაგალითად http://192.168.1.10:11435/translate (ჩვენი UI-ს მისამართი კომპიუტერიდან შეიძლება პირდაპირ ჩასვათ). ტელეფონი და კომპიუტერი ერთ ქსელში არიან.',
     addressA11y: 'Translator API-ს მისამართი',
     badUrl: 'არ ჰგავს მისამართს',
     savedUrls: 'შენახული მისამართები',

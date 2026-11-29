@@ -1723,7 +1723,7 @@ export const fr: TranslationSchema = {
       downloadingPct: (a) => `Téléchargement… ${a} %`,
       deleteModel: 'Supprimer le modèle',
       apiAddress: 'Adresse de l’API',
-      apiAddressHint: 'URL complète, p. ex. http://192.168.0.5:11435/translate. L’extension envoie un POST {text, source, target} et attend {main} ou {translation}.',
+      apiAddressHint: 'URL complète, p. ex. http://192.168.1.10:11435/translate. L’extension envoie un POST {text, source, target} et attend {main} ou {translation}.',
       autoSwitched: 'Le moteur a été changé automatiquement : Google renvoyait des erreurs (blocage possible).',
       restoreGoogle: 'Revenir à Google',
       pairNote: 'La paire de langues se modifie dans la section « Paramètres des langues ».',
@@ -3478,7 +3478,7 @@ export const fr: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Fermer',
-    hint: 'URL API complète de traduction, ex. http://192.168.0.5:11435/translate (l\'adresse de l\'UI PC peut être collée telle quelle). Téléphone et PC sur le même réseau.',
+    hint: 'URL API complète de traduction, ex. http://192.168.1.10:11435/translate (l\'adresse de l\'UI PC peut être collée telle quelle). Téléphone et PC sur le même réseau.',
     addressA11y: 'Adresse API du Traducteur',
     badUrl: 'Ne ressemble pas à une adresse',
     savedUrls: 'Adresses Enregistrées',

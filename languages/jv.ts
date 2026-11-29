@@ -1716,7 +1716,7 @@ export const jv: TranslationSchema = {
       downloadingPct: (a) => `Ngundhuh… ${a}%`,
       deleteModel: 'Busak model',
       apiAddress: 'Alamat API',
-      apiAddressHint: 'URL lengkap, contone http://192.168.0.5:11435/translate. Ekstensi ngirim POST {text, source, target} lan ngarepake {main} utawa {translation}.',
+      apiAddressHint: 'URL lengkap, contone http://192.168.1.10:11435/translate. Ekstensi ngirim POST {text, source, target} lan ngarepake {main} utawa {translation}.',
       autoSwitched: 'Mesin diganti otomatis: Google mbalekake kesalahan (bisa uga diblokir).',
       restoreGoogle: 'Bali menyang Google',
       pairNote: 'Pasangan basa diowahi ing bagean «Setelan basa».',
@@ -3471,7 +3471,7 @@ export const jv: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Tutup',
-    hint: 'URL API terjemahan lengkap, contone http://192.168.0.5:11435/translate (alamat UI kita saka PC bisa ditempelake kaya aslinya). Telpon lan PC ing jaringan sing padha.',
+    hint: 'URL API terjemahan lengkap, contone http://192.168.1.10:11435/translate (alamat UI kita saka PC bisa ditempelake kaya aslinya). Telpon lan PC ing jaringan sing padha.',
     addressA11y: 'Alamat API penerjemah',
     badUrl: 'Ora kaya alamat',
     savedUrls: 'Alamat sing disimpen',

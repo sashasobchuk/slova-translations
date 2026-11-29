@@ -1710,7 +1710,7 @@ export const sm: TranslationSchema = {
       downloadingPct: (a) => `O loo sii mai... ${a}%`,
       deleteModel: 'Aveese faataitaiga',
       apiAddress: 'Tuatusi API',
-      apiAddressHint: 'URL atoa, f.t.t. http://192.168.0.5:11435/faaliliu. O le faaopoopoga auina atu se POST {tusitusiga, puna, sini} ma faatalitali {autu} po o {faaliliuga}.',
+      apiAddressHint: 'URL atoa, f.t.t. http://192.168.1.10:11435/faaliliu. O le faaopoopoga auina atu se POST {tusitusiga, puna, sini} ma faatalitali {autu} po o {faaliliuga}.',
       autoSwitched: 'Na otometi lava ona fesuiaʻi le afi: Google na toe faafoi mai ni mea sese (e mafai ona poloka).',
       restoreGoogle: 'Toe fesuiaʻi i le Google',
       pairNote: 'E suia le paga o gagana i le vaega o le "Language settings".',
@@ -3473,7 +3473,7 @@ export const sm: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Tapunia',
-    hint: 'O le URL atoa o le faaliliuga API, mo se faataitaiga http://192.168.0.5:11435/translate (e mafai ona faapipii le tuatusi o lo tatou UI mai le PC e pei ona i ai). O loo fesootaʻi le telefoni ma le komepiuta i le fesootaʻiga e tasi.',
+    hint: 'O le URL atoa o le faaliliuga API, mo se faataitaiga http://192.168.1.10:11435/translate (e mafai ona faapipii le tuatusi o lo tatou UI mai le PC e pei ona i ai). O loo fesootaʻi le telefoni ma le komepiuta i le fesootaʻiga e tasi.',
     addressA11y: 'Tuatusi API Faaliliu',
     badUrl: 'E le foliga mai o se tuatusi',
     savedUrls: 'Tuatusi Faasaoina',

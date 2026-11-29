@@ -1721,7 +1721,7 @@ export const en: TranslationSchema = {
       downloadingPct: (a) => `Downloading… ${a}%`,
       deleteModel: 'Delete model',
       apiAddress: 'API address',
-      apiAddressHint: 'Full URL, e.g. http://192.168.0.5:11435/translate. The extension sends a POST {text, source, target} and expects {main} or {translation}.',
+      apiAddressHint: 'Full URL, e.g. http://192.168.1.10:11435/translate. The extension sends a POST {text, source, target} and expects {main} or {translation}.',
       autoSwitched: 'The engine was switched automatically: Google was returning errors (possible block).',
       restoreGoogle: 'Switch back to Google',
       pairNote: 'The language pair is changed in the "Language settings" section.',
@@ -3484,7 +3484,7 @@ export const en: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Close',
-    hint: 'The full URL of the translation API, for example http://192.168.0.5:11435/translate (the address of our UI from the PC can be pasted as is). The phone and the PC are on the same network.',
+    hint: 'The full URL of the translation API, for example http://192.168.1.10:11435/translate (the address of our UI from the PC can be pasted as is). The phone and the PC are on the same network.',
     addressA11y: 'Translator API address',
     badUrl: 'Does not look like an address',
     savedUrls: 'Saved addresses',

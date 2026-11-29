@@ -1710,7 +1710,7 @@ export const gu: TranslationSchema = {
       downloadingPct: (a) => `ડાઉનલોડ કરી રહ્યું છે... ${a}%`,
       deleteModel: 'મોડેલ કાઢી નાખો',
       apiAddress: 'API સરનામું',
-      apiAddressHint: 'સંપૂર્ણ URL, દા. ત. http://192.168.0.5:11435/ અનુવાદ કરો. એક્સ્ટેંશન POST {text, source, target} મોકલે છે અને {main} અથવા {translation} ની અપેક્ષા રાખે છે.',
+      apiAddressHint: 'સંપૂર્ણ URL, દા. ત. http://192.168.1.10:11435/ અનુવાદ કરો. એક્સ્ટેંશન POST {text, source, target} મોકલે છે અને {main} અથવા {translation} ની અપેક્ષા રાખે છે.',
       autoSwitched: 'એન્જિન આપમેળે સ્વિચ કરવામાં આવ્યું હતું: Google ભૂલો (સંભવિત અવરોધ) પરત કરી રહ્યું હતું.',
       restoreGoogle: 'Google પર પાછા સ્વિચ કરો',
       pairNote: 'ભાષાની જોડી "ભાષા સેટિંગ્સ" વિભાગમાં બદલાય છે.',
@@ -3473,7 +3473,7 @@ export const gu: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'બંધ કરો',
-    hint: 'અનુવાદ API નું સંપૂર્ણ URL, ઉદાહરણ તરીકે http://192.168.0.5:11435/translate (PC માંથી અમારા UI નું સરનામું પેસ્ટ કરી શકાય છે). ફોન અને પીસી એ જ નેટવર્ક પર છે.',
+    hint: 'અનુવાદ API નું સંપૂર્ણ URL, ઉદાહરણ તરીકે http://192.168.1.10:11435/translate (PC માંથી અમારા UI નું સરનામું પેસ્ટ કરી શકાય છે). ફોન અને પીસી એ જ નેટવર્ક પર છે.',
     addressA11y: 'અનુવાદક API સરનામું',
     badUrl: 'સરનામું જેવું લાગતું નથી',
     savedUrls: 'સાચવેલ સરનામાંઓ',

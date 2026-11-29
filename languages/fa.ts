@@ -1726,7 +1726,7 @@ export const fa: TranslationSchema = {
       downloadingPct: (a) => `در حال دانلود… ${a}٪`,
       deleteModel: 'حذف مدل',
       apiAddress: 'نشانی API',
-      apiAddressHint: 'نشانی کامل URL، مثلاً http://192.168.0.5:11435/translate. افزونه یک POST با {text, source, target} می‌فرستد و {main} یا {translation} انتظار دارد.',
+      apiAddressHint: 'نشانی کامل URL، مثلاً http://192.168.1.10:11435/translate. افزونه یک POST با {text, source, target} می‌فرستد و {main} یا {translation} انتظار دارد.',
       autoSwitched: 'موتور به‌طور خودکار تغییر کرد: Google خطا می‌داد (احتمال مسدود شدن).',
       restoreGoogle: 'بازگشت به Google',
       pairNote: 'جفت زبان در بخش «تنظیمات زبان» تغییر می‌کند.',
@@ -3481,7 +3481,7 @@ export const fa: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'بستن',
-    hint: 'URL کامل API ترجمه، مثلاً http://192.168.0.5:11435/translate (نشانی رابط کاربری رایانه را می‌توانید همان‌طور که هست بچسبانید). تلفن و رایانه در یک شبکه باشند.',
+    hint: 'URL کامل API ترجمه، مثلاً http://192.168.1.10:11435/translate (نشانی رابط کاربری رایانه را می‌توانید همان‌طور که هست بچسبانید). تلفن و رایانه در یک شبکه باشند.',
     addressA11y: 'نشانی API مترجم',
     badUrl: 'شبیه نشانی نیست',
     savedUrls: 'نشانی‌های ذخیره‌شده',

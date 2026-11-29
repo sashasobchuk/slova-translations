@@ -1710,7 +1710,7 @@ export const om: TranslationSchema = {
       downloadingPct: (a) => `Download godhaa... ${a}%`,
       deleteModel: 'Moodeelii balleessuu',
       apiAddress: 'Teessoo API',
-      apiAddressHint: 'URL guutuu, fakkeenyaaf http://192.168.0.5:11435/translate. Dabalataan POST {text, source, target} kan erge yoo ta\'u, {main} ykn {translation} ni eega.',
+      apiAddressHint: 'URL guutuu, fakkeenyaaf http://192.168.1.10:11435/translate. Dabalataan POST {text, source, target} kan erge yoo ta\'u, {main} ykn {translation} ni eega.',
       autoSwitched: 'Motorichi ofumaan jijjiirame: Google dogongora deebisaa ture (dhorkachuu danda\'a).',
       restoreGoogle: 'Gara Googletti deebi\'i',
       pairNote: 'Qabiyyeetti darbi Kutaawwan Oduu Itoophiyaa Viidiyoo Jajjaboo Oduu Itoophiyaa Viidiyoo Jajjaboo',
@@ -3473,7 +3473,7 @@ export const om: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Dhihaachuu',
-    hint: 'URL guutuu API hiikkaa, fakkeenyaaf http://192.168.0.5:11435/translate (teessoo UI keenya PC irraa akkuma jirutti maxxansuu ni dandeenya). Mobaayilichiifi kompiitarri kun intarneetii tokkorra jiru.',
+    hint: 'URL guutuu API hiikkaa, fakkeenyaaf http://192.168.1.10:11435/translate (teessoo UI keenya PC irraa akkuma jirutti maxxansuu ni dandeenya). Mobaayilichiifi kompiitarri kun intarneetii tokkorra jiru.',
     addressA11y: 'Teessoo API hiikkaa',
     badUrl: 'Teessoo hin fakkaatu',
     savedUrls: 'Teessoowwan cufaman',

@@ -1724,7 +1724,7 @@ export const hi: TranslationSchema = {
       downloadingPct: (a) => `डाउनलोड हो रहा है… ${a}%`,
       deleteModel: 'मॉडल हटाएँ',
       apiAddress: 'API का पता',
-      apiAddressHint: 'पूरा URL, जैसे http://192.168.0.5:11435/translate। एक्सटेंशन POST {text, source, target} भेजता है और {main} या {translation} की अपेक्षा करता है।',
+      apiAddressHint: 'पूरा URL, जैसे http://192.168.1.10:11435/translate। एक्सटेंशन POST {text, source, target} भेजता है और {main} या {translation} की अपेक्षा करता है।',
       autoSwitched: 'इंजन अपने आप बदल दिया गया: Google त्रुटियाँ दे रहा था (संभावित ब्लॉक)।',
       restoreGoogle: 'Google पर वापस जाएँ',
       pairNote: 'भाषा-जोड़ी «भाषा सेटिंग» अनुभाग में बदली जाती है।',
@@ -3479,7 +3479,7 @@ export const hi: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'बंद करें',
-    hint: 'अनुवाद API का पूरा URL, उदाहरण के लिए http://192.168.0.5:11435/translate (PC से हमारे UI का पता जैसा है वैसा पेस्ट किया जा सकता है)। फ़ोन और PC एक ही नेटवर्क में होने चाहिए।',
+    hint: 'अनुवाद API का पूरा URL, उदाहरण के लिए http://192.168.1.10:11435/translate (PC से हमारे UI का पता जैसा है वैसा पेस्ट किया जा सकता है)। फ़ोन और PC एक ही नेटवर्क में होने चाहिए।',
     addressA11y: 'अनुवादक API का पता',
     badUrl: 'यह पता नहीं लग रहा है',
     savedUrls: 'सहेजे गए पते',

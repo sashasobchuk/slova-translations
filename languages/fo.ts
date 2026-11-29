@@ -1710,7 +1710,7 @@ export const fo: TranslationSchema = {
       downloadingPct: (a) => `At taka niður... ${a}%`,
       deleteModel: 'Strika fyrimynd',
       apiAddress: 'API-adressu',
-      apiAddressHint: 'Fulla URL, t.d. http://192.168.0.5:11435/translate. Útvíkingin sendir eitt POST {text, source, target} og væntar {main} ella {translation}.',
+      apiAddressHint: 'Fulla URL, t.d. http://192.168.1.10:11435/translate. Útvíkingin sendir eitt POST {text, source, target} og væntar {main} ella {translation}.',
       autoSwitched: 'Motorið var sløkt sjálvvirkandi: Google var við at geva feilir (møgulig blokering).',
       restoreGoogle: 'Broyt aftur til Google',
       pairNote: 'Málparkið verður broytt í partinum "Málsligar innstillingar".',
@@ -3473,7 +3473,7 @@ export const fo: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Nærri',
-    hint: 'Fulla URL-adressan til týðingar API, til dømis http://192.168.0.5:11435/translate (adressan til okkara brúkaraviðurskifti frá telduni kann festast inn sum hon er). Telefonin og teldilin eru á sama netverki.',
+    hint: 'Fulla URL-adressan til týðingar API, til dømis http://192.168.1.10:11435/translate (adressan til okkara brúkaraviðurskifti frá telduni kann festast inn sum hon er). Telefonin og teldilin eru á sama netverki.',
     addressA11y: 'API-adressan hjá týðaranum',
     badUrl: 'Lítur ikki út sum ein bústaður',
     savedUrls: 'Spardar adressur',

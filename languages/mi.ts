@@ -1710,7 +1710,7 @@ export const mi: TranslationSchema = {
       downloadingPct: (a) => `Kei te tikiake... ${a}%`,
       deleteModel: 'Tangohia te tauira',
       apiAddress: 'Wāhitau API',
-      apiAddressHint: 'Ko te URL katoa, hei tauira: http://192.168.0.5:11435/whakamaori. Ka tukuna e te toronga he POST {text, source, target} ka tatari ki te {main}, ki te {translation}.',
+      apiAddressHint: 'Ko te URL katoa, hei tauira: http://192.168.1.10:11435/whakamaori. Ka tukuna e te toronga he POST {text, source, target} ka tatari ki te {main}, ki te {translation}.',
       autoSwitched: 'I hurihia te miihini aunoa: Google i hoki mai i nga hapa (ka taea te aukati).',
       restoreGoogle: 'Whakawhiti hoki ki Google',
       pairNote: 'Ka hurihia te takirua reo i roto i te wāhanga "Tautuhinga Reo".',
@@ -3473,7 +3473,7 @@ export const mi: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Whakamutua',
-    hint: 'Ko te URL katoa o te API translation, hei tauira http://192.168.0.5:11435/translate (te wāhitau o to tatou UI i te PC taea te whakapiri rite ko). Ko te waea me te PC kei runga i te whatunga kotahi.',
+    hint: 'Ko te URL katoa o te API translation, hei tauira http://192.168.1.10:11435/translate (te wāhitau o to tatou UI i te PC taea te whakapiri rite ko). Ko te waea me te PC kei runga i te whatunga kotahi.',
     addressA11y: 'Wāhitau API Kaiwhakamāori',
     badUrl: 'Kāore e rite ki tētahi wāhitau',
     savedUrls: 'Ngā wāhitau kua tiakina',

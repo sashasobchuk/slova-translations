@@ -1710,7 +1710,7 @@ export const km: TranslationSchema = {
       downloadingPct: (a) => `ទាញយក... ${a}%`,
       deleteModel: 'លុបគំរូ',
       apiAddress: 'អាសយដ្ឋាន API',
-      apiAddressHint: 'URL ពេញលេញ ឧទាហរណ៍ http://192.168.0.5:11435/translate ។ ការពង្រីកផ្ញើ POST {text, source, target} និងរង់ចាំ {main} ឬ {translation}.',
+      apiAddressHint: 'URL ពេញលេញ ឧទាហរណ៍ http://192.168.1.10:11435/translate ។ ការពង្រីកផ្ញើ POST {text, source, target} និងរង់ចាំ {main} ឬ {translation}.',
       autoSwitched: 'ម៉ាស៊ីនត្រូវបានប្ដូរដោយស្វ័យប្រវត្តិ: Google បានបញ្ជូនកំហុស (ការរាំងស្ទះដែលអាចកើតឡើង) ។',
       restoreGoogle: 'ប្តូរត្រឡប់ទៅ Google',
       pairNote: 'គូភាសាត្រូវបានផ្លាស់ប្តូរនៅក្នុងផ្នែក "ការកំណត់ភាសា" ។',
@@ -3473,7 +3473,7 @@ export const km: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'បិទ',
-    hint: 'URL ទាំងស្រុងនៃ API ការបកប្រែ, ឧទាហរណ៍ http://192.168.0.5:11435/translate (អាសយដ្ឋាននៃ UI របស់យើងពី PC អាចត្រូវបានភ្ជាប់ដូចមាន) ។ ទូរស័ព្ទ និង កុំព្យូទ័រ ស្ថិត នៅ លើ បណ្តាញ តែ មួយ។',
+    hint: 'URL ទាំងស្រុងនៃ API ការបកប្រែ, ឧទាហរណ៍ http://192.168.1.10:11435/translate (អាសយដ្ឋាននៃ UI របស់យើងពី PC អាចត្រូវបានភ្ជាប់ដូចមាន) ។ ទូរស័ព្ទ និង កុំព្យូទ័រ ស្ថិត នៅ លើ បណ្តាញ តែ មួយ។',
     addressA11y: 'អាសយដ្ឋាន API Translator',
     badUrl: 'មិនមានលក្ខណៈដូចអាសយដ្ឋានទេ',
     savedUrls: 'អាសយដ្ឋានដែលបានរក្សាទុក',

@@ -1721,7 +1721,7 @@ export const sw: TranslationSchema = {
       downloadingPct: (a) => `Inapakua… ${a}%`,
       deleteModel: 'Futa modeli',
       apiAddress: 'Anwani ya API',
-      apiAddressHint: 'URL kamili, mf. http://192.168.0.5:11435/translate. Kiendelezi hutuma POST {text, source, target} na kinatarajia {main} au {translation}.',
+      apiAddressHint: 'URL kamili, mf. http://192.168.1.10:11435/translate. Kiendelezi hutuma POST {text, source, target} na kinatarajia {main} au {translation}.',
       autoSwitched: 'Injini imebadilishwa kiotomatiki: Google ilikuwa ikirudisha makosa (huenda imezuiwa).',
       restoreGoogle: 'Rudi kwa Google',
       pairNote: 'Jozi ya lugha hubadilishwa katika sehemu ya «Mipangilio ya lugha».',
@@ -3476,7 +3476,7 @@ export const sw: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Funga',
-    hint: 'Tafsiri kamili ya API URL, mfano http://192.168.0.5:11435/translate (anwani kutoka PC UI yetu inaweza kujazwa yenyewe). Simu na PC ziko kwenye mtandao mmoja.',
+    hint: 'Tafsiri kamili ya API URL, mfano http://192.168.1.10:11435/translate (anwani kutoka PC UI yetu inaweza kujazwa yenyewe). Simu na PC ziko kwenye mtandao mmoja.',
     addressA11y: 'Anwani ya API ya mtafsiri',
     badUrl: 'Haionekani kama anwani',
     savedUrls: 'Anwani zilizohifadhiwa',

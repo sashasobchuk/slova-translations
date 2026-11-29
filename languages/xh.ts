@@ -1710,7 +1710,7 @@ export const xh: TranslationSchema = {
       downloadingPct: (a) => `Ukukhuphela... ${a}%`,
       deleteModel: 'Susa umzekelo',
       apiAddress: 'Idilesi ye-API',
-      apiAddressHint: 'I-URL epheleleyo, umzekelo I-http://192.168.0.5:11435/translate. Isandiso sithumela iPOST {umbhalo, umthombo, injongo} kwaye silindele {oyintloko} okanye {ukuguqulela}.',
+      apiAddressHint: 'I-URL epheleleyo, umzekelo I-http://192.168.1.10:11435/translate. Isandiso sithumela iPOST {umbhalo, umthombo, injongo} kwaye silindele {oyintloko} okanye {ukuguqulela}.',
       autoSwitched: 'Injini yayitshintshiwe ngokuzenzekelayo: Google yayibuyisa iimpazamo (inokwenzeka ibhlokhi).',
       restoreGoogle: 'Tshintshela kwi Google',
       pairNote: 'Isibini seelwimi sitshintshwa kwicandelo elithi "Language settings".',
@@ -3473,7 +3473,7 @@ export const xh: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Ukuvala',
-    hint: 'I-URL epheleleyo ye-API yokuguqulela, umzekelo http://192.168.0.5:11435/translate (idilesi ye-UI yethu evela kwi-PC inokuncanyathiselwa njengoko injalo). Ifowuni nePC zikwinethiwekhi enye.',
+    hint: 'I-URL epheleleyo ye-API yokuguqulela, umzekelo http://192.168.1.10:11435/translate (idilesi ye-UI yethu evela kwi-PC inokuncanyathiselwa njengoko injalo). Ifowuni nePC zikwinethiwekhi enye.',
     addressA11y: 'Idilesi ye-API yomguquleli',
     badUrl: 'Ayibonakali njengedilesi',
     savedUrls: 'Iidilesi ezigciniweyo',

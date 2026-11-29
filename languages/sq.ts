@@ -1710,7 +1710,7 @@ export const sq: TranslationSchema = {
       downloadingPct: (a) => `Po shkarkohet... ${a}%`,
       deleteModel: 'Shkarko modelin',
       apiAddress: 'Adresa API',
-      apiAddressHint: 'URL e plotë, p.sh. http://192.168.0.5:11435/translate. Zgjatja dërgon një POST {tekst, burim, synim} dhe pret {kryesisht} ose {përkthim}.',
+      apiAddressHint: 'URL e plotë, p.sh. http://192.168.1.10:11435/translate. Zgjatja dërgon një POST {tekst, burim, synim} dhe pret {kryesisht} ose {përkthim}.',
       autoSwitched: 'Motori u ndërrua automatikisht: Google po kthente gabime (bloku i mundshëm).',
       restoreGoogle: 'Kthehu në Google',
       pairNote: 'Çifti i gjuhëve ndryshohet në seksionin "vendosjet e gjuhëve".',
@@ -3473,7 +3473,7 @@ export const sq: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Mbylle',
-    hint: 'URL-ja e plotë e API-së së përkthimit, për shembull http://192.168.0.5:11435/translate (adresa e UI-së sonë nga PC mund të ngjitet siç është). Telefoni dhe kompjuteri janë në të njëjtin rrjet.',
+    hint: 'URL-ja e plotë e API-së së përkthimit, për shembull http://192.168.1.10:11435/translate (adresa e UI-së sonë nga PC mund të ngjitet siç është). Telefoni dhe kompjuteri janë në të njëjtin rrjet.',
     addressA11y: 'Adresa API e përkthyesit',
     badUrl: 'Nuk duket si një adresë',
     savedUrls: 'Adrese të ruajtura',

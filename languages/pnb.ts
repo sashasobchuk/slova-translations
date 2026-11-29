@@ -1716,7 +1716,7 @@ export const pnb: TranslationSchema = {
       downloadingPct: (a) => `ڈاؤنلوڈ ہو رہیا اے… ${a}%`,
       deleteModel: 'ماڈل مٹاؤ',
       apiAddress: 'API دا پتہ',
-      apiAddressHint: 'پورا URL، جیویں http://192.168.0.5:11435/translate۔ ایکسٹینشن POST {text, source, target} گھلدا اے تے {main} یا {translation} دی اُمید رکھدا اے۔',
+      apiAddressHint: 'پورا URL، جیویں http://192.168.1.10:11435/translate۔ ایکسٹینشن POST {text, source, target} گھلدا اے تے {main} یا {translation} دی اُمید رکھدا اے۔',
       autoSwitched: 'انجن آپے بدل گیا: Google غلطیاں دے رہیا سی (بلاک ہو سکدا اے)۔',
       restoreGoogle: 'Google تے واپس جاؤ',
       pairNote: 'زباناں دی جوڑی «زباناں دی سیٹنگ» حصے وچ بدلی جاندی اے۔',
@@ -3471,7 +3471,7 @@ export const pnb: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'بند کرو',
-    hint: 'پورا ترجمہ API URL، مثلاً http://192.168.0.5:11435/translate (PC توں ساڈا UI پتہ سِدھا لایا جا سکدا اے۔ فون تے PC اکو نیٹ ورک اتے نیں۔',
+    hint: 'پورا ترجمہ API URL، مثلاً http://192.168.1.10:11435/translate (PC توں ساڈا UI پتہ سِدھا لایا جا سکدا اے۔ فون تے PC اکو نیٹ ورک اتے نیں۔',
     addressA11y: 'ترجمہ کار API پتہ',
     badUrl: 'پتے وانگوں نہیں لگدا',
     savedUrls: 'محفوظ شدہ پتے',

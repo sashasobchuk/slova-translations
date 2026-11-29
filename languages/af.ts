@@ -1710,7 +1710,7 @@ export const af: TranslationSchema = {
       downloadingPct: (a) => `Aflaai ... ${a}%`,
       deleteModel: 'Verwyder model',
       apiAddress: 'API-adres',
-      apiAddressHint: 'Volledige URL, bv http://192.168.0.5:11435/vertaling. Die uitbreiding stuur \'n POST {teks, bron, teiken} en verwag {hoof} of {vertaling}.',
+      apiAddressHint: 'Volledige URL, bv http://192.168.1.10:11435/vertaling. Die uitbreiding stuur \'n POST {teks, bron, teiken} en verwag {hoof} of {vertaling}.',
       autoSwitched: 'Die enjin is outomaties geskakel: Google was die terugkeer van foute (moontlike blok).',
       restoreGoogle: 'Verander terug na Google',
       pairNote: 'Die taal paar is verander in die "Taal instellings" afdeling.',
@@ -3473,7 +3473,7 @@ export const af: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'Sluit',
-    hint: 'Die volledige URL van die vertaling API, byvoorbeeld http://192.168.0.5:11435/translate (die adres van ons UI van die rekenaar kan geplak word soos dit is). Die foon en die rekenaar is op dieselfde netwerk.',
+    hint: 'Die volledige URL van die vertaling API, byvoorbeeld http://192.168.1.10:11435/translate (die adres van ons UI van die rekenaar kan geplak word soos dit is). Die foon en die rekenaar is op dieselfde netwerk.',
     addressA11y: 'Vertaler API adres',
     badUrl: 'Lyk nie soos \'n adres nie',
     savedUrls: 'Gestoor adresse',

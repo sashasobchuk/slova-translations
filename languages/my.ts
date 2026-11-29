@@ -1710,7 +1710,7 @@ export const my: TranslationSchema = {
       downloadingPct: (a) => `ကူးယူနေတယ်။ ${a}%`,
       deleteModel: 'ပုံစံကို ဖျက်ပစ်ပါ',
       apiAddress: 'API လိပ်စာ',
-      apiAddressHint: 'URL အပြည့်အစုံ၊ ဥပမာ http://192.168.0.5:11435/translate ကို ကြည့်ပါ။ extension သည် POST {text, source, target} ကိုပို့ပြီး {main} သို့မဟုတ် {translation} ကိုမျှော်လင့်သည်။',
+      apiAddressHint: 'URL အပြည့်အစုံ၊ ဥပမာ http://192.168.1.10:11435/translate ကို ကြည့်ပါ။ extension သည် POST {text, source, target} ကိုပို့ပြီး {main} သို့မဟုတ် {translation} ကိုမျှော်လင့်သည်။',
       autoSwitched: 'Google သည်အမှားများကိုပြန်ပို့နေသည် (ဖြစ်နိုင်သောပိတ်ဆို့မှု) ။',
       restoreGoogle: 'Google ကို ပြန်ပြောင်းပါ',
       pairNote: 'ဘာသာစကား စုံတွဲကို "ဘာသာစကား setting" ကဏ္ဍမှာ ပြောင်းနိုင်ပါတယ်။',
@@ -3473,7 +3473,7 @@ export const my: TranslationSchema = {
   },
   pcTranslateModal: {
     closeA11y: 'ပိတ်လိုက်ပါ။',
-    hint: 'ဥပမာအားဖြင့် http://192.168.0.5:11435/translate (PC မှကျွန်ုပ်တို့၏ UI ၏လိပ်စာကိုရှိသည်အတိုင်းကပ်နိုင်သည်) ။ ဖုန်းနဲ့ကွန်ပျူတာက တူညီတဲ့ကွန်ရက်မှာရှိတယ်။',
+    hint: 'ဥပမာအားဖြင့် http://192.168.1.10:11435/translate (PC မှကျွန်ုပ်တို့၏ UI ၏လိပ်စာကိုရှိသည်အတိုင်းကပ်နိုင်သည်) ။ ဖုန်းနဲ့ကွန်ပျူတာက တူညီတဲ့ကွန်ရက်မှာရှိတယ်။',
     addressA11y: 'ဘာသာပြန် API လိပ်စာ',
     badUrl: 'လိပ်စာနဲ့မတူဘူး။',
     savedUrls: 'သိမ်းထားသော လိပ်စာများ',
