@@ -482,7 +482,14 @@ export const ko: TranslationSchema = {
         blur: '흐림',
         boxShadow: '그림자 (Box-shadow)'
       }
-    }
+    },
+    subtitleBookView: '자막/책 보기',
+    sectionsPopupView: '섹션/번역 팝업 보기',
+    linguistics: '언어학(번역)',
+    showOriginal: '원문 표시(꺼짐 — 자막이 로드되지 않음)',
+    blurOriginal: '세그먼트 원문 흐리게(탭하면 표시)',
+    interactiveTranslation: '대화형 번역(성능 저하)',
+    blurTranslation: '세그먼트 번역 흐리게(탭하면 표시)'
   },
   protectedLayout: {
     profile: '홈',
@@ -509,7 +516,8 @@ export const ko: TranslationSchema = {
     exercises: '연습',
     rules: '규칙',
     about: '앱 정보',
-    devLanguages: '언어 및 동영상'
+    devLanguages: '언어 및 동영상',
+    bookTokens: '책의 단어'
   },
   menuModal: {
     home: '홈',
@@ -586,7 +594,9 @@ export const ko: TranslationSchema = {
     know: '안다',
     superKnow: '사전 안다',
     skip: '건너뛰기',
-    study: '사전 공부'
+    study: '사전 공부',
+    nudgeSide: '← 왼쪽으로 스와이프: 배울 단어',
+    nudgeUp: '↑ 위로 스와이프: 다음 단어'
   },
   hint: {
     chooseLangOriginal: '학습 언어를 선택하려면 여길 터치하세요',
@@ -624,19 +634,19 @@ export const ko: TranslationSchema = {
       bookReader: '열린 책',
       exercises: '연습',
       offlineTranslator: '오프라인 번역기',
+      intro: '시작'
     },
     texts: {
       profileInterfaceLanguage: '앱 메뉴와 버튼의 언어',
       profileLearningLanguage: '학습 중인 언어: 자막과 단어가 이 언어로 표시됩니다',
       profileTranslationLanguage: '단어를 번역할 언어',
       footerSettings: '번역, 음성 및 테마 설정',
-      footerMenu: '메뉴: 동영상, 책, 연습, 카드, 사전, 통계, 번역기',
       overlayMoveHandle: '드래그하여 자막 패널 이동',
       overlayOpenInApp: '이 동영상을 YouTube 또는 TikTok 앱에서 열기',
       overlayResizeHandle: '막대를 위아래로 드래그하여 자막 높이 변경',
       overlayCaptionsButton: '번역과 함께 자막 표시',
       overlayClose: '자막 닫기 (CC 버튼으로 다시 켤 수 있음)',
-      overlayPlayPause: '동영상 일시정지 및 재생',
+      overlayPlayPause: '영상 옆 버튼:\n⏸ / ▶ — 일시정지 및 재생;\nCC — 번역이 포함된 자막 표시.',
       overlayRetry: '자막을 다시 불러오기',
       overlayRestoreScroll: '현재 대사로 자동 스크롤 되돌리기',
       overlayScrollDock: '드래그: 자동 스크롤 중 현재 대사가 멈추는 위치',
@@ -645,7 +655,7 @@ export const ko: TranslationSchema = {
       overlayShareVideo: '새 동영상은 YouTube 또는 TikTok의 "공유"를 통해 열립니다. 방법을 다음에 보여 드릴게요',
       overlaySegmentTap: '단어 탭: 정지, 번역 시트, 이 대사로 이동. 길게 누르거나 두 번 탭: 구절 선택',
       sheetHandle: '위아래로 드래그하여 시트 높이 변경. 끝까지 아래로 드래그하면 닫힘',
-      sheetEngineTabs: '번역 엔진: 번역이 마음에 들지 않으면 전환하세요',
+      sheetEngineTabs: '번역 엔진:\n탭을 눌러 다른 엔진으로 단어를 번역;\n엔진마다 번역이 다르니 비교해서 더 좋은 것을 고르세요;\n📄 — 문맥 번역: 대체로 더 좋지만 지어낼 수 있으니 주의해서 사용하세요.',
       sheetContextToggle: '문맥 번역: 대체로 더 낫지만, 없는 내용을 지어내거나 의미를 지나치게 좁게 줄 수 있습니다. 주의해서 사용하세요',
       sheetLemaBadge: '이 단어의 다른 형태. 탭하여 저장할 형태 선택',
       sheetEditTranslation: '제안된 번역 대신 직접 번역을 입력',
@@ -710,6 +720,16 @@ export const ko: TranslationSchema = {
       offlineSpeakOriginal: '입력한 텍스트를 소리 내어 읽기',
       offlineTranslate: '입력한 텍스트 번역',
       offlineSpeakResult: '번역을 소리 내어 읽기. 다시 탭하면 중지',
+      introLearningLanguage: '탭해서 배우는 언어를 선택하세요. 자막과 단어가 그 언어로 표시됩니다.',
+      introTranslationLanguage: '탭해서 번역을 표시할 언어를 선택하세요.',
+      tokTopBar: '상단 바:\n진행 바 — 덱에서 현재 위치(탭하면 해당 단어로 이동);\n▼ — 필터, 검색, 정렬.',
+      tokBottomBar: '하단 패널:\n🔁 — 단어 자동 재생;\n언어 코드 🔊 — 번역 / 원문 읽기;\n▶️ — 원본으로 이동(있는 경우);\n💬 — Tatoeba 예문;\n📚 — 단어의 다른 쓰임;\n⛶ / ↕️ — 스크롤 전환;\n↩️ — 마지막 동작 취소.',
+      bookHeaderButtons: '헤더 버튼:\n文A — 책 번역;\n⬍ — 읽던 위치로 자동 스크롤;\n⚙️ — 읽기 설정.',
+      bookSentenceActions: '문장 버튼:\n번역 — 문장 번역 표시;\n음성 — 문장 듣기.',
+      bookCreateImport: '내 책 추가:\n책 만들기 — 텍스트를 붙여넣거나 직접 작성;\n기기에서 불러오기 — 휴대폰의 책 파일.',
+      sheetTopControls: '시트 상단:\n핸들 — 끌어서 높이 변경;\n탭 — 번역 엔진;\n📄 — 문맥 포함/미포함 번역.',
+      overlayControlsRow: '자막 패널 버튼:\n⠿ — 패널 이동\n⇱ — 앱에서 열기\n↻ — 다시 시도(오류 시)\n⬍ — 자동 스크롤 복귀\n↗ — 영상 공유와 동일\n✕ — 닫기\n가운데 바 — 높이 변경.',
+      overlayScrollThresholds: '↓ — 스크롤할 때 활성 줄이 멈추는 위치.\n↑ — 줄이 스크롤되기 시작하는 시점.\n둘 다 위아래로 끌 수 있고, 탭하면 설정이 열립니다.'
     }
   },
   swiper: {
@@ -2694,11 +2714,16 @@ export const ko: TranslationSchema = {
       close: '닫기',
       hint: 'YouTube가 네트워크에서 오는 요청을 일시적으로 제한했습니다. 인증을 완료하면 자막이 자동으로 다운로드됩니다.',
     },
+    originalOff: '자막 원문이 꺼져 있습니다',
+    enableOriginal: '켜기',
+    enableOriginalA11y: '자막 원문 켜기',
+    showTextA11y: '텍스트 표시'
   },
   intro: {
     welcome: '환영합니다',
     pickLanguages: '시작하려면 언어를 선택하세요',
     next: '다음',
+    headline: '즐겁게 언어를 배우세요'
   },
   grammarRules: {
     statusNew: '신규',
@@ -3325,6 +3350,7 @@ export const ko: TranslationSchema = {
     explainTitle: '설명 (AI)',
     explainReloadA11y: '설명 다시 요청',
     explainEmpty: '아직 비어 있음',
+    seekToMomentA11y: '영상의 이 순간으로 이동'
   },
   themeSwitcher: {
     dark: '다크 모드',
@@ -3498,5 +3524,33 @@ export const ko: TranslationSchema = {
     noRulesArray: 'rules 배열이 없습니다',
     newerVersion: (version, current) => `포맷 버전 ${version}이(가) ${current}보다 최신입니다`,
     noRules: '팩에 이름이 있는 규칙이 없습니다',
+  },
+  analytics: {
+    consent: {
+      title: 'Slova 개선에 도움을 주세요',
+      body: '익명 통계를 수집합니다. 어떤 화면이 열리는지, 어디서 오류가 발생하는지, 어떤 언어가 선택되었는지입니다. 단어 텍스트, 동영상, 개인 정보는 수집하지 않으며 광고도 사용하지 않습니다. 동의는 나중에 변경할 수 있습니다.',
+      accept: '허용',
+      acceptA11y: '분석 허용',
+      decline: '나중에',
+      declineA11y: '분석 허용 안 함',
+    },
+    settings: {
+      title: '익명 분석',
+      body: '허용하신 경우 앱은 Google Firebase로 익명 통계를 보냅니다. 국가, 언어, 여는 화면, 화면별 사용 시간, 오류 또는 충돌입니다. 단어와 문장 텍스트, 동영상, 개인 정보는 전송되지 않습니다. 아래 스위치를 끄면 전송이 중단됩니다. 이미 전송된 데이터는 Google에 남아 있습니다.',
+      toggle: '익명 통계 보내기',
+      toggleA11y: '익명 통계 보내기',
+    },
+  },
+  translateEnginesPage: {
+    title: '번역 설정',
+    defaultTitle: '기본 번역',
+    fallbackTitle: '예비 번역',
+    fallbackSubtitle: '기본 번역을 쓸 수 없을 때 다음으로 작동합니다. 기본값은 Firefox입니다.',
+  },
+  engineContext: {
+    wordsTitle: '문맥이 있는 단어',
+    wordsDescription: '단어를 문장과 함께 번역합니다. 번역이 더 정확하지만 더 느립니다.',
+    segmentsTitle: '문맥이 있는 세그먼트',
+    segmentsDescription: '세그먼트를 이웃 세그먼트와 함께 번역합니다. 번역이 더 정확하지만 더 느립니다.',
   }
 }

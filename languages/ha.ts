@@ -482,7 +482,14 @@ export const ha: TranslationSchema = {
         blur: 'Shushewa',
         boxShadow: 'Inuwa (Box-shadow)'
       }
-    }
+    },
+    subtitleBookView: 'Kamannin rubutun bidiyo/littafi',
+    sectionsPopupView: 'Kamannin sassa/tagar fassara',
+    linguistics: 'Ilimin harshe (fassara)',
+    showOriginal: 'Nuna asali (an kashe — ba a loda rubutun bidiyo)',
+    blurOriginal: 'Rufe asalin sashe (taɓa — buɗe)',
+    interactiveTranslation: 'Fassara mai hulɗa (tana rage aiki)',
+    blurTranslation: 'Rufe fassarar sashe (taɓa — buɗe)'
   },
   protectedLayout: {
     profile: 'Gida',
@@ -509,7 +516,8 @@ export const ha: TranslationSchema = {
     exercises: 'Motsa jiki',
     rules: 'Dokoki',
     about: 'Game da manhaja',
-    devLanguages: 'Harsuna da bidiyo'
+    devLanguages: 'Harsuna da bidiyo',
+    bookTokens: 'Kalmomi daga littafi'
   },
   menuModal: {
     home: 'Gida',
@@ -586,7 +594,9 @@ export const ha: TranslationSchema = {
     know: 'NA SANI',
     superKnow: 'Kamus NA SANI',
     skip: 'TSALAKE',
-    study: 'Kamus NA KARANTA'
+    study: 'Kamus NA KARANTA',
+    nudgeSide: '← Zura hagu: kalma don koyo',
+    nudgeUp: '↑ Zura sama: kalma ta gaba'
   },
   hint: {
     chooseLangOriginal: 'Katsa nan don zaɓar harshen koyo',
@@ -624,19 +634,19 @@ export const ha: TranslationSchema = {
       bookReader: 'Littafin da aka buɗe',
       exercises: 'Motsa jiki',
       offlineTranslator: 'Mai fassara ba tare da intanet ba',
+      intro: 'Farawa'
     },
     texts: {
       profileInterfaceLanguage: 'Harshen menu da maɓallan manhajar',
       profileLearningLanguage: 'Harshen da kuke koyo: rubutun bidiyo da kalmomi za su kasance da shi',
       profileTranslationLanguage: 'Harshen da ake fassara kalmomi zuwa gare shi',
       footerSettings: 'Saitunan fassara, murya da jigo',
-      footerMenu: 'Menu: bidiyo, littattafai, motsa jiki, katuna, ƙamus, ƙididdiga, mai fassara',
       overlayMoveHandle: 'Ja don matsar da panel ɗin rubutun bidiyo',
       overlayOpenInApp: 'Buɗe wannan bidiyo a manhajar YouTube ko TikTok',
       overlayResizeHandle: 'Ja sandar sama ko ƙasa don canza tsawon rubutun bidiyo',
       overlayCaptionsButton: 'Nuna rubutun bidiyo tare da fassara',
       overlayClose: 'Rufe rubutun bidiyo (ana iya dawo da su da maɓallin CC)',
-      overlayPlayPause: 'Dakatar da kunna bidiyo ko ci gaba',
+      overlayPlayPause: 'Maɓallan kusa da bidiyo:\n⏸ / ▶ — dakatarwa da kunnawa;\nCC — nuna rubutun bidiyo da fassara.',
       overlayRetry: 'Sake gwada loda rubutun bidiyo',
       overlayRestoreScroll: 'Mayar da gungurawa ta atomatik zuwa jumlar yanzu',
       overlayScrollDock: 'Ja: inda jumlar yanzu ke tsayawa yayin gungurawa ta atomatik',
@@ -645,7 +655,7 @@ export const ha: TranslationSchema = {
       overlayShareVideo: 'Sabon bidiyo yana buɗewa ta «Raba» a YouTube ko TikTok. Gaba zan nuna yadda ake yi',
       overlaySegmentTap: 'Danna kalma: tsayawa, takardar fassara, komawa zuwa wannan jumla. Dogon danna ko danna biyu: zaɓi jumla',
       sheetHandle: 'Ja sama ko ƙasa don canza tsawon takardar. Ja har ƙasa don rufe ta',
-      sheetEngineTabs: 'Injin fassara: canza idan fassarar bata yi maka daɗi ba',
+      sheetEngineTabs: 'Injin fassara:\ntaɓa shafi don fassara kalma da wani injin;\ninjuna daban-daban suna ba da fassara daban-daban — kwatanta ka zaɓi mafi kyau;\n📄 — fassara da mahallin kalma: sau da yawa ta fi kyau, amma tana iya ƙirƙira; yi amfani da hankali.',
       sheetContextToggle: 'Fassara da mahallin magana: sau da yawa ta fi kyau, amma tana iya ƙirƙira ko ba da ma\'ana mai tsauri fiye da kima. Yi amfani da hankali',
       sheetLemaBadge: 'Sauran sifofin wannan kalma. Danna don zaɓar waɗanda za a adana',
       sheetEditTranslation: 'Rubuta fassararka maimakon wadda aka ba da shawara',
@@ -710,6 +720,16 @@ export const ha: TranslationSchema = {
       offlineSpeakOriginal: 'Karanta rubutun da aka shigar da babbar murya',
       offlineTranslate: 'Fassara rubutun da aka shigar',
       offlineSpeakResult: 'Karanta fassarar da babbar murya. Sake danna don dakatar da karatu',
+      introLearningLanguage: 'Taɓa ka zaɓi harshen da kake koya: rubutun fassara da kalmomi za su zama da shi.',
+      introTranslationLanguage: 'Taɓa ka zaɓi harshen da za a nuna fassara da shi.',
+      tokTopBar: 'Sandar sama:\nsandar ci gaba — inda kake a cikin tarin kalmomi (taɓa don tafiya zuwa kalma);\n▼ — matattara, bincike da jerawa.',
+      tokBottomBar: 'Allon ƙasa:\n🔁 — kunna kalmomi ta atomatik;\nlambar harshe 🔊 — karanta fassara / asali;\n▶️ — tafi zuwa tushe (idan akwai);\n💬 — misalan Tatoeba;\n📚 — sauran amfanin kalmar;\n⛶ / ↕️ — canza gungurawa;\n↩️ — soke aikin ƙarshe.',
+      bookHeaderButtons: 'Maɓallan kai:\n文A — fassara littafi;\n⬍ — gungurawa ta atomatik zuwa wurin karatu;\n⚙️ — saitunan karatu.',
+      bookSentenceActions: 'Maɓallan jumla:\nfassara — nuna fassarar jumla;\nsauti — saurari jumla.',
+      bookCreateImport: 'Ƙara littafinka:\nƘirƙiri littafi — liƙa rubutu ko ka rubuta da kanka;\nShigo daga na\'ura — fayil ɗin littafi daga waya.',
+      sheetTopControls: 'Saman shafin:\nhannu — ja don canza tsayi;\nshafuka — injin fassara;\n📄 — fassara da mahalli ko ba tare da shi ba.',
+      overlayControlsRow: 'Maɓallan allon rubutun bidiyo:\n⠿ — motsa allon\n⇱ — buɗe a cikin manhaja\n↻ — sake gwadawa (idan akwai kuskure)\n⬍ — dawo da gungurawa ta atomatik\n↗ — kamar raba bidiyo\n✕ — rufe\nSanda a tsakiya — canza tsayi.',
+      overlayScrollThresholds: '↓ — inda layin da ke aiki yake tsayawa lokacin gungurawa.\n↑ — lokacin da layi ya fara gungurawa.\nJa duka biyun sama da ƙasa; taɓa don saituna.'
     }
   },
   swiper: {
@@ -2700,11 +2720,16 @@ export const ha: TranslationSchema = {
       close: 'Rufe',
       hint: 'YouTube ya takaita buƙatu daga hanyar sadarwarka na ɗan lokaci. Kammala tabbatarwa — jumloli za su sauke da kansu.',
     },
+    originalOff: 'An kashe asalin rubutun bidiyo',
+    enableOriginal: 'Kunna',
+    enableOriginalA11y: 'Kunna asalin rubutun bidiyo',
+    showTextA11y: 'Nuna rubutu'
   },
   intro: {
     welcome: 'Barka da zuwa',
     pickLanguages: 'Zaɓi harsuna don fara',
     next: 'Gaba',
+    headline: 'Koyi harshe cikin farin ciki'
   },
   grammarRules: {
     statusNew: 'sabo',
@@ -3331,6 +3356,7 @@ export const ha: TranslationSchema = {
     explainTitle: 'Bayani (AI)',
     explainReloadA11y: 'Sake tambayar bayani',
     explainEmpty: 'Har yanzu fanko ne',
+    seekToMomentA11y: 'Tafi zuwa wannan lokaci a bidiyo'
   },
   themeSwitcher: {
     dark: 'Jigon duhu',
@@ -3504,5 +3530,33 @@ export const ha: TranslationSchema = {
     noRulesArray: 'Babu jerin rules',
     newerVersion: (version, current) => `Sigar tsari ${version} ta fi ${current} sabuwa`,
     noRules: 'A fakitin babu dokoki masu suna',
+  },
+  analytics: {
+    consent: {
+      title: 'Taimaka mana inganta Slova',
+      body: 'Muna tattara ƙididdiga marasa suna: waɗanne allo ake buɗewa, inda kurakurai ke faruwa, da waɗanne harsuna aka zaɓa. Ba a tattara rubutun kalmomi, bidiyo da bayanan sirri ba, kuma ba a amfani da talla. Za ka iya canza izininka daga baya.',
+      accept: 'Ba da izini',
+      acceptA11y: 'Ba da izinin nazari',
+      decline: 'Ba yanzu ba',
+      declineA11y: 'Kada ka ba da izinin nazari',
+    },
+    settings: {
+      title: 'Nazari maras suna',
+      body: 'Idan ka ba da izini, manhajar tana aika ƙididdiga marasa suna zuwa Google Firebase: ƙasa, harsuna, allon da ka buɗe, lokacin da ka yi a kansu, da kurakurai ko faɗuwar manhaja. Ba a aika rubutun kalmomi da jimloli, bidiyo da bayanan sirri ba. Kashe maɓallin da ke ƙasa kuma aikawa zai tsaya. Abin da aka riga aka aika yana nan a Google.',
+      toggle: 'Aika ƙididdiga marasa suna',
+      toggleA11y: 'Aika ƙididdiga marasa suna',
+    },
+  },
+  translateEnginesPage: {
+    title: 'Saitunan fassara',
+    defaultTitle: 'Babban fassara',
+    fallbackTitle: 'Fassarar ajiya',
+    fallbackSubtitle: 'Tana aiki a gaba idan babbar ba ta samuwa. Tsoho — Firefox.',
+  },
+  engineContext: {
+    wordsTitle: 'Kalmomi da mahalli',
+    wordsDescription: 'Ana fassara kalma tare da jumla. Fassarar ta fi daidai, amma ta fi jinkiri.',
+    segmentsTitle: 'Sassa da mahalli',
+    segmentsDescription: 'Ana fassara sashe tare da sassan da ke kusa. Fassarar ta fi daidai, amma ta fi jinkiri.',
   }
 }

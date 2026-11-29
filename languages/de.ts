@@ -483,7 +483,14 @@ export const de: TranslationSchema = {
         blur: 'Unschärfe',
         boxShadow: 'Schatten (Box-shadow)'
       }
-    }
+    },
+    subtitleBookView: 'Ansicht von Untertiteln/Buch',
+    sectionsPopupView: 'Ansicht von Abschnitten/Übersetzungs-Popup',
+    linguistics: 'Linguistik (Übersetzungen)',
+    showOriginal: 'Original anzeigen (aus — Untertitel werden nicht geladen)',
+    blurOriginal: 'Segment-Original verwischen (Tippen — aufdecken)',
+    interactiveTranslation: 'Interaktive Übersetzung (verringert die Leistung)',
+    blurTranslation: 'Segment-Übersetzung verwischen (Tippen — aufdecken)'
   },
 
   protectedLayout: {
@@ -511,7 +518,8 @@ export const de: TranslationSchema = {
     exercises: 'Übungen',
     rules: 'Regeln',
     about: 'Über die App',
-    devLanguages: 'Sprachen und Videos'
+    devLanguages: 'Sprachen und Videos',
+    bookTokens: 'Wörter aus dem Buch'
   },
 
   menuModal: {
@@ -589,7 +597,9 @@ export const de: TranslationSchema = {
     know: 'KENNE ICH',
     superKnow: 'Wörterbuch KENNE ICH',
     skip: 'ÜBERSPRINGEN',
-    study: 'Wörterbuch LERNEN'
+    study: 'Wörterbuch LERNEN',
+    nudgeSide: '← Nach links wischen: Wort zum Lernen',
+    nudgeUp: '↑ Nach oben wischen: nächstes Wort'
   },
   hint: {
     chooseLangOriginal: 'Tippe hier, um eine Lernsprache auszuwählen',
@@ -627,19 +637,19 @@ export const de: TranslationSchema = {
       bookReader: 'Geöffnetes Buch',
       exercises: 'Übungen',
       offlineTranslator: 'Offline-Übersetzer',
+      intro: 'Los geht\'s'
     },
     texts: {
       profileInterfaceLanguage: 'Sprache von Menü und Schaltflächen der App',
       profileLearningLanguage: 'Die Sprache, die du lernst: Untertitel und Wörter werden in ihr angezeigt',
       profileTranslationLanguage: 'Die Sprache, in die Wörter übersetzt werden',
       footerSettings: 'Einstellungen für Übersetzung, Stimme und Design',
-      footerMenu: 'Menü: Videos, Bücher, Übungen, Karten, Wörterbuch, Statistik, Übersetzer',
       overlayMoveHandle: 'Ziehen, um das Untertitelfeld zu verschieben',
       overlayOpenInApp: 'Dieses Video in der YouTube- oder TikTok-App öffnen',
       overlayResizeHandle: 'Ziehen Sie die Leiste nach oben oder unten, um die Untertitelhöhe zu ändern',
       overlayCaptionsButton: 'Untertitel mit Übersetzung anzeigen',
       overlayClose: 'Untertitel schließen (mit der CC-Taste wieder einblendbar)',
-      overlayPlayPause: 'Video pausieren und abspielen',
+      overlayPlayPause: 'Tasten am Video:\n⏸ / ▶ — Pause und Wiedergabe;\nCC — Untertitel mit Übersetzung anzeigen.',
       overlayRetry: 'Untertitel erneut laden',
       overlayRestoreScroll: 'Automatisches Scrollen zur aktuellen Zeile wieder aktivieren',
       overlayScrollDock: 'Ziehen: Wo die aktuelle Zeile beim automatischen Scrollen stehen bleibt',
@@ -648,7 +658,7 @@ export const de: TranslationSchema = {
       overlayShareVideo: 'Neue Videos öffnest du über „Teilen“ in YouTube oder TikTok. Als Nächstes zeige ich, wie',
       overlaySegmentTap: 'Tippen auf ein Wort: Stopp, Übersetzungsleiste, Sprung zu dieser Zeile. Lang tippen oder doppelt tippen: Satz markieren',
       sheetHandle: 'Ziehen Sie nach oben oder unten, um die Höhe anzupassen. Ganz nach unten ziehen, um zu schließen',
-      sheetEngineTabs: 'Übersetzungs-Engine: wechseln, wenn die Übersetzung nicht passt',
+      sheetEngineTabs: 'Übersetzungsmaschine:\ntippe auf einen Tab, um das Wort mit einer anderen Maschine zu übersetzen;\nverschiedene Maschinen liefern verschiedene Übersetzungen — vergleiche und wähle die beste;\n📄 — Übersetzung mit Kontext: oft besser, kann aber etwas erfinden; mit Vorsicht nutzen.',
       sheetContextToggle: 'Übersetzung mit Kontext: oft besser, kann aber halluzinieren oder eine zu spezielle Bedeutung liefern. Mit Vorsicht verwenden',
       sheetLemaBadge: 'Weitere Formen dieses Wortes. Tippen, um auszuwählen, welche gespeichert werden',
       sheetEditTranslation: 'Eigene Übersetzung statt des Vorschlags eingeben',
@@ -713,6 +723,16 @@ export const de: TranslationSchema = {
       offlineSpeakOriginal: 'Eingegebenen Text vorlesen',
       offlineTranslate: 'Eingegebenen Text übersetzen',
       offlineSpeakResult: 'Übersetzung vorlesen. Erneut tippen stoppt das Vorlesen',
+      introLearningLanguage: 'Tippe und wähle die Sprache, die du lernst: Untertitel und Wörter erscheinen darin.',
+      introTranslationLanguage: 'Tippe und wähle die Sprache, in der die Übersetzung angezeigt wird.',
+      tokTopBar: 'Obere Leiste:\nFortschrittsbalken — wo du im Stapel bist (Tippen springt zum Wort);\n▼ — Filter, Suche und Sortierung.',
+      tokBottomBar: 'Untere Leiste:\n🔁 — Wörter automatisch abspielen;\nSprachcode 🔊 — Übersetzung / Original vorlesen;\n▶️ — zur Quelle gehen (falls vorhanden);\n💬 — Tatoeba-Beispiele;\n📚 — weitere Verwendungen des Wortes;\n⛶ / ↕️ — Scrollen umschalten;\n↩️ — letzte Aktion rückgängig machen.',
+      bookHeaderButtons: 'Tasten in der Kopfzeile:\n文A — Buch übersetzen;\n⬍ — automatisch zur Leseposition scrollen;\n⚙️ — Leseeinstellungen.',
+      bookSentenceActions: 'Satz-Tasten:\nÜbersetzung — Übersetzung des Satzes anzeigen;\nVertonung — den Satz anhören.',
+      bookCreateImport: 'Eigenes Buch hinzufügen:\nBuch erstellen — Text einfügen oder selbst schreiben;\nVom Gerät hochladen — eine Buchdatei vom Handy.',
+      sheetTopControls: 'Oben im Sheet:\nGriff — ziehen, um die Höhe zu ändern;\nTabs — Übersetzungsmaschine;\n📄 — Übersetzung mit oder ohne Kontext.',
+      overlayControlsRow: 'Tasten des Untertitel-Panels:\n⠿ — Panel verschieben\n⇱ — in der App öffnen\n↻ — wiederholen (bei Fehler)\n⬍ — automatisches Scrollen wiederherstellen\n↗ — wie man ein Video teilt\n✕ — schließen\nDer Balken in der Mitte — Höhe ändern.',
+      overlayScrollThresholds: '↓ — wo die aktive Zeile beim Scrollen stehen bleibt.\n↑ — wann die Zeile anfängt, nachzuscrollen.\nZiehe beide nach oben und unten; Tippen — Einstellungen.'
     }
   },
   swiper: {
@@ -2702,11 +2722,16 @@ export const de: TranslationSchema = {
       close: 'Schließen',
       hint: 'YouTube hat Anfragen aus Ihrem Netzwerk vorübergehend eingeschränkt. Absolvieren Sie die Prüfung – die Untertitel werden dann automatisch geladen.',
     },
+    originalOff: 'Untertitel-Original ist aus',
+    enableOriginal: 'Einschalten',
+    enableOriginalA11y: 'Untertitel-Original einschalten',
+    showTextA11y: 'Text anzeigen'
   },
   intro: {
     welcome: 'Willkommen',
     pickLanguages: 'Wählen Sie Sprachen, um zu beginnen',
     next: 'Weiter',
+    headline: 'Lerne Sprachen mit Freude'
   },
   grammarRules: {
     statusNew: 'neu',
@@ -3333,6 +3358,7 @@ export const de: TranslationSchema = {
     explainTitle: 'Erklärung (KI)',
     explainReloadA11y: 'Erklärung erneut anfragen',
     explainEmpty: 'Noch leer',
+    seekToMomentA11y: 'Zu diesem Moment im Video springen'
   },
   themeSwitcher: {
     dark: 'Dunkles Design',
@@ -3506,5 +3532,33 @@ export const de: TranslationSchema = {
     noRulesArray: 'Kein rules-Array vorhanden',
     newerVersion: (version, current) => `Formatversion ${version} ist neuer als ${current}`,
     noRules: 'Im Paket gibt es keine benannten Regeln',
+  },
+  analytics: {
+    consent: {
+      title: 'Helfen Sie uns, Slova zu verbessern',
+      body: 'Wir erfassen anonyme Statistiken: welche Bildschirme geöffnet werden, wo Fehler auftreten und welche Sprachen gewählt sind. Texte von Wörtern, Videos und persönliche Daten werden nicht erfasst, Werbung wird nicht verwendet. Sie können Ihre Einwilligung später ändern.',
+      accept: 'Erlauben',
+      acceptA11y: 'Analyse erlauben',
+      decline: 'Nicht jetzt',
+      declineA11y: 'Analyse nicht erlauben',
+    },
+    settings: {
+      title: 'Anonyme Analyse',
+      body: 'Wenn Sie es erlaubt haben, sendet die App anonyme Statistiken an Google Firebase: Land, Sprachen, die geöffneten Bildschirme, die dort verbrachte Zeit sowie Fehler oder Abstürze. Texte von Wörtern und Sätzen, Videos und persönliche Daten werden nicht gesendet. Schalten Sie den Schalter unten aus, und das Senden endet. Bereits gesendete Daten verbleiben bei Google.',
+      toggle: 'Anonyme Statistiken senden',
+      toggleA11y: 'Anonyme Statistiken senden',
+    },
+  },
+  translateEnginesPage: {
+    title: 'Übersetzungseinstellungen',
+    defaultTitle: 'Hauptübersetzung',
+    fallbackTitle: 'Ersatzübersetzung',
+    fallbackSubtitle: 'Greift als Nächstes, wenn die Hauptübersetzung nicht verfügbar ist. Standardmäßig Firefox.',
+  },
+  engineContext: {
+    wordsTitle: 'Wörter mit Kontext',
+    wordsDescription: 'Das Wort wird zusammen mit dem Satz übersetzt. Die Übersetzung ist genauer, aber langsamer.',
+    segmentsTitle: 'Segmente mit Kontext',
+    segmentsDescription: 'Das Segment wird zusammen mit den Nachbarsegmenten übersetzt. Die Übersetzung ist genauer, aber langsamer.',
   }
 }

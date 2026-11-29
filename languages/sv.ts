@@ -482,7 +482,14 @@ export const sv: TranslationSchema = {
         blur: 'Oskärpa',
         boxShadow: 'Skugga (Box-shadow)'
       }
-    }
+    },
+    subtitleBookView: 'Utseende för undertexter/bok',
+    sectionsPopupView: 'Utseende för sektioner/översättningspopup',
+    linguistics: 'Lingvistik (översättningar)',
+    showOriginal: 'Visa original (avstängt — undertexter laddas inte)',
+    blurOriginal: 'Sudda ut segmentets original (tryck — visa)',
+    interactiveTranslation: 'Interaktiv översättning (sänker prestandan)',
+    blurTranslation: 'Sudda ut segmentets översättning (tryck — visa)'
   },
   protectedLayout: {
     profile: 'Hem',
@@ -509,7 +516,8 @@ export const sv: TranslationSchema = {
     exercises: 'Övningar',
     rules: 'Regler',
     about: 'Om appen',
-    devLanguages: 'Språk och videor'
+    devLanguages: 'Språk och videor',
+    bookTokens: 'Ord från boken'
   },
   menuModal: {
     home: 'Hem',
@@ -586,7 +594,9 @@ export const sv: TranslationSchema = {
     know: 'KÄNNER TILL',
     superKnow: 'Ordbok KÄNNER TILL',
     skip: 'HOPPA ÖVER',
-    study: 'Ordbok STUDERA'
+    study: 'Ordbok STUDERA',
+    nudgeSide: '← Svep åt vänster: ord att lära sig',
+    nudgeUp: '↑ Svep uppåt: nästa ord'
   },
   hint: {
     chooseLangOriginal: 'Tryck här för att välja inlärningsspråk',
@@ -624,19 +634,19 @@ export const sv: TranslationSchema = {
       bookReader: 'Öppen bok',
       exercises: 'Övningar',
       offlineTranslator: 'Offlineöversättare',
+      intro: 'Början'
     },
     texts: {
       profileInterfaceLanguage: 'Språk för appens meny och knappar',
       profileLearningLanguage: 'Språket du lär dig: undertexter och ord blir på det språket',
       profileTranslationLanguage: 'Språket som orden översätts till',
       footerSettings: 'Inställningar för översättning, röst och tema',
-      footerMenu: 'Meny: videor, böcker, övningar, kort, ordbok, statistik, översättare',
       overlayMoveHandle: 'Dra för att flytta undertextpanelen',
       overlayOpenInApp: 'Öppna den här videon i YouTube- eller TikTok-appen',
       overlayResizeHandle: 'Dra listen uppåt eller nedåt för att ändra textningens höjd',
       overlayCaptionsButton: 'Visa undertexter med översättning',
       overlayClose: 'Stäng undertexter (visa dem igen med CC-knappen)',
-      overlayPlayPause: 'Pausa och spela upp videon',
+      overlayPlayPause: 'Knappar vid videon:\n⏸ / ▶ — paus och uppspelning;\nCC — visa undertexter med översättning.',
       overlayRetry: 'Försök läsa in undertexterna igen',
       overlayRestoreScroll: 'Återställ automatisk rullning till aktuell replik',
       overlayScrollDock: 'Dra: var den aktuella repliken stannar under automatisk rullning',
@@ -645,7 +655,7 @@ export const sv: TranslationSchema = {
       overlayShareVideo: 'Nya videor öppnas via »Dela« i YouTube eller TikTok. Nästa steg visar jag hur',
       overlaySegmentTap: 'Tryck på ett ord: paus, översättningspanel, hoppa till denna replik. Långt tryck eller dubbeltryck: markera en fras',
       sheetHandle: 'Dra uppåt eller nedåt för att ändra panelens höjd. Dra hela vägen nedåt för att stänga',
-      sheetEngineTabs: 'Översättningsmotor: byt om översättningen inte passar',
+      sheetEngineTabs: 'Översättningsmotor:\ntryck på en flik för att översätta ordet med en annan motor;\nolika motorer ger olika översättningar — jämför och välj den bästa;\n📄 — översättning med kontext: ofta bättre, men kan hitta på; använd med försiktighet.',
       sheetContextToggle: 'Översättning med kontext: ofta bättre, men kan hitta på saker eller ge en alltför specifik betydelse. Använd med försiktighet',
       sheetLemaBadge: 'Andra former av detta ord. Tryck för att välja vilka som ska sparas',
       sheetEditTranslation: 'Skriv in din egen översättning i stället för den föreslagna',
@@ -710,6 +720,16 @@ export const sv: TranslationSchema = {
       offlineSpeakOriginal: 'Läs upp den inskrivna texten högt',
       offlineTranslate: 'Översätt den inskrivna texten',
       offlineSpeakResult: 'Läs upp översättningen högt. Tryck igen för att stoppa',
+      introLearningLanguage: 'Tryck och välj språket du lär dig: undertexter och ord visas på det.',
+      introTranslationLanguage: 'Tryck och välj språket som översättningen ska visas på.',
+      tokTopBar: 'Översta raden:\nframstegsfältet — var du är i kortleken (tryck för att hoppa till ett ord);\n▼ — filter, sök och sortering.',
+      tokBottomBar: 'Nedre panelen:\n🔁 — automatisk uppspelning av ord;\nspråkkod 🔊 — läs upp översättning / original;\n▶️ — gå till källan (om det finns);\n💬 — exempel från Tatoeba;\n📚 — andra användningar av ordet;\n⛶ / ↕️ — växla rullning;\n↩️ — ångra senaste åtgärden.',
+      bookHeaderButtons: 'Rubrikknappar:\n文A — översätt boken;\n⬍ — automatisk rullning till läsplatsen;\n⚙️ — läsinställningar.',
+      bookSentenceActions: 'Meningsknappar:\növersättning — visa meningens översättning;\nuppläsning — lyssna på meningen.',
+      bookCreateImport: 'Lägg till en egen bok:\nSkapa bok — klistra in eller skriv text själv;\nLadda upp från enheten — en bokfil från telefonen.',
+      sheetTopControls: 'Panelens överkant:\nhandtag — dra för att ändra höjden;\nflikar — översättningsmotor;\n📄 — översättning med eller utan kontext.',
+      overlayControlsRow: 'Knappar på undertextpanelen:\n⠿ — flytta panelen\n⇱ — öppna i appen\n↻ — försök igen (vid fel)\n⬍ — återställ automatisk rullning\n↗ — dela videon\n✕ — stäng\nStrecket i mitten — ändra höjden.',
+      overlayScrollThresholds: '↓ — var den aktiva raden stannar vid rullning.\n↑ — när raden börjar rullas efter.\nDra båda upp och ner; tryck — inställningar.'
     }
   },
   swiper: {
@@ -2699,11 +2719,16 @@ export const sv: TranslationSchema = {
       close: 'Stäng',
       hint: 'YouTube har tillfälligt begränsat begäranden från ditt nätverk. Slutför kontrollen — undertexter laddas automatiskt.',
     },
+    originalOff: 'Undertextens original är avstängt',
+    enableOriginal: 'Aktivera',
+    enableOriginalA11y: 'Aktivera undertextens original',
+    showTextA11y: 'Visa text'
   },
   intro: {
     welcome: 'Välkommen',
     pickLanguages: 'Välj språk för att börja',
     next: 'Nästa',
+    headline: 'Lär dig språk med glädje'
   },
   grammarRules: {
     statusNew: 'ny',
@@ -3330,6 +3355,7 @@ export const sv: TranslationSchema = {
     explainTitle: 'Förklaring (AI)',
     explainReloadA11y: 'Ladda om Förklaring',
     explainEmpty: 'Tom för nu',
+    seekToMomentA11y: 'Gå till det här ögonblicket i videon'
   },
   themeSwitcher: {
     dark: 'Mörkt Tema',
@@ -3503,5 +3529,33 @@ export const sv: TranslationSchema = {
     noRulesArray: 'Ingen rules array',
     newerVersion: (version, current) => `Formatversion ${version} nyare än ${current}`,
     noRules: 'Inga regler med namn i paket',
+  },
+  analytics: {
+    consent: {
+      title: 'Hjälp oss förbättra Slova',
+      body: 'Vi samlar in anonym statistik: vilka skärmar som öppnas, var fel uppstår och vilka språk som är valda. Texter från ord, videor och personuppgifter samlas inte in, och ingen reklam används. Du kan ändra ditt samtycke senare.',
+      accept: 'Tillåt',
+      acceptA11y: 'Tillåt analys',
+      decline: 'Inte nu',
+      declineA11y: 'Tillåt inte analys',
+    },
+    settings: {
+      title: 'Anonym analys',
+      body: 'Om du har tillåtit det skickar appen anonym statistik till Google Firebase: land, språk, skärmarna du öppnar, tiden du lägger på dem samt fel eller krascher. Texter från ord och meningar, videor och personuppgifter skickas inte. Stäng av reglaget nedan så upphör skickandet. Data som redan skickats ligger kvar hos Google.',
+      toggle: 'Skicka anonym statistik',
+      toggleA11y: 'Skicka anonym statistik',
+    },
+  },
+  translateEnginesPage: {
+    title: 'Översättningsinställningar',
+    defaultTitle: 'Huvudöversättning',
+    fallbackTitle: 'Reservöversättning',
+    fallbackSubtitle: 'Används härnäst när huvudöversättningen inte är tillgänglig. Som standard — Firefox.',
+  },
+  engineContext: {
+    wordsTitle: 'Ord med kontext',
+    wordsDescription: 'Ordet översätts tillsammans med meningen. Översättningen blir mer exakt men långsammare.',
+    segmentsTitle: 'Segment med kontext',
+    segmentsDescription: 'Segmentet översätts tillsammans med angränsande segment. Översättningen blir mer exakt men långsammare.',
   }
 }

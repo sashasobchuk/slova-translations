@@ -490,7 +490,14 @@ export const zhHant: TranslationSchema = {
         blur: '模糊',
         boxShadow: '陰影 (Box-shadow)'
       }
-    }
+    },
+    subtitleBookView: '字幕/書籍檢視',
+    sectionsPopupView: '分區/翻譯彈出視窗檢視',
+    linguistics: '語言學（翻譯）',
+    showOriginal: '顯示原文（關閉後不會載入字幕）',
+    blurOriginal: '模糊片段原文（點按 — 顯示）',
+    interactiveTranslation: '互動式翻譯（會降低效能）',
+    blurTranslation: '模糊片段譯文（點按 — 顯示）'
   },
   protectedLayout: {
     profile: '首頁',
@@ -517,7 +524,8 @@ export const zhHant: TranslationSchema = {
     exercises: '練習',
     rules: '規則',
     about: '關於應用',
-    devLanguages: '語言和影片'
+    devLanguages: '語言和影片',
+    bookTokens: '書中的單字'
   },
   menuModal: {
     home: '首頁',
@@ -594,7 +602,9 @@ export const zhHant: TranslationSchema = {
     know: '知道',
     superKnow: '字典 知道',
     skip: '跳過',
-    study: '字典 學習'
+    study: '字典 學習',
+    nudgeSide: '← 向左滑動：待學單字',
+    nudgeUp: '↑ 向上滑動：下一個單字'
   },
   hint: {
     chooseLangOriginal: '點擊依處選擇學習語言',
@@ -632,19 +642,19 @@ export const zhHant: TranslationSchema = {
       bookReader: '開啟的書',
       exercises: '練習',
       offlineTranslator: '離線翻譯',
+      intro: '開始'
     },
     texts: {
       profileInterfaceLanguage: '應用程式選單和按鈕的語言',
       profileLearningLanguage: '你正在學習的語言：字幕和單字將使用該語言',
       profileTranslationLanguage: '單字翻譯成的語言',
       footerSettings: '翻譯、語音和主題設定',
-      footerMenu: '選單：影片、書籍、練習、卡片、字典、統計、翻譯',
       overlayMoveHandle: '拖曳以移動字幕面板',
       overlayOpenInApp: '在 YouTube 或 TikTok 應用程式中開啟此影片',
       overlayResizeHandle: '上下拖曳此列以調整字幕高度',
       overlayCaptionsButton: '顯示含翻譯的字幕',
       overlayClose: '關閉字幕（可透過 CC 按鈕重新開啟）',
-      overlayPlayPause: '暫停和播放影片',
+      overlayPlayPause: '影片旁的按鈕：\n⏸ / ▶ — 暫停和播放；\nCC — 顯示附翻譯的字幕。',
       overlayRetry: '重新嘗試載入字幕',
       overlayRestoreScroll: '恢復自動捲動到目前台詞',
       overlayScrollDock: '拖曳：自動捲動時目前台詞停止的位置',
@@ -653,7 +663,7 @@ export const zhHant: TranslationSchema = {
       overlayShareVideo: '新影片會透過 YouTube 或 TikTok 的「分享」開啟。接下來我會說明怎麼做',
       overlaySegmentTap: '點按單字：暫停、翻譯抽屜、跳到此台詞。長按或雙擊：選取片語',
       sheetHandle: '上下拖曳以調整抽屜高度，向下拖到底即可關閉',
-      sheetEngineTabs: '翻譯引擎：如果譯文不滿意，可切換',
+      sheetEngineTabs: '翻譯引擎：\n點按分頁，用其他引擎翻譯該單字；\n不同引擎的翻譯不同——比較後選擇更好的；\n📄 — 含上下文的翻譯：通常更好，但可能編造內容；請謹慎使用。',
       sheetContextToggle: '結合上下文翻譯：通常更準確，但可能憑空編造，或給出過於具體的含義。請謹慎使用',
       sheetLemaBadge: '此詞的其他形式。點按選擇要儲存哪些',
       sheetEditTranslation: '輸入你自己的譯文，代替建議的譯文',
@@ -718,6 +728,16 @@ export const zhHant: TranslationSchema = {
       offlineSpeakOriginal: '朗讀輸入的文字',
       offlineTranslate: '翻譯輸入的文字',
       offlineSpeakResult: '朗讀譯文。再次點按可停止朗讀',
+      introLearningLanguage: '點按並選擇你正在學習的語言：字幕和單字將使用該語言顯示。',
+      introTranslationLanguage: '點按並選擇顯示翻譯所用的語言。',
+      tokTopBar: '頂部列：\n進度條 — 你在卡組中的位置（點按可跳轉到單字）；\n▼ — 篩選、搜尋和排序。',
+      tokBottomBar: '底部面板：\n🔁 — 自動播放單字；\n語言代碼 🔊 — 朗讀譯文 / 原文；\n▶️ — 前往來源（如有）；\n💬 — Tatoeba 例句；\n📚 — 該單字的其他用法；\n⛶ / ↕️ — 切換捲動；\n↩️ — 復原上一步操作。',
+      bookHeaderButtons: '標題列按鈕：\n文A — 翻譯這本書；\n⬍ — 自動捲動到閱讀位置；\n⚙️ — 閱讀設定。',
+      bookSentenceActions: '句子按鈕：\n翻譯 — 顯示句子的翻譯；\n朗讀 — 聽這個句子。',
+      bookCreateImport: '新增你自己的書：\n建立書籍 — 貼上或自己輸入文字；\n從裝置上傳 — 手機中的書籍檔案。',
+      sheetTopControls: '面板頂部：\n拖曳把手 — 拖曳以調整高度；\n分頁 — 翻譯引擎；\n📄 — 含或不含上下文的翻譯。',
+      overlayControlsRow: '字幕面板按鈕：\n⠿ — 移動面板\n⇱ — 在應用程式中開啟\n↻ — 重試（出錯時）\n⬍ — 恢復自動捲動\n↗ — 分享影片\n✕ — 關閉\n中間的橫條 — 調整高度。',
+      overlayScrollThresholds: '↓ — 捲動時目前行停留的位置。\n↑ — 該行開始跟隨捲動的時機。\n上下拖曳這兩個標記；點按 — 設定。'
     }
   },
   swiper: {
@@ -2706,11 +2726,16 @@ export const zhHant: TranslationSchema = {
       close: '關閉',
       hint: 'YouTube 暫時限制了您網路的請求。請完成驗證，字幕將自動載入。',
     },
+    originalOff: '字幕原文已關閉',
+    enableOriginal: '開啟',
+    enableOriginalA11y: '開啟字幕原文',
+    showTextA11y: '顯示文字'
   },
   intro: {
     welcome: '歡迎',
     pickLanguages: '選擇語言以開始',
     next: '下一步',
+    headline: '快樂學語言'
   },
   grammarRules: {
     statusNew: '新',
@@ -3337,6 +3362,7 @@ export const zhHant: TranslationSchema = {
     explainTitle: '解釋（AI）',
     explainReloadA11y: '重新請求解釋',
     explainEmpty: '暫無內容',
+    seekToMomentA11y: '跳轉到影片中的這一刻'
   },
   themeSwitcher: {
     dark: '深色主題',
@@ -3510,5 +3536,33 @@ export const zhHant: TranslationSchema = {
     noRulesArray: '沒有 rules 陣列',
     newerVersion: (version, current) => `格式版本 ${version} 高於 ${current}`,
     noRules: '該包中沒有帶名稱的規則',
+  },
+  analytics: {
+    consent: {
+      title: '協助改進 Slova',
+      body: '我們收集匿名統計資料：開啟了哪些頁面、哪裡發生錯誤、選擇了哪些語言。不會收集單字文字、影片和個人資料，也不使用廣告。您之後可以變更同意設定。',
+      accept: '允許',
+      acceptA11y: '允許分析',
+      decline: '暫不',
+      declineA11y: '不允許分析',
+    },
+    settings: {
+      title: '匿名分析',
+      body: '如果您已允許，應用程式會向 Google Firebase 傳送匿名統計資料：國家、語言、您開啟的頁面、在頁面上停留的時間，以及錯誤或當機。不會傳送單字和句子的文字、影片和個人資料。關閉下方開關即可停止傳送。已傳送的資料會保留在 Google。',
+      toggle: '傳送匿名統計資料',
+      toggleA11y: '傳送匿名統計資料',
+    },
+  },
+  translateEnginesPage: {
+    title: '翻譯設定',
+    defaultTitle: '主翻譯',
+    fallbackTitle: '備用翻譯',
+    fallbackSubtitle: '主翻譯無法使用時啟用。預設 — Firefox。',
+  },
+  engineContext: {
+    wordsTitle: '含上下文的單字',
+    wordsDescription: '單字會連同句子一起翻譯。翻譯更準確，但更慢。',
+    segmentsTitle: '含上下文的片段',
+    segmentsDescription: '片段會連同相鄰片段一起翻譯。翻譯更準確，但更慢。',
   }
 }

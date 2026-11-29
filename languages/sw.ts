@@ -485,7 +485,14 @@ export const sw: TranslationSchema = {
         blur: 'Ukungu',
         boxShadow: 'Kivuli (Box-shadow)'
       }
-    }
+    },
+    subtitleBookView: 'Mwonekano wa manukuu/kitabu',
+    sectionsPopupView: 'Mwonekano wa sehemu/dirisha la tafsiri',
+    linguistics: 'Isimu (tafsiri)',
+    showOriginal: 'Onyesha asili (imezimwa — manukuu hayapakiwi)',
+    blurOriginal: 'Futa uwazi wa asili ya sehemu (gusa — fichua)',
+    interactiveTranslation: 'Tafsiri shirikishi (hupunguza kasi)',
+    blurTranslation: 'Futa uwazi wa tafsiri ya sehemu (gusa — fichua)'
   },
 
   protectedLayout: {
@@ -513,7 +520,8 @@ export const sw: TranslationSchema = {
     exercises: 'Mazoezi',
     rules: 'Sheria',
     about: 'Kuhusu programu',
-    devLanguages: 'Lugha na video'
+    devLanguages: 'Lugha na video',
+    bookTokens: 'Maneno kutoka kitabuni'
   },
 
   menuModal: {
@@ -591,7 +599,9 @@ export const sw: TranslationSchema = {
     know: 'NAJUA',
     superKnow: 'Kamusi NAJUA',
     skip: 'RUKA',
-    study: 'Kamusi SOMO'
+    study: 'Kamusi SOMO',
+    nudgeSide: '← Telezesha kushoto: neno la kujifunza',
+    nudgeUp: '↑ Telezesha juu: neno linalofuata'
   },
   hint: {
     chooseLangOriginal: 'Gusa hapa ili uchague lugha ya kujifunza',
@@ -629,19 +639,19 @@ export const sw: TranslationSchema = {
       bookReader: 'Kitabu kilichofunguliwa',
       exercises: 'Mazoezi',
       offlineTranslator: 'Mtafsiri wa nje ya mtandao',
+      intro: 'Mwanzo'
     },
     texts: {
       profileInterfaceLanguage: 'Lugha ya menyu na vitufe vya programu',
       profileLearningLanguage: 'Lugha unayojifunza: manukuu na maneno yatakuwa katika lugha hiyo',
       profileTranslationLanguage: 'Lugha ambayo maneno yatatafsiriwa',
       footerSettings: 'Mipangilio ya tafsiri, sauti na mandhari',
-      footerMenu: 'Menyu: video, vitabu, mazoezi, kadi, kamusi, takwimu, mtafsiri',
       overlayMoveHandle: 'Buruta ili kuhamisha paneli ya manukuu',
       overlayOpenInApp: 'Fungua video hii kwenye programu ya YouTube au TikTok',
       overlayResizeHandle: 'Buruta upau juu au chini ili kubadilisha urefu wa manukuu',
       overlayCaptionsButton: 'Onyesha manukuu pamoja na tafsiri',
       overlayClose: 'Funga manukuu (unaweza kuyarudisha kwa kitufe cha CC)',
-      overlayPlayPause: 'Simamisha na cheza video',
+      overlayPlayPause: 'Vitufe karibu na video:\n⏸ / ▶ — simamisha na cheza;\nCC — onyesha manukuu na tafsiri.',
       overlayRetry: 'Jaribu kupakia manukuu tena',
       overlayRestoreScroll: 'Rudisha kusogeza kiotomatiki hadi mstari wa sasa',
       overlayScrollDock: 'Buruta: mstari wa sasa utasimama wapi wakati wa kusogeza kiotomatiki',
@@ -650,7 +660,7 @@ export const sw: TranslationSchema = {
       overlayShareVideo: 'Video mpya hufunguka kupitia «Shiriki» kwenye YouTube au TikTok. Nitakuonyesha jinsi hapa chini',
       overlaySegmentTap: 'Gusa neno: simamisha, karatasi ya tafsiri, rukia mstari huu. Gusa kwa muda mrefu au mara mbili: chagua kifungu',
       sheetHandle: 'Buruta juu au chini kubadilisha urefu wa karatasi. Buruta hadi chini kabisa kufunga',
-      sheetEngineTabs: 'Injini ya tafsiri: badilisha ikiwa tafsiri haikufai',
+      sheetEngineTabs: 'Injini ya tafsiri:\ngusa kichupo ili kutafsiri neno kwa injini nyingine;\ninjini tofauti hutoa tafsiri tofauti — linganisha na uchague bora;\n📄 — tafsiri yenye muktadha: mara nyingi bora, lakini inaweza kubuni; tumia kwa tahadhari.',
       sheetContextToggle: 'Tafsiri kwa muktadha: mara nyingi ni bora, lakini inaweza kubuni au kutoa maana mahususi kupita kiasi. Itumie kwa tahadhari',
       sheetLemaBadge: 'Maumbo mengine ya neno hili. Gusa ili kuchagua yapi kuhifadhi',
       sheetEditTranslation: 'Andika tafsiri yako badala ya iliyopendekezwa',
@@ -715,6 +725,16 @@ export const sw: TranslationSchema = {
       offlineSpeakOriginal: 'Soma maandishi uliyoingiza kwa sauti',
       offlineTranslate: 'Tafsiri maandishi uliyoingiza',
       offlineSpeakResult: 'Soma tafsiri kwa sauti. Gusa tena kusimamisha',
+      introLearningLanguage: 'Gusa na uchague lugha unayojifunza: manukuu na maneno yataonyeshwa kwa lugha hiyo.',
+      introTranslationLanguage: 'Gusa na uchague lugha ya kuonyesha tafsiri.',
+      tokTopBar: 'Upau wa juu:\nupau wa maendeleo — ulipo kwenye mkusanyiko (gusa kuruka hadi neno);\n▼ — vichujio, utafutaji na upangaji.',
+      tokBottomBar: 'Paneli ya chini:\n🔁 — kucheza maneno kiotomatiki;\nmsimbo wa lugha 🔊 — kusoma tafsiri / asili;\n▶️ — nenda kwenye chanzo (kama kipo);\n💬 — mifano ya Tatoeba;\n📚 — matumizi mengine ya neno;\n⛶ / ↕️ — badilisha kusogeza;\n↩️ — tendua kitendo cha mwisho.',
+      bookHeaderButtons: 'Vitufe vya kichwa:\n文A — tafsiri kitabu;\n⬍ — sogeza kiotomatiki hadi mahali pa kusoma;\n⚙️ — mipangilio ya kusoma.',
+      bookSentenceActions: 'Vitufe vya sentensi:\ntafsiri — onyesha tafsiri ya sentensi;\nsauti — sikiliza sentensi.',
+      bookCreateImport: 'Ongeza kitabu chako:\nUnda kitabu — bandika au andika maandishi mwenyewe;\nPakia kutoka kifaa — faili ya kitabu kutoka simu.',
+      sheetTopControls: 'Juu ya paneli:\nkishikio — buruta ili kubadilisha urefu;\nvichupo — injini ya tafsiri;\n📄 — tafsiri yenye muktadha au bila.',
+      overlayControlsRow: 'Vitufe vya paneli ya manukuu:\n⠿ — hamisha paneli\n⇱ — fungua kwenye programu\n↻ — jaribu tena (kukiwa na hitilafu)\n⬍ — rudisha kusogeza kiotomatiki\n↗ — shiriki video\n✕ — funga\nMstari katikati — badilisha urefu.',
+      overlayScrollThresholds: '↓ — mahali mstari amilifu unaposimama wakati wa kusogeza.\n↑ — wakati mstari unapoanza kusogezwa.\nBuruta zote mbili juu na chini; gusa — mipangilio.'
     }
   },
   swiper: {
@@ -2703,11 +2723,16 @@ export const sw: TranslationSchema = {
       close: 'Funga',
       hint: 'YouTube imezuia kwa muda maombi kutoka kwenye mtandao wako. Kamilisha uthibitishaji — manukuu yatakupakua kiotomatiki.',
     },
+    originalOff: 'Asili ya manukuu imezimwa',
+    enableOriginal: 'Washa',
+    enableOriginalA11y: 'Washa asili ya manukuu',
+    showTextA11y: 'Onyesha maandishi'
   },
   intro: {
     welcome: 'Karibu',
     pickLanguages: 'Chagua lugha ili kuanza',
     next: 'Mbele',
+    headline: 'Jifunze lugha kwa furaha'
   },
   grammarRules: {
     statusNew: 'Mpya',
@@ -3334,6 +3359,7 @@ export const sw: TranslationSchema = {
     explainTitle: 'Uchambuzi (AI)',
     explainReloadA11y: 'Omba uchambuzi tena',
     explainEmpty: 'Tupu kwa sasa',
+    seekToMomentA11y: 'Nenda kwenye wakati huu kwenye video'
   },
   themeSwitcher: {
     dark: 'Mandhari ya giza',
@@ -3507,5 +3533,33 @@ export const sw: TranslationSchema = {
     noRulesArray: 'Hakuna safu ya sheria (rules array)',
     newerVersion: (version, current) => `Toleo la muundo ${version} ni jipya zaidi kuliko ${current}`,
     noRules: 'Hakuna hata sheria moja kwenye pakiti',
+  },
+  analytics: {
+    consent: {
+      title: 'Tusaidie kuboresha Slova',
+      body: 'Tunakusanya takwimu zisizo na jina: skrini zipi zinafunguliwa, makosa yanatokea wapi, na lugha zipi zimechaguliwa. Maandishi ya maneno, video na data binafsi hayakusanywi, na matangazo hayatumiki. Unaweza kubadilisha ridhaa yako baadaye.',
+      accept: 'Ruhusu',
+      acceptA11y: 'Ruhusu uchanganuzi',
+      decline: 'Si sasa',
+      declineA11y: 'Usiruhusu uchanganuzi',
+    },
+    settings: {
+      title: 'Uchanganuzi usio na jina',
+      body: 'Ukiruhusu, programu hutuma takwimu zisizo na jina kwa Google Firebase: nchi, lugha, skrini unazofungua, muda unaotumia juu yake, na makosa au hitilafu. Maandishi ya maneno na sentensi, video na data binafsi hayatumwi. Zima swichi iliyo hapa chini na utumaji utasimama. Data iliyokwisha tumwa hubaki Google.',
+      toggle: 'Tuma takwimu zisizo na jina',
+      toggleA11y: 'Tuma takwimu zisizo na jina',
+    },
+  },
+  translateEnginesPage: {
+    title: 'Mipangilio ya tafsiri',
+    defaultTitle: 'Tafsiri kuu',
+    fallbackTitle: 'Tafsiri mbadala',
+    fallbackSubtitle: 'Hufanya kazi inayofuata wakati tafsiri kuu haipatikani. Kwa chaguo-msingi — Firefox.',
+  },
+  engineContext: {
+    wordsTitle: 'Maneno yenye muktadha',
+    wordsDescription: 'Neno hutafsiriwa pamoja na sentensi. Tafsiri ni sahihi zaidi, lakini polepole zaidi.',
+    segmentsTitle: 'Sehemu zenye muktadha',
+    segmentsDescription: 'Sehemu hutafsiriwa pamoja na sehemu jirani. Tafsiri ni sahihi zaidi, lakini polepole zaidi.',
   }
 }

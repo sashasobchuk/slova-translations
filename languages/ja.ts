@@ -485,7 +485,14 @@ export const ja: TranslationSchema = {
         blur: 'ぼかし',
         boxShadow: '影 (Box-shadow)'
       }
-    }
+    },
+    subtitleBookView: '字幕/本の表示',
+    sectionsPopupView: 'セクション/翻訳ポップアップの表示',
+    linguistics: '言語学(翻訳)',
+    showOriginal: '原文を表示(オフ — 字幕は読み込まれません)',
+    blurOriginal: 'セグメントの原文をぼかす(タップで表示)',
+    interactiveTranslation: 'インタラクティブ翻訳(パフォーマンスが低下します)',
+    blurTranslation: 'セグメントの翻訳をぼかす(タップで表示)'
   },
 
   protectedLayout: {
@@ -513,7 +520,8 @@ export const ja: TranslationSchema = {
     exercises: '練習',
     rules: 'ルール',
     about: 'アプリについて',
-    devLanguages: '言語と動画'
+    devLanguages: '言語と動画',
+    bookTokens: '本の単語'
   },
 
   menuModal: {
@@ -591,7 +599,9 @@ export const ja: TranslationSchema = {
     know: '知っている',
     superKnow: '辞書 知っている',
     skip: 'スキップ',
-    study: '辞書 勉強'
+    study: '辞書 勉強',
+    nudgeSide: '← 左にスワイプ:学習する単語',
+    nudgeUp: '↑ 上にスワイプ:次の単語'
   },
   hint: {
     chooseLangOriginal: 'ここをタップして学習言語を選択',
@@ -629,19 +639,19 @@ export const ja: TranslationSchema = {
       bookReader: '開いた本',
       exercises: '練習',
       offlineTranslator: 'オフライン翻訳',
+      intro: 'はじめに'
     },
     texts: {
       profileInterfaceLanguage: 'アプリのメニューとボタンの言語',
       profileLearningLanguage: '学習中の言語：字幕と単語はこの言語になります',
       profileTranslationLanguage: '単語を翻訳する先の言語',
       footerSettings: '翻訳・音声・テーマの設定',
-      footerMenu: 'メニュー：動画、本、練習、カード、辞書、統計、翻訳',
       overlayMoveHandle: 'ドラッグして字幕パネルを移動',
       overlayOpenInApp: 'この動画をYouTubeまたはTikTokアプリで開く',
       overlayResizeHandle: 'バーを上下にドラッグして字幕の高さを変更',
       overlayCaptionsButton: '翻訳付きの字幕を表示',
       overlayClose: '字幕を閉じる（CCボタンで再表示）',
-      overlayPlayPause: '動画の一時停止と再生',
+      overlayPlayPause: '動画横のボタン:\n⏸ / ▶ — 一時停止と再生;\nCC — 翻訳付きの字幕を表示。',
       overlayRetry: '字幕をもう一度読み込む',
       overlayRestoreScroll: '現在の台詞への自動スクロールを元に戻す',
       overlayScrollDock: 'ドラッグ：自動スクロール中に現在の台詞が止まる位置',
@@ -650,7 +660,7 @@ export const ja: TranslationSchema = {
       overlayShareVideo: '新しい動画はYouTubeやTikTokの「共有」から開きます。方法を次にご案内します',
       overlaySegmentTap: '単語をタップ：一時停止、翻訳シート、この台詞へ移動。長押しまたはダブルタップ：フレーズを選択',
       sheetHandle: '上下にドラッグしてシートの高さを変更。最後まで下にドラッグすると閉じます',
-      sheetEngineTabs: '翻訳エンジン：訳が合わないときは切り替えてください',
+      sheetEngineTabs: '翻訳エンジン:\nタブをタップすると別のエンジンで単語を翻訳;\nエンジンごとに訳が違うので、比べて良いほうを選んでください;\n📄 — 文脈付き翻訳:たいてい良い訳ですが、作り話をすることもあるので注意して使ってください。',
       sheetContextToggle: '文脈ありの翻訳：精度が上がることが多いですが、事実にない内容を作ったり、意味が限定的になりすぎたりすることがあります。注意して使ってください',
       sheetLemaBadge: 'この単語の他の形。タップして保存する形を選択',
       sheetEditTranslation: '提案された訳の代わりに自分の訳を入力',
@@ -715,6 +725,16 @@ export const ja: TranslationSchema = {
       offlineSpeakOriginal: '入力したテキストを読み上げ',
       offlineTranslate: '入力したテキストを翻訳',
       offlineSpeakResult: '訳を読み上げ。もう一度タップで停止',
+      introLearningLanguage: 'タップして学習する言語を選んでください。字幕と単語はその言語になります。',
+      introTranslationLanguage: 'タップして翻訳を表示する言語を選んでください。',
+      tokTopBar: '上部バー:\n進捗バー — デッキ内の現在位置(タップで単語へ移動);\n▼ — フィルター、検索、並べ替え。',
+      tokBottomBar: '下部パネル:\n🔁 — 単語の自動再生;\n言語コード 🔊 — 翻訳/原文を読み上げ;\n▶️ — 元の動画へ移動(ある場合);\n💬 — Tatoebaの例文;\n📚 — その単語の他の用例;\n⛶ / ↕️ — スクロールの切り替え;\n↩️ — 直前の操作を取り消し。',
+      bookHeaderButtons: 'ヘッダーのボタン:\n文A — 本を翻訳;\n⬍ — 読んでいる位置へ自動スクロール;\n⚙️ — 読書設定。',
+      bookSentenceActions: '文のボタン:\n翻訳 — 文の翻訳を表示;\n音声 — 文を聞く。',
+      bookCreateImport: '自分の本を追加:\n本を作成 — テキストを貼り付けるか自分で書く;\n端末から読み込み — スマホの本のファイル。',
+      sheetTopControls: 'シート上部:\nハンドル — ドラッグして高さを変更;\nタブ — 翻訳エンジン;\n📄 — 文脈あり/なしの翻訳。',
+      overlayControlsRow: '字幕パネルのボタン:\n⠿ — パネルを移動\n⇱ — アプリで開く\n↻ — 再試行(エラー時)\n⬍ — 自動スクロールを戻す\n↗ — 動画の共有と同じ\n✕ — 閉じる\n中央のバー — 高さを変更。',
+      overlayScrollThresholds: '↓ — スクロール時にアクティブな行が止まる位置。\n↑ — 行がスクロールし始めるタイミング。\n両方を上下にドラッグ;タップで設定。'
     }
   },
   swiper: {
@@ -2705,11 +2725,16 @@ export const ja: TranslationSchema = {
       close: '閉じる',
       hint: 'YouTubeが一時的にネットワークからのリクエストを制限しました。認証を完了すると字幕が自動で読み込まれます。',
     },
+    originalOff: '字幕の原文はオフです',
+    enableOriginal: 'オンにする',
+    enableOriginalA11y: '字幕の原文をオンにする',
+    showTextA11y: 'テキストを表示'
   },
   intro: {
     welcome: 'ようこそ',
     pickLanguages: '開始のために言語を選択',
     next: '次へ',
+    headline: '楽しく言語を学ぼう'
   },
   grammarRules: {
     statusNew: '新規',
@@ -3336,6 +3361,7 @@ export const ja: TranslationSchema = {
     explainTitle: '説明 (AI)',
     explainReloadA11y: '説明を再読み込み',
     explainEmpty: '現在空です',
+    seekToMomentA11y: '動画のこの場面へ移動'
   },
   themeSwitcher: {
     dark: 'ダークテーマ',
@@ -3509,5 +3535,33 @@ export const ja: TranslationSchema = {
     noRulesArray: 'rules配列がありません',
     newerVersion: (version, current) => `フォーマットバージョン ${version} が ${current} より新しいです`,
     noRules: 'パックにタイトル付きルールがありません',
+  },
+  analytics: {
+    consent: {
+      title: 'Slova の改善にご協力ください',
+      body: '匿名の統計を収集します。開かれた画面、エラーが発生した場所、選択された言語などです。単語のテキスト、動画、個人データは収集せず、広告も使用しません。同意は後から変更できます。',
+      accept: '許可する',
+      acceptA11y: '分析を許可する',
+      decline: '今はしない',
+      declineA11y: '分析を許可しない',
+    },
+    settings: {
+      title: '匿名の分析',
+      body: '許可した場合、アプリは匿名の統計を Google Firebase に送信します。国、言語、開いた画面、その滞在時間、エラーやクラッシュです。単語や文のテキスト、動画、個人データは送信されません。下のスイッチをオフにすると送信が止まります。すでに送信されたデータは Google に残ります。',
+      toggle: '匿名の統計を送信する',
+      toggleA11y: '匿名の統計を送信する',
+    },
+  },
+  translateEnginesPage: {
+    title: '翻訳設定',
+    defaultTitle: 'メイン翻訳',
+    fallbackTitle: '予備の翻訳',
+    fallbackSubtitle: 'メインが使えないときに次に動作します。デフォルトはFirefoxです。',
+  },
+  engineContext: {
+    wordsTitle: '文脈付きの単語',
+    wordsDescription: '単語を文と一緒に翻訳します。訳は正確になりますが、遅くなります。',
+    segmentsTitle: '文脈付きのセグメント',
+    segmentsDescription: 'セグメントを隣のセグメントと一緒に翻訳します。訳は正確になりますが、遅くなります。',
   }
 }

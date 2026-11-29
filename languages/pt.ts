@@ -488,7 +488,14 @@ export const pt: TranslationSchema = {
         blur: 'Desfoque',
         boxShadow: 'Sombra (Box-shadow)'
       }
-    }
+    },
+    subtitleBookView: 'Aparência das legendas/livro',
+    sectionsPopupView: 'Aparência das seções/popup de tradução',
+    linguistics: 'Linguística (traduções)',
+    showOriginal: 'Mostrar original (desativado — as legendas não são carregadas)',
+    blurOriginal: 'Desfocar o original do segmento (toque — revelar)',
+    interactiveTranslation: 'Tradução interativa (reduz o desempenho)',
+    blurTranslation: 'Desfocar a tradução do segmento (toque — revelar)'
   },
   protectedLayout: {
     profile: 'Início',
@@ -515,7 +522,8 @@ export const pt: TranslationSchema = {
     exercises: 'Exercícios',
     rules: 'Regras',
     about: 'Sobre a aplicação',
-    devLanguages: 'Idiomas e vídeos'
+    devLanguages: 'Idiomas e vídeos',
+    bookTokens: 'Palavras do livro'
   },
   menuModal: {
     home: 'Início',
@@ -592,7 +600,9 @@ export const pt: TranslationSchema = {
     know: 'SEI',
     superKnow: 'Dicionário SEI',
     skip: 'PULAR',
-    study: 'Dicionário ESTUDAR'
+    study: 'Dicionário ESTUDAR',
+    nudgeSide: '← Deslize para a esquerda: palavra para aprender',
+    nudgeUp: '↑ Deslize para cima: próxima palavra'
   },
   hint: {
     chooseLangOriginal: 'Toque aqui para selecionar o idioma de estudo',
@@ -630,19 +640,19 @@ export const pt: TranslationSchema = {
       bookReader: 'Livro aberto',
       exercises: 'Exercícios',
       offlineTranslator: 'Tradutor offline',
+      intro: 'Início'
     },
     texts: {
       profileInterfaceLanguage: 'Idioma do menu e dos botões do app',
       profileLearningLanguage: 'O idioma que você estuda: legendas e palavras ficarão nele',
       profileTranslationLanguage: 'O idioma para o qual as palavras são traduzidas',
       footerSettings: 'Configurações de tradução, voz e tema',
-      footerMenu: 'Menu: vídeos, livros, exercícios, cartões, dicionário, estatísticas, tradutor',
       overlayMoveHandle: 'Arraste para mover o painel de legendas',
       overlayOpenInApp: 'Abrir este vídeo no app do YouTube ou do TikTok',
       overlayResizeHandle: 'Arraste a barra para cima ou para baixo para mudar a altura das legendas',
       overlayCaptionsButton: 'Mostrar legendas com tradução',
       overlayClose: 'Fechar legendas (você pode reabri-las com o botão CC)',
-      overlayPlayPause: 'Pausar e reproduzir o vídeo',
+      overlayPlayPause: 'Botões ao lado do vídeo:\n⏸ / ▶ — pausar e reproduzir;\nCC — mostrar legendas com tradução.',
       overlayRetry: 'Tentar carregar as legendas novamente',
       overlayRestoreScroll: 'Restaurar a rolagem automática até a fala atual',
       overlayScrollDock: 'Arraste: onde a fala atual para durante a rolagem automática',
@@ -651,7 +661,7 @@ export const pt: TranslationSchema = {
       overlayShareVideo: 'Novos vídeos abrem por meio de «Compartilhar» no YouTube ou no TikTok. A seguir, mostro como',
       overlaySegmentTap: 'Toque em uma palavra: pausar, painel de tradução, voltar para esta fala. Toque longo ou duplo: selecionar uma frase',
       sheetHandle: 'Arraste para cima ou para baixo para mudar a altura da folha. Arraste até o fim para fechar',
-      sheetEngineTabs: 'Mecanismo de tradução: troque se a tradução não agradar',
+      sheetEngineTabs: 'Mecanismo de tradução:\ntoque em uma aba para traduzir a palavra com outro mecanismo;\nmecanismos diferentes dão traduções diferentes — compare e escolha a melhor;\n📄 — tradução com contexto: costuma ser melhor, mas pode inventar; use com cuidado.',
       sheetContextToggle: 'Tradução com contexto: muitas vezes é melhor, mas pode inventar ou dar um significado específico demais. Use com cuidado',
       sheetLemaBadge: 'Outras formas desta palavra. Toque para escolher quais salvar',
       sheetEditTranslation: 'Digite sua própria tradução no lugar da sugerida',
@@ -716,6 +726,16 @@ export const pt: TranslationSchema = {
       offlineSpeakOriginal: 'Ler em voz alta o texto digitado',
       offlineTranslate: 'Traduzir o texto digitado',
       offlineSpeakResult: 'Ler a tradução em voz alta. Toque de novo para parar',
+      introLearningLanguage: 'Toque e escolha o idioma que você está aprendendo: legendas e palavras ficarão nele.',
+      introTranslationLanguage: 'Toque e escolha o idioma em que a tradução será mostrada.',
+      tokTopBar: 'Barra superior:\nbarra de progresso — onde você está no baralho (toque para ir a uma palavra);\n▼ — filtros, busca e ordenação.',
+      tokBottomBar: 'Painel inferior:\n🔁 — reprodução automática de palavras;\ncódigo do idioma 🔊 — ler a tradução / o original;\n▶️ — ir à fonte (se houver);\n💬 — exemplos do Tatoeba;\n📚 — outros usos da palavra;\n⛶ / ↕️ — alternar a rolagem;\n↩️ — desfazer a última ação.',
+      bookHeaderButtons: 'Botões do cabeçalho:\n文A — traduzir o livro;\n⬍ — rolagem automática até o ponto de leitura;\n⚙️ — configurações de leitura.',
+      bookSentenceActions: 'Botões da frase:\ntradução — mostrar a tradução da frase;\náudio — ouvir a frase.',
+      bookCreateImport: 'Adicionar seu próprio livro:\nCriar livro — colar ou escrever o texto você mesmo;\nCarregar do dispositivo — arquivo de livro do celular.',
+      sheetTopControls: 'Topo da gaveta:\nalça — arraste para mudar a altura;\nabas — mecanismo de tradução;\n📄 — tradução com ou sem contexto.',
+      overlayControlsRow: 'Botões do painel de legendas:\n⠿ — mover o painel\n⇱ — abrir no app\n↻ — tentar de novo (quando há erro)\n⬍ — restaurar a rolagem automática\n↗ — como compartilhar o vídeo\n✕ — fechar\nFaixa no meio — mudar a altura.',
+      overlayScrollThresholds: '↓ — onde a linha ativa para ao rolar.\n↑ — quando a linha começa a acompanhar a rolagem.\nArraste ambos para cima e para baixo; toque — configurações.'
     }
   },
   swiper: {
@@ -2704,11 +2724,16 @@ export const pt: TranslationSchema = {
       close: 'Fechar',
       hint: 'O YouTube restringe temporariamente os pedidos da sua rede. Conclua a verificação — as legendas serão descarregadas automaticamente.',
     },
+    originalOff: 'Original das legendas desativado',
+    enableOriginal: 'Ativar',
+    enableOriginalA11y: 'Ativar o original das legendas',
+    showTextA11y: 'Mostrar texto'
   },
   intro: {
     welcome: 'Bem-vindo',
     pickLanguages: 'Selecione os idiomas para começar',
     next: 'Seguinte',
+    headline: 'Aprenda idiomas com prazer'
   },
   grammarRules: {
     statusNew: 'novo',
@@ -3335,6 +3360,7 @@ export const pt: TranslationSchema = {
     explainTitle: 'Explicação (IA)',
     explainReloadA11y: 'Pedir explicação novamente',
     explainEmpty: 'Temporariamente vazio',
+    seekToMomentA11y: 'Ir para este momento do vídeo'
   },
   themeSwitcher: {
     dark: 'Tema escuro',
@@ -3508,5 +3534,33 @@ export const pt: TranslationSchema = {
     noRulesArray: 'Sem array rules',
     newerVersion: (version, current) => `A versão do formato ${version} é mais recente que ${current}`,
     noRules: 'O pacote não tem regras com nomes',
+  },
+  analytics: {
+    consent: {
+      title: 'Ajude a melhorar o Slova',
+      body: 'Coletamos estatísticas anônimas: quais telas são abertas, onde ocorrem erros e quais idiomas são escolhidos. Textos de palavras, vídeos e dados pessoais não são coletados, e não usamos publicidade. Você pode alterar seu consentimento depois.',
+      accept: 'Permitir',
+      acceptA11y: 'Permitir análise',
+      decline: 'Agora não',
+      declineA11y: 'Não permitir análise',
+    },
+    settings: {
+      title: 'Análise anônima',
+      body: 'Se você permitiu, o aplicativo envia ao Google Firebase estatísticas anônimas: país, idiomas, telas que você abre, tempo gasto nelas e erros ou falhas. Textos de palavras e frases, vídeos e dados pessoais não são enviados. Desative o interruptor abaixo e o envio será interrompido. O que já foi enviado permanece no Google.',
+      toggle: 'Enviar estatísticas anônimas',
+      toggleA11y: 'Enviar estatísticas anônimas',
+    },
+  },
+  translateEnginesPage: {
+    title: 'Configurações de tradução',
+    defaultTitle: 'Tradução principal',
+    fallbackTitle: 'Tradução reserva',
+    fallbackSubtitle: 'Entra em ação quando a principal não está disponível. Por padrão — Firefox.',
+  },
+  engineContext: {
+    wordsTitle: 'Palavras com contexto',
+    wordsDescription: 'A palavra é traduzida junto com a frase. A tradução é mais precisa, mas mais lenta.',
+    segmentsTitle: 'Segmentos com contexto',
+    segmentsDescription: 'O segmento é traduzido junto com os segmentos vizinhos. A tradução é mais precisa, mas mais lenta.',
   }
 }

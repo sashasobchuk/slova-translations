@@ -489,7 +489,14 @@ export const fil: TranslationSchema = {
         blur: 'Blur',
         boxShadow: 'Anino (Box-shadow)'
       }
-    }
+    },
+    subtitleBookView: 'Hitsura ng mga subtitle/aklat',
+    sectionsPopupView: 'Hitsura ng mga seksyon/popup ng salin',
+    linguistics: 'Linggwistika (mga salin)',
+    showOriginal: 'Ipakita ang orihinal (naka-off — hindi nilo-load ang mga subtitle)',
+    blurOriginal: 'I-blur ang orihinal ng segment (i-tap para ipakita)',
+    interactiveTranslation: 'Interactive na salin (nagpapabagal ng performance)',
+    blurTranslation: 'I-blur ang salin ng segment (i-tap para ipakita)'
   },
 
   protectedLayout: {
@@ -517,7 +524,8 @@ export const fil: TranslationSchema = {
     exercises: 'Exercises',
     rules: 'Rules',
     about: 'About App',
-    devLanguages: 'Languages & Videos'
+    devLanguages: 'Languages & Videos',
+    bookTokens: 'Mga salita mula sa aklat'
   },
 
   menuModal: {
@@ -595,7 +603,9 @@ export const fil: TranslationSchema = {
     know: 'ALAM KO',
     superKnow: 'Diksyunaryo ALAM KO',
     skip: 'LAKTAWAN',
-    study: 'Diksyunaryo PAG-AARAL'
+    study: 'Diksyunaryo PAG-AARAL',
+    nudgeSide: '← Mag-swipe pakaliwa: salitang aaralin',
+    nudgeUp: '↑ Mag-swipe pataas: susunod na salita'
   },
   hint: {
     chooseLangOriginal: 'I-tap dito para pumili ng wikang pinag-aaralan',
@@ -633,19 +643,19 @@ export const fil: TranslationSchema = {
       bookReader: 'Bukas na aklat',
       exercises: 'Mga ehersisyo',
       offlineTranslator: 'Offline na tagasalin',
+      intro: 'Simula'
     },
     texts: {
       profileInterfaceLanguage: 'Wika ng menu at mga button ng app',
       profileLearningLanguage: 'Wikang pinag-aaralan mo: nasa wikang iyon ang mga subtitle at salita',
       profileTranslationLanguage: 'Wikang sinasalin-an ang mga salita',
       footerSettings: 'Mga setting ng pagsasalin, boses, at tema',
-      footerMenu: 'Menu: mga video, aklat, ehersisyo, card, diksyunaryo, istatistika, tagasalin',
       overlayMoveHandle: 'I-drag para ilipat ang panel ng subtitle',
       overlayOpenInApp: 'Buksan ang video na ito sa YouTube o TikTok app',
       overlayResizeHandle: 'I-drag ang bar pataas o pababa para baguhin ang taas ng subtitle',
       overlayCaptionsButton: 'Ipakita ang mga subtitle na may salin',
       overlayClose: 'Isara ang mga subtitle (maibabalik gamit ang CC button)',
-      overlayPlayPause: 'I-pause at i-play ang video',
+      overlayPlayPause: 'Mga button sa tabi ng video:\n⏸ / ▶ — pause at play;\nCC — ipakita ang mga subtitle na may salin.',
       overlayRetry: 'Subukang i-load ulit ang mga subtitle',
       overlayRestoreScroll: 'Ibalik ang auto-scroll sa kasalukuyang linya',
       overlayScrollDock: 'I-drag: kung saan hihinto ang kasalukuyang linya habang auto-scroll',
@@ -654,7 +664,7 @@ export const fil: TranslationSchema = {
       overlayShareVideo: 'Bumubukas ang bagong video sa pamamagitan ng «Share» sa YouTube o TikTok. Ipapakita ko kung paano',
       overlaySegmentTap: 'I-tap ang salita: stop, translation sheet, balik sa linyang ito. Long tap o double tap: piliin ang parirala',
       sheetHandle: 'I-drag pataas o pababa para baguhin ang taas ng sheet. I-drag hanggang sa ibaba para isara',
-      sheetEngineTabs: 'Translation engine: magpalit kung hindi ka nasiyahan sa salin',
+      sheetEngineTabs: 'Makina ng pagsasalin:\ni-tap ang tab para isalin ang salita gamit ang ibang makina;\nang iba\'t ibang makina ay nagbibigay ng magkakaibang salin — ihambing at piliin ang pinakamahusay;\n📄 — salin na may konteksto: madalas na mas mahusay, pero maaaring mag-imbento; mag-ingat sa paggamit.',
       sheetContextToggle: 'Pagsasalin na may konteksto: madalas mas mainam, pero maaaring mag-imbento o magbigay ng masyadong tiyak na kahulugan. Mag-ingat sa paggamit',
       sheetLemaBadge: 'Iba pang anyo ng salitang ito. I-tap para piliin kung alin ang sasave',
       sheetEditTranslation: 'I-type ang sarili mong salin sa halip na iminungkahi',
@@ -719,6 +729,16 @@ export const fil: TranslationSchema = {
       offlineSpeakOriginal: 'Basahin nang malakas ang ipinasok na teksto',
       offlineTranslate: 'Isalin ang ipinasok na teksto',
       offlineSpeakResult: 'Basahin nang malakas ang salin. I-tap muli para ihinto',
+      introLearningLanguage: 'I-tap at piliin ang wikang inaaral mo: iyon ang gagamitin sa mga subtitle at salita.',
+      introTranslationLanguage: 'I-tap at piliin ang wikang gagamitin para sa pagpapakita ng salin.',
+      tokTopBar: 'Itaas na bar:\nprogress bar — kung nasaan ka sa deck (i-tap para pumunta sa salita);\n▼ — mga filter, paghahanap at pag-uuri.',
+      tokBottomBar: 'Ibabang panel:\n🔁 — autoplay ng mga salita;\ncode ng wika 🔊 — basahin ang salin / orihinal;\n▶️ — pumunta sa pinagmulan (kung mayroon);\n💬 — mga halimbawa mula sa Tatoeba;\n📚 — iba pang gamit ng salita;\n⛶ / ↕️ — palitan ang pag-scroll;\n↩️ — i-undo ang huling aksyon.',
+      bookHeaderButtons: 'Mga button sa header:\n文A — isalin ang aklat;\n⬍ — auto-scroll sa kung saan ka nagbabasa;\n⚙️ — mga setting ng pagbabasa.',
+      bookSentenceActions: 'Mga button ng pangungusap:\nsalin — ipakita ang salin ng pangungusap;\ntunog — pakinggan ang pangungusap.',
+      bookCreateImport: 'Magdagdag ng sarili mong aklat:\nGumawa ng aklat — i-paste o isulat mismo ang teksto;\nMag-upload mula sa device — file ng aklat mula sa telepono.',
+      sheetTopControls: 'Itaas ng sheet:\nhawakan — i-drag para baguhin ang taas;\nmga tab — makina ng pagsasalin;\n📄 — salin na may konteksto o wala.',
+      overlayControlsRow: 'Mga button ng panel ng subtitle:\n⠿ — ilipat ang panel\n⇱ — buksan sa app\n↻ — subukan muli (kapag may error)\n⬍ — ibalik ang auto-scroll\n↗ — paano magbahagi ng video\n✕ — isara\nAng guhit sa gitna — baguhin ang taas.',
+      overlayScrollThresholds: '↓ — kung saan humihinto ang aktibong linya sa pag-scroll.\n↑ — kung kailan nagsisimulang mag-scroll ang linya.\nI-drag ang dalawa pataas at pababa; i-tap — mga setting.'
     }
   },
   swiper: {
@@ -2708,11 +2728,16 @@ export const fil: TranslationSchema = {
       close: 'Close',
       hint: 'YouTube temporarily limited requests from your network. Complete check — subtitles will load automatically.',
     },
+    originalOff: 'Naka-off ang orihinal ng subtitle',
+    enableOriginal: 'I-on',
+    enableOriginalA11y: 'I-on ang orihinal ng subtitle',
+    showTextA11y: 'Ipakita ang teksto'
   },
   intro: {
     welcome: 'Welcome',
     pickLanguages: 'Choose languages to start',
     next: 'Next',
+    headline: 'Matuto ng wika nang masaya'
   },
   grammarRules: {
     statusNew: 'new',
@@ -3339,6 +3364,7 @@ export const fil: TranslationSchema = {
     explainTitle: 'Explanation (AI)',
     explainReloadA11y: 'Reload Explanation',
     explainEmpty: 'Empty for now',
+    seekToMomentA11y: 'Pumunta sa sandaling ito sa video'
   },
   themeSwitcher: {
     dark: 'Dark Theme',
@@ -3512,5 +3538,33 @@ export const fil: TranslationSchema = {
     noRulesArray: 'No rules array',
     newerVersion: (version, current) => `Format version ${version} newer than ${current}`,
     noRules: 'No titled rules in pack',
+  },
+  analytics: {
+    consent: {
+      title: 'Tulungan kaming pagbutihin ang Slova',
+      body: 'Nangongolekta kami ng hindi nakikilalang istatistika: aling mga screen ang binubuksan, saan nagkakaroon ng error, at aling mga wika ang pinili. Hindi kinokolekta ang teksto ng mga salita, mga video, at personal na datos, at walang ginagamit na ad. Maaari mong baguhin ang pahintulot mo sa ibang pagkakataon.',
+      accept: 'Payagan',
+      acceptA11y: 'Payagan ang analytics',
+      decline: 'Huwag muna',
+      declineA11y: 'Huwag payagan ang analytics',
+    },
+    settings: {
+      title: 'Anonymous na analytics',
+      body: 'Kung pinayagan mo, nagpapadala ang app ng anonymous na istatistika sa Google Firebase: bansa, mga wika, mga screen na binubuksan mo, oras na ginugol sa mga ito, at mga error o pag-crash. Hindi ipinapadala ang teksto ng mga salita at pangungusap, mga video, at personal na datos. I-off ang switch sa ibaba at titigil ang pagpapadala. Ang naipadala na ay nananatili sa Google.',
+      toggle: 'Magpadala ng anonymous na istatistika',
+      toggleA11y: 'Magpadala ng anonymous na istatistika',
+    },
+  },
+  translateEnginesPage: {
+    title: 'Mga setting ng pagsasalin',
+    defaultTitle: 'Pangunahing salin',
+    fallbackTitle: 'Pamalit na salin',
+    fallbackSubtitle: 'Susunod na gagamitin kapag hindi available ang pangunahin. Firefox bilang default.',
+  },
+  engineContext: {
+    wordsTitle: 'Mga salita na may konteksto',
+    wordsDescription: 'Isinasalin ang salita kasama ang pangungusap nito. Mas tumpak ang salin, pero mas mabagal.',
+    segmentsTitle: 'Mga segment na may konteksto',
+    segmentsDescription: 'Isinasalin ang segment kasama ang mga katabing segment. Mas tumpak ang salin, pero mas mabagal.',
   }
 }

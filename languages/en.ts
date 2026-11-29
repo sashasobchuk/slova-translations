@@ -493,7 +493,14 @@ export const en: TranslationSchema = {
         blur: 'Blur',
         boxShadow: 'Shadow (Box-shadow)'
       }
-    }
+    },
+    subtitleBookView: 'Subtitles/book view',
+    sectionsPopupView: 'Sections/translation popup view',
+    linguistics: 'Linguistics (translations)',
+    showOriginal: 'Show original (off — subtitles are not loaded)',
+    blurOriginal: 'Blur the segment original (tap to reveal)',
+    interactiveTranslation: 'Interactive translation (reduces performance)',
+    blurTranslation: 'Blur the segment translation (tap to reveal)'
   },
   protectedLayout: {
     profile: 'Home',
@@ -520,7 +527,8 @@ export const en: TranslationSchema = {
     exercises: 'Exercises',
     rules: 'Rules',
     about: 'About the app',
-    devLanguages: 'Languages and videos'
+    devLanguages: 'Languages and videos',
+    bookTokens: 'Words from the book'
   },
   menuModal: {
     home: 'Home',
@@ -602,7 +610,9 @@ export const en: TranslationSchema = {
     know: 'KNOW',
     superKnow: 'Dictionary KNOW',
     skip: 'SKIP',
-    study: 'Dictionary STUDY'
+    study: 'Dictionary STUDY',
+    nudgeSide: '← Swipe left: word to learn',
+    nudgeUp: '↑ Swipe up: next word'
   },
   hint: {
     chooseLangOriginal: 'Tap here to select learning language',
@@ -640,19 +650,19 @@ export const en: TranslationSchema = {
       bookReader: 'Open book',
       exercises: 'Exercises',
       offlineTranslator: 'Offline translator',
+      intro: 'Getting started'
     },
     texts: {
       profileInterfaceLanguage: 'Language of the app menu and buttons',
       profileLearningLanguage: 'The language you are learning: subtitles and words will be in it',
       profileTranslationLanguage: 'The language words are translated into',
-      footerSettings: 'Translation, voice and theme settings',
-      footerMenu: 'Menu: videos, books, exercises, cards, dictionary, statistics, translator',
+      footerSettings: 'Settings and menu',
       overlayMoveHandle: 'Drag to move the subtitle panel',
       overlayOpenInApp: 'Open this video in the YouTube or TikTok app',
       overlayResizeHandle: 'Drag the bar up or down to change the subtitle height',
       overlayCaptionsButton: 'Show subtitles with translation',
       overlayClose: 'Close subtitles (bring them back with the CC button)',
-      overlayPlayPause: 'Pause and play the video',
+      overlayPlayPause: 'Buttons near the video:\n⏸ / ▶ — pause and play;\nCC — show subtitles with translation.',
       overlayRetry: 'Try loading the subtitles again',
       overlayRestoreScroll: 'Turn auto-scroll back on for the current line',
       overlayScrollDock: 'Drag: where the current line stops during auto-scroll',
@@ -661,7 +671,7 @@ export const en: TranslationSchema = {
       overlayShareVideo: 'New videos open through "Share" in YouTube or TikTok. Next, I\'ll show you how',
       overlaySegmentTap: 'Tap a word: pause, translation sheet, jump to this line. Long press or double tap: select a phrase',
       sheetHandle: 'Drag up or down to change the sheet height. Drag all the way down to close it',
-      sheetEngineTabs: 'Translation engine: switch if the translation does not suit you',
+      sheetEngineTabs: 'Translation engine:\ntap a tab to translate the word with another engine;\ndifferent engines give different translations — compare and pick the best;\n📄 — translation with context: often better, but may make things up; use with care.',
       sheetContextToggle: 'Translate with context: often better, but may hallucinate or give an overly specific meaning. Use with care',
       sheetLemaBadge: 'Other forms of this word. Tap to choose which ones to save',
       sheetEditTranslation: 'Enter your own translation instead of the suggested one',
@@ -726,6 +736,16 @@ export const en: TranslationSchema = {
       offlineSpeakOriginal: 'Read the entered text aloud',
       offlineTranslate: 'Translate the entered text',
       offlineSpeakResult: 'Read the translation aloud. Tap again to stop reading',
+      introLearningLanguage: 'Tap and choose the language you are learning: subtitles and words will be in it.',
+      introTranslationLanguage: 'Tap and choose the language to show translations in.',
+      tokTopBar: 'Top bar:\nprogress bar — where you are in the deck (tap to jump to a word);\n▼ — filters, search and sorting.',
+      tokBottomBar: 'Bottom bar:\n🔁 — word autoplay;\nlanguage code 🔊 — speak the translation / original;\n▶️ — go to the source (if any);\n💬 — Tatoeba examples;\n📚 — other uses of the word;\n⛶ / ↕️ — switch scrolling;\n↩️ — undo the last action.',
+      bookHeaderButtons: 'Header buttons:\n文A — translate the book;\n⬍ — auto-scroll to your reading position;\n⚙️ — reading settings.',
+      bookSentenceActions: 'Sentence buttons:\ntranslation — show the sentence translation;\naudio — listen to the sentence.',
+      bookCreateImport: 'Add your own book:\nCreate book — paste or write the text yourself;\nUpload from device — a book file from your phone.',
+      sheetTopControls: 'Top of the sheet:\nhandle — drag to change the height;\ntabs — translation engine;\n📄 — translation with or without context.',
+      overlayControlsRow: 'Subtitle panel buttons:\n⠿ — move the panel\n⇱ — open in the app\n↻ — retry (when there is an error)\n⬍ — restore auto-scroll\n↗ — how to share a video\n✕ — close\nThe bar in the middle — change the height.',
+      overlayScrollThresholds: '↓ — where the active line stops when scrolling.\n↑ — when the line starts scrolling into place.\nDrag both up and down; tap — settings.'
     }
   },
   swiper: {
@@ -2711,11 +2731,16 @@ export const en: TranslationSchema = {
       close: 'Close',
       hint: 'YouTube has temporarily limited requests from your network. Pass the check — the subtitles will load by themselves.',
     },
+    originalOff: 'Subtitle original is off',
+    enableOriginal: 'Turn on',
+    enableOriginalA11y: 'Turn on subtitle original',
+    showTextA11y: 'Show text'
   },
   intro: {
     welcome: 'Welcome',
     pickLanguages: 'Choose languages to start',
     next: 'Next',
+    headline: 'Learn a language with pleasure'
   },
   grammarRules: {
     statusNew: 'new',
@@ -3342,6 +3367,7 @@ export const en: TranslationSchema = {
     explainTitle: 'Explanation (AI)',
     explainReloadA11y: 'Request the explanation again',
     explainEmpty: 'Empty for now',
+    seekToMomentA11y: 'Go to this moment in the video'
   },
   themeSwitcher: {
     dark: 'Dark theme',
@@ -3515,5 +3541,33 @@ export const en: TranslationSchema = {
     noRulesArray: 'No rules array',
     newerVersion: (version, current) => `The format version ${version} is newer than ${current}`,
     noRules: 'The pack has no rules with a name',
+  },
+  analytics: {
+    consent: {
+      title: 'Help improve Slova',
+      body: 'We collect anonymous statistics: which screens are opened, where errors occur, which languages are chosen. Texts of words, videos and personal data are not collected, and no advertising is used. You can change your consent later.',
+      accept: 'Allow',
+      acceptA11y: 'Allow analytics',
+      decline: 'Not now',
+      declineA11y: 'Do not allow analytics',
+    },
+    settings: {
+      title: 'Anonymous analytics',
+      body: 'If you allowed it, the app sends anonymous statistics to Google Firebase: country, languages, the screens you open, time spent on them, and errors or crashes. Texts of words and sentences, videos and personal data are not sent. Turn off the switch below and sending will stop. Data already sent stays at Google.',
+      toggle: 'Send anonymous statistics',
+      toggleA11y: 'Send anonymous statistics',
+    },
+  },
+  translateEnginesPage: {
+    title: 'Translation settings',
+    defaultTitle: 'Main translation',
+    fallbackTitle: 'Backup translation',
+    fallbackSubtitle: 'Used next when the main one is unavailable. Firefox by default.',
+  },
+  engineContext: {
+    wordsTitle: 'Words with context',
+    wordsDescription: 'The word is translated together with its sentence. The translation is more accurate, but slower.',
+    segmentsTitle: 'Segments with context',
+    segmentsDescription: 'The segment is translated together with neighboring segments. The translation is more accurate, but slower.',
   }
 }

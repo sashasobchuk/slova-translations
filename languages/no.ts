@@ -482,7 +482,14 @@ export const no: TranslationSchema = {
         blur: 'Uskarphet',
         boxShadow: 'Skygge (Box-shadow)'
       }
-    }
+    },
+    subtitleBookView: 'Visning av undertekster/bok',
+    sectionsPopupView: 'Visning av seksjoner/oversettelsespopup',
+    linguistics: 'Lingvistikk (oversettelser)',
+    showOriginal: 'Vis original (av — undertekster lastes ikke)',
+    blurOriginal: 'Gjør original av segmentet uskarp (trykk — vis)',
+    interactiveTranslation: 'Interaktiv oversettelse (reduserer ytelsen)',
+    blurTranslation: 'Gjør oversettelse av segmentet uskarp (trykk — vis)'
   },
   protectedLayout: {
     profile: 'Hjem',
@@ -509,7 +516,8 @@ export const no: TranslationSchema = {
     exercises: 'Øvelser',
     rules: 'Regler',
     about: 'Om appen',
-    devLanguages: 'Språk og videoer'
+    devLanguages: 'Språk og videoer',
+    bookTokens: 'Ord fra boken'
   },
   menuModal: {
     home: 'Hjem',
@@ -586,7 +594,9 @@ export const no: TranslationSchema = {
     know: 'VET',
     superKnow: 'Ordbok VET',
     skip: 'HOPP OVER',
-    study: 'Ordbok STUDERE'
+    study: 'Ordbok STUDERE',
+    nudgeSide: '← Sveip til venstre: ord å lære',
+    nudgeUp: '↑ Sveip opp: neste ord'
   },
   hint: {
     chooseLangOriginal: 'Trykk her for å velge læringsspråk',
@@ -624,19 +634,19 @@ export const no: TranslationSchema = {
       bookReader: 'Åpen bok',
       exercises: 'Øvelser',
       offlineTranslator: 'Frakoblet oversetter',
+      intro: 'Start'
     },
     texts: {
       profileInterfaceLanguage: 'Språk for menyen og knappene i appen',
       profileLearningLanguage: 'Språket du lærer: undertekster og ord vil være på det',
       profileTranslationLanguage: 'Språket ordene oversettes til',
       footerSettings: 'Innstillinger for oversettelse, stemme og tema',
-      footerMenu: 'Meny: videoer, bøker, øvelser, kort, ordbok, statistikk, oversetter',
       overlayMoveHandle: 'Dra for å flytte undertekstpanelet',
       overlayOpenInApp: 'Åpne denne videoen i YouTube- eller TikTok-appen',
       overlayResizeHandle: 'Dra stripen opp eller ned for å endre høyden på undertekstene',
       overlayCaptionsButton: 'Vis undertekster med oversettelse',
       overlayClose: 'Lukk undertekster (du kan vise dem igjen med CC-knappen)',
-      overlayPlayPause: 'Pause og spill av videoen',
+      overlayPlayPause: 'Knapper ved videoen:\n⏸ / ▶ — pause og avspilling;\nCC — vis undertekster med oversettelse.',
       overlayRetry: 'Prøv å laste inn undertekstene igjen',
       overlayRestoreScroll: 'Slå på automatisk rulling til gjeldende replikk igjen',
       overlayScrollDock: 'Dra: der gjeldende replikk stopper under automatisk rulling',
@@ -645,7 +655,7 @@ export const no: TranslationSchema = {
       overlayShareVideo: 'Nye videoer åpnes via «Del» i YouTube eller TikTok. Neste viser jeg hvordan',
       overlaySegmentTap: 'Trykk på et ord: pause, oversettelsesark, hopp til denne replikken. Langt trykk eller dobbelttrykk: velg en frase',
       sheetHandle: 'Dra opp eller ned for å endre høyden på arket. Dra helt ned for å lukke det',
-      sheetEngineTabs: 'Oversettelsesmotor: bytt hvis oversettelsen ikke passer',
+      sheetEngineTabs: 'Oversettelsesmotor:\ntrykk på en fane for å oversette ordet med en annen motor;\nulike motorer gir ulik oversettelse — sammenlign og velg den beste;\n📄 — oversettelse med kontekst: ofte bedre, men kan finne på ting; bruk med forsiktighet.',
       sheetContextToggle: 'Oversettelse med kontekst: ofte bedre, men kan finne på ting eller gi en for spesifikk betydning. Bruk med forsiktighet',
       sheetLemaBadge: 'Andre former av dette ordet. Trykk for å velge hvilke som skal lagres',
       sheetEditTranslation: 'Skriv inn din egen oversettelse i stedet for forslaget',
@@ -710,6 +720,16 @@ export const no: TranslationSchema = {
       offlineSpeakOriginal: 'Les den innskrevne teksten høyt',
       offlineTranslate: 'Oversett den innskrevne teksten',
       offlineSpeakResult: 'Les oversettelsen høyt. Trykk igjen for å stoppe',
+      introLearningLanguage: 'Trykk og velg språket du lærer: undertekster og ord blir på det språket.',
+      introTranslationLanguage: 'Trykk og velg språket oversettelsen skal vises på.',
+      tokTopBar: 'Toppfelt:\nfremdriftslinje — hvor du er i bunken (trykk for å gå til et ord);\n▼ — filtre, søk og sortering.',
+      tokBottomBar: 'Nedre panel:\n🔁 — automatisk avspilling av ord;\nspråkkode 🔊 — les opp oversettelse / original;\n▶️ — gå til kilden (hvis den finnes);\n💬 — eksempler fra Tatoeba;\n📚 — andre bruksmåter av ordet;\n⛶ / ↕️ — bytt rulling;\n↩️ — angre siste handling.',
+      bookHeaderButtons: 'Topptekstknapper:\n文A — oversett boken;\n⬍ — automatisk rulling til leseplassen;\n⚙️ — leseinnstillinger.',
+      bookSentenceActions: 'Setningsknapper:\noversettelse — vis oversettelsen av setningen;\nopplesing — hør setningen.',
+      bookCreateImport: 'Legg til din egen bok:\nOpprett bok — lim inn eller skriv teksten selv;\nLast opp fra enheten — bokfil fra telefonen.',
+      sheetTopControls: 'Toppen av panelet:\nhåndtak — dra for å endre høyden;\nfaner — oversettelsesmotor;\n📄 — oversettelse med eller uten kontekst.',
+      overlayControlsRow: 'Knapper i undertekstpanelet:\n⠿ — flytt panelet\n⇱ — åpne i appen\n↻ — prøv igjen (ved feil)\n⬍ — gjenopprett automatisk rulling\n↗ — hvordan dele videoen\n✕ — lukk\nStripen i midten — endre høyden.',
+      overlayScrollThresholds: '↓ — hvor den aktive linjen stopper ved rulling.\n↑ — når linjen begynner å rulle etter.\nDra begge opp og ned; trykk — innstillinger.'
     }
   },
   swiper: {
@@ -2698,11 +2718,16 @@ export const no: TranslationSchema = {
       close: 'Lukk',
       hint: 'YouTube har midlertidig begrenset forespørsler fra nettverket ditt. Fullfør sjekken — undertekstene lastes inn automatisk etterpå.',
     },
+    originalOff: 'Original av undertekster er slått av',
+    enableOriginal: 'Slå på',
+    enableOriginalA11y: 'Slå på original av undertekster',
+    showTextA11y: 'Vis tekst'
   },
   intro: {
     welcome: 'Velkommen',
     pickLanguages: 'Velg språk for å starte',
     next: 'Neste',
+    headline: 'Lær språk med glede'
   },
   grammarRules: {
     statusNew: 'ny',
@@ -3329,6 +3354,7 @@ export const no: TranslationSchema = {
     explainTitle: 'Forklaring (AI)',
     explainReloadA11y: 'Hent forklaring på nytt',
     explainEmpty: 'Foreløpig tomt',
+    seekToMomentA11y: 'Gå til dette øyeblikket i videoen'
   },
   themeSwitcher: {
     dark: 'Mørkt tema',
@@ -3502,5 +3528,33 @@ export const no: TranslationSchema = {
     noRulesArray: 'Mangler "rules"-array',
     newerVersion: (version, current) => `Formatversjon ${version} er nyere enn ${current}`,
     noRules: 'Pakken inneholder ingen regler med tittel',
+  },
+  analytics: {
+    consent: {
+      title: 'Hjelp oss med å forbedre Slova',
+      body: 'Vi samler inn anonym statistikk: hvilke skjermer som åpnes, hvor feil oppstår og hvilke språk som er valgt. Tekster fra ord, videoer og personopplysninger samles ikke inn, og det brukes ingen reklame. Du kan endre samtykket senere.',
+      accept: 'Tillat',
+      acceptA11y: 'Tillat analyse',
+      decline: 'Ikke nå',
+      declineA11y: 'Ikke tillat analyse',
+    },
+    settings: {
+      title: 'Anonym analyse',
+      body: 'Hvis du har tillatt det, sender appen anonym statistikk til Google Firebase: land, språk, skjermene du åpner, tiden du bruker på dem og feil eller krasj. Tekster fra ord og setninger, videoer og personopplysninger sendes ikke. Slå av bryteren nedenfor, så stopper sendingen. Data som allerede er sendt, blir værende hos Google.',
+      toggle: 'Send anonym statistikk',
+      toggleA11y: 'Send anonym statistikk',
+    },
+  },
+  translateEnginesPage: {
+    title: 'Oversettelsesinnstillinger',
+    defaultTitle: 'Hovedoversettelse',
+    fallbackTitle: 'Reserveoversettelse',
+    fallbackSubtitle: 'Brukes neste gang hovedoversettelsen ikke er tilgjengelig. Som standard — Firefox.',
+  },
+  engineContext: {
+    wordsTitle: 'Ord med kontekst',
+    wordsDescription: 'Ordet oversettes sammen med setningen. Oversettelsen er mer presis, men tregere.',
+    segmentsTitle: 'Segmenter med kontekst',
+    segmentsDescription: 'Segmentet oversettes sammen med nabosegmentene. Oversettelsen er mer presis, men tregere.',
   }
 }

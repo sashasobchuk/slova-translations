@@ -482,7 +482,14 @@ export const he: TranslationSchema = {
         blur: 'טשטוש',
         boxShadow: 'צל (Box-shadow)'
       }
-    }
+    },
+    subtitleBookView: 'מראה כתוביות/ספר',
+    sectionsPopupView: 'מראה מקטעים/חלון התרגום',
+    linguistics: 'בלשנות (תרגומים)',
+    showOriginal: 'הצגת המקור (כבוי — הכתוביות לא נטענות)',
+    blurOriginal: 'טשטוש מקור הקטע (הקשה — חשיפה)',
+    interactiveTranslation: 'תרגום אינטראקטיבי (מפחית ביצועים)',
+    blurTranslation: 'טשטוש תרגום הקטע (הקשה — חשיפה)'
   },
   protectedLayout: {
     profile: 'דף הבית',
@@ -509,7 +516,8 @@ export const he: TranslationSchema = {
     exercises: 'תרגילים',
     rules: 'כללים',
     about: 'אודות האפליקציה',
-    devLanguages: 'שפות וסרטונים'
+    devLanguages: 'שפות וסרטונים',
+    bookTokens: 'מילים מהספר'
   },
   menuModal: {
     home: 'דף הבית',
@@ -586,7 +594,9 @@ export const he: TranslationSchema = {
     know: 'יודע',
     superKnow: 'מילון יודע',
     skip: 'דלג',
-    study: 'מילון למידה'
+    study: 'מילון למידה',
+    nudgeSide: '← החלק שמאלה: מילה ללימוד',
+    nudgeUp: '↑ החלק למעלה: המילה הבאה'
   },
   hint: {
     chooseLangOriginal: 'בלחיצה כאן תוכל לבחור את שפת הלימוד',
@@ -624,19 +634,19 @@ export const he: TranslationSchema = {
       bookReader: 'ספר פתוח',
       exercises: 'תרגילים',
       offlineTranslator: 'מתרגם לא מקוון',
+      intro: 'התחלה'
     },
     texts: {
       profileInterfaceLanguage: 'שפת התפריט והכפתורים של האפליקציה',
       profileLearningLanguage: 'השפה שאתם לומדים: הכתוביות והמילים יהיו בה',
       profileTranslationLanguage: 'השפה שאליה מתורגמות המילים',
       footerSettings: 'הגדרות תרגום, קול ונושא',
-      footerMenu: 'תפריט: סרטונים, ספרים, תרגילים, כרטיסיות, מילון, סטטיסטיקה, מתרגם',
       overlayMoveHandle: 'גררו כדי להזיז את פאנל הכתוביות',
       overlayOpenInApp: 'פתחו את הסרטון באפליקציית YouTube או TikTok',
       overlayResizeHandle: 'גררו את הפס למעלה או למטה כדי לשנות את גובה הכתוביות',
       overlayCaptionsButton: 'הצג כתוביות עם תרגום',
       overlayClose: 'סגרו כתוביות (אפשר להחזיר באמצעות לחצן CC)',
-      overlayPlayPause: 'השהיה והפעלה של הסרטון',
+      overlayPlayPause: 'כפתורים ליד הסרטון:\n⏸ / ▶ — השהיה והפעלה;\nCC — הצגת כתוביות עם תרגום.',
       overlayRetry: 'נסו לטעון את הכתוביות שוב',
       overlayRestoreScroll: 'החזירו גלילה אוטומטית לשורה הנוכחית',
       overlayScrollDock: 'גררו: היכן השורה הנוכחית נעצרת בגלילה אוטומטית',
@@ -645,7 +655,7 @@ export const he: TranslationSchema = {
       overlayShareVideo: 'סרטון חדש נפתח דרך «שיתוף» ב-YouTube או ב-TikTok. בהמשך אראה איך',
       overlaySegmentTap: 'הקישו על מילה: עצירה, גיליון התרגום, קפיצה לשורה הזו. הקשה ארוכה או כפולה: בחירת ביטוי',
       sheetHandle: 'גררו למעלה או למטה כדי לשנות את גובה הגיליון. גררו עד למטה כדי לסגור',
-      sheetEngineTabs: 'מנוע התרגום: החליפו אם התרגום לא מתאים לכם',
+      sheetEngineTabs: 'מנוע תרגום:\nהקש על לשונית כדי לתרגם את המילה במנוע אחר;\nמנועים שונים נותנים תרגום שונה — השווה ובחר את הטוב יותר;\n📄 — תרגום עם הקשר: לרוב טוב יותר, אבל עלול להמציא; השתמש בזהירות.',
       sheetContextToggle: 'תרגום עם הקשר: לרוב טוב יותר, אך עלול להמציא או לתת משמעות ספציפית מדי. השתמשו בזהירות',
       sheetLemaBadge: 'צורות נוספות של המילה. הקישו כדי לבחור אילו לשמור',
       sheetEditTranslation: 'הזינו תרגום משלכם במקום התרגום המוצע',
@@ -710,6 +720,16 @@ export const he: TranslationSchema = {
       offlineSpeakOriginal: 'השמעת הטקסט שהוזן בקול',
       offlineTranslate: 'תרגום הטקסט שהוזן',
       offlineSpeakResult: 'השמעת התרגום בקול. הקשה נוספת עוצרת את ההשמעה',
+      introLearningLanguage: 'הקש ובחר את השפה שאתה לומד: הכתוביות והמילים יהיו בה.',
+      introTranslationLanguage: 'הקש ובחר את השפה שבה יוצג התרגום.',
+      tokTopBar: 'הסרגל העליון:\nסרגל ההתקדמות — היכן אתה בחבילה (הקש כדי לעבור למילה);\n▼ — מסננים, חיפוש ומיון.',
+      tokBottomBar: 'הלוח התחתון:\n🔁 — ניגון אוטומטי של מילים;\nקוד שפה 🔊 — השמעת התרגום / המקור;\n▶️ — מעבר למקור (אם יש);\n💬 — דוגמאות Tatoeba;\n📚 — שימושים נוספים של המילה;\n⛶ / ↕️ — החלפת גלילה;\n↩️ — ביטול הפעולה האחרונה.',
+      bookHeaderButtons: 'כפתורי הכותרת:\n文A — תרגום הספר;\n⬍ — גלילה אוטומטית למקום הקריאה;\n⚙️ — הגדרות קריאה.',
+      bookSentenceActions: 'כפתורי המשפט:\nתרגום — הצגת תרגום המשפט;\nהשמעה — האזנה למשפט.',
+      bookCreateImport: 'הוספת ספר משלך:\nיצירת ספר — הדבקת טקסט או כתיבה בעצמך;\nהעלאה מהמכשיר — קובץ ספר מהטלפון.',
+      sheetTopControls: 'החלק העליון של הדף:\nידית — גרור כדי לשנות גובה;\nלשוניות — מנוע תרגום;\n📄 — תרגום עם הקשר או בלעדיו.',
+      overlayControlsRow: 'כפתורי לוח הכתוביות:\n⠿ — הזזת הלוח\n⇱ — פתיחה באפליקציה\n↻ — ניסיון חוזר (כשיש שגיאה)\n⬍ — החזרת גלילה אוטומטית\n↗ — כמו שיתוף הסרטון\n✕ — סגירה\nהפס שבאמצע — שינוי גובה.',
+      overlayScrollThresholds: '↓ — היכן השורה הפעילה נעצרת בגלילה.\n↑ — מתי השורה מתחילה להיגלל.\nגרור את שניהם למעלה ולמטה; הקש להגדרות.'
     }
   },
   swiper: {
@@ -2699,11 +2719,16 @@ export const he: TranslationSchema = {
       close: 'סגור',
       hint: 'YouTube הגביל זמנית בקשות מהרשת שלך. עבור את האימות — הכתוביות ייטענו לבד.',
     },
+    originalOff: 'מקור הכתוביות כבוי',
+    enableOriginal: 'הפעלה',
+    enableOriginalA11y: 'הפעלת מקור הכתוביות',
+    showTextA11y: 'הצגת טקסט'
   },
   intro: {
     welcome: 'ברוכים הבאים',
     pickLanguages: 'בחרו שפות כדי להתחיל',
     next: 'הבא',
+    headline: 'למדו שפה בהנאה'
   },
   grammarRules: {
     statusNew: 'חדש',
@@ -3330,6 +3355,7 @@ export const he: TranslationSchema = {
     explainTitle: 'הסבר (AI)',
     explainReloadA11y: 'בקש הסבר מחדש',
     explainEmpty: 'עדיין ריק',
+    seekToMomentA11y: 'מעבר לרגע הזה בסרטון'
   },
   themeSwitcher: {
     dark: 'ערכת נושא כהה',
@@ -3503,5 +3529,33 @@ export const he: TranslationSchema = {
     noRulesArray: 'אין מערך rules',
     newerVersion: (version, current) => `גרסת הפורמט ${version} חדשה מ-${current}`,
     noRules: 'בחבילה אין כללים עם שם',
+  },
+  analytics: {
+    consent: {
+      title: 'עזרו לנו לשפר את Slova',
+      body: 'אנו אוספים סטטיסטיקה אנונימית: אילו מסכים נפתחים, היכן מתרחשות שגיאות ואילו שפות נבחרו. טקסטים של מילים, סרטונים ונתונים אישיים אינם נאספים, ואין שימוש בפרסומות. אפשר לשנות את ההסכמה מאוחר יותר.',
+      accept: 'אפשר',
+      acceptA11y: 'אפשר ניתוח נתונים',
+      decline: 'לא עכשיו',
+      declineA11y: 'אל תאפשר ניתוח נתונים',
+    },
+    settings: {
+      title: 'ניתוח נתונים אנונימי',
+      body: 'אם אישרתם, האפליקציה שולחת ל-Google Firebase סטטיסטיקה אנונימית: מדינה, שפות, המסכים שאתם פותחים, הזמן שאתם מבלים בהם ושגיאות או קריסות. טקסטים של מילים ומשפטים, סרטונים ונתונים אישיים אינם נשלחים. כבו את המתג למטה והשליחה תיפסק. מה שכבר נשלח נשאר ב-Google.',
+      toggle: 'שליחת סטטיסטיקה אנונימית',
+      toggleA11y: 'שליחת סטטיסטיקה אנונימית',
+    },
+  },
+  translateEnginesPage: {
+    title: 'הגדרות תרגום',
+    defaultTitle: 'תרגום ראשי',
+    fallbackTitle: 'תרגום גיבוי',
+    fallbackSubtitle: 'פועל אחרי הראשי כשהוא לא זמין. כברירת מחדל — Firefox.',
+  },
+  engineContext: {
+    wordsTitle: 'מילים עם הקשר',
+    wordsDescription: 'המילה מתורגמת יחד עם המשפט. התרגום מדויק יותר אבל איטי יותר.',
+    segmentsTitle: 'קטעים עם הקשר',
+    segmentsDescription: 'הקטע מתורגם יחד עם הקטעים הסמוכים. התרגום מדויק יותר אבל איטי יותר.',
   }
 }

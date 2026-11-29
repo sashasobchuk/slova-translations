@@ -488,7 +488,14 @@ export const zhHans: TranslationSchema = {
         blur: '模糊',
         boxShadow: '阴影 (Box-shadow)'
       }
-    }
+    },
+    subtitleBookView: '字幕/书籍视图',
+    sectionsPopupView: '分区/翻译弹窗视图',
+    linguistics: '语言学（翻译）',
+    showOriginal: '显示原文（关闭后不会加载字幕）',
+    blurOriginal: '模糊片段原文（点按 — 显示）',
+    interactiveTranslation: '交互式翻译（会降低性能）',
+    blurTranslation: '模糊片段译文（点按 — 显示）'
   },
   protectedLayout: {
     profile: '首页',
@@ -515,7 +522,8 @@ export const zhHans: TranslationSchema = {
     exercises: '练习',
     rules: '规则',
     about: '关于应用',
-    devLanguages: '语言和视频'
+    devLanguages: '语言和视频',
+    bookTokens: '书中的单词'
   },
   menuModal: {
     home: '首页',
@@ -592,7 +600,9 @@ export const zhHans: TranslationSchema = {
     know: '知道',
     superKnow: '字典 知道',
     skip: '跳过',
-    study: '字典 学习'
+    study: '字典 学习',
+    nudgeSide: '← 向左滑动：待学单词',
+    nudgeUp: '↑ 向上滑动：下一个单词'
   },
   hint: {
     chooseLangOriginal: '点击此处选择学习语言',
@@ -630,19 +640,19 @@ export const zhHans: TranslationSchema = {
       bookReader: '打开的书',
       exercises: '练习',
       offlineTranslator: '离线翻译',
+      intro: '开始'
     },
     texts: {
       profileInterfaceLanguage: '应用菜单和按钮的语言',
       profileLearningLanguage: '你正在学习的语言：字幕和单词将使用该语言',
       profileTranslationLanguage: '单词翻译成的语言',
       footerSettings: '翻译、语音和主题设置',
-      footerMenu: '菜单：视频、书籍、练习、卡片、词典、统计、翻译',
       overlayMoveHandle: '拖动以移动字幕面板',
       overlayOpenInApp: '在 YouTube 或 TikTok 应用中打开此视频',
       overlayResizeHandle: '上下拖动此条以调整字幕高度',
       overlayCaptionsButton: '显示带翻译的字幕',
       overlayClose: '关闭字幕（可通过 CC 按钮重新打开）',
-      overlayPlayPause: '暂停和播放视频',
+      overlayPlayPause: '视频旁的按钮：\n⏸ / ▶ — 暂停和播放；\nCC — 显示带翻译的字幕。',
       overlayRetry: '重新尝试加载字幕',
       overlayRestoreScroll: '恢复自动滚动到当前台词',
       overlayScrollDock: '拖动：自动滚动时当前台词停止的位置',
@@ -651,7 +661,7 @@ export const zhHans: TranslationSchema = {
       overlayShareVideo: '新视频通过 YouTube 或 TikTok 的“分享”打开。接下来我会告诉你具体怎么做',
       overlaySegmentTap: '点按单词：暂停、翻译抽屉、跳转到此台词。长按或双击：选中短语',
       sheetHandle: '上下拖动以调整抽屉高度，向下拖到底即可关闭',
-      sheetEngineTabs: '翻译引擎：如果译文不满意，可切换',
+      sheetEngineTabs: '翻译引擎：\n点按标签，用其他引擎翻译该单词；\n不同引擎的翻译不同——对比后选择更好的；\n📄 — 带上下文的翻译：通常更好，但可能编造内容；请谨慎使用。',
       sheetContextToggle: '结合上下文翻译：通常更准确，但可能凭空编造，或给出过于具体的含义。请谨慎使用',
       sheetLemaBadge: '此词的其他形式。点按选择要保存哪些',
       sheetEditTranslation: '输入你自己的译文，代替建议的译文',
@@ -716,6 +726,16 @@ export const zhHans: TranslationSchema = {
       offlineSpeakOriginal: '朗读输入的文本',
       offlineTranslate: '翻译输入的文本',
       offlineSpeakResult: '朗读译文。再次点按可停止朗读',
+      introLearningLanguage: '点按并选择你正在学习的语言：字幕和单词将使用该语言显示。',
+      introTranslationLanguage: '点按并选择显示翻译所用的语言。',
+      tokTopBar: '顶部栏：\n进度条 — 你在卡组中的位置（点按可跳转到单词）；\n▼ — 筛选、搜索和排序。',
+      tokBottomBar: '底部面板：\n🔁 — 自动播放单词；\n语言代码 🔊 — 朗读译文 / 原文；\n▶️ — 前往来源（如有）；\n💬 — Tatoeba 例句；\n📚 — 该单词的其他用法；\n⛶ / ↕️ — 切换滚动；\n↩️ — 撤销上一步操作。',
+      bookHeaderButtons: '标题栏按钮：\n文A — 翻译这本书；\n⬍ — 自动滚动到阅读位置；\n⚙️ — 阅读设置。',
+      bookSentenceActions: '句子按钮：\n翻译 — 显示句子的翻译；\n朗读 — 听这个句子。',
+      bookCreateImport: '添加你自己的书：\n创建书籍 — 粘贴或自己输入文本；\n从设备上传 — 手机中的书籍文件。',
+      sheetTopControls: '面板顶部：\n拖动柄 — 拖动以调整高度；\n标签 — 翻译引擎；\n📄 — 带或不带上下文的翻译。',
+      overlayControlsRow: '字幕面板按钮：\n⠿ — 移动面板\n⇱ — 在应用中打开\n↻ — 重试（出错时）\n⬍ — 恢复自动滚动\n↗ — 分享视频\n✕ — 关闭\n中间的横条 — 调整高度。',
+      overlayScrollThresholds: '↓ — 滚动时当前行停留的位置。\n↑ — 该行开始跟随滚动的时机。\n上下拖动这两个标记；点按 — 设置。'
     }
   },
   swiper: {
@@ -2703,11 +2723,16 @@ export const zhHans: TranslationSchema = {
       close: '关闭',
       hint: 'YouTube 暂时限制了您网络的请求。请完成验证，字幕将自动加载。',
     },
+    originalOff: '字幕原文已关闭',
+    enableOriginal: '开启',
+    enableOriginalA11y: '开启字幕原文',
+    showTextA11y: '显示文本'
   },
   intro: {
     welcome: '欢迎',
     pickLanguages: '选择语言以开始',
     next: '下一步',
+    headline: '快乐学语言'
   },
   grammarRules: {
     statusNew: '新',
@@ -3334,6 +3359,7 @@ export const zhHans: TranslationSchema = {
     explainTitle: '解释（AI）',
     explainReloadA11y: '重新请求解释',
     explainEmpty: '暂无内容',
+    seekToMomentA11y: '跳转到视频中的这一刻'
   },
   themeSwitcher: {
     dark: '深色主题',
@@ -3507,5 +3533,33 @@ export const zhHans: TranslationSchema = {
     noRulesArray: '没有 rules 数组',
     newerVersion: (version, current) => `格式版本 ${version} 高于 ${current}`,
     noRules: '该包中没有带名称的规则',
+  },
+  analytics: {
+    consent: {
+      title: '帮助改进 Slova',
+      body: '我们收集匿名统计数据：打开了哪些页面、哪里出现错误、选择了哪些语言。不会收集单词文本、视频和个人数据，也不使用广告。您之后可以更改同意设置。',
+      accept: '允许',
+      acceptA11y: '允许分析',
+      decline: '暂不',
+      declineA11y: '不允许分析',
+    },
+    settings: {
+      title: '匿名分析',
+      body: '如果您已允许，应用会向 Google Firebase 发送匿名统计数据：国家、语言、您打开的页面、在页面上停留的时间以及错误或崩溃。不会发送单词和句子的文本、视频和个人数据。关闭下方开关即可停止发送。已发送的数据会保留在 Google。',
+      toggle: '发送匿名统计数据',
+      toggleA11y: '发送匿名统计数据',
+    },
+  },
+  translateEnginesPage: {
+    title: '翻译设置',
+    defaultTitle: '主翻译',
+    fallbackTitle: '备用翻译',
+    fallbackSubtitle: '主翻译不可用时启用。默认 — Firefox。',
+  },
+  engineContext: {
+    wordsTitle: '带上下文的单词',
+    wordsDescription: '单词会连同句子一起翻译。翻译更准确，但更慢。',
+    segmentsTitle: '带上下文的片段',
+    segmentsDescription: '片段会连同相邻片段一起翻译。翻译更准确，但更慢。',
   }
 }
