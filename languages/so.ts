@@ -3413,6 +3413,20 @@ export const so: TranslationSchema = {
       needLlm: 'Marka hore awood u yeelo oo deji AI API: fure la\'aan adeeg bixiyaha la doortay iyo qaab la\'aan, sharraxaadu ma laha meel ay ku diraan codsiyada.',
       description: 'Faahfaahin kooban oo ku saabsan ereyga ku qoran luqadda la turjumay  oo ku hoos qoran beddelka iyo codka la akhriyay. Qoraalada hoosta ku qoran iyo buugaagta, macnaha guud waxaa lagu qoraa codsiga: weedhaha hore, kan hadda socda iyo weedhaha xiga. Jawaabtu waxay ku jirtaa keydka macluumaadka.',
     },
+    localVoiceTitle: 'Codka maxalliga ah',
+    localVoice: {
+      rateLabel: 'Xawaare',
+      rateA11y: (rate) => `Xawaaraha codka ${rate}`,
+      originalVoice: 'Codka asalka',
+      translationVoice: 'Codka tarjumaadda',
+      noVoices: 'Qalabkaaga kuma jiraan codad luqaddan ah. Ku dar goobta codka nidaamka.',
+      auto: 'Si toos ah',
+      autoA11y: (title) => `${title}: codka si toos ah`,
+      voiceA11y: (title, name) => `${title}: codka ${name}`,
+      voiceFallback: (n) => `Codka ${n}`,
+      customServiceHint: 'Hadda adeeg dibadda ah ayaa akhrinaya. Codka iyo xawaaraha waxaa lagu dejiyaa gudahiisa.',
+      sample: 'Haye, sidan ayaan u dhawaaqaa.',
+    }
   },
   shareGuide: {
     step1Title: '1. YouTube ku taabo Share',

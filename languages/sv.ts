@@ -296,8 +296,8 @@ export const sv: TranslationSchema = {
       directionA11y: (direction) => `Ordbokens riktning: ${direction}`,
       directionAllLanguages: 'Alla språk'
     },
-      chooseTransLang: 'Välj först språket du lär dig i inställningarna'
-},
+    chooseTransLang: 'Välj först språket du lär dig i inställningarna'
+  },
   statistic: {
     title: 'Tokenstatistik',
     filters: {
@@ -565,8 +565,8 @@ export const sv: TranslationSchema = {
     offlineTranslateA11y: 'Översättning av undertexter',
     offlineTranslateClear: 'Alla översättningar av undertexter för den här videon raderas från databasen, för alla motorer. Det går inte att ångra.',
     offlineTranslateNote: 'Slår tillfälligt på offlineöversättaren tills automatisk översättning finns.',
-      phrase: 'Fras'
-},
+    phrase: 'Fras'
+  },
   swipeUndo: {
     noLanguageSelected: 'Inget språk valt',
     undone: 'Avbruten',
@@ -3414,6 +3414,20 @@ export const sv: TranslationSchema = {
       needLlm: 'Aktivera och konfigurera "AI API" först: utan nyckel för vald leverantör och modell, har förklaringar ingen att fråga.',
       description: 'Kort ordförklaring på målspråk — under alternativ och i ljud. I undertexter/bok, begäran inkluderar sammanhang: föregående, nuvarande, nästa mening. Svar cachas i DB.',
     },
+    localVoiceTitle: 'Lokal uppläsning',
+    localVoice: {
+      rateLabel: 'Hastighet',
+      rateA11y: (rate) => `Uppläsningshastighet ${rate}`,
+      originalVoice: 'Originalets röst',
+      translationVoice: 'Översättningens röst',
+      noVoices: 'Det finns inga röster för det här språket på enheten. Lägg till dem i systemets inställningar för talsyntes.',
+      auto: 'Auto',
+      autoA11y: (title) => `${title}: röst automatiskt`,
+      voiceA11y: (title, name) => `${title}: röst ${name}`,
+      voiceFallback: (n) => `Röst ${n}`,
+      customServiceHint: 'Just nu läser en extern tjänst upp. Röst och hastighet ställs in där.',
+      sample: 'Hej, så här låter jag.',
+    }
   },
   shareGuide: {
     step1Title: '1. Tryck "Dela" i YouTube',
@@ -3735,7 +3749,7 @@ export const sv: TranslationSchema = {
     percentReal: 'Procenten är verklig och uppdateras varannan sekund.',
     showExplanationA11y: 'Visa förklaring'
   },
-    subtitles: {
-        noSubtitles: 'Inga undertexter'
-    }
+  subtitles: {
+    noSubtitles: 'Inga undertexter'
+  }
 }

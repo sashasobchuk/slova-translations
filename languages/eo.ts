@@ -3413,6 +3413,20 @@ export const eo: TranslationSchema = {
       needLlm: 'Unue ebligi kaj starigi la AI API: sen ŝlosilo por la elektita provizanto kaj sen modelo, klarigoj havas nenien sendi petojn.',
       description: 'Mallonga klarigo de la vorto en la traduko lingvo  sub la alternativoj kaj en la voĉlegita. En subtekstoj kaj libroj la kunteksto estas sendita en la peto: la antaŭa, nuna kaj sekva frazo. La respondo estas kaŝita en la datumbazo.',
     },
+    localVoiceTitle: 'Loka voĉo',
+    localVoice: {
+      rateLabel: 'Rapideco',
+      rateA11y: (rate) => `Parolrapideco ${rate}`,
+      originalVoice: 'Voĉo de la originalo',
+      translationVoice: 'Voĉo de la traduko',
+      noVoices: 'En la aparato ne ekzistas voĉoj por ĉi tiu lingvo. Aldonu ilin en la sistemaj parolagordoj.',
+      auto: 'Aŭto',
+      autoA11y: (title) => `${title}: voĉo aŭtomate`,
+      voiceA11y: (title, name) => `${title}: voĉo ${name}`,
+      voiceFallback: (n) => `Voĉo ${n}`,
+      customServiceHint: 'Nun voĉlegas ekstera servo. Voĉo kaj rapideco estas agordataj tie.',
+      sample: 'Saluton, tiel mi sonas.',
+    }
   },
   shareGuide: {
     step1Title: '1. En YouTube alklaku Share',

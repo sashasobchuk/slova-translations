@@ -300,8 +300,8 @@ export const am: TranslationSchema = {
       directionA11y: (direction) => `መዝገበ ቃላት አቅጣጫ: ${direction}`,
       directionAllLanguages: 'ሁሉም ቋንቋዎች'
     },
-      chooseTransLang: 'መጀመሪያ በቅንብሮች ውስጥ የሚማሩትን ቋንቋ ይምረጡ'
-},
+    chooseTransLang: 'መጀመሪያ በቅንብሮች ውስጥ የሚማሩትን ቋንቋ ይምረጡ'
+  },
 
   statistic: {
     title: 'የቶከን ስታቲስቲክስ',
@@ -574,8 +574,8 @@ export const am: TranslationSchema = {
     offlineTranslateA11y: 'የትርጉም ጽሑፍ ትርጉም',
     offlineTranslateClear: 'የዚህ ቪዲዮ ሁሉም የትርጉም ጽሑፍ ትርጉሞች ለሁሉም ሞተሮች ከመረጃ ቋቱ ይሰረዛሉ። ይህ ሊቀለበስ አይችልም።',
     offlineTranslateNote: 'አውቶማቲክ ትርጉም እስኪገኝ ድረስ ከመስመር ውጭ ተርጓሚውን ለጊዜው አበራለሁ።',
-      phrase: 'ሐረግ'
-},
+    phrase: 'ሐረግ'
+  },
   swipeUndo: {
     noLanguageSelected: 'ቋንቋ አልተመረጠም',
     undone: 'ተሰርዟል',
@@ -599,11 +599,11 @@ export const am: TranslationSchema = {
       activeSegments: 'ንቁ ክፍሎች',
       disabled: 'ተሰናክሏል'
     },
-      toggle: {
-          enable: 'አንቃ',
-          disable: 'አሰናክል'
+    toggle: {
+      enable: 'አንቃ',
+      disable: 'አሰናክል'
     }
-},
+  },
   extension: {
     options: {
       sections: {
@@ -840,127 +840,127 @@ export const am: TranslationSchema = {
         sortCompleted: '«ተምሯል» መጀመሪያ',
         showSource: 'ምንጩን አሳይ',
         showSourceHint: 'ከእያንዳንዱ ቃል አጠገብ የትርጉም ጽሑፍ አውድና የቪዲዮ አገናኝ',
-          searchPlaceholder: 'ቃላትን ፈልግ...',
-          filterStudy: 'በመማር ላይ',
-          filterCompleted: 'የተማሩት'
-    },
+        searchPlaceholder: 'ቃላትን ፈልግ...',
+        filterStudy: 'በመማር ላይ',
+        filterCompleted: 'የተማሩት'
+      },
       tokenList: {
         added: (a) => `ተጨምሯል፦ ${a}`,
         interactions: (a) => `ግንኙነቶች (${a})`,
         alternativesAria: 'አማራጭ ትርጉሞች',
-          empty: 'ምንም አልተገኘም',
-          deleteTitle: 'ቃል አጥፋ',
-          youtubeLabel: 'YouTube · {{time}}',
-          status: {
-              new: 'አዲስ',
-              study: 'እየተማርኩ',
-              completed: 'የተማርኩት'
+        empty: 'ምንም አልተገኘም',
+        deleteTitle: 'ቃል አጥፋ',
+        youtubeLabel: 'YouTube · {{time}}',
+        status: {
+          new: 'አዲስ',
+          study: 'እየተማርኩ',
+          completed: 'የተማርኩት'
         }
-    },
+      },
       mobileAppPromo: {
         ariaLabel: 'Slova የሞባይል መተግበሪያ',
         caption: 'Slova በስልክዎም',
       },
       saveTranslationError: (error) => `ትርጉሙን ማስቀመጥ አልተቻለም: ${error}`,
-        loading: 'መዝገበ ቃላትን በመጫን ላይ...',
-        errorPrefix: 'ስህተት',
-        connectError: 'ከጀርባ ስክሪፕት ጋር መገናኘት አልተቻለም',
-        unknownError: 'ያልታወቀ ስህተት',
-        unknownErrorInline: 'ያልታወቀ',
-        stats: {
-            title: 'ስታቲስቲክስ',
-            wordsUnit: 'ቃላት',
-            totalInBase: 'በመረጃ ቋት ውስጥ ያለ'
-        },
-        langDefaults: {
-            wordsLang: 'የቃላት ቋንቋ',
-            translateLang: 'የትርጉም ቋንቋ'
-        },
-        backup: {
-            export: 'ላክ',
-            exporting: 'በመላክ ላይ...',
-            import: 'አስገባ',
-            importing: 'በማስገባት ላይ...',
-            exportError: 'የላክ ስህተት: {{error}}',
-            importError: 'የአስገባ ስህተት: {{error}}',
-            importSuccess: 'ማስገባት ተጠናቋል!',
-            readFileError: 'ፋይሉን ማንበብ አልተቻለም',
-            resultTokens: 'ቶከኖች: +{{inserted}} (የታለፉ: {{skipped}})',
-            resultTranslations: 'ትርጉሞች: +{{count}}',
-            resultSources: 'ምንጮች: +{{count}}',
-            resultInteractions: 'ግንኙነቶች: +{{count}}'
-        },
-        danger: {
-            deleteAllBtn: 'ሁሉንም አጥፋ ({{count}})',
-            deleting: 'በማጥፋት ላይ...',
-            confirmDeleteAll: 'ሁሉንም ቃላት ማጥፋት ይፈልጋሉ ({{count}})? ይህ ድርጊት ሊመለስ አይችልም።',
-            confirmDeleteWord: '"{{value}}" የሚለውን ቃል ማጥፋት ይፈልጋሉ?',
-            deleteError: 'የማጥፋት ስህተት: {{error}}'
-        },
-        customImport: {
-            header: 'የራስዎን ብጁ ቃላት ያስገቡ',
-            templateCsv: 'የCSV ንድፍ',
-            templateExcel: 'የExcel ንድፍ',
-            importBtn: 'ብጁ ማስገቢያ',
-            importing: 'በማስገባት ላይ...',
-            hint: 'የራስዎን የቃላት ዝርዝር ከCSV ወይም Excel ያስገቡ ("value" አምድ ግዴታ ነው)። የተቀሩት አምዶች አማራጭ ናቸው።',
-            templateError: 'ንድፉን ማዘጋጀት አልተቻለም',
-            readError: 'ፋይሉን ማንበብ አልተቻለም: {{message}}'
-        },
-        addWord: {
-            show: 'ቃል ጨምር',
-            hide: 'ቅጹን ደብቅ',
-            placeholderValue: 'ቃል',
-            placeholderTranslation: 'ትርጉም (አማራጭ)',
-            learned: 'የተማሩት',
-            submit: 'ጨምር',
-            submitting: 'በመጨመር ላይ...',
-            error: 'የመጨመር ስህተት: {{error}}'
-        },
-        appDownloadQR: {
-            title: 'Slova ወደ ስልክ ያውርዱ',
-            hint: 'መተግበሪያውን ለማውረድ የስማርትፎን ካሜራዎን ይቃኙ'
-        },
-        timeStatistics: {
-            title: '🧩 የኤክስቴንሽን ስታቲስቲክስ',
-            installed: '📅 የተጫነበት',
-            lastUpdate: '🔄 የመጨረሻ ማሻሻያ',
-            totalTime: '⏱️ በመተግበሪያው ውስጥ አጠቃላይ ጊዜ',
-            timeSinceUpdate: '⏱️ ከማሻሻያው በኋላ',
-            noDate: '—',
-            minutesShort: 'ደቂቃ',
-            hoursShort: 'ሰዓት'
-        },
-        pairingQR: {
-            title: 'ከስልክ ጋር ማመሳሰል',
-            ipInputHint: 'የስልኩን IP ያስገቡ (በመተግበሪያው ውስጥ በማመሳሰል ገጽ ላይ ይገኛል። ለምሳሌ 111.111.11.111)',
-            ipPlaceholder: '111.111.11.111',
-            connectBtn: 'ገናኝ',
-            scanBtn: '🔍 በኔትወርክ ውስጥ መሣሪያ ፈልግ',
-            scanningLabel: 'በመቃኘት ላይ {{subnet}} — {{range}} ({{progress}}%)',
-            cancelScanBtn: 'ፍለጋን ሰርዝ',
-            connecting: 'በማገናኘት ላይ…',
-            connected: 'ተገናኝቷል',
-            connectedTo: '✅ ከ {{ip}} ጋር ተገናኝቷል',
-            syncBtn: '🔄 አመሳስል',
-            syncing: 'በማመሳሰል ላይ…',
-            disconnectBtn: 'አቋርጥ',
-            syncHint: 'ሁለት-አቅጣጫ ማመሳሰል፦ ከአለፉት ሁለቱም መሣሪያዎች አዳዲስ ቃላት እና ሁኔታዎች ይዋሃዳሉ።',
-            invalidIp: 'ትክክለኛ IP ያስገቡ',
-            connectionLost: 'ግንኙነቱ ተቋርጧል',
-            connectError: 'የግንኙነት ስህተት፦ {{reason}}',
-            connectErrorFallback: 'IP አድራሻውን አረጋግጠው እንደገና ይሞክሩ።',
-            scanCancelled: 'ፍለጋው ተሰርዟል',
-            deviceFound: 'መሣሪያ ተገኝቷል፦ {{ip}}',
-            deviceNotFound: 'መሣሪያ አልተገኘም። IP በሰውኛ ለማስገባት ይሞክሩ።',
-            knownDevice: 'የታወቀ መሣሪያ',
-            syncPhoneInitiated: 'ስልኩ ማመሳሰል ጀምሯል — ውሂብ በማስገባት ላይ…',
-            syncReceiving: 'ከስልኩ ውሂብ በመቀበል ላይ…',
-            syncSuccess: '✅ ተመሳስሏል፦ {{inserted}} ተጨምሯል፣ {{updated}} ታድሷል፣ {{skipped}} ታልፏል',
-            syncError: '❌ የማመሳሰል ስህተት፦ {{error}}',
-            syncSending: 'በማመሳሰል ላይ… (ውሂብ ወደ ስልክ በመላክ ላይ)',
-            syncSent: '✅ ውሂብ ተልኳል። የስልኩን ምላሽ በመጠበቅ ላይ…'
-        }
+      loading: 'መዝገበ ቃላትን በመጫን ላይ...',
+      errorPrefix: 'ስህተት',
+      connectError: 'ከጀርባ ስክሪፕት ጋር መገናኘት አልተቻለም',
+      unknownError: 'ያልታወቀ ስህተት',
+      unknownErrorInline: 'ያልታወቀ',
+      stats: {
+        title: 'ስታቲስቲክስ',
+        wordsUnit: 'ቃላት',
+        totalInBase: 'በመረጃ ቋት ውስጥ ያለ'
+      },
+      langDefaults: {
+        wordsLang: 'የቃላት ቋንቋ',
+        translateLang: 'የትርጉም ቋንቋ'
+      },
+      backup: {
+        export: 'ላክ',
+        exporting: 'በመላክ ላይ...',
+        import: 'አስገባ',
+        importing: 'በማስገባት ላይ...',
+        exportError: 'የላክ ስህተት: {{error}}',
+        importError: 'የአስገባ ስህተት: {{error}}',
+        importSuccess: 'ማስገባት ተጠናቋል!',
+        readFileError: 'ፋይሉን ማንበብ አልተቻለም',
+        resultTokens: 'ቶከኖች: +{{inserted}} (የታለፉ: {{skipped}})',
+        resultTranslations: 'ትርጉሞች: +{{count}}',
+        resultSources: 'ምንጮች: +{{count}}',
+        resultInteractions: 'ግንኙነቶች: +{{count}}'
+      },
+      danger: {
+        deleteAllBtn: 'ሁሉንም አጥፋ ({{count}})',
+        deleting: 'በማጥፋት ላይ...',
+        confirmDeleteAll: 'ሁሉንም ቃላት ማጥፋት ይፈልጋሉ ({{count}})? ይህ ድርጊት ሊመለስ አይችልም።',
+        confirmDeleteWord: '"{{value}}" የሚለውን ቃል ማጥፋት ይፈልጋሉ?',
+        deleteError: 'የማጥፋት ስህተት: {{error}}'
+      },
+      customImport: {
+        header: 'የራስዎን ብጁ ቃላት ያስገቡ',
+        templateCsv: 'የCSV ንድፍ',
+        templateExcel: 'የExcel ንድፍ',
+        importBtn: 'ብጁ ማስገቢያ',
+        importing: 'በማስገባት ላይ...',
+        hint: 'የራስዎን የቃላት ዝርዝር ከCSV ወይም Excel ያስገቡ ("value" አምድ ግዴታ ነው)። የተቀሩት አምዶች አማራጭ ናቸው።',
+        templateError: 'ንድፉን ማዘጋጀት አልተቻለም',
+        readError: 'ፋይሉን ማንበብ አልተቻለም: {{message}}'
+      },
+      addWord: {
+        show: 'ቃል ጨምር',
+        hide: 'ቅጹን ደብቅ',
+        placeholderValue: 'ቃል',
+        placeholderTranslation: 'ትርጉም (አማራጭ)',
+        learned: 'የተማሩት',
+        submit: 'ጨምር',
+        submitting: 'በመጨመር ላይ...',
+        error: 'የመጨመር ስህተት: {{error}}'
+      },
+      appDownloadQR: {
+        title: 'Slova ወደ ስልክ ያውርዱ',
+        hint: 'መተግበሪያውን ለማውረድ የስማርትፎን ካሜራዎን ይቃኙ'
+      },
+      timeStatistics: {
+        title: '🧩 የኤክስቴንሽን ስታቲስቲክስ',
+        installed: '📅 የተጫነበት',
+        lastUpdate: '🔄 የመጨረሻ ማሻሻያ',
+        totalTime: '⏱️ በመተግበሪያው ውስጥ አጠቃላይ ጊዜ',
+        timeSinceUpdate: '⏱️ ከማሻሻያው በኋላ',
+        noDate: '—',
+        minutesShort: 'ደቂቃ',
+        hoursShort: 'ሰዓት'
+      },
+      pairingQR: {
+        title: 'ከስልክ ጋር ማመሳሰል',
+        ipInputHint: 'የስልኩን IP ያስገቡ (በመተግበሪያው ውስጥ በማመሳሰል ገጽ ላይ ይገኛል። ለምሳሌ 111.111.11.111)',
+        ipPlaceholder: '111.111.11.111',
+        connectBtn: 'ገናኝ',
+        scanBtn: '🔍 በኔትወርክ ውስጥ መሣሪያ ፈልግ',
+        scanningLabel: 'በመቃኘት ላይ {{subnet}} — {{range}} ({{progress}}%)',
+        cancelScanBtn: 'ፍለጋን ሰርዝ',
+        connecting: 'በማገናኘት ላይ…',
+        connected: 'ተገናኝቷል',
+        connectedTo: '✅ ከ {{ip}} ጋር ተገናኝቷል',
+        syncBtn: '🔄 አመሳስል',
+        syncing: 'በማመሳሰል ላይ…',
+        disconnectBtn: 'አቋርጥ',
+        syncHint: 'ሁለት-አቅጣጫ ማመሳሰል፦ ከአለፉት ሁለቱም መሣሪያዎች አዳዲስ ቃላት እና ሁኔታዎች ይዋሃዳሉ።',
+        invalidIp: 'ትክክለኛ IP ያስገቡ',
+        connectionLost: 'ግንኙነቱ ተቋርጧል',
+        connectError: 'የግንኙነት ስህተት፦ {{reason}}',
+        connectErrorFallback: 'IP አድራሻውን አረጋግጠው እንደገና ይሞክሩ።',
+        scanCancelled: 'ፍለጋው ተሰርዟል',
+        deviceFound: 'መሣሪያ ተገኝቷል፦ {{ip}}',
+        deviceNotFound: 'መሣሪያ አልተገኘም። IP በሰውኛ ለማስገባት ይሞክሩ።',
+        knownDevice: 'የታወቀ መሣሪያ',
+        syncPhoneInitiated: 'ስልኩ ማመሳሰል ጀምሯል — ውሂብ በማስገባት ላይ…',
+        syncReceiving: 'ከስልኩ ውሂብ በመቀበል ላይ…',
+        syncSuccess: '✅ ተመሳስሏል፦ {{inserted}} ተጨምሯል፣ {{updated}} ታድሷል፣ {{skipped}} ታልፏል',
+        syncError: '❌ የማመሳሰል ስህተት፦ {{error}}',
+        syncSending: 'በማመሳሰል ላይ… (ውሂብ ወደ ስልክ በመላክ ላይ)',
+        syncSent: '✅ ውሂብ ተልኳል። የስልኩን ምላሽ በመጠበቅ ላይ…'
+      }
     },
     popup: {
       subtitleStatisticsLabel: 'የግርጌ ጽሑፍ ስታቲስቲክስ',
@@ -1001,10 +1001,10 @@ export const am: TranslationSchema = {
       },
       showSubtitles: 'ንዑስ አርእስቶችን አሳይ',
       openSettings: 'ቅንብሮችን ክፈት',
-        subtitlesLabel: 'ንዑስ ርዕሶች',
-        subtitlesOff: 'ንዑስ ርዕሶች ጠፍተዋል',
-        subtitlesOn: 'ንዑስ ርዕሶች በርተዋል',
-        openDictionary: 'መዝገበ ቃላት ክፈት'
+      subtitlesLabel: 'ንዑስ ርዕሶች',
+      subtitlesOff: 'ንዑስ ርዕሶች ጠፍተዋል',
+      subtitlesOn: 'ንዑስ ርዕሶች በርተዋል',
+      openDictionary: 'መዝገበ ቃላት ክፈት'
     },
     overlay: {
       clickModeOn: 'ጠቅ አድርግ ሁነታ፡ በርቷል',
@@ -1504,67 +1504,67 @@ export const am: TranslationSchema = {
       autoSpeakOriginalOff: 'የኦሪጂናል ራስ-ሰር ንባብ ተሰናክሏል',
       autoSpeakTranslationOn: 'በራስ-ሰር የትርጉም ማንበብ ነቅቷል',
       autoSpeakTranslationOff: 'ራስ-ሰር የትርጉም ማንበብ ተሰናክሏል ነው',
-        actions: {
-            learnTitle: 'ለማጥናት ጨምር',
-            knowTitle: 'ይህን ቃል አውቃለሁ',
-            saving: '…',
-            learnDefault: '+ ተማር',
-            learnSaved: '✓ ተማር',
-            knowDefault: 'አውቃለሁ',
-            knowSaved: '✓ አውቃለሁ'
-        }
+      actions: {
+        learnTitle: 'ለማጥናት ጨምር',
+        knowTitle: 'ይህን ቃል አውቃለሁ',
+        saving: '…',
+        learnDefault: '+ ተማር',
+        learnSaved: '✓ ተማር',
+        knowDefault: 'አውቃለሁ',
+        knowSaved: '✓ አውቃለሁ'
+      }
     },
-      sidePopup: {
-          subtitlesWords: 'የንዑስ ርዕስ ቃላት፦',
-          totalWords: 'አጠቃላይ ብዛት',
-          uniqueWords: 'ልዩ ቃላት',
-          inDictionary: 'የተቀመጡ',
-          noStatus: 'ሁኔታ የሌለው',
-          statusStudy: '«አላውቅም» በሚል ሁኔታ',
-          statusCompleted: '«አውቃለሁ» በሚል ሁኔታ'
+    sidePopup: {
+      subtitlesWords: 'የንዑስ ርዕስ ቃላት፦',
+      totalWords: 'አጠቃላይ ብዛት',
+      uniqueWords: 'ልዩ ቃላት',
+      inDictionary: 'የተቀመጡ',
+      noStatus: 'ሁኔታ የሌለው',
+      statusStudy: '«አላውቅም» በሚል ሁኔታ',
+      statusCompleted: '«አውቃለሁ» በሚል ሁኔታ'
     },
-      syncPopup: {
-          title: 'ማመሳሰል',
-          ip: 'IP: {{ip}}',
-          port: 'ፖርት: {{port}}',
-          hint: 'ይህንን IP በኤክስቴንሽን ውስጥ ያስገቡ እና እዚያ «አመሳስል» የሚለውን ይጫኑ — ወይም እዚህ የሚገኘውን ቁልፍ ይጫኑ። ማመሳሰሉ ሁለት-አቅጣጫ ነው።',
-          extensionConnected: 'ኤክስቴንሽን ተገናኝቷል',
-          extensionDisconnected: 'ኤክስቴንሽን አልተገናኘም',
-          syncBtn: '🔄 አመሳስል',
-          restartServer: 'ሰርቨር እንደገና አስጀምር',
-          close: 'ዝጋ',
-          status: {
-              starting: 'ሰርቨር በመጀመር ላይ…',
-              running: 'ሰርቨር እየሰራ ነው። ኤክስቴንሽን በመጠበቅ ላይ…',
-              exporting: 'የአካባቢ ውሂብ በማውጣት ላይ…',
-              queuedOnline: '✅ ውሂብ በተራ ላይ ነው — ኤክስቴንሽን ተገናኝቷል፣ ምላሽ በመጠበቅ ላይ…',
-              queuedOffline: '⏳ ውሂብ በተራ ላይ ነው። ኤክስቴንሽን ሲገናኝ ማመሳሰሉ ያበቃል።',
-              syncReqSuccess: '✅ ማመሳሰል (ከኤክስቴንሽን የቀረበ ጥያቄ)፦ {{inserted}} ተጨምሯል፣ {{updated}} ታድሷል።',
-              syncRespSuccess: '✅ ተመሳስሏል (የኤክስቴንሽን ምላሽ)፦ {{inserted}} ተጨምሯል፣ {{updated}} ታድሷል።'
-        },
-          errors: {
-              export: 'ውሂብ የማውጣት ስህተት',
-              syncTitle: 'የማመሳሰል ስህተት',
-              genericTitle: 'ስህተት',
-              ipError: 'የአካባቢ IP ማግኘት አልተቻለም'
-        }
+    syncPopup: {
+      title: 'ማመሳሰል',
+      ip: 'IP: {{ip}}',
+      port: 'ፖርት: {{port}}',
+      hint: 'ይህንን IP በኤክስቴንሽን ውስጥ ያስገቡ እና እዚያ «አመሳስል» የሚለውን ይጫኑ — ወይም እዚህ የሚገኘውን ቁልፍ ይጫኑ። ማመሳሰሉ ሁለት-አቅጣጫ ነው።',
+      extensionConnected: 'ኤክስቴንሽን ተገናኝቷል',
+      extensionDisconnected: 'ኤክስቴንሽን አልተገናኘም',
+      syncBtn: '🔄 አመሳስል',
+      restartServer: 'ሰርቨር እንደገና አስጀምር',
+      close: 'ዝጋ',
+      status: {
+        starting: 'ሰርቨር በመጀመር ላይ…',
+        running: 'ሰርቨር እየሰራ ነው። ኤክስቴንሽን በመጠበቅ ላይ…',
+        exporting: 'የአካባቢ ውሂብ በማውጣት ላይ…',
+        queuedOnline: '✅ ውሂብ በተራ ላይ ነው — ኤክስቴንሽን ተገናኝቷል፣ ምላሽ በመጠበቅ ላይ…',
+        queuedOffline: '⏳ ውሂብ በተራ ላይ ነው። ኤክስቴንሽን ሲገናኝ ማመሳሰሉ ያበቃል።',
+        syncReqSuccess: '✅ ማመሳሰል (ከኤክስቴንሽን የቀረበ ጥያቄ)፦ {{inserted}} ተጨምሯል፣ {{updated}} ታድሷል።',
+        syncRespSuccess: '✅ ተመሳስሏል (የኤክስቴንሽን ምላሽ)፦ {{inserted}} ተጨምሯል፣ {{updated}} ታድሷል።'
+      },
+      errors: {
+        export: 'ውሂብ የማውጣት ስህተት',
+        syncTitle: 'የማመሳሰል ስህተት',
+        genericTitle: 'ስህተት',
+        ipError: 'የአካባቢ IP ማግኘት አልተቻለም'
+      }
     },
-      subtitleOverlay: {
-          loading: 'የንዑስ ርዕሶች ጭነት…',
-          errorPrefix: 'ስህተት',
-          errorFallback: 'ንዑስ ርዕሶችን መጫን አልተቻለም',
-          translationUnavailable: ({ lang }: { lang: string }) => `ወደ «${lang}» መተርጎም ለዚህ ቪዲዮ አይገኝም`
+    subtitleOverlay: {
+      loading: 'የንዑስ ርዕሶች ጭነት…',
+      errorPrefix: 'ስህተት',
+      errorFallback: 'ንዑስ ርዕሶችን መጫን አልተቻለም',
+      translationUnavailable: ({ lang }: { lang: string }) => `ወደ «${lang}» መተርጎም ለዚህ ቪዲዮ አይገኝም`
     },
-      languageSelector: {
-          searchPlaceholder: 'ፈልግ...',
-          emptyState: 'ምንም ውጤት አልተገኘም',
-          originalLanguage: 'የመጀመሪያ ቋንቋ',
-          translationLanguage: 'የትርጉም ቋንቋ',
-          interfaceLanguage: 'የበይነገጽ ቋንቋ',
-          notSelected: 'አልተመረጠም',
-          swapAriaLabel: 'ቀያይር'
+    languageSelector: {
+      searchPlaceholder: 'ፈልግ...',
+      emptyState: 'ምንም ውጤት አልተገኘም',
+      originalLanguage: 'የመጀመሪያ ቋንቋ',
+      translationLanguage: 'የትርጉም ቋንቋ',
+      interfaceLanguage: 'የበይነገጽ ቋንቋ',
+      notSelected: 'አልተመረጠም',
+      swapAriaLabel: 'ቀያይር'
     }
-},
+  },
   t: {
     hint: {
       chooseLangTranslation: 'የትርጉም ቋንቋ ለመምረጥ ከላይ ያለውን አዝራር ይጫኑ'
@@ -1685,28 +1685,28 @@ export const am: TranslationSchema = {
       overlayControlsRow: 'የንዑስ ጽሑፍ ፓነል አዝራሮች፦\n⠿ — ፓነሉን ውሰድ\n⇱ — በመተግበሪያው ውስጥ ክፈት\n↻ — እንደገና ሞክር (ስህተት ሲኖር)\n⬍ — በራስ-ሰር ማሸብለልን መልስ\n↗ — ቪዲዮ እንዴት እንደሚጋራ\n✕ — ዝጋ\nበመሃል ያለው መስመር — ቁመቱን ቀይር።',
       overlayScrollThresholds: '↓ — ሲያሸብልሉ ንቁው መስመር የሚቆምበት።\n↑ — መስመሩ ማሸብለል የሚጀምርበት።\nሁለቱንም ወደ ላይና ታች ይጎትቱ፤ ንካ — ቅንብሮች።'
     },
-      chooseLangOriginal: 'የመማሪያ ቋንቋ ለመምረጥ እዚህ ይንኩ',
-      chooseLangInterface: 'የመተግበሪያውን የበይነገጽ ቋንቋ ለመምረጥ ከላይ ያለውን አዝራር ይንኩ',
-      settingsBtn: 'የቅንብሮች አዝራር',
-      navMenuBtn: 'የአሰሳ ምናሌ አዝራር',
-      tap_to_continue: 'ለመቀጠል ይንኩ',
-      tap_word_to_open: 'ለመክፈት ማንኛውንም ቃል ይንኩ',
-      next_btn: 'ቀጣይ',
-      swipe_left: 'ወደ ግራ ያንሸራትቱ',
-      swipe_right: 'ወደ ቀኝ ያንሸራትቱ',
-      swipe_down: 'ወደ ታች ያንሸራትቱ',
-      save_for_study: 'ለልምምድ አስቀምጥ',
-      mark_as_learned: 'እንደተማረ ምልክት አድርግ',
-      close: 'ዝጋ',
-      card_navigation: 'የካርድ አሰሳ',
-      swipe_nav_hint: 'በካርዶች መካከል ለመቀያየር ወደ ላይ ወይም ወደ ታች ያንሸራትቱ',
-      dont_know_word: 'ቃሉን አላውቅም',
-      for_learning: 'ለመማር',
-      learned: 'ተምሯል',
-      know_word: 'ቃሉን አውቃለሁ',
-      know_this_word: 'ይህን ቃል አውቃለሁ',
-      tap_to_start: 'ለመጀመር ይንኩ'
-},
+    chooseLangOriginal: 'የመማሪያ ቋንቋ ለመምረጥ እዚህ ይንኩ',
+    chooseLangInterface: 'የመተግበሪያውን የበይነገጽ ቋንቋ ለመምረጥ ከላይ ያለውን አዝራር ይንኩ',
+    settingsBtn: 'የቅንብሮች አዝራር',
+    navMenuBtn: 'የአሰሳ ምናሌ አዝራር',
+    tap_to_continue: 'ለመቀጠል ይንኩ',
+    tap_word_to_open: 'ለመክፈት ማንኛውንም ቃል ይንኩ',
+    next_btn: 'ቀጣይ',
+    swipe_left: 'ወደ ግራ ያንሸራትቱ',
+    swipe_right: 'ወደ ቀኝ ያንሸራትቱ',
+    swipe_down: 'ወደ ታች ያንሸራትቱ',
+    save_for_study: 'ለልምምድ አስቀምጥ',
+    mark_as_learned: 'እንደተማረ ምልክት አድርግ',
+    close: 'ዝጋ',
+    card_navigation: 'የካርድ አሰሳ',
+    swipe_nav_hint: 'በካርዶች መካከል ለመቀያየር ወደ ላይ ወይም ወደ ታች ያንሸራትቱ',
+    dont_know_word: 'ቃሉን አላውቅም',
+    for_learning: 'ለመማር',
+    learned: 'ተምሯል',
+    know_word: 'ቃሉን አውቃለሁ',
+    know_this_word: 'ይህን ቃል አውቃለሁ',
+    tap_to_start: 'ለመጀመር ይንኩ'
+  },
   swiper: {
     selectTranslationLanguage: 'የትርጉም ቋንቋ ይምረጡ',
     deckEnd: {
@@ -1728,14 +1728,14 @@ export const am: TranslationSchema = {
       noSubtitlesText: 'ስለዚህ ለካርዶች የሚሆኑ ቃላት የሉም',
       bookNotFound: 'መጽሐፍ አልተገኘም  ከመጽሐፉ ዝርዝር ይክፈቱት',
     },
-      loading_words: 'ቃላት በመጫን ላይ...',
-      no_words_to_learn: 'የሚማሩ ቃላት የሉም',
-      card_navigation: 'የካርድ አሰሳ',
-      swipe_nav_hint: 'በካርዶች መካከል ለመቀያየር ወደ ላይ ወይም ወደ ታች ያንሸራትቱ',
-      for_learning: 'ለመማር',
-      learned: 'ተምሯል',
-      tap_to_start: 'ለመጀመር ይንኩ'
-},
+    loading_words: 'ቃላት በመጫን ላይ...',
+    no_words_to_learn: 'የሚማሩ ቃላት የሉም',
+    card_navigation: 'የካርድ አሰሳ',
+    swipe_nav_hint: 'በካርዶች መካከል ለመቀያየር ወደ ላይ ወይም ወደ ታች ያንሸራትቱ',
+    for_learning: 'ለመማር',
+    learned: 'ተምሯል',
+    tap_to_start: 'ለመጀመር ይንኩ'
+  },
   translateFontSizePopup: {
     modalTitle: 'የቅርጸ-ቁምፊ መጠን',
     textSectionTitle: 'የጽሑፍ መጠን',
@@ -3410,6 +3410,20 @@ export const am: TranslationSchema = {
       needLlm: 'በመጀመሪያ የ ‹AI API› ን ያብጁ እና ያዋቅሩ: ለተመረጠው አቅራቢ ቁልፍ እና ያለ ሞዴል ማብራሪያዎች ጥያቄዎችን የሚልኩበት ቦታ የላቸውም ።',
       description: 'የቃሉ አጭር ማብራሪያ በትርጉም ቋንቋ — በአማራጭዎች እና በድምፅ ንባብ ስር ። በንዑስ ርዕሶች እና በመጽሐፎች ውስጥ ዐውደ-ጽሑፉ በጥያቄው ውስጥ ይላካል-የቀድሞው ፣ የአሁኑ እና ቀጣዩ ዓረፍተ-ነገር። መልሱ በመረጃ ቋቱ ውስጥ ተደብቋል።',
     },
+    localVoiceTitle: 'የአካባቢ ድምፅ',
+    localVoice: {
+      rateLabel: 'ፍጥነት',
+      rateA11y: (rate) => `የንባብ ፍጥነት ${rate}`,
+      originalVoice: 'የዋናው ድምፅ',
+      translationVoice: 'የትርጉሙ ድምፅ',
+      noVoices: 'ለዚህ ቋንቋ በመሣሪያው ላይ ድምፆች የሉም። በሲስተሙ የንባብ ቅንብሮች ውስጥ ጨምራቸው።',
+      auto: 'በራስ-ሰር',
+      autoA11y: (title) => `${title}፦ ድምፅ በራስ-ሰር`,
+      voiceA11y: (title, name) => `${title}፦ ድምፅ ${name}`,
+      voiceFallback: (n) => `ድምፅ ${n}`,
+      customServiceHint: 'አሁን የውጭ አገልግሎት እያነበበ ነው። ድምፁና ፍጥነቱ በዚያ ውስጥ ይቀናበራሉ።',
+      sample: 'ሰላም፣ እንደዚህ ነው የምሰማው።',
+    }
   },
   shareGuide: {
     step1Title: '1. በ YouTube መታ ያድርጉ  ያጋሩ',
@@ -3698,11 +3712,11 @@ export const am: TranslationSchema = {
   swipeableCard: {
     nudgeSide: '← ወደ ግራ ጠረግ፦ የሚማር ቃል',
     nudgeUp: '↑ ወደ ላይ ጠረግ፦ ቀጣይ ቃል',
-      know: 'አውቃለሁ',
-      superKnow: 'መዝገበ ቃላት፦ አውቃለሁ',
-      skip: 'ዝለል',
-      study: 'መዝገበ ቃላት፦ አጥና'
-},
+    know: 'አውቃለሁ',
+    superKnow: 'መዝገበ ቃላት፦ አውቃለሁ',
+    skip: 'ዝለል',
+    study: 'መዝገበ ቃላት፦ አጥና'
+  },
   reviewCard: {
     title: 'የእርስዎ ግምገማ Slova እንዲያድግ ይረዳል',
     body: 'Slova በዩክሬን ባለ አንድ ገንቢ የተሰራ ነው። መተግበሪያው ጠቃሚ ከሆነልዎ በመተግበሪያ መደብሩ ውስጥ ደረጃ እና ጥቂት ቃላት ይተዉ — ሌሎች ቋንቋ ተማሪዎች እንዲያገኙት ይረዳል። አስቀድመው ግምገማ ከሰጡ እናመሰግናለን!',
@@ -3739,7 +3753,7 @@ export const am: TranslationSchema = {
     percentReal: 'መቶኛው እውነተኛ ነው እና በየ2 ሰከንዱ ይዘምናል።',
     showExplanationA11y: 'ማብራሪያ አሳይ'
   },
-    subtitles: {
-        noSubtitles: 'ንዑስ ርዕሶች የሉም'
-    }
+  subtitles: {
+    noSubtitles: 'ንዑስ ርዕሶች የሉም'
+  }
 }

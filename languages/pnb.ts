@@ -296,8 +296,8 @@ export const pnb: TranslationSchema = {
       directionA11y: (direction) => `لغت دی سمت: ${direction}`,
       directionAllLanguages: 'سب زبانیں'
     },
-      chooseTransLang: 'پہلاں سیٹنگز وچ اوہ زبان چݨو جیہڑی تسیں سکھ رہے او'
-},
+    chooseTransLang: 'پہلاں سیٹنگز وچ اوہ زبان چݨو جیہڑی تسیں سکھ رہے او'
+  },
   statistic: {
     title: 'لفظاں دی شماریات',
     filters: {
@@ -565,8 +565,8 @@ export const pnb: TranslationSchema = {
     offlineTranslateA11y: 'سب ٹائٹل ترجمہ',
     offlineTranslateClear: 'ایس ویڈیو دے سارے سب ٹائٹل ترجمے سارے انجناں لئی ڈیٹابیس توں مٹا دتے جان گے۔ ایہہ کم واپس نئیں ہو سکدا۔',
     offlineTranslateNote: 'جدوں تیک خودکار ترجمہ نئیں ملدا، عارضی طور تے آف لائن مترجم چلا رہیا واں۔',
-      phrase: 'جملہ'
-},
+    phrase: 'جملہ'
+  },
   swipeUndo: {
     noLanguageSelected: 'کوئی زبان چُنی نئیں گئی',
     undone: 'منسوخ کیتا گیا',
@@ -3413,6 +3413,20 @@ export const pnb: TranslationSchema = {
       needLlm: 'پہلوں «AI API» آن تے سیٹ کرو: چُنے گئے فراہم کنندہ لئی کُنجی تے ماڈل توں بغیر وضاحت کتھے پُچھی جاوے گی۔',
       description: 'ترجمے دی زبان وچ لفظ دی مختصر وضاحت — متبادلاں دے تھلے تے آواز وچ۔ سب ٹائٹلز تے کتاب وچ درخواست نال سیاق و سباق جاندا اے۔ جواب ڈیٹا بیس وچ کیش ہوندا اے۔',
     },
+    localVoiceTitle: 'مقامی آواز',
+    localVoice: {
+      rateLabel: 'رفتار',
+      rateA11y: (rate) => `بولن دی رفتار ${rate}`,
+      originalVoice: 'اصل دی آواز',
+      translationVoice: 'ترجمے دی آواز',
+      noVoices: 'اس بولی لئی ڈیوائس تے آوازاں نئیں۔ سسٹم دیاں سپیچ سیٹنگز وچ شامل کرو۔',
+      auto: 'آٹو',
+      autoA11y: (title) => `${title}: آواز خودکار`,
+      voiceA11y: (title, name) => `${title}: آواز ${name}`,
+      voiceFallback: (n) => `آواز ${n}`,
+      customServiceHint: 'ہن باہرلی سروس پڑھ رہی اے۔ آواز تے رفتار اوتھے سیٹ کرو۔',
+      sample: 'سلام، میری آواز ایداں دی اے۔',
+    }
   },
   shareGuide: {
     step1Title: '1. YouTube وچ «شیئر» دباؤ',
@@ -3734,7 +3748,7 @@ export const pnb: TranslationSchema = {
     percentReal: 'فیصد اصلی اے تے ہر 2 سیکنڈ بعد نواں ہوندا اے۔',
     showExplanationA11y: 'وضاحت وکھاؤ'
   },
-    subtitles: {
-        noSubtitles: 'کوئی سب ٹائٹل نہیں'
-    }
+  subtitles: {
+    noSubtitles: 'کوئی سب ٹائٹل نہیں'
+  }
 }

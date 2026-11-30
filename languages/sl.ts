@@ -3413,6 +3413,20 @@ export const sl: TranslationSchema = {
       needLlm: 'Najprej omogočite in nastavite »AI API«: brez ključa za izbranega ponudnika in brez modela razlage nimajo kam pošiljati zahtev.',
       description: 'Kratka razlaga besede v jeziku prevoda — pod alternativami in pri glasnem branju. V podnapisih in knjigah se v zahtevi pošlje kontekst: prejšnji, trenutni in naslednji stavek. Odgovor se predpomni v zbirki podatkov.',
     },
+    localVoiceTitle: 'Lokalni glas',
+    localVoice: {
+      rateLabel: 'Hitrost',
+      rateA11y: (rate) => `Hitrost govora ${rate}`,
+      originalVoice: 'Glas izvirnika',
+      translationVoice: 'Glas prevoda',
+      noVoices: 'Na napravi ni glasov za ta jezik. Dodaj jih v sistemskih nastavitvah govora.',
+      auto: 'Samodejno',
+      autoA11y: (title) => `${title}: glas samodejno`,
+      voiceA11y: (title, name) => `${title}: glas ${name}`,
+      voiceFallback: (n) => `Glas ${n}`,
+      customServiceHint: 'Zdaj bere zunanja storitev. Glas in hitrost nastaviš v njej.',
+      sample: 'Živjo, tako zvenim.',
+    }
   },
   shareGuide: {
     step1Title: '1. V YouTubu tapnite »Deli«',

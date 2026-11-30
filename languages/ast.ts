@@ -3413,6 +3413,20 @@ export const ast: TranslationSchema = {
       needLlm: 'Primero habilitar y configurar la AI API: ensin una clave pal proveedor escogíu y ensin un modelu, les esplicaciones nun tienen onde enviar solicitúes.',
       description: 'Una curtia esplicación de la palabra nel idioma de traducción  debaxo de les alternatives y na llectura en voz alta. En subtítulos y llibros el contestu ye unviáu na solicitú: la frase anterior, actual y siguiente. La respuesta ta almacenada na base de datos.',
     },
+    localVoiceTitle: 'Voz llocal',
+    localVoice: {
+      rateLabel: 'Velocidá',
+      rateA11y: (rate) => `Velocidá de llectura ${rate}`,
+      originalVoice: 'Voz del orixinal',
+      translationVoice: 'Voz de la traducción',
+      noVoices: 'Nun hai voces pa esti idioma nel preséu. Amiéstales na configuración de voz del sistema.',
+      auto: 'Auto',
+      autoA11y: (title) => `${title}: voz automática`,
+      voiceA11y: (title, name) => `${title}: voz ${name}`,
+      voiceFallback: (n) => `Voz ${n}`,
+      customServiceHint: 'Agora lee un serviciu esternu. La voz y la velocidá configúrense nél.',
+      sample: 'Hola, asina soi yo.',
+    }
   },
   shareGuide: {
     step1Title: '1. En YouTube toca  Compartir',

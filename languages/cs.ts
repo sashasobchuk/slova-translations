@@ -296,8 +296,8 @@ export const cs: TranslationSchema = {
       directionA11y: (direction) => `Směr slovníku: ${direction}`,
       directionAllLanguages: 'Všechny jazyky'
     },
-      chooseTransLang: 'Nejprve v nastavení vyberte jazyk, který se učíte'
-},
+    chooseTransLang: 'Nejprve v nastavení vyberte jazyk, který se učíte'
+  },
   statistic: {
     title: 'Statistika tokenů',
     filters: {
@@ -564,8 +564,8 @@ export const cs: TranslationSchema = {
     offlineTranslateA11y: 'Překlad titulků',
     offlineTranslateClear: 'Všechny překlady titulků tohoto videa budou smazány z databáze pro všechny moduly. Tuto akci nelze vrátit.',
     offlineTranslateNote: 'Dočasně zapínám offline překladač, dokud nebude k dispozici automatický překlad.',
-      phrase: 'Fráze'
-},
+    phrase: 'Fráze'
+  },
   swipeUndo: {
     noLanguageSelected: 'Není vybrán žádný jazyk',
     undone: 'Zrušeno',
@@ -3413,6 +3413,20 @@ export const cs: TranslationSchema = {
       needLlm: 'Nejprve zapněte a nastavte „AI API“: bez klíče pro zvoleného poskytovatele a bez modelu se vysvětlení nemá kam ptát.',
       description: 'Krátké vysvětlení slova v jazyce překladu — pod alternativami a v hlasovém výstupu. U titulků a knihy jde do požadavku kontext: předchozí, aktuální a následující věta. Odpověď se ukládá do cache v databázi.',
     },
+    localVoiceTitle: 'Místní hlas',
+    localVoice: {
+      rateLabel: 'Rychlost',
+      rateA11y: (rate) => `Rychlost namluvení ${rate}`,
+      originalVoice: 'Hlas originálu',
+      translationVoice: 'Hlas překladu',
+      noVoices: 'V zařízení nejsou pro tento jazyk žádné hlasy. Přidej je v systémovém nastavení hlasu.',
+      auto: 'Auto',
+      autoA11y: (title) => `${title}: hlas automaticky`,
+      voiceA11y: (title, name) => `${title}: hlas ${name}`,
+      voiceFallback: (n) => `Hlas ${n}`,
+      customServiceHint: 'Právě čte externí služba. Hlas a rychlost se nastavují v ní.',
+      sample: 'Ahoj, takhle zním.',
+    }
   },
   shareGuide: {
     step1Title: '1. V YouTube klepněte na „Sdílet“',
@@ -3734,7 +3748,7 @@ export const cs: TranslationSchema = {
     percentReal: 'Procento je skutečné a aktualizuje se každé 2 sekundy.',
     showExplanationA11y: 'Zobrazit vysvětlení'
   },
-    subtitles: {
-        noSubtitles: 'Žádné titulky'
-    }
+  subtitles: {
+    noSubtitles: 'Žádné titulky'
+  }
 }

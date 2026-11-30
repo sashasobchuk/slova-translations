@@ -297,8 +297,8 @@ export const mr: TranslationSchema = {
       directionA11y: (direction) => `शब्दकोश दिशा: ${direction}`,
       directionAllLanguages: 'सर्व भाषा'
     },
-      chooseTransLang: 'आधी सेटिंग्जमध्ये तुम्ही शिकत असलेली भाषा निवडा'
-},
+    chooseTransLang: 'आधी सेटिंग्जमध्ये तुम्ही शिकत असलेली भाषा निवडा'
+  },
 
   statistic: {
     title: 'टोकन आकडेवारी',
@@ -571,8 +571,8 @@ export const mr: TranslationSchema = {
     offlineTranslateA11y: 'उपशीर्षक भाषांतर',
     offlineTranslateClear: 'या व्हिडिओची सर्व उपशीर्षक भाषांतरे सर्व इंजिनांसाठी डेटाबेसमधून हटवली जातील. ही क्रिया पूर्ववत करता येणार नाही.',
     offlineTranslateNote: 'स्वयंचलित भाषांतर उपलब्ध होईपर्यंत तात्पुरता ऑफलाइन अनुवादक सुरू करत आहे.',
-      phrase: 'वाक्प्रचार'
-},
+    phrase: 'वाक्प्रचार'
+  },
   swipeUndo: {
     noLanguageSelected: 'कोणतीही भाषा निवडलेली नाही',
     undone: 'रद्द केले',
@@ -3420,6 +3420,20 @@ export const mr: TranslationSchema = {
       needLlm: 'प्रथम "AI API" चालू आणि कॉन्फिगर करा: निवडलेल्या प्रदात्यासाठी की शिवाय आणि स्पष्टीकरणासाठी कोणत्याही मॉडेलशिवाय विचारण्यासाठी काहीही नाही.',
       description: 'पर्यायांच्या खाली आणि आवाजात भाषांतर भाषेत शब्दाचे संक्षिप्त स्पष्टीकरण. सबटायटल्स आणि पुस्तकामध्ये संदर्भ विनंतीमध्ये जातो: मागील, वर्तमान आणि पुढील वाक्य. उत्तर डेटाबेसात कॅशे केले जाते.',
     },
+    localVoiceTitle: 'स्थानिक आवाज',
+    localVoice: {
+      rateLabel: 'गती',
+      rateA11y: (rate) => `वाचनाची गती ${rate}`,
+      originalVoice: 'मूळ आवाज',
+      translationVoice: 'भाषांतराचा आवाज',
+      noVoices: 'या भाषेसाठी डिव्हाइसवर आवाज नाहीत. सिस्टीमच्या स्पीच सेटिंग्जमध्ये ते जोडा.',
+      auto: 'ऑटो',
+      autoA11y: (title) => `${title}: आवाज आपोआप`,
+      voiceA11y: (title, name) => `${title}: आवाज ${name}`,
+      voiceFallback: (n) => `आवाज ${n}`,
+      customServiceHint: 'सध्या बाह्य सेवा वाचत आहे. आवाज आणि गती तिथे सेट करा.',
+      sample: 'नमस्कार, माझा आवाज असा आहे.',
+    }
   },
   shareGuide: {
     step1Title: '1. YouTube मध्ये "शेअर करा" वर क्लिक करा',
@@ -3741,7 +3755,7 @@ export const mr: TranslationSchema = {
     percentReal: 'टक्केवारी खरी आहे आणि दर 2 सेकंदांनी अद्ययावत होते.',
     showExplanationA11y: 'स्पष्टीकरण दाखवा'
   },
-    subtitles: {
-        noSubtitles: 'उपशीर्षके नाहीत'
-    }
+  subtitles: {
+    noSubtitles: 'उपशीर्षके नाहीत'
+  }
 }

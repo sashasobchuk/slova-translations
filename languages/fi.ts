@@ -3413,6 +3413,20 @@ export const fi: TranslationSchema = {
       needLlm: 'Ota ensin käyttöön ja määritä ”AI API”: ilman valitun palveluntarjoajan avainta ja mallia selityksillä ei ole paikkaa, johon lähettää pyyntöjä.',
       description: 'Lyhyt selitys sanasta käännöskielellä — vaihtoehtojen alla ja ääneenlukuun. Tekstityksissä ja kirjoissa konteksti lähetetään pyynnössä: edellinen, nykyinen ja seuraava lause. Vastaus välimuistitetaan tietokantaan.',
     },
+    localVoiceTitle: 'Paikallinen ääni',
+    localVoice: {
+      rateLabel: 'Nopeus',
+      rateA11y: (rate) => `Puheen nopeus ${rate}`,
+      originalVoice: 'Alkuperäisen ääni',
+      translationVoice: 'Käännöksen ääni',
+      noVoices: 'Laitteessa ei ole ääniä tälle kielelle. Lisää ne järjestelmän puheasetuksista.',
+      auto: 'Auto',
+      autoA11y: (title) => `${title}: ääni automaattisesti`,
+      voiceA11y: (title, name) => `${title}: ääni ${name}`,
+      voiceFallback: (n) => `Ääni ${n}`,
+      customServiceHint: 'Tällä hetkellä ulkoinen palvelu lukee ääneen. Ääni ja nopeus asetetaan siellä.',
+      sample: 'Hei, tältä minä kuulostan.',
+    }
   },
   shareGuide: {
     step1Title: '1. Napauta YouTubessa ”Jaa”',

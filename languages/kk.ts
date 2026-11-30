@@ -296,8 +296,8 @@ export const kk: TranslationSchema = {
       directionA11y: (direction) => `Сөздік бағыты: ${direction}`,
       directionAllLanguages: 'Барлық тілдер'
     },
-      chooseTransLang: 'Алдымен баптауларда үйреніп жатқан тілді таңдаңыз'
-},
+    chooseTransLang: 'Алдымен баптауларда үйреніп жатқан тілді таңдаңыз'
+  },
   statistic: {
     title: 'Токендер статистикасы',
     filters: {
@@ -564,8 +564,8 @@ export const kk: TranslationSchema = {
     offlineTranslateA11y: 'Субтитр аудармасы',
     offlineTranslateClear: 'Осы бейненің барлық субтитр аудармалары барлық қозғалтқыштар үшін дерекқордан жойылады. Бұл әрекетті болдырмау мүмкін емес.',
     offlineTranslateNote: 'Автоматты аударма пайда болғанша офлайн аудармашыны уақытша қосамын.',
-      phrase: 'Тіркес'
-},
+    phrase: 'Тіркес'
+  },
   swipeUndo: {
     noLanguageSelected: 'Тіл таңдалмаған',
     undone: 'Бас тартылды',
@@ -3412,6 +3412,20 @@ export const kk: TranslationSchema = {
       needLlm: 'Алдымен «AI API» қосып, баптаңыз: таңдалған провайдер үшін кілтсіз және модельсіз түсіндірмені ешқайда сұрау мүмкін емес.',
       description: 'Аударма баламалары астындағы және дыбыстаудағы сөздің қысқаша түсіндірмесі. Субтитрлер мен кітапта сұранысқа контекст кетеді: алдыңғы, ағымдағы және келесі сөйлем. Жауап дерекқорда кэштеледі.',
     },
+    localVoiceTitle: 'Жергілікті дыбыстау',
+    localVoice: {
+      rateLabel: 'Жылдамдық',
+      rateA11y: (rate) => `Дыбыстау жылдамдығы ${rate}`,
+      originalVoice: 'Түпнұсқа дауысы',
+      translationVoice: 'Аударма дауысы',
+      noVoices: 'Құрылғыда бұл тілге арналған дауыстар жоқ. Оларды жүйенің сөйлеу параметрлерінде қос.',
+      auto: 'Авто',
+      autoA11y: (title) => `${title}: дауыс автоматты`,
+      voiceA11y: (title, name) => `${title}: дауыс ${name}`,
+      voiceFallback: (n) => `Дауыс ${n}`,
+      customServiceHint: 'Қазір сыртқы қызмет дыбыстап жатыр. Дауыс пен жылдамдық сонда реттеледі.',
+      sample: 'Сәлем, мен былай сөйлеймін.',
+    }
   },
   shareGuide: {
     step1Title: '1. YouTube ішінде «Бөлісу» түймесін басыңыз',
@@ -3733,7 +3747,7 @@ export const kk: TranslationSchema = {
     percentReal: 'Пайыз нақты және әр 2 секунд сайын жаңарады.',
     showExplanationA11y: 'Түсіндірмені көрсету'
   },
-    subtitles: {
-        noSubtitles: 'Субтитрлер жоқ'
-    }
+  subtitles: {
+    noSubtitles: 'Субтитрлер жоқ'
+  }
 }

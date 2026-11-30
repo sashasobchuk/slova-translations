@@ -3424,6 +3424,20 @@ export const en: TranslationSchema = {
       needLlm: 'First enable and set up the “AI API”: without a key for the chosen provider and without a model, explanations have nowhere to send requests.',
       description: 'A short explanation of the word in the translation language — under the alternatives and in the read-aloud. In subtitles and books the context is sent in the request: the previous, current and next sentence. The answer is cached in the database.',
     },
+    localVoiceTitle: 'Local voice',
+    localVoice: {
+      rateLabel: 'Speed',
+      rateA11y: (rate) => `Speech speed ${rate}`,
+      originalVoice: 'Original voice',
+      translationVoice: 'Translation voice',
+      noVoices: 'There are no voices for this language on the device. Add them in the system speech settings.',
+      auto: 'Auto',
+      autoA11y: (title) => `${title}: voice automatic`,
+      voiceA11y: (title, name) => `${title}: voice ${name}`,
+      voiceFallback: (n) => `Voice ${n}`,
+      customServiceHint: 'An external service is reading aloud right now. Voice and speed are set there.',
+      sample: 'Hi, this is how I sound.',
+    }
   },
   shareGuide: {
     step1Title: '1. In YouTube tap “Share”',

@@ -300,8 +300,8 @@ export const fa: TranslationSchema = {
       directionA11y: (direction) => `جهت فرهنگ لغت: ${direction}`,
       directionAllLanguages: 'همه زبان‌ها'
     },
-      chooseTransLang: 'ابتدا در تنظیمات زبانی را که یاد می‌گیرید انتخاب کنید'
-},
+    chooseTransLang: 'ابتدا در تنظیمات زبانی را که یاد می‌گیرید انتخاب کنید'
+  },
 
   statistic: {
     title: 'آمار توکن‌ها',
@@ -574,8 +574,8 @@ export const fa: TranslationSchema = {
     offlineTranslateA11y: 'ترجمه زیرنویس',
     offlineTranslateClear: 'همه ترجمه‌های زیرنویس این ویدیو برای همه موتورها از پایگاه داده حذف می‌شوند. این کار قابل بازگشت نیست.',
     offlineTranslateNote: 'تا زمانی که ترجمه خودکار در دسترس نیست، موقتاً مترجم آفلاین را روشن می‌کنم.',
-      phrase: 'عبارت'
-},
+    phrase: 'عبارت'
+  },
   swipeUndo: {
     noLanguageSelected: 'هیچ زبانی انتخاب نشده است',
     undone: 'لغو شد',
@@ -3423,6 +3423,20 @@ export const fa: TranslationSchema = {
       needLlm: 'ابتدا «AI API» را روشن و تنظیم کنید: بدون کلیدِ ارائه‌دهندهٔ انتخابی و بدون مدل، توضیحات به جایی درخواست نمی‌شوند.',
       description: 'توضیح کوتاه واژه به زبان ترجمه — زیر جایگزین‌ها و در گفتار. در زیرنویس و کتاب، متن اطراف شامل جمله‌های قبلی، فعلی و بعدی به درخواست می‌رود. پاسخ در پایگاه داده ذخیره می‌شود.',
     },
+    localVoiceTitle: 'صدای محلی',
+    localVoice: {
+      rateLabel: 'سرعت',
+      rateA11y: (rate) => `سرعت خوانش ${rate}`,
+      originalVoice: 'صدای متن اصلی',
+      translationVoice: 'صدای ترجمه',
+      noVoices: 'هیچ صدایی برای این زبان روی دستگاه نیست. آن‌ها را در تنظیمات صدای سیستم اضافه کن.',
+      auto: 'خودکار',
+      autoA11y: (title) => `${title}: صدا خودکار`,
+      voiceA11y: (title, name) => `${title}: صدای ${name}`,
+      voiceFallback: (n) => `صدای ${n}`,
+      customServiceHint: 'اکنون یک سرویس خارجی می‌خواند. صدا و سرعت در آن تنظیم می‌شوند.',
+      sample: 'سلام، صدای من این‌طوری است.',
+    }
   },
   shareGuide: {
     step1Title: '۱. در YouTube روی «اشتراک‌گذاری» بزنید',
@@ -3744,7 +3758,7 @@ export const fa: TranslationSchema = {
     percentReal: 'درصد واقعی است و هر ۲ ثانیه به‌روز می‌شود.',
     showExplanationA11y: 'نمایش توضیح'
   },
-    subtitles: {
-        noSubtitles: 'زیرنویس وجود ندارد'
-    }
+  subtitles: {
+    noSubtitles: 'زیرنویس وجود ندارد'
+  }
 }

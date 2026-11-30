@@ -296,8 +296,8 @@ export const it: TranslationSchema = {
       directionA11y: (direction) => `Direzione dizionario: ${direction}`,
       directionAllLanguages: 'Tutte le lingue'
     },
-      chooseTransLang: 'Prima scegli nelle impostazioni la lingua che stai imparando'
-},
+    chooseTransLang: 'Prima scegli nelle impostazioni la lingua che stai imparando'
+  },
   statistic: {
     title: 'Statistiche delle parole',
     filters: {
@@ -565,8 +565,8 @@ export const it: TranslationSchema = {
     offlineTranslateA11y: 'Traduzione dei sottotitoli',
     offlineTranslateClear: 'Tutte le traduzioni dei sottotitoli di questo video verranno eliminate dal database, per tutti i motori. Questa azione non può essere annullata.',
     offlineTranslateNote: 'Attivo temporaneamente il traduttore offline finché non è disponibile la traduzione automatica.',
-      phrase: 'Frase'
-},
+    phrase: 'Frase'
+  },
   swipeUndo: {
     noLanguageSelected: 'Nessuna lingua selezionata',
     undone: 'Annullato',
@@ -3416,6 +3416,20 @@ export const it: TranslationSchema = {
       needLlm: 'Attiva e configura "API IA" prima: senza chiave per provider selezionato e modello, spiegazioni non hanno dove interrogare.',
       description: 'Breve spiegazione parola in lingua target — sotto alternative e in audio. In sottotitoli/libro, richiesta include contesto: frase precedente, corrente, successiva. Risposta cached in DB.',
     },
+    localVoiceTitle: 'Voce locale',
+    localVoice: {
+      rateLabel: 'Velocità',
+      rateA11y: (rate) => `Velocità della voce ${rate}`,
+      originalVoice: 'Voce dell’originale',
+      translationVoice: 'Voce della traduzione',
+      noVoices: 'Sul dispositivo non ci sono voci per questa lingua. Aggiungile nelle impostazioni vocali di sistema.',
+      auto: 'Auto',
+      autoA11y: (title) => `${title}: voce automatica`,
+      voiceA11y: (title, name) => `${title}: voce ${name}`,
+      voiceFallback: (n) => `Voce ${n}`,
+      customServiceHint: 'Al momento legge un servizio esterno. Voce e velocità si impostano lì.',
+      sample: 'Ciao, ecco come suono.',
+    }
   },
   shareGuide: {
     step1Title: '1. Tocca "Condividi" in YouTube',
@@ -3737,7 +3751,7 @@ export const it: TranslationSchema = {
     percentReal: 'La percentuale è reale e si aggiorna ogni 2 secondi.',
     showExplanationA11y: 'Mostra la spiegazione'
   },
-    subtitles: {
-        noSubtitles: 'Nessun sottotitolo'
-    }
+  subtitles: {
+    noSubtitles: 'Nessun sottotitolo'
+  }
 }

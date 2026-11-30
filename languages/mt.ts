@@ -3413,6 +3413,20 @@ export const mt: TranslationSchema = {
       needLlm: 'L-ewwel abilita u ssettja l-AI API: mingħajr ċavetta għall-fornitur magħżul u mingħajr mudell, l-ispjegazzjonijiet ma jkollhomx fejn jibagħtu t-talbiet.',
       description: 'Spjegazzjoni qasira tal-kelma fil-lingwa tat-traduzzjoni  taħt l-alternattivi u fil-qari bil-vuċi. Fis-sottotitli u l-kotba l-kuntest jintbagħat fit-talba: is-sentenza ta\' qabel, dik attwali u dik li jmiss. It- tweġiba tinsab fil- kaxxa tal- database.',
     },
+    localVoiceTitle: 'Leħen lokali',
+    localVoice: {
+      rateLabel: 'Veloċità',
+      rateA11y: (rate) => `Veloċità tal-leħen ${rate}`,
+      originalVoice: 'Leħen oriġinali',
+      translationVoice: 'Leħen tat-traduzzjoni',
+      noVoices: 'M\'hemm l-ebda leħen għal din il-lingwa fuq l-apparat. Żidhom fis-settings tad-diskors tas-sistema.',
+      auto: 'Awto',
+      autoA11y: (title) => `${title}: leħen awtomatiku`,
+      voiceA11y: (title, name) => `${title}: leħen ${name}`,
+      voiceFallback: (n) => `Leħen ${n}`,
+      customServiceHint: 'Bħalissa qed taqra servizz estern. Il-leħen u l-veloċità jiġu ssettjati fih.',
+      sample: 'Ħajr, hekk inhu leħni.',
+    }
   },
   shareGuide: {
     step1Title: '1. F\' YouTube ikklikkja fuq Share',

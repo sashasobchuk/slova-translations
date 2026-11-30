@@ -296,8 +296,8 @@ export const ku: TranslationSchema = {
       directionA11y: (direction) => `Rêgeha ferhengê: ${direction}`,
       directionAllLanguages: 'Hemû ziman'
     },
-      chooseTransLang: 'Pêşî di mîhengan de zimanê ku hûn hîn dibin hilbijêrin'
-},
+    chooseTransLang: 'Pêşî di mîhengan de zimanê ku hûn hîn dibin hilbijêrin'
+  },
   statistic: {
     title: 'Statîstîkên Nîşanan',
     filters: {
@@ -565,8 +565,8 @@ export const ku: TranslationSchema = {
     offlineTranslateA11y: 'Wergera jêrnivîsan',
     offlineTranslateClear: 'Hemû wergerên jêrnivîsên vê vîdyoyê ji bo hemû motoran dê ji databasê bên jêbirin. Ev kar nayê vegerandin.',
     offlineTranslateNote: 'Heta wergera xweber peyda bibe, wergêra offline bi demkî vedikim.',
-      phrase: 'Hevok'
-},
+    phrase: 'Hevok'
+  },
   swipeUndo: {
     noLanguageSelected: 'Ziman nehatiye hilbijartin',
     undone: 'Hate betalkirin',
@@ -3410,6 +3410,20 @@ export const ku: TranslationSchema = {
       needLlm: 'Pêşî «AI API» veke û mîheng bike: bêyî kilîta ji bo dabînkerê hilbijartî û bêyî modelê cihekî ku şîrove jê were pirsîn tune ye.',
       description: 'Kurteşîroveya peyvê bi zimanê wergerê — li binê alternatîfan û di dengxwendinê de. Di jêrnivîs û pirtûkê de kontekst diçe nav daxwazê: hevoka berê, ya niha û ya paşê. Bersiv di danegirê de tê tomarkirin.',
     },
+    localVoiceTitle: 'Dengê herêmî',
+    localVoice: {
+      rateLabel: 'Leza',
+      rateA11y: (rate) => `Leza dengê ${rate}`,
+      originalVoice: 'Dengê orîjînalê',
+      translationVoice: 'Dengê wergerê',
+      noVoices: 'Ji bo vê zimanê li ser cîhazê deng tune ne. Wan di mîhengên axaftinê yên pergalê de zêde bike.',
+      auto: 'Auto',
+      autoA11y: (title) => `${title}: deng bixweber`,
+      voiceA11y: (title, name) => `${title}: deng ${name}`,
+      voiceFallback: (n) => `Deng ${n}`,
+      customServiceHint: 'Niha karûbarekî derveyî dixwîne. Deng û leza li wir têne eyarkirin.',
+      sample: 'Silav, dengê min wiha ye.',
+    }
   },
   shareGuide: {
     step1Title: '1. Li YouTube li «Parve bike» bitikîne',
@@ -3731,7 +3745,7 @@ export const ku: TranslationSchema = {
     percentReal: 'Rêje rast e û her 2 çirkeyan tê nûkirin.',
     showExplanationA11y: 'Ravekirinê nîşan bide'
   },
-    subtitles: {
-        noSubtitles: 'Binnivîs tune ne'
-    }
+  subtitles: {
+    noSubtitles: 'Binnivîs tune ne'
+  }
 }

@@ -3413,6 +3413,20 @@ export const su: TranslationSchema = {
       needLlm: 'Mimiti ngaktipkeun sareng nyetel AI API: tanpa konci pikeun panyadia anu dipilih sareng tanpa modél, panjelasan henteu ngagaduhan tempat pikeun ngirim pamundut.',
       description: 'Panjelasan pondok tina kecap dina basa tarjamahan  handapeun alternatif jeung di baca-nyaring. Dina subtitle jeung buku konteks ieu dikirim dina pamundut: nu saméméhna, ayeuna jeung saterusna kalimah. Jawabanna disimpen dina basis data.',
     },
+    localVoiceTitle: 'Sora lokal',
+    localVoice: {
+      rateLabel: 'Kagancangan',
+      rateA11y: (rate) => `Kagancangan sora ${rate}`,
+      originalVoice: 'Sora asli',
+      translationVoice: 'Sora tarjamahan',
+      noVoices: 'Teu aya sora pikeun basa ieu dina alat. Tambahkeun dina setélan sora sistem.',
+      auto: 'Otomatis',
+      autoA11y: (title) => `${title}: sora otomatis`,
+      voiceA11y: (title, name) => `${title}: sora ${name}`,
+      voiceFallback: (n) => `Sora ${n}`,
+      customServiceHint: 'Ayeuna dibacakeun ku layanan luar. Sora jeung kagancangan diatur di dinya.',
+      sample: 'Halo, kieu sora kuring.',
+    }
   },
   shareGuide: {
     step1Title: '1. Dina YouTube ketok  Bagikeun',

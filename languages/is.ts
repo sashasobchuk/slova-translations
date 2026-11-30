@@ -3413,6 +3413,20 @@ export const is: TranslationSchema = {
       needLlm: 'Fyrst skaltu virkja og setja upp AI API: án lykils fyrir valinn veitanda og án fyrirmyndar hafa skýringar hvergi til að senda beiðnir.',
       description: 'Stutt skýring á orðinu á þýðingarmálinu  undir valkostunum og í upplestri. Í undirtitlum og bókum er samhengi sent í beiðninni: fyrri, núverandi og næsta setning. Svariđ er geymt í gagnagrunninum.',
     },
+    localVoiceTitle: 'Staðbundinn upplestur',
+    localVoice: {
+      rateLabel: 'Hraði',
+      rateA11y: (rate) => `Hraði raddar ${rate}`,
+      originalVoice: 'Rödd frumtexta',
+      translationVoice: 'Rödd þýðingar',
+      noVoices: 'Engar raddir eru í tækinu fyrir þetta tungumál. Bættu þeim við í talstillingum kerfisins.',
+      auto: 'Sjálfvirkt',
+      autoA11y: (title) => `${title}: rödd sjálfvirkt`,
+      voiceA11y: (title, name) => `${title}: rödd ${name}`,
+      voiceFallback: (n) => `Rödd ${n}`,
+      customServiceHint: 'Utanaðkomandi þjónusta les núna upp. Rödd og hraði eru stillt þar.',
+      sample: 'Hæ, svona hljóma ég.',
+    }
   },
   shareGuide: {
     step1Title: '1. Í YouTube smelltu á "Deila"',

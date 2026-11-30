@@ -3416,6 +3416,20 @@ export const hr: TranslationSchema = {
       needLlm: 'Prvo omogućite i podesite „AI API”: bez ključa za odabranog pružatelja usluge i bez modela objašnjenja nemaju kamo poslati zahtjeve.',
       description: 'Kratko objašnjenje riječi na jeziku prijevoda — ispod alternativa i u čitanju naglas. U titlovima i knjigama u zahtjevu se šalje kontekst: prethodna, trenutačna i sljedeća rečenica. Odgovor se predmemorira u bazi podataka.',
     },
+    localVoiceTitle: 'Lokalni glas',
+    localVoice: {
+      rateLabel: 'Brzina',
+      rateA11y: (rate) => `Brzina glasa ${rate}`,
+      originalVoice: 'Glas izvornika',
+      translationVoice: 'Glas prijevoda',
+      noVoices: 'Na uređaju nema glasova za ovaj jezik. Dodaj ih u sistemskim postavkama govora.',
+      auto: 'Auto',
+      autoA11y: (title) => `${title}: glas automatski`,
+      voiceA11y: (title, name) => `${title}: glas ${name}`,
+      voiceFallback: (n) => `Glas ${n}`,
+      customServiceHint: 'Trenutno čita vanjska usluga. Glas i brzina postavljaju se u njoj.',
+      sample: 'Bok, ovako zvučim.',
+    }
   },
   shareGuide: {
     step1Title: '1. U YouTubeu dodirnite „Dijeli”',

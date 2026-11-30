@@ -296,8 +296,8 @@ export const de: TranslationSchema = {
       directionA11y: (direction) => `Richtung des Wörterbuchs: ${direction}`,
       directionAllLanguages: 'Alle Sprachen'
     },
-      chooseTransLang: 'Wähle zuerst in den Einstellungen die Sprache, die du lernst'
-},
+    chooseTransLang: 'Wähle zuerst in den Einstellungen die Sprache, die du lernst'
+  },
 
   statistic: {
     title: 'Token-Statistik',
@@ -569,8 +569,8 @@ export const de: TranslationSchema = {
     offlineTranslateA11y: 'Übersetzung der Untertitel',
     offlineTranslateClear: 'Alle Untertitelübersetzungen dieses Videos werden für alle Engines aus der Datenbank gelöscht. Dies kann nicht rückgängig gemacht werden.',
     offlineTranslateNote: 'Bis eine automatische Übersetzung verfügbar ist, wird vorübergehend der Offline-Übersetzer verwendet.',
-      phrase: 'Phrase'
-},
+    phrase: 'Phrase'
+  },
   swipeUndo: {
     noLanguageSelected: 'Keine Sprache ausgewählt',
     undone: 'Abgebrochen',
@@ -3418,6 +3418,20 @@ export const de: TranslationSchema = {
       needLlm: 'Schalten Sie zuerst die „KI-API“ ein und richten Sie sie ein: Ohne Schlüssel für den gewählten Anbieter und ohne Modell gibt es keine Stelle, bei der die Erklärung angefragt werden kann.',
       description: 'Kurze Erklärung des Wortes in der Übersetzungssprache – unter den Alternativen und in der Sprachausgabe. In Untertiteln und Büchern wird der Kontext mitgesendet: der vorherige, der aktuelle und der nächste Satz. Die Antwort wird in der Datenbank zwischengespeichert.',
     },
+    localVoiceTitle: 'Lokale Sprachausgabe',
+    localVoice: {
+      rateLabel: 'Tempo',
+      rateA11y: (rate) => `Sprechtempo ${rate}`,
+      originalVoice: 'Stimme des Originals',
+      translationVoice: 'Stimme der Übersetzung',
+      noVoices: 'Für diese Sprache sind keine Stimmen auf dem Gerät vorhanden. Füge sie in den System-Einstellungen für Sprachausgabe hinzu.',
+      auto: 'Auto',
+      autoA11y: (title) => `${title}: Stimme automatisch`,
+      voiceA11y: (title, name) => `${title}: Stimme ${name}`,
+      voiceFallback: (n) => `Stimme ${n}`,
+      customServiceHint: 'Aktuell liest ein externer Dienst vor. Stimme und Tempo stellst du dort ein.',
+      sample: 'Hallo, so klinge ich.',
+    }
   },
   shareGuide: {
     step1Title: '1. Tippen Sie in YouTube auf „Teilen“',
@@ -3739,7 +3753,7 @@ export const de: TranslationSchema = {
     percentReal: 'Der Prozentwert ist echt und wird alle 2 Sekunden aktualisiert.',
     showExplanationA11y: 'Erklärung anzeigen'
   },
-    subtitles: {
-        noSubtitles: 'Keine Untertitel'
-    }
+  subtitles: {
+    noSubtitles: 'Keine Untertitel'
+  }
 }

@@ -3413,6 +3413,20 @@ export const sq: TranslationSchema = {
       needLlm: 'Së pari aktivizoni dhe vendosni AI API: pa një çelës për ofruesin e zgjedhur dhe pa një model, shpjegimet nuk kanë ku të dërgojnë kërkesa.',
       description: 'Një shpjegim i shkurtër i fjalës në gjuhën e përkthimit  nën alternativat dhe në leximin me zë. Në titra dhe libra konteksti dërgohet në kërkesë: fjalia e mëparshme, aktuale dhe e ardhshme. Përgjigja është e fshehur në bazën e të dhënave.',
     },
+    localVoiceTitle: 'Zëri lokal',
+    localVoice: {
+      rateLabel: 'Shpejtësia',
+      rateA11y: (rate) => `Shpejtësia e zërit ${rate}`,
+      originalVoice: 'Zëri i origjinalit',
+      translationVoice: 'Zëri i përkthimit',
+      noVoices: 'Nuk ka zëra për këtë gjuhë në pajisje. Shtoji te cilësimet e zërit të sistemit.',
+      auto: 'Auto',
+      autoA11y: (title) => `${title}: zë automatik`,
+      voiceA11y: (title, name) => `${title}: zëri ${name}`,
+      voiceFallback: (n) => `Zëri ${n}`,
+      customServiceHint: 'Tani lexon një shërbim i jashtëm. Zëri dhe shpejtësia caktohen aty.',
+      sample: 'Përshëndetje, kështu tingëlloj unë.',
+    }
   },
   shareGuide: {
     step1Title: '1. Në YouTube prekni Share',

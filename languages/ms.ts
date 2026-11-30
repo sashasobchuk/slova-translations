@@ -3413,6 +3413,20 @@ export const ms: TranslationSchema = {
       needLlm: 'Mula-mula dayakan dan sediakan “AI API”: tanpa kunci untuk penyedia yang dipilih dan tanpa model, penjelasan tiada tempat untuk menghantar permintaan.',
       description: 'Penjelasan ringkas perkataan dalam bahasa terjemahan — di bawah alternatif dan dalam bacaan kuat. Dalam sari kata dan buku, konteks dihantar dalam permintaan: ayat sebelumnya, semasa dan seterusnya. Jawapan dicache dalam pangkalan data.',
     },
+    localVoiceTitle: 'Suara tempatan',
+    localVoice: {
+      rateLabel: 'Kelajuan',
+      rateA11y: (rate) => `Kelajuan suara ${rate}`,
+      originalVoice: 'Suara asal',
+      translationVoice: 'Suara terjemahan',
+      noVoices: 'Tiada suara untuk bahasa ini pada peranti. Tambahkannya dalam tetapan pertuturan sistem.',
+      auto: 'Auto',
+      autoA11y: (title) => `${title}: suara secara automatik`,
+      voiceA11y: (title, name) => `${title}: suara ${name}`,
+      voiceFallback: (n) => `Suara ${n}`,
+      customServiceHint: 'Perkhidmatan luaran sedang membaca sekarang. Suara dan kelajuan ditetapkan di dalamnya.',
+      sample: 'Hai, beginilah bunyi suara saya.',
+    }
   },
   shareGuide: {
     step1Title: '1. Dalam YouTube ketik “Kongsi”',

@@ -300,8 +300,8 @@ export const nl: TranslationSchema = {
       directionA11y: (direction) => `Richting woordenboek: ${direction}`,
       directionAllLanguages: 'Alle talen'
     },
-      chooseTransLang: 'Kies eerst in de instellingen de taal die je leert'
-},
+    chooseTransLang: 'Kies eerst in de instellingen de taal die je leert'
+  },
 
   statistic: {
     title: 'Token Statistieken',
@@ -574,8 +574,8 @@ export const nl: TranslationSchema = {
     offlineTranslateA11y: 'Ondertitelvertaling',
     offlineTranslateClear: 'Alle ondertitelvertalingen van deze video worden voor alle engines uit de database verwijderd. Dit kan niet ongedaan worden gemaakt.',
     offlineTranslateNote: 'De offline vertaler wordt tijdelijk ingeschakeld totdat er een automatische vertaling is.',
-      phrase: 'Zin'
-},
+    phrase: 'Zin'
+  },
   swipeUndo: {
     noLanguageSelected: 'Geen taal geselecteerd',
     undone: 'Geannuleerd',
@@ -3423,6 +3423,20 @@ export const nl: TranslationSchema = {
       needLlm: 'Schakel en configureer eerst "AI API": zonder sleutel voor gekozen provider en model, hebben uitleggen niemand om te bevragen.',
       description: 'Korte woorduitleg in doeltaal — onder alternatieven en in audio. In ondertiteling/boek gaat context mee met woord: vorige, huidige, volgende zin. Antwoord cached in DB.',
     },
+    localVoiceTitle: 'Lokale stem',
+    localVoice: {
+      rateLabel: 'Snelheid',
+      rateA11y: (rate) => `Spraaksnelheid ${rate}`,
+      originalVoice: 'Stem van het origineel',
+      translationVoice: 'Stem van de vertaling',
+      noVoices: 'Er zijn geen stemmen voor deze taal op het apparaat. Voeg ze toe in de spraakinstellingen van het systeem.',
+      auto: 'Auto',
+      autoA11y: (title) => `${title}: stem automatisch`,
+      voiceA11y: (title, name) => `${title}: stem ${name}`,
+      voiceFallback: (n) => `Stem ${n}`,
+      customServiceHint: 'Nu leest een externe service voor. Stem en snelheid stel je daar in.',
+      sample: 'Hoi, zo klink ik.',
+    }
   },
   shareGuide: {
     step1Title: '1. Tik "Delen" in YouTube',
@@ -3744,7 +3758,7 @@ export const nl: TranslationSchema = {
     percentReal: 'Het percentage is echt en wordt elke 2 seconden bijgewerkt.',
     showExplanationA11y: 'Uitleg tonen'
   },
-    subtitles: {
-        noSubtitles: 'Geen ondertitels'
-    }
+  subtitles: {
+    noSubtitles: 'Geen ondertitels'
+  }
 }

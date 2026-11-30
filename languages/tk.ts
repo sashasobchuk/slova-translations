@@ -3413,6 +3413,20 @@ export const tk: TranslationSchema = {
       needLlm: 'Ilki bilen AI API aç we gurluş: saýlanan teklipçi üçin açar bolmasa we nusga bolmasa, düşündirişleriň talabyny ibermek üçin ýeri ýokdur.',
       description: 'Sözüň gysgaça düşündirilişi terjime edilen dilde  altynça we sesli okalýan dilde. Başlyglarda we kitaplarda kontekst haýyşda iberilýär: öňki, häzirki we indiki jümle. Cevaplar maglumat bazasynda saklanýar.',
     },
+    localVoiceTitle: 'Ýerli sesi',
+    localVoice: {
+      rateLabel: 'Tizlik',
+      rateA11y: (rate) => `Sesiň tizligi ${rate}`,
+      originalVoice: 'Asyl sesi',
+      translationVoice: 'Terjime sesi',
+      noVoices: 'Enjamda bu dil üçin sesler ýok. Olary ulgamyň ses sazlamalaryndan goş.',
+      auto: 'Awto',
+      autoA11y: (title) => `${title}: ses awtomatik`,
+      voiceA11y: (title, name) => `${title}: ses ${name}`,
+      voiceFallback: (n) => `Ses ${n}`,
+      customServiceHint: 'Häzir daşarky hyzmat okaýar. Ses we tizlik şol ýerde sazlanýar.',
+      sample: 'Salam, men şeýle ses çykarýaryn.',
+    }
   },
   shareGuide: {
     step1Title: '1. YouTubede tap Share',

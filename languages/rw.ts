@@ -3413,6 +3413,20 @@ export const rw: TranslationSchema = {
       needLlm: 'Banza ushyireho kandi ushireho AI API: udafite urufunguzo rwa serivisi yatoranijwe kandi udafite imiterere, ibisobanuro nta hantu byo kohereza ibyifuzo.',
       description: 'Ibisobanuro bigufi by\'iryo jambo mu rurimi ryahinduwemo  munsi y\'amazina y\'irindi zina no mu ijwi riranguruye. Mu nsanganyamatsiko n\'ibitabo, imiterere yoherejwe mu cyifuzo: interuro yabanjirije, iy\'ubu n\'iyikurikira. Igisubizo cyashyizwe mu bubiko bw\'amakuru.',
     },
+    localVoiceTitle: 'Ijwi ryo ku gikoresho',
+    localVoice: {
+      rateLabel: 'Umuvuduko',
+      rateA11y: (rate) => `Umuvuduko w'ijwi ${rate}`,
+      originalVoice: 'Ijwi ry\'umwimerere',
+      translationVoice: 'Ijwi ry\'ubusobanuro',
+      noVoices: 'Nta majwi y\'uru rurimi ari ku gikoresho. Yongeremo mu miterere y\'imivugire ya sisitemu.',
+      auto: 'Byikora',
+      autoA11y: (title) => `${title}: ijwi ryikora`,
+      voiceA11y: (title, name) => `${title}: ijwi ${name}`,
+      voiceFallback: (n) => `Ijwi ${n}`,
+      customServiceHint: 'Ubu serivisi yo hanze ni yo isoma. Ijwi n\'umuvuduko bishyirwa muri yo.',
+      sample: 'Muraho, uku ni ko ijwi ryanjye risa.',
+    }
   },
   shareGuide: {
     step1Title: '1. Muri YouTube kanda Gusangira',

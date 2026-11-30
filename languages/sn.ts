@@ -3413,6 +3413,20 @@ export const sn: TranslationSchema = {
       needLlm: 'Kutanga gonesa uye gadzira iyo AI API: pasina kiyi yemupi akasarudzwa uye pasina modhi, tsananguro hadzina kupi kwekutumira zvikumbiro.',
       description: 'Tsanangudzo pfupi yeshoko racho mumutauro wokushandura  pasi pemamwe mashoko uye pakuverenga zvinonzwika. Muma subtitles nemabhuku mashoko akapoteredza anotumirwa muchikumbiro: mutsara wapfuura, uripo iye zvino uye unotevera. Mhinduro yacho yakachengetwa mudhatabhesi.',
     },
+    localVoiceTitle: 'Izwi riri pafoni',
+    localVoice: {
+      rateLabel: 'Kumhanya',
+      rateA11y: (rate) => `Kumhanya kwezwi ${rate}`,
+      originalVoice: 'Izwi rekutanga',
+      translationVoice: 'Izwi rekushandura',
+      noVoices: 'Hapana manzwi omutauro uyu pachishandiso chako. Awedzera mumasettings ezwi esystem.',
+      auto: 'Zvega',
+      autoA11y: (title) => `${title}: izwi razvo pachazvo`,
+      voiceA11y: (title, name) => `${title}: izwi ${name}`,
+      voiceFallback: (n) => `Izwi ${n}`,
+      customServiceHint: 'Panguva ino sevhisi yekunze ndiyo iri kuverenga. Izwi nekumhanya zvinogadziriswa imomo.',
+      sample: 'Mhoro, ndizvo zvandinonzwika.',
+    }
   },
   shareGuide: {
     step1Title: '1. Mu YouTube tinya Share',

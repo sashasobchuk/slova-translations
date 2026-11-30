@@ -302,8 +302,8 @@ export const hi: TranslationSchema = {
       directionA11y: (direction) => `शब्दकोश की दिशा: ${direction}`,
       directionAllLanguages: 'सभी भाषाएँ'
     },
-      chooseTransLang: 'पहले सेटिंग्स में वह भाषा चुनें जो आप सीख रहे हैं'
-},
+    chooseTransLang: 'पहले सेटिंग्स में वह भाषा चुनें जो आप सीख रहे हैं'
+  },
   statistic: {
     title: 'शब्द आँकड़े',
     filters: {
@@ -571,8 +571,8 @@ export const hi: TranslationSchema = {
     offlineTranslateA11y: 'उपशीर्षक अनुवाद',
     offlineTranslateClear: 'इस वीडियो के सभी उपशीर्षक अनुवाद सभी इंजनों के लिए डेटाबेस से हटा दिए जाएँगे। इसे पूर्ववत नहीं किया जा सकता।',
     offlineTranslateNote: 'स्वचालित अनुवाद उपलब्ध होने तक अस्थायी रूप से ऑफ़लाइन अनुवादक चालू कर रहा हूँ।',
-      phrase: 'वाक्यांश'
-},
+    phrase: 'वाक्यांश'
+  },
   swipeUndo: {
     noLanguageSelected: 'कोई भाषा चयनित नहीं है',
     undone: 'रद्द किया गया',
@@ -3421,6 +3421,20 @@ export const hi: TranslationSchema = {
       needLlm: 'पहले «AI API» चालू और कॉन्फ़िगर करें: चुने गए प्रदाता के लिए कुंजी और मॉडल के बिना व्याख्या के लिए कहीं भी अनुरोध नहीं भेजा जा सकता।',
       description: 'अनुवाद की भाषा में शब्द की संक्षिप्त व्याख्या — विकल्पों के नीचे और वॉइस-ओवर में। सबटाइटल और किताब में अनुरोध के साथ संदर्भ जाता है: पिछला, वर्तमान और अगला वाक्य। उत्तर डेटाबेस में कैश किया जाता है।',
     },
+    localVoiceTitle: 'स्थानीय आवाज़',
+    localVoice: {
+      rateLabel: 'गति',
+      rateA11y: (rate) => `आवाज़ की गति ${rate}`,
+      originalVoice: 'मूल की आवाज़',
+      translationVoice: 'अनुवाद की आवाज़',
+      noVoices: 'इस भाषा के लिए डिवाइस पर कोई आवाज़ नहीं है। उन्हें सिस्टम की स्पीच सेटिंग्स में जोड़ो।',
+      auto: 'ऑटो',
+      autoA11y: (title) => `${title}: आवाज़ अपने आप`,
+      voiceA11y: (title, name) => `${title}: आवाज़ ${name}`,
+      voiceFallback: (n) => `आवाज़ ${n}`,
+      customServiceHint: 'अभी बाहरी सेवा बोल रही है। आवाज़ और गति उसी में सेट होती हैं।',
+      sample: 'नमस्ते, मैं ऐसे सुनाई देता हूँ।',
+    }
   },
   shareGuide: {
     step1Title: '1. YouTube में «शेयर करें» पर टैप करें',
@@ -3742,7 +3756,7 @@ export const hi: TranslationSchema = {
     percentReal: 'प्रतिशत असली है और हर 2 सेकंड में अपडेट होता है।',
     showExplanationA11y: 'व्याख्या दिखाएँ'
   },
-    subtitles: {
-        noSubtitles: 'कोई उपशीर्षक नहीं'
-    }
+  subtitles: {
+    noSubtitles: 'कोई उपशीर्षक नहीं'
+  }
 }

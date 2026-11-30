@@ -296,8 +296,8 @@ export const jv: TranslationSchema = {
       directionA11y: (direction) => `Arah kamus: ${direction}`,
       directionAllLanguages: 'Kabeh basa'
     },
-      chooseTransLang: 'Pilih disik basa sing sampeyan sinau ing setelan'
-},
+    chooseTransLang: 'Pilih disik basa sing sampeyan sinau ing setelan'
+  },
   statistic: {
     title: 'Statistik Tembung',
     filters: {
@@ -565,8 +565,8 @@ export const jv: TranslationSchema = {
     offlineTranslateA11y: 'Terjemahan subtitel',
     offlineTranslateClear: 'Kabèh terjemahan subtitel video iki bakal dibusak saka basis data, kanggo kabèh mesin. Tumindak iki ora bisa dibatalake.',
     offlineTranslateNote: 'Sauntara nguripake penerjemah offline nganti terjemahan otomatis kasedhiya.',
-      phrase: 'Frasa'
-},
+    phrase: 'Frasa'
+  },
   swipeUndo: {
     noLanguageSelected: 'Ora ana basa sing dipilih',
     undone: 'Dibatalake',
@@ -3413,6 +3413,20 @@ export const jv: TranslationSchema = {
       needLlm: 'Pisanan aktifake lan setel «AI API»: tanpa kunci kanggo penyedia sing dipilih lan tanpa model, penjelasan ora bisa dijaluk menyang ngendi wae.',
       description: 'Penjelasan singkat tembung ing basa terjemahan — ing ngisor alternatif lan ing sulih swara. Ing subjudul lan buku, panyuwunan nggawa konteks: ukara sadurunge, saiki lan sabanjure. Wangsulan disimpen ing cache database.',
     },
+    localVoiceTitle: 'Swara lokal',
+    localVoice: {
+      rateLabel: 'Kacepetan',
+      rateA11y: (rate) => `Kacepetan swara ${rate}`,
+      originalVoice: 'Swara asli',
+      translationVoice: 'Swara terjemahan',
+      noVoices: 'Ora ana swara kanggo basa iki ing piranti. Tambahna ing setelan wicara sistem.',
+      auto: 'Otomatis',
+      autoA11y: (title) => `${title}: swara otomatis`,
+      voiceA11y: (title, name) => `${title}: swara ${name}`,
+      voiceFallback: (n) => `Swara ${n}`,
+      customServiceHint: 'Saiki layanan njaba sing maca. Swara lan kacepetan disetel ing kana.',
+      sample: 'Halo, ngene swaraku.',
+    }
   },
   shareGuide: {
     step1Title: '1. Ing YouTube tuthuk «Parani»',
@@ -3734,7 +3748,7 @@ export const jv: TranslationSchema = {
     percentReal: 'Persentase iki nyata lan dianyari saben 2 detik.',
     showExplanationA11y: 'Tampilake panjelasan'
   },
-    subtitles: {
-        noSubtitles: 'Ora ana subtitle'
-    }
+  subtitles: {
+    noSubtitles: 'Ora ana subtitle'
+  }
 }

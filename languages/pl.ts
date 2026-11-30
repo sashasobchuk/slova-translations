@@ -300,8 +300,8 @@ export const pl: TranslationSchema = {
       directionA11y: (direction) => `Kierunek słownika: ${direction}`,
       directionAllLanguages: 'Wszystkie języki'
     },
-      chooseTransLang: 'Najpierw wybierz w ustawieniach język, którego się uczysz'
-},
+    chooseTransLang: 'Najpierw wybierz w ustawieniach język, którego się uczysz'
+  },
 
   statistic: {
     title: 'Statystyki tokenów',
@@ -574,8 +574,8 @@ export const pl: TranslationSchema = {
     offlineTranslateA11y: 'Tłumaczenie napisów',
     offlineTranslateClear: 'Wszystkie tłumaczenia napisów tego filmu zostaną usunięte z bazy danych dla wszystkich silników. Tej operacji nie można cofnąć.',
     offlineTranslateNote: 'Tymczasowo włączam tłumacza offline, dopóki nie będzie automatycznego tłumaczenia.',
-      phrase: 'Fraza'
-},
+    phrase: 'Fraza'
+  },
   swipeUndo: {
     noLanguageSelected: 'Nie wybrano języka',
     undone: 'Anulowano',
@@ -3422,6 +3422,20 @@ export const pl: TranslationSchema = {
       needLlm: 'Najpierw włącz i skonfiguruj „AI API”: bez klucza dla wybranego dostawcy i bez modelu wyjaśnienia nie mają kogo zapytać.',
       description: 'Krótkie wyjaśnienie słowa w języku tłumaczenia pod wariantami i podczas czytania na głos. W napisach i książce do zapytania trafia kontekst: poprzednie, bieżące i następne zdanie. Odpowiedź jest zapisywana w bazie.',
     },
+    localVoiceTitle: 'Głos lokalny',
+    localVoice: {
+      rateLabel: 'Szybkość',
+      rateA11y: (rate) => `Szybkość czytania ${rate}`,
+      originalVoice: 'Głos oryginału',
+      translationVoice: 'Głos tłumaczenia',
+      noVoices: 'Na urządzeniu nie ma głosów dla tego języka. Dodaj je w systemowych ustawieniach mowy.',
+      auto: 'Auto',
+      autoA11y: (title) => `${title}: głos automatycznie`,
+      voiceA11y: (title, name) => `${title}: głos ${name}`,
+      voiceFallback: (n) => `Głos ${n}`,
+      customServiceHint: 'Teraz czyta usługa zewnętrzna. Głos i szybkość ustawisz w niej.',
+      sample: 'Cześć, tak brzmię.',
+    }
   },
   shareGuide: {
     step1Title: '1. W YouTube kliknij „Udostępnij”',
@@ -3743,7 +3757,7 @@ export const pl: TranslationSchema = {
     percentReal: 'Procent jest prawdziwy i odświeża się co 2 sekundy.',
     showExplanationA11y: 'Pokaż wyjaśnienie'
   },
-    subtitles: {
-        noSubtitles: 'Brak napisów'
-    }
+  subtitles: {
+    noSubtitles: 'Brak napisów'
+  }
 }

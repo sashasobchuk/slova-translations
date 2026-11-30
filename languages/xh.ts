@@ -3413,6 +3413,20 @@ export const xh: TranslationSchema = {
       needLlm: 'Kuqala vumela kwaye usete i AI API: ngaphandle kwesitshixo somboneleli okhethiweyo kwaye ngaphandle kwemodeli, inkcazo ayinayo indawo yokuthumela izicelo.',
       description: 'Inkcazo emfutshane yegama elikuloo lwimi liguqulelweyo  phantsi kweendlela ezizezinye nokufundwa ngokuvakalayo. Kwimibhalo engezantsi neencwadi umongo uthunyelwa kwisicelo: isivakalisi sangaphambili, sangoku nesilandelayo. Impendulo igcinwe kwindawo yogcino-lwazi.',
     },
+    localVoiceTitle: 'Ilizwi lasekhaya',
+    localVoice: {
+      rateLabel: 'Isantya',
+      rateA11y: (rate) => `Isantya selizwi ${rate}`,
+      originalVoice: 'Ilizwi lokuqala',
+      translationVoice: 'Ilizwi lenguqulelo',
+      noVoices: 'Akukho mazwi alolu lwimi kwisixhobo sakho.Wongeze kuseto lwelizwi lenkqubo.',
+      auto: 'Ngokuzenzekelayo',
+      autoA11y: (title) => `${title}: ilizwi ngokuzenzekelayo`,
+      voiceA11y: (title, name) => `${title}: ilizwi ${name}`,
+      voiceFallback: (n) => `Ilizwi ${n}`,
+      customServiceHint: 'Ngoku inkonzo yangaphandle iyafunda. Ilizwi nesantya zibekwa kuyo.',
+      sample: 'Molo, nantsi indlela endivakala ngayo.',
+    }
   },
   shareGuide: {
     step1Title: '1. Kwi YouTube nqakraza Yabelana',

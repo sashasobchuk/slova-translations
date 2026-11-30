@@ -296,8 +296,8 @@ export const no: TranslationSchema = {
       directionA11y: (direction) => `Ordbokretning: ${direction}`,
       directionAllLanguages: 'Alle språk'
     },
-      chooseTransLang: 'Velg først språket du lærer i innstillingene'
-},
+    chooseTransLang: 'Velg først språket du lærer i innstillingene'
+  },
   statistic: {
     title: 'Tokenstatistikk',
     filters: {
@@ -565,8 +565,8 @@ export const no: TranslationSchema = {
     offlineTranslateA11y: 'Oversettelse av undertekster',
     offlineTranslateClear: 'Alle oversettelser av undertekster for denne videoen slettes fra databasen, for alle motorer. Dette kan ikke angres.',
     offlineTranslateNote: 'Slår midlertidig på frakoblet oversetter til automatisk oversettelse er tilgjengelig.',
-      phrase: 'Frase'
-},
+    phrase: 'Frase'
+  },
   swipeUndo: {
     noLanguageSelected: 'Ingen språk valgt',
     undone: 'Avbrutt',
@@ -3413,6 +3413,20 @@ export const no: TranslationSchema = {
       needLlm: 'Aktiver og konfigurer «AI API» først: uten nøkkel for den valgte leverandøren og modell kan ikke forklaringer forespørres.',
       description: 'Kort forklaring av ordet på oversettelsesspråket — under alternativer og ved opplesing. I undertekster og bøker sendes kontekst: forrige, nåværende og neste setning. Svaret mellomlagres i databasen.',
     },
+    localVoiceTitle: 'Lokal stemme',
+    localVoice: {
+      rateLabel: 'Hastighet',
+      rateA11y: (rate) => `Talehastighet ${rate}`,
+      originalVoice: 'Stemme til originalen',
+      translationVoice: 'Stemme til oversettelsen',
+      noVoices: 'Det finnes ingen stemmer for dette språket på enheten. Legg dem til i systemets taleinnstillinger.',
+      auto: 'Auto',
+      autoA11y: (title) => `${title}: stemme automatisk`,
+      voiceA11y: (title, name) => `${title}: stemme ${name}`,
+      voiceFallback: (n) => `Stemme ${n}`,
+      customServiceHint: 'Nå leser en ekstern tjeneste opp. Stemme og hastighet stiller du inn der.',
+      sample: 'Hei, slik høres jeg ut.',
+    }
   },
   shareGuide: {
     step1Title: '1. I YouTube trykker du på «Del»',
@@ -3734,7 +3748,7 @@ export const no: TranslationSchema = {
     percentReal: 'Prosenten er ekte og oppdateres hvert 2. sekund.',
     showExplanationA11y: 'Vis forklaring'
   },
-    subtitles: {
-        noSubtitles: 'Ingen undertekster'
-    }
+  subtitles: {
+    noSubtitles: 'Ingen undertekster'
+  }
 }

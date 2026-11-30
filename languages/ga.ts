@@ -3413,6 +3413,20 @@ export const ga: TranslationSchema = {
       needLlm: 'Ar dtús lig agus socraigh an AI API: gan eochair don soláthraí roghnaithe agus gan samhail, ní bheidh áit ag míniúcháin chun iarratais a sheoladh.',
       description: 'Míniú gairid ar an bhfocal sa teanga aistriúcháin  faoi na roghanna eile agus sa léitheoireacht. I bhfo-teidil agus i leabhair seoltar an comhthéacs sa iarraidh: an abairt roimhe seo, an abairt reatha agus an abairt eile. Tá an freagra clúdaithe sa bhunachar sonraí.',
     },
+    localVoiceTitle: 'Guth áitiúil',
+    localVoice: {
+      rateLabel: 'Luas',
+      rateA11y: (rate) => `Luas an ghutha ${rate}`,
+      originalVoice: 'Guth an bhunaidh',
+      translationVoice: 'Guth an aistriúcháin',
+      noVoices: 'Níl aon guthanna ar an ngléas don teanga seo. Cuir leo iad i socruithe cainte an chórais.',
+      auto: 'Uath',
+      autoA11y: (title) => `${title}: guth go huathoibríoch`,
+      voiceA11y: (title, name) => `${title}: guth ${name}`,
+      voiceFallback: (n) => `Guth ${n}`,
+      customServiceHint: 'Tá seirbhís sheachtrach ag labhairt anois. Socraítear an guth agus an luas inti.',
+      sample: 'Haigh, seo mar a chloisim.',
+    }
   },
   shareGuide: {
     step1Title: '1. I YouTube cliceáil ar Share',

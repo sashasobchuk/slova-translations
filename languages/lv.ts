@@ -3413,6 +3413,20 @@ export const lv: TranslationSchema = {
       needLlm: 'Vispirms aktivizējiet un konfigurējiet AI API: bez izvēlētā pakalpojuma sniedzēja atslēgas un bez modeļa skaidrojumiem nav kur nosūtīt pieprasījumus.',
       description: 'Vārda īss skaidrojums tulkojuma valodā  zem alternatīvām un lasot skaļi. Subtitros un grāmatās konteksts tiek nosūtīts pieprasījumā: iepriekšējais, pašreizējais un nākamais teikums. Atbilde ir saglabāta datubāzē.',
     },
+    localVoiceTitle: 'Vietējā balss',
+    localVoice: {
+      rateLabel: 'Ātrums',
+      rateA11y: (rate) => `Balss ātrums ${rate}`,
+      originalVoice: 'Oriģināla balss',
+      translationVoice: 'Tulkojuma balss',
+      noVoices: 'Ierīcē nav šīs valodas balsu. Pievieno tās sistēmas runas iestatījumos.',
+      auto: 'Auto',
+      autoA11y: (title) => `${title}: balss automātiski`,
+      voiceA11y: (title, name) => `${title}: balss ${name}`,
+      voiceFallback: (n) => `Balss ${n}`,
+      customServiceHint: 'Pašlaik skaļi lasa ārējs pakalpojums. Balss un ātrums tiek iestatīti tajā.',
+      sample: 'Sveiki, šādi es skanu.',
+    }
   },
   shareGuide: {
     step1Title: '1. YouTube noklikšķiniet uz  Dalīties',

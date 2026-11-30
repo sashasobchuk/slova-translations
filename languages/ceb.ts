@@ -3413,6 +3413,20 @@ export const ceb: TranslationSchema = {
       needLlm: 'Una pag-abli ug pag-set up sa AI API: nga walay yawi alang sa gipili nga tighatag ug walay modelo, ang mga pagpatin-aw walay dapit nga ipadala ang mga hangyo.',
       description: 'Usa ka mubo nga pagpatin-aw sa pulong diha sa pinulongang gihubad  ilalom sa mga alternatibo ug diha sa pagbasa-sa-tingog. Sa mga subtitulo ug mga libro ang konteksto ipadala diha sa hangyo: ang nangaging, kasamtangang, ug sunod nga pulong. Ang tubag gitipigan diha sa database.',
     },
+    localVoiceTitle: 'Lokal nga tingog',
+    localVoice: {
+      rateLabel: 'Katulin',
+      rateA11y: (rate) => `Katulin sa pagbasa ${rate}`,
+      originalVoice: 'Tingog sa orihinal',
+      translationVoice: 'Tingog sa hubad',
+      noVoices: 'Walay mga tingog alang niini nga pinulongan sa device. Idugang sila sa system voice settings.',
+      auto: 'Awto',
+      autoA11y: (title) => `${title}: awtomatik ang tingog`,
+      voiceA11y: (title, name) => `${title}: tingog ${name}`,
+      voiceFallback: (n) => `Tingog ${n}`,
+      customServiceHint: 'Karon eksternal nga serbisyo ang nagbasa. Didto i-set ang tingog ug katulin.',
+      sample: 'Kumusta, ingon ni ang akong tingog.',
+    }
   },
   shareGuide: {
     step1Title: '1. Sa YouTube tap Share',

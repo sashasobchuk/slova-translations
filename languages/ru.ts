@@ -296,8 +296,8 @@ export const ru: TranslationSchema = {
       directionA11y: (direction) => `Направление словаря: ${direction}`,
       directionAllLanguages: 'Все языки'
     },
-      chooseTransLang: 'Сначала выберите в настройках язык, который вы изучаете'
-},
+    chooseTransLang: 'Сначала выберите в настройках язык, который вы изучаете'
+  },
 
   statistic: {
     title: 'Статистика токенов',
@@ -570,8 +570,8 @@ export const ru: TranslationSchema = {
     offlineTranslateA11y: 'Перевод субтитров',
     offlineTranslateClear: 'Все переводы субтитров этого видео будут удалены из базы, для всех движков. Это действие нельзя отменить.',
     offlineTranslateNote: 'Временно включаю офлайн-переводчик, пока нет автоматического перевода.',
-      phrase: 'Фраза'
-},
+    phrase: 'Фраза'
+  },
   swipeUndo: {
     noLanguageSelected: 'Язык не выбран',
     undone: 'Отменено',
@@ -3419,6 +3419,20 @@ export const ru: TranslationSchema = {
       needLlm: 'Сначала включите и настройте «AI API»: откуда брать разбор для выбранного провайдера без ключа и модели непонятно.',
       description: 'Краткое разжевывание слова на языке перевода — под вариантами и в озвучке. В субтитрах и книге к запросу уходит контекст. Ответ кэшируется в базе данных.',
     },
+    localVoiceTitle: 'Локальная озвучка',
+    localVoice: {
+      rateLabel: 'Скорость',
+      rateA11y: (rate) => `Скорость озвучки ${rate}`,
+      originalVoice: 'Голос оригинала',
+      translationVoice: 'Голос перевода',
+      noVoices: 'Голосов для этого языка на устройстве нет. Добавь их в системных настройках озвучки.',
+      auto: 'Авто',
+      autoA11y: (title) => `${title}: голос автоматически`,
+      voiceA11y: (title, name) => `${title}: голос ${name}`,
+      voiceFallback: (n) => `Голос ${n}`,
+      customServiceHint: 'Сейчас озвучивает внешний сервис. Голос и скорость настраиваются в нём.',
+      sample: 'Привет, вот так я звучу.',
+    }
   },
   shareGuide: {
     step1Title: '1. Нажмите «Поделиться» в YouTube',
@@ -3740,7 +3754,7 @@ export const ru: TranslationSchema = {
     percentReal: 'Процент настоящий и обновляется каждые 2 секунды.',
     showExplanationA11y: 'Показать пояснение'
   },
-    subtitles: {
-        noSubtitles: 'Нет субтитров'
-    }
+  subtitles: {
+    noSubtitles: 'Нет субтитров'
+  }
 }

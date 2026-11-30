@@ -296,8 +296,8 @@ export const yo: TranslationSchema = {
       directionA11y: (direction) => `Ọ̀nà ìwé-tumọ̀: ${direction}`,
       directionAllLanguages: 'Gbogbo èdè'
     },
-      chooseTransLang: 'Kọ́kọ́ yan èdè tí o ń kọ́ nínú ètò'
-},
+    chooseTransLang: 'Kọ́kọ́ yan èdè tí o ń kọ́ nínú ètò'
+  },
   statistic: {
     title: 'Ìṣirò Ọ̀rọ̀',
     filters: {
@@ -565,8 +565,8 @@ export const yo: TranslationSchema = {
     offlineTranslateA11y: 'Ìtúmọ̀ àkọlé ìsàlẹ̀',
     offlineTranslateClear: 'Gbogbo ìtúmọ̀ àkọlé ìsàlẹ̀ fídíò yìí ni a ó pa rẹ́ kúrò nínú ibi ìpamọ́ dátà, fún gbogbo ẹ̀rọ. A kò lè yí èyí padà.',
     offlineTranslateNote: 'Mo ń tan atúmọ̀ àìsí-íntánẹ́ẹ̀tì fún ìgbà díẹ̀ títí ìtúmọ̀ aládàáṣe yóò fi wà.',
-      phrase: 'Gbólóhùn'
-},
+    phrase: 'Gbólóhùn'
+  },
   swipeUndo: {
     noLanguageSelected: 'Kò sí èdè tí a yàn',
     undone: 'A ti fagilé',
@@ -3414,6 +3414,20 @@ export const yo: TranslationSchema = {
       needLlm: 'Kọ́kọ́ tàn kí o sì ṣètò «AI API»: láìní kọ́kọ́rọ́ fún olùpèsè tí o yàn àti láìní àwòṣe, àlàyé kò mọ ibi tí yóò ti béèrè.',
       description: 'Àlàyé kúkúrú nípa ọ̀rọ̀ ní èdè ìtumọ̀ — lábẹ́ àwọn àṣàyàn àti nínú ìpè-èdè. Nínú àkọlé àti ìwé, a ń fi àyíká kún ìbéèrè náà: gbolohun tó ṣáájú, gbolohun lọ́wọ́lọ́wọ́, àti gbolohun tó kàn. A ń fi ìáhùn pamọ́ sínú ibi ìpamọ́ data.',
     },
+    localVoiceTitle: 'Ohùn inú ẹ̀rọ',
+    localVoice: {
+      rateLabel: 'Ìyára',
+      rateA11y: (rate) => `Ìyára ohùn ${rate}`,
+      originalVoice: 'Ohùn àtilẹ̀wá',
+      translationVoice: 'Ohùn ìtumọ̀',
+      noVoices: 'Kò sí ohùn fún èdè yìí lórí ẹ̀rọ rẹ. Fi wọ́n kún nínú ètò ohùn ẹ̀rọ.',
+      auto: 'Láìfọwọ́yí',
+      autoA11y: (title) => `${title}: ohùn láìfọwọ́yí`,
+      voiceA11y: (title, name) => `${title}: ohùn ${name}`,
+      voiceFallback: (n) => `Ohùn ${n}`,
+      customServiceHint: 'Iṣẹ́ òde ló ń kàwé báyìí. Inú rẹ̀ ni a ti ṣètò ohùn àti ìyára.',
+      sample: 'Pẹlẹ o, bí ohùn mi ṣe rí nìyí.',
+    }
   },
   shareGuide: {
     step1Title: '1. Lórí YouTube, tẹ «Pínpín»',
@@ -3735,7 +3749,7 @@ export const yo: TranslationSchema = {
     percentReal: 'Ìpín-ọgọ́rùn-ún náà jẹ́ òótọ́ ó sì ń yí padà ní gbogbo ìṣẹ́jú-àáyá 2.',
     showExplanationA11y: 'Fi àlàyé hàn'
   },
-    subtitles: {
-        noSubtitles: 'Kò sí àkọlé'
-    }
+  subtitles: {
+    noSubtitles: 'Kò sí àkọlé'
+  }
 }

@@ -3413,6 +3413,20 @@ export const ht: TranslationSchema = {
       needLlm: 'Premyèman pèmèt ak mete kanpe AI API: san yon kle pou founisè a chwazi ak san yon modèl, eksplikasyon pa gen okenn kote yo voye demann.',
       description: 'Yon ti eksplikasyon sou mo a nan lang tradiksyon an  anba altènativ yo ak nan lekti an vwa. Nan sous-titres ak liv kontèks la voye nan demann lan: fraz anvan an, aktyèl la ak pwochen an. Repons lan cache nan baz done a.',
     },
+    localVoiceTitle: 'Vwa lokal',
+    localVoice: {
+      rateLabel: 'Vitès',
+      rateA11y: (rate) => `Vitès vwa a ${rate}`,
+      originalVoice: 'Vwa orijinal la',
+      translationVoice: 'Vwa tradiksyon an',
+      noVoices: 'Pa gen vwa pou lang sa a sou aparèy la. Ajoute yo nan paramèt vwa sistèm lan.',
+      auto: 'Oto',
+      autoA11y: (title) => `${title}: vwa otomatik`,
+      voiceA11y: (title, name) => `${title}: vwa ${name}`,
+      voiceFallback: (n) => `Vwa ${n}`,
+      customServiceHint: 'Se yon sèvis ekstèn k ap li kounye a. Seladan l w ap regle vwa a ak vitès la.',
+      sample: 'Bonjou, men kijan m son.',
+    }
   },
   shareGuide: {
     step1Title: '1. Nan YouTube klike sou  Pataje',

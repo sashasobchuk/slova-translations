@@ -3413,6 +3413,20 @@ export const gd: TranslationSchema = {
       needLlm: 'An toiseach cuir an gnìomh agus rèiteachadh an AI API: às aonais iuchair airson an solaraiche a chaidh a thaghadh agus às aonais modail, chan eil àite aig mìneachaidhean airson iarrtasan a chuir.',
       description: 'Mìneachadh goirid air an fhacal anns an cànan eadar-theangachaidh  fo na roghainnean eile agus anns an leughadh gu h-àrd. Ann an fo-thiotalan agus leabhraichean thèid an co-theacsa a chuir san iarrtas: an abairt roimhe, an abairt a th \'ann an-dràsta agus an ath abairt. Tha am freagairt air a stòradh san stòr-dàta.',
     },
+    localVoiceTitle: 'Guth ionadail',
+    localVoice: {
+      rateLabel: 'Astar',
+      rateA11y: (rate) => `Astar a’ghutha ${rate}`,
+      originalVoice: 'Guth an tùis',
+      translationVoice: 'Guth an eadar-theangachaidh',
+      noVoices: 'Chan eil guthan aig an uidheam airson na cànain seo. Cuir ris iad ann an roghainnean cainnt an t-siostaim.',
+      auto: 'Fèin-obrachail',
+      autoA11y: (title) => `${title}: guth gu fèin-obrachail`,
+      voiceA11y: (title, name) => `${title}: guth ${name}`,
+      voiceFallback: (n) => `Guth ${n}`,
+      customServiceHint: 'Tha seirbheis on taobh a-muigh a’ bruidhinn an-dràsta. Tha an guth agus an astar air an suidheachadh innte.',
+      sample: 'Halò, seo mar a tha mi a’ fuaimneachadh.',
+    }
   },
   shareGuide: {
     step1Title: '1. Ann an YouTube tap Share',

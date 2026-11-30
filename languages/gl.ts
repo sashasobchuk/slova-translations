@@ -3413,6 +3413,20 @@ export const gl: TranslationSchema = {
       needLlm: 'Primeiro habilitar e configurar a AI API: sen unha clave para o provedor elixido e sen un modelo, as explicacións non teñen onde enviar solicitudes.',
       description: 'Unha breve explicación da palabra na lingua de tradución  baixo as alternativas e na lectura en voz alta. En subtítulos e libros o contexto envíase na solicitude: a frase anterior, actual e seguinte. A resposta está almacenada na base de datos.',
     },
+    localVoiceTitle: 'Voz local',
+    localVoice: {
+      rateLabel: 'Velocidade',
+      rateA11y: (rate) => `Velocidade da voz ${rate}`,
+      originalVoice: 'Voz do orixinal',
+      translationVoice: 'Voz da tradución',
+      noVoices: 'Non hai voces para este idioma no dispositivo. Engádeas nos axustes de voz do sistema.',
+      auto: 'Auto',
+      autoA11y: (title) => `${title}: voz automática`,
+      voiceA11y: (title, name) => `${title}: voz ${name}`,
+      voiceFallback: (n) => `Voz ${n}`,
+      customServiceHint: 'Agora le un servizo externo. A voz e a velocidade axústanse nel.',
+      sample: 'Ola, así soo eu.',
+    }
   },
   shareGuide: {
     step1Title: '1. En YouTube toque en Compartir',

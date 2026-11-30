@@ -300,8 +300,8 @@ export const fil: TranslationSchema = {
       directionA11y: (direction) => `Dictionary direction: ${direction}`,
       directionAllLanguages: 'Lahat ng wika'
     },
-      chooseTransLang: 'Piliin muna sa mga setting ang wikang iyong pinag-aaralan'
-},
+    chooseTransLang: 'Piliin muna sa mga setting ang wikang iyong pinag-aaralan'
+  },
 
   statistic: {
     title: 'Mga Istatistika ng Token',
@@ -574,8 +574,8 @@ export const fil: TranslationSchema = {
     offlineTranslateA11y: 'Pagsasalin ng subtitle',
     offlineTranslateClear: 'Mabubura sa database ang lahat ng salin ng subtitle ng video na ito, para sa lahat ng engine. Hindi na ito maaaring bawiin.',
     offlineTranslateNote: 'Pansamantalang binubuksan ang offline na tagasalin habang wala pang awtomatikong salin.',
-      phrase: 'Parirala'
-},
+    phrase: 'Parirala'
+  },
   swipeUndo: {
     noLanguageSelected: 'Walang napiling wika',
     undone: 'Nakansela',
@@ -3423,6 +3423,20 @@ export const fil: TranslationSchema = {
       needLlm: 'Enable and configure "AI API" first: without key for selected provider and model, explanations have nowhere to query.',
       description: 'Brief word explanation in target language — under alternatives and in audio. In subtitles/book, request includes context: prev, current, next sentence. Response cached in DB.',
     },
+    localVoiceTitle: 'Lokal na boses',
+    localVoice: {
+      rateLabel: 'Bilis',
+      rateA11y: (rate) => `Bilis ng pagbasa ${rate}`,
+      originalVoice: 'Boses ng orihinal',
+      translationVoice: 'Boses ng salin',
+      noVoices: 'Walang mga boses para sa wikang ito sa device. Idagdag ang mga ito sa system speech settings.',
+      auto: 'Auto',
+      autoA11y: (title) => `${title}: awtomatiko ang boses`,
+      voiceA11y: (title, name) => `${title}: boses na ${name}`,
+      voiceFallback: (n) => `Boses ${n}`,
+      customServiceHint: 'Panlabas na serbisyo ang nagbabasa ngayon. Doon itinatakda ang boses at bilis.',
+      sample: 'Kumusta, ganito ang boses ko.',
+    }
   },
   shareGuide: {
     step1Title: '1. Tap "Share" in YouTube',
@@ -3744,7 +3758,7 @@ export const fil: TranslationSchema = {
     percentReal: 'Totoo ang porsiyento at nag-a-update tuwing 2 segundo.',
     showExplanationA11y: 'Ipakita ang paliwanag'
   },
-    subtitles: {
-        noSubtitles: 'Walang subtitle'
-    }
+  subtitles: {
+    noSubtitles: 'Walang subtitle'
+  }
 }

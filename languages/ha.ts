@@ -296,8 +296,8 @@ export const ha: TranslationSchema = {
       directionA11y: (direction) => `Alkiblar kamus: ${direction}`,
       directionAllLanguages: 'Dukkan harsuna'
     },
-      chooseTransLang: 'Da farko zaɓi harshen da kake koya a cikin saituna'
-},
+    chooseTransLang: 'Da farko zaɓi harshen da kake koya a cikin saituna'
+  },
   statistic: {
     title: 'Kididdigar Kalmomi',
     filters: {
@@ -565,8 +565,8 @@ export const ha: TranslationSchema = {
     offlineTranslateA11y: 'Fassarar rubutun ƙasa',
     offlineTranslateClear: 'Za a goge duk fassarorin rubutun ƙasa na wannan bidiyon daga rumbun bayanai, ga dukkan injuna. Ba za a iya mayar da wannan ba.',
     offlineTranslateNote: 'Ana kunna mai fassara ba tare da intanet ba na ɗan lokaci har sai fassarar atomatik ta samu.',
-      phrase: 'Jimla'
-},
+    phrase: 'Jimla'
+  },
   swipeUndo: {
     noLanguageSelected: 'Ba a zaɓi harshe ba',
     undone: 'An soke',
@@ -3415,6 +3415,20 @@ export const ha: TranslationSchema = {
       needLlm: 'Da farko kunna kuma saita «AI API»: ba tare da maɓalli na mai bayarwa da aka zaɓa ba kuma ba tare da samfuri ba, bayani ba shi da inda zai nemi amsa.',
       description: 'Gajeren bayanin kalma a harshen fassara — ƙarƙashin madadin da a murya. A jumloli da littafi, buƙatar tana ɗauke da mahallin: jumla da ta gabata, ta yanzu da ta gaba. Amsa tana adanawa a bayanai.',
     },
+    localVoiceTitle: 'Muryar na’ura',
+    localVoice: {
+      rateLabel: 'Gudu',
+      rateA11y: (rate) => `Gudun murya ${rate}`,
+      originalVoice: 'Muryar asali',
+      translationVoice: 'Muryar fassara',
+      noVoices: 'Babu murya a na’urar don wannan harshe. Ƙara su a saitunan murya na tsarin.',
+      auto: 'Kai tsaye',
+      autoA11y: (title) => `${title}: murya kai tsaye`,
+      voiceA11y: (title, name) => `${title}: murya ${name}`,
+      voiceFallback: (n) => `Murya ${n}`,
+      customServiceHint: 'Wani sabis na waje ne yake karantawa yanzu. Ana saita murya da gudu a cikinsa.',
+      sample: 'Sannu, haka nake sautawa.',
+    }
   },
   shareGuide: {
     step1Title: '1. A YouTube taɓa «Raba»',
@@ -3736,7 +3750,7 @@ export const ha: TranslationSchema = {
     percentReal: 'Kashin na gaskiya ne kuma yana sabuntawa kowane daƙiƙa 2.',
     showExplanationA11y: 'Nuna bayani'
   },
-    subtitles: {
-        noSubtitles: 'Babu rubutun fassara'
-    }
+  subtitles: {
+    noSubtitles: 'Babu rubutun fassara'
+  }
 }

@@ -300,8 +300,8 @@ export const tr: TranslationSchema = {
       directionA11y: (direction) => `Sözlük yönü: ${direction}`,
       directionAllLanguages: 'Tüm diller'
     },
-      chooseTransLang: 'Önce ayarlardan öğrendiğiniz dili seçin'
-},
+    chooseTransLang: 'Önce ayarlardan öğrendiğiniz dili seçin'
+  },
 
   statistic: {
     title: 'Token İstatistikleri',
@@ -574,8 +574,8 @@ export const tr: TranslationSchema = {
     offlineTranslateA11y: 'Altyazı çevirisi',
     offlineTranslateClear: 'Bu videonun tüm altyazı çevirileri, tüm motorlar için veritabanından silinecek. Bu işlem geri alınamaz.',
     offlineTranslateNote: 'Otomatik çeviri gelene kadar çevrimdışı çevirmen geçici olarak açılıyor.',
-      phrase: 'İfade'
-},
+    phrase: 'İfade'
+  },
   swipeUndo: {
     noLanguageSelected: 'Dil seçilmedi',
     undone: 'İptal edildi',
@@ -3423,6 +3423,20 @@ export const tr: TranslationSchema = {
       needLlm: 'Önce «AI API»ı açın ve ayarlayın: seçili sağlayıcıya uygun anahtar ve model olmadan açıklama istenecek bir yer olmaz.',
       description: 'Çeviri dilinde kısa kelime açıklaması — alternatiflerin altında ve seslendirmede. Altyazılarda ve kitapta isteğe bağlam da dahil edilir: önceki, mevcut ve sonraki cümle. Yanıt veritabanında önbelleğe alınır.',
     },
+    localVoiceTitle: 'Yerel seslendirme',
+    localVoice: {
+      rateLabel: 'Hız',
+      rateA11y: (rate) => `Seslendirme hızı ${rate}`,
+      originalVoice: 'Orijinal ses',
+      translationVoice: 'Çeviri sesi',
+      noVoices: 'Cihazda bu dil için ses yok. Sistemin ses ayarlarından ekle.',
+      auto: 'Otomatik',
+      autoA11y: (title) => `${title}: ses otomatik`,
+      voiceA11y: (title, name) => `${title}: ses ${name}`,
+      voiceFallback: (n) => `Ses ${n}`,
+      customServiceHint: 'Şu an harici bir hizmet seslendiriyor. Ses ve hız orada ayarlanır.',
+      sample: 'Merhaba, ben böyle konuşuyorum.',
+    }
   },
   shareGuide: {
     step1Title: '1. YouTube\'da «Paylaş»a dokun',
@@ -3744,7 +3758,7 @@ export const tr: TranslationSchema = {
     percentReal: 'Yüzde gerçektir ve her 2 saniyede güncellenir.',
     showExplanationA11y: 'Açıklamayı göster'
   },
-    subtitles: {
-        noSubtitles: 'Altyazı yok'
-    }
+  subtitles: {
+    noSubtitles: 'Altyazı yok'
+  }
 }

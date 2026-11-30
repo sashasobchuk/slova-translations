@@ -302,8 +302,8 @@ export const zhHans: TranslationSchema = {
       directionA11y: (direction) => `词典方向：${direction}`,
       directionAllLanguages: '所有语言'
     },
-      chooseTransLang: '请先在设置中选择你正在学习的语言'
-},
+    chooseTransLang: '请先在设置中选择你正在学习的语言'
+  },
   statistic: {
     title: '单词统计',
     filters: {
@@ -571,8 +571,8 @@ export const zhHans: TranslationSchema = {
     offlineTranslateA11y: '字幕翻译',
     offlineTranslateClear: '此视频的所有字幕翻译（所有引擎）都将从数据库中删除。此操作无法撤销。',
     offlineTranslateNote: '在自动翻译可用之前，暂时启用离线翻译器。',
-      phrase: '短语'
-},
+    phrase: '短语'
+  },
   swipeUndo: {
     noLanguageSelected: '未选择语言',
     undone: '已取消',
@@ -3418,6 +3418,20 @@ export const zhHans: TranslationSchema = {
       needLlm: '请先开启并配置“AI API”：必须有所选服务的密钥和模型，解释才有地方发送请求。',
       description: '单词以译文语言的简短解释——显示在备选项下方，并用于朗读。在字幕和书籍中，请求会包含上下文：前一句、当前句和后一句。回复会缓存在数据库中。',
     },
+    localVoiceTitle: '本地朗读',
+    localVoice: {
+      rateLabel: '语速',
+      rateA11y: (rate) => `朗读语速 ${rate}`,
+      originalVoice: '原文语音',
+      translationVoice: '译文语音',
+      noVoices: '设备上没有这种语言的语音。请在系统的语音设置中添加。',
+      auto: '自动',
+      autoA11y: (title) => `${title}:语音自动`,
+      voiceA11y: (title, name) => `${title}:语音 ${name}`,
+      voiceFallback: (n) => `语音 ${n}`,
+      customServiceHint: '当前由外部服务朗读。语音和语速请在其中设置。',
+      sample: '你好,我的声音就是这样。',
+    }
   },
   shareGuide: {
     step1Title: '1. 在 YouTube 上点击“分享”',
@@ -3739,7 +3753,7 @@ export const zhHans: TranslationSchema = {
     percentReal: '百分比是真实的，每 2 秒更新一次。',
     showExplanationA11y: '显示说明'
   },
-    subtitles: {
-        noSubtitles: '没有字幕'
-    }
+  subtitles: {
+    noSubtitles: '没有字幕'
+  }
 }

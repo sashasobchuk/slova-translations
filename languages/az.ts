@@ -3413,6 +3413,20 @@ export const az: TranslationSchema = {
       needLlm: 'Əvvəlcə AI API aktivləşdirin və qurun: seçilmiş provayder üçün bir açar və bir model olmadan, izahatların sorğu göndərmək üçün heç bir yeri yoxdur.',
       description: 'Alternativlərin altındakı və səsli oxunan  tərcümə dilində sözün qısa izahı. Altyazılarda və kitablarda kontekst sorğuda göndərilir: əvvəlki, hazırkı və növbəti cümlə. Cavab verilənlər bazasında saxlanılır.',
     },
+    localVoiceTitle: 'Lokal səsləndirmə',
+    localVoice: {
+      rateLabel: 'Sürət',
+      rateA11y: (rate) => `Səsləndirmə sürəti ${rate}`,
+      originalVoice: 'Orijinalın səsi',
+      translationVoice: 'Tərcümənin səsi',
+      noVoices: 'Cihazda bu dil üçün səs yoxdur. Onları sistemin səsləndirmə ayarlarından əlavə et.',
+      auto: 'Avto',
+      autoA11y: (title) => `${title}: səs avtomatik`,
+      voiceA11y: (title, name) => `${title}: səs ${name}`,
+      voiceFallback: (n) => `Səs ${n}`,
+      customServiceHint: 'Hazırda xarici xidmət səsləndirir. Səs və sürət orada tənzimlənir.',
+      sample: 'Salam, mən belə səslənirəm.',
+    }
   },
   shareGuide: {
     step1Title: '1. YouTube tap Share',

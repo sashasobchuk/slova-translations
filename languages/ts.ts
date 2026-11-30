@@ -3413,6 +3413,20 @@ export const ts: TranslationSchema = {
       needLlm: 'Xo sungula pfulela ni ku simeka AI API: handle ka xilotlelo xa muphakeri loyi a hlawuriweke naswona handle ka xikombiso, tinhlamuselo a ti na ndhawu yo rhumela swikombelo.',
       description: 'Nhlamuselo yo koma ya rito leri nga eka ririmi leri ri hundzuluxeriweke  ehansi ka minhlawulo ni le ka rungula leri hlayiwaka. Eka tinhlamuselo ta le hansi ni tibuku mongo wa kona wu rhumeriwa eka xikombelo: xivulwa lexi hundzeke, xa sweswi ni lexi landzelaka. Nhlamulo yi hlayisiwe evuhlayiselweni bya rungula.',
     },
+    localVoiceTitle: 'Rito ra xikwembu xa le fonini',
+    localVoice: {
+      rateLabel: 'Ku hatlisa',
+      rateA11y: (rate) => `Ku hatlisa ka rito ${rate}`,
+      originalVoice: 'Rito ra ntsandzhega',
+      translationVoice: 'Rito ra ntsundzuxo',
+      noVoices: 'A ku na mavito ya ririmi leri ku xitirhisiwa xa wena. Ma engetele eka swihlophisi swa rito swa sisteme.',
+      auto: 'Hi ku tiyimelela',
+      autoA11y: (title) => `${title}: rito hi ku tiyimelela`,
+      voiceA11y: (title, name) => `${title}: rito ${name}`,
+      voiceFallback: (n) => `Rito ${n}`,
+      customServiceHint: 'Sweswi ku hlaya ntirho wa le handle. Rito na ku hatlisa swi vekiwa eka wona.',
+      sample: 'Avuxeni, ndzi twala hi ndlela leyi.',
+    }
   },
   shareGuide: {
     step1Title: '1. Eka YouTube tlilika Hlanganisa',

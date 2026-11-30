@@ -297,8 +297,8 @@ export const te: TranslationSchema = {
       directionA11y: (direction) => `నిఘంటువు దిశ: ${direction}`,
       directionAllLanguages: 'అన్ని భాషలు'
     },
-      chooseTransLang: 'ముందుగా సెట్టింగ్‌లలో మీరు నేర్చుకుంటున్న భాషను ఎంచుకోండి'
-},
+    chooseTransLang: 'ముందుగా సెట్టింగ్‌లలో మీరు నేర్చుకుంటున్న భాషను ఎంచుకోండి'
+  },
 
   statistic: {
     title: 'టోకన్ గణాంకాలు',
@@ -571,8 +571,8 @@ export const te: TranslationSchema = {
     offlineTranslateA11y: 'ఉపశీర్షికల అనువాదం',
     offlineTranslateClear: 'ఈ వీడియో యొక్క అన్ని ఉపశీర్షిక అనువాదాలు అన్ని ఇంజిన్‌ల కోసం డేటాబేస్ నుండి తొలగించబడతాయి. ఈ చర్యను రద్దు చేయలేరు.',
     offlineTranslateNote: 'ఆటోమేటిక్ అనువాదం అందుబాటులోకి వచ్చే వరకు తాత్కాలికంగా ఆఫ్‌లైన్ అనువాదకాన్ని ఆన్ చేస్తున్నాను.',
-      phrase: 'పదబంధం'
-},
+    phrase: 'పదబంధం'
+  },
   swipeUndo: {
     noLanguageSelected: 'భాష ఎంపిక చేయలేదు',
     undone: 'రద్దు చేయబడింది',
@@ -3419,6 +3419,20 @@ export const te: TranslationSchema = {
       needLlm: 'ముందుగా «AI API»ని ఆన్ చేసి అమర్చండి: ఎంచుకున్న ప్రొవైడర్ కోసం కీ మరియు మోడల్ లేకుండా విశ్లేషణ ఎక్కడ అడగాలో స్పష్టత లేదు.',
       description: 'అనువాద భాషలో పదం యొక్క సంక్షిప్త వివరణ — ఎంపికల క్రింద మరియు వాయిస్‌లో. ఉపశీర్షికలు మరియు పుస్తకంలో అభ్యర్థనకు సందర్భం వెళుతుంది. సమాధానం డేటాబేస్‌లో క్యాష్ చేయబడుతుంది.',
     },
+    localVoiceTitle: 'స్థానిక వాయిస్',
+    localVoice: {
+      rateLabel: 'వేగం',
+      rateA11y: (rate) => `వాయిస్ వేగం ${rate}`,
+      originalVoice: 'అసలు వాయిస్',
+      translationVoice: 'అనువాదం వాయిస్',
+      noVoices: 'ఈ భాషకు పరికరంలో వాయిస్‌లు లేవు. సిస్టమ్ వాయిస్ సెట్టింగ్‌లలో జోడించు.',
+      auto: 'ఆటో',
+      autoA11y: (title) => `${title}: వాయిస్ ఆటోమేటిక్`,
+      voiceA11y: (title, name) => `${title}: వాయిస్ ${name}`,
+      voiceFallback: (n) => `వాయిస్ ${n}`,
+      customServiceHint: 'ప్రస్తుతం బయటి సేవ చదువుతోంది. వాయిస్, వేగం అందులోనే సెట్ చేయాలి.',
+      sample: 'హలో, నేను ఇలా వినిపిస్తాను.',
+    }
   },
   shareGuide: {
     step1Title: '1. YouTubeలో «షేర్» నొక్కండి',
@@ -3740,7 +3754,7 @@ export const te: TranslationSchema = {
     percentReal: 'శాతం నిజమైనది మరియు ప్రతి 2 సెకన్లకు నవీకరించబడుతుంది.',
     showExplanationA11y: 'వివరణ చూపు'
   },
-    subtitles: {
-        noSubtitles: 'ఉపశీర్షికలు లేవు'
-    }
+  subtitles: {
+    noSubtitles: 'ఉపశీర్షికలు లేవు'
+  }
 }

@@ -3413,6 +3413,20 @@ export const lt: TranslationSchema = {
       needLlm: 'Pirmiausia įjunkite ir nustatykite „AI API“: be pasirinkto teikėjo rakto ir modelio paaiškinimai neturi kur siųsti užklausų.',
       description: 'Trumpas žodžio paaiškinimas vertimo kalba — po alternatyvomis ir skaityme balsu. Subtitruose ir knygose į užklausą siunčiamas kontekstas: ankstesnis, dabartinis ir kitas sakinys. Atsakymas išsaugomas duomenų bazės talpykloje.',
     },
+    localVoiceTitle: 'Vietinis balsas',
+    localVoice: {
+      rateLabel: 'Greitis',
+      rateA11y: (rate) => `Balso greitis ${rate}`,
+      originalVoice: 'Originalo balsas',
+      translationVoice: 'Vertimo balsas',
+      noVoices: 'Įrenginyje nėra šios kalbos balsų. Pridėk jų sistemos kalbos nustatymuose.',
+      auto: 'Auto',
+      autoA11y: (title) => `${title}: balsas automatiškai`,
+      voiceA11y: (title, name) => `${title}: balsas ${name}`,
+      voiceFallback: (n) => `Balsas ${n}`,
+      customServiceHint: 'Dabar skaito išorinė paslauga. Balsas ir greitis nustatomi joje.',
+      sample: 'Labas, štai kaip aš skamba.',
+    }
   },
   shareGuide: {
     step1Title: '1. „YouTube“ bakstelėkite „Bendrinti“',

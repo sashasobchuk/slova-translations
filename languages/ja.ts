@@ -296,8 +296,8 @@ export const ja: TranslationSchema = {
       directionA11y: (direction) => `辞書方向: ${direction}`,
       directionAllLanguages: 'すべての言語'
     },
-      chooseTransLang: 'まず設定で学習している言語を選んでください'
-},
+    chooseTransLang: 'まず設定で学習している言語を選んでください'
+  },
 
   statistic: {
     title: 'トークン統計',
@@ -570,8 +570,8 @@ export const ja: TranslationSchema = {
     offlineTranslateA11y: '字幕の翻訳',
     offlineTranslateClear: 'この動画の字幕翻訳は、すべてのエンジン分がデータベースから削除されます。この操作は元に戻せません。',
     offlineTranslateNote: '自動翻訳が利用できるまで、一時的にオフライン翻訳を使用します。',
-      phrase: 'フレーズ'
-},
+    phrase: 'フレーズ'
+  },
   swipeUndo: {
     noLanguageSelected: '言語が選択されていません',
     undone: 'キャンセルしました',
@@ -3420,6 +3420,20 @@ export const ja: TranslationSchema = {
       needLlm: 'まず「AI API」を有効化して設定してください: 選択プロバイダー用キーとモデルなしでは、説明を問い合わせる先がありません。',
       description: 'ターゲット言語での短い単語説明 — 代替案下と音声内。字幕と本では、リクエストに前後の文というコンテキストが含まれます。回答はDBにキャッシュされます。',
     },
+    localVoiceTitle: 'ローカル音声',
+    localVoice: {
+      rateLabel: '速度',
+      rateA11y: (rate) => `読み上げ速度 ${rate}`,
+      originalVoice: '原文の音声',
+      translationVoice: '翻訳の音声',
+      noVoices: 'この言語の音声がデバイスにありません。システムの音声設定で追加してね。',
+      auto: '自動',
+      autoA11y: (title) => `${title}: 音声は自動`,
+      voiceA11y: (title, name) => `${title}: 音声 ${name}`,
+      voiceFallback: (n) => `音声 ${n}`,
+      customServiceHint: '現在は外部サービスが読み上げています。音声と速度はそちらで設定します。',
+      sample: 'こんにちは、こんな声だよ。',
+    }
   },
   shareGuide: {
     step1Title: '1. YouTubeで「共有」をタップ',
@@ -3741,7 +3755,7 @@ export const ja: TranslationSchema = {
     percentReal: 'パーセントは実際の値で、2秒ごとに更新されます。',
     showExplanationA11y: '説明を表示'
   },
-    subtitles: {
-        noSubtitles: '字幕がありません'
-    }
+  subtitles: {
+    noSubtitles: '字幕がありません'
+  }
 }

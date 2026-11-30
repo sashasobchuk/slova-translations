@@ -3413,6 +3413,20 @@ export const st: TranslationSchema = {
       needLlm: 'Pele lumella le hloma AI API: ntle le senotlolo bakeng sa mofani ea khethiloeng le ntle le ea mohlala, litlhaloso na kae kapa kae ho romela dikopo.',
       description: 'Tlhaloso e khutšoanyane ea lentsoe ka puo eo le fetoletsoeng ka eona  tlas\'a likhetho le ha le baloa ka lentsoe le phahameng. Litemaneng tse ka tlaase le libukeng moelelo oa taba o romeloa ha ho kōptjoa: polelo e fetileng, ea hona joale le e latelang. Karabo e bolokiloe ka har\'a database.',
     },
+    localVoiceTitle: 'Lentsoe la selehlooho',
+    localVoice: {
+      rateLabel: 'Lebelo',
+      rateA11y: (rate) => `Lebelo la lentsoe ${rate}`,
+      originalVoice: 'Lentsoe la mantlha',
+      translationVoice: 'Lentsoe la phetolelo',
+      noVoices: 'Ha ho mantsoe a puo ena sethaleng sa hau. A kenye ho litlhophiso tsa lentsoe tsa tsamaiso.',
+      auto: 'Ka boiketsetso',
+      autoA11y: (title) => `${title}: lentsoe ka boiketsetso`,
+      voiceA11y: (title, name) => `${title}: lentsoe ${name}`,
+      voiceFallback: (n) => `Lentsoe ${n}`,
+      customServiceHint: 'Hona joale ke tšebeletso ea kantle e balang. Lentsoe le lebelo li behoa ho eona.',
+      sample: 'Dumela, ke tjena ha ke utloahala.',
+    }
   },
   shareGuide: {
     step1Title: '1. Ka YouTube tlanya Share',

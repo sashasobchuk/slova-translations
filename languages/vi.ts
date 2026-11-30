@@ -297,8 +297,8 @@ export const vi: TranslationSchema = {
       directionA11y: (direction) => `Hướng từ điển: ${direction}`,
       directionAllLanguages: 'Tất cả ngôn ngữ'
     },
-      chooseTransLang: 'Trước tiên hãy chọn ngôn ngữ bạn đang học trong cài đặt'
-},
+    chooseTransLang: 'Trước tiên hãy chọn ngôn ngữ bạn đang học trong cài đặt'
+  },
 
   statistic: {
     title: 'Thống kê từ',
@@ -571,8 +571,8 @@ export const vi: TranslationSchema = {
     offlineTranslateA11y: 'Dịch phụ đề',
     offlineTranslateClear: 'Tất cả bản dịch phụ đề của video này sẽ bị xóa khỏi cơ sở dữ liệu, cho mọi công cụ. Không thể hoàn tác thao tác này.',
     offlineTranslateNote: 'Tạm thời bật trình dịch ngoại tuyến cho đến khi có bản dịch tự động.',
-      phrase: 'Cụm từ'
-},
+    phrase: 'Cụm từ'
+  },
   swipeUndo: {
     noLanguageSelected: 'Chưa chọn ngôn ngữ',
     undone: 'Đã hủy',
@@ -3419,6 +3419,20 @@ export const vi: TranslationSchema = {
       needLlm: 'Trước tiên hãy bật và cài đặt «AI API»: nếu không có khóa cho nhà cung cấp đã chọn và không có mô hình, phần giải thích không biết hỏi ở đâu.',
       description: 'Giải thích ngắn gọn về từ bằng ngôn ngữ dịch — bên dưới các lựa chọn thay thế và trong phần phát âm. Trong phụ đề và sách, ngữ cảnh được đưa vào yêu cầu: câu trước, câu hiện tại và câu sau. Phản hồi được lưu bộ nhớ đệm trong cơ sở dữ liệu.',
     },
+    localVoiceTitle: 'Giọng đọc trên máy',
+    localVoice: {
+      rateLabel: 'Tốc độ',
+      rateA11y: (rate) => `Tốc độ đọc ${rate}`,
+      originalVoice: 'Giọng bản gốc',
+      translationVoice: 'Giọng bản dịch',
+      noVoices: 'Thiết bị không có giọng cho ngôn ngữ này. Hãy thêm trong cài đặt giọng nói của hệ thống.',
+      auto: 'Tự động',
+      autoA11y: (title) => `${title}: giọng tự động`,
+      voiceA11y: (title, name) => `${title}: giọng ${name}`,
+      voiceFallback: (n) => `Giọng ${n}`,
+      customServiceHint: 'Hiện đang đọc bằng dịch vụ bên ngoài. Giọng và tốc độ được chỉnh trong đó.',
+      sample: 'Xin chào, giọng của tôi nghe như thế này.',
+    }
   },
   shareGuide: {
     step1Title: '1. Trên YouTube, nhấn «Chia sẻ»',
@@ -3740,7 +3754,7 @@ export const vi: TranslationSchema = {
     percentReal: 'Phần trăm là thật và cập nhật mỗi 2 giây.',
     showExplanationA11y: 'Hiện giải thích'
   },
-    subtitles: {
-        noSubtitles: 'Không có phụ đề'
-    }
+  subtitles: {
+    noSubtitles: 'Không có phụ đề'
+  }
 }

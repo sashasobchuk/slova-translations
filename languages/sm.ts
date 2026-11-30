@@ -3413,6 +3413,20 @@ export const sm: TranslationSchema = {
       needLlm: 'Muamua faʻaavanoa ma seti le AI API: aunoa ma se ki mo le filifilia tautua ma aunoa ma se faʻataʻitaʻiga, faʻamatalaga e leai se mea e lafo ai talosaga.',
       description: 'O se faamalamalamaga puupuu o le upu i le gagana faaliliuina  i lalo o isi faaupuga ma i le faitauga leotele. I ulutala ma tusi, o le mataupu o loo auina atu i le talosaga: o le fuaiupu muamua, o le fuaiupu o loo iai nei ma le fuaiupu o loo sosoo ai. O loo teu le tali i le nofoaga autu o faamatalaga.',
     },
+    localVoiceTitle: 'Leo i le lau',
+    localVoice: {
+      rateLabel: 'Saoasaoa',
+      rateA11y: (rate) => `Saoasaoa o le leo ${rate}`,
+      originalVoice: 'Leo o le uluai',
+      translationVoice: 'Leo o le faaliliuga',
+      noVoices: 'E leai ni leo mo lenei gagana i lau masini. Faaopoopo i latou i le seti o le leo a le faiga.',
+      auto: 'Otomatika',
+      autoA11y: (title) => `${title}: leo otomatika`,
+      voiceA11y: (title, name) => `${title}: leo ${name}`,
+      voiceFallback: (n) => `Leo ${n}`,
+      customServiceHint: 'O loo faitau e se auaunaga i fafo. O le leo ma le saoasaoa e seti i totonu o ia.',
+      sample: 'Talofa, o le auala lenei o la\'u leo.',
+    }
   },
   shareGuide: {
     step1Title: '1. I le YouTube tap  Faasoa',

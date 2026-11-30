@@ -302,8 +302,8 @@ export const es: TranslationSchema = {
       directionA11y: (direction) => `Dirección del diccionario: ${direction}`,
       directionAllLanguages: 'Todos los idiomas'
     },
-      chooseTransLang: 'Primero elige en los ajustes el idioma que estás aprendiendo'
-},
+    chooseTransLang: 'Primero elige en los ajustes el idioma que estás aprendiendo'
+  },
   statistic: {
     title: 'Estadísticas de palabras',
     filters: {
@@ -570,8 +570,8 @@ export const es: TranslationSchema = {
     offlineTranslateA11y: 'Traducción de subtítulos',
     offlineTranslateClear: 'Todas las traducciones de subtítulos de este vídeo se eliminarán de la base de datos para todos los motores. Esta acción no se puede deshacer.',
     offlineTranslateNote: 'Activando temporalmente el traductor sin conexión hasta que haya traducción automática.',
-      phrase: 'Frase'
-},
+    phrase: 'Frase'
+  },
   swipeUndo: {
     noLanguageSelected: 'No se ha seleccionado ningún idioma',
     undone: 'Cancelado',
@@ -3421,6 +3421,20 @@ export const es: TranslationSchema = {
       needLlm: 'Primero activa y configura la «API de IA»: sin clave del proveedor elegido y sin modelo, las explicaciones no tienen a dónde preguntar.',
       description: 'Breve explicación de la palabra en el idioma de traducción — debajo de las alternativas y en la lectura en voz alta. En los subtítulos y en el libro, la solicitud lleva contexto: la oración anterior, la actual y la siguiente. La respuesta se guarda en caché en la base.',
     },
+    localVoiceTitle: 'Voz local',
+    localVoice: {
+      rateLabel: 'Velocidad',
+      rateA11y: (rate) => `Velocidad de lectura ${rate}`,
+      originalVoice: 'Voz del original',
+      translationVoice: 'Voz de la traducción',
+      noVoices: 'No hay voces para este idioma en el dispositivo. Añádelas en los ajustes de voz del sistema.',
+      auto: 'Auto',
+      autoA11y: (title) => `${title}: voz automática`,
+      voiceA11y: (title, name) => `${title}: voz ${name}`,
+      voiceFallback: (n) => `Voz ${n}`,
+      customServiceHint: 'Ahora lee un servicio externo. La voz y la velocidad se configuran en él.',
+      sample: 'Hola, así sueno.',
+    }
   },
   shareGuide: {
     step1Title: '1. En YouTube toca «Compartir»',
@@ -3742,7 +3756,7 @@ export const es: TranslationSchema = {
     percentReal: 'El porcentaje es real y se actualiza cada 2 segundos.',
     showExplanationA11y: 'Mostrar explicación'
   },
-    subtitles: {
-        noSubtitles: 'Sin subtítulos'
-    }
+  subtitles: {
+    noSubtitles: 'Sin subtítulos'
+  }
 }

@@ -3413,6 +3413,20 @@ export const sr: TranslationSchema = {
       needLlm: 'Prvo omogućite i podesite „AI API“: bez ključa za izabranog provajdera i bez modela, objašnjenja nemaju gde da šalju zahteve.',
       description: 'Kratko objašnjenje reči na jeziku prevoda — ispod alternativa i u čitanju naglas. U titlovima i knjigama kontekst se šalje u zahtevu: prethodna, trenutna i sledeća rečenica. Odgovor se kešira u bazi podataka.',
     },
+    localVoiceTitle: 'Локално озвучавање',
+    localVoice: {
+      rateLabel: 'Брзина',
+      rateA11y: (rate) => `Брзина озвучавања ${rate}`,
+      originalVoice: 'Глас оригинала',
+      translationVoice: 'Глас превода',
+      noVoices: 'На уређају нема гласова за овај језик. Додај их у системским подешавањима озвучавања.',
+      auto: 'Аутоматски',
+      autoA11y: (title) => `${title}: глас аутоматски`,
+      voiceA11y: (title, name) => `${title}: глас ${name}`,
+      voiceFallback: (n) => `Глас ${n}`,
+      customServiceHint: 'Тренутно озвучава спољни сервис. Глас и брзина се подешавају у њему.',
+      sample: 'Здраво, овако ја звучим.',
+    }
   },
   shareGuide: {
     step1Title: '1. U YouTube-u dodirnite „Deli“',

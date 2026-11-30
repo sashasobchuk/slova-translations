@@ -3413,6 +3413,20 @@ export const mi: TranslationSchema = {
       needLlm: 'Tuatahi whakahohe me te whakarite i te AI API: ki te kore he matua mo te kaiwhakarato i whiriwhiria, me te kore he tauira, kaore he wahi hei tuku tono.',
       description: 'He whakamārama poto o te kupu i roto i te reo whakamāoritanga  i raro i ngā kōwhiringa me te pānui-nui. I roto i ngā hauraro me ngā pukapuka ka tukuna te horopaki i roto i te tono: te rerenga o mua, o nāianei me te rerenga e whai ake nei. Kua puritia te whakautu ki te pātengi raraunga.',
     },
+    localVoiceTitle: 'Reo o te taputapu',
+    localVoice: {
+      rateLabel: 'Tere',
+      rateA11y: (rate) => `Tere kōrero ${rate}`,
+      originalVoice: 'Reo taketake',
+      translationVoice: 'Reo whakamāori',
+      noVoices: 'Kāore he reo mō tēnei reo i runga i te taputapu. Tāpirihia ki ngā tautuhinga kōrero a te pūnaha.',
+      auto: 'Aunoa',
+      autoA11y: (title) => `${title}: reo aunoa`,
+      voiceA11y: (title, name) => `${title}: reo ${name}`,
+      voiceFallback: (n) => `Reo ${n}`,
+      customServiceHint: 'Kei te kōrero tētahi ratonga o waho inaianei. Ka tautuhia te reo me te tere ki reira.',
+      sample: 'Kia ora, koinei taku reo.',
+    }
   },
   shareGuide: {
     step1Title: '1. I roto i te YouTube pāwhiritia Share',

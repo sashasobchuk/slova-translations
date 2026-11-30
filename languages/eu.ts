@@ -3413,6 +3413,20 @@ export const eu: TranslationSchema = {
       needLlm: 'Lehenik eta behin, aktibatu eta ezarri AI API: hautatutako hornitzailearentzako giltzarik gabe eta eredu bat gabe, azalpenek ez dute nonbait eskaerak bidaltzeko.',
       description: 'Hitzaren azalpen laburra itzulpen-hizkuntzan  alternatiben azpian eta ozen irakurrita. Azpititulu eta liburuetan, testuingurua eskaeran bidaltzen da: aurreko, oraingo eta hurrengo esaldia. Erantzuna datu-basean dago.',
     },
+    localVoiceTitle: 'Ahots lokala',
+    localVoice: {
+      rateLabel: 'Abiadura',
+      rateA11y: (rate) => `Irakurketa abiadura ${rate}`,
+      originalVoice: 'Jatorrizkoaren ahotsa',
+      translationVoice: 'Itzulpenaren ahotsa',
+      noVoices: 'Gailuan ez dago hizkuntza honetarako ahotsik. Gehitu itzazu sistemaren ahots-ezarpenetan.',
+      auto: 'Automatikoa',
+      autoA11y: (title) => `${title}: ahotsa automatikoa`,
+      voiceA11y: (title, name) => `${title}: ${name} ahotsa`,
+      voiceFallback: (n) => `${n}. ahotsa`,
+      customServiceHint: 'Orain kanpoko zerbitzu batek irakurtzen du. Ahotsa eta abiadura bertan ezartzen dira.',
+      sample: 'Kaixo, honela entzuten naiz.',
+    }
   },
   shareGuide: {
     step1Title: '1. YouTube Botoi sakatuta, "partekatu" sakatu',

@@ -3413,6 +3413,20 @@ export const yue: TranslationSchema = {
       needLlm: '首先啟動並設定"AI API":如果無選擇供應商嘅密碼,如果無模型,解釋就冇地方去發送請求.',
       description: '字母嘅翻譯語言嘅簡短解釋 喺替代詞嘅下方,同埋大聲讀出來嘅 喺字幕同書本上,上下文會出現喺請求書裡邊: 上一句,當前一句,下一句. 答案會喺資料庫度',
     },
+    localVoiceTitle: '本機朗讀',
+    localVoice: {
+      rateLabel: '速度',
+      rateA11y: (rate) => `朗讀速度 ${rate}`,
+      originalVoice: '原文聲音',
+      translationVoice: '翻譯聲音',
+      noVoices: '部機冇呢種語言嘅聲音。去系統嘅語音設定度加返啦。',
+      auto: '自動',
+      autoA11y: (title) => `${title}:聲音自動`,
+      voiceA11y: (title, name) => `${title}:聲音 ${name}`,
+      voiceFallback: (n) => `聲音 ${n}`,
+      customServiceHint: '依家係由外部服務朗讀。聲音同速度要喺嗰度設定。',
+      sample: '你好,我嘅聲音係咁樣㗎。',
+    }
   },
   shareGuide: {
     step1Title: '1. 喺 YouTube 點擊"分享"',

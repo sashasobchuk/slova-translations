@@ -3413,6 +3413,20 @@ export const uz: TranslationSchema = {
       needLlm: 'Avvalo AI APIni yoqing va o\'rnating: tanlangan provayder uchun kalitsiz va modelsiz tushuntirishlar so\'rovlarni yuboradigan joyga ega bo\'lmaydi.',
       description: 'So\'zning tarjima tilida qisqacha tushuntirilishi  alternativalar ostida va ovoz chiqarib o\'qishda. Subtitrlar va kitoblarda kontekst so\'rovda yuboriladi: oldingi, hozirgi va keyingi jumla. Javob ma\'lumotlar bazasida saqlangan.',
     },
+    localVoiceTitle: 'Mahalliy ovoz',
+    localVoice: {
+      rateLabel: 'Tezlik',
+      rateA11y: (rate) => `Ovoz tezligi ${rate}`,
+      originalVoice: 'Asl ovoz',
+      translationVoice: 'Tarjima ovozi',
+      noVoices: 'Qurilmada bu til uchun ovozlar yo\'q. Ularni tizimning ovoz sozlamalarida qo\'sh.',
+      auto: 'Avto',
+      autoA11y: (title) => `${title}: ovoz avtomatik`,
+      voiceA11y: (title, name) => `${title}: ovoz ${name}`,
+      voiceFallback: (n) => `Ovoz ${n}`,
+      customServiceHint: 'Hozir tashqi xizmat o\'qiyapti. Ovoz va tezlik o\'sha yerda sozlanadi.',
+      sample: 'Salom, mening ovozim mana shunday.',
+    }
   },
   shareGuide: {
     step1Title: '1. YouTubeda Share tugmasini bosing',

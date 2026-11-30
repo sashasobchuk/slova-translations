@@ -3413,6 +3413,20 @@ export const et: TranslationSchema = {
       needLlm: 'Luba ja seadista esmalt „AI API“: ilma valitud teenusepakkuja võtme ja mudelita pole selgitustel kuhugi päringuid saata.',
       description: 'Sõna lühiselgitus tõlkekeeles — alternatiivide all ja ettelugemises. Subtiitrites ja raamatutes saadetakse päringus ka kontekst: eelmine, praegune ja järgmine lause. Vastus salvestatakse andmebaasi vahemällu.',
     },
+    localVoiceTitle: 'Kohalik hääl',
+    localVoice: {
+      rateLabel: 'Kiirus',
+      rateA11y: (rate) => `Esituse kiirus ${rate}`,
+      originalVoice: 'Originaali hääl',
+      translationVoice: 'Tõlke hääl',
+      noVoices: 'Seadmes pole selle keele jaoks hääli. Lisa need süsteemi kõneseadetes.',
+      auto: 'Auto',
+      autoA11y: (title) => `${title}: hääl automaatselt`,
+      voiceA11y: (title, name) => `${title}: hääl ${name}`,
+      voiceFallback: (n) => `Hääl ${n}`,
+      customServiceHint: 'Praegu loeb ette väline teenus. Hääl ja kiirus seatakse seal.',
+      sample: 'Tere, selline ma kõlan.',
+    }
   },
   shareGuide: {
     step1Title: '1. Puuduta YouTube’is nuppu „Jaga“',

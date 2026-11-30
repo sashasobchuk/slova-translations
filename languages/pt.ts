@@ -302,8 +302,8 @@ export const pt: TranslationSchema = {
       directionA11y: (direction) => `Direção do dicionário: ${direction}`,
       directionAllLanguages: 'Todos os idiomas'
     },
-      chooseTransLang: 'Primeiro escolha nas configurações o idioma que você está aprendendo'
-},
+    chooseTransLang: 'Primeiro escolha nas configurações o idioma que você está aprendendo'
+  },
   statistic: {
     title: 'Estatísticas de palavras',
     filters: {
@@ -571,8 +571,8 @@ export const pt: TranslationSchema = {
     offlineTranslateA11y: 'Tradução de legendas',
     offlineTranslateClear: 'Todas as traduções de legendas deste vídeo serão excluídas do banco de dados, para todos os motores. Esta ação não pode ser desfeita.',
     offlineTranslateNote: 'Ativando temporariamente o tradutor offline até que haja tradução automática.',
-      phrase: 'Frase'
-},
+    phrase: 'Frase'
+  },
   swipeUndo: {
     noLanguageSelected: 'Nenhum idioma selecionado',
     undone: 'Cancelado',
@@ -3419,6 +3419,20 @@ export const pt: TranslationSchema = {
       needLlm: 'Primeiro ative e configure a «IA API»: sem uma chave para o fornecedor selecionado e sem um modelo, a explicação não sabe a quem perguntar.',
       description: 'Explicação curta da palavra no idioma de tradução — abaixo das alternativas e na pronúncia. Nas legendas e livros, o contexto é incluído no pedido: frase anterior, frase atual e frase seguinte. A resposta é guardada em cache na base de dados.',
     },
+    localVoiceTitle: 'Voz local',
+    localVoice: {
+      rateLabel: 'Velocidade',
+      rateA11y: (rate) => `Velocidade da voz ${rate}`,
+      originalVoice: 'Voz do original',
+      translationVoice: 'Voz da tradução',
+      noVoices: 'Não há vozes para este idioma no dispositivo. Adiciona-as nas configurações de fala do sistema.',
+      auto: 'Auto',
+      autoA11y: (title) => `${title}: voz automática`,
+      voiceA11y: (title, name) => `${title}: voz ${name}`,
+      voiceFallback: (n) => `Voz ${n}`,
+      customServiceHint: 'Agora quem fala é um serviço externo. A voz e a velocidade são ajustadas nele.',
+      sample: 'Oi, é assim que eu soo.',
+    }
   },
   shareGuide: {
     step1Title: '1. No YouTube, prima «Partilhar»',
@@ -3740,7 +3754,7 @@ export const pt: TranslationSchema = {
     percentReal: 'A porcentagem é real e é atualizada a cada 2 segundos.',
     showExplanationA11y: 'Mostrar explicação'
   },
-    subtitles: {
-        noSubtitles: 'Sem legendas'
-    }
+  subtitles: {
+    noSubtitles: 'Sem legendas'
+  }
 }

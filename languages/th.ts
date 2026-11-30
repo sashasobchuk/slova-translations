@@ -300,8 +300,8 @@ export const th: TranslationSchema = {
       directionA11y: (direction) => `ทิศทางของพจนานุกรม: ${direction}`,
       directionAllLanguages: 'ทุกภาษา'
     },
-      chooseTransLang: 'ก่อนอื่นให้เลือกภาษาที่คุณกำลังเรียนในการตั้งค่า'
-},
+    chooseTransLang: 'ก่อนอื่นให้เลือกภาษาที่คุณกำลังเรียนในการตั้งค่า'
+  },
 
   statistic: {
     title: 'สถิติโทเค็น',
@@ -574,8 +574,8 @@ export const th: TranslationSchema = {
     offlineTranslateA11y: 'การแปลคำบรรยาย',
     offlineTranslateClear: 'คำแปลคำบรรยายทั้งหมดของวิดีโอนี้จะถูกลบออกจากฐานข้อมูลสำหรับทุกเอนจิน การดำเนินการนี้ไม่สามารถย้อนกลับได้',
     offlineTranslateNote: 'เปิดตัวแปลแบบออฟไลน์ชั่วคราวจนกว่าจะมีคำแปลอัตโนมัติ',
-      phrase: 'วลี'
-},
+    phrase: 'วลี'
+  },
   swipeUndo: {
     noLanguageSelected: 'ไม่ได้เลือกภาษา',
     undone: 'ยกเลิกแล้ว',
@@ -3422,6 +3422,20 @@ export const th: TranslationSchema = {
       needLlm: 'เปิดและตั้งค่า «AI API» ก่อน: ต้องมีกุญแจสำหรับผู้ให้บริการที่เลือกและมีโมเดล คำอธิบายจึงจะมีที่ให้ส่งคำขอ',
       description: 'คำอธิบายสั้น ๆ ของคำเป็นภาษาที่ใช้แปล แสดงใต้ตัวเลือกทางเลือกและในการอ่านออกเสียง ในคำบรรยายและหนังสือ คำขอจะส่งบริบทไปด้วย: ประโยคก่อนหน้า ปัจจุบัน และถัดไป คำตอบจะถูกแคชไว้ในฐานข้อมูล',
     },
+    localVoiceTitle: 'เสียงในเครื่อง',
+    localVoice: {
+      rateLabel: 'ความเร็ว',
+      rateA11y: (rate) => `ความเร็วเสียง ${rate}`,
+      originalVoice: 'เสียงต้นฉบับ',
+      translationVoice: 'เสียงคำแปล',
+      noVoices: 'ไม่มีเสียงสำหรับภาษานี้ในอุปกรณ์ เพิ่มได้ในการตั้งค่าเสียงของระบบ',
+      auto: 'อัตโนมัติ',
+      autoA11y: (title) => `${title}: เสียงอัตโนมัติ`,
+      voiceA11y: (title, name) => `${title}: เสียง ${name}`,
+      voiceFallback: (n) => `เสียง ${n}`,
+      customServiceHint: 'ตอนนี้บริการภายนอกเป็นผู้อ่านออกเสียง ตั้งค่าเสียงและความเร็วได้ในบริการนั้น',
+      sample: 'สวัสดี เสียงของฉันเป็นแบบนี้',
+    }
   },
   shareGuide: {
     step1Title: '1. ใน YouTube แตะ «แชร์»',
@@ -3743,7 +3757,7 @@ export const th: TranslationSchema = {
     percentReal: 'เปอร์เซ็นต์เป็นค่าจริงและอัปเดตทุก 2 วินาที',
     showExplanationA11y: 'แสดงคำอธิบาย'
   },
-    subtitles: {
-        noSubtitles: 'ไม่มีคำบรรยาย'
-    }
+  subtitles: {
+    noSubtitles: 'ไม่มีคำบรรยาย'
+  }
 }

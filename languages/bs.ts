@@ -3413,6 +3413,20 @@ export const bs: TranslationSchema = {
       needLlm: 'Prvo omogućite i postavite AI API: bez ključa za izabranog provajdera i bez modela, objašnjenja nemaju gdje slati zahtjeve.',
       description: 'Kratko objašnjenje riječi na prevodskom jeziku  pod alternativama i u glasnom čitanju. U titlovima i knjigama kontekst se šalje u zahtjevu: prethodna, trenutna i sledeća rečenica. Odgovor je skriven u bazi podataka.',
     },
+    localVoiceTitle: 'Lokalno izgovaranje',
+    localVoice: {
+      rateLabel: 'Brzina',
+      rateA11y: (rate) => `Brzina izgovora ${rate}`,
+      originalVoice: 'Glas originala',
+      translationVoice: 'Glas prijevoda',
+      noVoices: 'Na uređaju nema glasova za ovaj jezik. Dodaj ih u sistemskim postavkama govora.',
+      auto: 'Auto',
+      autoA11y: (title) => `${title}: glas automatski`,
+      voiceA11y: (title, name) => `${title}: glas ${name}`,
+      voiceFallback: (n) => `Glas ${n}`,
+      customServiceHint: 'Trenutno izgovara vanjska usluga. Glas i brzina podešavaju se u njoj.',
+      sample: 'Zdravo, ovako zvučim.',
+    }
   },
   shareGuide: {
     step1Title: '1. U YouTube tap Share',

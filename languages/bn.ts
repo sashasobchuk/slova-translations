@@ -302,8 +302,8 @@ export const bn: TranslationSchema = {
       directionA11y: (direction) => `শব্দভান্ডারের দিক: ${direction}`,
       directionAllLanguages: 'সব ভাষা'
     },
-      chooseTransLang: 'প্রথমে সেটিংসে আপনি যে ভাষা শিখছেন তা নির্বাচন করুন'
-},
+    chooseTransLang: 'প্রথমে সেটিংসে আপনি যে ভাষা শিখছেন তা নির্বাচন করুন'
+  },
   statistic: {
     title: 'শব্দের পরিসংখ্যান',
     filters: {
@@ -570,8 +570,8 @@ export const bn: TranslationSchema = {
     offlineTranslateA11y: 'সাবটাইটেল অনুবাদ',
     offlineTranslateClear: 'এই ভিডিওর সব সাবটাইটেল অনুবাদ সব ইঞ্জিনের জন্য ডেটাবেস থেকে মুছে ফেলা হবে। এটি পূর্বাবস্থায় ফেরানো যাবে না।',
     offlineTranslateNote: 'স্বয়ংক্রিয় অনুবাদ না পাওয়া পর্যন্ত সাময়িকভাবে অফলাইন অনুবাদক চালু করছি।',
-      phrase: 'বাক্যাংশ'
-},
+    phrase: 'বাক্যাংশ'
+  },
   swipeUndo: {
     noLanguageSelected: 'কোনো ভাষা নির্বাচন করা হয়নি',
     undone: 'বাতিল করা হয়েছে',
@@ -3420,6 +3420,20 @@ export const bn: TranslationSchema = {
       needLlm: 'প্রথমে «AI API» চালু করে সেটআপ করুন: নির্বাচিত প্রদানকারীর কী ও মডেল ছাড়া ব্যাখ্যা কোথাও জিজ্ঞাসা করা যাবে না।',
       description: 'অনুবাদের ভাষায় শব্দের একটি সংক্ষিপ্ত ব্যাখ্যা — বিকল্পগুলোর নিচে ও ভয়েসে। সাবটাইটেল ও বইয়ে অনুরোধের সঙ্গে প্রসঙ্গ যায়: আগের, বর্তমান ও পরের বাক্য। উত্তর ডেটাবেসে ক্যাশ হয়।',
     },
+    localVoiceTitle: 'স্থানীয় কণ্ঠস্বর',
+    localVoice: {
+      rateLabel: 'গতি',
+      rateA11y: (rate) => `পড়ার গতি ${rate}`,
+      originalVoice: 'মূল কণ্ঠস্বর',
+      translationVoice: 'অনুবাদের কণ্ঠস্বর',
+      noVoices: 'এই ভাষার জন্য ডিভাইসে কোনো কণ্ঠস্বর নেই। সিস্টেমের ভয়েস সেটিংসে সেগুলো যোগ করো।',
+      auto: 'অটো',
+      autoA11y: (title) => `${title}: কণ্ঠস্বর স্বয়ংক্রিয়`,
+      voiceA11y: (title, name) => `${title}: কণ্ঠস্বর ${name}`,
+      voiceFallback: (n) => `কণ্ঠস্বর ${n}`,
+      customServiceHint: 'এখন একটি বাইরের সেবা পড়ে শোনাচ্ছে। কণ্ঠস্বর ও গতি সেখানেই ঠিক করা হয়।',
+      sample: 'হ্যালো, আমি এভাবেই শোনাই।',
+    }
   },
   shareGuide: {
     step1Title: '১. YouTube-এ «শেয়ার» চাপুন',
@@ -3741,7 +3755,7 @@ export const bn: TranslationSchema = {
     percentReal: 'শতাংশটি আসল এবং প্রতি 2 সেকেন্ডে হালনাগাদ হয়।',
     showExplanationA11y: 'ব্যাখ্যা দেখান'
   },
-    subtitles: {
-        noSubtitles: 'কোনো সাবটাইটেল নেই'
-    }
+  subtitles: {
+    noSubtitles: 'কোনো সাবটাইটেল নেই'
+  }
 }

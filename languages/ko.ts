@@ -296,8 +296,8 @@ export const ko: TranslationSchema = {
       directionA11y: (direction) => `사전 방향: ${direction}`,
       directionAllLanguages: '모든 언어'
     },
-      chooseTransLang: '먼저 설정에서 배우고 있는 언어를 선택하세요'
-},
+    chooseTransLang: '먼저 설정에서 배우고 있는 언어를 선택하세요'
+  },
   statistic: {
     title: '단어 통계',
     filters: {
@@ -565,8 +565,8 @@ export const ko: TranslationSchema = {
     offlineTranslateA11y: '자막 번역',
     offlineTranslateClear: '이 동영상의 모든 자막 번역이 모든 엔진에 대해 데이터베이스에서 삭제됩니다. 이 작업은 취소할 수 없습니다.',
     offlineTranslateNote: '자동 번역을 사용할 수 있을 때까지 일시적으로 오프라인 번역기를 켭니다.',
-      phrase: '문구'
-},
+    phrase: '문구'
+  },
   swipeUndo: {
     noLanguageSelected: '선택된 언어가 없습니다',
     undone: '취소됨',
@@ -3409,6 +3409,20 @@ export const ko: TranslationSchema = {
       needLlm: '먼저 «AI API»를 켜고 설정하세요. 선택한 공급자에 대한 키와 모델이 없으면 설명을 요청할 수 없습니다.',
       description: '대안 아래 및 음성 변환에서 제공되는 번역 언어로 된 단어의 간단한 설명. 자막과 도서에서는 이전, 현재, 다음 문장인 컨텍스트가 요청에 포함됩니다. 응답은 데이터베이스에 캐시됩니다.',
     },
+    localVoiceTitle: '로컬 음성',
+    localVoice: {
+      rateLabel: '속도',
+      rateA11y: (rate) => `음성 속도 ${rate}`,
+      originalVoice: '원문 음성',
+      translationVoice: '번역 음성',
+      noVoices: '이 언어의 음성이 기기에 없어. 시스템 음성 설정에서 추가해 줘.',
+      auto: '자동',
+      autoA11y: (title) => `${title}: 음성 자동`,
+      voiceA11y: (title, name) => `${title}: 음성 ${name}`,
+      voiceFallback: (n) => `음성 ${n}`,
+      customServiceHint: '지금은 외부 서비스가 읽어 주고 있어. 음성과 속도는 거기서 설정해.',
+      sample: '안녕, 내 목소리는 이래.',
+    }
   },
   shareGuide: {
     step1Title: '1. YouTube에서 «공유» 누르기',
@@ -3730,7 +3744,7 @@ export const ko: TranslationSchema = {
     percentReal: '퍼센트는 실제 값이며 2초마다 갱신됩니다.',
     showExplanationA11y: '설명 보기'
   },
-    subtitles: {
-        noSubtitles: '자막 없음'
-    }
+  subtitles: {
+    noSubtitles: '자막 없음'
+  }
 }

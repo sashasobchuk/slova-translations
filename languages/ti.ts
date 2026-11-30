@@ -3413,6 +3413,20 @@ export const ti: TranslationSchema = {
       needLlm: 'መጀመርያ ነቲ AI API ኣክቲቭ ግበርዎን ኣሰናድዎዎን፡ ብዘይ ቁልፊ ናይቲ ዝተመርጸ ወሃቢን ብዘይ ሞዴልን፡ መብርሂታት ጠለባት ንምልኣኽ ቦታ የብሎምን።',
       description: 'ሓጺር መግለጺ ናይታ  እትብል ቃል ብቛንቋ ትርጉም ኣብ ትሕቲ እቲ ኣማራጺታት ከምኡ\'ውን ብድምጺ ብምንባብ። ኣብ ንኡስ ኣርእስትታትን መጻሕፍትን፡ እቲ ትሕዝቶ ኣብ\'ቲ ሕቶ እዩ ዚለኣኽ፡ ማለት ናይ ቅድሚ ሕጂ፡ ናይ ሕጂ፡ ከምኡ\'ውን ናይ ቀጺሉ ሓረግ። እቲ መልሲ ኣብ ዳታቤዝ ተዓቂቡ ኣሎ።',
     },
+    localVoiceTitle: 'ናይ መሳርሒ ድምጺ',
+    localVoice: {
+      rateLabel: 'ቅልጣፈ',
+      rateA11y: (rate) => `ቅልጣፈ ድምጺ ${rate}`,
+      originalVoice: 'ድምጺ ዋናኡ',
+      translationVoice: 'ድምጺ ትርጉም',
+      noVoices: 'ንዛ ቋንቋ ኣብ መሳርሒኻ ድምጽታት የለን። ኣብ ናይ ሲስተም ድምጺ ቅጥዕታት ወስኽዎም።',
+      auto: 'ባዕላዊ',
+      autoA11y: (title) => `${title}: ድምጺ ባዕላዊ`,
+      voiceA11y: (title, name) => `${title}: ድምጺ ${name}`,
+      voiceFallback: (n) => `ድምጺ ${n}`,
+      customServiceHint: 'ሕጂ ወጻኢ ኣገልግሎት እዩ ዘንብብ። ድምጽን ቅልጣፈን ኣብኡ ይቕጸል።',
+      sample: 'ሰላም፣ ድምጸይ ከምዚ እዩ።',
+    }
   },
   shareGuide: {
     step1Title: '1. ኣብ YouTube ጠውቕ  Share',

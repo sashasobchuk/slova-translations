@@ -296,8 +296,8 @@ export const ro: TranslationSchema = {
       directionA11y: (direction) => `Direcție dicționar: ${direction}`,
       directionAllLanguages: 'Toate limbile'
     },
-      chooseTransLang: 'Mai întâi alege în setări limba pe care o înveți'
-},
+    chooseTransLang: 'Mai întâi alege în setări limba pe care o înveți'
+  },
   statistic: {
     title: 'Statistici tokenuri',
     filters: {
@@ -565,8 +565,8 @@ export const ro: TranslationSchema = {
     offlineTranslateA11y: 'Traducerea subtitrărilor',
     offlineTranslateClear: 'Toate traducerile subtitrărilor acestui videoclip vor fi șterse din baza de date, pentru toate motoarele. Această acțiune nu poate fi anulată.',
     offlineTranslateNote: 'Pornesc temporar traducătorul offline până când va fi disponibilă traducerea automată.',
-      phrase: 'Frază'
-},
+    phrase: 'Frază'
+  },
   swipeUndo: {
     noLanguageSelected: 'Nicio limbă selectată',
     undone: 'Anulat',
@@ -3413,6 +3413,20 @@ export const ro: TranslationSchema = {
       needLlm: 'Mai întâi activează și configurează „AI API”: fără cheie pentru furnizorul selectat și fără model pentru explicație, nu există nimic de întrebat.',
       description: 'Scurtă explicație a cuvântului în limba de traducere sub opțiuni și la redare vocală. În subtitrări și în carte, contextul merge în cerere: propoziția anterioară, curentă și următoare. Răspunsul este stocat în baza de date.',
     },
+    localVoiceTitle: 'Voce locală',
+    localVoice: {
+      rateLabel: 'Viteză',
+      rateA11y: (rate) => `Viteza vocii ${rate}`,
+      originalVoice: 'Vocea originalului',
+      translationVoice: 'Vocea traducerii',
+      noVoices: 'Nu există voci pentru această limbă pe dispozitiv. Adaugă-le în setările de vorbire ale sistemului.',
+      auto: 'Auto',
+      autoA11y: (title) => `${title}: voce automată`,
+      voiceA11y: (title, name) => `${title}: voce ${name}`,
+      voiceFallback: (n) => `Voce ${n}`,
+      customServiceHint: 'Acum citește un serviciu extern. Vocea și viteza se setează în el.',
+      sample: 'Salut, așa sun eu.',
+    }
   },
   shareGuide: {
     step1Title: '1. Apasă „Partajează” în YouTube',
@@ -3734,7 +3748,7 @@ export const ro: TranslationSchema = {
     percentReal: 'Procentul este real și se actualizează la fiecare 2 secunde.',
     showExplanationA11y: 'Arată explicația'
   },
-    subtitles: {
-        noSubtitles: 'Fără subtitrări'
-    }
+  subtitles: {
+    noSubtitles: 'Fără subtitrări'
+  }
 }

@@ -3413,6 +3413,20 @@ export const fo: TranslationSchema = {
       needLlm: 'Fyrst aktivera og stovna AI API: uttan ein lykil til valda veitaran og uttan ein model, hava frágreiðingar ongastaðni at senda fyrispurningar.',
       description: 'Ein stutt frágreiðing um orðið í umsetingarmálinum  undir alternativunum og í upplæsingini. Í undirtekstum og bókum verður samanhangurin sendur í áheitanini: fyrri, núverandi og næsti setningurin. Svarið er goymt í dátugrunninum.',
     },
+    localVoiceTitle: 'Lokal rødd',
+    localVoice: {
+      rateLabel: 'Ferð',
+      rateA11y: (rate) => `Upplesturferð ${rate}`,
+      originalVoice: 'Rødd hjá originalinum',
+      translationVoice: 'Rødd hjá umsetingini',
+      noVoices: 'Ongar røddir eru til hesa málið á tólinum. Legg tær afturat í skipanunum hjá skipanini fyri tale.',
+      auto: 'Auto',
+      autoA11y: (title) => `${title}: rødd sjálvvirkandi`,
+      voiceA11y: (title, name) => `${title}: rødd ${name}`,
+      voiceFallback: (n) => `Rødd ${n}`,
+      customServiceHint: 'Nú les ein uttanhýsis tænasta upp. Rødd og ferð verða stillað har.',
+      sample: 'Halló, soleiðis hoyrist eg.',
+    }
   },
   shareGuide: {
     step1Title: '1. Í YouTube trýst á  Deil ',

@@ -3413,6 +3413,20 @@ export const ig: TranslationSchema = {
       needLlm: 'Nke mbu gbanye ma hazie AI API: na-enweghị igodo maka onye na-eweta ahọpụtara na enweghị ụdị, nkọwa enweghị ebe ọ ga-eziga arịrịọ.',
       description: 'Nkọwa dị mkpirikpi nke okwu ahụ n\'asụsụ a sụgharịrị  n\'okpuru ndị ọzọ na n\'olu dara ụda. Na ndepụta okwu na akwụkwọ, a na-eziga ihe gbara ya gburugburu na arịrịọ ahụ: ahịrịokwu gara aga, nke ugbu a na nke na-esote. Azịza ya dị na nchekwa data.',
     },
+    localVoiceTitle: 'Olu mpaghara',
+    localVoice: {
+      rateLabel: 'Ọsọ',
+      rateA11y: (rate) => `Ọsọ olu ${rate}`,
+      originalVoice: 'Olu mbụ',
+      translationVoice: 'Olu nsụgharị',
+      noVoices: 'Enweghị olu maka asụsụ a n’ekwentị. Tinye ha na ntọala okwu nke sistemụ.',
+      auto: 'Akpaaka',
+      autoA11y: (title) => `${title}: olu akpaaka`,
+      voiceA11y: (title, name) => `${title}: olu ${name}`,
+      voiceFallback: (n) => `Olu ${n}`,
+      customServiceHint: 'Ọrụ mpụga na-agụ ugbu a. A na-edozi olu na ọsọ n’ime ya.',
+      sample: 'Ndewo, otu a ka m si ada.',
+    }
   },
   shareGuide: {
     step1Title: '1. Na YouTube pịa Share',

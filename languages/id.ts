@@ -3413,6 +3413,20 @@ export const id: TranslationSchema = {
       needLlm: 'Aktifkan dan atur “API AI” terlebih dahulu: tanpa kunci untuk penyedia yang dipilih dan tanpa model, penjelasan tidak memiliki tempat untuk mengirim permintaan.',
       description: 'Penjelasan singkat kata dalam bahasa terjemahan — di bawah alternatif dan dalam pembacaan. Di subtitel dan buku, konteks dikirim dalam permintaan: kalimat sebelumnya, saat ini, dan berikutnya. Jawaban di-cache di basis data.',
     },
+    localVoiceTitle: 'Suara lokal',
+    localVoice: {
+      rateLabel: 'Kecepatan',
+      rateA11y: (rate) => `Kecepatan suara ${rate}`,
+      originalVoice: 'Suara asli',
+      translationVoice: 'Suara terjemahan',
+      noVoices: 'Tidak ada suara untuk bahasa ini di perangkat. Tambahkan di pengaturan suara sistem.',
+      auto: 'Otomatis',
+      autoA11y: (title) => `${title}: suara otomatis`,
+      voiceA11y: (title, name) => `${title}: suara ${name}`,
+      voiceFallback: (n) => `Suara ${n}`,
+      customServiceHint: 'Saat ini layanan eksternal yang membacakan. Suara dan kecepatan diatur di sana.',
+      sample: 'Halo, begini suaraku.',
+    }
   },
   shareGuide: {
     step1Title: '1. Di YouTube ketuk “Bagikan”',

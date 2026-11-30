@@ -3412,6 +3412,20 @@ export const ca: TranslationSchema = {
       needLlm: 'Primer activa i configura l\'«API d\'IA»: sense una clau per al proveïdor triat i sense un model, les explicacions no tenen on enviar peticions.',
       description: 'Una explicació breu de la paraula en l\'idioma de traducció — sota les alternatives i a la lectura en veu alta. Als subtítols i llibres s\'envia el context a la petició: la frase anterior, l\'actual i la següent. La resposta s\'emmagatzema en memòria cau a la base de dades.',
     },
+    localVoiceTitle: 'Veu local',
+    localVoice: {
+      rateLabel: 'Velocitat',
+      rateA11y: (rate) => `Velocitat de lectura ${rate}`,
+      originalVoice: 'Veu de l\'original',
+      translationVoice: 'Veu de la traducció',
+      noVoices: 'No hi ha veus per a aquest idioma al dispositiu. Afegeix-les a la configuració de veu del sistema.',
+      auto: 'Auto',
+      autoA11y: (title) => `${title}: veu automàtica`,
+      voiceA11y: (title, name) => `${title}: veu ${name}`,
+      voiceFallback: (n) => `Veu ${n}`,
+      customServiceHint: 'Ara llegeix un servei extern. La veu i la velocitat es configuren allà.',
+      sample: 'Hola, així sono.',
+    }
   },
   shareGuide: {
     step1Title: '1. A YouTube toca «Comparteix»',

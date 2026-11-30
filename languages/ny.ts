@@ -3413,6 +3413,20 @@ export const ny: TranslationSchema = {
       needLlm: 'Choyamba yambitsani ndi kukhazikitsa AI API: popanda kiyi kwa wosamalira wosankhidwa ndi popanda chitsanzo, mafotokozedwe alibe kulikonse kutumiza zopempha.',
       description: 'Malongosoledwe achidule a liwu m\'chinenero chomasuliridwa  pansi pa njira zina ndi m\'mawu oŵerengedwa mokweza. M\'mawu a m\'munsi ndi m\'mabuku nkhaniyo imatumizidwa mu pempho: chiganizo cham\'mbuyo, chamakono ndi chotsatira. Yankho la funso limeneli lili mu database.',
     },
+    localVoiceTitle: 'Mawu a pa chipangizo',
+    localVoice: {
+      rateLabel: 'Liwiro',
+      rateA11y: (rate) => `Liwiro la mawu ${rate}`,
+      originalVoice: 'Mawu a choyambirira',
+      translationVoice: 'Mawu a kumasulira',
+      noVoices: 'Palibe mawu a chilankhulochi pa chipangizo. Awonjezere mu zokonda zolankhula za dongosolo.',
+      auto: 'Zokha',
+      autoA11y: (title) => `${title}: mawu okha`,
+      voiceA11y: (title, name) => `${title}: mawu ${name}`,
+      voiceFallback: (n) => `Mawu ${n}`,
+      customServiceHint: 'Pakali pano ntchito yakunja ikuwerenga. Mawu ndi liwiro zimakhazikitsidwa kumeneko.',
+      sample: 'Moni, umu ndi momwe mawu anga amamvekera.',
+    }
   },
   shareGuide: {
     step1Title: '1. Mu YouTube dinani Gawani',

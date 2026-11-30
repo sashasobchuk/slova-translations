@@ -3413,6 +3413,20 @@ export const af: TranslationSchema = {
       needLlm: 'Eerstens aktiveer en instel die AI API: sonder \'n sleutel vir die gekose verskaffer en sonder \'n model, het verduidelikings nêrens om versoeke te stuur nie.',
       description: '\'n Kort verduideliking van die woord in die vertalingstaal  onder die alternatiewe en in die leesopname. In onderskrifte en boeke word die konteks in die versoek gestuur: die vorige, huidige en volgende sin. Die antwoord is in die databasis gestoor.',
     },
+    localVoiceTitle: 'Plaaslike stem',
+    localVoice: {
+      rateLabel: 'Spoed',
+      rateA11y: (rate) => `Spraakspoed ${rate}`,
+      originalVoice: 'Stem van die oorspronklike',
+      translationVoice: 'Stem van die vertaling',
+      noVoices: 'Daar is geen stemme vir hierdie taal op die toestel nie. Voeg dit by in die stelsel se spraakinstellings.',
+      auto: 'Outo',
+      autoA11y: (title) => `${title}: stem outomaties`,
+      voiceA11y: (title, name) => `${title}: stem ${name}`,
+      voiceFallback: (n) => `Stem ${n}`,
+      customServiceHint: 'Tans lees \'n eksterne diens voor. Stem en spoed word daarin opgestel.',
+      sample: 'Hallo, so klink ek.',
+    }
   },
   shareGuide: {
     step1Title: '1. In YouTube tik  Deel ',

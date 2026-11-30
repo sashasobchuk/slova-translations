@@ -3413,6 +3413,20 @@ export const nn: TranslationSchema = {
       needLlm: 'Fyrst aktiverer og konfigurerer AI API: utan ein nøkkel for den valde tilbydaren og utan ein modell, har forklaringar ingen stad å senda forspurnad.',
       description: 'Ei kort forklaring på ordet i omsetjingsspråket  under alternativane og i høgt lesande. I undertekstar og bøker vert konteksten send i forespørselen: den forrige, noverande og neste setninga. Svaret er gøymt i databasen.',
     },
+    localVoiceTitle: 'Lokal stemme',
+    localVoice: {
+      rateLabel: 'Fart',
+      rateA11y: (rate) => `Talefart ${rate}`,
+      originalVoice: 'Stemme til originalen',
+      translationVoice: 'Stemme til omsetjinga',
+      noVoices: 'Det finst ingen stemmer for dette språket på eininga. Legg dei til i taleinnstillingane til systemet.',
+      auto: 'Auto',
+      autoA11y: (title) => `${title}: stemme automatisk`,
+      voiceA11y: (title, name) => `${title}: stemme ${name}`,
+      voiceFallback: (n) => `Stemme ${n}`,
+      customServiceHint: 'No les ei ekstern teneste opp. Stemme og fart set du der.',
+      sample: 'Hei, slik høyrest eg ut.',
+    }
   },
   shareGuide: {
     step1Title: '1. I YouTube trykk  Del ',

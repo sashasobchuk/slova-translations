@@ -3413,6 +3413,20 @@ export const om: TranslationSchema = {
       needLlm: 'Duraan dursee AI API banaa fi qindeessaa: furtuu dhiyeessituu filatamee fi moodeelii tokko malee, ibsichi bakka itti gaaffiiwwan ergu hin qabu.',
       description: 'Ibsa gabaabaa jechichaa afaan hiikameen  bakka bu\'oota jalatti fi sagalee ol fuudhanii dubbisuudhaan. Caqasoota fi kitaabota keessatti yaadawwan duraa, isa amma jiru fi isa itti aanuu kan jedhaman gaaffii keessatti ni ergamu. Deebiinsaa daataa bu\'uuraa keessa kaa\'amee jira.',
     },
+    localVoiceTitle: 'Sagalee naannoo',
+    localVoice: {
+      rateLabel: 'Saffisa',
+      rateA11y: (rate) => `Saffisa sagalee ${rate}`,
+      originalVoice: 'Sagalee kan jalqabaa',
+      translationVoice: 'Sagalee hiikaa',
+      noVoices: 'Afaan kanaaf sagaleen meeshaa irra hin jiru. Qindaa\'ina haasaa sirnaa keessatti dabali.',
+      auto: 'Ofumaan',
+      autoA11y: (title) => `${title}: sagalee ofumaan`,
+      voiceA11y: (title, name) => `${title}: sagalee ${name}`,
+      voiceFallback: (n) => `Sagalee ${n}`,
+      customServiceHint: 'Amma tajaajilli alaa dubbisaa jira. Sagaleen fi saffisni achitti qindaa\'a.',
+      sample: 'Akkam, sagaleen koo akkana jedha.',
+    }
   },
   shareGuide: {
     step1Title: '1. In YouTube tap Share',

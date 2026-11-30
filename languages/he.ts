@@ -296,8 +296,8 @@ export const he: TranslationSchema = {
       directionA11y: (direction) => `כיוון המילון: ${direction}`,
       directionAllLanguages: 'כל השפות'
     },
-      chooseTransLang: 'תחילה בחרו בהגדרות את השפה שאתם לומדים'
-},
+    chooseTransLang: 'תחילה בחרו בהגדרות את השפה שאתם לומדים'
+  },
   statistic: {
     title: 'סטטיסטיקת אסימונים',
     filters: {
@@ -565,8 +565,8 @@ export const he: TranslationSchema = {
     offlineTranslateA11y: 'תרגום כתוביות',
     offlineTranslateClear: 'כל תרגומי הכתוביות של סרטון זה יימחקו ממסד הנתונים, עבור כל המנועים. לא ניתן לבטל פעולה זו.',
     offlineTranslateNote: 'מפעיל זמנית את המתרגם הלא מקוון עד שיהיה תרגום אוטומטי.',
-      phrase: 'ביטוי'
-},
+    phrase: 'ביטוי'
+  },
   swipeUndo: {
     noLanguageSelected: 'לא נבחרה שפה',
     undone: 'בוטל',
@@ -3414,6 +3414,20 @@ export const he: TranslationSchema = {
       needLlm: 'קודם הפעילו והגדירו את «AI API»: בלי מפתח לספק שנבחר ובלי מודל, אין לאן לשלוח את ההסבר.',
       description: 'הסבר קצר של המילה בשפת התרגום — מתחת לחלופות ובהקראה. בכתוביות ובספר הבקשה כוללת הקשר: המשפט הקודם, הנוכחי והבא. התשובה נשמרת במטמון במאגר.',
     },
+    localVoiceTitle: 'הקראה מקומית',
+    localVoice: {
+      rateLabel: 'מהירות',
+      rateA11y: (rate) => `מהירות ההקראה ${rate}`,
+      originalVoice: 'קול המקור',
+      translationVoice: 'קול התרגום',
+      noVoices: 'אין קולות לשפה הזו במכשיר. הוסיפו אותם בהגדרות הדיבור של המערכת.',
+      auto: 'אוטומטי',
+      autoA11y: (title) => `${title}: קול אוטומטי`,
+      voiceA11y: (title, name) => `${title}: קול ${name}`,
+      voiceFallback: (n) => `קול ${n}`,
+      customServiceHint: 'כרגע מקריא שירות חיצוני. הקול והמהירות מוגדרים בו.',
+      sample: 'היי, ככה אני נשמע.',
+    }
   },
   shareGuide: {
     step1Title: '1. ב-YouTube הקישו «שיתוף»',
@@ -3735,7 +3749,7 @@ export const he: TranslationSchema = {
     percentReal: 'האחוז אמיתי ומתעדכן כל 2 שניות.',
     showExplanationA11y: 'הצגת הסבר'
   },
-    subtitles: {
-        noSubtitles: 'אין כתוביות'
-    }
+  subtitles: {
+    noSubtitles: 'אין כתוביות'
+  }
 }

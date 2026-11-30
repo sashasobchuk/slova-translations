@@ -3413,6 +3413,20 @@ export const zu: TranslationSchema = {
       needLlm: 'Okokuqala vumela futhi ulungiselele i-AI API: ngaphandle kokhiye womhlinzeki okhethiwe futhi ngaphandle kwemodeli, izincazelo azinakho lapho zingathumela khona izicelo.',
       description: 'Incazelo emfushane yegama ngolimi oluhunyushiwe  ngaphansi kwezinketho nokufundwa ngokuzwakalayo. Emibhalweni engezansi nasezincwadini umongo uthunyelwa esicelweni: umusho odlule, wamanje nowalandela. Impendulo igcinwe enkumbulweni yolwazi.',
     },
+    localVoiceTitle: 'Izwi lasekhaya',
+    localVoice: {
+      rateLabel: 'Isivinini',
+      rateA11y: (rate) => `Isivinini selizwi ${rate}`,
+      originalVoice: 'Izwi lokuqala',
+      translationVoice: 'Izwi lokuhumusha',
+      noVoices: 'Azikho izwi zalolu limi kudivayisi yakho. Zengeze kumasethingi ezwi esistimu.',
+      auto: 'Ngokuzenzakalelayo',
+      autoA11y: (title) => `${title}: izwi ngokuzenzakalelayo`,
+      voiceA11y: (title, name) => `${title}: izwi ${name}`,
+      voiceFallback: (n) => `Izwi ${n}`,
+      customServiceHint: 'Njengamanje isevisi yangaphandle iyafunda. Izwi nesivinini kusethwa kuyo.',
+      sample: 'Sawubona, nanku ngivakala kanje.',
+    }
   },
   shareGuide: {
     step1Title: '1. Ku- YouTube thinta u- Yabelana',

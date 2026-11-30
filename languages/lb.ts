@@ -3413,6 +3413,20 @@ export const lb: TranslationSchema = {
       needLlm: 'Als éischt AI API aktivéieren an opbauen: ouni Schlëssel fir de gewielte Provider an ouni Modell hunn d\'Erklärungen keng Plaz fir Ufroen ze schécken.',
       description: 'Eng kuerz Erklärung vum Wuert an der Iwwersetzungssprooch  ënnert den Alternativen an am Liesen. An Ënnertitelen a Bicher gëtt de Kontext an der Ufro geschéckt: de viregten, aktuellen an nächste Saz. D\'Äntwert ass an der Datenbank gecacht.',
     },
+    localVoiceTitle: 'Lokal Stëmm',
+    localVoice: {
+      rateLabel: 'Geschwindegkeet',
+      rateA11y: (rate) => `Geschwindegkeet vun der Stëmm ${rate}`,
+      originalVoice: 'Stëmm vum Original',
+      translationVoice: 'Stëmm vun der Iwwersetzung',
+      noVoices: 'Et sinn keng Stëmmen fir dës Sprooch um Apparat. Füg se an de System-Sproocheastellunge bäi.',
+      auto: 'Auto',
+      autoA11y: (title) => `${title}: Stëmm automatesch`,
+      voiceA11y: (title, name) => `${title}: Stëmm ${name}`,
+      voiceFallback: (n) => `Stëmm ${n}`,
+      customServiceHint: 'Elo liest en externe Service vir. D’Stëmm an d’Geschwindegkeet gi laanscht do agestallt.',
+      sample: 'Salut, esou kléng ech.',
+    }
   },
   shareGuide: {
     step1Title: '1. An YouTube klickt op Share',

@@ -304,8 +304,8 @@ export const ar: TranslationSchema = {
       directionA11y: (direction) => `اتجاه القاموس: ${direction}`,
       directionAllLanguages: 'جميع اللغات'
     },
-      chooseTransLang: 'اختر أولاً اللغة التي تتعلمها في الإعدادات'
-},
+    chooseTransLang: 'اختر أولاً اللغة التي تتعلمها في الإعدادات'
+  },
   statistic: {
     title: 'إحصائيات الكلمات',
     filters: {
@@ -572,8 +572,8 @@ export const ar: TranslationSchema = {
     offlineTranslateA11y: 'ترجمة الترجمات المصاحبة',
     offlineTranslateClear: 'سيتم حذف جميع ترجمات الترجمات المصاحبة لهذا الفيديو من قاعدة البيانات لجميع المحركات. لا يمكن التراجع عن هذا الإجراء.',
     offlineTranslateNote: 'سيتم تشغيل المترجم دون اتصال مؤقتًا إلى أن تتوفر الترجمة التلقائية.',
-      phrase: 'عبارة'
-},
+    phrase: 'عبارة'
+  },
   swipeUndo: {
     noLanguageSelected: 'لم يتم اختيار لغة',
     undone: 'تم الإلغاء',
@@ -3421,6 +3421,20 @@ export const ar: TranslationSchema = {
       needLlm: 'فعّل أولًا «AI API» واضبطه: بدون مفتاح للمزوّد المختار وبدون نموذج لا يوجد مكان لإرسال الطلب.',
       description: 'شرح موجز للكلمة بلغة الترجمة — تحت البدائل وفي النطق. في الترجمات والكتب يُرسل السياق مع الطلب: الجملة السابقة والحالية والتالية. تُخزَّن الإجابة في قاعدة البيانات.',
     },
+    localVoiceTitle: 'الصوت المحلي',
+    localVoice: {
+      rateLabel: 'السرعة',
+      rateA11y: (rate) => `سرعة القراءة ${rate}`,
+      originalVoice: 'صوت النص الأصلي',
+      translationVoice: 'صوت الترجمة',
+      noVoices: 'لا توجد أصوات لهذه اللغة على الجهاز. أضفها من إعدادات القراءة الصوتية في النظام.',
+      auto: 'تلقائي',
+      autoA11y: (title) => `${title}: الصوت تلقائي`,
+      voiceA11y: (title, name) => `${title}: الصوت ${name}`,
+      voiceFallback: (n) => `الصوت ${n}`,
+      customServiceHint: 'تتم القراءة حاليًا عبر خدمة خارجية. يتم ضبط الصوت والسرعة فيها.',
+      sample: 'مرحبًا، هكذا أبدو.',
+    }
   },
   shareGuide: {
     step1Title: '1. في YouTube اضغط «مشاركة»',
@@ -3742,7 +3756,7 @@ export const ar: TranslationSchema = {
     percentReal: 'النسبة حقيقية وتتحدث كل ثانيتين.',
     showExplanationA11y: 'عرض الشرح'
   },
-    subtitles: {
-        noSubtitles: 'لا توجد ترجمات'
-    }
+  subtitles: {
+    noSubtitles: 'لا توجد ترجمات'
+  }
 }

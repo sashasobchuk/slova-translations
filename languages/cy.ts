@@ -3413,6 +3413,20 @@ export const cy: TranslationSchema = {
       needLlm: 'Yn gyntaf, galluogi ac sefydlu\'r AI API: heb allwedd ar gyfer y darparwr a ddewiswyd a heb fodel, nid oes gan esboniadau unrhyw le i anfon ceisiadau.',
       description: 'Esboniad byr o\'r gair yn y iaith gyfieithu  o dan y dewisiadau eraill ac yn y darlleniad yn uchel. Mewn isdeitlau a llyfrau, anfonir y cyd-destun yn y cais: y frawddeg flaenorol, presennol a\'r nesaf. Mae\'r ateb wedi\'i gadw yn y gronfa ddata.',
     },
+    localVoiceTitle: 'Llais lleol',
+    localVoice: {
+      rateLabel: 'Cyflymder',
+      rateA11y: (rate) => `Cyflymder darllen ${rate}`,
+      originalVoice: 'Llais y gwreiddiol',
+      translationVoice: 'Llais y cyfieithiad',
+      noVoices: 'Does dim lleisiau ar gyfer yr iaith hon ar y ddyfais. Ychwanega nhw yng ngosodiadau llais y system.',
+      auto: 'Awto',
+      autoA11y: (title) => `${title}: llais yn awtomatig`,
+      voiceA11y: (title, name) => `${title}: llais ${name}`,
+      voiceFallback: (n) => `Llais ${n}`,
+      customServiceHint: 'Gwasanaeth allanol sy\'n darllen ar hyn o bryd. Mae\'r llais a\'r cyflymder yn cael eu gosod ynddo.',
+      sample: 'Helo, dyma sut dw i\'n swnio.',
+    }
   },
   shareGuide: {
     step1Title: '1. Yn YouTube cliciwch ar Share',

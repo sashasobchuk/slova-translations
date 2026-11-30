@@ -3411,6 +3411,20 @@ export const sk: TranslationSchema = {
       needLlm: 'Najprv zapnite a nastavte „AI API“: bez kľúča pre zvoleného poskytovateľa a bez modelu nemajú vysvetlenia kam posielať požiadavky.',
       description: 'Krátke vysvetlenie slova v jazyku prekladu — pod alternatívami a pri čítaní nahlas. V titulkoch a knihách sa v požiadavke posiela kontext: predchádzajúca, aktuálna a nasledujúca veta. Odpoveď sa ukladá do vyrovnávacej pamäte v databáze.',
     },
+    localVoiceTitle: 'Lokálny hlas',
+    localVoice: {
+      rateLabel: 'Rýchlosť',
+      rateA11y: (rate) => `Rýchlosť hlasu ${rate}`,
+      originalVoice: 'Hlas originálu',
+      translationVoice: 'Hlas prekladu',
+      noVoices: 'Na zariadení nie sú hlasy pre tento jazyk. Pridaj ich v systémových nastaveniach reči.',
+      auto: 'Auto',
+      autoA11y: (title) => `${title}: hlas automaticky`,
+      voiceA11y: (title, name) => `${title}: hlas ${name}`,
+      voiceFallback: (n) => `Hlas ${n}`,
+      customServiceHint: 'Teraz číta externá služba. Hlas a rýchlosť nastavíš v nej.',
+      sample: 'Ahoj, takto znievam.',
+    }
   },
   shareGuide: {
     step1Title: '1. V YouTube klepnite na „Zdieľať“',

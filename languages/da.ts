@@ -3413,6 +3413,20 @@ export const da: TranslationSchema = {
       needLlm: 'Aktivér og opsæt først “AI API”: uden en nøgle til den valgte udbyder og uden en model har forklaringer intet sted at sende forespørgsler.',
       description: 'En kort forklaring af ordet på oversættelsessproget — under alternativerne og i oplæsningen. I undertekster og bøger sendes konteksten med i forespørgslen: den forrige, aktuelle og næste sætning. Svaret gemmes i databasen.',
     },
+    localVoiceTitle: 'Lokal oplæsning',
+    localVoice: {
+      rateLabel: 'Hastighed',
+      rateA11y: (rate) => `Oplæsningshastighed ${rate}`,
+      originalVoice: 'Originalens stemme',
+      translationVoice: 'Oversættelsens stemme',
+      noVoices: 'Der er ingen stemmer til dette sprog på enheden. Tilføj dem i systemets indstillinger for tale.',
+      auto: 'Auto',
+      autoA11y: (title) => `${title}: stemme automatisk`,
+      voiceA11y: (title, name) => `${title}: stemme ${name}`,
+      voiceFallback: (n) => `Stemme ${n}`,
+      customServiceHint: 'Lige nu læser en ekstern tjeneste op. Stemme og hastighed indstilles i den.',
+      sample: 'Hej, sådan lyder jeg.',
+    }
   },
   shareGuide: {
     step1Title: '1. Tryk på “Del” i YouTube',

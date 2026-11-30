@@ -3413,6 +3413,20 @@ export const hu: TranslationSchema = {
       needLlm: 'Előbb engedélyezd és állítsd be az „AI API” funkciót: a választott szolgáltató kulcsa és modell nélkül a magyarázatok nem tudnak hová kérést küldeni.',
       description: 'Rövid magyarázat a szóról a fordítási nyelven — az alternatívák alatt és a felolvasásban. Feliratokban és könyvekben a kontextus is bekerül a kérésbe: az előző, az aktuális és a következő mondat. A válasz gyorsítótárazódik az adatbázisban.',
     },
+    localVoiceTitle: 'Helyi felolvasás',
+    localVoice: {
+      rateLabel: 'Sebesség',
+      rateA11y: (rate) => `Felolvasás sebessége ${rate}`,
+      originalVoice: 'Eredeti hangja',
+      translationVoice: 'Fordítás hangja',
+      noVoices: 'Ehhez a nyelvhez nincs hang az eszközön. Add hozzá őket a rendszer beszédbeállításaiban.',
+      auto: 'Auto',
+      autoA11y: (title) => `${title}: hang automatikusan`,
+      voiceA11y: (title, name) => `${title}: hang ${name}`,
+      voiceFallback: (n) => `Hang ${n}`,
+      customServiceHint: 'Jelenleg egy külső szolgáltatás olvas fel. A hang és a sebesség ott állítható.',
+      sample: 'Szia, így hangzom.',
+    }
   },
   shareGuide: {
     step1Title: '1. A YouTube-on koppints a „Megosztás” gombra',

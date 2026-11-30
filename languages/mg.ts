@@ -3413,6 +3413,20 @@ export const mg: TranslationSchema = {
       needLlm: 'Alefaso aloha ary amboary ny AI API: raha tsy misy fanalahidy ho an\'ny mpamatsy voafidy ary tsy misy maodely, ny fanazavana dia tsy manana toerana handefasana fangatahana.',
       description: 'Fanazavana fohifohy momba ilay teny amin\'ny fiteny fandikan-teny  eo ambanin\'ny safidy sy amin\'ny famakiana mafy. Ao amin\'ny dikanteny sy boky dia alefa ao amin\'ny fangatahana ny teny manodidina: ny fehezanteny teo aloha, ny fehezanteny ankehitriny ary ny manaraka. Voatahiry ao amin\'ny tahiry ny valiny.',
     },
+    localVoiceTitle: 'Feo eo an-toerana',
+    localVoice: {
+      rateLabel: 'Hafainganam-pandehan\'ny feo',
+      rateA11y: (rate) => `Hafainganam-pandehan'ny feo ${rate}`,
+      originalVoice: 'Feo tany am-boalohany',
+      translationVoice: 'Feo amin\'ny fandikana',
+      noVoices: 'Tsy misy feo ho an\'ity fiteny ity eo amin\'ny fitaovana. Ampio izy ireo ao amin\'ny fikandrana ny feo ao amin\'ny rafitra.',
+      auto: 'Auto',
+      autoA11y: (title) => `${title}: feo ho azy`,
+      voiceA11y: (title, name) => `${title}: feo ${name}`,
+      voiceFallback: (n) => `Feo ${n}`,
+      customServiceHint: 'Serivisy ivelany no mamaky ankehitriny. Ao aminy no ahitana ny feo sy ny hafainganam-pandehany.',
+      sample: 'Salama, izao no feoko.',
+    }
   },
   shareGuide: {
     step1Title: '1. Ao amin\'ny YouTube tsindrio Share',

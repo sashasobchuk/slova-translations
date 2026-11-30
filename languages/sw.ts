@@ -297,8 +297,8 @@ export const sw: TranslationSchema = {
       directionA11y: (direction) => `Mwelekeo wa kamusi: ${direction}`,
       directionAllLanguages: 'Lugha zote'
     },
-      chooseTransLang: 'Kwanza chagua lugha unayojifunza katika mipangilio'
-},
+    chooseTransLang: 'Kwanza chagua lugha unayojifunza katika mipangilio'
+  },
 
   statistic: {
     title: 'Takwimu za Tokeni',
@@ -570,8 +570,8 @@ export const sw: TranslationSchema = {
     offlineTranslateA11y: 'Tafsiri ya manukuu',
     offlineTranslateClear: 'Tafsiri zote za manukuu ya video hii zitafutwa kwenye hifadhidata, kwa injini zote. Kitendo hiki hakiwezi kutenduliwa.',
     offlineTranslateNote: 'Ninawasha kwa muda kitafsiri cha nje ya mtandao hadi tafsiri ya kiotomatiki ipatikane.',
-      phrase: 'Fungu la maneno'
-},
+    phrase: 'Fungu la maneno'
+  },
   swipeUndo: {
     noLanguageSelected: 'Hakuna lugha iliyochaguliwa',
     undone: 'Imeghairiwa',
@@ -3418,6 +3418,20 @@ export const sw: TranslationSchema = {
       needLlm: 'Kwanza washa na usanidi «AI API»: haijulikani wapi pa kuchukua uchambuzi kwa ajili ya mtoaji aliyeteuliwa bila ufunguo na mfano.',
       description: 'Ufafanuzi mfupi wa neno kwa lugha ya tafsiri — chini ya chaguo na katika usomaji wa sauti. Kwenye manukuu na kitabu, muktadha unaenda kwenye ombi. Jibu linakachwa kwenye hifadhidata.',
     },
+    localVoiceTitle: 'Sauti ya kifaa',
+    localVoice: {
+      rateLabel: 'Kasi',
+      rateA11y: (rate) => `Kasi ya sauti ${rate}`,
+      originalVoice: 'Sauti ya asili',
+      translationVoice: 'Sauti ya tafsiri',
+      noVoices: 'Hakuna sauti za lugha hii kwenye kifaa. Ziongeze kwenye mipangilio ya sauti ya mfumo.',
+      auto: 'Kiotomatiki',
+      autoA11y: (title) => `${title}: sauti kiotomatiki`,
+      voiceA11y: (title, name) => `${title}: sauti ${name}`,
+      voiceFallback: (n) => `Sauti ${n}`,
+      customServiceHint: 'Kwa sasa huduma ya nje inasoma. Sauti na kasi huwekwa humo.',
+      sample: 'Habari, hivi ndivyo ninavyosikika.',
+    }
   },
   shareGuide: {
     step1Title: '1. Bonyeza «Shiriki» kwenye YouTube',
@@ -3739,7 +3753,7 @@ export const sw: TranslationSchema = {
     percentReal: 'Asilimia ni halisi na husasishwa kila sekunde 2.',
     showExplanationA11y: 'Onyesha maelezo'
   },
-    subtitles: {
-        noSubtitles: 'Hakuna manukuu'
-    }
+  subtitles: {
+    noSubtitles: 'Hakuna manukuu'
+  }
 }
