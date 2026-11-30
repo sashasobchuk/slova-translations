@@ -443,7 +443,7 @@ export const cs: TranslationSchema = {
     showInlineTokenTranslation: 'Zobrazit překlad studovaných slov v textu',
     showPopupTranslationOnTap: 'Zobrazit vyskakovací překlad při klepnutí na slovo',
     speech: {
-      autoTitle: 'Automatické преднесені',
+      autoTitle: 'Automatické předčítání',
       tapTitle: 'Přednes na klepnutí',
       levels: {
         level1: 'Hlavní slovo překladu (nebo vlastník, pokud existuje)',
@@ -1593,7 +1593,7 @@ export const cs: TranslationSchema = {
         popupSubtitles: 'Zjištěné titulky',
         overlay: 'Tlačítko na stránce',
         subtitleWord: 'Slovo v titulkách',
-        wordPopup: 'Vyskakovací окно slova v titulkách',
+        wordPopup: 'Vyskakovací okno slova v titulcích',
         overlayControls: 'Ovládání titulků',
       },
       texts: {

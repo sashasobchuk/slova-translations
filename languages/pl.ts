@@ -1542,7 +1542,7 @@ export const pl: TranslationSchema = {
       pgData: 'Dane i synchronizacja',
       pgDataText: 'kopia zapasowa .zip, import własnych list słów z CSV / Excel, ręczne dodawanie słowa, połączenie z telefonem, usunięcie wszystkich danych.',
       ppHeader: 'Nagłówek',
-      ppHeaderText: 'słowo → główne tłumaczenie (✏️ — ustaw własne). Przyciski „Ucz się” (żółтый) i „Znam” (niebieski); szewrony ‹ › na nich przypominają o przesunięciu. Prawa góra — ikona silnika użytego do tłumaczenia.',
+      ppHeaderText: 'słowo → główne tłumaczenie (✏️ — ustaw własne). Przyciski „Ucz się” (żółty) i „Znam” (niebieski); szewrony ‹ › na nich przypominają o przesunięciu. Prawa góra — ikona silnika użytego do tłumaczenia.',
       ppAiCard: 'Karta AI',
       ppAiCardText: 'pojawia się, gdy wskazówki są włączone: znaczenie słowa w tym konkretnym zdaniu, a poniżej — czym różni się od zwykłego tłumaczenia.',
       ppMeanings: 'Znaczenia',

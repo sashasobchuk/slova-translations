@@ -1996,7 +1996,7 @@ export const no: TranslationSchema = {
     hints: {
       title: 'Tips',
       cardTitle: 'Tips',
-      cardText: 'Slå tips på eller av: alle sammen, i grupper або enkeltvis.',
+      cardText: 'Slå tips på eller av: alle sammen, i grupper eller enkeltvis.',
       a11yLabel: 'Tips: slå på eller av',
     },
     summary: {

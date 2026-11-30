@@ -447,7 +447,7 @@ export const yo: TranslationSchema = {
       autoTitle: 'Fọ́ran ohùn àdiyádé',
       tapTitle: 'Fọ́ran ohùn lẹ́yìn tẹ́ẹ̀pù',
       levels: {
-        level1: 'Ọ̀rọ̀ ìgbàgbọ́ gbangba (láti tẹ́ẹ́ tàbí аgbékalẹ̀)',
+        level1: 'Ọ̀rọ̀ ìgbàgbọ́ gbangba (láti tẹ́ẹ́ tàbí agbékalẹ̀)',
         level2: 'Àwọn ọ̀rọ̀ tókàn',
         level3: 'Àwọn àyànfẹ́ — Àwọn ọ̀rọ̀ N láti àwùjọ kọ̀ọ̀kan',
         level4: 'Gbogbo àwọn àyànfẹ́'

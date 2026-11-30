@@ -2093,7 +2093,7 @@ export const pnb: TranslationSchema = {
     },
     feedback: {
       storeTitle: 'اسٹور وچ ریٹنگ تے تبصرہ',
-      storeValue: 'تہاڈی ریٹنگ تے رائے دا بہت شکر گزار هोваں گا',
+      storeValue: 'تہاڈی ریٹنگ تے رائے دا بہت شکر گزار ہوواں گا',
       emailTitle: 'ای میل',
       facebookValue: 'ڈویلپر دا صفحہ',
       openFailed: 'لنک کھولن وچ ناکامی',

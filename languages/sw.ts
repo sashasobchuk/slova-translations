@@ -2857,7 +2857,7 @@ export const sw: TranslationSchema = {
     examples: 'Mifano',
     page: {
       bulkAlertTitle: 'Badilisha hali kwa zote?',
-      bulkAlertText: (count, status) => `Sheria: ${count}. Hali itakuwa «${status}»б.`,
+      bulkAlertText: (count, status) => `Sheria: ${count}. Hali itakuwa «${status}».`,
       cancel: 'Ghairi',
       change: 'Badilisha',
       deleteAlertTitle: 'Futa sheria?',

@@ -160,7 +160,7 @@ export const hy: TranslationSchema = {
     originalAudioPlaceholder: 'Օրիգինալ ձայնագրություն...',
     originalAudioLabel: 'Օրիգինալ ձայն',
     translationAudioPlaceholder: 'Թարգմանություն աուդիո...',
-    translationAudioLabel: 'Аудио թարգմանություն'
+    translationAudioLabel: 'Աուդիո թարգմանություն'
   },
 
   studyFilter: {
