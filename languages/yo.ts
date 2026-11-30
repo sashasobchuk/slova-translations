@@ -295,8 +295,9 @@ export const yo: TranslationSchema = {
       clearSearchA11y: 'Pa wíwá rẹ́',
       directionA11y: (direction) => `Ọ̀nà ìwé-tumọ̀: ${direction}`,
       directionAllLanguages: 'Gbogbo èdè'
-    }
-  },
+    },
+      chooseTransLang: 'Kọ́kọ́ yan èdè tí o ń kọ́ nínú ètò'
+},
   statistic: {
     title: 'Ìṣirò Ọ̀rọ̀',
     filters: {
@@ -546,9 +547,9 @@ export const yo: TranslationSchema = {
     noOriginalLanguage: (lang?: string) => `A kò yan ede atilẹba ${lang}`,
     noSubtitles: (lang?: string) => `Ko si awọn subtitles ni ede yii ${lang}`,
     loadSubtitles: `Ń gba awọn subtitles`,
-    noTranslationSubtitles: 'Kò sí ìtumọ̀ rọ̀bọ́rọ̀ fún èdè yìí ${lang}',
-    loadSubtitlesError: 'Kò rọrùn lati gbé rọ̀bọ́rọ̀ jáde: ${reason}',
-    videoUnavailable: 'Fídíò ${videoId} kò rọrùn láti gba rọ̀bọ́rọ̀ rẹ̀ sílẹ̀ (ó lè jẹ́ ti ara ẹni, ní ìhámọ́ ọjọ́-orí, píparẹ́, tàbí dídènà ní agbègbè rẹ).',
+    noTranslationSubtitles: (lang?: string) => `Kò sí ìtumọ̀ rọ̀bọ́rọ̀ fún èdè yìí ${lang}`,
+    loadSubtitlesError: (reason?: string) => `Kò rọrùn lati gbé rọ̀bọ́rọ̀ jáde: ${reason}`,
+    videoUnavailable: (videoId?: string) => `Fídíò ${videoId} kò rọrùn láti gba rọ̀bọ́rọ̀ rẹ̀ sílẹ̀ (ó lè jẹ́ ti ara ẹni, ní ìhámọ́ ọjọ́-orí, píparẹ́, tàbí dídènà ní agbègbè rẹ).`,
     processing_subtitles: 'N ṣiṣẹ lori awọn atro-ọ̀rọ̀',
     customTranslate: 'Ìtụmọ̀ tiẹ',
     goToVideo: 'Lọ sí fídíò',
@@ -563,8 +564,9 @@ export const yo: TranslationSchema = {
     loadSubtitlesFailed: 'Kò ṣeé ṣe láti gbé àwọn àkọlé wọlé',
     offlineTranslateA11y: 'Ìtúmọ̀ àkọlé ìsàlẹ̀',
     offlineTranslateClear: 'Gbogbo ìtúmọ̀ àkọlé ìsàlẹ̀ fídíò yìí ni a ó pa rẹ́ kúrò nínú ibi ìpamọ́ dátà, fún gbogbo ẹ̀rọ. A kò lè yí èyí padà.',
-    offlineTranslateNote: 'Mo ń tan atúmọ̀ àìsí-íntánẹ́ẹ̀tì fún ìgbà díẹ̀ títí ìtúmọ̀ aládàáṣe yóò fi wà.'
-  },
+    offlineTranslateNote: 'Mo ń tan atúmọ̀ àìsí-íntánẹ́ẹ̀tì fún ìgbà díẹ̀ títí ìtúmọ̀ aládàáṣe yóò fi wà.',
+      phrase: 'Gbólóhùn'
+},
   swipeUndo: {
     noLanguageSelected: 'Kò sí èdè tí a yàn',
     undone: 'A ti fagilé',
@@ -3686,7 +3688,16 @@ export const yo: TranslationSchema = {
     afterHintClose: '✕ Pa á dé',
     afterHintStudy: '‹ Kọ́ ọ',
     afterHintKnow: 'Mo mọ̀ ọ́ ›',
-    afterHintA11y: (option) => `Lẹ́yìn ìtọ́kasí: ${option}`
+    afterHintA11y: (option) => `Lẹ́yìn ìtọ́kasí: ${option}`,
+    triggerLabel: 'Ìgbà tí a máa fi hàn',
+    afterOpenLabel: 'Lẹ́yìn ṣíṣí',
+    triggerWord: 'Ọ̀rọ̀',
+    triggerSegment: 'Abala',
+    triggerPage: 'Ojú-ìwé',
+    afterNothing: 'Kò sí',
+    afterSegment: 'Abala',
+    afterPage: 'Ojú-ìwé',
+    tutorTitle: (title) => `Ìtọ́sọ́nà: ${title}`
   },
   reviewCard: {
     title: 'Àyẹ̀wò rẹ ń ran Slova lọ́wọ́ láti dàgbà',
@@ -3723,5 +3734,8 @@ export const yo: TranslationSchema = {
     sizeUnknown: 'A kò tíì mọ ìwọ̀n rẹ̀, nítorí náà kò sí ìpín-ọgọ́rùn-ún.',
     percentReal: 'Ìpín-ọgọ́rùn-ún náà jẹ́ òótọ́ ó sì ń yí padà ní gbogbo ìṣẹ́jú-àáyá 2.',
     showExplanationA11y: 'Fi àlàyé hàn'
-  }
+  },
+    subtitles: {
+        noSubtitles: 'Kò sí àkọlé'
+    }
 }

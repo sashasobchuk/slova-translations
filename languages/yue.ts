@@ -3687,7 +3687,16 @@ export const yue: TranslationSchema = {
     afterHintClose: '✕ 接近',
     afterHintStudy: '‹ 學習',
     afterHintKnow: '我知道',
-    afterHintA11y: (option) => `提示之後:${option}`
+    afterHintA11y: (option) => `提示之後:${option}`,
+    triggerLabel: '幾時顯示',
+    afterOpenLabel: '打開之後',
+    triggerWord: '詞',
+    triggerSegment: '片段',
+    triggerPage: '頁',
+    afterNothing: '冇',
+    afterSegment: '片段',
+    afterPage: '頁',
+    tutorTitle: (title) => `教學：${title}`
   },
   reviewCard: {
     title: '你嘅評論有助於 Slova 成長',

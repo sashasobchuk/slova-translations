@@ -295,8 +295,9 @@ export const jv: TranslationSchema = {
       clearSearchA11y: 'Resiki golekan',
       directionA11y: (direction) => `Arah kamus: ${direction}`,
       directionAllLanguages: 'Kabeh basa'
-    }
-  },
+    },
+      chooseTransLang: 'Pilih disik basa sing sampeyan sinau ing setelan'
+},
   statistic: {
     title: 'Statistik Tembung',
     filters: {
@@ -546,9 +547,9 @@ export const jv: TranslationSchema = {
     noOriginalLanguage: (lang?: string) => `Basa asli durung dipilih ${lang}`,
     noSubtitles: (lang?: string) => `Ora ana subtitle ing basa iki ${lang}`,
     loadSubtitles: `Ngemot subtitle`,
-    noTranslationSubtitles: 'Ora ana terjemahan subtitle kanggo basa iki ${lang}',
-    loadSubtitlesError: 'Gagal ngemot subtitle: ${reason}',
-    videoUnavailable: 'Video ${videoId} ora kasedhiya kanggo diundhuh subtitle (bisa uga pribadi, diwatesi umur, dibusak, utawa diblokir ing wilayah sampeyan).',
+    noTranslationSubtitles: (lang?: string) => `Ora ana terjemahan subtitle kanggo basa iki ${lang}`,
+    loadSubtitlesError: (reason?: string) => `Gagal ngemot subtitle: ${reason}`,
+    videoUnavailable: (videoId?: string) => `Video ${videoId} ora kasedhiya kanggo diundhuh subtitle (bisa uga pribadi, diwatesi umur, dibusak, utawa diblokir ing wilayah sampeyan).`,
     processing_subtitles: 'Ngemu subtitel',
     customTranslate: 'Terjemahan dhewe',
     goToVideo: 'Menyang video',
@@ -563,8 +564,9 @@ export const jv: TranslationSchema = {
     loadSubtitlesFailed: 'Subtitle gagal dimuat',
     offlineTranslateA11y: 'Terjemahan subtitel',
     offlineTranslateClear: 'Kabèh terjemahan subtitel video iki bakal dibusak saka basis data, kanggo kabèh mesin. Tumindak iki ora bisa dibatalake.',
-    offlineTranslateNote: 'Sauntara nguripake penerjemah offline nganti terjemahan otomatis kasedhiya.'
-  },
+    offlineTranslateNote: 'Sauntara nguripake penerjemah offline nganti terjemahan otomatis kasedhiya.',
+      phrase: 'Frasa'
+},
   swipeUndo: {
     noLanguageSelected: 'Ora ana basa sing dipilih',
     undone: 'Dibatalake',
@@ -3685,7 +3687,16 @@ export const jv: TranslationSchema = {
     afterHintClose: '✕ Tutup',
     afterHintStudy: '‹ Sinau',
     afterHintKnow: 'Aku ngerti ›',
-    afterHintA11y: (option) => `Sawise pitunjuk: ${option}`
+    afterHintA11y: (option) => `Sawise pitunjuk: ${option}`,
+    triggerLabel: 'Kapan ditampilake',
+    afterOpenLabel: 'Sawise dibukak',
+    triggerWord: 'Tembung',
+    triggerSegment: 'Segmen',
+    triggerPage: 'Kaca',
+    afterNothing: 'Ora ana',
+    afterSegment: 'Segmen',
+    afterPage: 'Kaca',
+    tutorTitle: (title) => `Tutorial: ${title}`
   },
   reviewCard: {
     title: 'Ulasan sampeyan mbantu Slova tuwuh',
@@ -3722,5 +3733,8 @@ export const jv: TranslationSchema = {
     sizeUnknown: 'Ukurane durung dingerteni, mula ora ana persentase.',
     percentReal: 'Persentase iki nyata lan dianyari saben 2 detik.',
     showExplanationA11y: 'Tampilake panjelasan'
-  }
+  },
+    subtitles: {
+        noSubtitles: 'Ora ana subtitle'
+    }
 }

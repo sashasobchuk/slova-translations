@@ -3687,7 +3687,16 @@ export const ht: TranslationSchema = {
     afterHintClose: '✕ Fèmen',
     afterHintStudy: '‹ Aprann',
     afterHintKnow: 'Mwen konnen ›',
-    afterHintA11y: (option) => `Apre sijesyon: ${option}`
+    afterHintA11y: (option) => `Apre sijesyon: ${option}`,
+    triggerLabel: 'Kilè pou montre',
+    afterOpenLabel: 'Apre ouvèti',
+    triggerWord: 'Mo',
+    triggerSegment: 'Segman',
+    triggerPage: 'Paj',
+    afterNothing: 'Anyen',
+    afterSegment: 'Segman',
+    afterPage: 'Paj',
+    tutorTitle: (title) => `Tutoryèl: ${title}`
   },
   reviewCard: {
     title: 'Revizyon ou ede Slova grandi',

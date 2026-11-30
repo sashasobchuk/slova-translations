@@ -3687,7 +3687,16 @@ export const ny: TranslationSchema = {
     afterHintClose: '✕ Pafupi',
     afterHintStudy: '‹ Phunzirani',
     afterHintKnow: 'Ndikudziŵa ›',
-    afterHintA11y: (option) => `Pambuyo pa chisonyezero: ${option}`
+    afterHintA11y: (option) => `Pambuyo pa chisonyezero: ${option}`,
+    triggerLabel: 'Nthawi yowonetsa',
+    afterOpenLabel: 'Mukatsegula',
+    triggerWord: 'Mawu',
+    triggerSegment: 'Gawo',
+    triggerPage: 'Tsamba',
+    afterNothing: 'Palibe',
+    afterSegment: 'Gawo',
+    afterPage: 'Tsamba',
+    tutorTitle: (title) => `Phunziro: ${title}`
   },
   reviewCard: {
     title: 'Ndemanga yanu imathandiza Slova kukula',

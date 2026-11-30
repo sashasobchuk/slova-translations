@@ -3687,7 +3687,16 @@ export const cy: TranslationSchema = {
     afterHintClose: '✕ Yn agos',
     afterHintStudy: 'Dysgu',
     afterHintKnow: 'Rwy\'n gwybod ›',
-    afterHintA11y: (option) => `Ar ôl yr awgrym: ${option}`
+    afterHintA11y: (option) => `Ar ôl yr awgrym: ${option}`,
+    triggerLabel: 'Pryd i ddangos',
+    afterOpenLabel: 'Ar ôl agor',
+    triggerWord: 'Gair',
+    triggerSegment: 'Segment',
+    triggerPage: 'Tudalen',
+    afterNothing: 'Dim',
+    afterSegment: 'Segment',
+    afterPage: 'Tudalen',
+    tutorTitle: (title) => `Tiwtorial: ${title}`
   },
   reviewCard: {
     title: 'Mae eich adolygiad yn helpu Slova i dyfu',

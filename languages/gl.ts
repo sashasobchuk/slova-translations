@@ -3687,7 +3687,16 @@ export const gl: TranslationSchema = {
     afterHintClose: '✕ Aproximación',
     afterHintStudy: '‹ Aprender',
     afterHintKnow: 'Eu sei ›',
-    afterHintA11y: (option) => `Despois da pista: ${option}`
+    afterHintA11y: (option) => `Despois da pista: ${option}`,
+    triggerLabel: 'Cando mostrar',
+    afterOpenLabel: 'Despois de abrir',
+    triggerWord: 'Palabra',
+    triggerSegment: 'Segmento',
+    triggerPage: 'Páxina',
+    afterNothing: 'Nada',
+    afterSegment: 'Segmento',
+    afterPage: 'Páxina',
+    tutorTitle: (title) => `Titorial: ${title}`
   },
   reviewCard: {
     title: 'A súa revisión axuda a Slova crecer',

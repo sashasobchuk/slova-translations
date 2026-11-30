@@ -3687,7 +3687,16 @@ export const fo: TranslationSchema = {
     afterHintClose: '✕ Nærri',
     afterHintStudy: '‹ Læra',
     afterHintKnow: 'Eg veit tað ›',
-    afterHintA11y: (option) => `Eftir ábendingina: ${option}`
+    afterHintA11y: (option) => `Eftir ábendingina: ${option}`,
+    triggerLabel: 'Nær at vísa',
+    afterOpenLabel: 'Eftir opnan',
+    triggerWord: 'Orð',
+    triggerSegment: 'Bólkur',
+    triggerPage: 'Síða',
+    afterNothing: 'Einki',
+    afterSegment: 'Bólkur',
+    afterPage: 'Síða',
+    tutorTitle: (title) => `Leiðbeining: ${title}`
   },
   reviewCard: {
     title: 'Títt ummæli hjálpir Slova at vaksa',

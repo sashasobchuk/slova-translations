@@ -295,8 +295,9 @@ export const ro: TranslationSchema = {
       clearSearchA11y: 'Șterge căutarea',
       directionA11y: (direction) => `Direcție dicționar: ${direction}`,
       directionAllLanguages: 'Toate limbile'
-    }
-  },
+    },
+      chooseTransLang: 'Mai întâi alege în setări limba pe care o înveți'
+},
   statistic: {
     title: 'Statistici tokenuri',
     filters: {
@@ -546,9 +547,9 @@ export const ro: TranslationSchema = {
     noOriginalLanguage: (lang?: string) => `Nicio limbă originală selectată ${lang}`,
     noSubtitles: (lang?: string) => `Nu există subtitrări în această limbă ${lang}`,
     loadSubtitles: `Se încarcă subtitrările`,
-    noTranslationSubtitles: 'Nu există o traducere a subtitrării pentru această limbă ${lang}',
-    loadSubtitlesError: 'Eroare la încărcarea subtitrărilor: ${reason}',
-    videoUnavailable: 'Videoclipul ${videoId} nu este disponibil pentru descărcarea subtitrărilor (poate fi privat, cu limită de vârstă, șters sau blocat în regiunea ta).',
+    noTranslationSubtitles: (lang?: string) => `Nu există o traducere a subtitrării pentru această limbă ${lang}`,
+    loadSubtitlesError: (reason?: string) => `Eroare la încărcarea subtitrărilor: ${reason}`,
+    videoUnavailable: (videoId?: string) => `Videoclipul ${videoId} nu este disponibil pentru descărcarea subtitrărilor (poate fi privat, cu limită de vârstă, șters sau blocat în regiunea ta).`,
     processing_subtitles: 'Se procesează subtitrările',
     customTranslate: 'Traducere proprie',
     goToVideo: 'Mergeți la video',
@@ -563,8 +564,9 @@ export const ro: TranslationSchema = {
     loadSubtitlesFailed: 'Nu s-au putut încărca subtitrările',
     offlineTranslateA11y: 'Traducerea subtitrărilor',
     offlineTranslateClear: 'Toate traducerile subtitrărilor acestui videoclip vor fi șterse din baza de date, pentru toate motoarele. Această acțiune nu poate fi anulată.',
-    offlineTranslateNote: 'Pornesc temporar traducătorul offline până când va fi disponibilă traducerea automată.'
-  },
+    offlineTranslateNote: 'Pornesc temporar traducătorul offline până când va fi disponibilă traducerea automată.',
+      phrase: 'Frază'
+},
   swipeUndo: {
     noLanguageSelected: 'Nicio limbă selectată',
     undone: 'Anulat',
@@ -3685,7 +3687,16 @@ export const ro: TranslationSchema = {
     afterHintClose: '✕ Închide',
     afterHintStudy: '‹ Învață',
     afterHintKnow: 'Știu ›',
-    afterHintA11y: (option) => `După indiciu: ${option}`
+    afterHintA11y: (option) => `După indiciu: ${option}`,
+    triggerLabel: 'Când să afișeze',
+    afterOpenLabel: 'După deschidere',
+    triggerWord: 'Cuvânt',
+    triggerSegment: 'Segment',
+    triggerPage: 'Pagină',
+    afterNothing: 'Nimic',
+    afterSegment: 'Segment',
+    afterPage: 'Pagină',
+    tutorTitle: (title) => `Tutorial: ${title}`
   },
   reviewCard: {
     title: 'Recenzia dvs. ajută Slova să crească',
@@ -3722,5 +3733,8 @@ export const ro: TranslationSchema = {
     sizeUnknown: 'Dimensiunea nu se cunoaște încă, de aceea nu există procent.',
     percentReal: 'Procentul este real și se actualizează la fiecare 2 secunde.',
     showExplanationA11y: 'Arată explicația'
-  }
+  },
+    subtitles: {
+        noSubtitles: 'Fără subtitrări'
+    }
 }

@@ -3687,7 +3687,16 @@ export const ckb: TranslationSchema = {
     afterHintClose: '✕ نزیک',
     afterHintStudy: 'فێربە',
     afterHintKnow: 'دەزانم ›',
-    afterHintA11y: (option) => `دوای ئاماژەکە: ${option}`
+    afterHintA11y: (option) => `دوای ئاماژەکە: ${option}`,
+    triggerLabel: 'کەی پیشان بدرێت',
+    afterOpenLabel: 'دوای کردنەوە',
+    triggerWord: 'وشە',
+    triggerSegment: 'بەش',
+    triggerPage: 'لاپەڕە',
+    afterNothing: 'هیچ',
+    afterSegment: 'بەش',
+    afterPage: 'لاپەڕە',
+    tutorTitle: (title) => `ڕێنمایی: ${title}`
   },
   reviewCard: {
     title: 'پێداچوونەوەکەت یارمەتی Slova دەدات گەشە بکات',

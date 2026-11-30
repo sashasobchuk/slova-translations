@@ -295,8 +295,9 @@ export const kk: TranslationSchema = {
       clearSearchA11y: 'Іздеуді тазарту',
       directionA11y: (direction) => `Сөздік бағыты: ${direction}`,
       directionAllLanguages: 'Барлық тілдер'
-    }
-  },
+    },
+      chooseTransLang: 'Алдымен баптауларда үйреніп жатқан тілді таңдаңыз'
+},
   statistic: {
     title: 'Токендер статистикасы',
     filters: {
@@ -545,9 +546,9 @@ export const kk: TranslationSchema = {
     noOriginalLanguage: (lang?: string) => `Бастапқы тіл таңдалмаған ${lang}`,
     noSubtitles: (lang?: string) => `Бұл тілде субтитрлер жоқ ${lang}`,
     loadSubtitles: `Субтитрлер жүктелуде`,
-    noTranslationSubtitles: 'Бұл тілде ${lang} субтитр аудармасы жоқ',
-    loadSubtitlesError: 'Субтитрлерді жүктеу сәтсіз аяқталды: ${reason}',
-    videoUnavailable: 'Бұл бейне ${videoId} субтитрлерді жүктеу үшін қолжетімсіз (жеке, жас шектеуі бар, өшірілген немесе аймағыңызда бұғатталған болуы мүмкін).',
+    noTranslationSubtitles: (lang?: string) => `Бұл тілде ${lang} субтитр аудармасы жоқ`,
+    loadSubtitlesError: (reason?: string) => `Субтитрлерді жүктеу сәтсіз аяқталды: ${reason}`,
+    videoUnavailable: (videoId?: string) => `Бұл бейне ${videoId} субтитрлерді жүктеу үшін қолжетімсіз (жеке, жас шектеуі бар, өшірілген немесе аймағыңызда бұғатталған болуы мүмкін).`,
     processing_subtitles: 'Subtitrlardı өңдеу',
     customTranslate: 'Өз аудармасы',
     goToVideo: 'Бейнеге өту',
@@ -562,8 +563,9 @@ export const kk: TranslationSchema = {
     loadSubtitlesFailed: 'Субтитрлерді жүктеу мүмкін болмады',
     offlineTranslateA11y: 'Субтитр аудармасы',
     offlineTranslateClear: 'Осы бейненің барлық субтитр аудармалары барлық қозғалтқыштар үшін дерекқордан жойылады. Бұл әрекетті болдырмау мүмкін емес.',
-    offlineTranslateNote: 'Автоматты аударма пайда болғанша офлайн аудармашыны уақытша қосамын.'
-  },
+    offlineTranslateNote: 'Автоматты аударма пайда болғанша офлайн аудармашыны уақытша қосамын.',
+      phrase: 'Тіркес'
+},
   swipeUndo: {
     noLanguageSelected: 'Тіл таңдалмаған',
     undone: 'Бас тартылды',
@@ -3684,7 +3686,16 @@ export const kk: TranslationSchema = {
     afterHintClose: '✕ Жабу',
     afterHintStudy: '‹ Үйрену',
     afterHintKnow: 'Білемін ›',
-    afterHintA11y: (option) => `Кеңестен кейін: ${option}`
+    afterHintA11y: (option) => `Кеңестен кейін: ${option}`,
+    triggerLabel: 'Қашан көрсету',
+    afterOpenLabel: 'Ашқаннан кейін',
+    triggerWord: 'Сөз',
+    triggerSegment: 'Сегмент',
+    triggerPage: 'Бет',
+    afterNothing: 'Ештеңе',
+    afterSegment: 'Сегмент',
+    afterPage: 'Бет',
+    tutorTitle: (title) => `Нұсқаулық: ${title}`
   },
   reviewCard: {
     title: 'Сіздің пікіріңіз Slova-ның өсуіне көмектеседі',
@@ -3721,5 +3732,8 @@ export const kk: TranslationSchema = {
     sizeUnknown: 'Өлшемі әлі белгісіз, сондықтан пайыз жоқ.',
     percentReal: 'Пайыз нақты және әр 2 секунд сайын жаңарады.',
     showExplanationA11y: 'Түсіндірмені көрсету'
-  }
+  },
+    subtitles: {
+        noSubtitles: 'Субтитрлер жоқ'
+    }
 }

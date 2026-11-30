@@ -3687,7 +3687,16 @@ export const tg: TranslationSchema = {
     afterHintClose: '✕ Ба наздикӣ',
     afterHintStudy: '‹ Омӯзед',
     afterHintKnow: 'Медонам ›',
-    afterHintA11y: (option) => `Пас аз ишора: ${option}`
+    afterHintA11y: (option) => `Пас аз ишора: ${option}`,
+    triggerLabel: 'Кай нишон диҳад',
+    afterOpenLabel: 'Баъд аз кушодан',
+    triggerWord: 'Калима',
+    triggerSegment: 'Сегмент',
+    triggerPage: 'Саҳифа',
+    afterNothing: 'Ҳеҷ',
+    afterSegment: 'Сегмент',
+    afterPage: 'Саҳифа',
+    tutorTitle: (title) => `Роҳнамо: ${title}`
   },
   reviewCard: {
     title: 'Баррасии шумо ба Slova кӯмак мекунад, ки афзоиш ёбад',

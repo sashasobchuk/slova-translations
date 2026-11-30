@@ -3687,7 +3687,16 @@ export const ig: TranslationSchema = {
     afterHintClose: '✕ Nso nso',
     afterHintStudy: '‹ Mụta ihe',
     afterHintKnow: 'Amaara m ›',
-    afterHintA11y: (option) => `Mgbe ihe ngosi ahụ gasịrị: ${option}`
+    afterHintA11y: (option) => `Mgbe ihe ngosi ahụ gasịrị: ${option}`,
+    triggerLabel: 'Mgbe ọ ga-egosi',
+    afterOpenLabel: 'Mgbe meghere',
+    triggerWord: 'Okwu',
+    triggerSegment: 'Akụkụ',
+    triggerPage: 'Peeji',
+    afterNothing: 'Ọ dịghị ihe',
+    afterSegment: 'Akụkụ',
+    afterPage: 'Peeji',
+    tutorTitle: (title) => `Nkuzi: ${title}`
   },
   reviewCard: {
     title: 'Nyocha gị na-enyere Slova aka itolite',

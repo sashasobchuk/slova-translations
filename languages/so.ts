@@ -3687,7 +3687,16 @@ export const so: TranslationSchema = {
     afterHintClose: '✕ dhow',
     afterHintStudy: 'Wax ka baro',
     afterHintKnow: 'Waan ogahay ›',
-    afterHintA11y: (option) => `Ka dib tilmaanta: ${option}`
+    afterHintA11y: (option) => `Ka dib tilmaanta: ${option}`,
+    triggerLabel: 'Marka la tusayo',
+    afterOpenLabel: 'Kadib furitaanka',
+    triggerWord: 'Eray',
+    triggerSegment: 'Qaybta',
+    triggerPage: 'Bog',
+    afterNothing: 'Waxba',
+    afterSegment: 'Qaybta',
+    afterPage: 'Bog',
+    tutorTitle: (title) => `Hagaha: ${title}`
   },
   reviewCard: {
     title: 'Dib u eegistaadu waxay caawisaa Slova koritaanka',

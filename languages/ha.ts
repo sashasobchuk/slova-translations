@@ -295,8 +295,9 @@ export const ha: TranslationSchema = {
       clearSearchA11y: 'Share bincike',
       directionA11y: (direction) => `Alkiblar kamus: ${direction}`,
       directionAllLanguages: 'Dukkan harsuna'
-    }
-  },
+    },
+      chooseTransLang: 'Da farko zaɓi harshen da kake koya a cikin saituna'
+},
   statistic: {
     title: 'Kididdigar Kalmomi',
     filters: {
@@ -546,9 +547,9 @@ export const ha: TranslationSchema = {
     noOriginalLanguage: (lang?: string) => `Ba a zaɓi harshen asali ba ${lang}`,
     noSubtitles: (lang?: string) => `Babu rubutun fina-finai a wannan harshe ${lang}`,
     loadSubtitles: `Ana loda rubutun fina-finai`,
-    noTranslationSubtitles: 'Babu fassarar fassarar bidiyo don wannan harshe ${lang}',
-    loadSubtitlesError: 'An kasa loda fassarar bidiyo: ${reason}',
-    videoUnavailable: 'Bidiyo ${videoId} ba shi da fassarar bidiyo don saukewa (wataƙila na sirri ne, yana da iyakacin shekaru, an goge shi ko kuma an katange shi a yankinku).',
+    noTranslationSubtitles: (lang?: string) => `Babu fassarar fassarar bidiyo don wannan harshe ${lang}`,
+    loadSubtitlesError: (reason?: string) => `An kasa loda fassarar bidiyo: ${reason}`,
+    videoUnavailable: (videoId?: string) => `Bidiyo ${videoId} ba shi da fassarar bidiyo don saukewa (wataƙila na sirri ne, yana da iyakacin shekaru, an goge shi ko kuma an katange shi a yankinku).`,
     processing_subtitles: 'Sarrafa fassarori',
     customTranslate: 'Fassarar kanka',
     goToVideo: 'Jeka bidiyo',
@@ -563,8 +564,9 @@ export const ha: TranslationSchema = {
     loadSubtitlesFailed: 'Ba a iya loda fassarori ba',
     offlineTranslateA11y: 'Fassarar rubutun ƙasa',
     offlineTranslateClear: 'Za a goge duk fassarorin rubutun ƙasa na wannan bidiyon daga rumbun bayanai, ga dukkan injuna. Ba za a iya mayar da wannan ba.',
-    offlineTranslateNote: 'Ana kunna mai fassara ba tare da intanet ba na ɗan lokaci har sai fassarar atomatik ta samu.'
-  },
+    offlineTranslateNote: 'Ana kunna mai fassara ba tare da intanet ba na ɗan lokaci har sai fassarar atomatik ta samu.',
+      phrase: 'Jimla'
+},
   swipeUndo: {
     noLanguageSelected: 'Ba a zaɓi harshe ba',
     undone: 'An soke',
@@ -3687,7 +3689,16 @@ export const ha: TranslationSchema = {
     afterHintClose: '✕ Rufe',
     afterHintStudy: '‹ Koya',
     afterHintKnow: 'Na sani ›',
-    afterHintA11y: (option) => `Bayan alamar: ${option}`
+    afterHintA11y: (option) => `Bayan alamar: ${option}`,
+    triggerLabel: 'Yaushe a nuna',
+    afterOpenLabel: 'Bayan buɗewa',
+    triggerWord: 'Kalma',
+    triggerSegment: 'Sashe',
+    triggerPage: 'Shafi',
+    afterNothing: 'Babu komai',
+    afterSegment: 'Sashe',
+    afterPage: 'Shafi',
+    tutorTitle: (title) => `Koyawa: ${title}`
   },
   reviewCard: {
     title: 'Ra\'ayinku yana taimaka wa Slova ta girma',
@@ -3724,5 +3735,8 @@ export const ha: TranslationSchema = {
     sizeUnknown: 'Ba a san girman ba tukuna, don haka babu kashi.',
     percentReal: 'Kashin na gaskiya ne kuma yana sabuntawa kowane daƙiƙa 2.',
     showExplanationA11y: 'Nuna bayani'
-  }
+  },
+    subtitles: {
+        noSubtitles: 'Babu rubutun fassara'
+    }
 }

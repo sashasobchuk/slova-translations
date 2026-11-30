@@ -3687,7 +3687,16 @@ export const kn: TranslationSchema = {
     afterHintClose: '✕ ಮುಚ್ಚಿ',
     afterHintStudy: 'ಕಲಿಯಿರಿ',
     afterHintKnow: 'ನನಗೆ ಗೊತ್ತು ›',
-    afterHintA11y: (option) => `ಸುಳಿವು ನಂತರ: ${option}`
+    afterHintA11y: (option) => `ಸುಳಿವು ನಂತರ: ${option}`,
+    triggerLabel: 'ಯಾವಾಗ ತೋರಿಸಬೇಕು',
+    afterOpenLabel: 'ತೆರೆದ ನಂತರ',
+    triggerWord: 'ಪದ',
+    triggerSegment: 'ವಿಭಾಗ',
+    triggerPage: 'ಪುಟ',
+    afterNothing: 'ಏನೂ ಇಲ್ಲ',
+    afterSegment: 'ವಿಭಾಗ',
+    afterPage: 'ಪುಟ',
+    tutorTitle: (title) => `ಟ್ಯುಟೋರಿಯಲ್: ${title}`
   },
   reviewCard: {
     title: 'ನಿಮ್ಮ ವಿಮರ್ಶೆ Slova ಬೆಳೆಯಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ',

@@ -3687,7 +3687,16 @@ export const sq: TranslationSchema = {
     afterHintClose: '✕ Afër',
     afterHintStudy: 'Mësoni',
     afterHintKnow: 'E di',
-    afterHintA11y: (option) => `Pas sugjerimit: ${option}`
+    afterHintA11y: (option) => `Pas sugjerimit: ${option}`,
+    triggerLabel: 'Kur të shfaqet',
+    afterOpenLabel: 'Pas hapjes',
+    triggerWord: 'Fjalë',
+    triggerSegment: 'Segment',
+    triggerPage: 'Faqe',
+    afterNothing: 'Asgjë',
+    afterSegment: 'Segment',
+    afterPage: 'Faqe',
+    tutorTitle: (title) => `Udhëzues: ${title}`
   },
   reviewCard: {
     title: 'Shqyrtimi yt ndihmon Slova të rritet',

@@ -3687,7 +3687,16 @@ export const si: TranslationSchema = {
     afterHintClose: '✕ සමීපයි',
     afterHintStudy: 'ඉගෙන ගන්න',
     afterHintKnow: 'මම දන්නවා',
-    afterHintA11y: (option) => `ඉඟියෙන් පස්සේ: ${option}`
+    afterHintA11y: (option) => `ඉඟියෙන් පස්සේ: ${option}`,
+    triggerLabel: 'කවදා පෙන්වන්නද',
+    afterOpenLabel: 'විවෘත කළ පසු',
+    triggerWord: 'වචනය',
+    triggerSegment: 'කොටස',
+    triggerPage: 'පිටුව',
+    afterNothing: 'කිසිවක් නැත',
+    afterSegment: 'කොටස',
+    afterPage: 'පිටුව',
+    tutorTitle: (title) => `නිබන්ධනය: ${title}`
   },
   reviewCard: {
     title: 'ඔබේ සමාලෝචනය Slova වර්ධනය කිරීමට උපකාරී වේ',

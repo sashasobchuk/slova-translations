@@ -296,8 +296,9 @@ export const te: TranslationSchema = {
       clearSearchA11y: 'శోధనను క్లియర్ చేయి',
       directionA11y: (direction) => `నిఘంటువు దిశ: ${direction}`,
       directionAllLanguages: 'అన్ని భాషలు'
-    }
-  },
+    },
+      chooseTransLang: 'ముందుగా సెట్టింగ్‌లలో మీరు నేర్చుకుంటున్న భాషను ఎంచుకోండి'
+},
 
   statistic: {
     title: 'టోకన్ గణాంకాలు',
@@ -552,9 +553,9 @@ export const te: TranslationSchema = {
     noOriginalLanguage: (lang?: string) => `అసలు భాష ఎంపిక చేయబడలేదు ${lang}`,
     noSubtitles: (lang?: string) => `ఈ భాషలో సబ్‌టైటిల్స్ లేవు ${lang}`,
     loadSubtitles: `సబ్‌టైటిల్స్ లోడ్ అవుతున్నాయి`,
-    noTranslationSubtitles: 'ఈ భాష ${lang} కోసం ఉపశీర్షికల అనువాదం అందుబాటులో లేదు',
-    loadSubtitlesError: 'ఉపశీర్షికలను లోడ్ చేయడం విఫలమైంది: ${reason}',
-    videoUnavailable: 'వీడియో ${videoId} ఉపశీర్షికల డౌన్‌లోడ్ కోసం అందుబాటులో లేదు (ఇది ప్రైవేట్ కావచ్చు, వయస్సు పరిమితి కలిగి ఉండవచ్చు, తొలగించబడి ఉండవచ్చు లేదా మీ ప్రాంతంలో బ్లాక్ చేయబడి ఉండవచ్చు).',
+    noTranslationSubtitles: (lang?: string) => `ఈ భాష ${lang} కోసం ఉపశీర్షికల అనువాదం అందుబాటులో లేదు`,
+    loadSubtitlesError: (reason?: string) => `ఉపశీర్షికలను లోడ్ చేయడం విఫలమైంది: ${reason}`,
+    videoUnavailable: (videoId?: string) => `వీడియో ${videoId} ఉపశీర్షికల డౌన్‌లోడ్ కోసం అందుబాటులో లేదు (ఇది ప్రైవేట్ కావచ్చు, వయస్సు పరిమితి కలిగి ఉండవచ్చు, తొలగించబడి ఉండవచ్చు లేదా మీ ప్రాంతంలో బ్లాక్ చేయబడి ఉండవచ్చు).`,
     processing_subtitles: 'సబ్‌టైటిల్స్ ప్రాసెస్ అవుతున్నాయి',
     customTranslate: 'సొంత అనువాదం',
     goToVideo: 'వీడియోకి వెళ్లండి',
@@ -569,8 +570,9 @@ export const te: TranslationSchema = {
     loadSubtitlesFailed: 'సబ్‌టైటిల్స్ లోడ్ చేయడం విఫలమైంది',
     offlineTranslateA11y: 'ఉపశీర్షికల అనువాదం',
     offlineTranslateClear: 'ఈ వీడియో యొక్క అన్ని ఉపశీర్షిక అనువాదాలు అన్ని ఇంజిన్‌ల కోసం డేటాబేస్ నుండి తొలగించబడతాయి. ఈ చర్యను రద్దు చేయలేరు.',
-    offlineTranslateNote: 'ఆటోమేటిక్ అనువాదం అందుబాటులోకి వచ్చే వరకు తాత్కాలికంగా ఆఫ్‌లైన్ అనువాదకాన్ని ఆన్ చేస్తున్నాను.'
-  },
+    offlineTranslateNote: 'ఆటోమేటిక్ అనువాదం అందుబాటులోకి వచ్చే వరకు తాత్కాలికంగా ఆఫ్‌లైన్ అనువాదకాన్ని ఆన్ చేస్తున్నాను.',
+      phrase: 'పదబంధం'
+},
   swipeUndo: {
     noLanguageSelected: 'భాష ఎంపిక చేయలేదు',
     undone: 'రద్దు చేయబడింది',
@@ -3691,7 +3693,16 @@ export const te: TranslationSchema = {
     afterHintClose: '✕ మూసివేయి',
     afterHintStudy: '‹ నేర్చుకో',
     afterHintKnow: 'తెలుసు ›',
-    afterHintA11y: (option) => `సూచన తర్వాత: ${option}`
+    afterHintA11y: (option) => `సూచన తర్వాత: ${option}`,
+    triggerLabel: 'ఎప్పుడు చూపాలి',
+    afterOpenLabel: 'తెరిచిన తర్వాత',
+    triggerWord: 'పదం',
+    triggerSegment: 'భాగం',
+    triggerPage: 'పేజీ',
+    afterNothing: 'ఏమీ లేదు',
+    afterSegment: 'భాగం',
+    afterPage: 'పేజీ',
+    tutorTitle: (title) => `ట్యుటోరియల్: ${title}`
   },
   reviewCard: {
     title: 'మీ సమీక్ష Slova ఎదగడానికి సహాయపడుతుంది',
@@ -3728,5 +3739,8 @@ export const te: TranslationSchema = {
     sizeUnknown: 'పరిమాణం ఇంకా తెలియదు, అందుకే శాతం లేదు.',
     percentReal: 'శాతం నిజమైనది మరియు ప్రతి 2 సెకన్లకు నవీకరించబడుతుంది.',
     showExplanationA11y: 'వివరణ చూపు'
-  }
+  },
+    subtitles: {
+        noSubtitles: 'ఉపశీర్షికలు లేవు'
+    }
 }

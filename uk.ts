@@ -3735,7 +3735,16 @@ export const uk = {
     afterHintClose: '✕ Закрити',
     afterHintStudy: '‹ Вивчити',
     afterHintKnow: 'Знаю ›',
-    afterHintA11y: (option) => `Після підказки: ${option}`
+    afterHintA11y: (option) => `Після підказки: ${option}`,
+    triggerLabel: 'Коли показувати',
+    afterOpenLabel: 'Після відкриття',
+    triggerWord: 'Слово',
+    triggerSegment: 'Сегмент',
+    triggerPage: 'Сторінка',
+    afterNothing: 'Нічого',
+    afterSegment: 'Сегмент',
+    afterPage: 'Сторінка',
+    tutorTitle: (title) => `Тутор: ${title}`
   },
   reviewCard: {
     title: 'Відгук допоможе Slova рости',

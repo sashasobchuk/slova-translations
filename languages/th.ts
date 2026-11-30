@@ -299,8 +299,9 @@ export const th: TranslationSchema = {
       clearSearchA11y: 'ล้างการค้นหา',
       directionA11y: (direction) => `ทิศทางของพจนานุกรม: ${direction}`,
       directionAllLanguages: 'ทุกภาษา'
-    }
-  },
+    },
+      chooseTransLang: 'ก่อนอื่นให้เลือกภาษาที่คุณกำลังเรียนในการตั้งค่า'
+},
 
   statistic: {
     title: 'สถิติโทเค็น',
@@ -555,9 +556,9 @@ export const th: TranslationSchema = {
     noOriginalLanguage: (lang?: string) => `ไม่ได้เลือกภาษาต้นฉบับ ${lang}`,
     noSubtitles: (lang?: string) => `ไม่มีซับไตเติลในภาษานี้ ${lang}`,
     loadSubtitles: `กำลังโหลดซับไตเติล`,
-    noTranslationSubtitles: 'ไม่มีคำแปลซับไตเติลสำหรับภาษานี้ ${lang}',
-    loadSubtitlesError: 'โหลดซับไตเติลล้มเหลว: ${reason}',
-    videoUnavailable: 'วิดีโอ ${videoId} ไม่สามารถดาวน์โหลดซับไตเติลได้ (อาจเป็นวิดีโอส่วนตัว, จำกัดอายุ, ถูกลบ หรือถูกบล็อกในภูมิภาคของคุณ)',
+    noTranslationSubtitles: (lang?: string) => `ไม่มีคำแปลซับไตเติลสำหรับภาษานี้ ${lang}`,
+    loadSubtitlesError: (reason?: string) => `โหลดซับไตเติลล้มเหลว: ${reason}`,
+    videoUnavailable: (videoId?: string) => `วิดีโอ ${videoId} ไม่สามารถดาวน์โหลดซับไตเติลได้ (อาจเป็นวิดีโอส่วนตัว, จำกัดอายุ, ถูกลบ หรือถูกบล็อกในภูมิภาคของคุณ)`,
     processing_subtitles: 'กำลังประมวลผลคำบรรยาย',
     customTranslate: 'คำแปลของคุณเอง',
     goToVideo: 'ไปยังวิดีโอ',
@@ -572,8 +573,9 @@ export const th: TranslationSchema = {
     loadSubtitlesFailed: 'โหลดคำบรรยายไม่สำเร็จ',
     offlineTranslateA11y: 'การแปลคำบรรยาย',
     offlineTranslateClear: 'คำแปลคำบรรยายทั้งหมดของวิดีโอนี้จะถูกลบออกจากฐานข้อมูลสำหรับทุกเอนจิน การดำเนินการนี้ไม่สามารถย้อนกลับได้',
-    offlineTranslateNote: 'เปิดตัวแปลแบบออฟไลน์ชั่วคราวจนกว่าจะมีคำแปลอัตโนมัติ'
-  },
+    offlineTranslateNote: 'เปิดตัวแปลแบบออฟไลน์ชั่วคราวจนกว่าจะมีคำแปลอัตโนมัติ',
+      phrase: 'วลี'
+},
   swipeUndo: {
     noLanguageSelected: 'ไม่ได้เลือกภาษา',
     undone: 'ยกเลิกแล้ว',
@@ -3694,7 +3696,16 @@ export const th: TranslationSchema = {
     afterHintClose: '✕ ปิด',
     afterHintStudy: '‹ เรียน',
     afterHintKnow: 'รู้แล้ว ›',
-    afterHintA11y: (option) => `หลังคำใบ้: ${option}`
+    afterHintA11y: (option) => `หลังคำใบ้: ${option}`,
+    triggerLabel: 'แสดงเมื่อไร',
+    afterOpenLabel: 'หลังเปิด',
+    triggerWord: 'คำ',
+    triggerSegment: 'ช่วง',
+    triggerPage: 'หน้า',
+    afterNothing: 'ไม่ทำ',
+    afterSegment: 'ช่วง',
+    afterPage: 'หน้า',
+    tutorTitle: (title) => `บทสอน: ${title}`
   },
   reviewCard: {
     title: 'รีวิวของคุณช่วยให้ Slova เติบโต',
@@ -3731,5 +3742,8 @@ export const th: TranslationSchema = {
     sizeUnknown: 'ยังไม่ทราบขนาด จึงไม่มีเปอร์เซ็นต์',
     percentReal: 'เปอร์เซ็นต์เป็นค่าจริงและอัปเดตทุก 2 วินาที',
     showExplanationA11y: 'แสดงคำอธิบาย'
-  }
+  },
+    subtitles: {
+        noSubtitles: 'ไม่มีคำบรรยาย'
+    }
 }

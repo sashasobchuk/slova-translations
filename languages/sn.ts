@@ -3687,7 +3687,16 @@ export const sn: TranslationSchema = {
     afterHintClose: '✕ Pedyo',
     afterHintStudy: 'Dzidza',
     afterHintKnow: 'Ndinoziva ›',
-    afterHintA11y: (option) => `Pashure pechiratidzo: ${option}`
+    afterHintA11y: (option) => `Pashure pechiratidzo: ${option}`,
+    triggerLabel: 'Rinhi kuratidza',
+    afterOpenLabel: 'Mushure mekuvhura',
+    triggerWord: 'Izwi',
+    triggerSegment: 'Chikamu',
+    triggerPage: 'Peji',
+    afterNothing: 'Hapana',
+    afterSegment: 'Chikamu',
+    afterPage: 'Peji',
+    tutorTitle: (title) => `Dzidziso: ${title}`
   },
   reviewCard: {
     title: 'Ongororo yako inobatsira Slova kukura',

@@ -3687,7 +3687,16 @@ export const ms: TranslationSchema = {
     afterHintClose: '✕ Berhampiran',
     afterHintStudy: '‹ Belajar',
     afterHintKnow: 'Saya tahu',
-    afterHintA11y: (option) => `Selepas petunjuk: ${option}`
+    afterHintA11y: (option) => `Selepas petunjuk: ${option}`,
+    triggerLabel: 'Bila hendak dipaparkan',
+    afterOpenLabel: 'Selepas dibuka',
+    triggerWord: 'Perkataan',
+    triggerSegment: 'Segmen',
+    triggerPage: 'Halaman',
+    afterNothing: 'Tiada',
+    afterSegment: 'Segmen',
+    afterPage: 'Halaman',
+    tutorTitle: (title) => `Tutorial: ${title}`
   },
   reviewCard: {
     title: 'Ulasan anda membantu Slova berkembang',

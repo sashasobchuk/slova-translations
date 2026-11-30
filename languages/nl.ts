@@ -299,8 +299,9 @@ export const nl: TranslationSchema = {
       clearSearchA11y: 'Wis zoekopdracht',
       directionA11y: (direction) => `Richting woordenboek: ${direction}`,
       directionAllLanguages: 'Alle talen'
-    }
-  },
+    },
+      chooseTransLang: 'Kies eerst in de instellingen de taal die je leert'
+},
 
   statistic: {
     title: 'Token Statistieken',
@@ -555,9 +556,9 @@ export const nl: TranslationSchema = {
     noOriginalLanguage: (lang?: string) => `Geen originele taal geselecteerd ${lang}`,
     noSubtitles: (lang?: string) => `Geen ondertitels in deze taal ${lang}`,
     loadSubtitles: `Ondertitels worden geladen`,
-    noTranslationSubtitles: 'Geen ondertitelvertaling beschikbaar voor deze taal ${lang}',
-    loadSubtitlesError: 'Laden van ondertitels mislukt: ${reason}',
-    videoUnavailable: 'Video ${videoId} is niet beschikbaar voor het downloaden van ondertitels (mogelijk privé, leeftijdsbeperkt, verwijderd of geblokkeerd in jouw regio).',
+    noTranslationSubtitles: (lang?: string) => `Geen ondertitelvertaling beschikbaar voor deze taal ${lang}`,
+    loadSubtitlesError: (reason?: string) => `Laden van ondertitels mislukt: ${reason}`,
+    videoUnavailable: (videoId?: string) => `Video ${videoId} is niet beschikbaar voor het downloaden van ondertitels (mogelijk privé, leeftijdsbeperkt, verwijderd of geblokkeerd in jouw regio).`,
     processing_subtitles: 'Ondertitels verwerken',
     customTranslate: 'Eigen vertaling',
     goToVideo: 'Ga naar video',
@@ -572,8 +573,9 @@ export const nl: TranslationSchema = {
     loadSubtitlesFailed: 'Ondertitels laden mislukt',
     offlineTranslateA11y: 'Ondertitelvertaling',
     offlineTranslateClear: 'Alle ondertitelvertalingen van deze video worden voor alle engines uit de database verwijderd. Dit kan niet ongedaan worden gemaakt.',
-    offlineTranslateNote: 'De offline vertaler wordt tijdelijk ingeschakeld totdat er een automatische vertaling is.'
-  },
+    offlineTranslateNote: 'De offline vertaler wordt tijdelijk ingeschakeld totdat er een automatische vertaling is.',
+      phrase: 'Zin'
+},
   swipeUndo: {
     noLanguageSelected: 'Geen taal geselecteerd',
     undone: 'Geannuleerd',
@@ -3695,7 +3697,16 @@ export const nl: TranslationSchema = {
     afterHintClose: '✕ Sluiten',
     afterHintStudy: '‹ Leren',
     afterHintKnow: 'Ken ik ›',
-    afterHintA11y: (option) => `Na de hint: ${option}`
+    afterHintA11y: (option) => `Na de hint: ${option}`,
+    triggerLabel: 'Wanneer tonen',
+    afterOpenLabel: 'Na openen',
+    triggerWord: 'Woord',
+    triggerSegment: 'Segment',
+    triggerPage: 'Pagina',
+    afterNothing: 'Niets',
+    afterSegment: 'Segment',
+    afterPage: 'Pagina',
+    tutorTitle: (title) => `Tutorial: ${title}`
   },
   reviewCard: {
     title: 'Je recensie helpt Slova groeien',
@@ -3732,5 +3743,8 @@ export const nl: TranslationSchema = {
     sizeUnknown: 'De grootte is nog niet bekend, daarom is er geen percentage.',
     percentReal: 'Het percentage is echt en wordt elke 2 seconden bijgewerkt.',
     showExplanationA11y: 'Uitleg tonen'
-  }
+  },
+    subtitles: {
+        noSubtitles: 'Geen ondertitels'
+    }
 }

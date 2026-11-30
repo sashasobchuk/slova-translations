@@ -3687,7 +3687,16 @@ export const sd: TranslationSchema = {
     afterHintClose: '✕ ويجهو',
     afterHintStudy: '‹ سکو',
     afterHintKnow: 'مان ڄاڻان ٿو ›',
-    afterHintA11y: (option) => `اشاري کان پوءِ: ${option}`
+    afterHintA11y: (option) => `اشاري کان پوءِ: ${option}`,
+    triggerLabel: 'ڪڏهن ڏيکارجي',
+    afterOpenLabel: 'کولڻ کان پوءِ',
+    triggerWord: 'لفظ',
+    triggerSegment: 'حصو',
+    triggerPage: 'صفحو',
+    afterNothing: 'ڪجھ نه',
+    afterSegment: 'حصو',
+    afterPage: 'صفحو',
+    tutorTitle: (title) => `رهنمائي: ${title}`
   },
   reviewCard: {
     title: 'توھان جو جائزو مدد ڪري ٿو Slova وڌو',

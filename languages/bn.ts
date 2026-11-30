@@ -301,8 +301,9 @@ export const bn: TranslationSchema = {
       clearSearchA11y: 'অনুসন্ধান মুছুন',
       directionA11y: (direction) => `শব্দভান্ডারের দিক: ${direction}`,
       directionAllLanguages: 'সব ভাষা'
-    }
-  },
+    },
+      chooseTransLang: 'প্রথমে সেটিংসে আপনি যে ভাষা শিখছেন তা নির্বাচন করুন'
+},
   statistic: {
     title: 'শব্দের পরিসংখ্যান',
     filters: {
@@ -551,9 +552,9 @@ export const bn: TranslationSchema = {
     noOriginalLanguage: (lang?: string) => `মূল ভাষা নির্বাচন করা হয়নি ${lang}`,
     noSubtitles: (lang?: string) => `এই ভাষায় কোনো সাবটাইটেল নেই ${lang}`,
     loadSubtitles: `সাবটাইটেল লোড হচ্ছে`,
-    noTranslationSubtitles: 'এই ভাষায় ${lang} কোনো সাবটাইটেল অনুবাদ নেই',
-    loadSubtitlesError: 'সাবটাইটেল লোড করা যায়নি: ${reason}',
-    videoUnavailable: 'ভিডিও ${videoId} সাবটাইটেল ডাউনলোডের জন্য উপলব্ধ নয় (সম্ভবত এটি ব্যক্তিগত, বয়সের সীমাবদ্ধতা রয়েছে, মুছে ফেলা হয়েছে বা আপনার অঞ্চলে অবরুদ্ধ)।',
+    noTranslationSubtitles: (lang?: string) => `এই ভাষায় ${lang} কোনো সাবটাইটেল অনুবাদ নেই`,
+    loadSubtitlesError: (reason?: string) => `সাবটাইটেল লোড করা যায়নি: ${reason}`,
+    videoUnavailable: (videoId?: string) => `ভিডিও ${videoId} সাবটাইটেল ডাউনলোডের জন্য উপলব্ধ নয় (সম্ভবত এটি ব্যক্তিগত, বয়সের সীমাবদ্ধতা রয়েছে, মুছে ফেলা হয়েছে বা আপনার অঞ্চলে অবরুদ্ধ)।`,
     processing_subtitles: 'সাবটাইটেল প্রক্রিয়াকরণ করা হচ্ছে',
     customTranslate: 'নিজস্ব অনুবাদ',
     goToVideo: 'ভিডিওতে যান',
@@ -568,8 +569,9 @@ export const bn: TranslationSchema = {
     loadSubtitlesFailed: 'সাবটাইটেল লোড করা যায়নি',
     offlineTranslateA11y: 'সাবটাইটেল অনুবাদ',
     offlineTranslateClear: 'এই ভিডিওর সব সাবটাইটেল অনুবাদ সব ইঞ্জিনের জন্য ডেটাবেস থেকে মুছে ফেলা হবে। এটি পূর্বাবস্থায় ফেরানো যাবে না।',
-    offlineTranslateNote: 'স্বয়ংক্রিয় অনুবাদ না পাওয়া পর্যন্ত সাময়িকভাবে অফলাইন অনুবাদক চালু করছি।'
-  },
+    offlineTranslateNote: 'স্বয়ংক্রিয় অনুবাদ না পাওয়া পর্যন্ত সাময়িকভাবে অফলাইন অনুবাদক চালু করছি।',
+      phrase: 'বাক্যাংশ'
+},
   swipeUndo: {
     noLanguageSelected: 'কোনো ভাষা নির্বাচন করা হয়নি',
     undone: 'বাতিল করা হয়েছে',
@@ -3692,7 +3694,16 @@ export const bn: TranslationSchema = {
     afterHintClose: '✕ বন্ধ করুন',
     afterHintStudy: '‹ শিখুন',
     afterHintKnow: 'জানি ›',
-    afterHintA11y: (option) => `ইঙ্গিতের পরে: ${option}`
+    afterHintA11y: (option) => `ইঙ্গিতের পরে: ${option}`,
+    triggerLabel: 'কখন দেখাবে',
+    afterOpenLabel: 'খোলার পরে',
+    triggerWord: 'শব্দ',
+    triggerSegment: 'অংশ',
+    triggerPage: 'পৃষ্ঠা',
+    afterNothing: 'কিছু না',
+    afterSegment: 'অংশ',
+    afterPage: 'পৃষ্ঠা',
+    tutorTitle: (title) => `টিউটর: ${title}`
   },
   reviewCard: {
     title: 'আপনার রিভিউ Slova-কে বড় হতে সাহায্য করে',
@@ -3729,5 +3740,8 @@ export const bn: TranslationSchema = {
     sizeUnknown: 'আকার এখনও জানা নেই, তাই শতাংশ নেই।',
     percentReal: 'শতাংশটি আসল এবং প্রতি 2 সেকেন্ডে হালনাগাদ হয়।',
     showExplanationA11y: 'ব্যাখ্যা দেখান'
-  }
+  },
+    subtitles: {
+        noSubtitles: 'কোনো সাবটাইটেল নেই'
+    }
 }

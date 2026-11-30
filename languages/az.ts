@@ -3687,7 +3687,16 @@ export const az: TranslationSchema = {
     afterHintClose: '✕ Yaxın',
     afterHintStudy: '‹ Öyrənin',
     afterHintKnow: 'Bilirəm ›',
-    afterHintA11y: (option) => `Hintdən sonra: ${option}`
+    afterHintA11y: (option) => `Hintdən sonra: ${option}`,
+    triggerLabel: 'Nə vaxt göstərmək',
+    afterOpenLabel: 'Açıldıqdan sonra',
+    triggerWord: 'Söz',
+    triggerSegment: 'Seqment',
+    triggerPage: 'Səhifə',
+    afterNothing: 'Heç nə',
+    afterSegment: 'Seqment',
+    afterPage: 'Səhifə',
+    tutorTitle: (title) => `Bələdçi: ${title}`
   },
   reviewCard: {
     title: 'Baxışınız Slova böyüməyə kömək edir',

@@ -3687,7 +3687,16 @@ export const pa: TranslationSchema = {
     afterHintClose: '✕ ਨੇੜੇ',
     afterHintStudy: 'ਸਿੱਖੋ',
     afterHintKnow: 'ਮੈਂ ਜਾਣਦਾ ਹਾਂ ›',
-    afterHintA11y: (option) => `ਸੰਕੇਤ ਤੋਂ ਬਾਅਦਃ ${option}`
+    afterHintA11y: (option) => `ਸੰਕੇਤ ਤੋਂ ਬਾਅਦਃ ${option}`,
+    triggerLabel: 'ਕਦੋਂ ਦਿਖਾਉਣਾ',
+    afterOpenLabel: 'ਖੁੱਲ੍ਹਣ ਤੋਂ ਬਾਅਦ',
+    triggerWord: 'ਸ਼ਬਦ',
+    triggerSegment: 'ਭਾਗ',
+    triggerPage: 'ਸਫ਼ਾ',
+    afterNothing: 'ਕੁਝ ਨਹੀਂ',
+    afterSegment: 'ਭਾਗ',
+    afterPage: 'ਸਫ਼ਾ',
+    tutorTitle: (title) => `ਟਿਊਟੋਰਿਅਲ: ${title}`
   },
   reviewCard: {
     title: 'ਤੁਹਾਡੀ ਸਮੀਖਿਆ Slova ਨੂੰ ਵਧਣ ਵਿੱਚ ਮਦਦ ਕਰਦੀ ਹੈ',

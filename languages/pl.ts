@@ -299,8 +299,9 @@ export const pl: TranslationSchema = {
       clearSearchA11y: 'Wyczyść wyszukiwanie',
       directionA11y: (direction) => `Kierunek słownika: ${direction}`,
       directionAllLanguages: 'Wszystkie języki'
-    }
-  },
+    },
+      chooseTransLang: 'Najpierw wybierz w ustawieniach język, którego się uczysz'
+},
 
   statistic: {
     title: 'Statystyki tokenów',
@@ -555,9 +556,9 @@ export const pl: TranslationSchema = {
     noOriginalLanguage: (lang?: string) => `Nie wybrano oryginalnego języka ${lang}`,
     noSubtitles: (lang?: string) => `Brak napisów w tym języku ${lang}`,
     loadSubtitles: `Ładowanie napisów`,
-    noTranslationSubtitles: 'Brak tłumaczenia napisów dla tego języka ${lang}',
-    loadSubtitlesError: 'Nie udało się załadować napisów: ${reason}',
-    videoUnavailable: 'Wideo ${videoId} jest niedostępne do pobrania napisów (może być prywatne, z ograniczeniem wiekowym, usunięte lub zablokowane w Twoim regionie).',
+    noTranslationSubtitles: (lang?: string) => `Brak tłumaczenia napisów dla tego języka ${lang}`,
+    loadSubtitlesError: (reason?: string) => `Nie udało się załadować napisów: ${reason}`,
+    videoUnavailable: (videoId?: string) => `Wideo ${videoId} jest niedostępne do pobrania napisów (może być prywatne, z ograniczeniem wiekowym, usunięte lub zablokowane w Twoim regionie).`,
     processing_subtitles: 'Przetwarzanie napisów',
     customTranslate: 'Własne tłumaczenie',
     goToVideo: 'Przejdź do wideo',
@@ -572,8 +573,9 @@ export const pl: TranslationSchema = {
     loadSubtitlesFailed: 'Nie udało się wczytać napisów',
     offlineTranslateA11y: 'Tłumaczenie napisów',
     offlineTranslateClear: 'Wszystkie tłumaczenia napisów tego filmu zostaną usunięte z bazy danych dla wszystkich silników. Tej operacji nie można cofnąć.',
-    offlineTranslateNote: 'Tymczasowo włączam tłumacza offline, dopóki nie będzie automatycznego tłumaczenia.'
-  },
+    offlineTranslateNote: 'Tymczasowo włączam tłumacza offline, dopóki nie będzie automatycznego tłumaczenia.',
+      phrase: 'Fraza'
+},
   swipeUndo: {
     noLanguageSelected: 'Nie wybrano języka',
     undone: 'Anulowano',
@@ -3694,7 +3696,16 @@ export const pl: TranslationSchema = {
     afterHintClose: '✕ Zamknij',
     afterHintStudy: '‹ Ucz się',
     afterHintKnow: 'Znam ›',
-    afterHintA11y: (option) => `Po podpowiedzi: ${option}`
+    afterHintA11y: (option) => `Po podpowiedzi: ${option}`,
+    triggerLabel: 'Kiedy pokazać',
+    afterOpenLabel: 'Po otwarciu',
+    triggerWord: 'Słowo',
+    triggerSegment: 'Segment',
+    triggerPage: 'Strona',
+    afterNothing: 'Nic',
+    afterSegment: 'Segment',
+    afterPage: 'Strona',
+    tutorTitle: (title) => `Samouczek: ${title}`
   },
   reviewCard: {
     title: 'Twoja opinia pomaga Slova się rozwijać',
@@ -3731,5 +3742,8 @@ export const pl: TranslationSchema = {
     sizeUnknown: 'Rozmiar nie jest jeszcze znany, dlatego nie ma procentu.',
     percentReal: 'Procent jest prawdziwy i odświeża się co 2 sekundy.',
     showExplanationA11y: 'Pokaż wyjaśnienie'
-  }
+  },
+    subtitles: {
+        noSubtitles: 'Brak napisów'
+    }
 }

@@ -295,8 +295,9 @@ export const sv: TranslationSchema = {
       clearSearchA11y: 'Rensa sökning',
       directionA11y: (direction) => `Ordbokens riktning: ${direction}`,
       directionAllLanguages: 'Alla språk'
-    }
-  },
+    },
+      chooseTransLang: 'Välj först språket du lär dig i inställningarna'
+},
   statistic: {
     title: 'Tokenstatistik',
     filters: {
@@ -546,9 +547,9 @@ export const sv: TranslationSchema = {
     noOriginalLanguage: (lang?: string) => `Inget originalspråk valt ${lang}`,
     noSubtitles: (lang?: string) => `Inga undertexter på detta språk ${lang}`,
     loadSubtitles: `Laddar undertexter`,
-    noTranslationSubtitles: 'Ingen undertextöversättning tillgänglig för det här språket ${lang}',
-    loadSubtitlesError: 'Misslyckades med att ladda undertexter: ${reason}',
-    videoUnavailable: 'Videon ${videoId} är inte tillgänglig för nedladdning av undertexter (den kan vara privat, åldersbegränsad, borttagen eller blockerad i din region).',
+    noTranslationSubtitles: (lang?: string) => `Ingen undertextöversättning tillgänglig för det här språket ${lang}`,
+    loadSubtitlesError: (reason?: string) => `Misslyckades med att ladda undertexter: ${reason}`,
+    videoUnavailable: (videoId?: string) => `Videon ${videoId} är inte tillgänglig för nedladdning av undertexter (den kan vara privat, åldersbegränsad, borttagen eller blockerad i din region).`,
     processing_subtitles: 'Bearbetar undertexter',
     customTranslate: 'Egen översättning',
     goToVideo: 'Gå till video',
@@ -563,8 +564,9 @@ export const sv: TranslationSchema = {
     loadSubtitlesFailed: 'Det gick inte att läsa in undertexterna',
     offlineTranslateA11y: 'Översättning av undertexter',
     offlineTranslateClear: 'Alla översättningar av undertexter för den här videon raderas från databasen, för alla motorer. Det går inte att ångra.',
-    offlineTranslateNote: 'Slår tillfälligt på offlineöversättaren tills automatisk översättning finns.'
-  },
+    offlineTranslateNote: 'Slår tillfälligt på offlineöversättaren tills automatisk översättning finns.',
+      phrase: 'Fras'
+},
   swipeUndo: {
     noLanguageSelected: 'Inget språk valt',
     undone: 'Avbruten',
@@ -3686,7 +3688,16 @@ export const sv: TranslationSchema = {
     afterHintClose: '✕ Stäng',
     afterHintStudy: '‹ Lär dig',
     afterHintKnow: 'Kan det ›',
-    afterHintA11y: (option) => `Efter tipset: ${option}`
+    afterHintA11y: (option) => `Efter tipset: ${option}`,
+    triggerLabel: 'När ska visas',
+    afterOpenLabel: 'Efter öppning',
+    triggerWord: 'Ord',
+    triggerSegment: 'Segment',
+    triggerPage: 'Sida',
+    afterNothing: 'Inget',
+    afterSegment: 'Segment',
+    afterPage: 'Sida',
+    tutorTitle: (title) => `Guide: ${title}`
   },
   reviewCard: {
     title: 'Ditt omdöme hjälper Slova att växa',
@@ -3723,5 +3734,8 @@ export const sv: TranslationSchema = {
     sizeUnknown: 'Storleken är inte känd än, därför finns ingen procent.',
     percentReal: 'Procenten är verklig och uppdateras varannan sekund.',
     showExplanationA11y: 'Visa förklaring'
-  }
+  },
+    subtitles: {
+        noSubtitles: 'Inga undertexter'
+    }
 }

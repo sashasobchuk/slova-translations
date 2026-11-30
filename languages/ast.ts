@@ -3687,7 +3687,16 @@ export const ast: TranslationSchema = {
     afterHintClose: '✕ Fecha',
     afterHintStudy: '" Aprender',
     afterHintKnow: 'Yo sé',
-    afterHintA11y: (option) => `Dempués de la pista: ${option}`
+    afterHintA11y: (option) => `Dempués de la pista: ${option}`,
+    triggerLabel: 'Cuándo amosar',
+    afterOpenLabel: 'Dempués d\'abrir',
+    triggerWord: 'Pallabra',
+    triggerSegment: 'Segmentu',
+    triggerPage: 'Páxina',
+    afterNothing: 'Nada',
+    afterSegment: 'Segmentu',
+    afterPage: 'Páxina',
+    tutorTitle: (title) => `Guía: ${title}`
   },
   reviewCard: {
     title: 'La to revisión ayuda a Slova a crecer',

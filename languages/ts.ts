@@ -3687,7 +3687,16 @@ export const ts: TranslationSchema = {
     afterHintClose: '✕ Ku pfala',
     afterHintStudy: '‹ Dyondza',
     afterHintKnow: 'Ndza swi tiva ›',
-    afterHintA11y: (option) => `Endzhaku ka vuthala: ${option}`
+    afterHintA11y: (option) => `Endzhaku ka vuthala: ${option}`,
+    triggerLabel: 'Rini ku kombisa',
+    afterOpenLabel: 'Endzhaku ka ku pfula',
+    triggerWord: 'Rito',
+    triggerSegment: 'Xiphemu',
+    triggerPage: 'Tluka',
+    afterNothing: 'Nchumu',
+    afterSegment: 'Xiphemu',
+    afterPage: 'Tluka',
+    tutorTitle: (title) => `Dyondzo: ${title}`
   },
   reviewCard: {
     title: 'Nkambisiso wa wena wu pfuna Slova ku kula',

@@ -3687,7 +3687,16 @@ export const my: TranslationSchema = {
     afterHintClose: '✕ အနီးကပ်',
     afterHintStudy: '‹ သင်ယူပါ',
     afterHintKnow: 'ငါသိတယ်"',
-    afterHintA11y: (option) => `အရိပ်အယောင်နောက်မှာ: ${option}`
+    afterHintA11y: (option) => `အရိပ်အယောင်နောက်မှာ: ${option}`,
+    triggerLabel: 'ဘယ်အချိန်ပြမလဲ',
+    afterOpenLabel: 'ဖွင့်ပြီးနောက်',
+    triggerWord: 'စကားလုံး',
+    triggerSegment: 'အပိုင်း',
+    triggerPage: 'စာမျက်နှာ',
+    afterNothing: 'ဘာမှမလုပ်',
+    afterSegment: 'အပိုင်း',
+    afterPage: 'စာမျက်နှာ',
+    tutorTitle: (title) => `သင်ခန်းစာ: ${title}`
   },
   reviewCard: {
     title: 'သင်၏ သုံးသပ်ချက်သည် Slova ကို ကြီးထွားစေသည်။',

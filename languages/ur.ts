@@ -3687,7 +3687,16 @@ export const ur: TranslationSchema = {
     afterHintClose: '✕ قریب',
     afterHintStudy: '‹ سیکھیں',
     afterHintKnow: 'میں جانتا ہوں ›',
-    afterHintA11y: (option) => `اشارہ کے بعد: ${option}`
+    afterHintA11y: (option) => `اشارہ کے بعد: ${option}`,
+    triggerLabel: 'کب دکھائیں',
+    afterOpenLabel: 'کھلنے کے بعد',
+    triggerWord: 'لفظ',
+    triggerSegment: 'حصہ',
+    triggerPage: 'صفحہ',
+    afterNothing: 'کچھ نہیں',
+    afterSegment: 'حصہ',
+    afterPage: 'صفحہ',
+    tutorTitle: (title) => `رہنما: ${title}`
   },
   reviewCard: {
     title: 'آپ کا جائزہ Slova بڑھنے میں مدد کرتا ہے',

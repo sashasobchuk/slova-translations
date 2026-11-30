@@ -299,8 +299,9 @@ export const tr: TranslationSchema = {
       clearSearchA11y: 'Aramayı temizle',
       directionA11y: (direction) => `Sözlük yönü: ${direction}`,
       directionAllLanguages: 'Tüm diller'
-    }
-  },
+    },
+      chooseTransLang: 'Önce ayarlardan öğrendiğiniz dili seçin'
+},
 
   statistic: {
     title: 'Token İstatistikleri',
@@ -555,9 +556,9 @@ export const tr: TranslationSchema = {
     noOriginalLanguage: (lang?: string) => `Orijinal dil seçilmedi ${lang}`,
     noSubtitles: (lang?: string) => `Bu dilde altyazı yok ${lang}`,
     loadSubtitles: `Altyazılar yükleniyor`,
-    noTranslationSubtitles: 'Bu dil ${lang} için altyazı çevirisi yok',
-    loadSubtitlesError: 'Altyazı yüklenemedi: ${reason}',
-    videoUnavailable: 'Video ${videoId} altyazı indirme için kullanılamıyor (özel, yaş kısıtlamalı, silinmiş veya bölgenizde engellenmiş olabilir).',
+    noTranslationSubtitles: (lang?: string) => `Bu dil ${lang} için altyazı çevirisi yok`,
+    loadSubtitlesError: (reason?: string) => `Altyazı yüklenemedi: ${reason}`,
+    videoUnavailable: (videoId?: string) => `Video ${videoId} altyazı indirme için kullanılamıyor (özel, yaş kısıtlamalı, silinmiş veya bölgenizde engellenmiş olabilir).`,
     processing_subtitles: 'Altyazılar işleniyor',
     customTranslate: 'Kendi çeviriniz',
     goToVideo: 'Videoya git',
@@ -572,8 +573,9 @@ export const tr: TranslationSchema = {
     loadSubtitlesFailed: 'Altyazılar yüklenemedi',
     offlineTranslateA11y: 'Altyazı çevirisi',
     offlineTranslateClear: 'Bu videonun tüm altyazı çevirileri, tüm motorlar için veritabanından silinecek. Bu işlem geri alınamaz.',
-    offlineTranslateNote: 'Otomatik çeviri gelene kadar çevrimdışı çevirmen geçici olarak açılıyor.'
-  },
+    offlineTranslateNote: 'Otomatik çeviri gelene kadar çevrimdışı çevirmen geçici olarak açılıyor.',
+      phrase: 'İfade'
+},
   swipeUndo: {
     noLanguageSelected: 'Dil seçilmedi',
     undone: 'İptal edildi',
@@ -3695,7 +3697,16 @@ export const tr: TranslationSchema = {
     afterHintClose: '✕ Kapat',
     afterHintStudy: '‹ Öğren',
     afterHintKnow: 'Biliyorum ›',
-    afterHintA11y: (option) => `İpucundan sonra: ${option}`
+    afterHintA11y: (option) => `İpucundan sonra: ${option}`,
+    triggerLabel: 'Ne zaman gösterilsin',
+    afterOpenLabel: 'Açıldıktan sonra',
+    triggerWord: 'Kelime',
+    triggerSegment: 'Bölüm',
+    triggerPage: 'Sayfa',
+    afterNothing: 'Hiçbir şey',
+    afterSegment: 'Bölüm',
+    afterPage: 'Sayfa',
+    tutorTitle: (title) => `Rehber: ${title}`
   },
   reviewCard: {
     title: 'Yorumunuz Slova\'nın büyümesine yardımcı olur',
@@ -3732,5 +3743,8 @@ export const tr: TranslationSchema = {
     sizeUnknown: 'Boyut henüz bilinmiyor, bu yüzden yüzde yok.',
     percentReal: 'Yüzde gerçektir ve her 2 saniyede güncellenir.',
     showExplanationA11y: 'Açıklamayı göster'
-  }
+  },
+    subtitles: {
+        noSubtitles: 'Altyazı yok'
+    }
 }

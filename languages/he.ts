@@ -295,8 +295,9 @@ export const he: TranslationSchema = {
       clearSearchA11y: 'נקה חיפוש',
       directionA11y: (direction) => `כיוון המילון: ${direction}`,
       directionAllLanguages: 'כל השפות'
-    }
-  },
+    },
+      chooseTransLang: 'תחילה בחרו בהגדרות את השפה שאתם לומדים'
+},
   statistic: {
     title: 'סטטיסטיקת אסימונים',
     filters: {
@@ -546,9 +547,9 @@ export const he: TranslationSchema = {
     noOriginalLanguage: (lang?: string) => `לא נבחרה שפת מקור ${lang}`,
     noSubtitles: (lang?: string) => `אין כתוביות בשפה זו ${lang}`,
     loadSubtitles: `טוען כתוביות`,
-    noTranslationSubtitles: 'אין תרגום כתוביות זמין עבור שפה זו ${lang}',
-    loadSubtitlesError: 'טעינת הכתוביות נכשלה: ${reason}',
-    videoUnavailable: 'הסרטון ${videoId} אינו זמין להורדת כתוביות (ייתכן שהוא פרטי, מוגבל בגיל, נמחק או חסום באזורך).',
+    noTranslationSubtitles: (lang?: string) => `אין תרגום כתוביות זמין עבור שפה זו ${lang}`,
+    loadSubtitlesError: (reason?: string) => `טעינת הכתוביות נכשלה: ${reason}`,
+    videoUnavailable: (videoId?: string) => `הסרטון ${videoId} אינו זמין להורדת כתוביות (ייתכן שהוא פרטי, מוגבל בגיל, נמחק או חסום באזורך).`,
     processing_subtitles: 'מעבד כתוביות',
     customTranslate: 'תרגום אישי',
     goToVideo: 'מעבר לסרטון',
@@ -563,8 +564,9 @@ export const he: TranslationSchema = {
     loadSubtitlesFailed: 'טעינת הכתוביות נכשלה',
     offlineTranslateA11y: 'תרגום כתוביות',
     offlineTranslateClear: 'כל תרגומי הכתוביות של סרטון זה יימחקו ממסד הנתונים, עבור כל המנועים. לא ניתן לבטל פעולה זו.',
-    offlineTranslateNote: 'מפעיל זמנית את המתרגם הלא מקוון עד שיהיה תרגום אוטומטי.'
-  },
+    offlineTranslateNote: 'מפעיל זמנית את המתרגם הלא מקוון עד שיהיה תרגום אוטומטי.',
+      phrase: 'ביטוי'
+},
   swipeUndo: {
     noLanguageSelected: 'לא נבחרה שפה',
     undone: 'בוטל',
@@ -3686,7 +3688,16 @@ export const he: TranslationSchema = {
     afterHintClose: '✕ סגירה',
     afterHintStudy: '‹ ללמוד',
     afterHintKnow: 'יודע ›',
-    afterHintA11y: (option) => `אחרי הרמז: ${option}`
+    afterHintA11y: (option) => `אחרי הרמז: ${option}`,
+    triggerLabel: 'מתי להציג',
+    afterOpenLabel: 'אחרי הפתיחה',
+    triggerWord: 'מילה',
+    triggerSegment: 'קטע',
+    triggerPage: 'עמוד',
+    afterNothing: 'כלום',
+    afterSegment: 'קטע',
+    afterPage: 'עמוד',
+    tutorTitle: (title) => `מדריך: ${title}`
   },
   reviewCard: {
     title: 'הביקורת שלך עוזרת ל-Slova לצמוח',
@@ -3723,5 +3734,8 @@ export const he: TranslationSchema = {
     sizeUnknown: 'הגודל עדיין לא ידוע, ולכן אין אחוז.',
     percentReal: 'האחוז אמיתי ומתעדכן כל 2 שניות.',
     showExplanationA11y: 'הצגת הסבר'
-  }
+  },
+    subtitles: {
+        noSubtitles: 'אין כתוביות'
+    }
 }

@@ -3687,7 +3687,16 @@ export const mt: TranslationSchema = {
     afterHintClose: '✕ Qrib',
     afterHintStudy: 'Tgħallem',
     afterHintKnow: 'Naf ›',
-    afterHintA11y: (option) => `Wara l-ħjiel: ${option}`
+    afterHintA11y: (option) => `Wara l-ħjiel: ${option}`,
+    triggerLabel: 'Meta turi',
+    afterOpenLabel: 'Wara l-ftuħ',
+    triggerWord: 'Kelma',
+    triggerSegment: 'Segment',
+    triggerPage: 'Paġna',
+    afterNothing: 'Xejn',
+    afterSegment: 'Segment',
+    afterPage: 'Paġna',
+    tutorTitle: (title) => `Tutorja: ${title}`
   },
   reviewCard: {
     title: 'Ir-reviżjoni tiegħek tgħin lil Slova tikber',

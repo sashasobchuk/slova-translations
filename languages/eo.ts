@@ -3687,7 +3687,16 @@ export const eo: TranslationSchema = {
     afterHintClose: '✕ Proksime',
     afterHintStudy: '\' Lernu',
     afterHintKnow: 'Mi scias',
-    afterHintA11y: (option) => `Post la sugesto: ${option}`
+    afterHintA11y: (option) => `Post la sugesto: ${option}`,
+    triggerLabel: 'Kiam montri',
+    afterOpenLabel: 'Post malfermo',
+    triggerWord: 'Vorto',
+    triggerSegment: 'Segmento',
+    triggerPage: 'Paĝo',
+    afterNothing: 'Nenio',
+    afterSegment: 'Segmento',
+    afterPage: 'Paĝo',
+    tutorTitle: (title) => `Lernilo: ${title}`
   },
   reviewCard: {
     title: 'Via recenzo helpas Slova kreski',

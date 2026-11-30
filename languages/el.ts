@@ -1,4 +1,4 @@
-import type {TranslationSchema} from '..'
+import type { TranslationSchema } from '..'
 
 export const el: TranslationSchema = {
   auth: {
@@ -1247,7 +1247,7 @@ export const el: TranslationSchema = {
       loading: 'Φόρτωση υποτίτλων…',
       errorPrefix: 'Σφάλμα',
       errorFallback: 'αποτυχία φόρτωσης υποτίτλων',
-      translationUnavailable: ({lang}: {
+      translationUnavailable: ({ lang }: {
         lang: string
       }) => `Η μετάφραση στα "${lang}" δεν είναι διαθέσιμη για αυτό το βίντεο`,
     },
@@ -3688,7 +3688,16 @@ export const el: TranslationSchema = {
     afterHintClose: '✕ Κοντά',
     afterHintStudy: 'Μάθε',
     afterHintKnow: 'Το ξέρω',
-    afterHintA11y: (option) => `Μετά το υπαινιγμό: ${option}`
+    afterHintA11y: (option) => `Μετά το υπαινιγμό: ${option}`,
+    triggerLabel: 'Πότε να εμφανίζεται',
+    afterOpenLabel: 'Μετά το άνοιγμα',
+    triggerWord: 'Λέξη',
+    triggerSegment: 'Τμήμα',
+    triggerPage: 'Σελίδα',
+    afterNothing: 'Τίποτα',
+    afterSegment: 'Τμήμα',
+    afterPage: 'Σελίδα',
+    tutorTitle: (title) => `Οδηγός: ${title}`
   },
   reviewCard: {
     title: 'Η κριτική σας βοηθά Slova να αναπτυχθεί',

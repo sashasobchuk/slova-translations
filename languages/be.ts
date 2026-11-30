@@ -3687,7 +3687,16 @@ export const be: TranslationSchema = {
     afterHintClose: '✕ Блізка',
     afterHintStudy: '‹ Навучыцца',
     afterHintKnow: 'Я ведаю ›',
-    afterHintA11y: (option) => `Пасля намёку: ${option}`
+    afterHintA11y: (option) => `Пасля намёку: ${option}`,
+    triggerLabel: 'Калі паказваць',
+    afterOpenLabel: 'Пасля адкрыцця',
+    triggerWord: 'Слова',
+    triggerSegment: 'Сегмент',
+    triggerPage: 'Старонка',
+    afterNothing: 'Нічога',
+    afterSegment: 'Сегмент',
+    afterPage: 'Старонка',
+    tutorTitle: (title) => `Падручнік: ${title}`
   },
   reviewCard: {
     title: 'Ваш агляд дапамагае Slova расці',

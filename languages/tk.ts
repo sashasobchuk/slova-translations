@@ -3687,7 +3687,16 @@ export const tk: TranslationSchema = {
     afterHintClose: '✕ Ýakyn',
     afterHintStudy: 'Öwrenmek',
     afterHintKnow: 'Men bilýärin ›',
-    afterHintA11y: (option) => `Ýagtylamadan soň: ${option}`
+    afterHintA11y: (option) => `Ýagtylamadan soň: ${option}`,
+    triggerLabel: 'Haçan görkezmeli',
+    afterOpenLabel: 'Açylandan soň',
+    triggerWord: 'Söz',
+    triggerSegment: 'Segment',
+    triggerPage: 'Sahypa',
+    afterNothing: 'Hiç zat',
+    afterSegment: 'Segment',
+    afterPage: 'Sahypa',
+    tutorTitle: (title) => `Gollanma: ${title}`
   },
   reviewCard: {
     title: 'Siziň barlagyňyz Slova ösmäge kömek edýär',

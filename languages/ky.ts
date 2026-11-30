@@ -3687,7 +3687,16 @@ export const ky: TranslationSchema = {
     afterHintClose: '✕ Жакында',
     afterHintStudy: '‹ Үйрөнүү',
     afterHintKnow: 'Мен билем ›',
-    afterHintA11y: (option) => `Ишарадан кийин: ${option}`
+    afterHintA11y: (option) => `Ишарадан кийин: ${option}`,
+    triggerLabel: 'Качан көрсөтүү',
+    afterOpenLabel: 'Ачылгандан кийин',
+    triggerWord: 'Сөз',
+    triggerSegment: 'Сегмент',
+    triggerPage: 'Бет',
+    afterNothing: 'Эч нерсе',
+    afterSegment: 'Сегмент',
+    afterPage: 'Бет',
+    tutorTitle: (title) => `Колдонмо: ${title}`
   },
   reviewCard: {
     title: 'Сиздин сын-пикириңиз Slova өсүүгө жардам берет',

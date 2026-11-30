@@ -3687,7 +3687,16 @@ export const lv: TranslationSchema = {
     afterHintClose: '✕ Tuvu',
     afterHintStudy: '‹ Apmācība',
     afterHintKnow: 'Es zinu ›',
-    afterHintA11y: (option) => `Pēc norādījuma: ${option}`
+    afterHintA11y: (option) => `Pēc norādījuma: ${option}`,
+    triggerLabel: 'Kad rādīt',
+    afterOpenLabel: 'Pēc atvēršanas',
+    triggerWord: 'Vārds',
+    triggerSegment: 'Segments',
+    triggerPage: 'Lapa',
+    afterNothing: 'Nekas',
+    afterSegment: 'Segments',
+    afterPage: 'Lapa',
+    tutorTitle: (title) => `Pamācība: ${title}`
   },
   reviewCard: {
     title: 'Jūsu pārskats palīdz Slova augt',

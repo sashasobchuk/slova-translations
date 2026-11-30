@@ -295,8 +295,9 @@ export const de: TranslationSchema = {
       clearSearchA11y: 'Suche leeren',
       directionA11y: (direction) => `Richtung des Wörterbuchs: ${direction}`,
       directionAllLanguages: 'Alle Sprachen'
-    }
-  },
+    },
+      chooseTransLang: 'Wähle zuerst in den Einstellungen die Sprache, die du lernst'
+},
 
   statistic: {
     title: 'Token-Statistik',
@@ -348,6 +349,7 @@ export const de: TranslationSchema = {
   },
 
   tokensHeader: {
+    fromVideoPlayTime: 'Mit Medien synchronisieren',
     status: {
       new: '🆕 Neu',
       study: '📖 Lernend',
@@ -549,9 +551,9 @@ export const de: TranslationSchema = {
     noOriginalLanguage: (lang?: string) => `Keine Originalsprache ausgewählt ${lang}`,
     noSubtitles: (lang?: string) => `Keine Untertitel in dieser Sprache ${lang}`,
     loadSubtitles: `Untertitel werden geladen`,
-    noTranslationSubtitles: 'Keine Untertitelübersetzung für diese Sprache ${lang} verfügbar',
-    loadSubtitlesError: 'Untertitel konnten nicht geladen werden: ${reason}',
-    videoUnavailable: 'Video ${videoId} ist für den Untertitel-Download nicht verfügbar (möglicherweise privat, altersbeschränkt, gelöscht oder in deiner Region gesperrt).',
+    noTranslationSubtitles: (lang?: string) => `Keine Untertitelübersetzung für diese Sprache ${lang} verfügbar`,
+    loadSubtitlesError: (reason?: string) => `Untertitel konnten nicht geladen werden: ${reason}`,
+    videoUnavailable: (videoId?: string) => `Video ${videoId} ist für den Untertitel-Download nicht verfügbar (möglicherweise privat, altersbeschränkt, gelöscht oder in deiner Region gesperrt).`,
     processing_subtitles: 'Untertitel werden verarbeitet',
     customTranslate: 'Eigene Übersetzung',
     goToVideo: 'Zum Video gehen',
@@ -566,8 +568,9 @@ export const de: TranslationSchema = {
     loadSubtitlesFailed: 'Untertitel konnten nicht geladen werden',
     offlineTranslateA11y: 'Übersetzung der Untertitel',
     offlineTranslateClear: 'Alle Untertitelübersetzungen dieses Videos werden für alle Engines aus der Datenbank gelöscht. Dies kann nicht rückgängig gemacht werden.',
-    offlineTranslateNote: 'Bis eine automatische Übersetzung verfügbar ist, wird vorübergehend der Offline-Übersetzer verwendet.'
-  },
+    offlineTranslateNote: 'Bis eine automatische Übersetzung verfügbar ist, wird vorübergehend der Offline-Übersetzer verwendet.',
+      phrase: 'Phrase'
+},
   swipeUndo: {
     noLanguageSelected: 'Keine Sprache ausgewählt',
     undone: 'Abgebrochen',
@@ -3689,7 +3692,16 @@ export const de: TranslationSchema = {
     afterHintClose: '✕ Schließen',
     afterHintStudy: '‹ Lernen',
     afterHintKnow: 'Kenne ich ›',
-    afterHintA11y: (option) => `Nach dem Hinweis: ${option}`
+    afterHintA11y: (option) => `Nach dem Hinweis: ${option}`,
+    triggerLabel: 'Wann anzeigen',
+    afterOpenLabel: 'Nach dem Öffnen',
+    triggerWord: 'Wort',
+    triggerSegment: 'Segment',
+    triggerPage: 'Seite',
+    afterNothing: 'Nichts',
+    afterSegment: 'Segment',
+    afterPage: 'Seite',
+    tutorTitle: (title) => `Tutorial: ${title}`
   },
   reviewCard: {
     title: 'Ihre Bewertung hilft Slova zu wachsen',
@@ -3726,5 +3738,8 @@ export const de: TranslationSchema = {
     sizeUnknown: 'Die Größe ist noch unbekannt, daher gibt es keinen Prozentwert.',
     percentReal: 'Der Prozentwert ist echt und wird alle 2 Sekunden aktualisiert.',
     showExplanationA11y: 'Erklärung anzeigen'
-  }
+  },
+    subtitles: {
+        noSubtitles: 'Keine Untertitel'
+    }
 }

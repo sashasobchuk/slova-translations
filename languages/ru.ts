@@ -295,8 +295,9 @@ export const ru: TranslationSchema = {
       clearSearchA11y: 'Очистить поиск',
       directionA11y: (direction) => `Направление словаря: ${direction}`,
       directionAllLanguages: 'Все языки'
-    }
-  },
+    },
+      chooseTransLang: 'Сначала выберите в настройках язык, который вы изучаете'
+},
 
   statistic: {
     title: 'Статистика токенов',
@@ -551,9 +552,9 @@ export const ru: TranslationSchema = {
     noOriginalLanguage: (lang?: string) => `Язык оригинала не выбран ${lang}`,
     noSubtitles: (lang?: string) => `Нет субтитров на этом языке ${lang}`,
     loadSubtitles: `Загрузка субтитров`,
-    noTranslationSubtitles: 'Нет перевода субтитров на этот язык ${lang}',
-    loadSubtitlesError: 'Не удалось загрузить субтитры: ${reason}',
-    videoUnavailable: 'Видео ${videoId} недоступно для скачивания субтитров (возможно, оно приватное, с возрастным ограничением, удалено или заблокировано в вашем регионе).',
+    noTranslationSubtitles: (lang?: string) => `Нет перевода субтитров на этот язык ${lang}`,
+    loadSubtitlesError: (reason?: string) => `Не удалось загрузить субтитры: ${reason}`,
+    videoUnavailable: (videoId?: string) => `Видео ${videoId} недоступно для скачивания субтитров (возможно, оно приватное, с возрастным ограничением, удалено или заблокировано в вашем регионе).`,
     processing_subtitles: 'Обработка субтитров',
     customTranslate: 'Свой перевод',
     goToVideo: 'Перейти к видео',
@@ -568,8 +569,9 @@ export const ru: TranslationSchema = {
     loadSubtitlesFailed: 'Не удалось загрузить субтитры',
     offlineTranslateA11y: 'Перевод субтитров',
     offlineTranslateClear: 'Все переводы субтитров этого видео будут удалены из базы, для всех движков. Это действие нельзя отменить.',
-    offlineTranslateNote: 'Временно включаю офлайн-переводчик, пока нет автоматического перевода.'
-  },
+    offlineTranslateNote: 'Временно включаю офлайн-переводчик, пока нет автоматического перевода.',
+      phrase: 'Фраза'
+},
   swipeUndo: {
     noLanguageSelected: 'Язык не выбран',
     undone: 'Отменено',
@@ -3691,7 +3693,16 @@ export const ru: TranslationSchema = {
     afterHintClose: '✕ Закрыть',
     afterHintStudy: '‹ Учить',
     afterHintKnow: 'Знаю ›',
-    afterHintA11y: (option) => `После подсказки: ${option}`
+    afterHintA11y: (option) => `После подсказки: ${option}`,
+    triggerLabel: 'Когда показывать',
+    afterOpenLabel: 'После открытия',
+    triggerWord: 'Слово',
+    triggerSegment: 'Сегмент',
+    triggerPage: 'Страница',
+    afterNothing: 'Ничего',
+    afterSegment: 'Сегмент',
+    afterPage: 'Страница',
+    tutorTitle: (title) => `Тутор: ${title}`
   },
   reviewCard: {
     title: 'Ваш отзыв поможет Slova расти',
@@ -3728,5 +3739,8 @@ export const ru: TranslationSchema = {
     sizeUnknown: 'Размер пока неизвестен, поэтому процента нет.',
     percentReal: 'Процент настоящий и обновляется каждые 2 секунды.',
     showExplanationA11y: 'Показать пояснение'
-  }
+  },
+    subtitles: {
+        noSubtitles: 'Нет субтитров'
+    }
 }

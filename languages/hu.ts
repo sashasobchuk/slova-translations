@@ -3687,7 +3687,16 @@ export const hu: TranslationSchema = {
     afterHintClose: '✕ Közel',
     afterHintStudy: '‹ Tanulj',
     afterHintKnow: 'Tudom',
-    afterHintA11y: (option) => `A hint után: ${option}`
+    afterHintA11y: (option) => `A hint után: ${option}`,
+    triggerLabel: 'Mikor jelenjen meg',
+    afterOpenLabel: 'Megnyitás után',
+    triggerWord: 'Szó',
+    triggerSegment: 'Szegmens',
+    triggerPage: 'Oldal',
+    afterNothing: 'Semmi',
+    afterSegment: 'Szegmens',
+    afterPage: 'Oldal',
+    tutorTitle: (title) => `Útmutató: ${title}`
   },
   reviewCard: {
     title: 'A véleményed segít Slova növekedni',

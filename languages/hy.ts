@@ -3687,7 +3687,16 @@ export const hy: TranslationSchema = {
     afterHintClose: '✕ Մոտակայքում',
     afterHintStudy: '‹ Սովորիր',
     afterHintKnow: 'Ես գիտեմ ›',
-    afterHintA11y: (option) => `Հուշումից հետո: ${option}`
+    afterHintA11y: (option) => `Հուշումից հետո: ${option}`,
+    triggerLabel: 'Ե՞րբ ցույց տալ',
+    afterOpenLabel: 'Բացելուց հետո',
+    triggerWord: 'Բառ',
+    triggerSegment: 'Հատված',
+    triggerPage: 'Էջ',
+    afterNothing: 'Ոչինչ',
+    afterSegment: 'Հատված',
+    afterPage: 'Էջ',
+    tutorTitle: (title) => `Ուղեցույց: ${title}`
   },
   reviewCard: {
     title: 'Ձեր ակնարկը օգնում է Slova աճել',

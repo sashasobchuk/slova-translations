@@ -3687,7 +3687,16 @@ export const uz: TranslationSchema = {
     afterHintClose: '✕ Yaqin',
     afterHintStudy: 'Oʻrganish',
     afterHintKnow: 'bilaman ›',
-    afterHintA11y: (option) => `Yordamdan keyin: ${option}`
+    afterHintA11y: (option) => `Yordamdan keyin: ${option}`,
+    triggerLabel: 'Qachon ko\'rsatish',
+    afterOpenLabel: 'Ochilgandan keyin',
+    triggerWord: 'So\'z',
+    triggerSegment: 'Segment',
+    triggerPage: 'Sahifa',
+    afterNothing: 'Hech narsa',
+    afterSegment: 'Segment',
+    afterPage: 'Sahifa',
+    tutorTitle: (title) => `Qo'llanma: ${title}`
   },
   reviewCard: {
     title: 'Sizning sharhingiz Slova oʻsishiga yordam beradi',

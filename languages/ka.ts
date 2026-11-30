@@ -3687,7 +3687,16 @@ export const ka: TranslationSchema = {
     afterHintClose: '✕ ახლოს',
     afterHintStudy: '‹ ისწავლე',
     afterHintKnow: 'ჱნამ',
-    afterHintA11y: (option) => `მინიშნების შემდეგ: ${option}`
+    afterHintA11y: (option) => `მინიშნების შემდეგ: ${option}`,
+    triggerLabel: 'როდის ჩვენება',
+    afterOpenLabel: 'გახსნის შემდეგ',
+    triggerWord: 'სიტყვა',
+    triggerSegment: 'სეგმენტი',
+    triggerPage: 'გვერდი',
+    afterNothing: 'არაფერი',
+    afterSegment: 'სეგმენტი',
+    afterPage: 'გვერდი',
+    tutorTitle: (title) => `გზამკვლევი: ${title}`
   },
   reviewCard: {
     title: 'თქვენი მიმოხილვა ეხმარება Slova გაიზარდოს',

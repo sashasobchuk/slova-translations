@@ -295,8 +295,9 @@ export const pnb: TranslationSchema = {
       clearSearchA11y: 'تلاش صاف کرو',
       directionA11y: (direction) => `لغت دی سمت: ${direction}`,
       directionAllLanguages: 'سب زبانیں'
-    }
-  },
+    },
+      chooseTransLang: 'پہلاں سیٹنگز وچ اوہ زبان چݨو جیہڑی تسیں سکھ رہے او'
+},
   statistic: {
     title: 'لفظاں دی شماریات',
     filters: {
@@ -546,9 +547,9 @@ export const pnb: TranslationSchema = {
     noOriginalLanguage: (lang?: string) => `اصل زبان نہیں چنی گئی ${lang}`,
     noSubtitles: (lang?: string) => `اس زبان وچ کوئی سب ٹائٹل نہیں ${lang}`,
     loadSubtitles: `سب ٹائٹل لوڈ ہو رہے ہیں`,
-    noTranslationSubtitles: 'ایس بولی ${lang} لئی کوئی سب ٹائٹل ترجمہ موجود نہیں',
-    loadSubtitlesError: 'سب ٹائٹل لوڈ کرن وچ ناکامی: ${reason}',
-    videoUnavailable: 'ویڈیو ${videoId} سب ٹائٹل ڈاؤن لوڈ لئی دستیاب نہیں (ہو سکدا اے کہ اے نجی، عمر دی پابندی والی، ڈیلیٹ کیتی گئی یا تہاڈے علاقے وچ بلاک ہووے)۔',
+    noTranslationSubtitles: (lang?: string) => `ایس بولی ${lang} لئی کوئی سب ٹائٹل ترجمہ موجود نہیں`,
+    loadSubtitlesError: (reason?: string) => `سب ٹائٹل لوڈ کرن وچ ناکامی: ${reason}`,
+    videoUnavailable: (videoId?: string) => `ویڈیو ${videoId} سب ٹائٹل ڈاؤن لوڈ لئی دستیاب نہیں (ہو سکدا اے کہ اے نجی، عمر دی پابندی والی، ڈیلیٹ کیتی گئی یا تہاڈے علاقے وچ بلاک ہووے)۔`,
     processing_subtitles: 'سب ٹائٹل پروسیس ہو رہے نے',
     customTranslate: 'اپنا ترجمہ',
     goToVideo: 'ویڈیو تے جاؤ',
@@ -563,8 +564,9 @@ export const pnb: TranslationSchema = {
     loadSubtitlesFailed: 'سب ٹائٹل لوڈ نہیں ہو سکے',
     offlineTranslateA11y: 'سب ٹائٹل ترجمہ',
     offlineTranslateClear: 'ایس ویڈیو دے سارے سب ٹائٹل ترجمے سارے انجناں لئی ڈیٹابیس توں مٹا دتے جان گے۔ ایہہ کم واپس نئیں ہو سکدا۔',
-    offlineTranslateNote: 'جدوں تیک خودکار ترجمہ نئیں ملدا، عارضی طور تے آف لائن مترجم چلا رہیا واں۔'
-  },
+    offlineTranslateNote: 'جدوں تیک خودکار ترجمہ نئیں ملدا، عارضی طور تے آف لائن مترجم چلا رہیا واں۔',
+      phrase: 'جملہ'
+},
   swipeUndo: {
     noLanguageSelected: 'کوئی زبان چُنی نئیں گئی',
     undone: 'منسوخ کیتا گیا',
@@ -3685,7 +3687,16 @@ export const pnb: TranslationSchema = {
     afterHintClose: '✕ بند کرو',
     afterHintStudy: '‹ سکھو',
     afterHintKnow: 'مینوں پتہ اے ›',
-    afterHintA11y: (option) => `اشارے توں بعد: ${option}`
+    afterHintA11y: (option) => `اشارے توں بعد: ${option}`,
+    triggerLabel: 'کدوں وکھانا',
+    afterOpenLabel: 'کھلن توں بعد',
+    triggerWord: 'لفظ',
+    triggerSegment: 'حصہ',
+    triggerPage: 'صفحہ',
+    afterNothing: 'کجھ نہیں',
+    afterSegment: 'حصہ',
+    afterPage: 'صفحہ',
+    tutorTitle: (title) => `رہنمائی: ${title}`
   },
   reviewCard: {
     title: 'تہاڈا ریویو Slova نوں ودھن وچ مدد دیندا اے',
@@ -3722,5 +3733,8 @@ export const pnb: TranslationSchema = {
     sizeUnknown: 'سائز ہالے پتہ نہیں، ایس لئی فیصد نہیں۔',
     percentReal: 'فیصد اصلی اے تے ہر 2 سیکنڈ بعد نواں ہوندا اے۔',
     showExplanationA11y: 'وضاحت وکھاؤ'
-  }
+  },
+    subtitles: {
+        noSubtitles: 'کوئی سب ٹائٹل نہیں'
+    }
 }

@@ -3687,7 +3687,16 @@ export const mg: TranslationSchema = {
     afterHintClose: '✕ Manakaiky',
     afterHintStudy: '‹ Mianara',
     afterHintKnow: 'Fantatro izany ›',
-    afterHintA11y: (option) => `Taorian'ny sosokevitra: ${option}`
+    afterHintA11y: (option) => `Taorian'ny sosokevitra: ${option}`,
+    triggerLabel: 'Rahoviana no asehoy',
+    afterOpenLabel: 'Aorian\'ny fanokafana',
+    triggerWord: 'Teny',
+    triggerSegment: 'Fizarana',
+    triggerPage: 'Pejy',
+    afterNothing: 'Tsy misy',
+    afterSegment: 'Fizarana',
+    afterPage: 'Pejy',
+    tutorTitle: (title) => `Fianarana: ${title}`
   },
   reviewCard: {
     title: 'Manampy ny Slova hitombo ny famerenanao',

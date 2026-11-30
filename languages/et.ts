@@ -3687,7 +3687,16 @@ export const et: TranslationSchema = {
     afterHintClose: '✕ Lähedalt',
     afterHintStudy: 'Õppida',
     afterHintKnow: 'Ma tean',
-    afterHintA11y: (option) => `Pärast vihjet: ${option}`
+    afterHintA11y: (option) => `Pärast vihjet: ${option}`,
+    triggerLabel: 'Millal näidata',
+    afterOpenLabel: 'Pärast avamist',
+    triggerWord: 'Sõna',
+    triggerSegment: 'Segment',
+    triggerPage: 'Leht',
+    afterNothing: 'Mitte midagi',
+    afterSegment: 'Segment',
+    afterPage: 'Leht',
+    tutorTitle: (title) => `Õpetus: ${title}`
   },
   reviewCard: {
     title: 'Teie ülevaade aitab Slova kasvada',

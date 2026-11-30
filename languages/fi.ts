@@ -3687,7 +3687,16 @@ export const fi: TranslationSchema = {
     afterHintClose: '✕ Läheltä',
     afterHintStudy: '‹ Opitaan',
     afterHintKnow: 'Minä tiedän',
-    afterHintA11y: (option) => `Vihjeen jälkeen: ${option}`
+    afterHintA11y: (option) => `Vihjeen jälkeen: ${option}`,
+    triggerLabel: 'Milloin näytetään',
+    afterOpenLabel: 'Avaamisen jälkeen',
+    triggerWord: 'Sana',
+    triggerSegment: 'Segmentti',
+    triggerPage: 'Sivu',
+    afterNothing: 'Ei mitään',
+    afterSegment: 'Segmentti',
+    afterPage: 'Sivu',
+    tutorTitle: (title) => `Opas: ${title}`
   },
   reviewCard: {
     title: 'Arviosi auttaa Slova kasvaa',

@@ -3687,7 +3687,16 @@ export const bs: TranslationSchema = {
     afterHintClose: '✕ Približno',
     afterHintStudy: 'Uči',
     afterHintKnow: 'Ja znam',
-    afterHintA11y: (option) => `Nakon naznake: ${option}`
+    afterHintA11y: (option) => `Nakon naznake: ${option}`,
+    triggerLabel: 'Kada prikazati',
+    afterOpenLabel: 'Nakon otvaranja',
+    triggerWord: 'Riječ',
+    triggerSegment: 'Segment',
+    triggerPage: 'Stranica',
+    afterNothing: 'Ništa',
+    afterSegment: 'Segment',
+    afterPage: 'Stranica',
+    tutorTitle: (title) => `Vodič: ${title}`
   },
   reviewCard: {
     title: 'Vaša recenzija pomaže Slova rastu',

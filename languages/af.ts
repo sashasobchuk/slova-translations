@@ -3687,7 +3687,16 @@ export const af: TranslationSchema = {
     afterHintClose: '✕ Sluit',
     afterHintStudy: 'Leer',
     afterHintKnow: 'Ek weet ›',
-    afterHintA11y: (option) => `Na die wenk: ${option}`
+    afterHintA11y: (option) => `Na die wenk: ${option}`,
+    triggerLabel: 'Wanneer wys',
+    afterOpenLabel: 'Na oopmaak',
+    triggerWord: 'Woord',
+    triggerSegment: 'Segment',
+    triggerPage: 'Bladsy',
+    afterNothing: 'Niks',
+    afterSegment: 'Segment',
+    afterPage: 'Bladsy',
+    tutorTitle: (title) => `Gids: ${title}`
   },
   reviewCard: {
     title: 'Jou resensie help Slova groei',

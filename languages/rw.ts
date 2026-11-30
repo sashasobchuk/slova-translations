@@ -3687,7 +3687,16 @@ export const rw: TranslationSchema = {
     afterHintClose: '✕ Gufunga',
     afterHintStudy: 'Jya wiga',
     afterHintKnow: 'Ndabizi ›',
-    afterHintA11y: (option) => `Nyuma y'ikimenyetso: ${option}`
+    afterHintA11y: (option) => `Nyuma y'ikimenyetso: ${option}`,
+    triggerLabel: 'Igihe cyo kwerekana',
+    afterOpenLabel: 'Nyuma yo gufungura',
+    triggerWord: 'Ijambo',
+    triggerSegment: 'Igice',
+    triggerPage: 'Urupapuro',
+    afterNothing: 'Ntacyo',
+    afterSegment: 'Igice',
+    afterPage: 'Urupapuro',
+    tutorTitle: (title) => `Inyigisho: ${title}`
   },
   reviewCard: {
     title: 'Gusuzuma kwawe bifasha Slova gukura',

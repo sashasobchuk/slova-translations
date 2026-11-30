@@ -3687,7 +3687,16 @@ export const gd: TranslationSchema = {
     afterHintClose: '✕ Dìreach',
     afterHintStudy: '‹ Ionnsaich',
     afterHintKnow: 'Tha fios agam ›',
-    afterHintA11y: (option) => `An dèidh an t-snàth: ${option}`
+    afterHintA11y: (option) => `An dèidh an t-snàth: ${option}`,
+    triggerLabel: 'Cuin a sheall',
+    afterOpenLabel: 'Às dèidh fosgladh',
+    triggerWord: 'Facal',
+    triggerSegment: 'Earrann',
+    triggerPage: 'Duilleag',
+    afterNothing: 'Chan eil gin',
+    afterSegment: 'Earrann',
+    afterPage: 'Duilleag',
+    tutorTitle: (title) => `Oideachadh: ${title}`
   },
   reviewCard: {
     title: 'Tha an lèirmheas agad a \'cuideachadh Slova fàs',

@@ -3687,7 +3687,16 @@ export const st: TranslationSchema = {
     afterHintClose: '✕ Haufi',
     afterHintStudy: '‹ Ithute',
     afterHintKnow: 'Kea tseba ›',
-    afterHintA11y: (option) => `Ka mor'a leselinyana: ${option}`
+    afterHintA11y: (option) => `Ka mor'a leselinyana: ${option}`,
+    triggerLabel: 'Neng ho bontšoa',
+    afterOpenLabel: 'Kamora ho bula',
+    triggerWord: 'Lentsoe',
+    triggerSegment: 'Karolo',
+    triggerPage: 'Leqephe',
+    afterNothing: 'Letho',
+    afterSegment: 'Karolo',
+    afterPage: 'Leqephe',
+    tutorTitle: (title) => `Tataiso: ${title}`
   },
   reviewCard: {
     title: 'Tlhahlobo ea hao e thusa Slova ho hōla',

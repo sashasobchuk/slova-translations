@@ -299,8 +299,9 @@ export const fa: TranslationSchema = {
       clearSearchA11y: 'پاک کردن جستجو',
       directionA11y: (direction) => `جهت فرهنگ لغت: ${direction}`,
       directionAllLanguages: 'همه زبان‌ها'
-    }
-  },
+    },
+      chooseTransLang: 'ابتدا در تنظیمات زبانی را که یاد می‌گیرید انتخاب کنید'
+},
 
   statistic: {
     title: 'آمار توکن‌ها',
@@ -555,9 +556,9 @@ export const fa: TranslationSchema = {
     noOriginalLanguage: (lang?: string) => `زبان اصلی انتخاب نشده است ${lang}`,
     noSubtitles: (lang?: string) => `زیرنویسی به این زبان وجود ندارد ${lang}`,
     loadSubtitles: `در حال بارگذاری زیرنویس`,
-    noTranslationSubtitles: 'ترجمه زیرنویسی برای این زبان ${lang} وجود ندارد',
-    loadSubtitlesError: 'بارگذاری زیرنویس ناموفق بود: ${reason}',
-    videoUnavailable: 'ویدیو ${videoId} برای دانلود زیرنویس در دسترس نیست (احتمالاً خصوصی، دارای محدودیت سنی، حذف شده یا در منطقه شما مسدود است).',
+    noTranslationSubtitles: (lang?: string) => `ترجمه زیرنویسی برای این زبان ${lang} وجود ندارد`,
+    loadSubtitlesError: (reason?: string) => `بارگذاری زیرنویس ناموفق بود: ${reason}`,
+    videoUnavailable: (videoId?: string) => `ویدیو ${videoId} برای دانلود زیرنویس در دسترس نیست (احتمالاً خصوصی، دارای محدودیت سنی، حذف شده یا در منطقه شما مسدود است).`,
     processing_subtitles: 'در حال پردازش زیرنویس‌ها',
     customTranslate: 'ترجمه اختصاصی',
     goToVideo: 'رفتن به ویدیو',
@@ -572,8 +573,9 @@ export const fa: TranslationSchema = {
     loadSubtitlesFailed: 'بارگذاری زیرنویس ناموفق بود',
     offlineTranslateA11y: 'ترجمه زیرنویس',
     offlineTranslateClear: 'همه ترجمه‌های زیرنویس این ویدیو برای همه موتورها از پایگاه داده حذف می‌شوند. این کار قابل بازگشت نیست.',
-    offlineTranslateNote: 'تا زمانی که ترجمه خودکار در دسترس نیست، موقتاً مترجم آفلاین را روشن می‌کنم.'
-  },
+    offlineTranslateNote: 'تا زمانی که ترجمه خودکار در دسترس نیست، موقتاً مترجم آفلاین را روشن می‌کنم.',
+      phrase: 'عبارت'
+},
   swipeUndo: {
     noLanguageSelected: 'هیچ زبانی انتخاب نشده است',
     undone: 'لغو شد',
@@ -3695,7 +3697,16 @@ export const fa: TranslationSchema = {
     afterHintClose: '✕ بستن',
     afterHintStudy: '‹ یادگیری',
     afterHintKnow: 'بلدم ›',
-    afterHintA11y: (option) => `پس از راهنما: ${option}`
+    afterHintA11y: (option) => `پس از راهنما: ${option}`,
+    triggerLabel: 'چه زمانی نمایش',
+    afterOpenLabel: 'پس از باز شدن',
+    triggerWord: 'کلمه',
+    triggerSegment: 'بخش',
+    triggerPage: 'صفحه',
+    afterNothing: 'هیچ',
+    afterSegment: 'بخش',
+    afterPage: 'صفحه',
+    tutorTitle: (title) => `آموزش: ${title}`
   },
   reviewCard: {
     title: 'نظر شما به رشد Slova کمک می‌کند',
@@ -3732,5 +3743,8 @@ export const fa: TranslationSchema = {
     sizeUnknown: 'اندازه هنوز معلوم نیست، به همین دلیل درصدی نیست.',
     percentReal: 'درصد واقعی است و هر ۲ ثانیه به‌روز می‌شود.',
     showExplanationA11y: 'نمایش توضیح'
-  }
+  },
+    subtitles: {
+        noSubtitles: 'زیرنویس وجود ندارد'
+    }
 }

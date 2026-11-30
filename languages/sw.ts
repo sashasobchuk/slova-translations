@@ -296,8 +296,9 @@ export const sw: TranslationSchema = {
       clearSearchA11y: 'Futa utafutaji',
       directionA11y: (direction) => `Mwelekeo wa kamusi: ${direction}`,
       directionAllLanguages: 'Lugha zote'
-    }
-  },
+    },
+      chooseTransLang: 'Kwanza chagua lugha unayojifunza katika mipangilio'
+},
 
   statistic: {
     title: 'Takwimu za Tokeni',
@@ -551,9 +552,9 @@ export const sw: TranslationSchema = {
     noOriginalLanguage: (lang?: string) => `Hakuna lugha ya asili iliyochaguliwa ${lang}`,
     noSubtitles: (lang?: string) => `Hakuna manukuu katika lugha hii ${lang}`,
     loadSubtitles: `Inapakia manukuu`,
-    noTranslationSubtitles: 'Hakuna tafsiri ya manukuu inayopatikana kwa lugha hii ${lang}',
-    loadSubtitlesError: 'Imeshindwa kupakia manukuu: ${reason}',
-    videoUnavailable: 'Video ${videoId} haipatikani kwa kupakua manukuu (inawezekana ni ya faragha, imewekewa vikwazo vya umri, imefutwa, au imezuiliwa katika eneo lako).',
+    noTranslationSubtitles: (lang?: string) => `Hakuna tafsiri ya manukuu inayopatikana kwa lugha hii ${lang}`,
+    loadSubtitlesError: (reason?: string) => `Imeshindwa kupakia manukuu: ${reason}`,
+    videoUnavailable: (videoId?: string) => `Video ${videoId} haipatikani kwa kupakua manukuu (inawezekana ni ya faragha, imewekewa vikwazo vya umri, imefutwa, au imezuiliwa katika eneo lako).`,
     processing_subtitles: 'Inachakata manukuu',
     customTranslate: 'Tafsiri yako',
     goToVideo: 'Nenda kwenye video',
@@ -568,8 +569,9 @@ export const sw: TranslationSchema = {
     loadSubtitlesFailed: 'Imeshindwa kupakia manukuu',
     offlineTranslateA11y: 'Tafsiri ya manukuu',
     offlineTranslateClear: 'Tafsiri zote za manukuu ya video hii zitafutwa kwenye hifadhidata, kwa injini zote. Kitendo hiki hakiwezi kutenduliwa.',
-    offlineTranslateNote: 'Ninawasha kwa muda kitafsiri cha nje ya mtandao hadi tafsiri ya kiotomatiki ipatikane.'
-  },
+    offlineTranslateNote: 'Ninawasha kwa muda kitafsiri cha nje ya mtandao hadi tafsiri ya kiotomatiki ipatikane.',
+      phrase: 'Fungu la maneno'
+},
   swipeUndo: {
     noLanguageSelected: 'Hakuna lugha iliyochaguliwa',
     undone: 'Imeghairiwa',
@@ -3690,7 +3692,16 @@ export const sw: TranslationSchema = {
     afterHintClose: '✕ Funga',
     afterHintStudy: '‹ Jifunze',
     afterHintKnow: 'Najua ›',
-    afterHintA11y: (option) => `Baada ya kidokezo: ${option}`
+    afterHintA11y: (option) => `Baada ya kidokezo: ${option}`,
+    triggerLabel: 'Wakati wa kuonyesha',
+    afterOpenLabel: 'Baada ya kufungua',
+    triggerWord: 'Neno',
+    triggerSegment: 'Sehemu',
+    triggerPage: 'Ukurasa',
+    afterNothing: 'Hakuna',
+    afterSegment: 'Sehemu',
+    afterPage: 'Ukurasa',
+    tutorTitle: (title) => `Mwongozo: ${title}`
   },
   reviewCard: {
     title: 'Maoni yako yanasaidia Slova kukua',
@@ -3727,5 +3738,8 @@ export const sw: TranslationSchema = {
     sizeUnknown: 'Ukubwa bado haujulikani, kwa hiyo hakuna asilimia.',
     percentReal: 'Asilimia ni halisi na husasishwa kila sekunde 2.',
     showExplanationA11y: 'Onyesha maelezo'
-  }
+  },
+    subtitles: {
+        noSubtitles: 'Hakuna manukuu'
+    }
 }

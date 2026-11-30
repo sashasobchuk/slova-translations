@@ -299,8 +299,9 @@ export const fil: TranslationSchema = {
       clearSearchA11y: 'Clear search',
       directionA11y: (direction) => `Dictionary direction: ${direction}`,
       directionAllLanguages: 'Lahat ng wika'
-    }
-  },
+    },
+      chooseTransLang: 'Piliin muna sa mga setting ang wikang iyong pinag-aaralan'
+},
 
   statistic: {
     title: 'Mga Istatistika ng Token',
@@ -555,9 +556,9 @@ export const fil: TranslationSchema = {
     noOriginalLanguage: (lang?: string) => `Walang napiling orihinal na wika ${lang}`,
     noSubtitles: (lang?: string) => `Walang subtitle sa wikang ito ${lang}`,
     loadSubtitles: `Naglo-load ng mga subtitle`,
-    noTranslationSubtitles: 'Walang pagsasalin ng subtitle para sa wikang ito ${lang}',
-    loadSubtitlesError: 'Bigo sa pag-load ng mga subtitle: ${reason}',
-    videoUnavailable: 'Hindi available ang video ${videoId} para sa pag-download ng subtitle (maaaring pribado ito, may restriction sa edad, binura, o blocked sa iyong rehiyon).',
+    noTranslationSubtitles: (lang?: string) => `Walang pagsasalin ng subtitle para sa wikang ito ${lang}`,
+    loadSubtitlesError: (reason?: string) => `Bigo sa pag-load ng mga subtitle: ${reason}`,
+    videoUnavailable: (videoId?: string) => `Hindi available ang video ${videoId} para sa pag-download ng subtitle (maaaring pribado ito, may restriction sa edad, binura, o blocked sa iyong rehiyon).`,
     processing_subtitles: 'Pina-process ang mga subtitle',
     customTranslate: 'Sariling pagsasalin',
     goToVideo: 'Pumunta sa video',
@@ -572,8 +573,9 @@ export const fil: TranslationSchema = {
     loadSubtitlesFailed: 'Hindi na-load ang mga subtitle',
     offlineTranslateA11y: 'Pagsasalin ng subtitle',
     offlineTranslateClear: 'Mabubura sa database ang lahat ng salin ng subtitle ng video na ito, para sa lahat ng engine. Hindi na ito maaaring bawiin.',
-    offlineTranslateNote: 'Pansamantalang binubuksan ang offline na tagasalin habang wala pang awtomatikong salin.'
-  },
+    offlineTranslateNote: 'Pansamantalang binubuksan ang offline na tagasalin habang wala pang awtomatikong salin.',
+      phrase: 'Parirala'
+},
   swipeUndo: {
     noLanguageSelected: 'Walang napiling wika',
     undone: 'Nakansela',
@@ -3695,7 +3697,16 @@ export const fil: TranslationSchema = {
     afterHintClose: '✕ Isara',
     afterHintStudy: '‹ Pag-aralan',
     afterHintKnow: 'Alam ko ›',
-    afterHintA11y: (option) => `Pagkatapos ng hint: ${option}`
+    afterHintA11y: (option) => `Pagkatapos ng hint: ${option}`,
+    triggerLabel: 'Kailan ipapakita',
+    afterOpenLabel: 'Pagkabukas',
+    triggerWord: 'Salita',
+    triggerSegment: 'Segment',
+    triggerPage: 'Pahina',
+    afterNothing: 'Wala',
+    afterSegment: 'Segment',
+    afterPage: 'Pahina',
+    tutorTitle: (title) => `Tutorial: ${title}`
   },
   reviewCard: {
     title: 'Tinutulungan ng review mo na lumago ang Slova',
@@ -3732,5 +3743,8 @@ export const fil: TranslationSchema = {
     sizeUnknown: 'Hindi pa alam ang laki, kaya walang porsiyento.',
     percentReal: 'Totoo ang porsiyento at nag-a-update tuwing 2 segundo.',
     showExplanationA11y: 'Ipakita ang paliwanag'
-  }
+  },
+    subtitles: {
+        noSubtitles: 'Walang subtitle'
+    }
 }

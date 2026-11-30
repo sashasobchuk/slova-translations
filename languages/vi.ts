@@ -296,8 +296,9 @@ export const vi: TranslationSchema = {
       clearSearchA11y: 'Xóa tìm kiếm',
       directionA11y: (direction) => `Hướng từ điển: ${direction}`,
       directionAllLanguages: 'Tất cả ngôn ngữ'
-    }
-  },
+    },
+      chooseTransLang: 'Trước tiên hãy chọn ngôn ngữ bạn đang học trong cài đặt'
+},
 
   statistic: {
     title: 'Thống kê từ',
@@ -552,9 +553,9 @@ export const vi: TranslationSchema = {
     noOriginalLanguage: (lang?: string) => `Chưa chọn ngôn ngữ gốc ${lang}`,
     noSubtitles: (lang?: string) => `Không có phụ đề bằng ngôn ngữ này ${lang}`,
     loadSubtitles: `Đang tải phụ đề`,
-    noTranslationSubtitles: 'Không có bản dịch phụ đề cho ngôn ngữ này ${lang}',
-    loadSubtitlesError: 'Không thể tải phụ đề: ${reason}',
-    videoUnavailable: 'Video ${videoId} không khả dụng để tải xuống phụ đề (có thể là riêng tư, bị giới hạn độ tuổi, đã bị xóa hoặc bị chặn ở quốc gia của bạn).',
+    noTranslationSubtitles: (lang?: string) => `Không có bản dịch phụ đề cho ngôn ngữ này ${lang}`,
+    loadSubtitlesError: (reason?: string) => `Không thể tải phụ đề: ${reason}`,
+    videoUnavailable: (videoId?: string) => `Video ${videoId} không khả dụng để tải xuống phụ đề (có thể là riêng tư, bị giới hạn độ tuổi, đã bị xóa hoặc bị chặn ở quốc gia của bạn).`,
     processing_subtitles: 'Đang xử lý phụ đề',
     customTranslate: 'Bản dịch riêng',
     goToVideo: 'Đi đến video',
@@ -569,8 +570,9 @@ export const vi: TranslationSchema = {
     loadSubtitlesFailed: 'Không thể tải phụ đề',
     offlineTranslateA11y: 'Dịch phụ đề',
     offlineTranslateClear: 'Tất cả bản dịch phụ đề của video này sẽ bị xóa khỏi cơ sở dữ liệu, cho mọi công cụ. Không thể hoàn tác thao tác này.',
-    offlineTranslateNote: 'Tạm thời bật trình dịch ngoại tuyến cho đến khi có bản dịch tự động.'
-  },
+    offlineTranslateNote: 'Tạm thời bật trình dịch ngoại tuyến cho đến khi có bản dịch tự động.',
+      phrase: 'Cụm từ'
+},
   swipeUndo: {
     noLanguageSelected: 'Chưa chọn ngôn ngữ',
     undone: 'Đã hủy',
@@ -3691,7 +3693,16 @@ export const vi: TranslationSchema = {
     afterHintClose: '✕ Đóng',
     afterHintStudy: '‹ Học',
     afterHintKnow: 'Đã biết ›',
-    afterHintA11y: (option) => `Sau gợi ý: ${option}`
+    afterHintA11y: (option) => `Sau gợi ý: ${option}`,
+    triggerLabel: 'Khi nào hiện',
+    afterOpenLabel: 'Sau khi mở',
+    triggerWord: 'Từ',
+    triggerSegment: 'Đoạn',
+    triggerPage: 'Trang',
+    afterNothing: 'Không',
+    afterSegment: 'Đoạn',
+    afterPage: 'Trang',
+    tutorTitle: (title) => `Hướng dẫn: ${title}`
   },
   reviewCard: {
     title: 'Đánh giá của bạn giúp Slova phát triển',
@@ -3728,5 +3739,8 @@ export const vi: TranslationSchema = {
     sizeUnknown: 'Chưa biết kích thước, nên không có phần trăm.',
     percentReal: 'Phần trăm là thật và cập nhật mỗi 2 giây.',
     showExplanationA11y: 'Hiện giải thích'
-  }
+  },
+    subtitles: {
+        noSubtitles: 'Không có phụ đề'
+    }
 }

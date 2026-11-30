@@ -3687,7 +3687,16 @@ export const ne: TranslationSchema = {
     afterHintClose: '✕ नजिक',
     afterHintStudy: '‹ सिक्नुहोस्',
     afterHintKnow: 'मलाई थाहा छ ›',
-    afterHintA11y: (option) => `संकेत पछि: ${option}`
+    afterHintA11y: (option) => `संकेत पछि: ${option}`,
+    triggerLabel: 'कहिले देखाउने',
+    afterOpenLabel: 'खोलेपछि',
+    triggerWord: 'शब्द',
+    triggerSegment: 'खण्ड',
+    triggerPage: 'पृष्ठ',
+    afterNothing: 'केही होइन',
+    afterSegment: 'खण्ड',
+    afterPage: 'पृष्ठ',
+    tutorTitle: (title) => `ट्यूटोरियल: ${title}`
   },
   reviewCard: {
     title: 'तपाईंको समीक्षाले Slova बढ्न मद्दत गर्दछ',

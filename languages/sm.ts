@@ -3687,7 +3687,16 @@ export const sm: TranslationSchema = {
     afterHintClose: '✕ Latalata',
     afterHintStudy: '‹ Aʻoaʻo',
     afterHintKnow: 'Ou te iloa ›',
-    afterHintA11y: (option) => `Pe a uma le faailo: ${option}`
+    afterHintA11y: (option) => `Pe a uma le faailo: ${option}`,
+    triggerLabel: 'O afea faʻaalia',
+    afterOpenLabel: 'Ina ua tatala',
+    triggerWord: 'Upu',
+    triggerSegment: 'Vaega',
+    triggerPage: 'Itulau',
+    afterNothing: 'Leai',
+    afterSegment: 'Vaega',
+    afterPage: 'Itulau',
+    tutorTitle: (title) => `Aoaoga: ${title}`
   },
   reviewCard: {
     title: 'O lau iloiloga e fesoasoani i le tuputupu aʻe o Slova',

@@ -3687,7 +3687,16 @@ export const ml: TranslationSchema = {
     afterHintClose: '✕ അടയ്ക്കുക',
     afterHintStudy: 'പഠിക്കുക',
     afterHintKnow: 'എനിക്കറിയാം',
-    afterHintA11y: (option) => `സൂചനയ്ക്കു ശേഷം: ${option}`
+    afterHintA11y: (option) => `സൂചനയ്ക്കു ശേഷം: ${option}`,
+    triggerLabel: 'എപ്പോൾ കാണിക്കണം',
+    afterOpenLabel: 'തുറന്നതിന് ശേഷം',
+    triggerWord: 'വാക്ക്',
+    triggerSegment: 'ഭാഗം',
+    triggerPage: 'പേജ്',
+    afterNothing: 'ഒന്നുമില്ല',
+    afterSegment: 'ഭാഗം',
+    afterPage: 'പേജ്',
+    tutorTitle: (title) => `ട്യൂട്ടോറിയൽ: ${title}`
   },
   reviewCard: {
     title: 'നിങ്ങളുടെ അവലോകനം Slova വളരാൻ സഹായിക്കുന്നു',

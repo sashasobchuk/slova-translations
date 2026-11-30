@@ -3698,7 +3698,16 @@ export const en: TranslationSchema = {
     afterHintClose: '✕ Close',
     afterHintStudy: '‹ Learn',
     afterHintKnow: 'I know ›',
-    afterHintA11y: (option) => `After the hint: ${option}`
+    afterHintA11y: (option) => `After the hint: ${option}`,
+    triggerLabel: 'When to show',
+    afterOpenLabel: 'After opening',
+    triggerWord: 'Word',
+    triggerSegment: 'Segment',
+    triggerPage: 'Page',
+    afterNothing: 'Nothing',
+    afterSegment: 'Segment',
+    afterPage: 'Page',
+    tutorTitle: (title) => `Tutor: ${title}`
   },
   reviewCard: {
     title: 'Your review helps Slova grow',

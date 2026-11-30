@@ -3687,7 +3687,16 @@ export const km: TranslationSchema = {
     afterHintClose: '✕ ជិត',
     afterHintStudy: '‹ រៀន',
     afterHintKnow: 'ខ្ញុំដឹងហើយ',
-    afterHintA11y: (option) => `បន្ទាប់ ពីការណែនាំ: ${option}`
+    afterHintA11y: (option) => `បន្ទាប់ ពីការណែនាំ: ${option}`,
+    triggerLabel: 'ពេលណាបង្ហាញ',
+    afterOpenLabel: 'បន្ទាប់ពីបើក',
+    triggerWord: 'ពាក្យ',
+    triggerSegment: 'ផ្នែក',
+    triggerPage: 'ទំព័រ',
+    afterNothing: 'គ្មាន',
+    afterSegment: 'ផ្នែក',
+    afterPage: 'ទំព័រ',
+    tutorTitle: (title) => `ការបង្រៀន: ${title}`
   },
   reviewCard: {
     title: 'ការពិនិត្យមើលរបស់អ្នកជួយអោយ Slova រីកចម្រើន',

@@ -3687,7 +3687,16 @@ export const or: TranslationSchema = {
     afterHintClose: '✕ ବନ୍ଦ କରନ୍ତୁ',
     afterHintStudy: '‹ ଜାଣନ୍ତୁ',
     afterHintKnow: 'ମୁଁ ଜାଣେ ›',
-    afterHintA11y: (option) => `ସଙ୍କେତ ପରେ: ${option}`
+    afterHintA11y: (option) => `ସଙ୍କେତ ପରେ: ${option}`,
+    triggerLabel: 'କେବେ ଦେଖାଇବେ',
+    afterOpenLabel: 'ଖୋଲିବା ପରେ',
+    triggerWord: 'ଶବ୍ଦ',
+    triggerSegment: 'ଅଂଶ',
+    triggerPage: 'ପୃଷ୍ଠା',
+    afterNothing: 'କିଛି ନାହିଁ',
+    afterSegment: 'ଅଂଶ',
+    afterPage: 'ପୃଷ୍ଠା',
+    tutorTitle: (title) => `ଟ୍ୟୁଟୋରିଆଲ: ${title}`
   },
   reviewCard: {
     title: 'ଆପଣଙ୍କର ସମୀକ୍ଷା Slovaକୁ ବଢ଼ିବାରେ ସାହାଯ୍ୟ କରେ',

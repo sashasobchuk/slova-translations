@@ -303,8 +303,9 @@ export const zhHant: TranslationSchema = {
       clearSearchA11y: '清除搜尋',
       directionA11y: (direction) => `詞典方向：${direction}`,
       directionAllLanguages: '所有語言'
-    }
-  },
+    },
+      chooseTransLang: '請先在設定中選擇你正在學習的語言'
+},
   statistic: {
     title: '單字統計',
     filters: {
@@ -554,9 +555,9 @@ export const zhHant: TranslationSchema = {
     noOriginalLanguage: (lang?: string) => `未選擇原始語言 ${lang}`,
     noSubtitles: (lang?: string) => `此語言沒有字幕 ${lang}`,
     loadSubtitles: `正在載入字幕`,
-    noTranslationSubtitles: '暫無該語言 ${lang} 的字幕翻譯',
-    loadSubtitlesError: '載入字幕失敗: ${reason}',
-    videoUnavailable: '影片 ${videoId} 無法下載字幕（可能為私密影片、有年齡限制、已刪除或在您所在的地區被封鎖）。',
+    noTranslationSubtitles: (lang?: string) => `暫無該語言 ${lang} 的字幕翻譯`,
+    loadSubtitlesError: (reason?: string) => `載入字幕失敗: ${reason}`,
+    videoUnavailable: (videoId?: string) => `影片 ${videoId} 無法下載字幕（可能為私密影片、有年齡限制、已刪除或在您所在的地區被封鎖）。`,
     processing_subtitles: '正在處理字幕',
     customTranslate: '自訂翻譯',
     goToVideo: '前往影片',
@@ -571,8 +572,9 @@ export const zhHant: TranslationSchema = {
     loadSubtitlesFailed: '字幕載入失敗',
     offlineTranslateA11y: '字幕翻譯',
     offlineTranslateClear: '此影片的所有字幕翻譯（所有引擎）都將從資料庫中刪除。此操作無法復原。',
-    offlineTranslateNote: '在自動翻譯可用之前，暫時啟用離線翻譯器。'
-  },
+    offlineTranslateNote: '在自動翻譯可用之前，暫時啟用離線翻譯器。',
+      phrase: '片語'
+},
   swipeUndo: {
     noLanguageSelected: '未選擇語言',
     undone: '已取消',
@@ -3693,7 +3695,16 @@ export const zhHant: TranslationSchema = {
     afterHintClose: '✕ 關閉',
     afterHintStudy: '‹ 學習',
     afterHintKnow: '認識 ›',
-    afterHintA11y: (option) => `提示之後：${option}`
+    afterHintA11y: (option) => `提示之後：${option}`,
+    triggerLabel: '何時顯示',
+    afterOpenLabel: '開啟後',
+    triggerWord: '單字',
+    triggerSegment: '片段',
+    triggerPage: '頁面',
+    afterNothing: '無',
+    afterSegment: '片段',
+    afterPage: '頁面',
+    tutorTitle: (title) => `教學：${title}`
   },
   reviewCard: {
     title: '您的評價能幫助 Slova 成長',
@@ -3730,5 +3741,8 @@ export const zhHant: TranslationSchema = {
     sizeUnknown: '大小尚不清楚，所以沒有百分比。',
     percentReal: '百分比是真實的，每 2 秒更新一次。',
     showExplanationA11y: '顯示說明'
-  }
+  },
+    subtitles: {
+        noSubtitles: '沒有字幕'
+    }
 }

@@ -3687,7 +3687,16 @@ export const mn: TranslationSchema = {
     afterHintClose: '✕ Бараг',
     afterHintStudy: '‹ Суралцах',
     afterHintKnow: 'Би мэдэж байна ›',
-    afterHintA11y: (option) => `Нэрний дараа: ${option}`
+    afterHintA11y: (option) => `Нэрний дараа: ${option}`,
+    triggerLabel: 'Хэзээ харуулах',
+    afterOpenLabel: 'Нээсний дараа',
+    triggerWord: 'Үг',
+    triggerSegment: 'Хэсэг',
+    triggerPage: 'Хуудас',
+    afterNothing: 'Юу ч үгүй',
+    afterSegment: 'Хэсэг',
+    afterPage: 'Хуудас',
+    tutorTitle: (title) => `Заавар: ${title}`
   },
   reviewCard: {
     title: 'Таны үнэлгээ нь Slova өсөхөд тусалдаг',

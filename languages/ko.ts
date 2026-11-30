@@ -295,8 +295,9 @@ export const ko: TranslationSchema = {
       clearSearchA11y: '검색 지우기',
       directionA11y: (direction) => `사전 방향: ${direction}`,
       directionAllLanguages: '모든 언어'
-    }
-  },
+    },
+      chooseTransLang: '먼저 설정에서 배우고 있는 언어를 선택하세요'
+},
   statistic: {
     title: '단어 통계',
     filters: {
@@ -546,9 +547,9 @@ export const ko: TranslationSchema = {
     noOriginalLanguage: (lang?: string) => `원본 언어가 선택되지 않았습니다 ${lang}`,
     noSubtitles: (lang?: string) => `이 언어의 자막이 없습니다 ${lang}`,
     loadSubtitles: `자막 로딩 중`,
-    noTranslationSubtitles: '이 언어 ${lang}로 된 자막 번역이 없습니다',
-    loadSubtitlesError: '자막을 불러오지 못했습니다: ${reason}',
-    videoUnavailable: '동영상 ${videoId}의 자막을 다운로드할 수 없습니다(비공개, 연령 제한, 삭제되었거나 해당 지역에서 차단되었을 수 있음).',
+    noTranslationSubtitles: (lang?: string) => `이 언어 ${lang}로 된 자막 번역이 없습니다`,
+    loadSubtitlesError: (reason?: string) => `자막을 불러오지 못했습니다: ${reason}`,
+    videoUnavailable: (videoId?: string) => `동영상 ${videoId}의 자막을 다운로드할 수 없습니다(비공개, 연령 제한, 삭제되었거나 해당 지역에서 차단되었을 수 있음).`,
     processing_subtitles: '자막 처리 중',
     customTranslate: '사용자 지정 번역',
     goToVideo: '비디오로 이동',
@@ -563,8 +564,9 @@ export const ko: TranslationSchema = {
     loadSubtitlesFailed: '자막을 불러오지 못했습니다',
     offlineTranslateA11y: '자막 번역',
     offlineTranslateClear: '이 동영상의 모든 자막 번역이 모든 엔진에 대해 데이터베이스에서 삭제됩니다. 이 작업은 취소할 수 없습니다.',
-    offlineTranslateNote: '자동 번역을 사용할 수 있을 때까지 일시적으로 오프라인 번역기를 켭니다.'
-  },
+    offlineTranslateNote: '자동 번역을 사용할 수 있을 때까지 일시적으로 오프라인 번역기를 켭니다.',
+      phrase: '문구'
+},
   swipeUndo: {
     noLanguageSelected: '선택된 언어가 없습니다',
     undone: '취소됨',
@@ -3681,7 +3683,16 @@ export const ko: TranslationSchema = {
     afterHintClose: '✕ 닫기',
     afterHintStudy: '‹ 학습',
     afterHintKnow: '알아요 ›',
-    afterHintA11y: (option) => `힌트 후: ${option}`
+    afterHintA11y: (option) => `힌트 후: ${option}`,
+    triggerLabel: '표시 시점',
+    afterOpenLabel: '연 후',
+    triggerWord: '단어',
+    triggerSegment: '구간',
+    triggerPage: '페이지',
+    afterNothing: '없음',
+    afterSegment: '구간',
+    afterPage: '페이지',
+    tutorTitle: (title) => `튜토리얼: ${title}`
   },
   reviewCard: {
     title: '리뷰는 Slova가 성장하는 데 도움이 됩니다',
@@ -3718,5 +3729,8 @@ export const ko: TranslationSchema = {
     sizeUnknown: '아직 크기를 알 수 없어서 퍼센트가 없습니다.',
     percentReal: '퍼센트는 실제 값이며 2초마다 갱신됩니다.',
     showExplanationA11y: '설명 보기'
-  }
+  },
+    subtitles: {
+        noSubtitles: '자막 없음'
+    }
 }

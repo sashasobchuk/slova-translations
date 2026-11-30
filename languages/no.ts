@@ -295,8 +295,9 @@ export const no: TranslationSchema = {
       clearSearchA11y: 'Tøm søk',
       directionA11y: (direction) => `Ordbokretning: ${direction}`,
       directionAllLanguages: 'Alle språk'
-    }
-  },
+    },
+      chooseTransLang: 'Velg først språket du lærer i innstillingene'
+},
   statistic: {
     title: 'Tokenstatistikk',
     filters: {
@@ -546,9 +547,9 @@ export const no: TranslationSchema = {
     noOriginalLanguage: (lang?: string) => `Ingen originalspråk valgt ${lang}`,
     noSubtitles: (lang?: string) => `Ingen undertekster på dette språket ${lang}`,
     loadSubtitles: `Laster inn undertekster`,
-    noTranslationSubtitles: 'Ingen tekstoversettelse tilgjengelig for dette språket ${lang}',
-    loadSubtitlesError: 'Kunne ikke laste inn teksting: ${reason}',
-    videoUnavailable: 'Videoen ${videoId} er ikke tilgjengelig for nedlasting av teksting (den kan være privat, aldersbegrenset, slettet eller blokkert i din region).',
+    noTranslationSubtitles: (lang?: string) => `Ingen tekstoversettelse tilgjengelig for dette språket ${lang}`,
+    loadSubtitlesError: (reason?: string) => `Kunne ikke laste inn teksting: ${reason}`,
+    videoUnavailable: (videoId?: string) => `Videoen ${videoId} er ikke tilgjengelig for nedlasting av teksting (den kan være privat, aldersbegrenset, slettet eller blokkert i din region).`,
     processing_subtitles: 'Behandler undertekster',
     customTranslate: 'Egen oversettelse',
     goToVideo: 'Gå til video',
@@ -563,8 +564,9 @@ export const no: TranslationSchema = {
     loadSubtitlesFailed: 'Kunne ikke laste inn undertekster',
     offlineTranslateA11y: 'Oversettelse av undertekster',
     offlineTranslateClear: 'Alle oversettelser av undertekster for denne videoen slettes fra databasen, for alle motorer. Dette kan ikke angres.',
-    offlineTranslateNote: 'Slår midlertidig på frakoblet oversetter til automatisk oversettelse er tilgjengelig.'
-  },
+    offlineTranslateNote: 'Slår midlertidig på frakoblet oversetter til automatisk oversettelse er tilgjengelig.',
+      phrase: 'Frase'
+},
   swipeUndo: {
     noLanguageSelected: 'Ingen språk valgt',
     undone: 'Avbrutt',
@@ -3685,7 +3687,16 @@ export const no: TranslationSchema = {
     afterHintClose: '✕ Lukk',
     afterHintStudy: '‹ Lær',
     afterHintKnow: 'Kan det ›',
-    afterHintA11y: (option) => `Etter hintet: ${option}`
+    afterHintA11y: (option) => `Etter hintet: ${option}`,
+    triggerLabel: 'Når vise',
+    afterOpenLabel: 'Etter åpning',
+    triggerWord: 'Ord',
+    triggerSegment: 'Segment',
+    triggerPage: 'Side',
+    afterNothing: 'Ingenting',
+    afterSegment: 'Segment',
+    afterPage: 'Side',
+    tutorTitle: (title) => `Veiledning: ${title}`
   },
   reviewCard: {
     title: 'Anmeldelsen din hjelper Slova å vokse',
@@ -3722,5 +3733,8 @@ export const no: TranslationSchema = {
     sizeUnknown: 'Størrelsen er ikke kjent ennå, derfor er det ingen prosent.',
     percentReal: 'Prosenten er ekte og oppdateres hvert 2. sekund.',
     showExplanationA11y: 'Vis forklaring'
-  }
+  },
+    subtitles: {
+        noSubtitles: 'Ingen undertekster'
+    }
 }

@@ -3687,7 +3687,16 @@ export const ba: TranslationSchema = {
     afterHintClose: '✕ Яҡын',
     afterHintStudy: '‹ Өйрәнеү',
     afterHintKnow: 'Мин беләм ›',
-    afterHintA11y: (option) => `Ишаранан һуң: ${option}`
+    afterHintA11y: (option) => `Ишаранан һуң: ${option}`,
+    triggerLabel: 'Ҡасан күрһәтергә',
+    afterOpenLabel: 'Асҡандан һуң',
+    triggerWord: 'Һүҙ',
+    triggerSegment: 'Сегмент',
+    triggerPage: 'Бит',
+    afterNothing: 'Бер нәмә лә',
+    afterSegment: 'Сегмент',
+    afterPage: 'Бит',
+    tutorTitle: (title) => `Ҡулланма: ${title}`
   },
   reviewCard: {
     title: 'Рецензияғыҙ Slova үҫешенә ярҙам итә',

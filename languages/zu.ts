@@ -3687,7 +3687,16 @@ export const zu: TranslationSchema = {
     afterHintClose: '✕ Vala',
     afterHintStudy: '‹ Funda',
     afterHintKnow: 'Ngiyazi ›',
-    afterHintA11y: (option) => `Ngemva kwesikhombisi: ${option}`
+    afterHintA11y: (option) => `Ngemva kwesikhombisi: ${option}`,
+    triggerLabel: 'Uma kuboniswa',
+    afterOpenLabel: 'Ngemva kokuvula',
+    triggerWord: 'Igama',
+    triggerSegment: 'Isigaba',
+    triggerPage: 'Ikhasi',
+    afterNothing: 'Lutho',
+    afterSegment: 'Isigaba',
+    afterPage: 'Ikhasi',
+    tutorTitle: (title) => `Isifundo: ${title}`
   },
   reviewCard: {
     title: 'Ukubuyekeza kwakho kusiza Slova ukukhula',

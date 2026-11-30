@@ -3687,7 +3687,16 @@ export const da: TranslationSchema = {
     afterHintClose: '✕ Tæt',
     afterHintStudy: '‹ Lære',
     afterHintKnow: 'Jeg ved det',
-    afterHintA11y: (option) => `Efter hint: ${option}`
+    afterHintA11y: (option) => `Efter hint: ${option}`,
+    triggerLabel: 'Hvornår vises',
+    afterOpenLabel: 'Efter åbning',
+    triggerWord: 'Ord',
+    triggerSegment: 'Segment',
+    triggerPage: 'Side',
+    afterNothing: 'Intet',
+    afterSegment: 'Segment',
+    afterPage: 'Side',
+    tutorTitle: (title) => `Guide: ${title}`
   },
   reviewCard: {
     title: 'Din anmeldelse hjælper Slova med at vokse',

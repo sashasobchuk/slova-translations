@@ -1,4 +1,4 @@
-import type {TranslationSchema} from '..'
+import type { TranslationSchema } from '..'
 
 export const hr: TranslationSchema = {
   auth: {
@@ -1248,7 +1248,7 @@ export const hr: TranslationSchema = {
       loading: 'Učitavanje titlova…',
       errorPrefix: 'Pogreška',
       errorFallback: 'učitavanje titlova nije uspjelo',
-      translationUnavailable: ({lang}: { lang: string }) => `Prijevod na „${lang}” nije dostupan za ovaj videozapis`,
+      translationUnavailable: ({ lang }: { lang: string }) => `Prijevod na „${lang}” nije dostupan za ovaj videozapis`,
     },
     overlay: {
       clickModeOn: 'Način klika: omogućeno',
@@ -3690,7 +3690,16 @@ export const hr: TranslationSchema = {
     afterHintClose: '✕ Zatvori',
     afterHintStudy: 'Uči',
     afterHintKnow: 'Znam ›',
-    afterHintA11y: (option) => `Nakon naznake: ${option}`
+    afterHintA11y: (option) => `Nakon naznake: ${option}`,
+    triggerLabel: 'Kada prikazati',
+    afterOpenLabel: 'Nakon otvaranja',
+    triggerWord: 'Riječ',
+    triggerSegment: 'Segment',
+    triggerPage: 'Stranica',
+    afterNothing: 'Ništa',
+    afterSegment: 'Segment',
+    afterPage: 'Stranica',
+    tutorTitle: (title) => `Vodič: ${title}`
   },
   reviewCard: {
     title: 'Vaša ocjena pomaže Slova rastu',

@@ -3687,7 +3687,16 @@ export const as: TranslationSchema = {
     afterHintClose: '✕ বন্ধ কৰক',
     afterHintStudy: '‹ শিকক',
     afterHintKnow: 'মই জানো',
-    afterHintA11y: (option) => `ইঙ্গিতৰ পিছতঃ ${option}`
+    afterHintA11y: (option) => `ইঙ্গিতৰ পিছতঃ ${option}`,
+    triggerLabel: 'কেতিয়া দেখুৱাব',
+    afterOpenLabel: 'খোলাৰ পিছত',
+    triggerWord: 'শব্দ',
+    triggerSegment: 'খণ্ড',
+    triggerPage: 'পৃষ্ঠা',
+    afterNothing: 'একো নাই',
+    afterSegment: 'খণ্ড',
+    afterPage: 'পৃষ্ঠা',
+    tutorTitle: (title) => `টিউটৰ: ${title}`
   },
   reviewCard: {
     title: 'আপোনাৰ সমীক্ষাই Slova বৃদ্ধি কৰাত সহায় কৰে',

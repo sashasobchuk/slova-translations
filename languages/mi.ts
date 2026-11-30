@@ -3687,7 +3687,16 @@ export const mi: TranslationSchema = {
     afterHintClose: '✕ Kua tata',
     afterHintStudy: 'Ko te ako',
     afterHintKnow: 'E mohio ana ahau ›',
-    afterHintA11y: (option) => `I muri i te tohu: ${option}`
+    afterHintA11y: (option) => `I muri i te tohu: ${option}`,
+    triggerLabel: 'Āhea whakaatu',
+    afterOpenLabel: 'Whai muri i te whakatuwhera',
+    triggerWord: 'Kupu',
+    triggerSegment: 'Wāhanga',
+    triggerPage: 'Whārangi',
+    afterNothing: 'Kore',
+    afterSegment: 'Wāhanga',
+    afterPage: 'Whārangi',
+    tutorTitle: (title) => `Akoranga: ${title}`
   },
   reviewCard: {
     title: 'Ka āwhina tō arotake i te Slova ki te tipu',

@@ -3687,7 +3687,16 @@ export const eu: TranslationSchema = {
     afterHintClose: '✕ Gertu dago',
     afterHintStudy: 'Ikasi egin behar duzue',
     afterHintKnow: '"Badakit" esaten da',
-    afterHintA11y: (option) => `Pistaren ondoren: ${option}`
+    afterHintA11y: (option) => `Pistaren ondoren: ${option}`,
+    triggerLabel: 'Noiz erakutsi',
+    afterOpenLabel: 'Irekitzean',
+    triggerWord: 'Hitza',
+    triggerSegment: 'Segmentua',
+    triggerPage: 'Orria',
+    afterNothing: 'Ezer ez',
+    afterSegment: 'Segmentua',
+    afterPage: 'Orria',
+    tutorTitle: (title) => `Tutoriala: ${title}`
   },
   reviewCard: {
     title: 'Zure berrikuspena lagungarria da Slova',

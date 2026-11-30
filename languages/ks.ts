@@ -3687,7 +3687,16 @@ export const ks: TranslationSchema = {
     afterHintClose: '✕ بند چُھ گژھان',
     afterHintStudy: '‹ ہیچھنہٕ آمُت',
     afterHintKnow: 'میہ چِھ کینٛہہ زانان۔"',
-    afterHintA11y: (option) => `اشارٕ پتہٕ: ${option}`
+    afterHintA11y: (option) => `اشارٕ پتہٕ: ${option}`,
+    triggerLabel: 'کٲتیٚ ہیرُن',
+    afterOpenLabel: 'کھولنہ باپتھ بعد',
+    triggerWord: 'لفظ',
+    triggerSegment: 'حصہ',
+    triggerPage: 'صفحہ',
+    afterNothing: 'کانہہ نہ',
+    afterSegment: 'حصہ',
+    afterPage: 'صفحہ',
+    tutorTitle: (title) => `رہنمائی: ${title}`
   },
   reviewCard: {
     title: 'توہہ ہکو بَحَژ کَرنہٕ آمُت Slova',

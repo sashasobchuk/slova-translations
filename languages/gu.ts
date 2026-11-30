@@ -3687,7 +3687,16 @@ export const gu: TranslationSchema = {
     afterHintClose: '✕ બંધ',
     afterHintStudy: 'શીખવું',
     afterHintKnow: 'મને ખબર છે ›',
-    afterHintA11y: (option) => `સંકેત પછીઃ ${option}`
+    afterHintA11y: (option) => `સંકેત પછીઃ ${option}`,
+    triggerLabel: 'ક્યારે બતાવવું',
+    afterOpenLabel: 'ખોલ્યા પછી',
+    triggerWord: 'શબ્દ',
+    triggerSegment: 'ભાગ',
+    triggerPage: 'પૃષ્ઠ',
+    afterNothing: 'કંઈ નહીં',
+    afterSegment: 'ભાગ',
+    afterPage: 'પૃષ્ઠ',
+    tutorTitle: (title) => `ટ્યુટોરિયલ: ${title}`
   },
   reviewCard: {
     title: 'તમારી સમીક્ષા મદદ કરે છે Slova વધવા',

@@ -301,8 +301,9 @@ export const pt: TranslationSchema = {
       clearSearchA11y: 'Limpar pesquisa',
       directionA11y: (direction) => `Direção do dicionário: ${direction}`,
       directionAllLanguages: 'Todos os idiomas'
-    }
-  },
+    },
+      chooseTransLang: 'Primeiro escolha nas configurações o idioma que você está aprendendo'
+},
   statistic: {
     title: 'Estatísticas de palavras',
     filters: {
@@ -552,9 +553,9 @@ export const pt: TranslationSchema = {
     noOriginalLanguage: (lang?: string) => `Nenhum idioma original selecionado ${lang}`,
     noSubtitles: (lang?: string) => `Sem legendas neste idioma ${lang}`,
     loadSubtitles: `Carregando legendas`,
-    noTranslationSubtitles: 'Não há tradução de legendas disponível para este idioma ${lang}',
-    loadSubtitlesError: 'Falha ao carregar legendas: ${reason}',
-    videoUnavailable: 'O vídeo ${videoId} não está disponível para download de legendas (pode ser privado, ter restrição de idade, ter sido excluído ou estar bloqueado na sua região).',
+    noTranslationSubtitles: (lang?: string) => `Não há tradução de legendas disponível para este idioma ${lang}`,
+    loadSubtitlesError: (reason?: string) => `Falha ao carregar legendas: ${reason}`,
+    videoUnavailable: (videoId?: string) => `O vídeo ${videoId} não está disponível para download de legendas (pode ser privado, ter restrição de idade, ter sido excluído ou estar bloqueado na sua região).`,
     processing_subtitles: 'Processando legendas',
     customTranslate: 'Tradução própria',
     goToVideo: 'Ir para o vídeo',
@@ -569,8 +570,9 @@ export const pt: TranslationSchema = {
     loadSubtitlesFailed: 'Não foi possível carregar as legendas',
     offlineTranslateA11y: 'Tradução de legendas',
     offlineTranslateClear: 'Todas as traduções de legendas deste vídeo serão excluídas do banco de dados, para todos os motores. Esta ação não pode ser desfeita.',
-    offlineTranslateNote: 'Ativando temporariamente o tradutor offline até que haja tradução automática.'
-  },
+    offlineTranslateNote: 'Ativando temporariamente o tradutor offline até que haja tradução automática.',
+      phrase: 'Frase'
+},
   swipeUndo: {
     noLanguageSelected: 'Nenhum idioma selecionado',
     undone: 'Cancelado',
@@ -3691,7 +3693,16 @@ export const pt: TranslationSchema = {
     afterHintClose: '✕ Fechar',
     afterHintStudy: '‹ Aprender',
     afterHintKnow: 'Já sei ›',
-    afterHintA11y: (option) => `Depois da dica: ${option}`
+    afterHintA11y: (option) => `Depois da dica: ${option}`,
+    triggerLabel: 'Quando mostrar',
+    afterOpenLabel: 'Após abrir',
+    triggerWord: 'Palavra',
+    triggerSegment: 'Segmento',
+    triggerPage: 'Página',
+    afterNothing: 'Nada',
+    afterSegment: 'Segmento',
+    afterPage: 'Página',
+    tutorTitle: (title) => `Tutorial: ${title}`
   },
   reviewCard: {
     title: 'Sua avaliação ajuda o Slova a crescer',
@@ -3728,5 +3739,8 @@ export const pt: TranslationSchema = {
     sizeUnknown: 'O tamanho ainda não é conhecido, por isso não há porcentagem.',
     percentReal: 'A porcentagem é real e é atualizada a cada 2 segundos.',
     showExplanationA11y: 'Mostrar explicação'
-  }
+  },
+    subtitles: {
+        noSubtitles: 'Sem legendas'
+    }
 }

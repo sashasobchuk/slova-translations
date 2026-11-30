@@ -295,8 +295,9 @@ export const ja: TranslationSchema = {
       clearSearchA11y: '検索をクリア',
       directionA11y: (direction) => `辞書方向: ${direction}`,
       directionAllLanguages: 'すべての言語'
-    }
-  },
+    },
+      chooseTransLang: 'まず設定で学習している言語を選んでください'
+},
 
   statistic: {
     title: 'トークン統計',
@@ -551,9 +552,9 @@ export const ja: TranslationSchema = {
     noOriginalLanguage: (lang?: string) => `元の言語が選択されていません ${lang}`,
     noSubtitles: (lang?: string) => `この言語の字幕はありません ${lang}`,
     loadSubtitles: `字幕を読み込み中`,
-    noTranslationSubtitles: 'この言語 ${lang} の字幕翻訳はありません',
-    loadSubtitlesError: '字幕の読み込みに失敗しました: ${reason}',
-    videoUnavailable: '動画 ${videoId} の字幕はダウンロードできません（非公開、年齢制限あり、削除済み、またはお住まいの地域でブロックされている可能性があります）。',
+    noTranslationSubtitles: (lang?: string) => `この言語 ${lang} の字幕翻訳はありません`,
+    loadSubtitlesError: (reason?: string) => `字幕の読み込みに失敗しました: ${reason}`,
+    videoUnavailable: (videoId?: string) => `動画 ${videoId} の字幕はダウンロードできません（非公開、年齢制限あり、削除済み、またはお住まいの地域でブロックされている可能性があります）。`,
     processing_subtitles: '字幕を処理中',
     customTranslate: 'カスタム翻訳',
     goToVideo: '動画へ移動',
@@ -568,8 +569,9 @@ export const ja: TranslationSchema = {
     loadSubtitlesFailed: '字幕を読み込めませんでした',
     offlineTranslateA11y: '字幕の翻訳',
     offlineTranslateClear: 'この動画の字幕翻訳は、すべてのエンジン分がデータベースから削除されます。この操作は元に戻せません。',
-    offlineTranslateNote: '自動翻訳が利用できるまで、一時的にオフライン翻訳を使用します。'
-  },
+    offlineTranslateNote: '自動翻訳が利用できるまで、一時的にオフライン翻訳を使用します。',
+      phrase: 'フレーズ'
+},
   swipeUndo: {
     noLanguageSelected: '言語が選択されていません',
     undone: 'キャンセルしました',
@@ -3692,7 +3694,16 @@ export const ja: TranslationSchema = {
     afterHintClose: '✕ 閉じる',
     afterHintStudy: '‹ 学ぶ',
     afterHintKnow: '知っている ›',
-    afterHintA11y: (option) => `ヒントの後: ${option}`
+    afterHintA11y: (option) => `ヒントの後: ${option}`,
+    triggerLabel: '表示のタイミング',
+    afterOpenLabel: '開いた後',
+    triggerWord: '単語',
+    triggerSegment: 'セグメント',
+    triggerPage: 'ページ',
+    afterNothing: 'なし',
+    afterSegment: 'セグメント',
+    afterPage: 'ページ',
+    tutorTitle: (title) => `チュートリアル：${title}`
   },
   reviewCard: {
     title: 'あなたのレビューがSlovaの成長を支えます',
@@ -3729,5 +3740,8 @@ export const ja: TranslationSchema = {
     sizeUnknown: 'サイズがまだわからないため、パーセントは表示されません。',
     percentReal: 'パーセントは実際の値で、2秒ごとに更新されます。',
     showExplanationA11y: '説明を表示'
-  }
+  },
+    subtitles: {
+        noSubtitles: '字幕がありません'
+    }
 }

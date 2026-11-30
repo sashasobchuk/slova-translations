@@ -295,8 +295,9 @@ export const cs: TranslationSchema = {
       clearSearchA11y: 'Vymazat hledání',
       directionA11y: (direction) => `Směr slovníku: ${direction}`,
       directionAllLanguages: 'Všechny jazyky'
-    }
-  },
+    },
+      chooseTransLang: 'Nejprve v nastavení vyberte jazyk, který se učíte'
+},
   statistic: {
     title: 'Statistika tokenů',
     filters: {
@@ -545,9 +546,9 @@ export const cs: TranslationSchema = {
     noOriginalLanguage: (lang?: string) => `Původní jazyk není vybrán ${lang}`,
     noSubtitles: (lang?: string) => `V tomto jazyce nejsou žádné titulky ${lang}`,
     loadSubtitles: `Načítání titulků`,
-    noTranslationSubtitles: 'Pro tento jazyk ${lang} není k dispozici překlad titulků',
-    loadSubtitlesError: 'Nepodařilo se načíst titulky: ${reason}',
-    videoUnavailable: 'Video ${videoId} není k dispozici pro stažení titulků (může být soukromé, s věkovým omezením, smazané nebo zablokované ve vaší zemi).',
+    noTranslationSubtitles: (lang?: string) => `Pro tento jazyk ${lang} není k dispozici překlad titulků`,
+    loadSubtitlesError: (reason?: string) => `Nepodařilo se načíst titulky: ${reason}`,
+    videoUnavailable: (videoId?: string) => `Video ${videoId} není k dispozici pro stažení titulků (může být soukromé, s věkovým omezením, smazané nebo zablokované ve vaší zemi).`,
     processing_subtitles: 'Zpracování titulků',
     customTranslate: 'Vlastní překlad',
     goToVideo: 'Přejít na video',
@@ -562,8 +563,9 @@ export const cs: TranslationSchema = {
     loadSubtitlesFailed: 'Titulky se nepodařilo načíst',
     offlineTranslateA11y: 'Překlad titulků',
     offlineTranslateClear: 'Všechny překlady titulků tohoto videa budou smazány z databáze pro všechny moduly. Tuto akci nelze vrátit.',
-    offlineTranslateNote: 'Dočasně zapínám offline překladač, dokud nebude k dispozici automatický překlad.'
-  },
+    offlineTranslateNote: 'Dočasně zapínám offline překladač, dokud nebude k dispozici automatický překlad.',
+      phrase: 'Fráze'
+},
   swipeUndo: {
     noLanguageSelected: 'Není vybrán žádný jazyk',
     undone: 'Zrušeno',
@@ -3685,7 +3687,16 @@ export const cs: TranslationSchema = {
     afterHintClose: '✕ Zavřít',
     afterHintStudy: '‹ Učit se',
     afterHintKnow: 'Znám ›',
-    afterHintA11y: (option) => `Po nápovědě: ${option}`
+    afterHintA11y: (option) => `Po nápovědě: ${option}`,
+    triggerLabel: 'Kdy zobrazit',
+    afterOpenLabel: 'Po otevření',
+    triggerWord: 'Slovo',
+    triggerSegment: 'Segment',
+    triggerPage: 'Stránka',
+    afterNothing: 'Nic',
+    afterSegment: 'Segment',
+    afterPage: 'Stránka',
+    tutorTitle: (title) => `Průvodce: ${title}`
   },
   reviewCard: {
     title: 'Vaše recenze pomůže Slova růst',
@@ -3722,5 +3733,8 @@ export const cs: TranslationSchema = {
     sizeUnknown: 'Velikost zatím není známa, proto procento chybí.',
     percentReal: 'Procento je skutečné a aktualizuje se každé 2 sekundy.',
     showExplanationA11y: 'Zobrazit vysvětlení'
-  }
+  },
+    subtitles: {
+        noSubtitles: 'Žádné titulky'
+    }
 }

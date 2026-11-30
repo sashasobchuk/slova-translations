@@ -3687,7 +3687,16 @@ export const ps: TranslationSchema = {
     afterHintClose: '✕ نږدې',
     afterHintStudy: '‹ زده کړه',
     afterHintKnow: 'زه پوهېږم ›',
-    afterHintA11y: (option) => `د اشارې وروسته: ${option}`
+    afterHintA11y: (option) => `د اشارې وروسته: ${option}`,
+    triggerLabel: 'کله ښودل',
+    afterOpenLabel: 'له خلاصیدو وروسته',
+    triggerWord: 'کلمه',
+    triggerSegment: 'برخه',
+    triggerPage: 'مخ',
+    afterNothing: 'هیڅ',
+    afterSegment: 'برخه',
+    afterPage: 'مخ',
+    tutorTitle: (title) => `لارښود: ${title}`
   },
   reviewCard: {
     title: 'ستاسو بیاکتنه د Slova وده کې مرسته کوي',

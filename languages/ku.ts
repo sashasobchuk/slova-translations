@@ -295,8 +295,9 @@ export const ku: TranslationSchema = {
       clearSearchA11y: 'Lêgerînê paqij bike',
       directionA11y: (direction) => `Rêgeha ferhengê: ${direction}`,
       directionAllLanguages: 'Hemû ziman'
-    }
-  },
+    },
+      chooseTransLang: 'Pêşî di mîhengan de zimanê ku hûn hîn dibin hilbijêrin'
+},
   statistic: {
     title: 'Statîstîkên Nîşanan',
     filters: {
@@ -546,9 +547,9 @@ export const ku: TranslationSchema = {
     noOriginalLanguage: (lang?: string) => `Zimanê eslî nehatiye hilbijartin ${lang}`,
     noSubtitles: (lang?: string) => `Di vî zimanî de binnivîs tune ${lang}`,
     loadSubtitles: `Binnivîs tê barkirin`,
-    noTranslationSubtitles: 'Ji bo vê zimanî ${lang} tu wergera jêrnivîsê tune ye',
-    loadSubtitlesError: 'Jêrnivîs nehatin barkirin: ${reason}',
-    videoUnavailable: 'Vîdyoya ${videoId} ji bo daxistina jêrnivîsan ne amade ye (dibe ku taybet be, bi sînorê temen be, hatibe jêbirin an jî li herêma we hatibe astengkirin).',
+    noTranslationSubtitles: (lang?: string) => `Ji bo vê zimanî ${lang} tu wergera jêrnivîsê tune ye`,
+    loadSubtitlesError: (reason?: string) => `Jêrnivîs nehatin barkirin: ${reason}`,
+    videoUnavailable: (videoId?: string) => `Vîdyoya ${videoId} ji bo daxistina jêrnivîsan ne amade ye (dibe ku taybet be, bi sînorê temen be, hatibe jêbirin an jî li herêma we hatibe astengkirin).`,
     processing_subtitles: 'Jêrenîs tên pêvaajokirin',
     customTranslate: 'Wergera xwe',
     goToVideo: 'Herin vîdeoyê',
@@ -563,8 +564,9 @@ export const ku: TranslationSchema = {
     loadSubtitlesFailed: 'Barkirina binnivîsan têk çû',
     offlineTranslateA11y: 'Wergera jêrnivîsan',
     offlineTranslateClear: 'Hemû wergerên jêrnivîsên vê vîdyoyê ji bo hemû motoran dê ji databasê bên jêbirin. Ev kar nayê vegerandin.',
-    offlineTranslateNote: 'Heta wergera xweber peyda bibe, wergêra offline bi demkî vedikim.'
-  },
+    offlineTranslateNote: 'Heta wergera xweber peyda bibe, wergêra offline bi demkî vedikim.',
+      phrase: 'Hevok'
+},
   swipeUndo: {
     noLanguageSelected: 'Ziman nehatiye hilbijartin',
     undone: 'Hate betalkirin',
@@ -3682,7 +3684,16 @@ export const ku: TranslationSchema = {
     afterHintClose: '✕ Bigire',
     afterHintStudy: '‹ Hîn bibe',
     afterHintKnow: 'Dizanim ›',
-    afterHintA11y: (option) => `Piştî şîretê: ${option}`
+    afterHintA11y: (option) => `Piştî şîretê: ${option}`,
+    triggerLabel: 'Kengê nîşan bide',
+    afterOpenLabel: 'Piştî vekirinê',
+    triggerWord: 'Peyv',
+    triggerSegment: 'Beş',
+    triggerPage: 'Rûpel',
+    afterNothing: 'Tiştek',
+    afterSegment: 'Beş',
+    afterPage: 'Rûpel',
+    tutorTitle: (title) => `Rêber: ${title}`
   },
   reviewCard: {
     title: 'Nirxandina te alîkariya mezinbûna Slova dike',
@@ -3719,5 +3730,8 @@ export const ku: TranslationSchema = {
     sizeUnknown: 'Mezinahî hêj nayê zanîn, ji ber vê yekê rêje tune.',
     percentReal: 'Rêje rast e û her 2 çirkeyan tê nûkirin.',
     showExplanationA11y: 'Ravekirinê nîşan bide'
-  }
+  },
+    subtitles: {
+        noSubtitles: 'Binnivîs tune ne'
+    }
 }

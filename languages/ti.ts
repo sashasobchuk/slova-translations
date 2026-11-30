@@ -3687,7 +3687,16 @@ export const ti: TranslationSchema = {
     afterHintClose: '✕ ቀረባ',
     afterHintStudy: '‹ ተማሃር',
     afterHintKnow: 'እፈልጥ እየ ›',
-    afterHintA11y: (option) => `${option} ድሕሪ እቲ ፍንጭ`
+    afterHintA11y: (option) => `${option} ድሕሪ እቲ ፍንጭ`,
+    triggerLabel: 'መዓስ ከርእይ',
+    afterOpenLabel: 'ድሕሪ ምኽፋት',
+    triggerWord: 'ቃል',
+    triggerSegment: 'ክፍሊ',
+    triggerPage: 'ገጽ',
+    afterNothing: 'ዋላ ሓንቲ',
+    afterSegment: 'ክፍሊ',
+    afterPage: 'ገጽ',
+    tutorTitle: (title) => `መምሃሪ: ${title}`
   },
   reviewCard: {
     title: 'ገምጋምካ Slova ንምዕባይ ይሕግዝ',

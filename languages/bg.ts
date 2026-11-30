@@ -3687,7 +3687,16 @@ export const bg: TranslationSchema = {
     afterHintClose: '✕ Близо',
     afterHintStudy: 'Учи се',
     afterHintKnow: 'Аз знам',
-    afterHintA11y: (option) => `След намека: ${option}`
+    afterHintA11y: (option) => `След намека: ${option}`,
+    triggerLabel: 'Кога да се показва',
+    afterOpenLabel: 'След отваряне',
+    triggerWord: 'Дума',
+    triggerSegment: 'Сегмент',
+    triggerPage: 'Страница',
+    afterNothing: 'Нищо',
+    afterSegment: 'Сегмент',
+    afterPage: 'Страница',
+    tutorTitle: (title) => `Урок: ${title}`
   },
   reviewCard: {
     title: 'Рецензията ти помага на Slova да расте',

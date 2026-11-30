@@ -3687,7 +3687,16 @@ export const om: TranslationSchema = {
     afterHintClose: '✕ Dhihaadhu',
     afterHintStudy: '‹ Baradhu',
     afterHintKnow: 'Ani beeka ›',
-    afterHintA11y: (option) => `Yaada sana booda: ${option}`
+    afterHintA11y: (option) => `Yaada sana booda: ${option}`,
+    triggerLabel: 'Yoom agarsiisu',
+    afterOpenLabel: 'Erga banee booda',
+    triggerWord: 'Jecha',
+    triggerSegment: 'Kutaa',
+    triggerPage: 'Fuula',
+    afterNothing: 'Homaa miti',
+    afterSegment: 'Kutaa',
+    afterPage: 'Fuula',
+    tutorTitle: (title) => `Qajeelcha: ${title}`
   },
   reviewCard: {
     title: 'Ilaalchi kee Slova guddisuuf ni gargaara',

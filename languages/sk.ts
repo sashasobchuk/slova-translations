@@ -235,103 +235,103 @@ export const sk: TranslationSchema = {
     import: {
       success: '✅ Import dokončený',
       successMessage: 'Slová:        +{{tokensInserted}}  (preskočené: {{tokensSkipped}})\nPreklady:     +{{translationsInserted}}\nZdroje:       +{{sourcesInserted}}',
-canceled: 'Import zrušený používateľom',
-  error: 'Chyba počas importu',
-},
-empty: 'Váš slovník je prázdny',
-  noResults: 'Nenašli sa žiadne slová',
-  buttons: {
-  showSource: 'Zobraziť zdroj',
-    hideSource: 'Skryť zdroj',
-    sort: 'Zoradiť',
-    deleteAll: 'Odstrániť všetko',
-export: 'Exportovať',
-  import: 'Importovať',
-    loading: 'Načítava sa...',
-},
-statsBlock: {
-  title: 'Slovník',
-    total: 'Celkom v databáze',
-    filtered: 'Filtrované',
-    interactions: 'Opakovania',
-    search: 'Hľadať'
-},
-templateMineImport: 'Šablóna vlastného importu',
-  customImport: 'Vlastný import',
-  doImport: 'Importujte vlastný zoznam slov z CSV alebo Excelu (povinný stĺpec \'value\')',
-  hideForm: 'Skryť formulár',
-  addWord: 'Pridať slovo',
-  word: 'Slovo',
-  translateOption: 'Preklad (voliteľné)',
-  studied: 'Naučené',
-  add: 'Pridať',
-  importError: 'Chyba importu',
-  ensureBackup: 'Uistite sa, že je vybraný správny záložný súbor (.zip)',
-  errorGenerationTemplate: 'Nepodarilo sa vygenerovať šablónu',
-  formatTemplate: 'Formát súboru (CSV alebo Excel)',
-  templateDescription: 'Povinný stĺpec: value (slovo).\n\nPoradie stĺpcov v šablóne:\n  value, lang, status, translation, translationLang, createdAt, updatedAt, id, interactionType, interactionCreatedAt, youtubeVideoId, wordStart, wordEnd, subtitleStart, subtitleEnd, subtitleText, sourceLang, translationSubtitleStart, translationSubtitleEnd, translationSubtitleText, sourceUpdatedAt.\n    status: true = naučené, false = na učenie.\n\n  Prázdne voliteľné polia budú vyplnené predvolenými hodnotami.\n  Hotovú šablónu si môžete stiahnuť nižšie.',
-chooseTransLang: 'Najprv v nastaveniach vyberte jazyk, ktorý sa učíte',
-  addedWords: 'Pridané slová',
-  missedWords: 'Preskočené (už existujú)',
-  translates: 'Preklady',
-  sources: 'Zdroje',
-  didntImportFile: 'Nepodarilo sa importovať súbor',
-  didntAddWord: 'Nepodarilo sa pridať slovo',
-  loadCustomWords: 'Nahrať vlastné slová',
-  customTranslate: 'Vlastný preklad',
-  myWords: 'Moje slová',
-  ui: {
-  statsA11y: 'Štatistiky slovníka',
-    statsTitle: 'Štatistiky slovníka',
-    legendGroups: 'skupiny podľa lemy',
-    legendRepeats: 'opakovania',
-    groupsLabel: 'Skupiny',
-    openSourceA11y: 'Otvoriť zdroj slova',
-    exportTimeout: 'Časový limit exportu vypršal',
-    importTimeout: 'Časový limit importu vypršal. Niektoré slová už mohli byť pridané — skúste to znova.',
-    sortRandom: 'Náhodne',
-    settingsA11y: 'Nastavenia',
-    settingsTitle: 'Nastavenia',
-    wait: 'Čakajte prosím…',
-    clearSearchA11y: 'Vymazať vyhľadávanie',
-    directionA11y: (direction) => `Smer slovníka: ${direction}`,
-    directionAllLanguages: 'Všetky jazyky'
-}
-},
-statistic: {
-  title: 'Štatistiky tokenov',
-    filters: {
-    study: 'Prebieha',
-      completed: 'Dokončené',
+      canceled: 'Import zrušený používateľom',
+      error: 'Chyba počas importu',
+    },
+    empty: 'Váš slovník je prázdny',
+    noResults: 'Nenašli sa žiadne slová',
+    buttons: {
+      showSource: 'Zobraziť zdroj',
+      hideSource: 'Skryť zdroj',
+      sort: 'Zoradiť',
+      deleteAll: 'Odstrániť všetko',
+      export: 'Exportovať',
+      import: 'Importovať',
+      loading: 'Načítava sa...',
+    },
+    statsBlock: {
+      title: 'Slovník',
+      total: 'Celkom v databáze',
+      filtered: 'Filtrované',
+      interactions: 'Opakovania',
+      search: 'Hľadať'
+    },
+    templateMineImport: 'Šablóna vlastného importu',
+    customImport: 'Vlastný import',
+    doImport: 'Importujte vlastný zoznam slov z CSV alebo Excelu (povinný stĺpec \'value\')',
+    hideForm: 'Skryť formulár',
+    addWord: 'Pridať slovo',
+    word: 'Slovo',
+    translateOption: 'Preklad (voliteľné)',
+    studied: 'Naučené',
+    add: 'Pridať',
+    importError: 'Chyba importu',
+    ensureBackup: 'Uistite sa, že je vybraný správny záložný súbor (.zip)',
+    errorGenerationTemplate: 'Nepodarilo sa vygenerovať šablónu',
+    formatTemplate: 'Formát súboru (CSV alebo Excel)',
+    templateDescription: 'Povinný stĺpec: value (slovo).\n\nPoradie stĺpcov v šablóne:\n  value, lang, status, translation, translationLang, createdAt, updatedAt, id, interactionType, interactionCreatedAt, youtubeVideoId, wordStart, wordEnd, subtitleStart, subtitleEnd, subtitleText, sourceLang, translationSubtitleStart, translationSubtitleEnd, translationSubtitleText, sourceUpdatedAt.\n    status: true = naučené, false = na učenie.\n\n  Prázdne voliteľné polia budú vyplnené predvolenými hodnotami.\n  Hotovú šablónu si môžete stiahnuť nižšie.',
+    chooseTransLang: 'Najprv v nastaveniach vyberte jazyk, ktorý sa učíte',
+    addedWords: 'Pridané slová',
+    missedWords: 'Preskočené (už existujú)',
+    translates: 'Preklady',
+    sources: 'Zdroje',
+    didntImportFile: 'Nepodarilo sa importovať súbor',
+    didntAddWord: 'Nepodarilo sa pridať slovo',
+    loadCustomWords: 'Nahrať vlastné slová',
+    customTranslate: 'Vlastný preklad',
+    myWords: 'Moje slová',
+    ui: {
+      statsA11y: 'Štatistiky slovníka',
+      statsTitle: 'Štatistiky slovníka',
+      legendGroups: 'skupiny podľa lemy',
+      legendRepeats: 'opakovania',
+      groupsLabel: 'Skupiny',
+      openSourceA11y: 'Otvoriť zdroj slova',
+      exportTimeout: 'Časový limit exportu vypršal',
+      importTimeout: 'Časový limit importu vypršal. Niektoré slová už mohli byť pridané — skúste to znova.',
+      sortRandom: 'Náhodne',
+      settingsA11y: 'Nastavenia',
+      settingsTitle: 'Nastavenia',
+      wait: 'Čakajte prosím…',
+      clearSearchA11y: 'Vymazať vyhľadávanie',
+      directionA11y: (direction) => `Smer slovníka: ${direction}`,
+      directionAllLanguages: 'Všetky jazyky'
+    }
   },
-  periods: {
-    all: 'Celý čas',
+  statistic: {
+    title: 'Štatistiky tokenov',
+    filters: {
+      study: 'Prebieha',
+      completed: 'Dokončené',
+    },
+    periods: {
+      all: 'Celý čas',
       year: 'Rok',
       week: 'Týždeň',
       day: 'Deň',
       custom: 'Vlastné',
-  },
-  customRange: {
-    from: 'Od',
+    },
+    customRange: {
+      from: 'Od',
       to: 'Do',
-  },
-  emptyState: {
-    loading: 'Načítava sa...',
+    },
+    emptyState: {
+      loading: 'Načítava sa...',
       noData: 'Žiadne dostupné údaje',
-  },
-  chartHint: '● Klepnutím na bod zobrazíte slová',
+    },
+    chartHint: '● Klepnutím na bod zobrazíte slová',
     modal: {
-    wordsFor: 'Slová pre',
+      wordsFor: 'Slová pre',
       studyCol: 'Prebieha',
       completedCol: 'Dokončené',
       empty: '—',
       showMore: 'Zobraziť viac'
-  },
-  prevDayA11y: (label) => `${label}: predchádzajúci deň`,
+    },
+    prevDayA11y: (label) => `${label}: predchádzajúci deň`,
     nextDayA11y: (label) => `${label}: nasledujúci deň`,
     close: 'Zavrieť',
     grammarChart: {
-    seriesStudy: 'učím sa',
+      seriesStudy: 'učím sa',
       seriesCompleted: 'známe',
       seriesCorrect: 'správne',
       seriesIncorrect: 'chyby',
@@ -344,41 +344,41 @@ statistic: {
       hint: 'Klepnutím na bod — pravidlá tohto obdobia',
       popupTitle: (period) => `Pravidlá pre ${period}`,
       none: 'Žiadne',
-  }
-},
-tokensHeader: {
-  status: {
-    new: '🆕 Nové',
+    }
+  },
+  tokensHeader: {
+    status: {
+      new: '🆕 Nové',
       study: '📖 Učím sa',
       completed: '✅ Naučené',
-  },
-  sortOptions: {
-    createdAt: 'Dátum',
+    },
+    sortOptions: {
+      createdAt: 'Dátum',
       alpha: 'A-Z',
       lastInteraction: 'Naposledy videné',
       interactionCount: 'Akcie',
-  },
-  textSortOptions: {
-    order: 'Poradie',
+    },
+    textSortOptions: {
+      order: 'Poradie',
       frequency: 'Frekvencia',
-  },
-  audioPosition: 'Pozícia zvuku',
+    },
+    audioPosition: 'Pozícia zvuku',
     reset: '↺ Obnoviť',
     searchPlaceholder: 'Hľadať slová...',
     sortLabel: 'Zoradiť:',
     fromVideoPlayTime: 'Synchronizovať s médiom',
     random: 'Náhodne'
-},
-settings: {
-  title: 'Nastavenia',
+  },
+  settings: {
+    title: 'Nastavenia',
     readingParams: 'Parametre čítania',
     scrollToActive: '📍 Posunúť na aktívnu vetu',
     highlight: {
-    new: 'Nové slová',
+      new: 'Nové slová',
       study: 'Učené slová',
       completed: 'Naučené slová',
-  },
-  highlightLabel: 'Zvýrazňovanie',
+    },
+    highlightLabel: 'Zvýrazňovanie',
     fontSizeLabel: '🔤 Veľkosť písma titulkov',
     colorScheme: 'Farebná schéma',
     themeDark: '🌙 Tmavá',
@@ -404,32 +404,32 @@ settings: {
     sync: 'Synchronizovať',
     offSync: 'Offline synchronizácia s rozšírením',
     subtitleOverlay: {
-    title: 'Nastavenia titulkov',
+      title: 'Nastavenia titulkov',
       backgroundLabel: 'Pozadie',
       buttonsLabel: 'Tlačidlá',
       done: 'Hotovo',
       backgroundModes: {
-    default: 'Predvolené',
+        default: 'Predvolené',
         blur: 'Rozmazané',
         transparent: 'Priehľadné'
-    },
-    buttons: {
-      move: '⣿ Presunúť',
+      },
+      buttons: {
+        move: '⣿ Presunúť',
         openInApp: '⇱ Otvoriť v aplikácii',
         settings: '⚙ Nastavenia',
         restoreScroll: '⬍ Obnoviť automatické posúvanie',
         retry: '↻ Skúsiť znova',
         close: '✕ Zavrieť'
-    },
-    buttonsVisibility: '👁 Viditeľnosť tlačidiel',
+      },
+      buttonsVisibility: '👁 Viditeľnosť tlačidiel',
       popupTitle: 'Vyskakovacie okno prekladu titulkov',
       headerButtons: 'Tlačidlá hlavičky',
       furigana: 'Furigana nad kandži',
       functionWords: '🔗 Funkčné slová (častice, spojky)',
       unknownWords: '❔ Slová mimo slovníka (slang, mená)'
-  },
-  subtitleThresholds: {
-    title: 'Prahové hodnoty automatického posúvania titulkov',
+    },
+    subtitleThresholds: {
+      title: 'Prahové hodnoty automatického posúvania titulkov',
       dockTitle: 'Poloha ukotvenia',
       dockDescription: 'Kde presne sa aktívny riadok titulkov „prichytí“ počas automatického posúvania — vyššie alebo nižšie vo viditeľnej oblasti.',
       triggerTitle: 'Prah spustenia',
@@ -439,19 +439,19 @@ settings: {
       link: 'Spojiť prahové hodnoty',
       restoreLabel: 'Obnoviť automatické posúvanie po zatvorení slova',
       restoreDescription: 'Ak je zapnuté — automatické posúvanie sa automaticky obnoví hneď po zatvorení karty slova.'
-  },
-  showInlineTokenTranslation: 'Zobrazovať preklad naučených slov v texte',
+    },
+    showInlineTokenTranslation: 'Zobrazovať preklad naučených slov v texte',
     showPopupTranslationOnTap: 'Zobrazovať vyskakovací preklad pri klepnutí na slovo',
     speech: {
-    autoTitle: 'Automatické čítanie',
+      autoTitle: 'Automatické čítanie',
       tapTitle: 'Čítanie po klepnutí',
       levels: {
-      level1: 'Hlavný preklad slova (alebo vlastný, ak je k dispozícii)',
+        level1: 'Hlavný preklad slova (alebo vlastný, ak je k dispozícii)',
         level2: 'Susedné slová',
         level3: 'Alternatívy — N slov z každej skupiny',
         level4: 'Všetky alternatívy'
-    },
-    wordsPerGroupLimit: 'Slová z každej skupiny (3. úroveň)',
+      },
+      wordsPerGroupLimit: 'Slová z každej skupiny (3. úroveň)',
       autoSectionTitle: 'Automatické čítanie',
       autoTatoeba: 'Automatické Tatoeba',
       autoOtherUsages: 'Automatické ďalšie použitia',
@@ -462,40 +462,40 @@ settings: {
       onTap: 'Po klepnutí',
       automatically: 'Automaticky',
       segmentPronunciation: 'Výslovnosť segmentu'
-  },
-  segmentsMode: {
-    titleCenter: 'Režim: aktívny v strede (kliknutie — bude zhora nadol)',
+    },
+    segmentsMode: {
+      titleCenter: 'Režim: aktívny v strede (kliknutie — bude zhora nadol)',
       titlePage: 'Režim: aktívny zhora nadol (kliknutie — bude v strede)',
       center: 'stred',
       page: 'strana'
-  },
-  sectionsView: 'Zobrazenie sekcií prekladu',
+    },
+    sectionsView: 'Zobrazenie sekcií prekladu',
     blurWordTranslationDefault: 'Predvolene rozmazať preklad slova',
     subtitleAppearance: {
-    backgroundPresets: {
-      transparent: 'Priehľadné',
+      backgroundPresets: {
+        transparent: 'Priehľadné',
         dark: 'Tmavé',
         light: 'Svetlé',
         blur: 'Rozmazané',
         custom: 'Vlastné'
-    },
-    bgCustom: {
-      color: 'Farba',
+      },
+      bgCustom: {
+        color: 'Farba',
         opacity: 'Priehľadnosť',
         blur: 'Rozmazanie',
         boxShadow: 'Tieň (Box-shadow)'
-    }
+      }
+    },
+    subtitleBookView: 'Titulky / zobrazenie knihy',
+    sectionsPopupView: 'Sekcie / preklad vyskakovacie zobrazenie',
+    linguistics: 'Lingvistika (preklady)',
+    showOriginal: 'Zobraziť originál (— titulky nie sú načítané)',
+    blurOriginal: 'Rozmazanie pôvodného segmentu (klepnutím sa odhalí)',
+    interactiveTranslation: 'Interaktívny preklad (znižuje výkon)',
+    blurTranslation: 'Rozmazanie prekladu segmentu (klepnite na odhaliť)'
   },
-  subtitleBookView: 'Titulky / zobrazenie knihy',
-  sectionsPopupView: 'Sekcie / preklad vyskakovacie zobrazenie',
-  linguistics: 'Lingvistika (preklady)',
-  showOriginal: 'Zobraziť originál (— titulky nie sú načítané)',
-  blurOriginal: 'Rozmazanie pôvodného segmentu (klepnutím sa odhalí)',
-  interactiveTranslation: 'Interaktívny preklad (znižuje výkon)',
-  blurTranslation: 'Rozmazanie prekladu segmentu (klepnite na odhaliť)'
-},
-protectedLayout: {
-  profile: 'Domov',
+  protectedLayout: {
+    profile: 'Domov',
     statistic: 'Štatistiky učenia',
     filters: 'Filtre vyhľadávania',
     youtube: 'YouTube',
@@ -520,10 +520,10 @@ protectedLayout: {
     rules: 'Pravidlá',
     about: 'O aplikácii',
     devLanguages: 'Jazyky a videá',
-  bookTokens: 'Slová z knihy'
-},
-menuModal: {
-  home: 'Domov',
+    bookTokens: 'Slová z knihy'
+  },
+  menuModal: {
+    home: 'Domov',
     youtube: 'YouTube',
     video: 'Video',
     unknownPageWords: 'Neznáme slová na stránke',
@@ -540,9 +540,9 @@ menuModal: {
     closeA11y: 'Zavrieť menu',
     contentCards: 'Kartičky slov z obsahu',
     dictionaryCards: 'Kartičky slov zo slovníka'
-},
-youtube: {
-  noOriginalLanguage: (lang?: string) => `Nie je vybraný žiadny pôvodný jazyk ${lang}`,
+  },
+  youtube: {
+    noOriginalLanguage: (lang?: string) => `Nie je vybraný žiadny pôvodný jazyk ${lang}`,
     noSubtitles: (lang?: string) => `V tomto jazyku nie sú žiadne titulky ${lang}`,
     loadSubtitles: `Načítavajú sa titulky`,
     noTranslationSubtitles: (lang?: string) => `Pre tento jazyk nie je dostupný preklad titulkov ${lang}`,
@@ -564,49 +564,49 @@ youtube: {
     offlineTranslateA11y: 'Preklad titulkov',
     offlineTranslateClear: 'Všetky preklady titulkov pre toto video budú odstránené z databázy pre všetky nástroje. Túto akciu nemožno vrátiť späť.',
     offlineTranslateNote: 'Dočasne sa prepína na offline prekladač, kým nebude dostupný automatický preklad.'
-},
+  },
 
-subtitles: {
-  noSubtitles: 'Žiadne titulky',
-},
-swipeUndo: {
-  noLanguageSelected: 'Nie je vybraný žiadny jazyk',
+  subtitles: {
+    noSubtitles: 'Žiadne titulky',
+  },
+  swipeUndo: {
+    noLanguageSelected: 'Nie je vybraný žiadny jazyk',
     undone: 'Zrušené',
     saveError: 'Nepodarilo sa uložiť. Skúste to znova.',
     labels: {
-    toDictionary: 'Do slovníka',
+      toDictionary: 'Do slovníka',
       repeatedDontKnow: 'Opakované — nepoznám',
       learned: 'Naučené',
       repeatedKnow: 'Zopakované — poznám'
+    },
+    rateLimitError: 'Momentálne sa nepodarilo získať preklad, server môže byť preťažený, skúste to znova neskôr'
   },
-  rateLimitError: 'Momentálne sa nepodarilo získať preklad, server môže byť preťažený, skúste to znova neskôr'
-},
-dualRangeSlider: {
-  mainPeriod: 'Hlavné obdobie',
+  dualRangeSlider: {
+    mainPeriod: 'Hlavné obdobie',
     exclusion: 'Výnimka',
     mainDisabledHint: 'Vypnuté — všetky údaje vylúčené',
     exclDisabledHint: 'Vypnuté — nič nie je vylúčené',
     summary: {
-    mainRange: 'Hlavné (od–do)',
+      mainRange: 'Hlavné (od–do)',
       exclusion: 'Výnimka',
       activeSegments: 'Aktívne segmenty',
       disabled: 'Vypnuté'
-  },
-  toggle: {
-    enable: 'Zapnúť',
+    },
+    toggle: {
+      enable: 'Zapnúť',
       disable: 'Vypnúť'
-  }
-},
-swipeableCard: {
-  know: 'POZNÁM',
+    }
+  },
+  swipeableCard: {
+    know: 'POZNÁM',
     superKnow: 'Slovník POZNÁM',
     skip: 'PRESKOČIŤ',
     study: 'Slovník UČIŤ SA',
-  nudgeSide: '← Prehliadnuť doľava: slovo sa naučiť',
-  nudgeUp: '↑ Presuňte hore: ďalšie slovo'
-},
-hint: {
-  chooseLangOriginal: 'Sem klepnite a vyberte učený jazyk',
+    nudgeSide: '← Prehliadnuť doľava: slovo sa naučiť',
+    nudgeUp: '↑ Presuňte hore: ďalšie slovo'
+  },
+  hint: {
+    chooseLangOriginal: 'Sem klepnite a vyberte učený jazyk',
     chooseLangTranslation: 'Klepnite na tlačidlo vyššie a vyberte jazyk prekladu',
     chooseLangInterface: 'Klepnite na tlačidlo vyššie a vyberte jazyk rozhrania aplikácie',
     settingsBtn: 'Tlačidlo nastavení',
@@ -630,7 +630,7 @@ hint: {
     tap_to_start: 'Klepnite pre spustenie',
     instruction: 'Inštrukcie',
     groupLabels: {
-    profile: 'Profil',
+      profile: 'Profil',
       footer: 'Spodná lišta',
       youtube: 'YouTube a titulky',
       words: 'Slová (hárok prekladu a kartičky)',
@@ -643,8 +643,8 @@ hint: {
       offlineTranslator: 'Offline prekladač',
       intro: 'Začíname'
     },
-  texts: {
-    profileInterfaceLanguage: 'Jazyk menu a tlačidiel aplikácie',
+    texts: {
+      profileInterfaceLanguage: 'Jazyk menu a tlačidiel aplikácie',
       profileLearningLanguage: 'Jazyk, ktorý sa učíte: v ňom budú titulky a slová',
       profileTranslationLanguage: 'Jazyk, do ktorého sa slová prekladajú',
       footerSettings: 'Nastavenia prekladu, hlasu a témy',
@@ -703,7 +703,7 @@ hint: {
       bookSentenceTranslate: 'Preložiť túto vetu: preklad sa zobrazí pod ňou',
       bookSentenceSpeak: 'Prečítať túto vetu nahlas. Opätovným klepnutím čítanie zastavíte',
       bookWordTap: '1. Klepnite na slovo: preklad\n    2. Potiahnite: → poznám, ← nepoznám, ↓ zavrieť\n    3. Slovo sa uloží do slovníka a zvýrazní',
-    exerciseFormat: 'Formát odpovede: kvíz (vyberte jednu z dvoch možností) alebo písaná odpoveď (napíšte alebo nadiktujte preklad). Platí od ďalšej úlohy',
+      exerciseFormat: 'Formát odpovede: kvíz (vyberte jednu z dvoch možností) alebo písaná odpoveď (napíšte alebo nadiktujte preklad). Platí od ďalšej úlohy',
       exerciseSource: 'Zdroj cvičenia: slovná zásoba (slová zo slovníka) alebo gramatika (vybrané pravidlá)',
       exerciseGenerate: 'Nová úloha na základe aktívnych pravidiel',
       exerciseTargetMode: 'Ako sa vyberie ďalšie pravidlo: náhodne, v poradí v zozname alebo to isté. Každé klepnutie zmení režim',
@@ -727,20 +727,20 @@ hint: {
       offlineSpeakOriginal: 'Prečítať zadaný text nahlas',
       offlineTranslate: 'Preložiť zadaný text',
       offlineSpeakResult: 'Prečítať preklad nahlas. Opätovným klepnutím čítanie zastavíte',
-    introLearningLanguage: 'Klepnite a vyberte jazyk, ktorý sa učíte: nájdete v ňom titulky a slová.',
-    introTranslationLanguage: 'Klepnite a vyberte jazyk, v ktorom chcete zobraziť preklady.',
-    tokTopBar: 'Horný pruh:\npriebeh — kde sa nachádzate v balíku (klepnite na slovo);\n▼ — filtre, vyhľadávanie a triedenie.',
-    tokBottomBar: 'Dolný pruh:\n🔁 — automatické prehrávanie slov;\njazykový kód 🔊 — hovoriť preklad / originál;\n▶️ — ísť k zdroju (ak existuje);\n💬 — Tatoeba príklady;\n📚 — iné použitia slova;\n⛶ / ↕️ — prepínač prechádzanie;\n↩️ — zrušiť poslednú akciu.',
-    bookHeaderButtons: 'Tlačidlá hlavičky:\n文A — prekladať knihu;\n⬍ — automatické posúvanie do polohy čítania;\n⚙️ — nastavenia čítania.',
-    bookSentenceActions: 'Tlačidlá s vetami:\npreklad — zobrazí preklad vety;\n—počúvaj tú vetu.',
-    bookCreateImport: 'Pridajte vlastnú knihu:\nVytvoriť knihu — prilepiť alebo napísať text sám;\nStiahnite z zariadenia — knižný súbor zo svojho telefónu.',
-    sheetTopControls: 'Horná časť listu:\nrukoväť — ťaha na zmenu výšky;\nkarty — prekladateľský nástroj;\n📄 — preklad s alebo bez kontextu.',
-    overlayControlsRow: 'Tlačidlá panelu titulkov:\n⠿ — presun panel\n⇱ — otvorené v aplikácii\n↻ — opätovné pokusy (keď sa vyskytne chyba)\n⬍ — obnoviť automatické prechádzanie\n↗ — ako zdieľať video\n✕ — blízko\nTyč v strede — mení výšku.',
-    overlayScrollThresholds: '↓ — kde sa aktívny riadok zastaví pri prechádzaní.\n↑ — keď sa riadok začne posúvať na svoje miesto.\nPresuňte obe smery hore a dole; klepnite na — nastavenia.'
-  }
-},
-swiper: {
-  loading_words: 'Načítavajú sa slová...',
+      introLearningLanguage: 'Klepnite a vyberte jazyk, ktorý sa učíte: nájdete v ňom titulky a slová.',
+      introTranslationLanguage: 'Klepnite a vyberte jazyk, v ktorom chcete zobraziť preklady.',
+      tokTopBar: 'Horný pruh:\npriebeh — kde sa nachádzate v balíku (klepnite na slovo);\n▼ — filtre, vyhľadávanie a triedenie.',
+      tokBottomBar: 'Dolný pruh:\n🔁 — automatické prehrávanie slov;\njazykový kód 🔊 — hovoriť preklad / originál;\n▶️ — ísť k zdroju (ak existuje);\n💬 — Tatoeba príklady;\n📚 — iné použitia slova;\n⛶ / ↕️ — prepínač prechádzanie;\n↩️ — zrušiť poslednú akciu.',
+      bookHeaderButtons: 'Tlačidlá hlavičky:\n文A — prekladať knihu;\n⬍ — automatické posúvanie do polohy čítania;\n⚙️ — nastavenia čítania.',
+      bookSentenceActions: 'Tlačidlá s vetami:\npreklad — zobrazí preklad vety;\n—počúvaj tú vetu.',
+      bookCreateImport: 'Pridajte vlastnú knihu:\nVytvoriť knihu — prilepiť alebo napísať text sám;\nStiahnite z zariadenia — knižný súbor zo svojho telefónu.',
+      sheetTopControls: 'Horná časť listu:\nrukoväť — ťaha na zmenu výšky;\nkarty — prekladateľský nástroj;\n📄 — preklad s alebo bez kontextu.',
+      overlayControlsRow: 'Tlačidlá panelu titulkov:\n⠿ — presun panel\n⇱ — otvorené v aplikácii\n↻ — opätovné pokusy (keď sa vyskytne chyba)\n⬍ — obnoviť automatické prechádzanie\n↗ — ako zdieľať video\n✕ — blízko\nTyč v strede — mení výšku.',
+      overlayScrollThresholds: '↓ — kde sa aktívny riadok zastaví pri prechádzaní.\n↑ — keď sa riadok začne posúvať na svoje miesto.\nPresuňte obe smery hore a dole; klepnite na — nastavenia.'
+    }
+  },
+  swiper: {
+    loading_words: 'Načítavajú sa slová...',
     no_words_to_learn: 'Žiadne slová na učenie',
     card_navigation: 'Navigácia medzi kartičkami',
     swipe_nav_hint: 'Potiahnutím nahor alebo nadol prepínate medzi kartičkami',
@@ -748,29 +748,29 @@ swiper: {
     learned: 'Naučené',
     tap_to_start: 'Klepnite pre spustenie',
     selectTranslationLanguage: 'Vyberte jazyk prekladu',
-  deckEnd: {
-    toBook: 'Späť do knihy',
-    toVideo: 'Späť na video',
-    openVideo: 'Otvorte video',
-    bookWords: 'Slová z knihy',
-    resetFilters: 'Reštartovanie filtrov',
-    myWords: 'Moje slová',
-    books: 'Knihy',
-    allDoneTitle: 'Všetky karty sú hotové',
-    learnedA11y: (n) => `Učené: ${n}`,
-    learnedLabel: 'naučil',
-    studyA11y: (n) => `Pridané do slovníka: ${n}`,
-    studyLabel: 'do slovníka',
-    nothingFoundTitle: 'Nič sa nenašlo',
-    nothingFoundText: 'Žiadne karty nezodpovedajú aktuálnym filtrom',
-    noSubtitlesTitle: 'Toto video nemá titulky',
-    noSubtitlesText: 'Takže tam nie sú slová pre karty',
-    bookNotFound: 'Kniha nebola nájdená — otvoriť ju zo zoznamu kníh'
-  }
-},
-extension: {
-  popup: {
-    subtitlesLabel: 'Titulky',
+    deckEnd: {
+      toBook: 'Späť do knihy',
+      toVideo: 'Späť na video',
+      openVideo: 'Otvorte video',
+      bookWords: 'Slová z knihy',
+      resetFilters: 'Reštartovanie filtrov',
+      myWords: 'Moje slová',
+      books: 'Knihy',
+      allDoneTitle: 'Všetky karty sú hotové',
+      learnedA11y: (n) => `Učené: ${n}`,
+      learnedLabel: 'naučil',
+      studyA11y: (n) => `Pridané do slovníka: ${n}`,
+      studyLabel: 'do slovníka',
+      nothingFoundTitle: 'Nič sa nenašlo',
+      nothingFoundText: 'Žiadne karty nezodpovedajú aktuálnym filtrom',
+      noSubtitlesTitle: 'Toto video nemá titulky',
+      noSubtitlesText: 'Takže tam nie sú slová pre karty',
+      bookNotFound: 'Kniha nebola nájdená — otvoriť ju zo zoznamu kníh'
+    }
+  },
+  extension: {
+    popup: {
+      subtitlesLabel: 'Titulky',
       subtitlesOff: 'Titulky vypnuté',
       subtitlesOn: 'Titulky zapnuté',
       openDictionary: 'Otvoriť slovník',
@@ -778,7 +778,7 @@ extension: {
       subtitleStatisticsOff: 'Vypnúť štatistiky titulkov',
       subtitleStatisticsOn: 'Zapnúť štatistiky titulkov',
       subtitlesPanel: {
-      title: 'Ďalšie nájdené titulky',
+        title: 'Ďalšie nájdené titulky',
         clearAll: 'odstrániť všetky titulky',
         empty: 'Na tejto karte sa nič nenašlo',
         roleOriginalShort: 'orig',
@@ -804,43 +804,43 @@ extension: {
         sourceManual: 'Vložené ručne',
         roleAutoHint: 'Rola bola určená automaticky podľa jazyka titulkov',
         extraTitle: 'Dodatočné titulky'
-    },
-    translationPopup: {
-      tatoeba: 'Tatoeba',
+      },
+      translationPopup: {
+        tatoeba: 'Tatoeba',
         otherUsages: 'Ďalšie použitia',
         editTranslation: 'Upraviť preklad'
-    },
-    showSubtitles: 'Zobraziť titulky',
+      },
+      showSubtitles: 'Zobraziť titulky',
       openSettings: 'Otvoriť nastavenia'
-  },
-  languageSelector: {
-    searchPlaceholder: 'Hľadať...',
+    },
+    languageSelector: {
+      searchPlaceholder: 'Hľadať...',
       emptyState: 'Nenašli sa žiadne výsledky',
       originalLanguage: 'Jazyk originálu',
       translationLanguage: 'Jazyk prekladu',
       interfaceLanguage: 'Jazyk rozhrania',
       notSelected: 'Nevybrané',
       swapAriaLabel: 'Vymeniť',
-  },
-  options: {
-    loading: 'Načítava sa slovník...',
+    },
+    options: {
+      loading: 'Načítava sa slovník...',
       errorPrefix: 'Chyba',
       connectError: 'Nepodarilo sa pripojiť k skriptu na pozadí',
       unknownError: 'Neznáma chyba',
       unknownErrorInline: 'neznáma',
       stats: {
-      title: 'Štatistiky',
+        title: 'Štatistiky',
         wordsUnit: 'slov',
         totalInBase: 'Celkom v databáze',
-    },
-    langDefaults: {
-      wordsLang: 'Jazyk slov',
+      },
+      langDefaults: {
+        wordsLang: 'Jazyk slov',
         translateLang: 'Jazyk prekladu',
-    },
-    backup: {
-    export: 'Exportovať',
+      },
+      backup: {
+        export: 'Exportovať',
         exporting: 'Exportuje sa...',
-      import: 'Importovať',
+        import: 'Importovať',
         importing: 'Importuje sa...',
         exportError: 'Chyba exportu: {{error}}',
         importError: 'Chyba importu: {{error}}',
@@ -850,16 +850,16 @@ extension: {
         resultTranslations: 'Preklady: +{{count}}',
         resultSources: 'Zdroje: +{{count}}',
         resultInteractions: 'Interakcie: +{{count}}',
-    },
-    danger: {
-      deleteAllBtn: 'Odstrániť všetko ({{count}})',
+      },
+      danger: {
+        deleteAllBtn: 'Odstrániť všetko ({{count}})',
         deleting: 'Odstraňuje sa...',
         confirmDeleteAll: 'Odstrániť všetky slová ({{count}})? Túto akciu nemožno vrátiť späť.',
         confirmDeleteWord: 'Odstrániť slovo „{{value}}“?',
         deleteError: 'Chyba odstránenia: {{error}}',
-    },
-    customImport: {
-      header: 'Import vlastných slov',
+      },
+      customImport: {
+        header: 'Import vlastných slov',
         templateCsv: 'Šablóna CSV',
         templateExcel: 'Šablóna Excel',
         importBtn: 'Vlastný import',
@@ -867,9 +867,9 @@ extension: {
         hint: 'Importujte vlastný zoznam slov z CSV alebo Excelu (povinný stĺpec „value“). Ostatné stĺpce sú voliteľné.',
         templateError: 'Nepodarilo sa vygenerovať šablónu',
         readError: 'Nepodarilo sa prečítať súbor: {{message}}',
-    },
-    addWord: {
-      show: 'Pridať slovo',
+      },
+      addWord: {
+        show: 'Pridať slovo',
         hide: 'Skryť formulár',
         placeholderValue: 'Slovo',
         placeholderTranslation: 'Preklad (voliteľné)',
@@ -877,9 +877,9 @@ extension: {
         submit: 'Pridať',
         submitting: 'Pridáva sa...',
         error: 'Chyba pridania: {{error}}',
-    },
-    controls: {
-      searchPlaceholder: 'Hľadať slová...',
+      },
+      controls: {
+        searchPlaceholder: 'Hľadať slová...',
         filterStudy: 'Učím sa',
         filterCompleted: 'Naučené',
         sortLabel: 'Zoradiť slová',
@@ -891,26 +891,26 @@ extension: {
         sortCompleted: '„Naučené“ prvé',
         showSource: 'Zobraziť zdroj',
         showSourceHint: 'Kontext titulkov a odkaz na video vedľa každého slova'
-    },
-    tokenList: {
-      empty: 'Nič sa nenašlo',
+      },
+      tokenList: {
+        empty: 'Nič sa nenašlo',
         deleteTitle: 'Odstrániť slovo',
         youtubeLabel: 'YouTube · {{time}}',
         status: {
-        new: 'nové',
+          new: 'nové',
           study: 'učím sa',
           completed: 'naučené',
-      },
-      added: (a) => `Pridané: ${a}`,
+        },
+        added: (a) => `Pridané: ${a}`,
         interactions: (a) => `Interakcie (${a})`,
         alternativesAria: 'Alternatívne preklady'
-    },
-    appDownloadQR: {
-      title: 'Stiahnite si Slova do telefónu',
+      },
+      appDownloadQR: {
+        title: 'Stiahnite si Slova do telefónu',
         hint: 'Namierte fotoaparát smartfónu a stiahnite si aplikáciu',
-    },
-    timeStatistics: {
-      title: '🧩 Štatistiky rozšírenia',
+      },
+      timeStatistics: {
+        title: '🧩 Štatistiky rozšírenia',
         installed: '📅 Nainštalované',
         lastUpdate: '🔄 Posledná aktualizácia',
         totalTime: '⏱️ Celkový čas v aplikácii',
@@ -918,9 +918,9 @@ extension: {
         noDate: '—',
         minutesShort: 'min',
         hoursShort: 'h',
-    },
-    pairingQR: {
-      title: 'Synchronizovať s telefónom',
+      },
+      pairingQR: {
+        title: 'Synchronizovať s telefónom',
         ipInputHint: 'Zadajte IP adresu telefónu (je napísaná v aplikácii na stránke synchronizácie. Príklad 111.111.11.111)',
         ipPlaceholder: '111.111.11.111',
         connectBtn: 'Pripojiť',
@@ -948,9 +948,9 @@ extension: {
         syncError: '❌ Chyba synchronizácie: {{error}}',
         syncSending: 'Synchronizuje sa… (odosielajú sa údaje do telefónu)',
         syncSent: '✅ Údaje odoslané. Čaká sa na odpoveď telefónu…',
-    },
-    sections: {
-      usageTime: 'Štatistiky používania (čas)',
+      },
+      sections: {
+        usageTime: 'Štatistiky používania (čas)',
         languageSettings: 'Nastavenia jazykov',
         dictionarySettings: 'Nastavenia slovníka',
         phoneSync: 'Synchronizácia s telefónom (offline)',
@@ -959,10 +959,10 @@ extension: {
         translationSections: 'Sekcie prekladu',
         subtitleAppearance: 'Vzhľad titulkov',
         subtitleSettings: 'Nastavenia titulkov'
-    },
-    llmPanel: {
-      status: {
-        fetching: 'Načítava sa zoznam modelov...',
+      },
+      llmPanel: {
+        status: {
+          fetching: 'Načítava sa zoznam modelov...',
           emptyList: 'Zoznam modelov je prázdny.',
           fetchError: (error) => `Nepodarilo sa načítať zoznam modelov: ${error}`,
           downloading: 'Spúšťa sa sťahovanie...',
@@ -973,9 +973,9 @@ extension: {
           deleting: 'Odstraňuje sa model...',
           deleted: 'Model odstránený',
           unknownError: 'neznáma chyba'
-      },
-      header: {
-        title: 'Lokálne LLM (offline)',
+        },
+        header: {
+          title: 'Lokálne LLM (offline)',
           aiHintsTitle: 'Zapnúť/vypnúť AI tipy pri prejdení kurzorom',
           aiHints: 'AI tipy',
           gpuAvailable: 'GPU dostupné',
@@ -983,9 +983,9 @@ extension: {
           sourceLabel: 'Odkiaľ získavať AI odpovede',
           sourceLocal: 'Lokálne',
           sourceApi: 'Online (API)'
-      },
-      models: {
-        label: 'Model',
+        },
+        models: {
+          label: 'Model',
           badgeLoaded: 'načítaný',
           confirmDelete: (model) => `Odstrániť model „${model}“ z disku?`,
           deleteTitle: 'Odstrániť model z disku',
@@ -993,149 +993,149 @@ extension: {
           btnLoaded: 'Načítaný ✓',
           btnLoading: 'Načítava sa...',
           btnDownload: 'Stiahnuť model'
-      },
-      chat: {
-        label: 'Chat',
+        },
+        chat: {
+          label: 'Chat',
           greeting: 'Ahoj! Vyberte model, stiahnite ho a napíšte správu.',
           placeholder: 'Otázka pre model...'
-      },
-      promptTemplateLabel: 'Šablóna promptu:',
+        },
+        promptTemplateLabel: 'Šablóna promptu:',
         promptHint: 'Dostupné premenné: {word}, {context}, {language}',
         explainer: 'AI sa používa vo vyskakovacom okne pri vyhľadávaní každého slova: poskytuje kontextový preklad a vysvetlenie slova vo vete. Funguje buď lokálne na vašom zariadení, alebo cez online službu (API).'
-    },
-    translationSections: {
-      alternatives: 'Alternatívy',
+      },
+      translationSections: {
+        alternatives: 'Alternatívy',
         groupedTokens: 'Zoskupené tokeny',
         otherUsages: 'Ďalšie použitia',
         tatoeba: 'Tatoeba',
         tatoebaCount: 'Počet príkladov z Tatoeba',
         textExamplesCount: 'Počet príkladov z textu (titulkov)',
-      autoSpeakOriginal: 'Čítať originál nahlas automaticky , keď sa otvorí popup',
-      autoSpeakTranslation: 'Prečítajte si preklad nahlas automaticky po načítaní',
-      autoSpeakAiHint: 'Čítať AI náznak nahlas automaticky po preklade',
-      speechVolume: (percent: number) => `Hlasitosť reči: ${percent}%`,
-      speechVolumeA11y: 'Hlasový objem, %'
-    },
-    appearance: {
-      presets: {
-        dark: 'Tmavá',
+        autoSpeakOriginal: 'Čítať originál nahlas automaticky , keď sa otvorí popup',
+        autoSpeakTranslation: 'Prečítajte si preklad nahlas automaticky po načítaní',
+        autoSpeakAiHint: 'Čítať AI náznak nahlas automaticky po preklade',
+        speechVolume: (percent: number) => `Hlasitosť reči: ${percent}%`,
+        speechVolumeA11y: 'Hlasový objem, %'
+      },
+      appearance: {
+        presets: {
+          dark: 'Tmavá',
           light: 'Svetlá',
           cinema: 'Kino',
           custom: 'Vlastná'
-      },
-      toolbar: {
-        undoTitle: 'Vrátiť späť poslednú zmenu',
+        },
+        toolbar: {
+          undoTitle: 'Vrátiť späť poslednú zmenu',
           undo: '↩ Späť',
           reset: 'Obnoviť nastavenia'
-      },
-      lockHint: '🔒 Hotové predvoľby sú len na čítanie. Ak chcete upravovať štýly, prepnite na „Vlastná“.',
+        },
+        lockHint: '🔒 Hotové predvoľby sú len na čítanie. Ak chcete upravovať štýly, prepnite na „Vlastná“.',
         sections: {
-        subtitleBg: 'Pozadie titulkov',
+          subtitleBg: 'Pozadie titulkov',
           activeSegmentBg: 'Pozadie aktívneho segmentu',
           activeWord: 'Aktívne slovo',
           inactiveWord: 'Neaktívne slovo'
-      },
-      statuses: {
-        new: 'Nové',
+        },
+        statuses: {
+          new: 'Nové',
           study: 'Učím sa',
           completed: 'Naučené'
-      },
-      wordStyles: {
-        underline: 'Podčiarknutie',
+        },
+        wordStyles: {
+          underline: 'Podčiarknutie',
           fontColor: 'Farba textu',
           background: 'Pozadie'
-      },
-      fontSize: {
-        title: 'Veľkosť písma',
+        },
+        fontSize: {
+          title: 'Veľkosť písma',
           original: 'Originál',
           translation: 'Preklad'
-      },
-      preview: 'Náhľad',
+        },
+        preview: 'Náhľad',
         ringLabel: 'Kruhovým okrajom okolo aktívneho',
         autoContrast: {
-        label: 'Automatický kontrast pozadia',
+          label: 'Automatický kontrast pozadia',
           hint: 'Prispôsobuje farbu a hustotu pozadia aktívneho riadka tak, aby ladila s farbou textu',
-      }
-    },
-    tokenEdit: {
-      save: 'Uložiť',
+        }
+      },
+      tokenEdit: {
+        save: 'Uložiť',
         cancel: 'Zrušiť'
-    },
-    subtitleSettings: {
-      wordHighlighting: {
-        label: 'Zvýrazňovanie slov',
+      },
+      subtitleSettings: {
+        wordHighlighting: {
+          label: 'Zvýrazňovanie slov',
           hint: 'Vypnuté — zvýrazňuje sa celý segment, nie aktívne slovo'
-      },
-      showTranslation: {
-        label: 'Zobraziť preklad',
+        },
+        showTranslation: {
+          label: 'Zobraziť preklad',
           hint: 'Vypnuté — riadok prekladu pod originálom sa nezobrazuje'
-      },
-      showSourceInDictionary: {
-        label: 'Zobraziť zdroj v slovníku',
+        },
+        showSourceInDictionary: {
+          label: 'Zobraziť zdroj v slovníku',
           hint: 'Vypnuté — zdroj slova (video, čas, titulky) sa v zozname slov nezobrazuje'
-      },
-      youtubeCaptionMode: {
-        label: 'Titulky YouTube',
+        },
+        youtubeCaptionMode: {
+          label: 'Titulky YouTube',
           hint: 'Hybridný: presný text z manuálnych titulkov + zvýrazňovanie po slovách z automaticky generovaných. Ak zvolený typ nie je dostupný, použije sa druhý',
           hybrid: 'Hybridný (odporúčané)',
           auto: 'Automaticky generované — zvýrazňovanie slov',
           manual: 'Manuálne — presnejší text'
-      },
-      invertMouseWheel: {
-        label: 'Invertovať koliesko myši',
+        },
+        invertMouseWheel: {
+          label: 'Invertovať koliesko myši',
           hint: 'Zapnuté — koliesko k sebe otvorí vyskakovacie okno slova, od seba ho zatvorí'
-      },
-      hideClippedRows: {
-        label: 'Skryť orezané riadky',
+        },
+        hideClippedRows: {
+          label: 'Skryť orezané riadky',
           hint: 'Riadok, ktorý čiastočne presahuje cez horný alebo dolný okraj zoznamu, je skrytý, kým sa nezmestí celý',
-      },
-      autoScrollResume: {
-        label: 'Obnovenie automatického posúvania, s',
+        },
+        autoScrollResume: {
+          label: 'Obnovenie automatického posúvania, s',
           hint: 'Koľko sekúnd bez posúvania zoznamu potrvá, kým sa automatické posúvanie znova zapne. 0 — znova ho nezapínať',
           aria: 'Obnovenie automatického posúvania, sekundy',
+        },
+        seekOnWordPopup: {
+          label: 'Presunúť video späť, keď sa klikne na slovo',
+          hint: 'Pri kliknutí sa otvorí veľký preklad popup: na začiatok slova (bez slovných časových pečiatok — na začiatok jeho segmentu) alebo na začiatok segmentu so slovom. Dynamický náznak sa nepohybuje video späť',
+          off: 'Bez spätného vinutia',
+          word: 'Na začiatok slova',
+          segment: 'Na začiatok segmentu'
+        },
+        interactiveTranslation: {
+          label: 'Interaktívny preklad',
+          hint: 'Slová v preklade sú zvýraznené podľa postavenia. Kliknutím na slovo sa otvorí vyskakovacie okno (slovo v materinskom jazyku → jazyk, ktorý sa učíte)'
+        },
+        blurOriginal: {
+          label: 'Rozmazanie pôvodných titulkov',
+          hint: 'Pôvodný text je rozmazaný , kým ho nekliknete'
+        },
+        blurTranslation: {
+          label: 'Rozmazanie preložených titulkov',
+          hint: 'Preložený text je rozmazaný , kým ho kliknete'
+        },
+        lemmatization: {
+          label: 'Lemmatizácia',
+          hint: 'Formy jedného slova (bežať, bežať, bežať): vyskakovacie okno zobrazuje, koľko ich je, a uloženie uchováva všetky skontrolované formy',
+          unavailable: 'Slovné formy sú zatiaľ k dispozícii len v angličtine a japončine',
+          loadFailed: 'Nemohol sa načítať slovný formulár — skúste to znova',
+          loading: (percent) => `Nabíjanie slovných foriem... ${percent}%`,
+          jaIntlNote: 'Japonské slovné formy sú zhromažďované len pomocou slovníka tokenizer (kuromoji) — s Intl žiadne nové formy nie sú pridané'
+        },
+        tokenizer: {
+          label: 'Segmentácia slov',
+          hintJa: 'Slovník kuromoji (~17 MB, stiahnutý s prvými japonskými titulkami): presnejšie hranice slov, furigana a japonské formy slov. Intl je zabudovaný do prehliadača a nevyžaduje stiahnutie',
+          hintZh: 'Slovník pinyin-pro (~19 MB, stiahnutý s prvými čínskymi titulkami): pinyin nad slovami. Intl je zabudovaný do prehliadača a nevyžaduje stiahnutie',
+          dict: 'Slovník',
+          intl: 'Intl (prehľadávač)'
+        },
+        reading: {
+          furigana: 'Pšenice',
+          pinyin: 'Pinyin',
+          hint: 'Čítanie v malom písme nad slovami titulku'
+        }
       },
-      seekOnWordPopup: {
-        label: 'Presunúť video späť, keď sa klikne na slovo',
-        hint: 'Pri kliknutí sa otvorí veľký preklad popup: na začiatok slova (bez slovných časových pečiatok — na začiatok jeho segmentu) alebo na začiatok segmentu so slovom. Dynamický náznak sa nepohybuje video späť',
-        off: 'Bez spätného vinutia',
-        word: 'Na začiatok slova',
-        segment: 'Na začiatok segmentu'
-      },
-      interactiveTranslation: {
-        label: 'Interaktívny preklad',
-        hint: 'Slová v preklade sú zvýraznené podľa postavenia. Kliknutím na slovo sa otvorí vyskakovacie okno (slovo v materinskom jazyku → jazyk, ktorý sa učíte)'
-      },
-      blurOriginal: {
-        label: 'Rozmazanie pôvodných titulkov',
-        hint: 'Pôvodný text je rozmazaný , kým ho nekliknete'
-      },
-      blurTranslation: {
-        label: 'Rozmazanie preložených titulkov',
-        hint: 'Preložený text je rozmazaný , kým ho kliknete'
-      },
-      lemmatization: {
-        label: 'Lemmatizácia',
-        hint: 'Formy jedného slova (bežať, bežať, bežať): vyskakovacie okno zobrazuje, koľko ich je, a uloženie uchováva všetky skontrolované formy',
-        unavailable: 'Slovné formy sú zatiaľ k dispozícii len v angličtine a japončine',
-        loadFailed: 'Nemohol sa načítať slovný formulár — skúste to znova',
-        loading: (percent) => `Nabíjanie slovných foriem... ${percent}%`,
-        jaIntlNote: 'Japonské slovné formy sú zhromažďované len pomocou slovníka tokenizer (kuromoji) — s Intl žiadne nové formy nie sú pridané'
-      },
-      tokenizer: {
-        label: 'Segmentácia slov',
-        hintJa: 'Slovník kuromoji (~17 MB, stiahnutý s prvými japonskými titulkami): presnejšie hranice slov, furigana a japonské formy slov. Intl je zabudovaný do prehliadača a nevyžaduje stiahnutie',
-        hintZh: 'Slovník pinyin-pro (~19 MB, stiahnutý s prvými čínskymi titulkami): pinyin nad slovami. Intl je zabudovaný do prehliadača a nevyžaduje stiahnutie',
-        dict: 'Slovník',
-        intl: 'Intl (prehľadávač)'
-      },
-      reading: {
-        furigana: 'Pšenice',
-        pinyin: 'Pinyin',
-        hint: 'Čítanie v malom písme nad slovami titulku'
-      }
-    },
-    llmApi: {
-      services: 'Služby (online)',
+      llmApi: {
+        services: 'Služby (online)',
         noKey: 'bez kľúča',
         edit: 'Upraviť',
         remove: 'Odstrániť',
@@ -1143,22 +1143,22 @@ extension: {
         presetLabel: 'Šablóna služby',
         presetPlaceholder: 'Šablóna…',
         presetLocal: (a) => `${a} (lokálne)`,
-      advanced: (model: string) => `Pokročilé nastavenia — ${model}`,
-      presetHints: {
-        local: 'Server musí bežať na tomto počítači. Kľúč API nie je potrebný.',
-        keyAt: (site: string) => `Získajte kľúč API na ${site}.`,
-        openrouter: 'Jeden kľúč API funguje pre modely rôznych spoločností.',
-        anthropic: 'Žiadosti prechádzajú cez OpenAI-kompatibilný API Anthropic.',
-        github: (scope: string, site: string) => `Kľúč API je Personal Access Token s povolením ${scope} (${site}).`,
-        cloudflare: (placeholder: string, site: string) => `V pokročilých nastaveniach nahradiť ${placeholder} v URL s vaším účtom ID (${site}). Kľúč API je API token s prístupom k Workers AI.`,
-        runModel: (command: string) => `Spustenie modelu: ${command}`,
-        lmstudio: (port: number) => `Zapnite Local Server (kľúč Developer), port ${port}. Model je názov stiahnutého modelu.`,
-        llamacpp: (command: string, port: number) => `Start ${command} (port ${port}). Môže to byť akýkoľvek model.`,
-        jan: (port: number) => `Zapnúť Local API Server v Jan (port ${port}). Model je názov stiahnutého modelu.`,
-        customTitle: 'Ručné nastavenie',
-        custom: 'Prázdne predvolené nastavenie: zadajte URL, názov modelu a kľúč API sami.'
-      },
-      name: 'Názov',
+        advanced: (model: string) => `Pokročilé nastavenia — ${model}`,
+        presetHints: {
+          local: 'Server musí bežať na tomto počítači. Kľúč API nie je potrebný.',
+          keyAt: (site: string) => `Získajte kľúč API na ${site}.`,
+          openrouter: 'Jeden kľúč API funguje pre modely rôznych spoločností.',
+          anthropic: 'Žiadosti prechádzajú cez OpenAI-kompatibilný API Anthropic.',
+          github: (scope: string, site: string) => `Kľúč API je Personal Access Token s povolením ${scope} (${site}).`,
+          cloudflare: (placeholder: string, site: string) => `V pokročilých nastaveniach nahradiť ${placeholder} v URL s vaším účtom ID (${site}). Kľúč API je API token s prístupom k Workers AI.`,
+          runModel: (command: string) => `Spustenie modelu: ${command}`,
+          lmstudio: (port: number) => `Zapnite Local Server (kľúč Developer), port ${port}. Model je názov stiahnutého modelu.`,
+          llamacpp: (command: string, port: number) => `Start ${command} (port ${port}). Môže to byť akýkoľvek model.`,
+          jan: (port: number) => `Zapnúť Local API Server v Jan (port ${port}). Model je názov stiahnutého modelu.`,
+          customTitle: 'Ručné nastavenie',
+          custom: 'Prázdne predvolené nastavenie: zadajte URL, názov modelu a kľúč API sami.'
+        },
+        name: 'Názov',
         url: 'URL koncového bodu',
         needsKey: 'Vyžaduje sa API kľúč',
         key: 'API kľúč',
@@ -1172,24 +1172,24 @@ extension: {
         saved: 'Uložené',
         confirmRemove: 'Odstrániť službu?',
         defaultName: 'Moja služba',
-    },
-    mobileAppPromo: {
-      ariaLabel: 'Mobilná aplikácia Slova',
+      },
+      mobileAppPromo: {
+        ariaLabel: 'Mobilná aplikácia Slova',
         caption: 'Slova aj vo vašom telefóne',
+      },
+      saveTranslationError: (error) => `Neschopnosť uložiť preklad: ${error}`
     },
-    saveTranslationError: (error) => `Neschopnosť uložiť preklad: ${error}`
-  },
-  sidePopup: {
-    subtitlesWords: 'Slová z titulkov:',
+    sidePopup: {
+      subtitlesWords: 'Slová z titulkov:',
       totalWords: 'Celkový počet',
       uniqueWords: 'Jedinečné slová',
       inDictionary: 'Uložené',
       noStatus: 'Bez stavu',
       statusStudy: 'So stavom „nepoznám“',
       statusCompleted: 'So stavom „poznám“',
-  },
-  syncPopup: {
-    title: 'Synchronizácia',
+    },
+    syncPopup: {
+      title: 'Synchronizácia',
       ip: 'IP: {{ip}}',
       port: 'Port: {{port}}',
       hint: 'Zadajte túto IP adresu v rozšírení a kliknite tam na „Synchronizovať“ — alebo kliknite na tlačidlo tu. Synchronizácia je obojsmerná.',
@@ -1199,32 +1199,32 @@ extension: {
       restartServer: 'Reštartovať server',
       close: 'Zavrieť',
       status: {
-      starting: 'Spúšťa sa server…',
+        starting: 'Spúšťa sa server…',
         running: 'Server beží. Čaká sa na rozšírenie…',
         exporting: 'Exportujú sa lokálne údaje…',
         queuedOnline: '✅ Údaje zaradené do frontu — rozšírenie pripojené, čaká sa na odpoveď…',
         queuedOffline: '⏳ Údaje zaradené do frontu. Synchronizácia sa dokončí po pripojení rozšírenia.',
         syncReqSuccess: '✅ Synchronizované (požiadavka rozšírenia): pridané {{inserted}}, aktualizované {{updated}}.',
         syncRespSuccess: '✅ Synchronizované (odpoveď rozšírenia): pridané {{inserted}}, aktualizované {{updated}}.',
-    },
-    errors: {
-    export: 'Chyba exportu údajov',
+      },
+      errors: {
+        export: 'Chyba exportu údajov',
         syncTitle: 'Chyba synchronizácie',
         genericTitle: 'Chyba',
         ipError: 'Nepodarilo sa získať lokálnu IP adresu',
+      },
     },
-  },
-  wordPopup: {
-    actions: {
-      learnTitle: 'Pridať na učenie',
+    wordPopup: {
+      actions: {
+        learnTitle: 'Pridať na učenie',
         knowTitle: 'Poznám toto slovo',
         saving: '…',
         learnDefault: '+ Učiť sa',
         learnSaved: '✓ Učiť sa',
         knowDefault: 'Poznám',
         knowSaved: '✓ Poznám',
-    },
-    engineTitle: 'Zmeniť prekladový nástroj (otvorí nastavenia)',
+      },
+      engineTitle: 'Zmeniť prekladový nástroj (otvorí nastavenia)',
       engineOwn: 'Vlastný',
       loading: 'Načítava sa',
       tabMeaning: 'Význam',
@@ -1235,21 +1235,21 @@ extension: {
       retryRequest: 'Skúsiť požiadavku znova',
       aiSettingsTitle: 'Nastavenia LLM',
       aiSettingsAria: 'Otvoriť nastavenia LLM',
-    speakOriginal: 'Prečítajte si originál nahlas',
-    speakTranslation: 'Prečítajte si preklad nahlas',
-    autoSpeakOriginalOn: 'Automatické čítanie originálu je povolené',
-    autoSpeakOriginalOff: 'Automatické čítanie originálu je zakázané',
-    autoSpeakTranslationOn: 'Automatické čítanie prekladu je povolené',
-    autoSpeakTranslationOff: 'Automatické čítanie prekladu je zakázané'
-  },
-  subtitleOverlay: {
-    loading: 'Načítavajú sa titulky…',
+      speakOriginal: 'Prečítajte si originál nahlas',
+      speakTranslation: 'Prečítajte si preklad nahlas',
+      autoSpeakOriginalOn: 'Automatické čítanie originálu je povolené',
+      autoSpeakOriginalOff: 'Automatické čítanie originálu je zakázané',
+      autoSpeakTranslationOn: 'Automatické čítanie prekladu je povolené',
+      autoSpeakTranslationOff: 'Automatické čítanie prekladu je zakázané'
+    },
+    subtitleOverlay: {
+      loading: 'Načítavajú sa titulky…',
       errorPrefix: 'Chyba',
       errorFallback: 'nepodarilo sa načítať titulky',
       translationUnavailable: ({ lang }: { lang: string }) => `Preklad do jazyka „${lang}“ nie je pre toto video dostupný`,
-  },
-  overlay: {
-    clickModeOn: 'Režim kliknutia: zapnutý',
+    },
+    overlay: {
+      clickModeOn: 'Režim kliknutia: zapnutý',
       clickModeOff: 'Režim kliknutia: vypnutý',
       editTranslation: 'Upraviť preklad',
       showSubtitles: 'Zobraziť titulky',
@@ -1263,10 +1263,10 @@ extension: {
       autoScrollOn: 'Automatické posúvanie je zapnuté (kliknutím vypnete)',
       autoScrollOff: 'Automatické posúvanie je vypnuté (kliknutím zapnete a vrátite sa na aktuálny segment)',
       autoScrollCountdown: (a) => `Automatické posúvanie sa obnoví o ${a} s (kliknutím zastavíte odpočítavanie)`
-  },
-  a11y: {
-    popup: {
-      main: 'Slova — rýchle nastavenia rozšírenia',
+    },
+    a11y: {
+      popup: {
+        main: 'Slova — rýchle nastavenia rozšírenia',
         openSettingsHint: 'Otvoriť nastavenia a slovník Slova',
         settingsPageHint: 'Otvoriť stránku nastavení: slovník, jazyky, vzhľad titulkov',
         subtitlesSwitchHint: 'Titulky Slova na tejto stránke',
@@ -1278,9 +1278,9 @@ extension: {
         learningLangHint: 'Jazyk videa a titulkov, ktorý sa učíte',
         translationLangHint: 'Jazyk používaný na zobrazenie prekladov slov a titulkov',
         swapHint: 'Vymeniť učený jazyk a jazyk prekladu'
-    },
-    subtitlesPanel: {
-      insertHint: 'Vložte vlastné titulky (súbor .vtt / .srt alebo text) pre video na tejto stránke',
+      },
+      subtitlesPanel: {
+        insertHint: 'Vložte vlastné titulky (súbor .vtt / .srt alebo text) pre video na tejto stránke',
         clearHint: 'Odstrániť všetky nájdené a vložené titulky zo zoznamu',
         insertGroup: 'Vložiť vlastné titulky',
         textareaLabel: 'Text titulkov (VTT, SRT, SBV, TTML alebo obyčajný text)',
@@ -1291,9 +1291,9 @@ extension: {
         copied: 'Skopírované!',
         useAsOriginal: 'Použiť tieto titulky ako originál (učený jazyk)',
         useAsTranslation: 'Použiť tieto titulky ako preklad'
-    },
-    options: {
-      heading: 'Slova — nastavenia, slovník a štatistiky',
+      },
+      options: {
+        heading: 'Slova — nastavenia, slovník a štatistiky',
         guideLink: 'Sprievodca: ako používať Slova',
         guideLinkHint: 'Úplný popis funkcií Slova: titulky, preklad, slovník, gestá, nastavenia',
         addWordHint: 'Pridať slovo do slovníka ručne, bez videa',
@@ -1332,9 +1332,9 @@ extension: {
         scanProgress: 'Prehľadáva sa sieť kvôli telefónu',
         syncPhoneHint: 'Vymeniť slová medzi rozšírením a telefónom',
         qrDownload: 'QR kód na stiahnutie mobilnej aplikácie Slova'
-    },
-    overlay: {
-      region: 'Titulky Slova: originál a preklad',
+      },
+      overlay: {
+        region: 'Titulky Slova: originál a preklad',
         dragHandle: 'Presunúť titulky',
         dragHandleHint: 'Potiahnutím presuniete titulky na iné miesto na obrazovke',
         firstGoUpward: 'Presunúť posledný segment na vrch ďalšej strany segmentov',
@@ -1365,10 +1365,10 @@ extension: {
         floatingStats: 'Štatistiky slov v titulkoch',
         floatingStatsHint: 'Štatistiky slov pre aktuálne titulky (potiahnutím presuniete)',
         closeStats: 'Zavrieť štatistiky'
-    }
-  },
-  guide: {
-    pageTitle: 'Slova — sprievodca: ako používať rozšírenie',
+      }
+    },
+    guide: {
+      pageTitle: 'Slova — sprievodca: ako používať rozšírenie',
       back: '← Späť na nastavenia',
       title: 'Sprievodca Slova',
       lead: 'Slova je rozšírenie prehliadača na učenie cudzích jazykov z titulkov videí: dvojjazyčné titulky cez video, preklad slov pri prejdení kurzorom alebo kliknutí, vlastný slovník so stavmi slov, lokálne AI tipy a synchronizácia s telefónom.',
@@ -1552,9 +1552,9 @@ extension: {
       a5: 'Prekrytie je predvolene pre kliknutia priehľadné. Podržte Alt, aby zachytilo myš.',
       q6: 'AI karta zobrazuje chybu',
       a6: 'Skontrolujte adresu služby, model a kľúč v sekcii „AI tipy“. Pre Ollama / LM Studio musí byť server spustený.'
-  },
-  hints: {
-    dialogLabel: 'Tip',
+    },
+    hints: {
+      dialogLabel: 'Tip',
       gotIt: 'Rozumiem',
       progress: (shown, total) => `${shown} z ${total}`,
       skip: 'Preskočiť:',
@@ -1578,63 +1578,63 @@ extension: {
       welcomeStep2: 'Pripnite Slova (ikona pripnutia)',
       welcomeStep3: 'Kliknutím na ikonu Slova otvoríte menu',
       groups: {
-      welcome: 'Začíname',
+        welcome: 'Začíname',
         popupMain: 'Menu rozšírenia',
         popupSubtitles: 'Zistené titulky',
         overlay: 'Tlačidlo na stránke',
         subtitleWord: 'Slovo v titulkoch',
         wordPopup: 'Vyskakovacie okno slova v titulkoch',
         overlayControls: 'Ovládanie titulkov',
-    },
-    texts: {
-      welcomeOpenPopup: 'Ako otvoriť Slova: kliknite na ikonu puzzle vpravo hore v prehliadači, pripnite Slova a potom kliknite na jeho ikonu.',
+      },
+      texts: {
+        welcomeOpenPopup: 'Ako otvoriť Slova: kliknite na ikonu puzzle vpravo hore v prehliadači, pripnite Slova a potom kliknite na jeho ikonu.',
         overlayStatsButton: 'Štatistiky všetkých slov v titulkoch: nové, učím sa, naučené. Kliknutím otvoríte. Tlačidlo možno presunúť na vhodné miesto.',
         subtitleWordOpen: 'Kliknutím na slovo zobrazíte jeho preklad: video sa pozastaví a otvorí sa vyskakovacie okno.\n👆 Pri kliknutí — kliknutie otvorí veľké okno.\n🖱️ Pri prejdení kurzorom — veľké okno a okamžitá pauza pri prejdení.\n🔀 Zmiešaný — prejdenie kurzorom zobrazí malé okno (video hrá), kliknutie otvorí veľké okno a pozastaví.\n        Režimy prepínajte tlačidlom pod titulkami. Podržte Shift, aby sa video pri prejdení kurzorom nepozastavilo.',
-      wordPopupActions: 'Potiahnite okno: doprava — „Známe“, doľava — „Učiť sa“. Touchpad: dva prsty do strán. Myš: kliknite a potiahnite ľavým tlačidlom. Funguje kliknutie aj klávesové skratky.',
+        wordPopupActions: 'Potiahnite okno: doprava — „Známe“, doľava — „Učiť sa“. Touchpad: dva prsty do strán. Myš: kliknite a potiahnite ľavým tlačidlom. Funguje kliknutie aj klávesové skratky.',
         overlayResize: 'Potiahnutím bodky zmeníte veľkosť okna titulkov: doprava pre väčšiu šírku, nahor pre väčšiu výšku.',
         overlayAutoScroll: 'Automatické posúvanie udržiava zoznam v súlade s aktívnymi titulkami videa. Ručné posúvanie ho pozastaví a po odpočítavaní (↕ N ✕) sa obnoví; kliknutím na tlačidlo sa obnoví okamžite, kliknutím na odpočítavanie ho zastavíte. Podržte Alt, aby rolovacie koliesko posúvalo zoznam (bez Alt posúva stránku). Dvojitý Alt zastaví odpočítavanie alebo obnoví automatické posúvanie, ak odpočítavanie nebeží.',
         overlayDrag: 'Kliknite a potiahnite, aby ste presunuli titulky na vhodné miesto na obrazovke.',
         overlayMode: 'Režim vyskakovacieho okna slova. Kliknutím na tlačidlo prepínate režimy:\n👆 Pri kliknutí — okno sa otvorí pri kliknutí na slovo, video sa pozastaví.\n🖱️ Pri prejdení kurzorom — okno a pauza okamžite pri prejdení; kurzor odíde — video pokračuje.\n🔀 Zmiešaný — prejdenie kurzorom zobrazí malé okno, kliknutie otvorí veľké okno s pauzou.\n⏸ Dvojklik (alebo dvojitý Shift) — v zmiešanom režime nepozastavovať pri prejdení kurzorom.\n        Podržte Shift — prejdenie kurzorom na slovo nepozastaví video.',
-      overlayToggle: 'Skryje alebo zobrazí titulky. Keď sú skryté, zostane len tlačidlo CC.',
+        overlayToggle: 'Skryje alebo zobrazí titulky. Keď sú skryté, zostane len tlačidlo CC.',
         popupSubtitlesSwitch: 'Zapína Slova na tejto stránke: prekryté titulky videa, preklad slov, slovník. Prepínač je pre každú stránku osobitne.',
         popupStatsSwitch: 'Plávajúce tlačidlo na stránke zobrazujúce štatistiky slov pre aktuálne titulky: nové, učím sa, naučené.',
         popupLanguages: 'Jazyk rozhrania, cieľový jazyk, ktorý sa učíte, a jazyk prekladu. Šípky vymenia posledné dva.',
         popupTranslationSources: 'Aké nástroje sa používajú na preklad segmentov titulkov na obrazovke a jednotlivých slov.',
         popupSettings: 'Nastavenia: slovník, jazyky, prekladový nástroj, vzhľad titulkov, synchronizácia s telefónom.',
         popupSubtitlesPanel: 'Keď v prehrávači vyberiete titulky, automaticky sa zobrazia tu. Potom ich vyberte zo zoznamu. Môžete sem vložiť aj vlastné titulky alebo vymazať zoznam.\n      **Na stránkach, kde sa titulky nezachytávajú automaticky: zapnite ich v prehrávači (a preklad, ak existuje), potom ich tu vyberte zo zoznamu — a zobrazia sa.**',
-      popupSourceBadge: 'Pôvod titulkov: natívne — priamo z prehrávača, sieťové — zachytené zo siete, manuálne — vložené ručne.',
+        popupSourceBadge: 'Pôvod titulkov: natívne — priamo z prehrávača, sieťové — zachytené zo siete, manuálne — vložené ručne.',
         popupRoleButtons: 'Nastavte rolu stopy: originál (jazyk, ktorý sa učíte) alebo preklad. Zelené tlačidlo označuje aktívnu rolu.',
+      },
     },
-  },
-  optionsPages: {
-    navLabel: 'Sekcie nastavení',
+    optionsPages: {
+      navLabel: 'Sekcie nastavení',
       dictionary: {
-      label: 'Slovník',
+        label: 'Slovník',
         hint: 'Slová, štatistiky, vyhľadávanie',
         lead: 'Vaše slová, pokrok a čas strávený učením.',
-    },
-    translate: {
-      label: 'Jazyky a preklad',
+      },
+      translate: {
+        label: 'Jazyky a preklad',
         hint: 'Jazyky, nástroj, AI tipy',
         lead: 'Aké jazyky používate, ako funguje preklad slov a AI tipy (lokálny model alebo váš API kľúč).',
-    },
-    subtitles: {
-      label: 'Titulky',
+      },
+      subtitles: {
+        label: 'Titulky',
         hint: 'Vzhľad a správanie',
         lead: 'Ako titulky vyzerajú cez video a ako sa správajú.',
-    },
-    data: {
-      label: 'Údaje a synchronizácia',
+      },
+      data: {
+        label: 'Údaje a synchronizácia',
         hint: 'Záloha, import, telefón',
         lead: 'Záloha, import slov a pripojenie k mobilnej aplikácii.',
-    },
-    sectionWords: 'Slová',
+      },
+      sectionWords: 'Slová',
       sectionTranslateEngine: 'Prekladový nástroj',
       sectionAi: 'Umelá inteligencia',
       sectionHints: 'Tipy',
-  },
-  translationSources: {
-    title: 'Ako sa prekladá na obrazovke',
+    },
+    translationSources: {
+      title: 'Ako sa prekladá na obrazovke',
       openSettings: 'Otvoriť nastavenia prekladu',
       segments: 'Segmenty:',
       words: 'Slová:',
@@ -1645,12 +1645,12 @@ extension: {
       segmentNative: 'zo stopy titulkov',
       segmentEngine: 'nástroj',
       segmentNone: 'žiadny',
-  },
-  sidepanel: {
-    showHint: 'Zobraziť tip',
-  },
-  llmErrors: {
-    jsonObjectExpected: 'Očakáva sa JSON objekt, napr. {"think": false}',
+    },
+    sidepanel: {
+      showHint: 'Zobraziť tip',
+    },
+    llmErrors: {
+      jsonObjectExpected: 'Očakáva sa JSON objekt, napr. {"think": false}',
       invalidJson: 'Neplatný JSON',
       urlMissing: 'Nie je zadaná URL služby',
       modelMissing: 'Nie je zadaný model',
@@ -1664,18 +1664,18 @@ extension: {
       modelLoading: (percent) => `Načítava sa model: ${percent}%`,
       modelLoadingExtra: (percent, extra) => `Načítava sa model: ${percent}% — ${extra}`,
       offscreenJustification: 'Lokálna inferencia LLM (WASM/WebGPU) pre AI tipy',
-  },
-  analytics: {
-    consentTitle: 'Pomôcť vylepšiť Slova?',
+    },
+    analytics: {
+      consentTitle: 'Pomôcť vylepšiť Slova?',
       consentText: 'Odosielať anonymné štatistiky: krajina, jazyky, názov platformy (napr. YouTube), chyby titulkov a prekladu a čas používania. Žiadne adresy stránok, názvy videí, slová ani titulky. Toto môžete zmeniť v nastaveniach rozšírenia v sekcii „Anonymné štatistiky“.',
       consentAllow: 'Povoliť',
       consentDeny: 'Neposielať',
       sectionTitle: 'Anonymné štatistiky',
       settingsLabel: 'Odosielať anonymné štatistiky (krajina, jazyky, platforma, chyby, čas používania). Žiadne adresy stránok, názvy videí, slová ani titulky.',
       settingsDetails: 'Čo sa odosiela:\n• náhodné anonymné ID inštalácie (nie je prepojené s vami)\n  • krajina (Google ju určuje z IP adresy; samotná IP adresa nie je v správach dostupná)\n  • jazyk rozhrania, učený jazyk a jazyk prekladu\n• verzia rozšírenia a prehliadač\n• názov platformy, kde boli otvorené titulky (YouTube, Netflix atď. alebo „iné“), a či sa titulky načítali alebo prečo zlyhali\n• čas používania a dni od inštalácie\n    Nikdy sa neodosiela: adresy stránok alebo webov, názvy videí, slová, titulky, preklady.'
-  },
-  translateSettings: {
-    engineCustom: 'Vlastný prekladač',
+    },
+    translateSettings: {
+      engineCustom: 'Vlastný prekladač',
       hintGoogle: 'Online; obsahuje alternatívne preklady a slovné druhy.',
       hintDevice: 'Na zariadení, nie je potrebný internet (Chrome Translator); bez alternatív alebo slovných druhov.',
       hintOpus: 'Rýchly model na zariadení pre vybraný jazykový pár (≈ 75–300 MB na pár; nie je dostupný pre každý pár); bez alternatív alebo slovných druhov. Má prednosť pred M2M100.',
@@ -1719,38 +1719,38 @@ extension: {
       neighbors: 'Susedné segmenty pre kontext',
       neighborsHint: 'Koľko susedných segmentov na každej strane sa použije ako kontext (vyžaduje „Prekladať s kontextom“). 0 — bez kontextu.',
       segmentsTitle: 'Preklad segmentov, keď stopa nemá preklad',
+    },
+    modelToast: {
+      title: 'Stiahnutie modelu prekladu',
+      body: 'Neexistuje žiadny štandardný model prekladu titulkov pre tento jazykový pár, preto sa stiahne ťažší offline model. Toto sa stane len raz.',
+      m2mLabel: 'M2M100 (~630 MB)',
+      progress: (model, percent) => `Model ${model}: ${percent}%`,
+      ready: (model) => `Model ${model} je pripravený. Titulky sú s ním preložené.`,
+      failed: (errors) => `Nemohol stiahnuť prekladový model. ${errors}`
+    }
   },
-  modelToast: {
-    title: 'Stiahnutie modelu prekladu',
-    body: 'Neexistuje žiadny štandardný model prekladu titulkov pre tento jazykový pár, preto sa stiahne ťažší offline model. Toto sa stane len raz.',
-    m2mLabel: 'M2M100 (~630 MB)',
-    progress: (model, percent) => `Model ${model}: ${percent}%`,
-    ready: (model) => `Model ${model} je pripravený. Titulky sú s ním preložené.`,
-    failed: (errors) => `Nemohol stiahnuť prekladový model. ${errors}`
-  }
-},
-t: {
-  hint: {
-    chooseLangTranslation: 'Klepnite na tlačidlo vyššie a vyberte jazyk prekladu'
+  t: {
+    hint: {
+      chooseLangTranslation: 'Klepnite na tlačidlo vyššie a vyberte jazyk prekladu'
+    },
+    dictionary: {
+      loadCustomWords: 'Nahrať vlastné slová'
+    }
   },
-  dictionary: {
-    loadCustomWords: 'Nahrať vlastné slová'
-  }
-},
-translateFontSizePopup: {
-  modalTitle: 'Veľkosť písma',
+  translateFontSizePopup: {
+    modalTitle: 'Veľkosť písma',
     textSectionTitle: 'VEĽKOSŤ TEXTU',
     sizers: {
-    originalTranslation: 'Originál / Preklad',
+      originalTranslation: 'Originál / Preklad',
       phrase: 'Fráza',
       alternatives: 'Alternatívy',
       groups: 'Skupiny',
       otherUsages: 'Ďalšie použitia',
       definition: 'Definícia'
-  },
-  accordionsSectionTitle: 'AKORDEÓNY',
+    },
+    accordionsSectionTitle: 'AKORDEÓNY',
     accordions: {
-    openAlternatives: 'Otvoriť „Alternatívy“',
+      openAlternatives: 'Otvoriť „Alternatívy“',
       openOtherUsages: 'Otvoriť „Ďalšie použitia“',
       openDefinitions: 'Otvoriť „Definície“',
       tatoebaExamples: 'Príklady Tatoeba',
@@ -1758,23 +1758,23 @@ translateFontSizePopup: {
       defaultOpenTitle: 'Predvolené otváranie jednotlivých sekcií prekladu',
       openGroups: 'Skupiny (podstatné meno, sloveso atď.)',
       otherUsagesInText: 'Ďalšie použitia v texte'
+    },
+    close: 'Zavrieť'
   },
-  close: 'Zavrieť'
-},
-translationSections: {
-  otherUsages: 'Ďalšie použitia',
+  translationSections: {
+    otherUsages: 'Ďalšie použitia',
     tatoebaExamples: 'Príklady Tatoeba',
     originalAlternatives: 'Alternatívy originálu',
     groups: 'Skupiny',
     tatoeba: 'Tatoeba'
-},
-wordDefinition: {
-  notFound: 'Definícia sa nenašla',
+  },
+  wordDefinition: {
+    notFound: 'Definícia sa nenašla',
     synonyms: 'Synonymá',
     title: 'Definícia'
-},
-seedLemas: {
-  label: 'Zoskupiť podľa príbuzných slov',
+  },
+  seedLemas: {
+    label: 'Zoskupiť podľa príbuzných slov',
     error: 'Chyba. Skúste to znova',
     downloadTitle: 'Potvrdenie stiahnutia',
     downloadMessage: 'Sťahovanie môže trvať od niekoľkých sekúnd po niekoľko minút. Naozaj chcete stiahnuť slová na zoskupenie?',
@@ -1787,9 +1787,9 @@ seedLemas: {
     deleteMessageJa: (diskMb) => `Slovník kuromoji (${diskMb} MB) a zozbierané japonské lemy budú odstránené. Titulky sa budú znova deliť na slová menej presne.`,
     downloadA11y: 'Stiahnuť lemy',
     deleteA11y: 'Odstrániť lemy'
-},
-offlineTranslator: {
-  progressInit: 'inicializuje sa model…',
+  },
+  offlineTranslator: {
+    progressInit: 'inicializuje sa model…',
     mbUnit: 'MB',
     mbPerSecUnit: 'MB/s',
     msUnit: 'ms',
@@ -1824,7 +1824,7 @@ offlineTranslator: {
     notSelected: 'Nevybrané',
     chooseOnHome: 'Vybrať jazyky na domovskej obrazovke',
     errors: {
-    network: 'Žiadne pripojenie k Hugging Face — nepodarilo sa stiahnuť súbor',
+      network: 'Žiadne pripojenie k Hugging Face — nepodarilo sa stiahnuť súbor',
       http404: (repo) => `Súbor sa v repozitári ${repo} nenašiel`,
       http403: 'Žiadny prístup k repozitáru Hugging Face',
       http429: 'Príliš veľa požiadaviek na Hugging Face',
@@ -1843,15 +1843,15 @@ offlineTranslator: {
       hintRetryLater: 'Skúste to znova neskôr.',
       hintOnnx: 'Skúste to znova; ak to nepomôže, odstráňte model a stiahnite ho znova.',
       hintReinstall: 'Odstráňte model a stiahnite ho znova.'
-  },
-  alternativesA11y: 'Alternatívy prekladu',
+    },
+    alternativesA11y: 'Alternatívy prekladu',
     pcAddress: 'Adresa PC',
     notAnAddress: 'Nevyzerá to ako adresa',
     pcUrlHint: 'Úplná URL API: posielame {text, source, target} a očakávame {main}. Adresu z UI na PC môžete vložiť tak, ako je.',
     clearTextA11y: 'Vymazať text'
-},
-translateEngine: {
-  tabGoogle: 'Google',
+  },
+  translateEngine: {
+    tabGoogle: 'Google',
     tabDevice: 'Zariadenie (offline)',
     tabOpus: 'Opus (offline)',
     defaultTitle: 'Predvolený preklad',
@@ -1861,7 +1861,7 @@ translateEngine: {
     descriptionOffline: 'Model OPUS-MT (Helsinki-NLP) vo vašom telefóne (~140 MB, stiahne sa pri prvom použití): hlavný preklad a alternatívy. Funguje bez internetu. (Najslabšia kvalita prekladu zo všetkých možností.)',
     autoSwitchToast: (engineLabel) => `Chyba Google, pravdepodobne je preťažený, skúste to znova neskôr. Teraz sa prepína na preklad ${engineLabel}`,
     modelDownload: {
-    title: 'Stiahnuť prekladový model?',
+      title: 'Stiahnuť prekladový model?',
       cancel: 'Zrušiť',
       download: 'Stiahnuť',
       sizeApprox: (mb) => ` (približne ${mb} MB)`,
@@ -1869,19 +1869,19 @@ translateEngine: {
       deviceMessage: (src, tgt) => `Preklad ${src} → ${tgt} na vašom zariadení vyžaduje jazykový model (približne 30 MB). Najlepšie je stiahnuť ho cez Wi-Fi.`,
       offlineTitle: 'Stiahnuť offline model?',
       offlineMessage: (src, tgt, group) => `Preklad ${src} → ${tgt} vyžaduje model „${group}“ (približne 140 MB). Stiahnuť teraz? Najlepšie je to urobiť cez Wi-Fi.`
-  },
-  deviceErrors: {
-    downloadFailed: 'Nepodarilo sa stiahnuť prekladový model (vyžaduje sa internet)',
+    },
+    deviceErrors: {
+      downloadFailed: 'Nepodarilo sa stiahnuť prekladový model (vyžaduje sa internet)',
       inProgress: 'Preklad už prebieha',
       unsupported: 'Na tomto zariadení nie je podporované (iOS 18+)',
       invalidParams: (msg) => `Neplatné parametre: ${msg}`
+    },
+    engineLabel: 'Prekladateľ:'
   },
-  engineLabel: 'Prekladateľ:'
-},
-appOpenReminder: {
-  channelName: 'Pripomienky',
+  appOpenReminder: {
+    channelName: 'Pripomienky',
     messages: {
-    m1: 'Vaše slová na vás čakajú! Vráťte sa a zopakujte si niekoľko z nich 🌟',
+      m1: 'Vaše slová na vás čakajú! Vráťte sa a zopakujte si niekoľko z nich 🌟',
       m2: 'To bola dlhá pauza) Zopakujte si pár slov — zaberie to len minútu 😊',
       m3: 'Jazyk sa sám nezabudne, tak naň nezabúdajte ani vy 💬',
       m4: 'Malý krok dnes, veľký návyk zajtra. Otvorte aplikáciu a zopakujte si slová!',
@@ -1891,10 +1891,10 @@ appOpenReminder: {
       m8: 'Jazykové zručnosti sú ako svaly: bez tréningu slabnú. Čas zacvičiť si!',
       m9: 'Išlo vám to pri učení slov tak dobre! Neprestávajte v polovici 💪',
       m10: 'Pár minút a ste späť vo svojom učebnom rytme. Sme tu a čakáme 🙂'
-  }
-},
-translateEngines: {
-  tabFirefox: 'Firefox (offline)',
+    }
+  },
+  translateEngines: {
+    tabFirefox: 'Firefox (offline)',
     tabCt2: 'M2M100 (offline)',
     tabAppleFm: 'Apple AI',
     descriptionFirefox: 'Modely Firefox Translations (~20–40 MB na jazykový pár; pre páry bez angličtiny dva modely cez angličtinu): preklad slova, ktorý zohľadňuje vetu titulkov, plus variant bez vety. Najpresnejší offline nástroj. Funguje bez internetu.',
@@ -1912,7 +1912,7 @@ translateEngines: {
     unavailable: (engine, reason) => `${engine} nie je dostupný: ${reason}`,
     allFailed: 'Žiadny zo zvolených nástrojov nevrátil preklad',
     compare: {
-    openButton: 'Porovnať všetky nástroje',
+      openButton: 'Porovnať všetky nástroje',
       title: 'Porovnanie nástrojov',
       wordPlaceholder: 'Slovo alebo fráza',
       sentencePlaceholder: 'Veta s týmto slovom (voliteľné)',
@@ -1923,9 +1923,9 @@ translateEngines: {
       notReady: 'Preskočené: model nie je stiahnutý alebo nie je dostupný pre tieto jazyky',
       noResult: 'Žiadny preklad',
       ms: (ms) => `${ms} ms`
-  },
-  models: {
-    title: 'Modely v telefóne',
+    },
+    models: {
+      title: 'Modely v telefóne',
       downloaded: (mb) => `Stiahnuté · ${mb} MB`,
       notDownloaded: 'Nestiahnuté',
       system: 'Spravované systémom telefónu',
@@ -1933,9 +1933,9 @@ translateEngines: {
       deleteTitle: 'Odstrániť model?',
       deleteMessage: (name, mb) => `${name}: uvoľní sa približne ${mb} MB. Model sa pri potrebe stiahne znova.`,
       ramNote: 'Model zostáva v pamäti RAM až do reštartu aplikácie.'
-  },
-  reason: {
-    deviceNotEligible: 'zariadenie nepodporuje Apple Intelligence (vyžaduje sa iPhone 15 Pro alebo novší)',
+    },
+    reason: {
+      deviceNotEligible: 'zariadenie nepodporuje Apple Intelligence (vyžaduje sa iPhone 15 Pro alebo novší)',
       appleIntelligenceNotEnabled: 'Apple Intelligence je v nastaveniach vypnutá',
       modelNotReady: 'model Apple Intelligence sa ešte sťahuje — skúste to znova neskôr',
       osTooOld: 'vyžaduje sa iOS 26+',
@@ -1946,133 +1946,133 @@ translateEngines: {
       noNativeModule: 'natívny modul nie je v tomto zostavení',
       ct2LibNotLoaded: (error) => `nepodarilo sa načítať libct2jni (len arm64-v8a): ${error}`,
       m2mNoLang: (src, tgt) => `M2M100 nepodporuje ${src}/${tgt}`
-  },
-  progress: {
-    m2mModel: 'Model M2M100 (~490 MB)…',
+    },
+    progress: {
+      m2mModel: 'Model M2M100 (~490 MB)…',
       loadingToMemory: 'načítava sa model do pamäte…',
       bergamotRuntime: 'bergamot runtime…',
       restartRuntime: 'reštartuje sa runtime…',
       loadingToWasm: (hop, version) => `načítava sa ${hop} v${version} do WASM…`,
       viaEn: (versions) => `cez en: ${versions}`,
       fileMb: (label, done, total) => `${label}: ${done}${total} MB`
-  },
-  error: {
-    downloadFailed: (label, status) => `Nepodarilo sa stiahnuť ${label}: HTTP ${status}`,
+    },
+    error: {
+      downloadFailed: (label, status) => `Nepodarilo sa stiahnuť ${label}: HTTP ${status}`,
       sizeMismatch: (label, actual, expected) => `${label}: veľkosť ${actual} ≠ ${expected}`,
       noNativeAppleFm: 'Chýba natívny modul Apple Foundation Models',
       noNativeCt2: 'Chýba natívny modul CTranslate2',
       noFirefoxModels: (src, tgt) => `Žiadne modely Firefox pre ${src}→${tgt} (ani priamo, ani cez en)`,
       firefoxModelsEvicted: (src, tgt) => `Modely ${src}→${tgt} nezostali v pamäti`,
       noModelVersion: (hop) => `Nie je načítaná žiadna verzia modelu ${hop}`
-  },
-  tabPc: 'Vlastný API prekladač',
+    },
+    tabPc: 'Vlastný API prekladač',
     descriptionPc: 'Preklad na vašom PC (Opus-MT alebo MADLAD-400) cez offline podporu UI. Telefón a PC musia byť na rovnakej Wi-Fi.',
     withContextLabel: 'Prekladať s kontextom',
     withContextHint: 'Slovo sa prekladá spolu so svojou vetou a veta so susednými vetami. Presnejšie, ale pomalšie.',
-  tabOpusPivot: 'Opus EN (offline)',
-  descriptionOpusPivot: 'Opus-MT cez angličtinu: najprv preklad do angličtiny, potom do vášho prekladateľského jazyka (dva modely, každý ~ 140 MB). Pre jazyky, v ktorých je priamy model Opus slabý alebo chýba. Dvakrát pomalšie ako Opus. Funguje bez internetu.'
-},
-timeOffsetPopup: {
-  title: '⏱ Posun, s',
+    tabOpusPivot: 'Opus EN (offline)',
+    descriptionOpusPivot: 'Opus-MT cez angličtinu: najprv preklad do angličtiny, potom do vášho prekladateľského jazyka (dva modely, každý ~ 140 MB). Pre jazyky, v ktorých je priamy model Opus slabý alebo chýba. Dvakrát pomalšie ako Opus. Funguje bez internetu.'
+  },
+  timeOffsetPopup: {
+    title: '⏱ Posun, s',
     reset: 'Obnoviť',
     dragHint: 'Potiahnite doľava / doprava',
     ariaInput: 'Posun titulkov',
     ariaDialog: 'Časový posun titulkov',
     ariaOffsetMinus: (step) => `Posun −${step}`,
     ariaOffsetPlus: (step) => `Posun +${step}`
-},
-devPromo: {
-  title: 'Informácie o programe, autorovi a videu',
+  },
+  devPromo: {
+    title: 'Informácie o programe, autorovi a videu',
     subtitle: 'v komentároch nižšie',
     openBtn: 'Promo',
     downloadInstruction: 'Ďalej: inštrukcie, ako stiahnuť program'
-},
-devDownload: {
-  openBtn: 'Stiahnuť'
-},
-about: {
-  hints: {
-    title: 'Tipy',
+  },
+  devDownload: {
+    openBtn: 'Stiahnuť'
+  },
+  about: {
+    hints: {
+      title: 'Tipy',
       cardTitle: 'Tipy',
       cardText: 'Zapnite alebo vypnite tipy: všetky naraz, po skupinách alebo jednotlivo.',
       a11yLabel: 'Tipy: zapnúť alebo vypnúť',
-  },
-  summary: {
-    local: 'Slová, pravidlá a pokrok zostávajú vo vašom telefóne a neodosielajú sa na server.',
+    },
+    summary: {
+      local: 'Slová, pravidlá a pokrok zostávajú vo vašom telefóne a neodosielajú sa na server.',
       cloud: 'Text ide do cloudu len do služieb, ktoré ste si sami vybrali (online preklad, vlastná AI, prevod textu na reč – a ďalšie).',
       backup: 'Ak aplikáciu odstránite, údaje zmiznú. Zálohujte si slová v sekcii „Slovník“.',
-  },
-  wip: {
-    title: 'Aplikácia vo vývoji',
+    },
+    wip: {
+      title: 'Aplikácia vo vývoji',
       text: 'Niektoré veci sa môžu zmeniť alebo nefungovať dokonale. Sekcia „Cvičenia“ momentálne funguje len vtedy, ak ste pripojili vlastnú AI — môžete to urobiť v nastaveniach „Cvičení“.',
-  },
-  sections: {
-    data: 'Vaše údaje',
+    },
+    sections: {
+      data: 'Vaše údaje',
       backup: 'Záloha',
       howTo: 'Ako to funguje',
       features: 'Funkcie',
-  },
-  privacy: {
-    registration: {
-      title: 'Prihlásenie do YouTube / TikTok',
+    },
+    privacy: {
+      registration: {
+        title: 'Prihlásenie do YouTube / TikTok',
         text: 'Prihlásenie prebieha vo vstavanom okne stránky. Slova tieto údaje na svojom serveri neukladá — relácia zostáva len vo vašom zariadení, takže sa môžete bez obáv zaregistrovať a prihlásiť.',
-    },
-    words: {
-      title: 'Slová, pravidlá a pokrok',
+      },
+      words: {
+        title: 'Slová, pravidlá a pokrok',
         text: 'Váš slovník, gramatické pravidlá a pokrok v učení sa neodosielajú na server. Všetko je uložené lokálne v telefóne.',
-    },
-    security: {
-      title: 'Bezpečnosť, kľúče a platby',
+      },
+      security: {
+        title: 'Bezpečnosť, kľúče a platby',
         text: 'Ak chcete pripojiť AI, prevod textu na reč alebo inú externú službu, urobíte to samostatne s vlastným účtom a kľúčom a podmienky aj platbu si dohodnete priamo s poskytovateľom. Všetko, čo sa týka bezpečnosti, prístupových kľúčov a platieb, je na vašej strane. Slova sa na týchto platbách nepodieľa.',
-    },
-    external: {
-      title: 'Externé služby',
+      },
+      external: {
+        title: 'Externé služby',
         text: 'Ak ste si vybrali online preklad alebo pripojili vlastnú AI či prevod textu na reč, text, ktorý prekladáte alebo nechávate čítať nahlas, sa odosiela do danej služby — podľa jej pravidiel. Offline prekladač beží úplne na zariadení.',
+      },
     },
-  },
-  features: {
-    home: {
-      title: 'Domov',
+    features: {
+      home: {
+        title: 'Domov',
         text: 'Vyberte jazyk, ktorý sa učíte, a jazyk prekladu. Všetko ostatné začína tu.',
-    },
-    video: {
-      title: 'YouTube / TikTok',
+      },
+      video: {
+        title: 'YouTube / TikTok',
         text: 'Otvorte video — zobrazia sa cez neho titulky. Klepnite na slovo, aby ste videli preklad a pridali ho do slovníka.',
-    },
-    books: {
-      title: 'Knihy',
+      },
+      books: {
+        title: 'Knihy',
         text: 'Aplikácia obsahuje niekoľko predvolených kníh a môžete nahrať aj vlastné. Slova funguje aj ako pokročilá čítačka: automatické čítanie nahlas, preklad a slovník priamo počas čítania. Klepnutím na slová ich preložíte a uložíte.',
-    },
-    exercises: {
-      title: 'Cvičenia',
+      },
+      exercises: {
+        title: 'Cvičenia',
         text: 'Chat s úlohami na gramatiku a slová. Pravidlá možno vyberať a zapínať v skupinách. Funguje len po pripojení vlastnej AI (môžete to urobiť v nastaveniach).',
-    },
-    cards: {
-      title: 'Kartičky slov',
+      },
+      cards: {
+        title: 'Kartičky slov',
         text: 'Opakujte si slová z obsahu, ktorý ste sledovali alebo čítali, alebo z celého slovníka.',
-    },
-    dictionary: {
-      title: 'Slovník',
+      },
+      dictionary: {
+        title: 'Slovník',
         text: 'Všetky uložené slová. Tlačidlá „Exportovať“ a „Importovať“ na zálohovanie sú tiež tu.',
-    },
-    statistic: {
-      title: 'Štatistiky',
+      },
+      statistic: {
+        title: 'Štatistiky',
         text: 'Pokrok v učení podľa slov a času.',
-    },
-    offlineTranslator: {
-      title: 'Offline prekladač',
+      },
+      offlineTranslator: {
+        title: 'Offline prekladač',
         text: 'Preklad bez internetu, priamo na zariadení.',
+      },
     },
-  },
-  howTo: {
-    step1: 'Na domovskej obrazovke vyberte jazyk, ktorý sa učíte, a jazyk prekladu.',
+    howTo: {
+      step1: 'Na domovskej obrazovke vyberte jazyk, ktorý sa učíte, a jazyk prekladu.',
       step2: 'Cez menu otvorte video, knihu alebo cvičenia.',
       step3: 'Klepnutím na slová zobrazíte preklad a uložíte ich.',
       step4: 'Opakujte si uložené slová v sekcii „Kartičky slov“ a sledujte pokrok v sekcii „Štatistiky“.',
       step5: 'Zálohujte si slová pravidelne — v sekcii vyššie alebo v sekcii „Slovník“.',
-  },
-  backup: {
-    step1: 'Klepnite na „Vytvoriť zálohu“ a uložte súbor (.zip) na bezpečné miesto: cloudový disk, e-mail, iné zariadenie. Nezatvárajte okno „Zdieľať“ skôr, než súbor uložíte.',
+    },
+    backup: {
+      step1: 'Klepnite na „Vytvoriť zálohu“ a uložte súbor (.zip) na bezpečné miesto: cloudový disk, e-mail, iné zariadenie. Nezatvárajte okno „Zdieľať“ skôr, než súbor uložíte.',
       step2: 'Po preinštalovaní alebo na novom telefóne otvorte „Slovník“ a klepnite na „Importovať“.',
       step3: 'Ak bolo záloh viac, importujte všetky súbory jeden po druhom, od najstaršieho po najnovší.',
       never: 'zatiaľ nie',
@@ -2088,9 +2088,9 @@ about: {
       lastBackup: (value) => `Posledná záloha: ${value}`,
       makeBackup: 'Vytvoriť zálohu',
       openDictionary: 'Otvoriť slovník',
-  },
-  feedback: {
-    storeTitle: 'Hodnotenie a recenzia v obchode',
+    },
+    feedback: {
+      storeTitle: 'Hodnotenie a recenzia v obchode',
       storeValue: 'Budem veľmi vďačný za vaše hodnotenie a spätnú väzbu',
       emailTitle: 'E-mail',
       facebookValue: 'Stránka vývojára',
@@ -2099,16 +2099,16 @@ about: {
       writeA11y: 'Napísať vývojárovi',
       writeTitle: 'Napísať vývojárovi',
       intro: 'Ak nájdete kritické chyby, niečo je nejasné alebo máte návrh — napíšte. Toto sú osobné kontakty vývojára.',
+    },
   },
-},
-book: {
-  library: {
-    phase: {
-      download: 'Sťahuje sa',
+  book: {
+    library: {
+      phase: {
+        download: 'Sťahuje sa',
         engine: 'Inštaluje sa PDF engine',
         read: 'Číta sa súbor',
-    },
-    yearBce: (year) => `${year} pred Kr.`,
+      },
+      yearBce: (year) => `${year} pred Kr.`,
       chapters1: (count) => `${count} kapitola`,
       chapters2: (count) => `${count} kapitoly`,
       chapters5: (count) => `${count} kapitol`,
@@ -2147,13 +2147,13 @@ book: {
       freeHint: 'Na týchto stránkach si stiahnete súbor knihy a potom ho otvoríte cez Slova: „Otvoriť v aplikácii“ v stiahnutých súboroch alebo tlačidlom „Stiahnuť zo zariadenia“ vyššie.',
       openSiteA11y: (label) => `Otvoriť stránku ${label}`,
       publicDomainHint: 'Toto všetko je public domain alebo voľné licencie; formáty — txt, epub. Open Library a Internet Archive ponúkajú na stiahnutie len public domain — ostatné knihy sú tam len na požičanie.',
-    readPercent: (percent) => `${percent}% čítané`,
-    continue: 'Pokračovať',
-    continueA11y: (title) => `Pokračovať v čítaní ${title}`,
-    continuePercentA11y: (title, percent) => `Pokračovať v čítaní ${title}, ${percent}% čítané`
-  },
-  languagePicker: {
-    rowA11y: (value) => `Jazyk textu: ${value}`,
+      readPercent: (percent) => `${percent}% čítané`,
+      continue: 'Pokračovať',
+      continueA11y: (title) => `Pokračovať v čítaní ${title}`,
+      continuePercentA11y: (title, percent) => `Pokračovať v čítaní ${title}, ${percent}% čítané`
+    },
+    languagePicker: {
+      rowA11y: (value) => `Jazyk textu: ${value}`,
       notSelectedLower: 'nevybrané',
       rowLabel: 'Jazyk textu',
       notSelected: 'Nevybrané',
@@ -2162,9 +2162,9 @@ book: {
       search: 'Hľadať',
       searchA11y: 'Hľadať jazyk',
       empty: 'Nič sa nenašlo',
-  },
-  createModal: {
-    close: 'Zavrieť',
+    },
+    createModal: {
+      close: 'Zavrieť',
       titleEdit: 'Upraviť knihu',
       titleFromFile: 'Kniha zo súboru',
       titleOwn: 'Vlastná kniha',
@@ -2184,41 +2184,41 @@ book: {
       preparing: 'Pripravuje sa…',
       save: 'Uložiť',
       create: 'Vytvoriť',
-  },
-  langPicker: {
-    chipA11y: (label, count) => `${label}, knihy: ${count}`,
-  },
-  pdf: {
-    cancelled: 'Čítanie PDF zrušené',
+    },
+    langPicker: {
+      chipA11y: (label, count) => `${label}, knihy: ${count}`,
+    },
+    pdf: {
+      cancelled: 'Čítanie PDF zrušené',
       pageFailed: 'WebView neotvoril stránku pdf.js',
       outOfMemory: 'WebView spadlo: málo pamäte pre toto PDF',
-  },
-  autoScroll: {
-    a11y: 'Automatické posúvanie',
-  },
-  loading: {
-    preparing: (percent) => `Pripravuje sa text knihy… ${percent}%`,
-  },
-  page: {
-    headerTitle: (title) => `Knihy › ${title}`,
+    },
+    autoScroll: {
+      a11y: 'Automatické posúvanie',
+    },
+    loading: {
+      preparing: (percent) => `Pripravuje sa text knihy… ${percent}%`,
+    },
+    page: {
+      headerTitle: (title) => `Knihy › ${title}`,
       notFound: 'Kniha sa v zariadení nenašla. Stiahnite si ju zo zoznamu kníh.',
       backA11y: 'Späť do knižnice',
       preparingShort: (percent) => `pripravuje sa text ${percent}%`,
-  },
-  settings: {
-    a11y: 'Nastavenia čítania',
-  },
-  text: {
-    empty: 'Text knihy je prázdny',
-  },
-  settingsModal: {
-    imageMode: {
-      cover: 'Obálka',
+    },
+    settings: {
+      a11y: 'Nastavenia čítania',
+    },
+    text: {
+      empty: 'Text knihy je prázdny',
+    },
+    settingsModal: {
+      imageMode: {
+        cover: 'Obálka',
         top: 'Navrchu',
         background: 'Pozadie',
         off: 'Bez fotky',
-    },
-    close: 'Zavrieť',
+      },
+      close: 'Zavrieť',
       title: 'Nastavenia čítania',
       closeSettings: 'Zavrieť nastavenia',
       showHeader: 'Zobraziť hlavičku',
@@ -2227,16 +2227,16 @@ book: {
       sentencesHint: 'Viac — prirodzenejšia intonácia, ale ⏸ alebo klepnutie na slovo zastaví čítanie celého bloku.',
       bookPhoto: 'Fotka knihy',
       imageModeHint: '„Obálka“ sa posúva spolu s textom, „Navrchu“ je vždy viditeľná (výšku upravíte rukoväťou pod fotkou), „Pozadie“ je za textom.',
-  },
-  translateAll: {
-    clearTitle: 'Odstrániť preklady?',
+    },
+    translateAll: {
+      clearTitle: 'Odstrániť preklady?',
       clearMessage: 'Všetky preklady viet tejto knihy budú odstránené z databázy pre všetky nástroje. Túto akciu nemožno vrátiť späť.',
       cancel: 'Zrušiť',
       delete: 'Odstrániť',
       a11y: 'Preklad knihy',
-  },
-  scopePopup: {
-    close: 'Zavrieť',
+    },
+    scopePopup: {
+      close: 'Zavrieť',
       engineSection: 'Čím prekladať',
       noOfflineEngine: 'Pre tento jazykový pár nie je k dispozícii offline nástroj',
       translateAll: 'Preložiť všetko',
@@ -2248,9 +2248,9 @@ book: {
       showStored: 'Zobraziť, ak sú k dispozícii',
       hideStored: 'Nezobrazovať, ak sú k dispozícii',
       clear: 'Odstrániť preklady',
-  },
-  translateRun: {
-    noOfflineEngine: 'Pre tento jazykový pár nie je k dispozícii offline prekladový nástroj',
+    },
+    translateRun: {
+      noOfflineEngine: 'Pre tento jazykový pár nie je k dispozícii offline prekladový nástroj',
       engineNotReady: (engine, errors) => `Prekladový nástroj nie je pripravený (${engine})` + (errors ? `: ${errors}` : ''),
       pcFallback: (reason) => `Prekladač na PC neodpovedá (${reason}). Prepnuté na systémový (zariadenie)`,
       clearFailed: 'Nepodarilo sa odstrániť preklady z databázy',
@@ -2261,14 +2261,14 @@ book: {
       bookFailed: 'Nepodarilo sa preložiť knihu',
       engineSwitched: (failed, from, to, next) => `Nástroj ${failed} nevie preložiť ${from}→${to}. Prepnuté na ${next}.`,
       subtitlesFailed: 'Nepodarilo sa preložiť titulky'
+    },
+    tokens: {
+      parseFailed: 'Nepodarilo sa spracovať text knihy',
+    },
   },
-  tokens: {
-    parseFailed: 'Nepodarilo sa spracovať text knihy',
-  },
-},
-chat: {
-  answerBar: {
-    clear: 'Vymazať pole',
+  chat: {
+    answerBar: {
+      clear: 'Vymazať pole',
       listening: (locale, engine) => `Počúvam (${locale}, ${engine}) — klepnite pre zastavenie`,
       engineExternal: 'externý',
       engineSystem: 'systémový',
@@ -2278,32 +2278,32 @@ chat: {
       placeholder: 'Preklad vety…',
       checkA11y: 'Skontrolovať preklad',
       check: 'Skontrolovať',
-  },
-  askAbout: {
-    placeholder: 'Opýtajte sa na túto analýzu',
+    },
+    askAbout: {
+      placeholder: 'Opýtajte sa na túto analýzu',
       listening: 'Počúvam — klepnite pre zastavenie',
       eraseA11y: 'Vymazať otázku',
       sendA11y: 'Odoslať otázku',
-  },
-  bubble: {
-    requestHint: 'Dlhé klepnutie — úplná požiadavka pre AI',
+    },
+    bubble: {
+      requestHint: 'Dlhé klepnutie — úplná požiadavka pre AI',
       regenerate: 'Znova vygenerovať odpoveď',
       abort: 'Prerušiť požiadavku',
       stopSpeech: 'Zastaviť čítanie nahlas',
       playMessage: 'Prehrať správu',
-    giveMeSentence: 'Povedz mi jednu vetu'
-  },
-  grammarCheck: {
-    proposal: {
-      judging: 'Overuje sa, či také pravidlo už existuje…',
+      giveMeSentence: 'Povedz mi jednu vetu'
+    },
+    grammarCheck: {
+      proposal: {
+        judging: 'Overuje sa, či také pravidlo už existuje…',
         matched: (title) => `Také pravidlo už existuje: ${title} — chyba bola zaznamenaná tam`,
         saving: 'Ukladá sa…',
         saved: 'Pravidlo vytvorené, chyba zaznamenaná',
         dismissed: 'Neuložené',
         error: (error) => `Chyba: ${error}`,
         errorUnknown: 'neznáma',
-    },
-    ruleUnused: 'Preklad je správny, ale toto pravidlo v ňom nie je použité',
+      },
+      ruleUnused: 'Preklad je správny, ale toto pravidlo v ňom nie je použité',
       correct: 'Správne:',
       extraLabel: 'Mimo vybraných pravidiel',
       spelling: (fixes) => `Preklepy: ${fixes}`,
@@ -2317,101 +2317,101 @@ chat: {
       explainOpen: 'Podrobné vysvetlenie analýzy',
       explainLabel: 'Podrobné vysvetlenie',
       explainClose: 'Zavrieť vysvetlenie',
-  },
-  lexisCheck: {
-    notUsed: 'Slovo nie je v odpovedi',
+    },
+    lexisCheck: {
+      notUsed: 'Slovo nie je v odpovedi',
       correct: 'Slovo je použité správne',
       wrong: 'Slovo je použité nesprávne',
       rightLabel: 'Správne',
       summaryNotUsed: (word) => `Slovo „${word}“ nie je v odpovedi`,
       summaryCorrect: (word) => `Slovo „${word}“ je použité správne`,
       summaryWrong: (word) => `Slovo „${word}“ je použité nesprávne`,
-  },
-  taskReference: {
-    hide: 'Skryť preklad',
+    },
+    taskReference: {
+      hide: 'Skryť preklad',
       show: 'Zobraziť preklad',
       stopSpeech: 'Zastaviť čítanie prekladu nahlas',
       playSpeech: 'Vypočuť si preklad',
-  },
-  pendingBubble: {
-    a11y: 'Čaká sa na odpoveď',
-  },
-  footer: {
-    prevRuleA11y: (title) => `Predchádzajúce pravidlo v sade: ${title}`,
+    },
+    pendingBubble: {
+      a11y: 'Čaká sa na odpoveď',
+    },
+    footer: {
+      prevRuleA11y: (title) => `Predchádzajúce pravidlo v sade: ${title}`,
       nextRuleA11y: (title) => `Ďalšie pravidlo v sade: ${title}`,
       knowRuleA11y: 'Poznám toto pravidlo',
       learnRuleA11y: 'Toto pravidlo sa učím',
       generateA11y: 'Nová kartička úlohy podľa aktívnych pravidiel',
       showFormsA11y: (word) => `Zobraziť tvary slova ${word}`,
-  },
-  skipRule: {
-    nextA11yWithTitle: (title) => `Ďalšie pravidlo: ${title}`,
+    },
+    skipRule: {
+      nextA11yWithTitle: (title) => `Ďalšie pravidlo: ${title}`,
       nextA11y: 'Ďalšie pravidlo',
-  },
-  targetMode: {
-    random: 'náhodne',
+    },
+    targetMode: {
+      random: 'náhodne',
       list: 'ďalšie v zozname',
       same: 'to isté pravidlo',
       a11y: (mode) => `Výber ďalšieho pravidla: ${mode}`,
       hint: (mode) => `Klepnutie prepne na „${mode}“`,
-  },
-  list: {
-    emptyLexis: 'V slovníku nie sú žiadne slová na učenie\n— pridajte ich a stlačte +.',
-    lexisHint: 'Stlačte +\n— zobrazí sa kartička úlohy pre slovo zo slovníka ',
-    allRulesLearned: 'Všetky pravidlá tohto jazyka sú už naučené.\n    Pridajte nové alebo zmeňte filtre:\n      (⚙️ navrchu) -> „Výber pravidiel“.',
-    noRules: 'Pre tento jazyk zatiaľ nie sú žiadne pravidlá na cvičenie\n — môžete ich pridať v\n    (⚙️ navrchu) -> „Výber pravidiel“ -> „Pridať“.',
-    ruleHint: 'Stlačte +\n— zobrazí sa kartička úlohy pre aktívne pravidlo ',
-  },
-  row: {
-    askPlaceholder: 'Opýtajte sa na túto úlohu',
-  },
-  taskCard: {
-    expand: 'Rozbaliť úlohu',
+    },
+    list: {
+      emptyLexis: 'V slovníku nie sú žiadne slová na učenie\n— pridajte ich a stlačte +.',
+      lexisHint: 'Stlačte +\n— zobrazí sa kartička úlohy pre slovo zo slovníka ',
+      allRulesLearned: 'Všetky pravidlá tohto jazyka sú už naučené.\n    Pridajte nové alebo zmeňte filtre:\n      (⚙️ navrchu) -> „Výber pravidiel“.',
+      noRules: 'Pre tento jazyk zatiaľ nie sú žiadne pravidlá na cvičenie\n — môžete ich pridať v\n    (⚙️ navrchu) -> „Výber pravidiel“ -> „Pridať“.',
+      ruleHint: 'Stlačte +\n— zobrazí sa kartička úlohy pre aktívne pravidlo ',
+    },
+    row: {
+      askPlaceholder: 'Opýtajte sa na túto úlohu',
+    },
+    taskCard: {
+      expand: 'Rozbaliť úlohu',
       collapse: 'Zbaliť úlohu',
       longPressHint: 'Dlhé klepnutie zobrazí všetky názvy pravidiel',
       ruleA11y: (title) => `Pravidlo úlohy: ${title}`,
       showTitles: 'Zobraziť názvy pravidiel',
       hideTitles: 'Skryť názvy pravidiel',
       showWord: 'Zobraziť slovo úlohy',
-  },
-  regenerate: {
-    a11y: 'Znova vygenerovať vetu úlohy',
+    },
+    regenerate: {
+      a11y: 'Znova vygenerovať vetu úlohy',
       text: 'Znova vygenerovať',
-  },
-  notice: {
-    badAnswer: 'Model odpovedal inak, než by mal.',
+    },
+    notice: {
+      badAnswer: 'Model odpovedal inak, než by mal.',
       retryA11y: 'Odoslať požiadavku znova',
       retry: 'Odoslať znova',
       dictation: (error) => `Diktovanie: ${error}`,
       switchModel: (model) => `Prepnúť na ${model}`,
-  },
-  commandFlash: {
-    skip: 'preskakuje sa',
+    },
+    commandFlash: {
+      skip: 'preskakuje sa',
       next: 'ďalšie',
       clear: 'pole vymazané',
       translate: 'preklad',
       nextRule: 'ďalšie pravidlo',
-  },
-  countdown: {
-    a11y: (label, seconds) => `${label}: ${seconds} s. Klepnutie preskočí čakanie`,
+    },
+    countdown: {
+      a11y: (label, seconds) => `${label}: ${seconds} s. Klepnutie preskočí čakanie`,
       silence: 'ticho',
       noSpeech: 'čakanie',
       beforeSend: 'odosielanie',
       next: 'ďalšie',
-  },
-  llmRequest: {
-    empty: '(prázdne)',
+    },
+    llmRequest: {
+      empty: '(prázdne)',
       noSchema: '(bez schémy — obyčajný text)',
       close: 'Zavrieť',
-  },
-  offlineVoice: {
-    downloadingA11y: 'Sťahuje sa jazykový balík',
+    },
+    offlineVoice: {
+      downloadingA11y: 'Sťahuje sa jazykový balík',
       downloadA11y: (locale) => `Stiahnuť hlas na offline použitie (${locale})`,
       downloading: 'Sťahuje sa jazykový balík…',
       download: (locale) => `Stiahnuť hlas na offline použitie (${locale}) — rýchlejšie a bez internetu`,
-  },
-  quiz: {
-    answeredRight: 'Odpovedali ste správne',
+    },
+    quiz: {
+      answeredRight: 'Odpovedali ste správne',
       answeredWrong: 'Odpovedali ste nesprávne',
       choose: 'Vyberte a klepnite na správny preklad',
       mistakeFallback: 's chybou',
@@ -2421,15 +2421,15 @@ chat: {
       verifyOk: 'Skontrolované: možnosti sú zostavené správne',
       verifyBad: 'Kontrola nesúhlasí s kvízom',
       correct: (text) => `Správne: ${text}`,
-  },
-  dictation: {
-    externalUnavailable: (message) => `Externé STT nedostupné (${message}) — prepína sa na systémové`,
-  },
-  reply: {
-    unknownError: 'Neznáma chyba',
-  },
-  request: {
-    openLexis: 'Požiadavka: veta pre slovo',
+    },
+    dictation: {
+      externalUnavailable: (message) => `Externé STT nedostupné (${message}) — prepína sa na systémové`,
+    },
+    reply: {
+      unknownError: 'Neznáma chyba',
+    },
+    request: {
+      openLexis: 'Požiadavka: veta pre slovo',
       openGrammar: 'Požiadavka: veta úlohy',
       quizLexis: 'Požiadavka: kvíz na slovo',
       quiz: 'Požiadavka: kvíz',
@@ -2437,9 +2437,9 @@ chat: {
       pass2On: 'Prechod 2: dodatočné pravidlá',
       pass2Off: 'Prechod 2 (vypnutý)',
       lexisCheck: 'Požiadavka: kontrola slova',
-  },
-  errors: {
-    notJson: (snippet) => `Odpoveď nie je JSON: ${snippet}`,
+    },
+    errors: {
+      notJson: (snippet) => `Odpoveď nie je JSON: ${snippet}`,
       notJsonShort: 'Odpoveď nie je JSON',
       noSentence: 'Model neposkytol vetu',
       noSentenceOrTranslation: 'Model neposkytol vetu ani jej preklad',
@@ -2453,17 +2453,17 @@ chat: {
       explainFailed: (text) => `Vysvetlenie zlyhalo: ${text}`,
       askFailed: (text) => `Zlyhalo: ${text}`,
       verifyFailed: (text) => `Kontrola zlyhala: ${text}`,
-  },
-  remoteStt: {
-    badToken: 'Token nesedí',
+    },
+    remoteStt: {
+      badToken: 'Token nesedí',
       serverDown: (message) => `Server neodpovedá: ${message}`,
       noUrl: 'Adresa nie je nastavená — zadajte ju v nastaveniach externého STT',
       noRecorder: 'Zostavenie nemá modul na nahrávanie zvuku — prekompilujte aplikáciu',
       mic: (message) => `Mikrofón: ${message}`,
       micFailed: (message) => `Mikrofón sa nespustil: ${message}`,
-  },
-  filters: {
-    formatQuiz: 'kvíz',
+    },
+    filters: {
+      formatQuiz: 'kvíz',
       formatOpen: 'odpoveď',
       formatA11y: (title) => `formát odpovede: ${title}`,
       sourceLexis: 'slovníková zásoba',
@@ -2516,7 +2516,7 @@ chat: {
       activeBarNoFilter: 'Tomuto filtru nezodpovedajú žiadne pravidlá. ⚙️ → „Výber pravidiel“: zmeňte stavy, zdroje alebo značky, alebo pridajte ďalšie pravidlá cez ✎.',
       openSettingsA11y: 'otvoriť nastavenia konverzácie',
       gen: {
-      noNewTitles: 'Model neposkytol žiadny nový názov',
+        noNewTitles: 'Model neposkytol žiadny nový názov',
         progress: (done, total, running) => `${done} / ${total}${running ? ' — generuje sa…' : ''}`,
         listing: 'zoznam názvov…',
         focusLabel: 'Téma alebo oblasť (voliteľné)',
@@ -2528,9 +2528,9 @@ chat: {
         stop: 'Zastaviť',
         runA11y: 'Generovať pravidlá',
         run: 'Generovať',
-    },
-    preview: {
-      saving: (done, total) => `ukladá sa ${done} / ${total}…`,
+      },
+      preview: {
+        saving: (done, total) => `ukladá sa ${done} / ${total}…`,
         savedPartial: (written, failed) => `pridané ${written}, zlyhalo ${failed}`,
         savedAll: (written) => `pridané ${written} — pravidlá sú už v katalógu`,
         empty: 'Zatiaľ žiadne pravidlá',
@@ -2542,18 +2542,18 @@ chat: {
         addSelected: (n) => `Pridať vybrané (${n})`,
         addAllA11y: 'Pridať všetky nové pravidlá',
         addAll: 'Pridať všetko',
-    },
-    paste: {
-      langWarning: (packLang, lang) => `upozornenie: balík je v jazyku ${packLang}, nie ${lang}`,
+      },
+      paste: {
+        langWarning: (packLang, lang) => `upozornenie: balík je v jazyku ${packLang}, nie ${lang}`,
         hint: (lang) => `JSON: {"version":1,"lang":"${lang}","rules":[{"title":"…","description":"…", "tags":["area.tense"]}]} — alebo len pole pravidiel`,
         inputA11y: 'Text pravidiel na vloženie',
         placeholder: 'vložte sem',
         chars: (n) => `${n} znakov`,
         parseA11y: 'Spracovať',
         parse: 'Spracovať',
-    },
-    toolbar: {
-      modeForm: 'Vlastné pravidlo',
+      },
+      toolbar: {
+        modeForm: 'Vlastné pravidlo',
         modePaste: 'Vložiť dávku',
         modeImport: 'Importovať zo súboru',
         modeGenerate: 'Generovať pravidlá',
@@ -2581,9 +2581,9 @@ chat: {
         addTitle: 'Pridať',
         addCountLabel: 'vlastné, dávka, súbor, šablóna, AI',
         langWarning: (packLang, lang) => `upozornenie: balík je v jazyku ${packLang}, nie ${lang}`,
-    },
-    newRule: {
-      name: 'Názov',
+      },
+      newRule: {
+        name: 'Názov',
         nameA11y: 'Názov pravidla',
         description: 'Popis pre seba (Markdown)',
         descriptionA11y: 'Popis pre seba',
@@ -2603,9 +2603,9 @@ chat: {
         source: (source) => `zdroj: ${source}`,
         sourceMine: 'zdroj: ✎ moje',
         save: 'Uložiť',
-    },
-    tr: {
-      engineUnavailable: 'Nástroj nie je dostupný pre tento jazykový pár',
+      },
+      tr: {
+        engineUnavailable: 'Nástroj nie je dostupný pre tento jazykový pár',
         tagsFailed: (n) => `Nástroj nepreložil ${n} názvov značiek (možno limit požiadaviek). Klepnite znova.`,
         titlesFailed: (n) => `Nástroj nepreložil ${n} názvov (možno limit požiadaviek). Klepnite znova.`,
         notJson: (text) => `Odpoveď nie je JSON: ${text}`,
@@ -2613,10 +2613,10 @@ chat: {
         wrongCount: (got, expected) => `Model vrátil ${got} názvov namiesto ${expected}`,
         tagsError: 'Nepodarilo sa preložiť názvy značiek',
         titlesError: 'Nepodarilo sa preložiť názvy',
+      },
     },
-  },
-  llmGate: {
-    badgeNotConfigured: 'nedostupné · nenastavené',
+    llmGate: {
+      badgeNotConfigured: 'nedostupné · nenastavené',
       badgeDisabled: 'nedostupné · vypnuté',
       title: 'Cvičenie funguje cez AI',
       intro: 'Práve teraz môžete pripojiť vlastné AI API a používať cvičenia.',
@@ -2627,9 +2627,9 @@ chat: {
       disabled: 'AI API je vypnuté — zapnite ho a vyberte službu.',
       setup: 'Nastaviť AI',
       steps: 'Tiež: Menu → ⚙️ Nastavenia → „🤖 AI API“',
-  },
-  settingsPopup: {
-    title: 'Nastavenia konverzácie',
+    },
+    settingsPopup: {
+      title: 'Nastavenia konverzácie',
       lexisFilters: 'Filtre slovnej zásoby',
       pickerTitle: 'Výber pravidiel',
       pickerWhat: 'Vyberte pravidlá, ktoré trénujete: idú do viet úloh a do kontroly.',
@@ -2649,7 +2649,7 @@ chat: {
       quizCountTitle: 'Kartičky kvízu',
       done: 'Hotovo',
       skip: {
-      presetHour: 'Hodina',
+        presetHour: 'Hodina',
         presetDay: 'Deň',
         presetWeek: 'Týždeň',
         unitMinutes: 'minúty',
@@ -2662,27 +2662,27 @@ chat: {
         label: 'Preskočenie skryje pravidlo z frontu na tento čas; potom sa vráti samo',
         custom: 'Vlastné',
         now: (text) => `Teraz: ${text}`,
-    },
-    lexisCount: {
-      label: 'Z koľkých slov vyberať úlohu; 1 — vždy prvé podľa triedenia',
+      },
+      lexisCount: {
+        label: 'Z koľkých slov vyberať úlohu; 1 — vždy prvé podľa triedenia',
         a11y: (n) => `slová vo výbere: ${n}`,
         hint: 'Ktoré slová sa zúčastňujú — v sekcii „Filtre slovnej zásoby“ nižšie',
         resetA11y: 'Vrátiť preskočené slová do výberu',
         reset: (n) => `Vrátiť preskočené (${n})`,
-    },
-    quizCount: {
-      label: 'Koľko možností zobraziť v kvíze; správna je vždy medzi nimi',
+      },
+      quizCount: {
+        label: 'Koľko možností zobraziť v kvíze; správna je vždy medzi nimi',
         a11y: (n) => `kartičky v kvíze: ${n}`,
         hint: 'Viac kartičiek — viac nesprávnych možností v jednej požiadavke; platí od ďalšej úlohy',
-    },
-    wordLevel: {
-      label: 'Úroveň slov vo vetách úloh; prvé klepnutie — od, druhé — do',
+      },
+      wordLevel: {
+        label: 'Úroveň slov vo vetách úloh; prvé klepnutie — od, druhé — do',
         a11y: (level) => `Úroveň ${level}`,
         pending: (from) => `Od ${from} — vyberte druhý okraj`,
         now: (range) => `Teraz: ${range}`,
-    },
-    lexisFilter: {
-      statusStudy: 'Učím sa',
+      },
+      lexisFilter: {
+        statusStudy: 'Učím sa',
         statusCompleted: 'Naučené',
         sortDate: 'Dátum',
         sortAlpha: 'A-Z',
@@ -2693,10 +2693,10 @@ chat: {
         searchPlaceholder: 'Hľadať slovo',
         sort: 'Zoradiť:',
         sortHint: 'Triedenie tiež rozhoduje o tom, ktoré slová sa vôbec dostanú do výberu: berú sa prvé podľa neho',
+      },
     },
-  },
-  handsFree: {
-    seconds: (n) => `${n} s`,
+    handsFree: {
+      seconds: (n) => `${n} s`,
       minutes: (n) => `${n} min`,
       whatSkip: 'nečakať na časovač, urobiť to hneď',
       whatNext: 'zahodiť túto úlohu, vziať ďalšiu',
@@ -2728,9 +2728,9 @@ chat: {
       addWordA11y: (what) => `Pridať slovo: ${what}`,
       addWord: 'slovo',
       commandsNote: 'Povedzte slovo na konci frázy — ono aj všetko povedané po ňom sa z odpovede odreže a neodošle sa na kontrolu. V automatickom režime sa mikrofón nikdy nevypína: príkaz je počuť počas čítania nahlas, počas kontroly aj počas pauzy pred ďalšou úlohou. Ak sa slovo objaví v referenčnom preklade úlohy alebo v čítanom texte, príkaz pri ňom zostane neaktívny.',
-  },
-  topics: {
-    newTopic: 'Nová téma',
+    },
+    topics: {
+      newTopic: 'Nová téma',
       title: 'Témy viet',
       selected: (n) => `vybrané: ${n}`,
       noneSelected: 'nič nevybrané',
@@ -2745,7 +2745,7 @@ chat: {
       addTopic: 'téma',
       footerHint: 'Klepnite — vybrať celú tému, ⤢ — rozbaliť podtémy',
       edit: {
-      title: 'Téma',
+        title: 'Téma',
         count: (n) => `podtémy: ${n}`,
         name: 'Názov',
         nameA11y: 'Názov témy',
@@ -2756,10 +2756,10 @@ chat: {
         addItem: 'podtéma',
         removeTopic: 'Odstrániť tému',
         autosave: 'Zmeny sa ukladajú automaticky',
+      },
     },
-  },
-  grammarRule: {
-    descriptionA11y: 'Popis pravidla',
+    grammarRule: {
+      descriptionA11y: 'Popis pravidla',
       autoOn: (source) => `auto: ${source}`,
       autoOff: 'auto: vypnuté',
       translateLabel: 'preložiť popis',
@@ -2779,11 +2779,11 @@ chat: {
       translateTagsLabel: 'preložiť značky',
       translateTitlesA11y: (label) => `Preklad názvov pravidiel: ${label}`,
       translateTitlesLabel: 'preložiť názvy',
+    },
+    emptyReply: '(prázdne)'
   },
-  emptyReply: '(prázdne)'
-},
-connect: {
-  tokenRejected: 'Token nesedí',
+  connect: {
+    tokenRejected: 'Token nesedí',
     failed: (reason) => `Zlyhalo: ${reason}`,
     pcNoResponse: 'PC neodpovedá (rovnaká Wi-Fi? firewall?)',
     ollamaName: 'Ollama (PC)',
@@ -2796,14 +2796,14 @@ connect: {
     activated: 'Aktivované',
     activateA11y: (title) => `Aktivovať: ${title}`,
     activate: 'Aktivovať',
-},
-content: {
-  noInternet: {
-    title: 'Žiadne pripojenie',
-      subtitle: 'Skontrolujte internetové pripojenie',
   },
-  overlay: {
-    langBoth: 'Originál a preklad',
+  content: {
+    noInternet: {
+      title: 'Žiadne pripojenie',
+      subtitle: 'Skontrolujte internetové pripojenie',
+    },
+    overlay: {
+      langBoth: 'Originál a preklad',
       langOriginal: 'Originál',
       langTranslation: 'Preklad',
       restoreAutoScroll: 'Obnoviť automatické posúvanie',
@@ -2817,28 +2817,28 @@ content: {
       howToShare: 'Ako zdieľať video',
       close: 'Zavrieť',
       loadingHint: 'Potrvá to niekoľko sekúnd',
-    videoWithSubtitles: 'Video s titulkami',
-    changeLanguage: 'Zmeniť jazyk',
-    chooseLanguage: 'Vyberte jazyk'
-  },
-  captcha: {
-    title: 'Potvrďte, že nie ste bot',
+      videoWithSubtitles: 'Video s titulkami',
+      changeLanguage: 'Zmeniť jazyk',
+      chooseLanguage: 'Vyberte jazyk'
+    },
+    captcha: {
+      title: 'Potvrďte, že nie ste bot',
       close: 'Zavrieť',
       hint: 'YouTube dočasne obmedzil požiadavky z vašej siete. Prejdite overením — titulky sa načítajú samy.',
+    },
+    originalOff: 'Pôvodný titulok je mimo',
+    enableOriginal: 'Zapnúť ',
+    enableOriginalA11y: 'Zapnite originálny titulok',
+    showTextA11y: 'Zobraziť text'
   },
-  originalOff: 'Pôvodný titulok je mimo',
-  enableOriginal: 'Zapnúť ',
-  enableOriginalA11y: 'Zapnite originálny titulok',
-  showTextA11y: 'Zobraziť text'
-},
-intro: {
-  welcome: 'Vitajte',
+  intro: {
+    welcome: 'Vitajte',
     pickLanguages: 'Pre začiatok vyberte jazyky',
     next: 'Ďalej',
-  headline: 'Naučte sa jazyk s radosťou'
-},
-grammarRules: {
-  statusNew: 'nové',
+    headline: 'Naučte sa jazyk s radosťou'
+  },
+  grammarRules: {
+    statusNew: 'nové',
     statusStudy: 'učím sa',
     statusCompleted: 'známe',
     outdatedSuffix: ', zastarané',
@@ -2849,7 +2849,7 @@ grammarRules: {
     llmDescription: 'Popis pre AI',
     examples: 'Príklady',
     page: {
-    bulkAlertTitle: 'Zmeniť stav pre všetky?',
+      bulkAlertTitle: 'Zmeniť stav pre všetky?',
       bulkAlertText: (count, status) => `Pravidlá: ${count}. Stav bude „${status}“`,
       cancel: 'Zrušiť',
       change: 'Zmeniť',
@@ -2871,10 +2871,10 @@ grammarRules: {
       close: 'Zavrieť',
       newRule: 'Nové pravidlo',
       editRule: 'Upraviť pravidlo',
+    },
   },
-},
-stt: {
-  tokenRejected: 'Token nesedí',
+  stt: {
+    tokenRejected: 'Token nesedí',
     serverNoResponse: 'Server neodpovedá (rovnaká sieť? firewall?)',
     hint: 'Adresa služby rozpoznávania: aplikácia jej posiela PCM 16 kHz (POST /stream/chunk) a ukončí reláciu cez /stream/end.',
     addressLabel: 'Adresa API',
@@ -2886,9 +2886,9 @@ stt: {
     saved: 'Uložené',
     failed: (error) => `Zlyhalo: ${error}`,
     saveWithoutCheck: 'Uložiť bez kontroly',
-},
-tokensPage: {
-  preparingBook: (percent) => `Pripravujú sa slová knihy… ${percent}%`,
+  },
+  tokensPage: {
+    preparingBook: (percent) => `Pripravujú sa slová knihy… ${percent}%`,
     showContextA11y: 'Zobraziť kontext',
     progressA11y: (current, total) => `Priebeh: ${current} z ${total}`,
     sortCreatedAt: 'Dátum',
@@ -2915,9 +2915,9 @@ tokensPage: {
     undoA11y: 'Späť',
     editTranslationA11y: 'Upraviť preklad',
     confirmTranslationA11y: 'Potvrdiť preklad',
-},
-ui: {
-  settingsA11y: 'Nastavenia',
+  },
+  ui: {
+    settingsA11y: 'Nastavenia',
     menuA11y: 'Menu',
     backA11y: 'Späť',
     close: 'Zavrieť',
@@ -2926,9 +2926,9 @@ ui: {
     explainA11y: 'Vysvetlenie',
     dictateStopA11y: 'Zastaviť diktovanie',
     dictateA11y: 'Diktovať',
-},
-hintUi: {
-  closeHintA11y: 'Zavrieť tip',
+  },
+  hintUi: {
+    closeHintA11y: 'Zavrieť tip',
     gotIt: 'Rozumiem',
     progress: (shown, total) => `${shown} z ${total}`,
     skip: 'Preskočiť:',
@@ -2949,9 +2949,9 @@ hintUi: {
     groupA11y: (group, active, total) => `${group}, aktívne ${active} z ${total}`,
     restoreGroupA11y: (group) => `Obnoviť tipy skupiny ${group}`,
     hideGroupA11y: (group) => `Skryť tipy skupiny ${group}`,
-},
-menuUi: {
-  currentPageA11y: 'Aktuálna stránka',
+  },
+  menuUi: {
+    currentPageA11y: 'Aktuálna stránka',
     videoWordsA11y: 'Slová z videa',
     otherPlatformsA11y: 'Ďalšie platformy',
     closeMenuA11y: 'Zavrieť menu',
@@ -2966,115 +2966,115 @@ menuUi: {
     about: 'O aplikácii',
     languagesVideosA11y: 'Jazyky a videá',
     languagesVideos: 'Jazyky a videá',
-},
-llm: {
-  api: {
-    customValueA11y: 'Vlastná hodnota',
+  },
+  llm: {
+    api: {
+      customValueA11y: 'Vlastná hodnota',
       thinkingHint: 'Koľko model „premýšľa“ pred odpoveďou. Vyššia hodnota — presnejšia odpoveď, ale dlhšia pauza pred prvým slovom.\n\n  default — pole sa do požiadavky nepridá, služba to rieši po svojom. Úroveň sa automaticky prevedie na parameter konkrétnej služby. Ak potrebujete vlastnú hodnotu — klepnite na „vlastná“. Manuálne „Extra polia“ služby majú pred touto úrovňou prednosť.',
-    thinkingPlaceholder: 'Vlastná hodnota, napr. xhigh',
+      thinkingPlaceholder: 'Vlastná hodnota, napr. xhigh',
       thinkingInputA11y: 'Vlastná hodnota úrovne premýšľania',
       temperatureHint: '0 — takmer vždy rovnaká, strohá odpoveď; 1 a viac — rozmanitejšia a menej predvídateľná. Pre cvičenia a kontroly je lepšia nízka hodnota. Povolené od 0 do 2.',
       temperaturePlaceholder: (max) => `Vlastná hodnota, 0–${max}`,
       temperatureInputA11y: 'Vlastná hodnota teploty',
       maxTokensHint: 'Maximálny počet tokenov v odpovedi modelu. Jeden token je približne 3–4 písmená.\n\n    Pri uvažujúcich modeloch tento limit zahŕňa aj „premýšľanie“: ak je odpoveď skrátená alebo príde prázdna — zvýšte hodnotu.',
-    maxTokensPlaceholder: 'Vlastná hodnota, celé číslo',
+      maxTokensPlaceholder: 'Vlastná hodnota, celé číslo',
       maxTokensInputA11y: 'Vlastná hodnota limitu tokenov',
-  },
-  hello: {
-    requestFailed: 'Požiadavka zlyhala',
+    },
+    hello: {
+      requestFailed: 'Požiadavka zlyhala',
       title: 'Kontrola aktívnej služby',
       hint: 'Jedna požiadavka na aktívnu službu rovnakou cestou ako chat a cvičenia. Ak príde odpoveď — budú fungovať aj cvičenia.\n\n    Ak zlyhala — dôvod je hneď viditeľný: AI je vypnutá, chýba kľúč alebo model neodpovedá. Na rozdiel od kontroly v editore sa tu používa uložená služba spolu s parametrami generovania.',
-    inputA11y: 'Testovacia požiadavka',
+      inputA11y: 'Testovacia požiadavka',
       ask: 'Opýtať sa',
       asking: 'pytujem sa…',
       reset: 'Obnoviť',
       ms: (model, ms) => `${model} · ${ms} ms`,
-  },
-  prompts: {
-    meta: {
-      sentence: {
-        title: 'Veta úlohy',
-          what: 'Tlačidlo + v chate: model vymyslí vetu pre vybrané pravidlá a poskytne referenčný preklad. Sem sa posiela aj téma vety a úroveň slov.',
-      },
-      quiz: {
-        title: 'Kvíz + gramatika: dve možnosti',
-          what: 'Kvíz so zdrojom „gramatika“: model vymyslí vetu a dva jej preklady — správny a jeden s chybou presne v cieľovom pravidle. Používateľ klepne na kartičku, nič netreba prekladať.',
-      },
-      quiz_verify: {
-        title: 'Kvíz + gramatika: kontrola dvojice',
-          what: 'Tlačidlo 🔍 pod možnosťami kvízu: posudzovací model sa pozrie na tú istú dvojicu a povie, či sa správna možnosť nezamenila. Požiadavka odchádza až po odpovedi používateľa.',
-      },
-      rule_forms: {
-        title: 'Smery pravidla',
-          what: 'Samostatná požiadavka pre každé pravidlo: model vypíše tvary, ktorých môže nadobúdať (much + nepočítateľné, how many v otázke, too many…). Aplikácia vyberie z tohto zoznamu jeden smer a vloží ho do požiadavky úlohy — bez toho vety stále končia pri tom istom tvare.',
-      },
-      lexis_sentence: {
-        title: 'Slovná zásoba: veta pre slovo',
-          what: 'Otvorená odpoveď so zdrojom „slovníková zásoba“: model vezme slovo zo slovníka používateľa a napíše vetu tak, aby sa preklad nedal vytvoriť bez tohto slova. Pravidlá sa tu nepoužívajú.',
-      },
-      lexis_check: {
-        title: 'Slovná zásoba: kontrola slova',
-          what: 'Kontrola prekladu so zdrojom „slovníková zásoba“: či bolo samotné slovo úlohy použité a použité správne. Model nehodnotí ostatné chyby vo vete.',
-      },
-      lexis_quiz: {
-        title: 'Kvíz + slovná zásoba: dve možnosti',
-          what: 'Kvíz so zdrojom „slovníková zásoba“: model vymyslí vetu a dva jej preklady, pričom v nesprávnom je pokazené presne slovo úlohy, kým gramatika zostáva bezchybná — inak používateľ klepne na gramatickú chybu a slovo sa netrénuje.',
-      },
-      lexis_quiz_verify: {
-        title: 'Kvíz + slovná zásoba: kontrola dvojice',
-          what: 'Tlačidlo 🔍 pod možnosťami kvízu slovnej zásoby: posudzovateľ overí, či je rozdiel naozaj v slove a či sa možnosti nezamenili.',
-      },
-      lexis_quiz_explain: {
-        title: 'Kvíz + slovná zásoba: vysvetlenie',
-          what: 'Tlačidlo 🎓 pod možnosťami kvízu slovnej zásoby: rozbor samotného slova — význam, kolokácie a slová, s ktorými sa zamieňa.',
-      },
-      lexis_quiz_chat: {
-        title: 'Kvíz + slovná zásoba: konverzácia',
-          what: 'Pole pod kartičkou kvízu slovnej zásoby: odpovede na otázky používateľa o slove. Kým nie je vybraná možnosť, správna možnosť sa v požiadavke neposiela.',
-      },
-      word_explain: {
-        title: 'Vysvetlenie slova',
-          what: 'Blok pod alternatívami v hárku prekladu: krátke vysvetlenie slova v jazyku používateľa. V titulkoch a knihách sa spolu so slovom posiela aj kontext — susedné vety.',
-      },
-      check_pass1: {
-        title: 'Kontrola: 1. prechod',
-          what: 'Hodnotí preklad LEN podľa vybraných pravidiel: verdikt pre každé pravidlo, zoznam chýb, opravený preklad a komentár nahlas.',
-      },
-      check_pass2: {
-        title: 'Kontrola: 2. prechod',
-          what: 'Druhá požiadavka (ikona 🧐): hľadá chyby mimo vybraných pravidiel v katalógu a navrhuje nové pravidlá.',
-      },
-      dedup_rule: {
-        title: 'Posudzovateľ duplicity pravidla',
-          what: 'Kontrola navrhla nové pravidlo — táto požiadavka rozhodne, či sa opakuje už existujúce.',
-      },
-      details_rule: {
-        title: 'Úplný záznam pravidla',
-          what: 'Po potvrdení nového pravidla: popis pre katalóg, vysvetlenie v Markdown, príklady a značky.',
-      },
-      create_rules_catalog: {
-        title: 'Vlastný katalóg: zoznam názvov',
-          what: 'Tlačidlo ✨ pri výbere pravidiel, 1. fáza: model vráti len názvy pravidiel a názvy, ktoré už existujú, sa pošlú v požiadavke, aby ich neopakoval.',
-      },
-      create_rule_details: {
-        title: 'Vlastný katalóg: záznam pravidla',
-          what: '2. fáza toho istého tlačidla: jeden po druhom pre každý názov — popis, vysvetlenie v Markdown, príklady a značky. Tu nie je žiadna chyba používateľa, takže požiadavka je oddelená od „Úplný záznam pravidla“.',
-      },
-      explain: {
-        title: 'Analýza chýb',
-          what: 'Tlačidlo 🎓 v bubline kontroly: podrobný rozbor s príkladmi. Nemení verdikty.',
-      },
-      explain_chat: {
-        title: 'Konverzácia o analýze',
-          what: 'Otázky pod analýzou. Textom požiadavky je samotná otázka a história konverzácie, preto je tu šablónou len systémový prompt.',
-      },
-      translate_rule: {
-        title: 'Preklad pravidla',
-          what: 'Preklad popisu pravidla do vášho jazyka na kartičke pravidla. Textom požiadavky je JSON s pravidlom, preto je tu šablónou len systémový prompt.',
-      },
     },
-    list: {
-      titleChanged: (n) => `Prompty · zmenené ${n}`,
+    prompts: {
+      meta: {
+        sentence: {
+          title: 'Veta úlohy',
+          what: 'Tlačidlo + v chate: model vymyslí vetu pre vybrané pravidlá a poskytne referenčný preklad. Sem sa posiela aj téma vety a úroveň slov.',
+        },
+        quiz: {
+          title: 'Kvíz + gramatika: dve možnosti',
+          what: 'Kvíz so zdrojom „gramatika“: model vymyslí vetu a dva jej preklady — správny a jeden s chybou presne v cieľovom pravidle. Používateľ klepne na kartičku, nič netreba prekladať.',
+        },
+        quiz_verify: {
+          title: 'Kvíz + gramatika: kontrola dvojice',
+          what: 'Tlačidlo 🔍 pod možnosťami kvízu: posudzovací model sa pozrie na tú istú dvojicu a povie, či sa správna možnosť nezamenila. Požiadavka odchádza až po odpovedi používateľa.',
+        },
+        rule_forms: {
+          title: 'Smery pravidla',
+          what: 'Samostatná požiadavka pre každé pravidlo: model vypíše tvary, ktorých môže nadobúdať (much + nepočítateľné, how many v otázke, too many…). Aplikácia vyberie z tohto zoznamu jeden smer a vloží ho do požiadavky úlohy — bez toho vety stále končia pri tom istom tvare.',
+        },
+        lexis_sentence: {
+          title: 'Slovná zásoba: veta pre slovo',
+          what: 'Otvorená odpoveď so zdrojom „slovníková zásoba“: model vezme slovo zo slovníka používateľa a napíše vetu tak, aby sa preklad nedal vytvoriť bez tohto slova. Pravidlá sa tu nepoužívajú.',
+        },
+        lexis_check: {
+          title: 'Slovná zásoba: kontrola slova',
+          what: 'Kontrola prekladu so zdrojom „slovníková zásoba“: či bolo samotné slovo úlohy použité a použité správne. Model nehodnotí ostatné chyby vo vete.',
+        },
+        lexis_quiz: {
+          title: 'Kvíz + slovná zásoba: dve možnosti',
+          what: 'Kvíz so zdrojom „slovníková zásoba“: model vymyslí vetu a dva jej preklady, pričom v nesprávnom je pokazené presne slovo úlohy, kým gramatika zostáva bezchybná — inak používateľ klepne na gramatickú chybu a slovo sa netrénuje.',
+        },
+        lexis_quiz_verify: {
+          title: 'Kvíz + slovná zásoba: kontrola dvojice',
+          what: 'Tlačidlo 🔍 pod možnosťami kvízu slovnej zásoby: posudzovateľ overí, či je rozdiel naozaj v slove a či sa možnosti nezamenili.',
+        },
+        lexis_quiz_explain: {
+          title: 'Kvíz + slovná zásoba: vysvetlenie',
+          what: 'Tlačidlo 🎓 pod možnosťami kvízu slovnej zásoby: rozbor samotného slova — význam, kolokácie a slová, s ktorými sa zamieňa.',
+        },
+        lexis_quiz_chat: {
+          title: 'Kvíz + slovná zásoba: konverzácia',
+          what: 'Pole pod kartičkou kvízu slovnej zásoby: odpovede na otázky používateľa o slove. Kým nie je vybraná možnosť, správna možnosť sa v požiadavke neposiela.',
+        },
+        word_explain: {
+          title: 'Vysvetlenie slova',
+          what: 'Blok pod alternatívami v hárku prekladu: krátke vysvetlenie slova v jazyku používateľa. V titulkoch a knihách sa spolu so slovom posiela aj kontext — susedné vety.',
+        },
+        check_pass1: {
+          title: 'Kontrola: 1. prechod',
+          what: 'Hodnotí preklad LEN podľa vybraných pravidiel: verdikt pre každé pravidlo, zoznam chýb, opravený preklad a komentár nahlas.',
+        },
+        check_pass2: {
+          title: 'Kontrola: 2. prechod',
+          what: 'Druhá požiadavka (ikona 🧐): hľadá chyby mimo vybraných pravidiel v katalógu a navrhuje nové pravidlá.',
+        },
+        dedup_rule: {
+          title: 'Posudzovateľ duplicity pravidla',
+          what: 'Kontrola navrhla nové pravidlo — táto požiadavka rozhodne, či sa opakuje už existujúce.',
+        },
+        details_rule: {
+          title: 'Úplný záznam pravidla',
+          what: 'Po potvrdení nového pravidla: popis pre katalóg, vysvetlenie v Markdown, príklady a značky.',
+        },
+        create_rules_catalog: {
+          title: 'Vlastný katalóg: zoznam názvov',
+          what: 'Tlačidlo ✨ pri výbere pravidiel, 1. fáza: model vráti len názvy pravidiel a názvy, ktoré už existujú, sa pošlú v požiadavke, aby ich neopakoval.',
+        },
+        create_rule_details: {
+          title: 'Vlastný katalóg: záznam pravidla',
+          what: '2. fáza toho istého tlačidla: jeden po druhom pre každý názov — popis, vysvetlenie v Markdown, príklady a značky. Tu nie je žiadna chyba používateľa, takže požiadavka je oddelená od „Úplný záznam pravidla“.',
+        },
+        explain: {
+          title: 'Analýza chýb',
+          what: 'Tlačidlo 🎓 v bubline kontroly: podrobný rozbor s príkladmi. Nemení verdikty.',
+        },
+        explain_chat: {
+          title: 'Konverzácia o analýze',
+          what: 'Otázky pod analýzou. Textom požiadavky je samotná otázka a história konverzácie, preto je tu šablónou len systémový prompt.',
+        },
+        translate_rule: {
+          title: 'Preklad pravidla',
+          what: 'Preklad popisu pravidla do vášho jazyka na kartičke pravidla. Textom požiadavky je JSON s pravidlom, preto je tu šablónou len systémový prompt.',
+        },
+      },
+      list: {
+        titleChanged: (n) => `Prompty · zmenené ${n}`,
         title: 'Prompty',
         intro: (placeholders) => `Text každej požiadavky pre model: môžete si ho prečítať a prepísať. Údaje sa dosadia do ${placeholders} — bez povinných editor neuloží.`,
         placeholdersWord: '{placeholders}',
@@ -3083,9 +3083,9 @@ llm: {
         user: 'používateľský',
         openA11y: (title) => `Otvoriť: ${title}`,
         open: 'Otvoriť',
-    },
-    editor: {
-      systemTab: 'Systémový prompt',
+      },
+      editor: {
+        systemTab: 'Systémový prompt',
         systemHint: 'systemInstruction — inštrukcia tejto konkrétnej požiadavky: rola, pravidlá, formát odpovede. Každý prompt má svoj vlastný, ostatné požiadavky ho nevidia',
         userTab: 'Používateľský prompt',
         userHint: 'userText — údaje tohto konkrétneho volania; zástupné symboly sa pred odoslaním rozbalia',
@@ -3101,10 +3101,10 @@ llm: {
         reset: 'Obnoviť',
         close: 'Zavrieť',
         save: 'Uložiť',
+      },
     },
-  },
-  editor: {
-    schemaNone: 'neposielať',
+    editor: {
+      schemaNone: 'neposielať',
       schemaValidate: 'overovať',
       schemaStrict: 'obmedziť',
       defaultName: 'Vlastná služba',
@@ -3113,7 +3113,7 @@ llm: {
       cancel: 'Zrušiť',
       check: 'Skontrolovať',
       checkHint: 'Skutočná požiadavka z polí, ktoré sú práve na obrazovke (aj neuložených). Obyčajná kontrola uspeje — služba sa označí ✅.\n\n„So schémou“ samostatne kontroluje požiadavku s JSON schémou: práve tá najčastejšie vracia chybu 400 pri lokálnych modeloch.',
-    checkPlainA11y: 'Obyčajná kontrola',
+      checkPlainA11y: 'Obyčajná kontrola',
       checkPlain: 'Obyčajná',
       checkSchemaA11y: 'Kontrola so schémou',
       checkSchema: 'So schémou',
@@ -3126,7 +3126,7 @@ llm: {
       namePlaceholder: 'Moja služba',
       url: 'Adresa (URL)',
       urlHint: 'Úplná adresa, na ktorú aplikácia posiela požiadavky modelu, napr. https://…/v1/chat/completions. Formát požiadavky (kompatibilný s OpenAI alebo Gemini) sa z nej určí automaticky.\n\n    Server na počítači: 127.0.0.1 v telefóne je samotný telefón, preto potrebujete adresu počítača na rovnakej Wi-Fi. Tlačidlo „Nájsť server na Wi-Fi“ ju vyplní samo.',
-    findServerA11y: 'Nájsť server na Wi-Fi',
+      findServerA11y: 'Nájsť server na Wi-Fi',
       scanning: 'hľadá sa…',
       findServer: 'Nájsť server na Wi-Fi',
       scanProgress: (checked, total) => `Skontrolovaných ${checked} z ${total} adries podsiete.`,
@@ -3155,7 +3155,7 @@ llm: {
       addHeader: 'hlavička',
       schema: 'Schéma odpovede',
       schemaHint: 'Kontrola prekladu a posudzovatelia pravidiel pýtajú od modelu JSON podľa schémy.\n\n• neposielať — služba nespracúva schémy (odpovedá 400);\n• overovať — schéma len kontroluje hotovú odpoveď;\n• obmedziť — samotná služba drží model v rámci schémy (nevedia to všetky).\n\n    Ak schému nemožno zapnúť — nastavte „neposielať“: cvičenia budú fungovať, ale kontrola pravidiel bude menej spoľahlivá.',
-    stream: 'Streamovanie odpovede',
+      stream: 'Streamovanie odpovede',
       streamHint: 'Streamovanie — text v chate sa píše počas generovania. Nevedia to všetky služby: ak odpoveď príde prázdna alebo s chybou 400, nastavte „naraz“. Požiadavky so schémou (kontrola, posudzovatelia pravidiel) idú vždy bez streamovania.',
       streamOnA11y: 'Stream',
       streamOffA11y: 'Naraz',
@@ -3163,9 +3163,9 @@ llm: {
       streamOff: 'naraz',
       extra: 'Extra polia (JSON)',
       extraHint: 'JSON objekt, ktorý sa pridá do tela každej požiadavky a má prednosť pred parametrami generovania. Pre špecifické voľby služby, napr. {"top_p": 0.9}.\n\n    Uvažovanie modelu sa nastavuje v „Parametroch generovania“ — neduplikujte ho tu.',
-  },
-  page: {
-    enabledTitle: 'AI pripojená',
+    },
+    page: {
+      enabledTitle: 'AI pripojená',
       enabledHint: 'Hlavný prepínač. Vypnuté — chat, kontrola prekladu, posudzovatelia pravidiel a vysvetlenie slova neposielajú požiadavky modelu.',
       onA11y: 'Zapnuté',
       offA11y: 'Vypnuté',
@@ -3189,13 +3189,13 @@ llm: {
       addService: 'Pridať službu',
       preset: 'Šablóna služby',
       presetHint: 'Šablóna dáva len počiatočné hodnoty: URL, model, hlavičky a parametre požiadavky možno úplne zmeniť.\n\n    Kľúč sa zadáva v editore a uchováva v bezpečnom úložisku zariadenia, nie v nastaveniach aplikácie.\n\n„?“ pri každej šablóne — čo je pre ňu špecificky potrebné.',
-    addPresetA11y: (title) => `Pridať ${title}`,
+      addPresetA11y: (title) => `Pridať ${title}`,
       generationParams: 'Parametre generovania',
+    },
   },
-},
-tts: {
-  page: {
-    cloudTitle: 'Platené služby',
+  tts: {
+    page: {
+      cloudTitle: 'Platené služby',
       cloudIntro: 'Potrebujete vlastný kľúč — získate ho na oficiálnej platforme služby vo svojom účte. Službe platíte priamo, aplikácia sa na tom nepodieľa.',
       localTitle: 'Vlastný server alebo vlastné API',
       localIntro: 'Zadarmo a bez kľúča: Kokoro alebo Piper si spustíte sami na počítači a sprístupníte telefónu cez lokálnu sieť. Alebo pripojíte akékoľvek iné API — URL, hlavičky, telo a cesty v odpovedi sa upravujú úplne.',
@@ -3216,7 +3216,7 @@ tts: {
       accordionAdd: 'Pridať službu',
       preset: 'Šablóna služby',
       presetHint: 'Šablóna dáva len počiatočné hodnoty: URL, hlavičky, telo a cesty v odpovedi možno úplne zmeniť.\n\n„?“ pri každej šablóne — čo je pre ňu špecificky potrebné.',
-    addPresetA11y: (title) => `Pridať ${title}`,
+      addPresetA11y: (title) => `Pridať ${title}`,
       accordionCache: 'Zvuková vyrovnávacia pamäť na disku',
       cache: 'Vyrovnávacia pamäť čítania',
       cacheHint: 'Hotové čítania nahlas sa ukladajú na disk: opakovanie toho istého slova nič nestojí a nepotrebuje sieť. Po prekročení limitov sa najstaršie súbory odstránia samy.',
@@ -3226,14 +3226,14 @@ tts: {
       cacheOff: 'neukladať',
       cacheStats: (count, maxFiles, mb, maxMb) => `${count} z ${maxFiles} súborov, ${mb} z ${maxMb} MB`,
       clearCache: 'Vymazať vyrovnávaciu pamäť',
-  },
-  editor: {
-    saveClose: 'Uložiť a zavrieť',
+    },
+    editor: {
+      saveClose: 'Uložiť a zavrieť',
       cancel: 'Zrušiť',
       test: 'Kontrola požiadavky',
       listening: 'Počúvanie',
       listeningHint: 'Kontrola požiadavky povie len „odpoveď prišla“. Či ide o zvuk, správny hlas a správny jazyk — počujete len vlastnými ušami.\n\n    Hlas pre každý jazyk sa berie z poľa „Hlasy“ tejto služby. Ktorá služba číta preklad nahlas, sa vyberá na stránke nastavení čítania.',
-    originalLang: 'Jazyk originálu',
+      originalLang: 'Jazyk originálu',
       translationLang: 'Jazyk prekladu',
       errUrlEmpty: 'URL nie je nastavená',
       hintFixVoices: 'Opravte riadky v poli „Hlasy“ — formát je „jazyk = hlas | model“.',
@@ -3685,7 +3685,16 @@ tts: {
     afterHintClose: '✕ Blízko',
     afterHintStudy: 'Učiť sa',
     afterHintKnow: 'Ja viem',
-    afterHintA11y: (option) => `Po náznaku: ${option}`
+    afterHintA11y: (option) => `Po náznaku: ${option}`,
+    triggerLabel: 'Kedy zobraziť',
+    afterOpenLabel: 'Po otvorení',
+    triggerWord: 'Slovo',
+    triggerSegment: 'Segment',
+    triggerPage: 'Stránka',
+    afterNothing: 'Nič',
+    afterSegment: 'Segment',
+    afterPage: 'Stránka',
+    tutorTitle: (title) => `Sprievodca: ${title}`
   },
   reviewCard: {
     title: 'Vaša recenzia pomáha Slova rásť',

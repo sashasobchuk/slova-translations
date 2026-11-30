@@ -3687,7 +3687,16 @@ export const su: TranslationSchema = {
     afterHintClose: '✕ nutup',
     afterHintStudy: '‹ Diajar',
     afterHintKnow: 'Kuring nyaho ›',
-    afterHintA11y: (option) => `Sanggeus hint: ${option}`
+    afterHintA11y: (option) => `Sanggeus hint: ${option}`,
+    triggerLabel: 'Iraha ditingalikeun',
+    afterOpenLabel: 'Sanggeus dibuka',
+    triggerWord: 'Kecap',
+    triggerSegment: 'Ruas',
+    triggerPage: 'Kaca',
+    afterNothing: 'Teu aya',
+    afterSegment: 'Ruas',
+    afterPage: 'Kaca',
+    tutorTitle: (title) => `Tutorial: ${title}`
   },
   reviewCard: {
     title: 'Ulasan Anjeun mantuan Slova tumuwuh',

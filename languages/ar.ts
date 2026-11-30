@@ -303,8 +303,9 @@ export const ar: TranslationSchema = {
       clearSearchA11y: 'مسح البحث',
       directionA11y: (direction) => `اتجاه القاموس: ${direction}`,
       directionAllLanguages: 'جميع اللغات'
-    }
-  },
+    },
+      chooseTransLang: 'اختر أولاً اللغة التي تتعلمها في الإعدادات'
+},
   statistic: {
     title: 'إحصائيات الكلمات',
     filters: {
@@ -553,9 +554,9 @@ export const ar: TranslationSchema = {
     noOriginalLanguage: (lang?: string) => `لم يتم تحديد اللغة الأصلية ${lang}`,
     noSubtitles: (lang?: string) => `لا توجد ترجمات بهذه اللغة ${lang}`,
     loadSubtitles: `جارٍ تحميل الترجمات`,
-    noTranslationSubtitles: 'لا توجد ترجمة مصاحبة لهذه اللغة ${lang}',
-    loadSubtitlesError: 'تعذر تحميل الترجمة: ${reason}',
-    videoUnavailable: 'الفيديو ${videoId} غير متاح لتنزيل الترجمة (قد يكون خاصًا، أو مقيدًا بفئة عمرية، أو محذوفًا، أو محظورًا في منطقتك).',
+    noTranslationSubtitles: (lang?: string) => `لا توجد ترجمة مصاحبة لهذه اللغة ${lang}`,
+    loadSubtitlesError: (reason?: string) => `تعذر تحميل الترجمة: ${reason}`,
+    videoUnavailable: (videoId?: string) => `الفيديو ${videoId} غير متاح لتنزيل الترجمة (قد يكون خاصًا، أو مقيدًا بفئة عمرية، أو محذوفًا، أو محظورًا في منطقتك).`,
     processing_subtitles: 'جاري معالجة الترجمة...',
     customTranslate: 'ترجمة خاصة',
     goToVideo: 'الانتقال إلى الفيديو',
@@ -570,8 +571,9 @@ export const ar: TranslationSchema = {
     loadSubtitlesFailed: 'تعذّر تحميل الترجمات',
     offlineTranslateA11y: 'ترجمة الترجمات المصاحبة',
     offlineTranslateClear: 'سيتم حذف جميع ترجمات الترجمات المصاحبة لهذا الفيديو من قاعدة البيانات لجميع المحركات. لا يمكن التراجع عن هذا الإجراء.',
-    offlineTranslateNote: 'سيتم تشغيل المترجم دون اتصال مؤقتًا إلى أن تتوفر الترجمة التلقائية.'
-  },
+    offlineTranslateNote: 'سيتم تشغيل المترجم دون اتصال مؤقتًا إلى أن تتوفر الترجمة التلقائية.',
+      phrase: 'عبارة'
+},
   swipeUndo: {
     noLanguageSelected: 'لم يتم اختيار لغة',
     undone: 'تم الإلغاء',
@@ -3693,7 +3695,16 @@ export const ar: TranslationSchema = {
     afterHintClose: '✕ إغلاق',
     afterHintStudy: '‹ تعلّم',
     afterHintKnow: 'أعرفها ›',
-    afterHintA11y: (option) => `بعد التلميح: ${option}`
+    afterHintA11y: (option) => `بعد التلميح: ${option}`,
+    triggerLabel: 'متى تظهر',
+    afterOpenLabel: 'بعد الفتح',
+    triggerWord: 'كلمة',
+    triggerSegment: 'مقطع',
+    triggerPage: 'صفحة',
+    afterNothing: 'لا شيء',
+    afterSegment: 'مقطع',
+    afterPage: 'صفحة',
+    tutorTitle: (title) => `دليل: ${title}`
   },
   reviewCard: {
     title: 'تقييمك يساعد Slova على النمو',
@@ -3730,5 +3741,8 @@ export const ar: TranslationSchema = {
     sizeUnknown: 'الحجم غير معروف بعد، لذلك لا توجد نسبة.',
     percentReal: 'النسبة حقيقية وتتحدث كل ثانيتين.',
     showExplanationA11y: 'عرض الشرح'
-  }
+  },
+    subtitles: {
+        noSubtitles: 'لا توجد ترجمات'
+    }
 }

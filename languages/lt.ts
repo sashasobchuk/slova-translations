@@ -3687,7 +3687,16 @@ export const lt: TranslationSchema = {
     afterHintClose: '✕ Uždarykite',
     afterHintStudy: '‹ Mokytis',
     afterHintKnow: 'Žinau ›',
-    afterHintA11y: (option) => `Po užuominos: ${option}`
+    afterHintA11y: (option) => `Po užuominos: ${option}`,
+    triggerLabel: 'Kada rodyti',
+    afterOpenLabel: 'Atidarius',
+    triggerWord: 'Žodis',
+    triggerSegment: 'Segmentas',
+    triggerPage: 'Puslapis',
+    afterNothing: 'Nieko',
+    afterSegment: 'Segmentas',
+    afterPage: 'Puslapis',
+    tutorTitle: (title) => `Vadovas: ${title}`
   },
   reviewCard: {
     title: 'Jūsų apžvalga padeda Slova augti',

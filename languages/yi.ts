@@ -3687,7 +3687,16 @@ export const yi: TranslationSchema = {
     afterHintClose: '✕ נאָענט',
     afterHintStudy: '‹ לערנען',
     afterHintKnow: 'איך ווייס ›',
-    afterHintA11y: (option) => `נאָך דעם רמז: ${option}`
+    afterHintA11y: (option) => `נאָך דעם רמז: ${option}`,
+    triggerLabel: 'ווען ווייזן',
+    afterOpenLabel: 'נאכן עפענען',
+    triggerWord: 'וואָרט',
+    triggerSegment: 'סעגמענט',
+    triggerPage: 'בלאַט',
+    afterNothing: 'גאָרנישט',
+    afterSegment: 'סעגמענט',
+    afterPage: 'בלאַט',
+    tutorTitle: (title) => `גייד: ${title}`
   },
   reviewCard: {
     title: 'דיין רעצענזיע העלפט Slova וואַקסן',

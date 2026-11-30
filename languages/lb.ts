@@ -3687,7 +3687,16 @@ export const lb: TranslationSchema = {
     afterHintClose: '✕ Géint',
     afterHintStudy: '‹ Léieren',
     afterHintKnow: 'Ech weess ›',
-    afterHintA11y: (option) => `Nom Hint: ${option}`
+    afterHintA11y: (option) => `Nom Hint: ${option}`,
+    triggerLabel: 'Wéini weisen',
+    afterOpenLabel: 'Nom Opmaachen',
+    triggerWord: 'Wuert',
+    triggerSegment: 'Segment',
+    triggerPage: 'Säit',
+    afterNothing: 'Näischt',
+    afterSegment: 'Segment',
+    afterPage: 'Säit',
+    tutorTitle: (title) => `Tutorial: ${title}`
   },
   reviewCard: {
     title: 'Är Bewäertung hëlleft Slova ze wuessen',

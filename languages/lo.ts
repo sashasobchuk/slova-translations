@@ -3687,7 +3687,16 @@ export const lo: TranslationSchema = {
     afterHintClose: '✕ ໃກ້ຊິດ',
     afterHintStudy: '‹ ຮຽນຮູ້',
     afterHintKnow: 'ຂ້ອຍຮູ້ແລ້ວ ›',
-    afterHintA11y: (option) => `ຫຼັງຈາກການແນະນໍາ: ${option}`
+    afterHintA11y: (option) => `ຫຼັງຈາກການແນະນໍາ: ${option}`,
+    triggerLabel: 'ເມື່ອໃດສະແດງ',
+    afterOpenLabel: 'ຫຼັງຈາກເປີດ',
+    triggerWord: 'ຄຳ',
+    triggerSegment: 'ສ່ວນ',
+    triggerPage: 'ໜ້າ',
+    afterNothing: 'ບໍ່ມີ',
+    afterSegment: 'ສ່ວນ',
+    afterPage: 'ໜ້າ',
+    tutorTitle: (title) => `ບົດສອນ: ${title}`
   },
   reviewCard: {
     title: 'ການທົບທວນຂອງທ່ານຊ່ວຍໃຫ້ Slova ເຕີບໃຫຍ່',

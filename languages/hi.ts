@@ -301,8 +301,9 @@ export const hi: TranslationSchema = {
       clearSearchA11y: 'खोज साफ़ करें',
       directionA11y: (direction) => `शब्दकोश की दिशा: ${direction}`,
       directionAllLanguages: 'सभी भाषाएँ'
-    }
-  },
+    },
+      chooseTransLang: 'पहले सेटिंग्स में वह भाषा चुनें जो आप सीख रहे हैं'
+},
   statistic: {
     title: 'शब्द आँकड़े',
     filters: {
@@ -552,9 +553,9 @@ export const hi: TranslationSchema = {
     noOriginalLanguage: (lang?: string) => `मूल भाषा नहीं चुनी गई ${lang}`,
     noSubtitles: (lang?: string) => `इस भाषा में कोई सबटाइटल नहीं है ${lang}`,
     loadSubtitles: `सबटाइटल लोड हो रहे हैं`,
-    noTranslationSubtitles: 'इस भाषा ${lang} के लिए कोई उपशीर्षक अनुवाद उपलब्ध नहीं है',
-    loadSubtitlesError: 'उपशीर्षक लोड करने में विफल: ${reason}',
-    videoUnavailable: 'वीडियो ${videoId} उपशीर्षक डाउनलोड के लिए अनुपलब्ध है (हो सकता है कि यह निजी, आयु-प्रतिबंधित, हटा दिया गया हो, या आपके क्षेत्र में अवरुद्ध हो)।',
+    noTranslationSubtitles: (lang?: string) => `इस भाषा ${lang} के लिए कोई उपशीर्षक अनुवाद उपलब्ध नहीं है`,
+    loadSubtitlesError: (reason?: string) => `उपशीर्षक लोड करने में विफल: ${reason}`,
+    videoUnavailable: (videoId?: string) => `वीडियो ${videoId} उपशीर्षक डाउनलोड के लिए अनुपलब्ध है (हो सकता है कि यह निजी, आयु-प्रतिबंधित, हटा दिया गया हो, या आपके क्षेत्र में अवरुद्ध हो)।`,
     processing_subtitles: 'उपशीर्षक संसाधित किए जा रहे हैं',
     customTranslate: 'अपना अनुवाद',
     goToVideo: 'वीडियो पर जाएं',
@@ -569,8 +570,9 @@ export const hi: TranslationSchema = {
     loadSubtitlesFailed: 'उपशीर्षक लोड नहीं हो सके',
     offlineTranslateA11y: 'उपशीर्षक अनुवाद',
     offlineTranslateClear: 'इस वीडियो के सभी उपशीर्षक अनुवाद सभी इंजनों के लिए डेटाबेस से हटा दिए जाएँगे। इसे पूर्ववत नहीं किया जा सकता।',
-    offlineTranslateNote: 'स्वचालित अनुवाद उपलब्ध होने तक अस्थायी रूप से ऑफ़लाइन अनुवादक चालू कर रहा हूँ।'
-  },
+    offlineTranslateNote: 'स्वचालित अनुवाद उपलब्ध होने तक अस्थायी रूप से ऑफ़लाइन अनुवादक चालू कर रहा हूँ।',
+      phrase: 'वाक्यांश'
+},
   swipeUndo: {
     noLanguageSelected: 'कोई भाषा चयनित नहीं है',
     undone: 'रद्द किया गया',
@@ -3693,7 +3695,16 @@ export const hi: TranslationSchema = {
     afterHintClose: '✕ बंद करें',
     afterHintStudy: '‹ सीखें',
     afterHintKnow: 'जानता हूँ ›',
-    afterHintA11y: (option) => `संकेत के बाद: ${option}`
+    afterHintA11y: (option) => `संकेत के बाद: ${option}`,
+    triggerLabel: 'कब दिखाएं',
+    afterOpenLabel: 'खुलने के बाद',
+    triggerWord: 'शब्द',
+    triggerSegment: 'खंड',
+    triggerPage: 'पेज',
+    afterNothing: 'कुछ नहीं',
+    afterSegment: 'खंड',
+    afterPage: 'पेज',
+    tutorTitle: (title) => `ट्यूटर: ${title}`
   },
   reviewCard: {
     title: 'आपकी समीक्षा Slova को बढ़ने में मदद करती है',
@@ -3730,5 +3741,8 @@ export const hi: TranslationSchema = {
     sizeUnknown: 'आकार अभी पता नहीं है, इसलिए प्रतिशत नहीं है।',
     percentReal: 'प्रतिशत असली है और हर 2 सेकंड में अपडेट होता है।',
     showExplanationA11y: 'व्याख्या दिखाएँ'
-  }
+  },
+    subtitles: {
+        noSubtitles: 'कोई उपशीर्षक नहीं'
+    }
 }

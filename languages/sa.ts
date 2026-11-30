@@ -3687,7 +3687,16 @@ export const sa: TranslationSchema = {
     afterHintClose: '✕ समीपे',
     afterHintStudy: '‹ सीखो',
     afterHintKnow: 'अहं जानामि',
-    afterHintA11y: (option) => `इन्द्रियाणां पश्चात् ${option}`
+    afterHintA11y: (option) => `इन्द्रियाणां पश्चात् ${option}`,
+    triggerLabel: 'कदा दर्शयेत्',
+    afterOpenLabel: 'उद्घाटनानन्तरम्',
+    triggerWord: 'शब्दः',
+    triggerSegment: 'खण्डः',
+    triggerPage: 'पृष्ठम्',
+    afterNothing: 'किमपि न',
+    afterSegment: 'खण्डः',
+    afterPage: 'पृष्ठम्',
+    tutorTitle: (title) => `मार्गदर्शिका: ${title}`
   },
   reviewCard: {
     title: 'भवतः समीक्षणेन Slova वृद्धिः भवति',

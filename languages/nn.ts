@@ -3687,7 +3687,16 @@ export const nn: TranslationSchema = {
     afterHintClose: '✕ Steng',
     afterHintStudy: 'Lær meir',
     afterHintKnow: 'Eg veit',
-    afterHintA11y: (option) => `Etter hint: ${option}`
+    afterHintA11y: (option) => `Etter hint: ${option}`,
+    triggerLabel: 'Når vise',
+    afterOpenLabel: 'Etter opning',
+    triggerWord: 'Ord',
+    triggerSegment: 'Segment',
+    triggerPage: 'Side',
+    afterNothing: 'Ingenting',
+    afterSegment: 'Segment',
+    afterPage: 'Side',
+    tutorTitle: (title) => `Rettleiing: ${title}`
   },
   reviewCard: {
     title: 'Gjennomgåinga di hjelper Slova til å vekse',

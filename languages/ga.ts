@@ -3687,7 +3687,16 @@ export const ga: TranslationSchema = {
     afterHintClose: '✕ Dún',
     afterHintStudy: '‹ Foghlaim',
     afterHintKnow: 'Tá a fhios agam ›',
-    afterHintA11y: (option) => `Tar éis na hint: ${option}`
+    afterHintA11y: (option) => `Tar éis na hint: ${option}`,
+    triggerLabel: 'Cathain a thaispeáint',
+    afterOpenLabel: 'Tar éis oscailt',
+    triggerWord: 'Focal',
+    triggerSegment: 'Deighleog',
+    triggerPage: 'Leathanach',
+    afterNothing: 'Faic',
+    afterSegment: 'Deighleog',
+    afterPage: 'Leathanach',
+    tutorTitle: (title) => `Teagasc: ${title}`
   },
   reviewCard: {
     title: 'Cuidíonn do athbhreithniú le Slova fás',

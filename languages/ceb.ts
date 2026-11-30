@@ -3687,7 +3687,16 @@ export const ceb: TranslationSchema = {
     afterHintClose: '✕ Hapit',
     afterHintStudy: '‹ Pagkat-on',
     afterHintKnow: 'Ako nasayod ›',
-    afterHintA11y: (option) => `Human sa timailhan: ${option}`
+    afterHintA11y: (option) => `Human sa timailhan: ${option}`,
+    triggerLabel: 'Kanus-a ipakita',
+    afterOpenLabel: 'Human maablihi',
+    triggerWord: 'Pulong',
+    triggerSegment: 'Segment',
+    triggerPage: 'Panid',
+    afterNothing: 'Wala',
+    afterSegment: 'Segment',
+    afterPage: 'Panid',
+    tutorTitle: (title) => `Tutorial: ${title}`
   },
   reviewCard: {
     title: 'Ang imong pagribyu makatabang sa Slova sa pag-uswag',

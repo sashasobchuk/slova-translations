@@ -3687,7 +3687,16 @@ export const ug: TranslationSchema = {
     afterHintClose: '✕ يېپىلدى',
     afterHintStudy: 'ئۆگىنىۋېلىڭ',
     afterHintKnow: 'بىلىمەن ›',
-    afterHintA11y: (option) => `ئىزاھاتتىن كېيىن: ${option}`
+    afterHintA11y: (option) => `ئىزاھاتتىن كېيىن: ${option}`,
+    triggerLabel: 'قاچان كۆرسىتىدۇ',
+    afterOpenLabel: 'ئاچقاندىن كېيىن',
+    triggerWord: 'سۆز',
+    triggerSegment: 'بۆلەك',
+    triggerPage: 'بەت',
+    afterNothing: 'ھېچنېمە',
+    afterSegment: 'بۆلەك',
+    afterPage: 'بەت',
+    tutorTitle: (title) => `قوللانما: ${title}`
   },
   reviewCard: {
     title: 'سىزنىڭ ئوبزورىڭىز Slova نىڭ ئۆسۈپ يېتىلىشىگە ياردەم بېرىدۇ',
