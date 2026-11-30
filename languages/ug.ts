@@ -492,7 +492,8 @@ export const ug: TranslationSchema = {
     showOriginal: 'ئەسلى نۇسخىسىنى كۆرسەت (— نىڭ ماتېرىياللىرى ئېچىلمىدى)',
     blurOriginal: 'ئەسلى قىسمىنى يۇمىلاق قىلىڭ (كۆرۈش ئۈچۈن چېكىڭ)',
     interactiveTranslation: 'ئارىلىشىشچان تەرجىمە (ئىشلەش ئۈنۈمىنى تۆۋەنلىتىدۇ)',
-    blurTranslation: 'بۆلەكنىڭ تەرجىمىسىنى يۇمىلاقلا (كۆرۈش ئۈچۈن چېكىڭ)'
+    blurTranslation: 'بۆلەكنىڭ تەرجىمىسىنى يۇمىلاقلا (كۆرۈش ئۈچۈن چېكىڭ)',
+    showIntermediateResult: 'ئارىلىق نەتىجىنى كۆرسەت'
   },
   protectedLayout: {
     profile: 'ئۆي',

@@ -493,7 +493,8 @@ export const ha: TranslationSchema = {
     showOriginal: 'Nuna asali (an kashe — ba a loda rubutun bidiyo)',
     blurOriginal: 'Rufe asalin sashe (taɓa — buɗe)',
     interactiveTranslation: 'Fassara mai hulɗa (tana rage aiki)',
-    blurTranslation: 'Rufe fassarar sashe (taɓa — buɗe)'
+    blurTranslation: 'Rufe fassarar sashe (taɓa — buɗe)',
+    showIntermediateResult: 'Nuna sakamakon tsaka-tsaki'
   },
   protectedLayout: {
     profile: 'Gida',

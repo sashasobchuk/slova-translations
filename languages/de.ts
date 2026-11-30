@@ -495,7 +495,8 @@ export const de: TranslationSchema = {
     showOriginal: 'Original anzeigen (aus — Untertitel werden nicht geladen)',
     blurOriginal: 'Segment-Original verwischen (Tippen — aufdecken)',
     interactiveTranslation: 'Interaktive Übersetzung (verringert die Leistung)',
-    blurTranslation: 'Segment-Übersetzung verwischen (Tippen — aufdecken)'
+    blurTranslation: 'Segment-Übersetzung verwischen (Tippen — aufdecken)',
+    showIntermediateResult: 'Zwischenergebnis anzeigen'
   },
 
   protectedLayout: {

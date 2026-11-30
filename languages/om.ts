@@ -492,7 +492,8 @@ export const om: TranslationSchema = {
     showOriginal: 'Show original (off — subtitles are not loaded)',
     blurOriginal: 'Kutaa duraa dukkanaa\'i (mul\'isuuf tuqa\'i)',
     interactiveTranslation: 'Hiikkaan Interactive (hojii bu\'a qabeessummaa hir\'isa)',
-    blurTranslation: 'Hiikkaan kutaalee hin mul\'atu (mul\'isuuf tuqa\'i)'
+    blurTranslation: 'Hiikkaan kutaalee hin mul\'atu (mul\'isuuf tuqa\'i)',
+    showIntermediateResult: 'Bu\'aa giddu-galeessaa agarsiisi'
   },
   protectedLayout: {
     profile: 'Manatti',

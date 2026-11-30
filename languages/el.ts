@@ -492,7 +492,8 @@ export const el: TranslationSchema = {
     showOriginal: 'Δείξτε πρωτότυπο (εκτός — υπότιτλοι δεν φορτώνονται)',
     blurOriginal: 'Σβήσε το αρχικό τμήμα (πατήστε για να αποκαλύψει)',
     interactiveTranslation: 'Διαδραστική μετάφραση (μειώνει την απόδοση)',
-    blurTranslation: 'Θολώστε τη μετάφραση του τμήματος (πατήστε για να αποκαλύψει)'
+    blurTranslation: 'Θολώστε τη μετάφραση του τμήματος (πατήστε για να αποκαλύψει)',
+    showIntermediateResult: 'Εμφάνιση ενδιάμεσου αποτελέσματος'
   },
   protectedLayout: {
     profile: 'Αρχική',

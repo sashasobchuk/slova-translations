@@ -492,7 +492,8 @@ export const ca: TranslationSchema = {
     showOriginal: 'Mostrar original (els subtítols de — no estan carregats)',
     blurOriginal: 'Esborrar el segment original (toqueu per revelar)',
     interactiveTranslation: 'Traducció interactiva (redueix el rendiment)',
-    blurTranslation: 'Esborrar la traducció del segment (toqueu per revelar)'
+    blurTranslation: 'Esborrar la traducció del segment (toqueu per revelar)',
+    showIntermediateResult: 'Mostra el resultat intermedi'
   },
   protectedLayout: {
     profile: 'Inici',

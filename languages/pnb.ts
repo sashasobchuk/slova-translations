@@ -493,7 +493,8 @@ export const pnb: TranslationSchema = {
     showOriginal: 'اصل دکھاؤ (بند — سب ٹائٹل لوڈ نہیں ہوندے)',
     blurOriginal: 'حصے دا اصل دھندلا کرو (ٹیپ کرو — کھولو)',
     interactiveTranslation: 'انٹرایکٹو ترجمہ (کارکردگی گھٹاندا اے)',
-    blurTranslation: 'حصے دا ترجمہ دھندلا کرو (ٹیپ کرو — کھولو)'
+    blurTranslation: 'حصے دا ترجمہ دھندلا کرو (ٹیپ کرو — کھولو)',
+    showIntermediateResult: 'درمیانی نتیجہ وکھاؤ'
   },
   protectedLayout: {
     profile: 'گھر',

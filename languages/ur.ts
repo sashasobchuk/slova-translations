@@ -492,7 +492,8 @@ export const ur: TranslationSchema = {
     showOriginal: 'اصل دکھائیں (آف — سب ٹائٹلز لوڈ نہیں ہیں)',
     blurOriginal: 'اصل سیگمنٹ کو دھندلا کریں (ظاہر کرنے کے لئے تھپتھپائیں)',
     interactiveTranslation: 'انٹرایکٹو ترجمہ (کارکردگی کو کم کرتا ہے)',
-    blurTranslation: 'سیگمنٹ ترجمہ دھندلا (ظاہر کرنے کے لئے ٹیپ کریں)'
+    blurTranslation: 'سیگمنٹ ترجمہ دھندلا (ظاہر کرنے کے لئے ٹیپ کریں)',
+    showIntermediateResult: 'درمیانی نتیجہ دکھائیں'
   },
   protectedLayout: {
     profile: 'ہوم',

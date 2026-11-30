@@ -493,7 +493,8 @@ export const he: TranslationSchema = {
     showOriginal: 'הצגת המקור (כבוי — הכתוביות לא נטענות)',
     blurOriginal: 'טשטוש מקור הקטע (הקשה — חשיפה)',
     interactiveTranslation: 'תרגום אינטראקטיבי (מפחית ביצועים)',
-    blurTranslation: 'טשטוש תרגום הקטע (הקשה — חשיפה)'
+    blurTranslation: 'טשטוש תרגום הקטע (הקשה — חשיפה)',
+    showIntermediateResult: 'הצג תוצאה ביניים'
   },
   protectedLayout: {
     profile: 'דף הבית',

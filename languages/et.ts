@@ -492,7 +492,8 @@ export const et: TranslationSchema = {
     showOriginal: 'Näita originaali (välja — subtiitrid ei ole laaditud)',
     blurOriginal: 'Pealkirjeldus:',
     interactiveTranslation: 'Interaktiivne tõlge (vähendab jõudlust)',
-    blurTranslation: 'Segmentide tõlge hägus (puudutage, et avastada)'
+    blurTranslation: 'Segmentide tõlge hägus (puudutage, et avastada)',
+    showIntermediateResult: 'Näita vahetulemust'
   },
   protectedLayout: {
     profile: 'Avaleht',

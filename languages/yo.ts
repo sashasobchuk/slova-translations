@@ -493,7 +493,8 @@ export const yo: TranslationSchema = {
     showOriginal: 'Fi ẹ̀dà àkọ́kọ́ hàn (a pa — àkọlé kò ní wọlé)',
     blurOriginal: 'Mú ẹ̀dà àkọ́kọ́ apá di bàìbàì (tẹ̀ — fi hàn)',
     interactiveTranslation: 'Ìtumọ̀ onírànṣọ̀rọ̀ (ń dín iṣẹ́ kù)',
-    blurTranslation: 'Mú ìtumọ̀ apá di bàìbàì (tẹ̀ — fi hàn)'
+    blurTranslation: 'Mú ìtumọ̀ apá di bàìbàì (tẹ̀ — fi hàn)',
+    showIntermediateResult: 'Fi abajade agbedemeji han'
   },
   protectedLayout: {
     profile: 'Ilé',

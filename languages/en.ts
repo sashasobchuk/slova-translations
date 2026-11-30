@@ -503,7 +503,8 @@ export const en: TranslationSchema = {
     showOriginal: 'Show original (off — subtitles are not loaded)',
     blurOriginal: 'Blur the segment original (tap to reveal)',
     interactiveTranslation: 'Interactive translation (reduces performance)',
-    blurTranslation: 'Blur the segment translation (tap to reveal)'
+    blurTranslation: 'Blur the segment translation (tap to reveal)',
+    showIntermediateResult: 'Show intermediate result'
   },
   protectedLayout: {
     profile: 'Home',

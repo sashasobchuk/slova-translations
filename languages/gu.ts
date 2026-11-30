@@ -492,7 +492,8 @@ export const gu: TranslationSchema = {
     showOriginal: 'મૂળ બતાવો (બંધ — ઉપશીર્ષકો લોડ નથી)',
     blurOriginal: 'મૂળ સેગમેન્ટને અસ્પષ્ટ કરો (જાહેર કરવા માટે ટેપ કરો)',
     interactiveTranslation: 'ઇન્ટરેક્ટિવ અનુવાદ (પ્રભાવ ઘટાડે છે)',
-    blurTranslation: 'સેગમેન્ટ અનુવાદને અસ્પષ્ટ કરો (જાહેર કરવા માટે ટૅપ કરો)'
+    blurTranslation: 'સેગમેન્ટ અનુવાદને અસ્પષ્ટ કરો (જાહેર કરવા માટે ટૅપ કરો)',
+    showIntermediateResult: 'મધ્યવર્તી પરિણામ બતાવો'
   },
   protectedLayout: {
     profile: 'ઘર',

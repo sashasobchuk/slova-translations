@@ -492,7 +492,8 @@ export const sn: TranslationSchema = {
     showOriginal: 'Ratidza chepakutanga (yakadzimwa — zvinyorwa zvidiki hazvina kuiswa)',
     blurOriginal: 'Ita kuti chikamu chepakutanga chive chisina kujeka (tinya kuti uratidze)',
     interactiveTranslation: 'Shanduro yekudyidzana (inoderedza kuita)',
-    blurTranslation: 'Bvisa shanduro yechikamu (tinya kuti uratidze)'
+    blurTranslation: 'Bvisa shanduro yechikamu (tinya kuti uratidze)',
+    showIntermediateResult: 'Ratidza mhedzisiro yepakati'
   },
   protectedLayout: {
     profile: 'Musha',

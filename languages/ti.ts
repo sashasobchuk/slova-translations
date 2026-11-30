@@ -492,7 +492,8 @@ export const ti: TranslationSchema = {
     showOriginal: 'ኦሪጅናል ኣርእስቲ ኣርኢ — ንኡስ ኣርእስትታት ኣይሰረዙን)',
     blurOriginal: 'ነቲ መበቆላዊ ክፋል (ምግላጽ ንምጥቃም)',
     interactiveTranslation: 'ኢንተራክቲቭ ትራንስሌሽን (ኣፈጻጽማ የጉድሎ)',
-    blurTranslation: 'ናይ ክፋል ትርጓሜ (ምግላጽ ንምግላጽ ጠውቕ)'
+    blurTranslation: 'ናይ ክፋል ትርጓሜ (ምግላጽ ንምግላጽ ጠውቕ)',
+    showIntermediateResult: 'ማእከላይ ውጽኢት ኣርኢ'
   },
   protectedLayout: {
     profile: 'ገዛ',

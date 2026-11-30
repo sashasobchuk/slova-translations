@@ -492,7 +492,8 @@ export const yue: TranslationSchema = {
     showOriginal: '顯示原創 (已關閉 — 字幕未加載)',
     blurOriginal: '模糊原始段落 (點擊顯示)',
     interactiveTranslation: '互動翻譯 (會降低效能)',
-    blurTranslation: '將段落翻譯變模糊 (點擊顯示)'
+    blurTranslation: '將段落翻譯變模糊 (點擊顯示)',
+    showIntermediateResult: '顯示中間結果'
   },
   protectedLayout: {
     profile: '返屋企',

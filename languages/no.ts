@@ -493,7 +493,8 @@ export const no: TranslationSchema = {
     showOriginal: 'Vis original (av — undertekster lastes ikke)',
     blurOriginal: 'Gjør original av segmentet uskarp (trykk — vis)',
     interactiveTranslation: 'Interaktiv oversettelse (reduserer ytelsen)',
-    blurTranslation: 'Gjør oversettelse av segmentet uskarp (trykk — vis)'
+    blurTranslation: 'Gjør oversettelse av segmentet uskarp (trykk — vis)',
+    showIntermediateResult: 'Vis mellomresultat'
   },
   protectedLayout: {
     profile: 'Hjem',

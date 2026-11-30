@@ -492,7 +492,8 @@ export const af: TranslationSchema = {
     showOriginal: 'Wys oorspronklike (af — onderskrifte is nie gelaai)',
     blurOriginal: 'Vervaag die oorspronklike segment (tik om te openbaar)',
     interactiveTranslation: 'Interaktiewe vertaling (verminder prestasie)',
-    blurTranslation: 'Vervaag die segment vertaling (tik om te openbaar)'
+    blurTranslation: 'Vervaag die segment vertaling (tik om te openbaar)',
+    showIntermediateResult: 'Wys tussenresultaat'
   },
   protectedLayout: {
     profile: 'Tuis',

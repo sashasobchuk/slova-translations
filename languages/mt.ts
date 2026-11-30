@@ -492,7 +492,8 @@ export const mt: TranslationSchema = {
     showOriginal: 'Ara l-oriġinal (subtitli off — mhumiex mgħobbija)',
     blurOriginal: 'Iddgħajjef is-segment oriġinali (tapp biex tiżvela)',
     interactiveTranslation: 'It-traduzzjoni interattiva (tnaqqas il-prestazzjoni)',
-    blurTranslation: 'Tagħmel it-traduzzjoni tas-segment mċajpra (tilgħab biex turiha)'
+    blurTranslation: 'Tagħmel it-traduzzjoni tas-segment mċajpra (tilgħab biex turiha)',
+    showIntermediateResult: 'Uri r-riżultat intermedju'
   },
   protectedLayout: {
     profile: 'Id-dar',

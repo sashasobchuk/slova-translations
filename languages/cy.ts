@@ -492,7 +492,8 @@ export const cy: TranslationSchema = {
     showOriginal: 'Dangos gwreiddiol (nid yw is-deitlau — wedi\'u llwytho)',
     blurOriginal: 'Gwneud y segment gwreiddiol yn ddryslyd (tapio i\'w dangos)',
     interactiveTranslation: 'Mae cyfieithu rhyngweithiol (yn lleihau perfformiad)',
-    blurTranslation: 'Blur y cyfieithiad segment (tapio i ddatgelu)'
+    blurTranslation: 'Blur y cyfieithiad segment (tapio i ddatgelu)',
+    showIntermediateResult: 'Dangos y canlyniad canolradd'
   },
   protectedLayout: {
     profile: 'Cartref',

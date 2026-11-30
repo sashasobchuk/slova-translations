@@ -492,7 +492,8 @@ export const be: TranslationSchema = {
     showOriginal: 'Паказаць арыгінал (за — субтытры не загружаюцца)',
     blurOriginal: 'Размыць першапачатковы сегмент (націсніце, каб адкрыць)',
     interactiveTranslation: 'Інтэрактыўны пераклад (зніжае прадукцыйнасць)',
-    blurTranslation: 'Размыць пераклад сегмента (націсніце, каб адкрыць)'
+    blurTranslation: 'Размыць пераклад сегмента (націсніце, каб адкрыць)',
+    showIntermediateResult: 'Паказваць прамежкавы вынік'
   },
   protectedLayout: {
     profile: 'Дом',

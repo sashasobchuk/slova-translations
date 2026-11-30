@@ -492,7 +492,8 @@ export const sa: TranslationSchema = {
     showOriginal: 'मूलं दर्शयतु (— उपशीर्षकं लोडं न भवति)',
     blurOriginal: 'मूलविभागाः अपां कुरुत (प्रकाशयितुम् टप्)',
     interactiveTranslation: 'अन्तर्क्रियात्मकानुवादः (प्रदर्शनं न्यूनं करोति)',
-    blurTranslation: 'अनुभागानुवादं विरूपयतु (प्रकाशयितुं ट्याप्)'
+    blurTranslation: 'अनुभागानुवादं विरूपयतु (प्रकाशयितुं ट्याप्)',
+    showIntermediateResult: 'मध्यवर्ती फलं दर्शयतु'
   },
   protectedLayout: {
     profile: 'गृहम्',

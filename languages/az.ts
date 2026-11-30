@@ -492,7 +492,8 @@ export const az: TranslationSchema = {
     showOriginal: 'Orijinalı göstər (off — altyazıları yüklənməyib)',
     blurOriginal: 'Orijinal hissəni bulanıqlaşdır (açmaq üçün vurun)',
     interactiveTranslation: 'İnteraktiv tərcümə (performansı azaldır)',
-    blurTranslation: 'Bölmə tərcüməsini bulanıqlaşdır (açmaq üçün vurun)'
+    blurTranslation: 'Bölmə tərcüməsini bulanıqlaşdır (açmaq üçün vurun)',
+    showIntermediateResult: 'Aralıq nəticəni göstər'
   },
   protectedLayout: {
     profile: 'Ev',

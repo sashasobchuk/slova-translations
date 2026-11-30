@@ -492,7 +492,8 @@ export const ny: TranslationSchema = {
     showOriginal: 'Onetsani choyambirira (mawu am\'munsi a — sali olembedwa)',
     blurOriginal: 'Chotsani gawo loyambirira (dinani kuti muulule)',
     interactiveTranslation: 'Kumasulira kophatikizana (kumachepetsa magwiridwe antchito)',
-    blurTranslation: 'Chotsani kumasulira kwa gawo (dinani kuti muulule)'
+    blurTranslation: 'Chotsani kumasulira kwa gawo (dinani kuti muulule)',
+    showIntermediateResult: 'Onetsani zotsatira zapakatikati'
   },
   protectedLayout: {
     profile: 'Kunyumba',

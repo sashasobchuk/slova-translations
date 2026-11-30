@@ -493,7 +493,8 @@ export const jv: TranslationSchema = {
     showOriginal: 'Tuduhake asli (mati — subtitle ora dimuat)',
     blurOriginal: 'Burami asli segmen (tutul — bukak)',
     interactiveTranslation: 'Terjemahan interaktif (nyuda kinerja)',
-    blurTranslation: 'Burami terjemahan segmen (tutul — bukak)'
+    blurTranslation: 'Burami terjemahan segmen (tutul — bukak)',
+    showIntermediateResult: 'Tampilake asil sauntara'
   },
   protectedLayout: {
     profile: 'Omah',

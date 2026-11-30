@@ -492,7 +492,8 @@ export const ka: TranslationSchema = {
     showOriginal: 'აჩვენეთ ორიგინალი (ჩართული — სუბტიტრები არ არის ჩატვირთული)',
     blurOriginal: 'გაფუჭება ორიგინალური სეგმენტისათვის (გასახსნელად დააჭირეთ)',
     interactiveTranslation: 'ინტერაქტიული თარგმანი (შეამცირებს შესრულებას)',
-    blurTranslation: 'სეგმენტის თარგმნის გაფუჭება (გამოჩენისთვის დააჭირეთ)'
+    blurTranslation: 'სეგმენტის თარგმნის გაფუჭება (გამოჩენისთვის დააჭირეთ)',
+    showIntermediateResult: 'შუალედური შედეგის ჩვენება'
   },
   protectedLayout: {
     profile: 'მთავარი',

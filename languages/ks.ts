@@ -492,7 +492,8 @@ export const ks: TranslationSchema = {
     showOriginal: 'اصلی وچھیو (— ذیلی عنوان چھنہ لوڈ آمت کرنہ)',
     blurOriginal: 'اصلی سیگمنٹ چُھ مسخ (ظٲہر کرنہٕ خٲطرٕہ ٹِپ کٔرو)',
     interactiveTranslation: 'انٹرایکٹو ٹرانسلیشن (کارکردگی کم کران)',
-    blurTranslation: 'سیگمنٹ ٹرانسلیشن چُھ بُگل (ظٲہر کرنہٕ خٲطرٕ ٹِپ کٔرو)'
+    blurTranslation: 'سیگمنٹ ٹرانسلیشن چُھ بُگل (ظٲہر کرنہٕ خٲطرٕ ٹِپ کٔرو)',
+    showIntermediateResult: 'درمیٲنی نتیجہ ہَوِو'
   },
   protectedLayout: {
     profile: 'خانہٕ دار',

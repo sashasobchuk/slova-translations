@@ -492,7 +492,8 @@ export const id: TranslationSchema = {
     showOriginal: 'Tampilkan asli (off — subtitle tidak dimuat)',
     blurOriginal: 'Buat segmen asli kabur (tutup untuk menampilkannya)',
     interactiveTranslation: 'Terjemahan interaktif (mengurangi kinerja)',
-    blurTranslation: 'Buat terjemahan segmen kabur (tutup untuk menampilkannya)'
+    blurTranslation: 'Buat terjemahan segmen kabur (tutup untuk menampilkannya)',
+    showIntermediateResult: 'Tampilkan hasil sementara'
   },
   protectedLayout: {
     profile: 'Beranda',

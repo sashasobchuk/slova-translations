@@ -492,7 +492,8 @@ export const uz: TranslationSchema = {
     showOriginal: 'Asl nusxasini koʻrsatish (— subtitrlar yuklanmagan)',
     blurOriginal: 'Asl segmentni oʻchirish (oʻchirish uchun bosing)',
     interactiveTranslation: 'Interaktiv tarjima (ish faoliyatini pasaytiradi)',
-    blurTranslation: 'Segment tarjimasini koʻrsatish (koʻrsatish uchun bosing)'
+    blurTranslation: 'Segment tarjimasini koʻrsatish (koʻrsatish uchun bosing)',
+    showIntermediateResult: 'Oraliq natijani ko‘rsatish'
   },
   protectedLayout: {
     profile: 'Uyga',

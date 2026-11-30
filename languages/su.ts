@@ -492,7 +492,8 @@ export const su: TranslationSchema = {
     showOriginal: 'Témbongkeun aslina (ditumpurkeun — subjudul teu dimuat)',
     blurOriginal: 'Jieun bagéan aslina kabur (ketok pikeun mintonkeunana)',
     interactiveTranslation: 'Interaktif panarjamahan (ngurangan kinerja)',
-    blurTranslation: 'Jieun tarjamahan segmen kabur (ketok pikeun mintonkeun eta)'
+    blurTranslation: 'Jieun tarjamahan segmen kabur (ketok pikeun mintonkeun eta)',
+    showIntermediateResult: 'Témbongkeun hasil samentara'
   },
   protectedLayout: {
     profile: 'Imah',

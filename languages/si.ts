@@ -492,7 +492,8 @@ export const si: TranslationSchema = {
     showOriginal: 'මුල් පිටපත පෙන්වන්න (නිෂ්ක් රීය — උපසිරැසි පටවා නැත)',
     blurOriginal: 'මුල් කොටස අඳුරු කරන්න (පෙන්වන්න තට්ටු කරන්න)',
     interactiveTranslation: 'අන්තර් ක් රියාකාරී පරිවර්තනය (කාර්ය සාධනය අඩු කරයි)',
-    blurTranslation: 'කොටස් පරිවර්තනය අඳුරු කරන්න (පෙන්වන්න තට්ටු කරන්න)'
+    blurTranslation: 'කොටස් පරිවර්තනය අඳුරු කරන්න (පෙන්වන්න තට්ටු කරන්න)',
+    showIntermediateResult: 'අතරමැදි ප්‍රතිඵලය පෙන්වන්න'
   },
   protectedLayout: {
     profile: 'නිවස',

@@ -500,7 +500,8 @@ export const fil: TranslationSchema = {
     showOriginal: 'Ipakita ang orihinal (naka-off — hindi nilo-load ang mga subtitle)',
     blurOriginal: 'I-blur ang orihinal ng segment (i-tap para ipakita)',
     interactiveTranslation: 'Interactive na salin (nagpapabagal ng performance)',
-    blurTranslation: 'I-blur ang salin ng segment (i-tap para ipakita)'
+    blurTranslation: 'I-blur ang salin ng segment (i-tap para ipakita)',
+    showIntermediateResult: 'Ipakita ang pansamantalang resulta'
   },
 
   protectedLayout: {

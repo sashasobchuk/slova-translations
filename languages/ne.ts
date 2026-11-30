@@ -492,7 +492,8 @@ export const ne: TranslationSchema = {
     showOriginal: 'मूल देखाउनुहोस् (अफ — उपशीर्षक लोड छैन)',
     blurOriginal: 'मूल खण्डलाई धुँधली बनाउनुहोस् (खुलाउनको लागि ट्याप गर्नुहोस्)',
     interactiveTranslation: 'अन्तर्क्रियात्मक अनुवाद (प्रदर्शन घटाउँछ)',
-    blurTranslation: 'अनुभाग अनुवाद धुंधला (खुलाउनको लागि ट्याप गर्नुहोस्)'
+    blurTranslation: 'अनुभाग अनुवाद धुंधला (खुलाउनको लागि ट्याप गर्नुहोस्)',
+    showIntermediateResult: 'मध्यवर्ती नतिजा देखाउनुहोस्'
   },
   protectedLayout: {
     profile: 'घर',

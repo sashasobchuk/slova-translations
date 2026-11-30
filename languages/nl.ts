@@ -500,7 +500,8 @@ export const nl: TranslationSchema = {
     showOriginal: 'Origineel tonen (uit — ondertitels worden niet geladen)',
     blurOriginal: 'Origineel van segment vervagen (tik — onthullen)',
     interactiveTranslation: 'Interactieve vertaling (verlaagt de prestaties)',
-    blurTranslation: 'Vertaling van segment vervagen (tik — onthullen)'
+    blurTranslation: 'Vertaling van segment vervagen (tik — onthullen)',
+    showIntermediateResult: 'Tussenresultaat tonen'
   },
 
   protectedLayout: {

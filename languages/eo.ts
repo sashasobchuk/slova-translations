@@ -492,7 +492,8 @@ export const eo: TranslationSchema = {
     showOriginal: 'Montru originalon (malŝaltita — subtekstoj ne estas ŝarĝitaj)',
     blurOriginal: 'Malprecizigu la originalan parton (tuŝu por malkaŝi)',
     interactiveTranslation: 'Interaga tradukado (redukas efikecon)',
-    blurTranslation: 'Malprecizigu la tradukon de la segmento (tuŝu por malkaŝi)'
+    blurTranslation: 'Malprecizigu la tradukon de la segmento (tuŝu por malkaŝi)',
+    showIntermediateResult: 'Montri meznivelan rezulton'
   },
   protectedLayout: {
     profile: 'Hejme',

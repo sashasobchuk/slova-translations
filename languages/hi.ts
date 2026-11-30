@@ -499,7 +499,8 @@ export const hi: TranslationSchema = {
     showOriginal: 'मूल दिखाएँ (बंद — सबटाइटल लोड नहीं होंगे)',
     blurOriginal: 'खंड के मूल को धुंधला करें (टैप — खोलें)',
     interactiveTranslation: 'इंटरैक्टिव अनुवाद (प्रदर्शन घटाता है)',
-    blurTranslation: 'खंड के अनुवाद को धुंधला करें (टैप — खोलें)'
+    blurTranslation: 'खंड के अनुवाद को धुंधला करें (टैप — खोलें)',
+    showIntermediateResult: 'मध्यवर्ती परिणाम दिखाएँ'
   },
   protectedLayout: {
     profile: 'होम',

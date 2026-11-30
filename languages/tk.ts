@@ -492,7 +492,8 @@ export const tk: TranslationSchema = {
     showOriginal: 'Aslyny görkez — sözbaşy ýüklenilmedi',
     blurOriginal: 'Asly nyşany çaşyr (açmak üçin itekläň)',
     interactiveTranslation: 'Interaktiv terjime (işlemegini azaltýar)',
-    blurTranslation: 'Segmentleriň terjimesini körle (köşürmek üçin itekläň)'
+    blurTranslation: 'Segmentleriň terjimesini körle (köşürmek üçin itekläň)',
+    showIntermediateResult: 'Aralyk netijäni görkez'
   },
   protectedLayout: {
     profile: 'Öý',

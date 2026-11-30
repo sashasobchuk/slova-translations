@@ -492,7 +492,8 @@ export const is: TranslationSchema = {
     showOriginal: 'Sýna upprunalega (af — textar eru ekki hlaðnir)',
     blurOriginal: 'Óljós upphaflega hluti (smelltu til að sýna)',
     interactiveTranslation: 'Samvirk þýðing (dregur úr árangri)',
-    blurTranslation: 'Gerðu þýðingu hluta óskýr (smelltu á til að sýna það)'
+    blurTranslation: 'Gerðu þýðingu hluta óskýr (smelltu á til að sýna það)',
+    showIntermediateResult: 'Sýna millistigsniðurstöðu'
   },
   protectedLayout: {
     profile: 'Heimilið',

@@ -492,7 +492,8 @@ export const as: TranslationSchema = {
     showOriginal: 'মূল প্ৰদৰ্শন কৰক (বন্ধ — উপশীৰ্ষকসমূহ লোড কৰা হোৱা নাই)',
     blurOriginal: 'মূল খণ্ডটো অস্পষ্ট কৰক (উন্মোচন কৰিবলৈ টেপ কৰক)',
     interactiveTranslation: 'পাৰস্পৰিক অনুবাদ (প্ৰদৰ্শন হ্ৰাস কৰে)',
-    blurTranslation: 'খণ্ড অনুবাদক অস্পষ্ট কৰক (উন্মোচন কৰিবলৈ টেপ কৰক)'
+    blurTranslation: 'খণ্ড অনুবাদক অস্পষ্ট কৰক (উন্মোচন কৰিবলৈ টেপ কৰক)',
+    showIntermediateResult: 'মধ্যৱৰ্তী ফলাফল দেখুৱাওক'
   },
   protectedLayout: {
     profile: 'ঘৰ',

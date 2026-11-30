@@ -492,7 +492,8 @@ export const fo: TranslationSchema = {
     showOriginal: 'Vís originalin (off — undirtekstir eru ikki løddir)',
     blurOriginal: 'Tykkið fyri at avdúka upprunaliga partin',
     interactiveTranslation: 'Interaktiv týðing (minkar um virksemið)',
-    blurTranslation: 'Tykkið fyri at avdúka'
+    blurTranslation: 'Tykkið fyri at avdúka',
+    showIntermediateResult: 'Vís millumúrslit'
   },
   protectedLayout: {
     profile: 'Heimið',

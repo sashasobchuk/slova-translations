@@ -492,7 +492,8 @@ export const nn: TranslationSchema = {
     showOriginal: 'Vis originalen (off — undertekstar er ikkje lasta)',
     blurOriginal: 'Få det originale segmentet til å verta uskarpt (trekk for å visa det)',
     interactiveTranslation: 'Interaktive omsetjingar (reduserer ytelse)',
-    blurTranslation: 'La segmentet verta uskarpt (trekk for å visa det)'
+    blurTranslation: 'La segmentet verta uskarpt (trekk for å visa det)',
+    showIntermediateResult: 'Vis mellomresultat'
   },
   protectedLayout: {
     profile: 'Hjem',

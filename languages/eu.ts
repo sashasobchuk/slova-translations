@@ -492,7 +492,8 @@ export const eu: TranslationSchema = {
     showOriginal: 'Erakutsi jatorrizkoa (— azpitituluak ez daude kargatuta)',
     blurOriginal: 'Mugitu jatorrizko sekuentzia',
     interactiveTranslation: 'Itzulpen interaktiboa (errendimendua murrizten du)',
-    blurTranslation: 'Segmentuaren itzulpena lauso bihurtzea (sakatu erakusteko)'
+    blurTranslation: 'Segmentuaren itzulpena lauso bihurtzea (sakatu erakusteko)',
+    showIntermediateResult: 'Erakutsi tarteko emaitza'
   },
   protectedLayout: {
     profile: 'Nire etxea',

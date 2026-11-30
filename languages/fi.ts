@@ -492,7 +492,8 @@ export const fi: TranslationSchema = {
     showOriginal: 'Näytä alkuperäinen (poikki — tekstitys ei ole ladattu)',
     blurOriginal: 'Häpäise alkuperäinen segmentti (painattaa paljastaa)',
     interactiveTranslation: 'Interaktiivinen käännös (heikentää suorituskykyä)',
-    blurTranslation: 'Häpäise segmentin käännös (paina paljastaaksesi)'
+    blurTranslation: 'Häpäise segmentin käännös (paina paljastaaksesi)',
+    showIntermediateResult: 'Näytä välitulos'
   },
   protectedLayout: {
     profile: 'Etusivu',

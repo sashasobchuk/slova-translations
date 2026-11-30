@@ -492,7 +492,8 @@ export const sd: TranslationSchema = {
     showOriginal: 'اصل ڏيکاريو (بند ٿيل — ذيلي عنوان لوڊ نه ڪيا ويا آهن)',
     blurOriginal: 'اصل ٽڪرو ڌنڌلو ڪريو (ان کي ڏيکارڻ لاءِ ٽيپ ڪريو)',
     interactiveTranslation: 'انٽرايڪٽو ترجمو (ڪارڪردگي گھٽائي ٿو)',
-    blurTranslation: 'ڀاڱي جي ترجمي کي غائب ڪريو (ظاھر ڪرڻ لاءِ ٽيپ ڪريو)'
+    blurTranslation: 'ڀاڱي جي ترجمي کي غائب ڪريو (ظاھر ڪرڻ لاءِ ٽيپ ڪريو)',
+    showIntermediateResult: 'وچولو نتيجو ڏيکاريو'
   },
   protectedLayout: {
     profile: 'گهر',

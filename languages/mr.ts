@@ -497,7 +497,8 @@ export const mr: TranslationSchema = {
     showOriginal: 'मूळ दाखवा (बंद — सबटायटल्स लोड होत नाहीत)',
     blurOriginal: 'विभागाचे मूळ अस्पष्ट करा (टॅप करा — उघडा)',
     interactiveTranslation: 'संवादी भाषांतर (कार्यक्षमता कमी होते)',
-    blurTranslation: 'विभागाचे भाषांतर अस्पष्ट करा (टॅप करा — उघडा)'
+    blurTranslation: 'विभागाचे भाषांतर अस्पष्ट करा (टॅप करा — उघडा)',
+    showIntermediateResult: 'मध्यवर्ती निकाल दाखवा'
   },
 
   protectedLayout: {

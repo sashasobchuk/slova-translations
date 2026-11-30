@@ -493,7 +493,8 @@ export const sv: TranslationSchema = {
     showOriginal: 'Visa original (avstängt — undertexter laddas inte)',
     blurOriginal: 'Sudda ut segmentets original (tryck — visa)',
     interactiveTranslation: 'Interaktiv översättning (sänker prestandan)',
-    blurTranslation: 'Sudda ut segmentets översättning (tryck — visa)'
+    blurTranslation: 'Sudda ut segmentets översättning (tryck — visa)',
+    showIntermediateResult: 'Visa mellanresultat'
   },
   protectedLayout: {
     profile: 'Hem',

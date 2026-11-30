@@ -492,7 +492,8 @@ export const pa: TranslationSchema = {
     showOriginal: 'ਮੂਲ ਦਿਖਾਓ (ਬੰਦ — ਉਪਸਿਰਲੇਖ ਲੋਡ ਨਹੀਂ ਹਨ)',
     blurOriginal: 'ਮੂਲ ਭਾਗ ਨੂੰ ਧੁੰਦਲਾ ਕਰੋ (ਖੋਲ੍ਹਣ ਲਈ ਟੈਪ ਕਰੋ)',
     interactiveTranslation: 'ਇੰਟਰਐਕਟਿਵ ਅਨੁਵਾਦ (ਪ੍ਰਦਰਸ਼ਨ ਨੂੰ ਘਟਾਉਂਦਾ ਹੈ)',
-    blurTranslation: 'ਭਾਗ ਅਨੁਵਾਦ ਨੂੰ ਧੁੰਦਲਾ ਕਰੋ (ਖੋਲ੍ਹਣ ਲਈ ਟੈਪ ਕਰੋ)'
+    blurTranslation: 'ਭਾਗ ਅਨੁਵਾਦ ਨੂੰ ਧੁੰਦਲਾ ਕਰੋ (ਖੋਲ੍ਹਣ ਲਈ ਟੈਪ ਕਰੋ)',
+    showIntermediateResult: 'ਵਿਚਕਾਰਲਾ ਨਤੀਜਾ ਦਿਖਾਓ'
   },
   protectedLayout: {
     profile: 'ਘਰ',

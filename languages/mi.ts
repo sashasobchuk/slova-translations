@@ -492,7 +492,8 @@ export const mi: TranslationSchema = {
     showOriginal: 'Whakaatu taketake (kore — hauraro e utaina)',
     blurOriginal: 'Whakatikahia te wāhanga taketake (pāwhiri ki te whakaatu)',
     interactiveTranslation: 'Whakamāoritanga pāhekoheko (ka whakaiti i te mahi)',
-    blurTranslation: 'Whakatikahia te whakamaoritanga o te waahanga (paato ki te whakaatu)'
+    blurTranslation: 'Whakatikahia te whakamaoritanga o te waahanga (paato ki te whakaatu)',
+    showIntermediateResult: 'Whakaatu i te hua takawaenga'
   },
   protectedLayout: {
     profile: 'Te kāinga',

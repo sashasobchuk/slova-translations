@@ -492,7 +492,8 @@ export const gl: TranslationSchema = {
     showOriginal: 'Mostrar o orixinal (os subtítulos de — non están cargados)',
     blurOriginal: 'Desfoque o segmento orixinal (toque para revelar)',
     interactiveTranslation: 'Tradución interactiva (reduz o rendemento)',
-    blurTranslation: 'Desdibuxar a tradución do segmento (toque para revelar)'
+    blurTranslation: 'Desdibuxar a tradución do segmento (toque para revelar)',
+    showIntermediateResult: 'Mostrar o resultado intermedio'
   },
   protectedLayout: {
     profile: 'Casa',

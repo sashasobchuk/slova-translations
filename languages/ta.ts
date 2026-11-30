@@ -492,7 +492,8 @@ export const ta: TranslationSchema = {
     showOriginal: 'அசல் காண்பி — வசன வரிகள் ஏற்றப்படவில்லை)',
     blurOriginal: 'அசல் பகுதியை மங்கலாக்கு (வெளிப்படுத்த தட்டவும்)',
     interactiveTranslation: 'ஊடாடும் மொழிபெயர்ப்பு (செயல்திறனைக் குறைக்கிறது)',
-    blurTranslation: 'பிரிவு மொழிபெயர்ப்பு மங்கலாக (வெளிப்படுத்த தட்டவும்)'
+    blurTranslation: 'பிரிவு மொழிபெயர்ப்பு மங்கலாக (வெளிப்படுத்த தட்டவும்)',
+    showIntermediateResult: 'இடைநிலை முடிவைக் காட்டு'
   },
   protectedLayout: {
     profile: 'முகப்பு',

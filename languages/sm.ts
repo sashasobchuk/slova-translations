@@ -492,7 +492,8 @@ export const sm: TranslationSchema = {
     showOriginal: 'Faaali atu le uluai (faalēaogāina — e leʻi utaina le ulutala)',
     blurOriginal: 'Faʻapipiʻi le vaega muamua (paʻi e faʻaalia)',
     interactiveTranslation: 'Faaliliuga fesootai (faaitiitia faatinoga)',
-    blurTranslation: 'Faʻapipiʻi le faʻaliliuga o vaega (paʻi e faʻaalia)'
+    blurTranslation: 'Faʻapipiʻi le faʻaliliuga o vaega (paʻi e faʻaalia)',
+    showIntermediateResult: 'Faʻaali le taunuuga tutotonu'
   },
   protectedLayout: {
     profile: 'Aiga',

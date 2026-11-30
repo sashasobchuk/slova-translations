@@ -493,7 +493,8 @@ export const ro: TranslationSchema = {
     showOriginal: 'Arată originalul (dezactivat — subtitrările nu se încarcă)',
     blurOriginal: 'Estompează originalul segmentului (atinge — dezvăluie)',
     interactiveTranslation: 'Traducere interactivă (scade performanța)',
-    blurTranslation: 'Estompează traducerea segmentului (atinge — dezvăluie)'
+    blurTranslation: 'Estompează traducerea segmentului (atinge — dezvăluie)',
+    showIntermediateResult: 'Afișează rezultatul intermediar'
   },
   protectedLayout: {
     profile: 'Acasă',

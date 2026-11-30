@@ -492,7 +492,8 @@ export const ky: TranslationSchema = {
     showOriginal: 'Түп нусканы көрсөтүү (өчүк — субтитрлер жүктөлгөн эмес)',
     blurOriginal: 'Түпнуска бөлүктү өчүрүү (түшүрүү үчүн басуу)',
     interactiveTranslation: 'Интерактивдүү котормо (ишмердүүлүктү төмөндөтөт)',
-    blurTranslation: 'Сегменттин котормосун өчүрүү (аны көрсөтүү үчүн басуу)'
+    blurTranslation: 'Сегменттин котормосун өчүрүү (аны көрсөтүү үчүн басуу)',
+    showIntermediateResult: 'Ортоңку натыйжаны көрсөтүү'
   },
   protectedLayout: {
     profile: 'Үй',

@@ -492,7 +492,8 @@ export const lb: TranslationSchema = {
     showOriginal: 'Original weisen (off — Ënnertitelen sinn net geladen)',
     blurOriginal: 'Maacht dat ursprénglecht Segment verschwommen (tap fir et ze weisen)',
     interactiveTranslation: 'Interaktiv Iwwersetzung (reduzéiert d\'Leeschtung)',
-    blurTranslation: 'Maacht d\'Segment Iwwersetzung verschwommen (Tap fir et ze weisen)'
+    blurTranslation: 'Maacht d\'Segment Iwwersetzung verschwommen (Tap fir et ze weisen)',
+    showIntermediateResult: 'Zwëschenresultat uweisen'
   },
   protectedLayout: {
     profile: 'Heem',

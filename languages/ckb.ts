@@ -492,7 +492,8 @@ export const ckb: TranslationSchema = {
     showOriginal: 'نیشاندانی ڕەسەن (— ژێرنووس بارنەکراوە)',
     blurOriginal: 'بەشە ڕەسەنەکە بشێوێنە (تێکەڵ بکە بۆ دەرخستن)',
     interactiveTranslation: 'وەرگێڕانی کارپێکراو (کارایی کەم دەکاتەوە)',
-    blurTranslation: 'وەرگێڕانی بەشەکە بلۆکە بکە (تێکەڵ بکە بۆ دەرخستن)'
+    blurTranslation: 'وەرگێڕانی بەشەکە بلۆکە بکە (تێکەڵ بکە بۆ دەرخستن)',
+    showIntermediateResult: 'ئەنجامی ناوەند پیشان بدە'
   },
   protectedLayout: {
     profile: 'ماڵەوە',

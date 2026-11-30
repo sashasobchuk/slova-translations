@@ -492,7 +492,8 @@ export const lv: TranslationSchema = {
     showOriginal: 'Parādīt oriģinālu (ne — subtitri nav uzlādēti)',
     blurOriginal: 'Neskaidrs oriģinālais segments (piestipriniet, lai atklātu)',
     interactiveTranslation: 'Interaktīvs tulkojums (pazemina veiktspēju)',
-    blurTranslation: 'Neskaidrs segmenta tulkojums (piestipriniet, lai atklātu)'
+    blurTranslation: 'Neskaidrs segmenta tulkojums (piestipriniet, lai atklātu)',
+    showIntermediateResult: 'Rādīt starprezultātu'
   },
   protectedLayout: {
     profile: 'Mājoklis',

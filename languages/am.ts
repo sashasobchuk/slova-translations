@@ -500,7 +500,8 @@ export const am: TranslationSchema = {
     showOriginal: 'ዋናውን አሳይ (ጠፍቷል — ንዑስ ጽሑፎች አይጫኑም)',
     blurOriginal: 'የክፍሉን ዋና ጽሑፍ ደብዛዛ አድርግ (ለመግለጥ ንካ)',
     interactiveTranslation: 'በይነተገናኝ ትርጉም (አፈጻጸምን ይቀንሳል)',
-    blurTranslation: 'የክፍሉን ትርጉም ደብዛዛ አድርግ (ለመግለጥ ንካ)'
+    blurTranslation: 'የክፍሉን ትርጉም ደብዛዛ አድርግ (ለመግለጥ ንካ)',
+    showIntermediateResult: 'መካከለኛ ውጤት አሳይ'
   },
 
   protectedLayout: {

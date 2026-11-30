@@ -492,7 +492,8 @@ export const ht: TranslationSchema = {
     showOriginal: 'Montre orijinal la (fè — sous-titres yo pa te chaje)',
     blurOriginal: 'Fè segman orijinal la flou (tape pou montre li)',
     interactiveTranslation: 'Tradiksyon entèaktif (diminye pèfòmans)',
-    blurTranslation: 'Fè tradiksyon segman an flou (tape pou montre li)'
+    blurTranslation: 'Fè tradiksyon segman an flou (tape pou montre li)',
+    showIntermediateResult: 'Montre rezilta entèmedyè a'
   },
   protectedLayout: {
     profile: 'Kay',

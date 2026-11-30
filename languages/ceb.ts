@@ -492,7 +492,8 @@ export const ceb: TranslationSchema = {
     showOriginal: 'Ipakita ang orihinal (off — mga subtitle wala ma-load)',
     blurOriginal: 'I-blur ang orihinal nga segmento (tap aron ipakita)',
     interactiveTranslation: 'Interaktibong paghubad (nagpakunhod sa performance)',
-    blurTranslation: 'I-blur ang segment translation (tap aron ipakita)'
+    blurTranslation: 'I-blur ang segment translation (tap aron ipakita)',
+    showIntermediateResult: 'Ipakita ang tunga-tunga nga resulta'
   },
   protectedLayout: {
     profile: 'Balay',

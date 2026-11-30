@@ -492,7 +492,8 @@ export const bg: TranslationSchema = {
     showOriginal: 'Показване на оригинал (изключени — субтитри не са заредени)',
     blurOriginal: 'Размазване на оригиналния сегмент (натиснете, за да се разкрие)',
     interactiveTranslation: 'Интерактивен превод (намалява производителността)',
-    blurTranslation: 'Размазване на превод на сегмента (натиснете, за да се разкрие)'
+    blurTranslation: 'Размазване на превод на сегмента (натиснете, за да се разкрие)',
+    showIntermediateResult: 'Показване на междинния резултат'
   },
   protectedLayout: {
     profile: 'Начало',

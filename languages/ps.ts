@@ -492,7 +492,8 @@ export const ps: TranslationSchema = {
     showOriginal: 'اصلي ښکاره کړئ (د — فرعي سرلیکونه نه دي پورته شوي)',
     blurOriginal: 'د اصلي برخې پټول (د ښکاره کولو لپاره ټک کړئ)',
     interactiveTranslation: 'متقابل ژباړه (کارکوونکي کموي)',
-    blurTranslation: 'د برخې ژباړه (د څرګندولو لپاره ټایپ کړئ)'
+    blurTranslation: 'د برخې ژباړه (د څرګندولو لپاره ټایپ کړئ)',
+    showIntermediateResult: 'منځنی پایله وښیه'
   },
   protectedLayout: {
     profile: 'کور ته',

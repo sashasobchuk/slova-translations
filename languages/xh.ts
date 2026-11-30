@@ -492,7 +492,8 @@ export const xh: TranslationSchema = {
     showOriginal: 'Bonisa imvelaphi (ukucima — imibhalo engezantsi ayilayiswanga)',
     blurOriginal: 'Fihla icandelo lokuqala (thinta ukuze ubhengeze)',
     interactiveTranslation: 'Ukuguqulela ngokudibeneyo (kunciphisa ukusebenza)',
-    blurTranslation: 'Ukucima ukuguqulelwa kwecandelo (thinta ukuveza)'
+    blurTranslation: 'Ukucima ukuguqulelwa kwecandelo (thinta ukuveza)',
+    showIntermediateResult: 'Bonisa umphumo ophakathi'
   },
   protectedLayout: {
     profile: 'Ikhaya',

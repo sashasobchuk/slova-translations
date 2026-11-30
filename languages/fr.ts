@@ -499,7 +499,8 @@ export const fr: TranslationSchema = {
     showOriginal: 'Afficher l\'original (désactivé — les sous-titres ne se chargent pas)',
     blurOriginal: 'Flouter l\'original du segment (toucher — révéler)',
     interactiveTranslation: 'Traduction interactive (réduit les performances)',
-    blurTranslation: 'Flouter la traduction du segment (toucher — révéler)'
+    blurTranslation: 'Flouter la traduction du segment (toucher — révéler)',
+    showIntermediateResult: 'Afficher le résultat intermédiaire'
   },
   protectedLayout: {
     profile: 'Accueil',

@@ -492,7 +492,8 @@ export const ast: TranslationSchema = {
     showOriginal: 'Espectáculu orixinal (los subtítulos de — nun se cargaron)',
     blurOriginal: 'Enfoque\'l segmentu orixinal (tape pa revelar)',
     interactiveTranslation: 'La traducción interactiva (reduz el rendimientu)',
-    blurTranslation: 'Fai que la traducción del segmentu seya borrosa (tape pa amosala)'
+    blurTranslation: 'Fai que la traducción del segmentu seya borrosa (tape pa amosala)',
+    showIntermediateResult: 'Amosar el resultáu intermedio'
   },
   protectedLayout: {
     profile: 'Na casa',

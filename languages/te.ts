@@ -497,7 +497,8 @@ export const te: TranslationSchema = {
     showOriginal: 'మూలాన్ని చూపించు (ఆఫ్ — ఉపశీర్షికలు లోడ్ కావు)',
     blurOriginal: 'విభాగం మూలాన్ని బ్లర్ చేయి (నొక్కితే — చూపిస్తుంది)',
     interactiveTranslation: 'ఇంటరాక్టివ్ అనువాదం (పనితీరును తగ్గిస్తుంది)',
-    blurTranslation: 'విభాగం అనువాదాన్ని బ్లర్ చేయి (నొక్కితే — చూపిస్తుంది)'
+    blurTranslation: 'విభాగం అనువాదాన్ని బ్లర్ చేయి (నొక్కితే — చూపిస్తుంది)',
+    showIntermediateResult: 'మధ్యంతర ఫలితాన్ని చూపించు'
   },
 
   protectedLayout: {

@@ -492,7 +492,8 @@ export const or: TranslationSchema = {
     showOriginal: 'ମୂଳ ଦେଖାନ୍ତୁ (ଅଫ — ସବଟାଇଟଲ ଲୋଡ ହୋଇନାହିଁ)',
     blurOriginal: 'ମୂଳ ଖଣ୍ଡକୁ ଅସ୍ପଷ୍ଟ କରନ୍ତୁ (ଖୋଲିବା ପାଇଁ ଟ୍ୟାପ୍ କରନ୍ତୁ)',
     interactiveTranslation: 'ଇଣ୍ଟରଆକ୍ଟିଭ୍ ଅନୁବାଦ (କାର୍ଯ୍ୟଦକ୍ଷତା ହ୍ରାସ କରେ)',
-    blurTranslation: 'ଖଣ୍ଡ ଅନୁବାଦକୁ ଅସ୍ପଷ୍ଟ କରନ୍ତୁ (ଖୋଲିବା ପାଇଁ ଟ୍ୟାପ୍ କରନ୍ତୁ)'
+    blurTranslation: 'ଖଣ୍ଡ ଅନୁବାଦକୁ ଅସ୍ପଷ୍ଟ କରନ୍ତୁ (ଖୋଲିବା ପାଇଁ ଟ୍ୟାପ୍ କରନ୍ତୁ)',
+    showIntermediateResult: 'ମଧ୍ୟବର୍ତ୍ତୀ ଫଳାଫଳ ଦେଖାନ୍ତୁ'
   },
   protectedLayout: {
     profile: 'ଘର',

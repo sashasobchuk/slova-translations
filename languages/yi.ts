@@ -492,7 +492,8 @@ export const yi: TranslationSchema = {
     showOriginal: 'ווייַזן אָריגינעל (אויס — סובטיטלעס זענען נישט לאָודיד)',
     blurOriginal: 'בלאָר די אָפּשניט אָריגינעל (טאַפּ צו אַנטדעקן)',
     interactiveTranslation: 'ינטעראַקטיוו איבערזעצונג (ראַדוסאַז פאָרשטעלונג)',
-    blurTranslation: 'בלור די אָפּשניט איבערזעצונג (טאַפּ צו אַנטפּלעקן)'
+    blurTranslation: 'בלור די אָפּשניט איבערזעצונג (טאַפּ צו אַנטפּלעקן)',
+    showIntermediateResult: 'ווײַז דעם צווישן־רעזולטאַט'
   },
   protectedLayout: {
     profile: 'היים',

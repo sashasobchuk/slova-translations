@@ -492,7 +492,8 @@ export const st: TranslationSchema = {
     showOriginal: 'Bontša ea pele (ho tima — li-subtitles ha li laetsoe)',
     blurOriginal: 'Tšoaea karolo ea mantlha (tobetsa ho e senola)',
     interactiveTranslation: 'Phetolelo e kopanetsoeng (e fokotsa tshebetso)',
-    blurTranslation: 'Tšoaea phetolelo ea karolo (tobetsa ho senola)'
+    blurTranslation: 'Tšoaea phetolelo ea karolo (tobetsa ho senola)',
+    showIntermediateResult: 'Bontša sephetho sa bohareng'
   },
   protectedLayout: {
     profile: 'Lehae',

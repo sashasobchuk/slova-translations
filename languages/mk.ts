@@ -492,7 +492,8 @@ export const mk: TranslationSchema = {
     showOriginal: 'Покажи оригинал (офи — субтитрите не се наполнети)',
     blurOriginal: 'Нејасен оригиналниот сегмент (притиснете за да го откриете)',
     interactiveTranslation: 'Интерактивен превод (понижува перформансите)',
-    blurTranslation: 'Нејасен превод на сегмент (нагласување за да се открие)'
+    blurTranslation: 'Нејасен превод на сегмент (нагласување за да се открие)',
+    showIntermediateResult: 'Прикажи меѓурезултат'
   },
   protectedLayout: {
     profile: 'Домот',

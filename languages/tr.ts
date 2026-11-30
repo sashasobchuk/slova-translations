@@ -500,7 +500,8 @@ export const tr: TranslationSchema = {
     showOriginal: 'Orijinali göster (kapalı — altyazılar yüklenmez)',
     blurOriginal: 'Bölümün orijinalini bulanıklaştır (dokun — göster)',
     interactiveTranslation: 'Etkileşimli çeviri (performansı düşürür)',
-    blurTranslation: 'Bölümün çevirisini bulanıklaştır (dokun — göster)'
+    blurTranslation: 'Bölümün çevirisini bulanıklaştır (dokun — göster)',
+    showIntermediateResult: 'Ara sonucu göster'
   },
 
   protectedLayout: {

@@ -492,7 +492,8 @@ export const hy: TranslationSchema = {
     showOriginal: 'Ցուցադրել օրիգինալը (բաց — ենթագրերը չեն ներբեռնվում)',
     blurOriginal: 'Մաքրեք բնօրինակ հատվածը (տպեք ՝ բացահայտելու համար)',
     interactiveTranslation: 'Ինտերակտիվ թարգմանություն (կրճատում է կատարումը)',
-    blurTranslation: 'Թարգմանել հատվածը (տպեք ՝ բացահայտելու համար)'
+    blurTranslation: 'Թարգմանել հատվածը (տպեք ՝ բացահայտելու համար)',
+    showIntermediateResult: 'Ցուցադրել միջանկյալ արդյունքը'
   },
   protectedLayout: {
     profile: 'Տուն',

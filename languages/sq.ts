@@ -492,7 +492,8 @@ export const sq: TranslationSchema = {
     showOriginal: 'Trego origjinalin (subtitrat e — nuk janë ngarkuar)',
     blurOriginal: 'Ndryshoni segmentin origjinal (kliko për ta zbuluar)',
     interactiveTranslation: 'Përkthimi interaktiv (mund të zvogëlojë performancën)',
-    blurTranslation: 'Ndryshoni përkthimin e segmentit (kliko për të zbuluar)'
+    blurTranslation: 'Ndryshoni përkthimin e segmentit (kliko për të zbuluar)',
+    showIntermediateResult: 'Shfaq rezultatin e ndërmjetëm'
   },
   protectedLayout: {
     profile: 'Shtëpi',

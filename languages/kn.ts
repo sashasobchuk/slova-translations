@@ -492,7 +492,8 @@ export const kn: TranslationSchema = {
     showOriginal: 'ಮೂಲವನ್ನು ತೋರಿಸಿ (ಆಫ್ — ಉಪಶೀರ್ಷಿಕೆಗಳು ಲೋಡ್ ಆಗಿಲ್ಲ)',
     blurOriginal: 'ಮೂಲ ಭಾಗವನ್ನು ಅಸ್ಪಷ್ಟಗೊಳಿಸಿ (ಪ್ರಕಟಿಸಲು ಟ್ಯಾಪ್ ಮಾಡಿ)',
     interactiveTranslation: 'ಸಂವಾದಾತ್ಮಕ ಅನುವಾದ (ಕಾರ್ಯಕ್ಷಮತೆಯನ್ನು ಕಡಿಮೆ ಮಾಡುತ್ತದೆ)',
-    blurTranslation: 'ವಿಭಾಗದ ಅನುವಾದವನ್ನು ಅಸ್ಪಷ್ಟಗೊಳಿಸಿ (ಪ್ರಕಟಿಸಲು ಸ್ಪರ್ಶಿಸಿ)'
+    blurTranslation: 'ವಿಭಾಗದ ಅನುವಾದವನ್ನು ಅಸ್ಪಷ್ಟಗೊಳಿಸಿ (ಪ್ರಕಟಿಸಲು ಸ್ಪರ್ಶಿಸಿ)',
+    showIntermediateResult: 'ಮಧ್ಯಂತರ ಫಲಿತಾಂಶವನ್ನು ತೋರಿಸಿ'
   },
   protectedLayout: {
     profile: 'ಮನೆ',

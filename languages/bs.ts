@@ -492,7 +492,8 @@ export const bs: TranslationSchema = {
     showOriginal: 'Prikaži original (iz — podnaslovi nisu učitani)',
     blurOriginal: 'Nejasan originalni segment (tapnite da biste ga otkrili)',
     interactiveTranslation: 'Interaktivni prevod (smanjuje performanse)',
-    blurTranslation: 'Nejasno prevod segmenta (kliknite da biste ga otkrili)'
+    blurTranslation: 'Nejasno prevod segmenta (kliknite da biste ga otkrili)',
+    showIntermediateResult: 'Prikaži međurezultat'
   },
   protectedLayout: {
     profile: 'Kuća',

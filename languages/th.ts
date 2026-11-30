@@ -500,7 +500,8 @@ export const th: TranslationSchema = {
     showOriginal: 'แสดงต้นฉบับ (ปิดอยู่ — คำบรรยายจะไม่โหลด)',
     blurOriginal: 'เบลอต้นฉบับของส่วน (แตะ — เปิดเผย)',
     interactiveTranslation: 'การแปลแบบโต้ตอบ (ลดประสิทธิภาพ)',
-    blurTranslation: 'เบลอคำแปลของส่วน (แตะ — เปิดเผย)'
+    blurTranslation: 'เบลอคำแปลของส่วน (แตะ — เปิดเผย)',
+    showIntermediateResult: 'แสดงผลลัพธ์ชั่วคราว'
   },
 
   protectedLayout: {

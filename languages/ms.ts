@@ -492,7 +492,8 @@ export const ms: TranslationSchema = {
     showOriginal: 'Tunjukkan asal (off — sarikata tidak dimuat)',
     blurOriginal: 'Buat segmen asal kabur (tekuk untuk menunjukkannya)',
     interactiveTranslation: 'Terjemahan interaktif (mengurangkan prestasi)',
-    blurTranslation: 'Membuat terjemahan segmen kabur (tutup untuk menunjukkannya)'
+    blurTranslation: 'Membuat terjemahan segmen kabur (tutup untuk menunjukkannya)',
+    showIntermediateResult: 'Papar hasil perantaraan'
   },
   protectedLayout: {
     profile: 'Utama',

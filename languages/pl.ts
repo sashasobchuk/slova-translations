@@ -500,7 +500,8 @@ export const pl: TranslationSchema = {
     showOriginal: 'Pokazuj oryginał (wyłączone — napisy się nie wczytują)',
     blurOriginal: 'Rozmywaj oryginał segmentu (dotknij — odsłoń)',
     interactiveTranslation: 'Tłumaczenie interaktywne (obniża wydajność)',
-    blurTranslation: 'Rozmywaj tłumaczenie segmentu (dotknij — odsłoń)'
+    blurTranslation: 'Rozmywaj tłumaczenie segmentu (dotknij — odsłoń)',
+    showIntermediateResult: 'Pokazuj wynik pośredni'
   },
 
   protectedLayout: {

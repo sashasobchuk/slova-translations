@@ -499,7 +499,8 @@ export const pt: TranslationSchema = {
     showOriginal: 'Mostrar original (desativado — as legendas não são carregadas)',
     blurOriginal: 'Desfocar o original do segmento (toque — revelar)',
     interactiveTranslation: 'Tradução interativa (reduz o desempenho)',
-    blurTranslation: 'Desfocar a tradução do segmento (toque — revelar)'
+    blurTranslation: 'Desfocar a tradução do segmento (toque — revelar)',
+    showIntermediateResult: 'Mostrar resultado intermediário'
   },
   protectedLayout: {
     profile: 'Início',

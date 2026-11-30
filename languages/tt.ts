@@ -492,7 +492,8 @@ export const tt: TranslationSchema = {
     showOriginal: 'Оригиналны күрсәтү (— субтитрлар йөкләнмәгән)',
     blurOriginal: 'Баштагы сегментны томалау (күрсәтү өчен кагыгыз)',
     interactiveTranslation: 'Интерактив тәрҗемә (җитәкчелекне киметә)',
-    blurTranslation: 'Сегментның тәрҗемәсен томалау (күрсәтү өчен кагыгыз)'
+    blurTranslation: 'Сегментның тәрҗемәсен томалау (күрсәтү өчен кагыгыз)',
+    showIntermediateResult: 'Арадагы нәтиҗәне күрсәтергә'
   },
   protectedLayout: {
     profile: 'Өйгә',

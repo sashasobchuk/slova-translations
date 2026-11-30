@@ -492,7 +492,8 @@ export const lt: TranslationSchema = {
     showOriginal: 'Parodyti originalą (išjungtas — subtitrų nėra įkeltas)',
     blurOriginal: 'Nušluostyti originalų segmentą (pabusti, kad atskleistų)',
     interactiveTranslation: 'Interaktyvus vertimas (sumažina našumą)',
-    blurTranslation: 'Sumaišyti segmentų vertimą (tikslinti palieskite)'
+    blurTranslation: 'Sumaišyti segmentų vertimą (tikslinti palieskite)',
+    showIntermediateResult: 'Rodyti tarpinį rezultatą'
   },
   protectedLayout: {
     profile: 'Pradžia',

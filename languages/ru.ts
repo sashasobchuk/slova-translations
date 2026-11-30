@@ -496,7 +496,8 @@ export const ru: TranslationSchema = {
     showOriginal: 'Показывать оригинал (выключено — субтитры не загружаются)',
     blurOriginal: 'Размывать оригинал сегмента (нажми — раскрыть)',
     interactiveTranslation: 'Интерактивный перевод (снижает производительность)',
-    blurTranslation: 'Размывать перевод сегмента (нажми — раскрыть)'
+    blurTranslation: 'Размывать перевод сегмента (нажми — раскрыть)',
+    showIntermediateResult: 'Показывать промежуточный результат'
   },
 
   protectedLayout: {

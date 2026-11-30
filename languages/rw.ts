@@ -492,7 +492,8 @@ export const rw: TranslationSchema = {
     showOriginal: 'Erekana inyandiko y\'umwimerere (ibisobanuro by\'inyandiko y\'umwimerere — ntibirimo)',
     blurOriginal: 'Kumurika igice cy\'umwimerere (gukoraho kugirango ugaragaze)',
     interactiveTranslation: 'Ubuhinduzi buhuza (bugabanya imikorere)',
-    blurTranslation: 'Gucura ubuhinduzi bw\'igice (gukoraho kugira ngo ugaragaze)'
+    blurTranslation: 'Gucura ubuhinduzi bw\'igice (gukoraho kugira ngo ugaragaze)',
+    showIntermediateResult: 'Erekana igisubizo hagati'
   },
   protectedLayout: {
     profile: 'Iwacu',

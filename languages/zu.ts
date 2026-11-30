@@ -492,7 +492,8 @@ export const zu: TranslationSchema = {
     showOriginal: 'Bonisa okwangempela (off — imibhalo engezansi ayilayiswanga)',
     blurOriginal: 'Sula ingxenye yokuqala (thinta ukuze uveze)',
     interactiveTranslation: 'Ukuhumusha okuhambisanayo (kunciphisa ukusebenza)',
-    blurTranslation: 'Sula ukuhumusha kwesigaba (thinta ukuze uveze)'
+    blurTranslation: 'Sula ukuhumusha kwesigaba (thinta ukuze uveze)',
+    showIntermediateResult: 'Libonise umphumela ophakathi'
   },
   protectedLayout: {
     profile: 'Ikhaya',

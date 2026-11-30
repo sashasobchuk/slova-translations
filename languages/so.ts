@@ -492,7 +492,8 @@ export const so: TranslationSchema = {
     showOriginal: 'Muuji asalka (ka bax — subtitles ma jiraan)',
     blurOriginal: 'Muuji qeybta asalka ah (taab si aad u muujiso)',
     interactiveTranslation: 'Turjumaadda isdhexgalka (waxay hoos u dhigeysaa waxqabadka)',
-    blurTranslation: 'Ku shub qeybta turjumaada (taab si aad u muujiso)'
+    blurTranslation: 'Ku shub qeybta turjumaada (taab si aad u muujiso)',
+    showIntermediateResult: 'Muuji natiijada dhexe'
   },
   protectedLayout: {
     profile: 'Guriga',

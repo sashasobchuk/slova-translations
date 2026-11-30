@@ -492,7 +492,8 @@ export const kk: TranslationSchema = {
     showOriginal: 'Түпнұсқаны көрсету (өшірулі — субтитрлер жүктелмейді)',
     blurOriginal: 'Сегмент түпнұсқасын бұлдырату (түрту — ашу)',
     interactiveTranslation: 'Интерактивті аударма (өнімділікті төмендетеді)',
-    blurTranslation: 'Сегмент аудармасын бұлдырату (түрту — ашу)'
+    blurTranslation: 'Сегмент аудармасын бұлдырату (түрту — ашу)',
+    showIntermediateResult: 'Аралық нәтижені көрсету'
   },
   protectedLayout: {
     profile: 'Басты бет',

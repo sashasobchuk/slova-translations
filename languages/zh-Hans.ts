@@ -499,7 +499,8 @@ export const zhHans: TranslationSchema = {
     showOriginal: '显示原文（关闭后不会加载字幕）',
     blurOriginal: '模糊片段原文（点按 — 显示）',
     interactiveTranslation: '交互式翻译（会降低性能）',
-    blurTranslation: '模糊片段译文（点按 — 显示）'
+    blurTranslation: '模糊片段译文（点按 — 显示）',
+    showIntermediateResult: '显示中间结果'
   },
   protectedLayout: {
     profile: '首页',

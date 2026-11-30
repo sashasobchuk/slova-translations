@@ -492,7 +492,8 @@ export const mn: TranslationSchema = {
     showOriginal: 'Нүүр хувилбарыг харуулах — дэд хувилбарууд нь ачаалалгүй байна',
     blurOriginal: 'Анхны хэсгийг илрүүлнэ (илчлүүлэхийн тулд түрүүлнэ)',
     interactiveTranslation: 'Интерактив орчуулга (жицэтгэлийг бууруулдаг)',
-    blurTranslation: 'Бүслэгийн орчуулгыг тодруулах (арчлахын тулд түрүүлнэ)'
+    blurTranslation: 'Бүслэгийн орчуулгыг тодруулах (арчлахын тулд түрүүлнэ)',
+    showIntermediateResult: 'Завсрын үр дүнг харуулах'
   },
   protectedLayout: {
     profile: 'Гэртээ',

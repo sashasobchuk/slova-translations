@@ -498,7 +498,8 @@ export const bn: TranslationSchema = {
     showOriginal: 'মূল দেখান (বন্ধ — সাবটাইটেল লোড হবে না)',
     blurOriginal: 'অংশের মূল ঝাপসা করুন (ট্যাপ করে দেখুন)',
     interactiveTranslation: 'ইন্টারঅ্যাক্টিভ অনুবাদ (পারফরম্যান্স কমায়)',
-    blurTranslation: 'অংশের অনুবাদ ঝাপসা করুন (ট্যাপ করে দেখুন)'
+    blurTranslation: 'অংশের অনুবাদ ঝাপসা করুন (ট্যাপ করে দেখুন)',
+    showIntermediateResult: 'অন্তর্বর্তী ফলাফল দেখান'
   },
   protectedLayout: {
     profile: 'হোম',

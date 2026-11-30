@@ -492,7 +492,8 @@ export const da: TranslationSchema = {
     showOriginal: 'Vis original (off — undertekster er ikke indlæst)',
     blurOriginal: 'Gør det oprindelige segment sløret (træk på for at vise det)',
     interactiveTranslation: 'Interaktiv oversættelse (reducerer ydeevnen)',
-    blurTranslation: 'Gør segment oversættelse sløret (træk på for at vise det)'
+    blurTranslation: 'Gør segment oversættelse sløret (træk på for at vise det)',
+    showIntermediateResult: 'Vis mellemresultat'
   },
   protectedLayout: {
     profile: 'Hjem',

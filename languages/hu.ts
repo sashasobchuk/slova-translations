@@ -492,7 +492,8 @@ export const hu: TranslationSchema = {
     showOriginal: 'Az eredeti szöveg megjelenítése (a — feliratok nem töltve vannak)',
     blurOriginal: 'Elhomályosítja az eredeti részeket (megmutatja, ha rákattint)',
     interactiveTranslation: 'Interaktív fordítás (csökkenti a teljesítményt)',
-    blurTranslation: 'Elhomályosítani a szegmens fordítását (nyomd meg, hogy feltárja)'
+    blurTranslation: 'Elhomályosítani a szegmens fordítását (nyomd meg, hogy feltárja)',
+    showIntermediateResult: 'Köztes eredmény megjelenítése'
   },
   protectedLayout: {
     profile: 'Kezdőlap',

@@ -493,7 +493,8 @@ export const ku: TranslationSchema = {
     showOriginal: 'Orîjînalê nîşan bide (girtî — binnivîs nayên barkirin)',
     blurOriginal: 'Orîjînala beşê şêlû bike (bitikîne — veke)',
     interactiveTranslation: 'Werger a înteraktîv (performansê kêm dike)',
-    blurTranslation: 'Wergera beşê şêlû bike (bitikîne — veke)'
+    blurTranslation: 'Wergera beşê şêlû bike (bitikîne — veke)',
+    showIntermediateResult: 'Encama navbeynê nîşan bide'
   },
   protectedLayout: {
     profile: 'Destpêk',

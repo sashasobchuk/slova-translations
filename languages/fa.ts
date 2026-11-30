@@ -500,7 +500,8 @@ export const fa: TranslationSchema = {
     showOriginal: 'نمایش اصل (خاموش — زیرنویس‌ها بارگیری نمی‌شوند)',
     blurOriginal: 'محو کردن اصل بخش (لمس برای نمایش)',
     interactiveTranslation: 'ترجمه تعاملی (عملکرد را کاهش می‌دهد)',
-    blurTranslation: 'محو کردن ترجمه بخش (لمس برای نمایش)'
+    blurTranslation: 'محو کردن ترجمه بخش (لمس برای نمایش)',
+    showIntermediateResult: 'نمایش نتیجه میانی'
   },
 
   protectedLayout: {

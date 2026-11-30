@@ -492,7 +492,8 @@ export const sk: TranslationSchema = {
     showOriginal: 'Zobraziť originál (— titulky nie sú načítané)',
     blurOriginal: 'Rozmazanie pôvodného segmentu (klepnutím sa odhalí)',
     interactiveTranslation: 'Interaktívny preklad (znižuje výkon)',
-    blurTranslation: 'Rozmazanie prekladu segmentu (klepnite na odhaliť)'
+    blurTranslation: 'Rozmazanie prekladu segmentu (klepnite na odhaliť)',
+    showIntermediateResult: 'Zobraziť priebežný výsledok'
   },
   protectedLayout: {
     profile: 'Domov',
