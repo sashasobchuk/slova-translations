@@ -494,7 +494,12 @@ export const ro: TranslationSchema = {
     blurOriginal: 'Estompează originalul segmentului (atinge — dezvăluie)',
     interactiveTranslation: 'Traducere interactivă (scade performanța)',
     blurTranslation: 'Estompează traducerea segmentului (atinge — dezvăluie)',
-    showIntermediateResult: 'Afișează rezultatul intermediar'
+    showIntermediateResult: 'Afișează rezultatul intermediar',
+    intermediateResultModes: {
+      off: 'Niciodată',
+      auto: 'Auto',
+      always: 'Întotdeauna',
+    }
   },
   protectedLayout: {
     profile: 'Acasă',

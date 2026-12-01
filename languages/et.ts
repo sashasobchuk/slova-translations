@@ -493,7 +493,12 @@ export const et: TranslationSchema = {
     blurOriginal: 'Pealkirjeldus:',
     interactiveTranslation: 'Interaktiivne tõlge (vähendab jõudlust)',
     blurTranslation: 'Segmentide tõlge hägus (puudutage, et avastada)',
-    showIntermediateResult: 'Näita vahetulemust'
+    showIntermediateResult: 'Näita vahetulemust',
+    intermediateResultModes: {
+      off: 'Mitte kunagi',
+      auto: 'Automaatne',
+      always: 'Alati',
+    }
   },
   protectedLayout: {
     profile: 'Avaleht',

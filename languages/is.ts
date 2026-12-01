@@ -493,7 +493,12 @@ export const is: TranslationSchema = {
     blurOriginal: 'Óljós upphaflega hluti (smelltu til að sýna)',
     interactiveTranslation: 'Samvirk þýðing (dregur úr árangri)',
     blurTranslation: 'Gerðu þýðingu hluta óskýr (smelltu á til að sýna það)',
-    showIntermediateResult: 'Sýna millistigsniðurstöðu'
+    showIntermediateResult: 'Sýna millistigsniðurstöðu',
+    intermediateResultModes: {
+      off: 'Aldrei',
+      auto: 'Sjálfvirkt',
+      always: 'Alltaf',
+    }
   },
   protectedLayout: {
     profile: 'Heimilið',

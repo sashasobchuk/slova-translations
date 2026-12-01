@@ -494,7 +494,12 @@ export const sv: TranslationSchema = {
     blurOriginal: 'Sudda ut segmentets original (tryck — visa)',
     interactiveTranslation: 'Interaktiv översättning (sänker prestandan)',
     blurTranslation: 'Sudda ut segmentets översättning (tryck — visa)',
-    showIntermediateResult: 'Visa mellanresultat'
+    showIntermediateResult: 'Visa mellanresultat',
+    intermediateResultModes: {
+      off: 'Aldrig',
+      auto: 'Auto',
+      always: 'Alltid',
+    }
   },
   protectedLayout: {
     profile: 'Hem',

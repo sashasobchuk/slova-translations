@@ -501,7 +501,12 @@ export const th: TranslationSchema = {
     blurOriginal: 'เบลอต้นฉบับของส่วน (แตะ — เปิดเผย)',
     interactiveTranslation: 'การแปลแบบโต้ตอบ (ลดประสิทธิภาพ)',
     blurTranslation: 'เบลอคำแปลของส่วน (แตะ — เปิดเผย)',
-    showIntermediateResult: 'แสดงผลลัพธ์ชั่วคราว'
+    showIntermediateResult: 'แสดงผลลัพธ์ชั่วคราว',
+    intermediateResultModes: {
+      off: 'ไม่เลย',
+      auto: 'อัตโนมัติ',
+      always: 'เสมอ',
+    }
   },
 
   protectedLayout: {

@@ -493,7 +493,12 @@ export const az: TranslationSchema = {
     blurOriginal: 'Orijinal hissəni bulanıqlaşdır (açmaq üçün vurun)',
     interactiveTranslation: 'İnteraktiv tərcümə (performansı azaldır)',
     blurTranslation: 'Bölmə tərcüməsini bulanıqlaşdır (açmaq üçün vurun)',
-    showIntermediateResult: 'Aralıq nəticəni göstər'
+    showIntermediateResult: 'Aralıq nəticəni göstər',
+    intermediateResultModes: {
+      off: 'Heç vaxt',
+      auto: 'Avto',
+      always: 'Həmişə',
+    }
   },
   protectedLayout: {
     profile: 'Ev',

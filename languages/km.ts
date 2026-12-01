@@ -493,7 +493,12 @@ export const km: TranslationSchema = {
     blurOriginal: 'ធ្វើឱ្យផ្នែកដើមមិនច្បាស់ (ចុចដើម្បីបង្ហាញវា)',
     interactiveTranslation: 'ការបកប្រែអនឡាញ (កាត់បន្ថយប្រសិទ្ធភាព)',
     blurTranslation: 'ធ្វើអោយការបកប្រែផ្នែកមិនច្បាស់ (ចុចដើម្បីបង្ហាញវា)',
-    showIntermediateResult: 'បង្ហាញលទ្ធផលកម្រិតកណ្តាល'
+    showIntermediateResult: 'បង្ហាញលទ្ធផលកម្រិតកណ្តាល',
+    intermediateResultModes: {
+      off: 'មិនដែល',
+      auto: 'ស្វ័យប្រវត្តិ',
+      always: 'ជានិច្ច',
+    }
   },
   protectedLayout: {
     profile: 'ផ្ទះ',

@@ -501,7 +501,12 @@ export const fa: TranslationSchema = {
     blurOriginal: 'محو کردن اصل بخش (لمس برای نمایش)',
     interactiveTranslation: 'ترجمه تعاملی (عملکرد را کاهش می‌دهد)',
     blurTranslation: 'محو کردن ترجمه بخش (لمس برای نمایش)',
-    showIntermediateResult: 'نمایش نتیجه میانی'
+    showIntermediateResult: 'نمایش نتیجه میانی',
+    intermediateResultModes: {
+      off: 'هرگز',
+      auto: 'خودکار',
+      always: 'همیشه',
+    }
   },
 
   protectedLayout: {

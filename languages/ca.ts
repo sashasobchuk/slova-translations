@@ -493,7 +493,12 @@ export const ca: TranslationSchema = {
     blurOriginal: 'Esborrar el segment original (toqueu per revelar)',
     interactiveTranslation: 'Traducció interactiva (redueix el rendiment)',
     blurTranslation: 'Esborrar la traducció del segment (toqueu per revelar)',
-    showIntermediateResult: 'Mostra el resultat intermedi'
+    showIntermediateResult: 'Mostra el resultat intermedi',
+    intermediateResultModes: {
+      off: 'Mai',
+      auto: 'Auto',
+      always: 'Sempre',
+    }
   },
   protectedLayout: {
     profile: 'Inici',

@@ -493,7 +493,12 @@ export const sk: TranslationSchema = {
     blurOriginal: 'Rozmazanie pôvodného segmentu (klepnutím sa odhalí)',
     interactiveTranslation: 'Interaktívny preklad (znižuje výkon)',
     blurTranslation: 'Rozmazanie prekladu segmentu (klepnite na odhaliť)',
-    showIntermediateResult: 'Zobraziť priebežný výsledok'
+    showIntermediateResult: 'Zobraziť priebežný výsledok',
+    intermediateResultModes: {
+      off: 'Nikdy',
+      auto: 'Auto',
+      always: 'Vždy',
+    }
   },
   protectedLayout: {
     profile: 'Domov',

@@ -493,7 +493,12 @@ export const ckb: TranslationSchema = {
     blurOriginal: 'بەشە ڕەسەنەکە بشێوێنە (تێکەڵ بکە بۆ دەرخستن)',
     interactiveTranslation: 'وەرگێڕانی کارپێکراو (کارایی کەم دەکاتەوە)',
     blurTranslation: 'وەرگێڕانی بەشەکە بلۆکە بکە (تێکەڵ بکە بۆ دەرخستن)',
-    showIntermediateResult: 'ئەنجامی ناوەند پیشان بدە'
+    showIntermediateResult: 'ئەنجامی ناوەند پیشان بدە',
+    intermediateResultModes: {
+      off: 'هەرگیز',
+      auto: 'خۆکار',
+      always: 'هەمیشە',
+    }
   },
   protectedLayout: {
     profile: 'ماڵەوە',

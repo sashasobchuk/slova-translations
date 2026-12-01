@@ -493,7 +493,12 @@ export const ga: TranslationSchema = {
     blurOriginal: 'Clúdaigh an rannán bunaidh faoi bhfolach (cliceáil air chun é a thaispeáint)',
     interactiveTranslation: 'Aistriúchán idirghníomhach (a laghdaíonn feidhmíocht)',
     blurTranslation: 'An t-aistriúchán codanna a mhacasamhlú (cliceáil chun é a nochtadh)',
-    showIntermediateResult: 'Taispeáin an toradh idirmhéanach'
+    showIntermediateResult: 'Taispeáin an toradh idirmhéanach',
+    intermediateResultModes: {
+      off: 'Choíche',
+      auto: 'Uath',
+      always: 'I gcónaí',
+    }
   },
   protectedLayout: {
     profile: 'Baile',

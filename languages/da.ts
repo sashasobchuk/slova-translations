@@ -493,7 +493,12 @@ export const da: TranslationSchema = {
     blurOriginal: 'Gør det oprindelige segment sløret (træk på for at vise det)',
     interactiveTranslation: 'Interaktiv oversættelse (reducerer ydeevnen)',
     blurTranslation: 'Gør segment oversættelse sløret (træk på for at vise det)',
-    showIntermediateResult: 'Vis mellemresultat'
+    showIntermediateResult: 'Vis mellemresultat',
+    intermediateResultModes: {
+      off: 'Aldrig',
+      auto: 'Auto',
+      always: 'Altid',
+    }
   },
   protectedLayout: {
     profile: 'Hjem',

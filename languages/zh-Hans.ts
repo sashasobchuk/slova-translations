@@ -500,7 +500,12 @@ export const zhHans: TranslationSchema = {
     blurOriginal: '模糊片段原文（点按 — 显示）',
     interactiveTranslation: '交互式翻译（会降低性能）',
     blurTranslation: '模糊片段译文（点按 — 显示）',
-    showIntermediateResult: '显示中间结果'
+    showIntermediateResult: '显示中间结果',
+    intermediateResultModes: {
+      off: '从不',
+      auto: '自动',
+      always: '始终',
+    }
   },
   protectedLayout: {
     profile: '首页',

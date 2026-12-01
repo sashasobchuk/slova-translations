@@ -501,7 +501,12 @@ export const fil: TranslationSchema = {
     blurOriginal: 'I-blur ang orihinal ng segment (i-tap para ipakita)',
     interactiveTranslation: 'Interactive na salin (nagpapabagal ng performance)',
     blurTranslation: 'I-blur ang salin ng segment (i-tap para ipakita)',
-    showIntermediateResult: 'Ipakita ang pansamantalang resulta'
+    showIntermediateResult: 'Ipakita ang pansamantalang resulta',
+    intermediateResultModes: {
+      off: 'Hindi kailanman',
+      auto: 'Awtomatiko',
+      always: 'Palagi',
+    }
   },
 
   protectedLayout: {

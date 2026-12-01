@@ -493,7 +493,12 @@ export const st: TranslationSchema = {
     blurOriginal: 'Tšoaea karolo ea mantlha (tobetsa ho e senola)',
     interactiveTranslation: 'Phetolelo e kopanetsoeng (e fokotsa tshebetso)',
     blurTranslation: 'Tšoaea phetolelo ea karolo (tobetsa ho senola)',
-    showIntermediateResult: 'Bontša sephetho sa bohareng'
+    showIntermediateResult: 'Bontša sephetho sa bohareng',
+    intermediateResultModes: {
+      off: 'Ha ho mohla',
+      auto: 'Ka bo-ona',
+      always: 'Kamehla',
+    }
   },
   protectedLayout: {
     profile: 'Lehae',

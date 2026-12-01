@@ -501,7 +501,12 @@ export const ar: TranslationSchema = {
     blurOriginal: 'تمويه أصل المقطع (اضغط للإظهار)',
     interactiveTranslation: 'ترجمة تفاعلية (تقلل الأداء)',
     blurTranslation: 'تمويه ترجمة المقطع (اضغط للإظهار)',
-    showIntermediateResult: 'إظهار النتيجة المؤقتة'
+    showIntermediateResult: 'إظهار النتيجة المؤقتة',
+    intermediateResultModes: {
+      off: 'أبدًا',
+      auto: 'تلقائي',
+      always: 'دائمًا',
+    }
   },
   protectedLayout: {
     profile: 'الرئيسية',

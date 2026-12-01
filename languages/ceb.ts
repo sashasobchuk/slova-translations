@@ -493,7 +493,12 @@ export const ceb: TranslationSchema = {
     blurOriginal: 'I-blur ang orihinal nga segmento (tap aron ipakita)',
     interactiveTranslation: 'Interaktibong paghubad (nagpakunhod sa performance)',
     blurTranslation: 'I-blur ang segment translation (tap aron ipakita)',
-    showIntermediateResult: 'Ipakita ang tunga-tunga nga resulta'
+    showIntermediateResult: 'Ipakita ang tunga-tunga nga resulta',
+    intermediateResultModes: {
+      off: 'Dili gyud',
+      auto: 'Awtomatiko',
+      always: 'Kanunay',
+    }
   },
   protectedLayout: {
     profile: 'Balay',

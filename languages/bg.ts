@@ -493,7 +493,12 @@ export const bg: TranslationSchema = {
     blurOriginal: 'Размазване на оригиналния сегмент (натиснете, за да се разкрие)',
     interactiveTranslation: 'Интерактивен превод (намалява производителността)',
     blurTranslation: 'Размазване на превод на сегмента (натиснете, за да се разкрие)',
-    showIntermediateResult: 'Показване на междинния резултат'
+    showIntermediateResult: 'Показване на междинния резултат',
+    intermediateResultModes: {
+      off: 'Никога',
+      auto: 'Авто',
+      always: 'Винаги',
+    }
   },
   protectedLayout: {
     profile: 'Начало',

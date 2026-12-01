@@ -493,7 +493,12 @@ export const ms: TranslationSchema = {
     blurOriginal: 'Buat segmen asal kabur (tekuk untuk menunjukkannya)',
     interactiveTranslation: 'Terjemahan interaktif (mengurangkan prestasi)',
     blurTranslation: 'Membuat terjemahan segmen kabur (tutup untuk menunjukkannya)',
-    showIntermediateResult: 'Papar hasil perantaraan'
+    showIntermediateResult: 'Papar hasil perantaraan',
+    intermediateResultModes: {
+      off: 'Tidak pernah',
+      auto: 'Auto',
+      always: 'Sentiasa',
+    }
   },
   protectedLayout: {
     profile: 'Utama',

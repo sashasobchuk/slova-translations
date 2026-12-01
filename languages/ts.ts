@@ -493,7 +493,12 @@ export const ts: TranslationSchema = {
     blurOriginal: 'Pfula xiyenge xo sungula (kopa ku paluxa)',
     interactiveTranslation: 'Vuhundzuluxeri bya ntirhisano (byi hunguta matirhelo)',
     blurTranslation: 'Paluxa ku hundzuluxela ka xiyenge (tlakula ku paluxa)',
-    showIntermediateResult: 'Kombisa mbuyelo wa le xikarhi'
+    showIntermediateResult: 'Kombisa mbuyelo wa le xikarhi',
+    intermediateResultModes: {
+      off: 'Never',
+      auto: 'Auto',
+      always: 'Always',
+    }
   },
   protectedLayout: {
     profile: 'Ekaya',

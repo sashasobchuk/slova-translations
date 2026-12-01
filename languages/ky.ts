@@ -493,7 +493,12 @@ export const ky: TranslationSchema = {
     blurOriginal: 'Түпнуска бөлүктү өчүрүү (түшүрүү үчүн басуу)',
     interactiveTranslation: 'Интерактивдүү котормо (ишмердүүлүктү төмөндөтөт)',
     blurTranslation: 'Сегменттин котормосун өчүрүү (аны көрсөтүү үчүн басуу)',
-    showIntermediateResult: 'Ортоңку натыйжаны көрсөтүү'
+    showIntermediateResult: 'Ортоңку натыйжаны көрсөтүү',
+    intermediateResultModes: {
+      off: 'Эч качан',
+      auto: 'Авто',
+      always: 'Дайыма',
+    }
   },
   protectedLayout: {
     profile: 'Үй',

@@ -494,7 +494,12 @@ export const pnb: TranslationSchema = {
     blurOriginal: 'حصے دا اصل دھندلا کرو (ٹیپ کرو — کھولو)',
     interactiveTranslation: 'انٹرایکٹو ترجمہ (کارکردگی گھٹاندا اے)',
     blurTranslation: 'حصے دا ترجمہ دھندلا کرو (ٹیپ کرو — کھولو)',
-    showIntermediateResult: 'درمیانی نتیجہ وکھاؤ'
+    showIntermediateResult: 'درمیانی نتیجہ وکھاؤ',
+    intermediateResultModes: {
+      off: 'کدی نہیں',
+      auto: 'آٹو',
+      always: 'ہمیشہ',
+    }
   },
   protectedLayout: {
     profile: 'گھر',

@@ -497,7 +497,12 @@ export const ja: TranslationSchema = {
     blurOriginal: 'セグメントの原文をぼかす(タップで表示)',
     interactiveTranslation: 'インタラクティブ翻訳(パフォーマンスが低下します)',
     blurTranslation: 'セグメントの翻訳をぼかす(タップで表示)',
-    showIntermediateResult: '中間結果を表示'
+    showIntermediateResult: '中間結果を表示',
+    intermediateResultModes: {
+      off: 'しない',
+      auto: '自動',
+      always: '常に',
+    }
   },
 
   protectedLayout: {

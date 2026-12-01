@@ -493,7 +493,12 @@ export const ug: TranslationSchema = {
     blurOriginal: 'ئەسلى قىسمىنى يۇمىلاق قىلىڭ (كۆرۈش ئۈچۈن چېكىڭ)',
     interactiveTranslation: 'ئارىلىشىشچان تەرجىمە (ئىشلەش ئۈنۈمىنى تۆۋەنلىتىدۇ)',
     blurTranslation: 'بۆلەكنىڭ تەرجىمىسىنى يۇمىلاقلا (كۆرۈش ئۈچۈن چېكىڭ)',
-    showIntermediateResult: 'ئارىلىق نەتىجىنى كۆرسەت'
+    showIntermediateResult: 'ئارىلىق نەتىجىنى كۆرسەت',
+    intermediateResultModes: {
+      off: 'ھەرگىز',
+      auto: 'ئاپتوماتىك',
+      always: 'ھەمىشە',
+    }
   },
   protectedLayout: {
     profile: 'ئۆي',

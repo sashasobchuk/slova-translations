@@ -493,7 +493,12 @@ export const af: TranslationSchema = {
     blurOriginal: 'Vervaag die oorspronklike segment (tik om te openbaar)',
     interactiveTranslation: 'Interaktiewe vertaling (verminder prestasie)',
     blurTranslation: 'Vervaag die segment vertaling (tik om te openbaar)',
-    showIntermediateResult: 'Wys tussenresultaat'
+    showIntermediateResult: 'Wys tussenresultaat',
+    intermediateResultModes: {
+      off: 'Nooit',
+      auto: 'Outo',
+      always: 'Altyd',
+    }
   },
   protectedLayout: {
     profile: 'Tuis',

@@ -493,7 +493,12 @@ export const id: TranslationSchema = {
     blurOriginal: 'Buat segmen asli kabur (tutup untuk menampilkannya)',
     interactiveTranslation: 'Terjemahan interaktif (mengurangi kinerja)',
     blurTranslation: 'Buat terjemahan segmen kabur (tutup untuk menampilkannya)',
-    showIntermediateResult: 'Tampilkan hasil sementara'
+    showIntermediateResult: 'Tampilkan hasil sementara',
+    intermediateResultModes: {
+      off: 'Tidak pernah',
+      auto: 'Otomatis',
+      always: 'Selalu',
+    }
   },
   protectedLayout: {
     profile: 'Beranda',

@@ -493,7 +493,12 @@ export const sa: TranslationSchema = {
     blurOriginal: 'मूलविभागाः अपां कुरुत (प्रकाशयितुम् टप्)',
     interactiveTranslation: 'अन्तर्क्रियात्मकानुवादः (प्रदर्शनं न्यूनं करोति)',
     blurTranslation: 'अनुभागानुवादं विरूपयतु (प्रकाशयितुं ट्याप्)',
-    showIntermediateResult: 'मध्यवर्ती फलं दर्शयतु'
+    showIntermediateResult: 'मध्यवर्ती फलं दर्शयतु',
+    intermediateResultModes: {
+      off: 'कदापि न',
+      auto: 'स्वयम्',
+      always: 'सदा',
+    }
   },
   protectedLayout: {
     profile: 'गृहम्',

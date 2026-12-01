@@ -493,7 +493,12 @@ export const uz: TranslationSchema = {
     blurOriginal: 'Asl segmentni oʻchirish (oʻchirish uchun bosing)',
     interactiveTranslation: 'Interaktiv tarjima (ish faoliyatini pasaytiradi)',
     blurTranslation: 'Segment tarjimasini koʻrsatish (koʻrsatish uchun bosing)',
-    showIntermediateResult: 'Oraliq natijani ko‘rsatish'
+    showIntermediateResult: 'Oraliq natijani ko‘rsatish',
+    intermediateResultModes: {
+      off: 'Hech qachon',
+      auto: 'Avto',
+      always: 'Doim',
+    }
   },
   protectedLayout: {
     profile: 'Uyga',

@@ -500,7 +500,12 @@ export const fr: TranslationSchema = {
     blurOriginal: 'Flouter l\'original du segment (toucher — révéler)',
     interactiveTranslation: 'Traduction interactive (réduit les performances)',
     blurTranslation: 'Flouter la traduction du segment (toucher — révéler)',
-    showIntermediateResult: 'Afficher le résultat intermédiaire'
+    showIntermediateResult: 'Afficher le résultat intermédiaire',
+    intermediateResultModes: {
+      off: 'Jamais',
+      auto: 'Auto',
+      always: 'Toujours',
+    }
   },
   protectedLayout: {
     profile: 'Accueil',

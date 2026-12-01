@@ -493,7 +493,12 @@ export const ast: TranslationSchema = {
     blurOriginal: 'Enfoque\'l segmentu orixinal (tape pa revelar)',
     interactiveTranslation: 'La traducción interactiva (reduz el rendimientu)',
     blurTranslation: 'Fai que la traducción del segmentu seya borrosa (tape pa amosala)',
-    showIntermediateResult: 'Amosar el resultáu intermedio'
+    showIntermediateResult: 'Amosar el resultáu intermedio',
+    intermediateResultModes: {
+      off: 'Nunca',
+      auto: 'Automáticu',
+      always: 'Siempre',
+    }
   },
   protectedLayout: {
     profile: 'Na casa',

@@ -493,7 +493,12 @@ export const lt: TranslationSchema = {
     blurOriginal: 'Nušluostyti originalų segmentą (pabusti, kad atskleistų)',
     interactiveTranslation: 'Interaktyvus vertimas (sumažina našumą)',
     blurTranslation: 'Sumaišyti segmentų vertimą (tikslinti palieskite)',
-    showIntermediateResult: 'Rodyti tarpinį rezultatą'
+    showIntermediateResult: 'Rodyti tarpinį rezultatą',
+    intermediateResultModes: {
+      off: 'Niekada',
+      auto: 'Auto',
+      always: 'Visada',
+    }
   },
   protectedLayout: {
     profile: 'Pradžia',

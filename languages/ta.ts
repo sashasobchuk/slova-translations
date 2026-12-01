@@ -493,7 +493,12 @@ export const ta: TranslationSchema = {
     blurOriginal: 'அசல் பகுதியை மங்கலாக்கு (வெளிப்படுத்த தட்டவும்)',
     interactiveTranslation: 'ஊடாடும் மொழிபெயர்ப்பு (செயல்திறனைக் குறைக்கிறது)',
     blurTranslation: 'பிரிவு மொழிபெயர்ப்பு மங்கலாக (வெளிப்படுத்த தட்டவும்)',
-    showIntermediateResult: 'இடைநிலை முடிவைக் காட்டு'
+    showIntermediateResult: 'இடைநிலை முடிவைக் காட்டு',
+    intermediateResultModes: {
+      off: 'ஒருபோதும் இல்லை',
+      auto: 'தானியங்கி',
+      always: 'எப்போதும்',
+    }
   },
   protectedLayout: {
     profile: 'முகப்பு',

@@ -493,7 +493,12 @@ export const kk: TranslationSchema = {
     blurOriginal: 'Сегмент түпнұсқасын бұлдырату (түрту — ашу)',
     interactiveTranslation: 'Интерактивті аударма (өнімділікті төмендетеді)',
     blurTranslation: 'Сегмент аудармасын бұлдырату (түрту — ашу)',
-    showIntermediateResult: 'Аралық нәтижені көрсету'
+    showIntermediateResult: 'Аралық нәтижені көрсету',
+    intermediateResultModes: {
+      off: 'Ешқашан',
+      auto: 'Авто',
+      always: 'Әрқашан',
+    }
   },
   protectedLayout: {
     profile: 'Басты бет',

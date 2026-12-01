@@ -493,7 +493,12 @@ export const lo: TranslationSchema = {
     blurOriginal: 'ເຮັດໃຫ້ພາກສ່ວນຕົ້ນສະບັບບໍ່ຊັດເຈນ (ກົດເພື່ອສະແດງມັນ)',
     interactiveTranslation: 'ການແປພາສາແບບໂຕ້ຕອບ (ຫຼຸດປະສິດທິພາບ)',
     blurTranslation: 'ເຮັດໃຫ້ການແປພາກສ່ວນບໍ່ຊັດເຈນ (ກົດເພື່ອສະແດງມັນ)',
-    showIntermediateResult: 'ສະແດງຜົນລັບຊົ່ວຄາວ'
+    showIntermediateResult: 'ສະແດງຜົນລັບຊົ່ວຄາວ',
+    intermediateResultModes: {
+      off: 'ບໍ່ເຄີຍ',
+      auto: 'ອັດຕະໂນມັດ',
+      always: 'ສະເໝີ',
+    }
   },
   protectedLayout: {
     profile: 'ບ້ານ',

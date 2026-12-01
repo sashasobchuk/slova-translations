@@ -498,7 +498,12 @@ export const vi: TranslationSchema = {
     blurOriginal: 'Làm mờ bản gốc của đoạn (chạm — hiện)',
     interactiveTranslation: 'Dịch tương tác (giảm hiệu năng)',
     blurTranslation: 'Làm mờ bản dịch của đoạn (chạm — hiện)',
-    showIntermediateResult: 'Hiển thị kết quả trung gian'
+    showIntermediateResult: 'Hiển thị kết quả trung gian',
+    intermediateResultModes: {
+      off: 'Không bao giờ',
+      auto: 'Tự động',
+      always: 'Luôn luôn',
+    }
   },
 
   protectedLayout: {

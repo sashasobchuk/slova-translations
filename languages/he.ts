@@ -494,7 +494,12 @@ export const he: TranslationSchema = {
     blurOriginal: 'טשטוש מקור הקטע (הקשה — חשיפה)',
     interactiveTranslation: 'תרגום אינטראקטיבי (מפחית ביצועים)',
     blurTranslation: 'טשטוש תרגום הקטע (הקשה — חשיפה)',
-    showIntermediateResult: 'הצג תוצאה ביניים'
+    showIntermediateResult: 'הצג תוצאה ביניים',
+    intermediateResultModes: {
+      off: 'אף פעם',
+      auto: 'אוטומטי',
+      always: 'תמיד',
+    }
   },
   protectedLayout: {
     profile: 'דף הבית',

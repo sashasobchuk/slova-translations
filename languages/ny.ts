@@ -493,7 +493,12 @@ export const ny: TranslationSchema = {
     blurOriginal: 'Chotsani gawo loyambirira (dinani kuti muulule)',
     interactiveTranslation: 'Kumasulira kophatikizana (kumachepetsa magwiridwe antchito)',
     blurTranslation: 'Chotsani kumasulira kwa gawo (dinani kuti muulule)',
-    showIntermediateResult: 'Onetsani zotsatira zapakatikati'
+    showIntermediateResult: 'Onetsani zotsatira zapakatikati',
+    intermediateResultModes: {
+      off: 'Ayi',
+      auto: 'Zokha',
+      always: 'Nthawi zonse',
+    }
   },
   protectedLayout: {
     profile: 'Kunyumba',

@@ -494,7 +494,12 @@ export const ha: TranslationSchema = {
     blurOriginal: 'Rufe asalin sashe (taɓa — buɗe)',
     interactiveTranslation: 'Fassara mai hulɗa (tana rage aiki)',
     blurTranslation: 'Rufe fassarar sashe (taɓa — buɗe)',
-    showIntermediateResult: 'Nuna sakamakon tsaka-tsaki'
+    showIntermediateResult: 'Nuna sakamakon tsaka-tsaki',
+    intermediateResultModes: {
+      off: 'Ba a taɓa ba',
+      auto: 'Atomatik',
+      always: 'Koyaushe',
+    }
   },
   protectedLayout: {
     profile: 'Gida',

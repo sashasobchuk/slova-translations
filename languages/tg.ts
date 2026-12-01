@@ -493,7 +493,12 @@ export const tg: TranslationSchema = {
     blurOriginal: 'Қисми аслиро норавшан кунед (барои ошкор кардани он пахш кунед)',
     interactiveTranslation: 'Тарҷумаи интерактивӣ (иҷроро паст мекунад)',
     blurTranslation: 'Тарҷумаи сегментро норавшан кунед (барои нишон додани он пахш кунед)',
-    showIntermediateResult: 'Нишон додани натиҷаи миёнаравӣ'
+    showIntermediateResult: 'Нишон додани натиҷаи миёнаравӣ',
+    intermediateResultModes: {
+      off: 'Ҳеҷ гоҳ',
+      auto: 'Авто',
+      always: 'Ҳамеша',
+    }
   },
   protectedLayout: {
     profile: 'Хона',

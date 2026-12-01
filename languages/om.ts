@@ -493,7 +493,12 @@ export const om: TranslationSchema = {
     blurOriginal: 'Kutaa duraa dukkanaa\'i (mul\'isuuf tuqa\'i)',
     interactiveTranslation: 'Hiikkaan Interactive (hojii bu\'a qabeessummaa hir\'isa)',
     blurTranslation: 'Hiikkaan kutaalee hin mul\'atu (mul\'isuuf tuqa\'i)',
-    showIntermediateResult: 'Bu\'aa giddu-galeessaa agarsiisi'
+    showIntermediateResult: 'Bu\'aa giddu-galeessaa agarsiisi',
+    intermediateResultModes: {
+      off: 'Gonkumaa',
+      auto: 'Ofumaan',
+      always: 'Yeroo hundaa',
+    }
   },
   protectedLayout: {
     profile: 'Manatti',

@@ -493,7 +493,12 @@ export const mt: TranslationSchema = {
     blurOriginal: 'Iddgħajjef is-segment oriġinali (tapp biex tiżvela)',
     interactiveTranslation: 'It-traduzzjoni interattiva (tnaqqas il-prestazzjoni)',
     blurTranslation: 'Tagħmel it-traduzzjoni tas-segment mċajpra (tilgħab biex turiha)',
-    showIntermediateResult: 'Uri r-riżultat intermedju'
+    showIntermediateResult: 'Uri r-riżultat intermedju',
+    intermediateResultModes: {
+      off: 'Qatt',
+      auto: 'Awtomatiku',
+      always: 'Dejjem',
+    }
   },
   protectedLayout: {
     profile: 'Id-dar',

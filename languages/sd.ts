@@ -493,7 +493,12 @@ export const sd: TranslationSchema = {
     blurOriginal: 'اصل ٽڪرو ڌنڌلو ڪريو (ان کي ڏيکارڻ لاءِ ٽيپ ڪريو)',
     interactiveTranslation: 'انٽرايڪٽو ترجمو (ڪارڪردگي گھٽائي ٿو)',
     blurTranslation: 'ڀاڱي جي ترجمي کي غائب ڪريو (ظاھر ڪرڻ لاءِ ٽيپ ڪريو)',
-    showIntermediateResult: 'وچولو نتيجو ڏيکاريو'
+    showIntermediateResult: 'وچولو نتيجو ڏيکاريو',
+    intermediateResultModes: {
+      off: 'ڪڏهن به نه',
+      auto: 'خودڪار',
+      always: 'هميشه',
+    }
   },
   protectedLayout: {
     profile: 'گهر',

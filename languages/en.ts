@@ -504,7 +504,12 @@ export const en: TranslationSchema = {
     blurOriginal: 'Blur the segment original (tap to reveal)',
     interactiveTranslation: 'Interactive translation (reduces performance)',
     blurTranslation: 'Blur the segment translation (tap to reveal)',
-    showIntermediateResult: 'Show intermediate result'
+    showIntermediateResult: 'Show intermediate result',
+    intermediateResultModes: {
+      off: 'Never',
+      auto: 'Auto',
+      always: 'Always',
+    }
   },
   protectedLayout: {
     profile: 'Home',

@@ -493,7 +493,12 @@ export const pa: TranslationSchema = {
     blurOriginal: 'ਮੂਲ ਭਾਗ ਨੂੰ ਧੁੰਦਲਾ ਕਰੋ (ਖੋਲ੍ਹਣ ਲਈ ਟੈਪ ਕਰੋ)',
     interactiveTranslation: 'ਇੰਟਰਐਕਟਿਵ ਅਨੁਵਾਦ (ਪ੍ਰਦਰਸ਼ਨ ਨੂੰ ਘਟਾਉਂਦਾ ਹੈ)',
     blurTranslation: 'ਭਾਗ ਅਨੁਵਾਦ ਨੂੰ ਧੁੰਦਲਾ ਕਰੋ (ਖੋਲ੍ਹਣ ਲਈ ਟੈਪ ਕਰੋ)',
-    showIntermediateResult: 'ਵਿਚਕਾਰਲਾ ਨਤੀਜਾ ਦਿਖਾਓ'
+    showIntermediateResult: 'ਵਿਚਕਾਰਲਾ ਨਤੀਜਾ ਦਿਖਾਓ',
+    intermediateResultModes: {
+      off: 'ਕਦੇ ਨਹੀਂ',
+      auto: 'ਆਟੋ',
+      always: 'ਹਮੇਸ਼ਾ',
+    }
   },
   protectedLayout: {
     profile: 'ਘਰ',

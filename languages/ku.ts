@@ -494,7 +494,12 @@ export const ku: TranslationSchema = {
     blurOriginal: 'Orîjînala beşê şêlû bike (bitikîne — veke)',
     interactiveTranslation: 'Werger a înteraktîv (performansê kêm dike)',
     blurTranslation: 'Wergera beşê şêlû bike (bitikîne — veke)',
-    showIntermediateResult: 'Encama navbeynê nîşan bide'
+    showIntermediateResult: 'Encama navbeynê nîşan bide',
+    intermediateResultModes: {
+      off: 'Qet',
+      auto: 'Otomatîk',
+      always: 'Her dem',
+    }
   },
   protectedLayout: {
     profile: 'Destpêk',

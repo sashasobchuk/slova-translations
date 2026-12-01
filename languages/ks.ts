@@ -493,7 +493,12 @@ export const ks: TranslationSchema = {
     blurOriginal: 'اصلی سیگمنٹ چُھ مسخ (ظٲہر کرنہٕ خٲطرٕہ ٹِپ کٔرو)',
     interactiveTranslation: 'انٹرایکٹو ٹرانسلیشن (کارکردگی کم کران)',
     blurTranslation: 'سیگمنٹ ٹرانسلیشن چُھ بُگل (ظٲہر کرنہٕ خٲطرٕ ٹِپ کٔرو)',
-    showIntermediateResult: 'درمیٲنی نتیجہ ہَوِو'
+    showIntermediateResult: 'درمیٲنی نتیجہ ہَوِو',
+    intermediateResultModes: {
+      off: 'کَہنہِ نہ',
+      auto: 'آٹو',
+      always: 'ہمیشہ',
+    }
   },
   protectedLayout: {
     profile: 'خانہٕ دار',

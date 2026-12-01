@@ -493,7 +493,12 @@ export const gl: TranslationSchema = {
     blurOriginal: 'Desfoque o segmento orixinal (toque para revelar)',
     interactiveTranslation: 'Tradución interactiva (reduz o rendemento)',
     blurTranslation: 'Desdibuxar a tradución do segmento (toque para revelar)',
-    showIntermediateResult: 'Mostrar o resultado intermedio'
+    showIntermediateResult: 'Mostrar o resultado intermedio',
+    intermediateResultModes: {
+      off: 'Nunca',
+      auto: 'Auto',
+      always: 'Sempre',
+    }
   },
   protectedLayout: {
     profile: 'Casa',

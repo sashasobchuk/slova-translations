@@ -493,7 +493,12 @@ export const ml: TranslationSchema = {
     blurOriginal: 'ഒറിജിനൽ സെഗ്മെന്റ് മങ്ങിക്കുക (വെളിപ്പെടുത്താൻ ടാപ്പുചെയ്യുക)',
     interactiveTranslation: 'ഇന്ററാക്ടീവ് വിവർത്തനം (പ്രകടനം കുറയ്ക്കുന്നു)',
     blurTranslation: 'സെഗ്മെന്റ് വിവർത്തനം മങ്ങിക്കുക (വെളിപ്പെടുത്താൻ ടാപ്പുചെയ്യുക)',
-    showIntermediateResult: 'ഇടക്കാല ഫലം കാണിക്കുക'
+    showIntermediateResult: 'ഇടക്കാല ഫലം കാണിക്കുക',
+    intermediateResultModes: {
+      off: 'ഒരിക്കലും ഇല്ല',
+      auto: 'ഓട്ടോ',
+      always: 'എപ്പോഴും',
+    }
   },
   protectedLayout: {
     profile: 'വീട്',

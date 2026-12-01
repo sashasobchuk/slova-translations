@@ -493,7 +493,12 @@ export const el: TranslationSchema = {
     blurOriginal: 'Σβήσε το αρχικό τμήμα (πατήστε για να αποκαλύψει)',
     interactiveTranslation: 'Διαδραστική μετάφραση (μειώνει την απόδοση)',
     blurTranslation: 'Θολώστε τη μετάφραση του τμήματος (πατήστε για να αποκαλύψει)',
-    showIntermediateResult: 'Εμφάνιση ενδιάμεσου αποτελέσματος'
+    showIntermediateResult: 'Εμφάνιση ενδιάμεσου αποτελέσματος',
+    intermediateResultModes: {
+      off: 'Ποτέ',
+      auto: 'Αυτόματα',
+      always: 'Πάντα',
+    }
   },
   protectedLayout: {
     profile: 'Αρχική',

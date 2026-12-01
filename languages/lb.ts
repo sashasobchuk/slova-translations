@@ -493,7 +493,12 @@ export const lb: TranslationSchema = {
     blurOriginal: 'Maacht dat ursprénglecht Segment verschwommen (tap fir et ze weisen)',
     interactiveTranslation: 'Interaktiv Iwwersetzung (reduzéiert d\'Leeschtung)',
     blurTranslation: 'Maacht d\'Segment Iwwersetzung verschwommen (Tap fir et ze weisen)',
-    showIntermediateResult: 'Zwëschenresultat uweisen'
+    showIntermediateResult: 'Zwëschenresultat uweisen',
+    intermediateResultModes: {
+      off: 'Ni',
+      auto: 'Auto',
+      always: 'Ëmmer',
+    }
   },
   protectedLayout: {
     profile: 'Heem',

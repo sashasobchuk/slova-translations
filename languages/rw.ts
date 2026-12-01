@@ -493,7 +493,12 @@ export const rw: TranslationSchema = {
     blurOriginal: 'Kumurika igice cy\'umwimerere (gukoraho kugirango ugaragaze)',
     interactiveTranslation: 'Ubuhinduzi buhuza (bugabanya imikorere)',
     blurTranslation: 'Gucura ubuhinduzi bw\'igice (gukoraho kugira ngo ugaragaze)',
-    showIntermediateResult: 'Erekana igisubizo hagati'
+    showIntermediateResult: 'Erekana igisubizo hagati',
+    intermediateResultModes: {
+      off: 'Ntabwo',
+      auto: 'Byikora',
+      always: 'Buri gihe',
+    }
   },
   protectedLayout: {
     profile: 'Iwacu',

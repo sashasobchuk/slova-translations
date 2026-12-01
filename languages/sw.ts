@@ -497,7 +497,12 @@ export const sw: TranslationSchema = {
     blurOriginal: 'Futa uwazi wa asili ya sehemu (gusa — fichua)',
     interactiveTranslation: 'Tafsiri shirikishi (hupunguza kasi)',
     blurTranslation: 'Futa uwazi wa tafsiri ya sehemu (gusa — fichua)',
-    showIntermediateResult: 'Onyesha matokeo ya kati'
+    showIntermediateResult: 'Onyesha matokeo ya kati',
+    intermediateResultModes: {
+      off: 'Kamwe',
+      auto: 'Otomatiki',
+      always: 'Daima',
+    }
   },
 
   protectedLayout: {

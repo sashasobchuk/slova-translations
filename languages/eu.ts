@@ -493,7 +493,12 @@ export const eu: TranslationSchema = {
     blurOriginal: 'Mugitu jatorrizko sekuentzia',
     interactiveTranslation: 'Itzulpen interaktiboa (errendimendua murrizten du)',
     blurTranslation: 'Segmentuaren itzulpena lauso bihurtzea (sakatu erakusteko)',
-    showIntermediateResult: 'Erakutsi tarteko emaitza'
+    showIntermediateResult: 'Erakutsi tarteko emaitza',
+    intermediateResultModes: {
+      off: 'Inoiz ez',
+      auto: 'Automatikoa',
+      always: 'Beti',
+    }
   },
   protectedLayout: {
     profile: 'Nire etxea',

@@ -493,7 +493,12 @@ export const mg: TranslationSchema = {
     blurOriginal: 'Afeno ny sombiny tany am-boalohany (tsindrio raha hanambara)',
     interactiveTranslation: 'Fandikan-teny ifanakalozan-kevitra (manalefaka ny fahombiazana)',
     blurTranslation: 'Hazavao ny fandikan\'ny fizarana (tsindrio raha hanambara)',
-    showIntermediateResult: 'Asehoy ny vokatra eo anelanelany'
+    showIntermediateResult: 'Asehoy ny vokatra eo anelanelany',
+    intermediateResultModes: {
+      off: 'Tsy mba',
+      auto: 'Automatika',
+      always: 'Foana',
+    }
   },
   protectedLayout: {
     profile: 'Any an-trano',

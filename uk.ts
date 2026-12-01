@@ -552,7 +552,12 @@ export const uk = {
     blurOriginal: 'Блюрити оригінал сегмента (тап — розкрити)',
     interactiveTranslation: 'Інтерактивний переклад (знижує продуктивність)',
     blurTranslation: 'Блюрити переклад сегмента (тап — розкрити)',
-    showIntermediateResult: 'Показувати проміжний результат'
+    showIntermediateResult: 'Показувати проміжний результат',
+    intermediateResultModes: {
+      off: 'Ніколи',
+      auto: 'Авто',
+      always: 'Завжди',
+    }
   },
 
   swipeUndo: {

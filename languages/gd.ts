@@ -493,7 +493,12 @@ export const gd: TranslationSchema = {
     blurOriginal: 'Dèan an earrann tùsail neo-shoilleir (buain gus a shealltainn)',
     interactiveTranslation: 'Eadar-theangachadh eadar-ghnìomhach (a \'lughdachadh coileanadh)',
     blurTranslation: 'Dèan eadar-theangachadh an earrann neo-shoilleir (tap gus a shealltainn)',
-    showIntermediateResult: 'Seall an toradh eadar-mheadhanach'
+    showIntermediateResult: 'Seall an toradh eadar-mheadhanach',
+    intermediateResultModes: {
+      off: 'Gu bràth',
+      auto: 'Fèin-obrachail',
+      always: 'An-còmhnaidh',
+    }
   },
   protectedLayout: {
     profile: 'Dachaigh',

@@ -494,7 +494,12 @@ export const ko: TranslationSchema = {
     blurOriginal: '세그먼트 원문 흐리게(탭하면 표시)',
     interactiveTranslation: '대화형 번역(성능 저하)',
     blurTranslation: '세그먼트 번역 흐리게(탭하면 표시)',
-    showIntermediateResult: '중간 결과 표시'
+    showIntermediateResult: '중간 결과 표시',
+    intermediateResultModes: {
+      off: '사용 안 함',
+      auto: '자동',
+      always: '항상',
+    }
   },
   protectedLayout: {
     profile: '홈',

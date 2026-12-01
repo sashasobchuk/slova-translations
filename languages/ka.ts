@@ -493,7 +493,12 @@ export const ka: TranslationSchema = {
     blurOriginal: 'გაფუჭება ორიგინალური სეგმენტისათვის (გასახსნელად დააჭირეთ)',
     interactiveTranslation: 'ინტერაქტიული თარგმანი (შეამცირებს შესრულებას)',
     blurTranslation: 'სეგმენტის თარგმნის გაფუჭება (გამოჩენისთვის დააჭირეთ)',
-    showIntermediateResult: 'შუალედური შედეგის ჩვენება'
+    showIntermediateResult: 'შუალედური შედეგის ჩვენება',
+    intermediateResultModes: {
+      off: 'არასოდეს',
+      auto: 'ავტო',
+      always: 'ყოველთვის',
+    }
   },
   protectedLayout: {
     profile: 'მთავარი',

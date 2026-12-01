@@ -493,7 +493,12 @@ export const so: TranslationSchema = {
     blurOriginal: 'Muuji qeybta asalka ah (taab si aad u muujiso)',
     interactiveTranslation: 'Turjumaadda isdhexgalka (waxay hoos u dhigeysaa waxqabadka)',
     blurTranslation: 'Ku shub qeybta turjumaada (taab si aad u muujiso)',
-    showIntermediateResult: 'Muuji natiijada dhexe'
+    showIntermediateResult: 'Muuji natiijada dhexe',
+    intermediateResultModes: {
+      off: 'Weligaa',
+      auto: 'Toos',
+      always: 'Mar walba',
+    }
   },
   protectedLayout: {
     profile: 'Guriga',

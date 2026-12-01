@@ -498,7 +498,12 @@ export const te: TranslationSchema = {
     blurOriginal: 'విభాగం మూలాన్ని బ్లర్ చేయి (నొక్కితే — చూపిస్తుంది)',
     interactiveTranslation: 'ఇంటరాక్టివ్ అనువాదం (పనితీరును తగ్గిస్తుంది)',
     blurTranslation: 'విభాగం అనువాదాన్ని బ్లర్ చేయి (నొక్కితే — చూపిస్తుంది)',
-    showIntermediateResult: 'మధ్యంతర ఫలితాన్ని చూపించు'
+    showIntermediateResult: 'మధ్యంతర ఫలితాన్ని చూపించు',
+    intermediateResultModes: {
+      off: 'ఎప్పుడూ కాదు',
+      auto: 'ఆటో',
+      always: 'ఎల్లప్పుడూ',
+    }
   },
 
   protectedLayout: {

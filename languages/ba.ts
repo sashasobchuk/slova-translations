@@ -493,7 +493,12 @@ export const ba: TranslationSchema = {
     blurOriginal: 'Оригиналь сегментты томалау (асыу өсөн тейеү)',
     interactiveTranslation: 'Интерактив тәржемә (эш һөҙөмтәлелеген кәметә)',
     blurTranslation: 'Сегмент тәржемәһен томалау (асыу өсөн тейеү)',
-    showIntermediateResult: 'Ара һөҙөмтәне күрһәт'
+    showIntermediateResult: 'Ара һөҙөмтәне күрһәт',
+    intermediateResultModes: {
+      off: 'Бер ҙә',
+      auto: 'Авто',
+      always: 'Һәр саҡ',
+    }
   },
   protectedLayout: {
     profile: 'Йорт',

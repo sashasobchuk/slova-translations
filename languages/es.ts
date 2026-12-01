@@ -499,7 +499,12 @@ export const es: TranslationSchema = {
     blurOriginal: 'Difuminar el original del segmento (toca para mostrar)',
     interactiveTranslation: 'Traducción interactiva (reduce el rendimiento)',
     blurTranslation: 'Difuminar la traducción del segmento (toca para mostrar)',
-    showIntermediateResult: 'Mostrar resultado intermedio'
+    showIntermediateResult: 'Mostrar resultado intermedio',
+    intermediateResultModes: {
+      off: 'Nunca',
+      auto: 'Auto',
+      always: 'Siempre',
+    }
   },
   protectedLayout: {
     profile: 'Inicio',

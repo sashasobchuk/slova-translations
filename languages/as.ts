@@ -493,7 +493,12 @@ export const as: TranslationSchema = {
     blurOriginal: 'মূল খণ্ডটো অস্পষ্ট কৰক (উন্মোচন কৰিবলৈ টেপ কৰক)',
     interactiveTranslation: 'পাৰস্পৰিক অনুবাদ (প্ৰদৰ্শন হ্ৰাস কৰে)',
     blurTranslation: 'খণ্ড অনুবাদক অস্পষ্ট কৰক (উন্মোচন কৰিবলৈ টেপ কৰক)',
-    showIntermediateResult: 'মধ্যৱৰ্তী ফলাফল দেখুৱাওক'
+    showIntermediateResult: 'মধ্যৱৰ্তী ফলাফল দেখুৱাওক',
+    intermediateResultModes: {
+      off: 'কেতিয়াও নহয়',
+      auto: 'স্বয়ংক্ৰিয়',
+      always: 'সদায়',
+    }
   },
   protectedLayout: {
     profile: 'ঘৰ',

@@ -499,7 +499,12 @@ export const bn: TranslationSchema = {
     blurOriginal: 'অংশের মূল ঝাপসা করুন (ট্যাপ করে দেখুন)',
     interactiveTranslation: 'ইন্টারঅ্যাক্টিভ অনুবাদ (পারফরম্যান্স কমায়)',
     blurTranslation: 'অংশের অনুবাদ ঝাপসা করুন (ট্যাপ করে দেখুন)',
-    showIntermediateResult: 'অন্তর্বর্তী ফলাফল দেখান'
+    showIntermediateResult: 'অন্তর্বর্তী ফলাফল দেখান',
+    intermediateResultModes: {
+      off: 'কখনও না',
+      auto: 'স্বয়ংক্রিয়',
+      always: 'সবসময়',
+    }
   },
   protectedLayout: {
     profile: 'হোম',

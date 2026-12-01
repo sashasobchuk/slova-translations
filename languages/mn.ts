@@ -493,7 +493,12 @@ export const mn: TranslationSchema = {
     blurOriginal: 'Анхны хэсгийг илрүүлнэ (илчлүүлэхийн тулд түрүүлнэ)',
     interactiveTranslation: 'Интерактив орчуулга (жицэтгэлийг бууруулдаг)',
     blurTranslation: 'Бүслэгийн орчуулгыг тодруулах (арчлахын тулд түрүүлнэ)',
-    showIntermediateResult: 'Завсрын үр дүнг харуулах'
+    showIntermediateResult: 'Завсрын үр дүнг харуулах',
+    intermediateResultModes: {
+      off: 'Хэзээ ч үгүй',
+      auto: 'Авто',
+      always: 'Үргэлж',
+    }
   },
   protectedLayout: {
     profile: 'Гэртээ',

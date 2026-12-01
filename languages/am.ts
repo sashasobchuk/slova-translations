@@ -501,7 +501,12 @@ export const am: TranslationSchema = {
     blurOriginal: 'የክፍሉን ዋና ጽሑፍ ደብዛዛ አድርግ (ለመግለጥ ንካ)',
     interactiveTranslation: 'በይነተገናኝ ትርጉም (አፈጻጸምን ይቀንሳል)',
     blurTranslation: 'የክፍሉን ትርጉም ደብዛዛ አድርግ (ለመግለጥ ንካ)',
-    showIntermediateResult: 'መካከለኛ ውጤት አሳይ'
+    showIntermediateResult: 'መካከለኛ ውጤት አሳይ',
+    intermediateResultModes: {
+      off: 'በጭራሽ',
+      auto: 'ራስ-ሰር',
+      always: 'ሁልጊዜ',
+    }
   },
 
   protectedLayout: {

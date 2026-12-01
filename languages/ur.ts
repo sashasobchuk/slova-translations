@@ -493,7 +493,12 @@ export const ur: TranslationSchema = {
     blurOriginal: 'اصل سیگمنٹ کو دھندلا کریں (ظاہر کرنے کے لئے تھپتھپائیں)',
     interactiveTranslation: 'انٹرایکٹو ترجمہ (کارکردگی کو کم کرتا ہے)',
     blurTranslation: 'سیگمنٹ ترجمہ دھندلا (ظاہر کرنے کے لئے ٹیپ کریں)',
-    showIntermediateResult: 'درمیانی نتیجہ دکھائیں'
+    showIntermediateResult: 'درمیانی نتیجہ دکھائیں',
+    intermediateResultModes: {
+      off: 'کبھی نہیں',
+      auto: 'خودکار',
+      always: 'ہمیشہ',
+    }
   },
   protectedLayout: {
     profile: 'ہوم',

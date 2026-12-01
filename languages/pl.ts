@@ -501,7 +501,12 @@ export const pl: TranslationSchema = {
     blurOriginal: 'Rozmywaj oryginał segmentu (dotknij — odsłoń)',
     interactiveTranslation: 'Tłumaczenie interaktywne (obniża wydajność)',
     blurTranslation: 'Rozmywaj tłumaczenie segmentu (dotknij — odsłoń)',
-    showIntermediateResult: 'Pokazuj wynik pośredni'
+    showIntermediateResult: 'Pokazuj wynik pośredni',
+    intermediateResultModes: {
+      off: 'Nigdy',
+      auto: 'Auto',
+      always: 'Zawsze',
+    }
   },
 
   protectedLayout: {

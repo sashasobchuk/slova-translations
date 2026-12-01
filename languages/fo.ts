@@ -493,7 +493,12 @@ export const fo: TranslationSchema = {
     blurOriginal: 'Tykkið fyri at avdúka upprunaliga partin',
     interactiveTranslation: 'Interaktiv týðing (minkar um virksemið)',
     blurTranslation: 'Tykkið fyri at avdúka',
-    showIntermediateResult: 'Vís millumúrslit'
+    showIntermediateResult: 'Vís millumúrslit',
+    intermediateResultModes: {
+      off: 'Aldrin',
+      auto: 'Sjálvvirkt',
+      always: 'Altíð',
+    }
   },
   protectedLayout: {
     profile: 'Heimið',

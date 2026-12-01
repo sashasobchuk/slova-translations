@@ -500,7 +500,12 @@ export const hi: TranslationSchema = {
     blurOriginal: 'खंड के मूल को धुंधला करें (टैप — खोलें)',
     interactiveTranslation: 'इंटरैक्टिव अनुवाद (प्रदर्शन घटाता है)',
     blurTranslation: 'खंड के अनुवाद को धुंधला करें (टैप — खोलें)',
-    showIntermediateResult: 'मध्यवर्ती परिणाम दिखाएँ'
+    showIntermediateResult: 'मध्यवर्ती परिणाम दिखाएँ',
+    intermediateResultModes: {
+      off: 'कभी नहीं',
+      auto: 'ऑटो',
+      always: 'हमेशा',
+    }
   },
   protectedLayout: {
     profile: 'होम',

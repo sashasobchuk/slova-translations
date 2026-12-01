@@ -493,7 +493,12 @@ export const my: TranslationSchema = {
     blurOriginal: 'မူရင်း အပိုင်းကို မှုန်ဝါးစေ (ဖေါ်ပြရန် နှိပ်ပါ)',
     interactiveTranslation: 'အပြန်အလှန် ဘာသာပြန်ခြင်း (စွမ်းဆောင်ရည်ကို လျော့ကျစေသည်)',
     blurTranslation: 'အပိုင်းအခြား ဘာသာပြန်မှုကို မှုန်ဝါးစေပါ (ဖွင့်ရန် နှိပ်ပါ)',
-    showIntermediateResult: 'ကြားဖြတ်ရလဒ်ကို ပြပါ'
+    showIntermediateResult: 'ကြားဖြတ်ရလဒ်ကို ပြပါ',
+    intermediateResultModes: {
+      off: 'ဘယ်တော့မှ မလုပ်',
+      auto: 'အလိုအလျောက်',
+      always: 'အမြဲ',
+    }
   },
   protectedLayout: {
     profile: 'အိမ်',

@@ -493,7 +493,12 @@ export const zu: TranslationSchema = {
     blurOriginal: 'Sula ingxenye yokuqala (thinta ukuze uveze)',
     interactiveTranslation: 'Ukuhumusha okuhambisanayo (kunciphisa ukusebenza)',
     blurTranslation: 'Sula ukuhumusha kwesigaba (thinta ukuze uveze)',
-    showIntermediateResult: 'Libonise umphumela ophakathi'
+    showIntermediateResult: 'Libonise umphumela ophakathi',
+    intermediateResultModes: {
+      off: 'Ungalokothi',
+      auto: 'Okuzenzakalelayo',
+      always: 'Njalo',
+    }
   },
   protectedLayout: {
     profile: 'Ikhaya',

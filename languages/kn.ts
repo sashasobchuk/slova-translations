@@ -493,7 +493,12 @@ export const kn: TranslationSchema = {
     blurOriginal: 'ಮೂಲ ಭಾಗವನ್ನು ಅಸ್ಪಷ್ಟಗೊಳಿಸಿ (ಪ್ರಕಟಿಸಲು ಟ್ಯಾಪ್ ಮಾಡಿ)',
     interactiveTranslation: 'ಸಂವಾದಾತ್ಮಕ ಅನುವಾದ (ಕಾರ್ಯಕ್ಷಮತೆಯನ್ನು ಕಡಿಮೆ ಮಾಡುತ್ತದೆ)',
     blurTranslation: 'ವಿಭಾಗದ ಅನುವಾದವನ್ನು ಅಸ್ಪಷ್ಟಗೊಳಿಸಿ (ಪ್ರಕಟಿಸಲು ಸ್ಪರ್ಶಿಸಿ)',
-    showIntermediateResult: 'ಮಧ್ಯಂತರ ಫಲಿತಾಂಶವನ್ನು ತೋರಿಸಿ'
+    showIntermediateResult: 'ಮಧ್ಯಂತರ ಫಲಿತಾಂಶವನ್ನು ತೋರಿಸಿ',
+    intermediateResultModes: {
+      off: 'ಎಂದಿಗೂ ಇಲ್ಲ',
+      auto: 'ಸ್ವಯಂ',
+      always: 'ಯಾವಾಗಲೂ',
+    }
   },
   protectedLayout: {
     profile: 'ಮನೆ',

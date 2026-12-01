@@ -501,7 +501,12 @@ export const tr: TranslationSchema = {
     blurOriginal: 'Bölümün orijinalini bulanıklaştır (dokun — göster)',
     interactiveTranslation: 'Etkileşimli çeviri (performansı düşürür)',
     blurTranslation: 'Bölümün çevirisini bulanıklaştır (dokun — göster)',
-    showIntermediateResult: 'Ara sonucu göster'
+    showIntermediateResult: 'Ara sonucu göster',
+    intermediateResultModes: {
+      off: 'Hiçbir zaman',
+      auto: 'Otomatik',
+      always: 'Her zaman',
+    }
   },
 
   protectedLayout: {

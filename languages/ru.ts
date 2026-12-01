@@ -497,7 +497,12 @@ export const ru: TranslationSchema = {
     blurOriginal: 'Размывать оригинал сегмента (нажми — раскрыть)',
     interactiveTranslation: 'Интерактивный перевод (снижает производительность)',
     blurTranslation: 'Размывать перевод сегмента (нажми — раскрыть)',
-    showIntermediateResult: 'Показывать промежуточный результат'
+    showIntermediateResult: 'Показывать промежуточный результат',
+    intermediateResultModes: {
+      off: 'Никогда',
+      auto: 'Авто',
+      always: 'Всегда',
+    }
   },
 
   protectedLayout: {

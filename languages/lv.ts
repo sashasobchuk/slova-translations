@@ -493,7 +493,12 @@ export const lv: TranslationSchema = {
     blurOriginal: 'Neskaidrs oriģinālais segments (piestipriniet, lai atklātu)',
     interactiveTranslation: 'Interaktīvs tulkojums (pazemina veiktspēju)',
     blurTranslation: 'Neskaidrs segmenta tulkojums (piestipriniet, lai atklātu)',
-    showIntermediateResult: 'Rādīt starprezultātu'
+    showIntermediateResult: 'Rādīt starprezultātu',
+    intermediateResultModes: {
+      off: 'Nekad',
+      auto: 'Auto',
+      always: 'Vienmēr',
+    }
   },
   protectedLayout: {
     profile: 'Mājoklis',

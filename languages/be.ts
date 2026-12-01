@@ -493,7 +493,12 @@ export const be: TranslationSchema = {
     blurOriginal: 'Размыць першапачатковы сегмент (націсніце, каб адкрыць)',
     interactiveTranslation: 'Інтэрактыўны пераклад (зніжае прадукцыйнасць)',
     blurTranslation: 'Размыць пераклад сегмента (націсніце, каб адкрыць)',
-    showIntermediateResult: 'Паказваць прамежкавы вынік'
+    showIntermediateResult: 'Паказваць прамежкавы вынік',
+    intermediateResultModes: {
+      off: 'Ніколі',
+      auto: 'Аўто',
+      always: 'Заўсёды',
+    }
   },
   protectedLayout: {
     profile: 'Дом',

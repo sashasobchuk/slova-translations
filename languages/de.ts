@@ -496,7 +496,12 @@ export const de: TranslationSchema = {
     blurOriginal: 'Segment-Original verwischen (Tippen — aufdecken)',
     interactiveTranslation: 'Interaktive Übersetzung (verringert die Leistung)',
     blurTranslation: 'Segment-Übersetzung verwischen (Tippen — aufdecken)',
-    showIntermediateResult: 'Zwischenergebnis anzeigen'
+    showIntermediateResult: 'Zwischenergebnis anzeigen',
+    intermediateResultModes: {
+      off: 'Nie',
+      auto: 'Auto',
+      always: 'Immer',
+    }
   },
 
   protectedLayout: {

@@ -502,7 +502,12 @@ export const zhHant: TranslationSchema = {
     blurOriginal: '模糊片段原文（點按 — 顯示）',
     interactiveTranslation: '互動式翻譯（會降低效能）',
     blurTranslation: '模糊片段譯文（點按 — 顯示）',
-    showIntermediateResult: '顯示中間結果'
+    showIntermediateResult: '顯示中間結果',
+    intermediateResultModes: {
+      off: '從不',
+      auto: '自動',
+      always: '始終',
+    }
   },
   protectedLayout: {
     profile: '首頁',

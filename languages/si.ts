@@ -493,7 +493,12 @@ export const si: TranslationSchema = {
     blurOriginal: 'මුල් කොටස අඳුරු කරන්න (පෙන්වන්න තට්ටු කරන්න)',
     interactiveTranslation: 'අන්තර් ක් රියාකාරී පරිවර්තනය (කාර්ය සාධනය අඩු කරයි)',
     blurTranslation: 'කොටස් පරිවර්තනය අඳුරු කරන්න (පෙන්වන්න තට්ටු කරන්න)',
-    showIntermediateResult: 'අතරමැදි ප්‍රතිඵලය පෙන්වන්න'
+    showIntermediateResult: 'අතරමැදි ප්‍රතිඵලය පෙන්වන්න',
+    intermediateResultModes: {
+      off: 'කිසිවිටෙක නැත',
+      auto: 'ස්වයංක්‍රීය',
+      always: 'සැමවිටම',
+    }
   },
   protectedLayout: {
     profile: 'නිවස',

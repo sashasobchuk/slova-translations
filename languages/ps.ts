@@ -493,7 +493,12 @@ export const ps: TranslationSchema = {
     blurOriginal: 'د اصلي برخې پټول (د ښکاره کولو لپاره ټک کړئ)',
     interactiveTranslation: 'متقابل ژباړه (کارکوونکي کموي)',
     blurTranslation: 'د برخې ژباړه (د څرګندولو لپاره ټایپ کړئ)',
-    showIntermediateResult: 'منځنی پایله وښیه'
+    showIntermediateResult: 'منځنی پایله وښیه',
+    intermediateResultModes: {
+      off: 'هېڅکله',
+      auto: 'اتوماتیک',
+      always: 'تل',
+    }
   },
   protectedLayout: {
     profile: 'کور ته',

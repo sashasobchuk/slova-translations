@@ -498,7 +498,12 @@ export const mr: TranslationSchema = {
     blurOriginal: 'विभागाचे मूळ अस्पष्ट करा (टॅप करा — उघडा)',
     interactiveTranslation: 'संवादी भाषांतर (कार्यक्षमता कमी होते)',
     blurTranslation: 'विभागाचे भाषांतर अस्पष्ट करा (टॅप करा — उघडा)',
-    showIntermediateResult: 'मध्यवर्ती निकाल दाखवा'
+    showIntermediateResult: 'मध्यवर्ती निकाल दाखवा',
+    intermediateResultModes: {
+      off: 'कधीही नाही',
+      auto: 'ऑटो',
+      always: 'नेहमी',
+    }
   },
 
   protectedLayout: {

@@ -493,7 +493,12 @@ export const hu: TranslationSchema = {
     blurOriginal: 'Elhomályosítja az eredeti részeket (megmutatja, ha rákattint)',
     interactiveTranslation: 'Interaktív fordítás (csökkenti a teljesítményt)',
     blurTranslation: 'Elhomályosítani a szegmens fordítását (nyomd meg, hogy feltárja)',
-    showIntermediateResult: 'Köztes eredmény megjelenítése'
+    showIntermediateResult: 'Köztes eredmény megjelenítése',
+    intermediateResultModes: {
+      off: 'Soha',
+      auto: 'Auto',
+      always: 'Mindig',
+    }
   },
   protectedLayout: {
     profile: 'Kezdőlap',

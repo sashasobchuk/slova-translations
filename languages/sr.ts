@@ -493,7 +493,12 @@ export const sr: TranslationSchema = {
     blurOriginal: 'Nejasan originalni segment (da otkrije dodir)',
     interactiveTranslation: 'Interaktivni prevod (smanjuje performanse)',
     blurTranslation: 'Nejasan prevod segmenta (natisni da otkrije)',
-    showIntermediateResult: 'Prikaži međurezultat'
+    showIntermediateResult: 'Prikaži međurezultat',
+    intermediateResultModes: {
+      off: 'Nikada',
+      auto: 'Auto',
+      always: 'Uvek',
+    }
   },
   protectedLayout: {
     profile: 'Početna',

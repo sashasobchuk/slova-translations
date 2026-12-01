@@ -493,7 +493,12 @@ export const ig: TranslationSchema = {
     blurOriginal: 'Mebie ihe mbụ ahụ (pịa iji kpughee)',
     interactiveTranslation: 'Ntughari mmekọrịta (na-ebelata arụmọrụ)',
     blurTranslation: 'Gbanwee nsụgharị nkebi ahụ (pịa iji kpughee)',
-    showIntermediateResult: 'Gosi nsonaazụ etiti'
+    showIntermediateResult: 'Gosi nsonaazụ etiti',
+    intermediateResultModes: {
+      off: 'Mba',
+      auto: 'Akpaghị aka',
+      always: 'Mgbe niile',
+    }
   },
   protectedLayout: {
     profile: 'Ụlọ',

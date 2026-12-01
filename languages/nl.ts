@@ -501,7 +501,12 @@ export const nl: TranslationSchema = {
     blurOriginal: 'Origineel van segment vervagen (tik — onthullen)',
     interactiveTranslation: 'Interactieve vertaling (verlaagt de prestaties)',
     blurTranslation: 'Vertaling van segment vervagen (tik — onthullen)',
-    showIntermediateResult: 'Tussenresultaat tonen'
+    showIntermediateResult: 'Tussenresultaat tonen',
+    intermediateResultModes: {
+      off: 'Nooit',
+      auto: 'Auto',
+      always: 'Altijd',
+    }
   },
 
   protectedLayout: {

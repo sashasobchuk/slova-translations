@@ -493,7 +493,12 @@ export const sq: TranslationSchema = {
     blurOriginal: 'Ndryshoni segmentin origjinal (kliko për ta zbuluar)',
     interactiveTranslation: 'Përkthimi interaktiv (mund të zvogëlojë performancën)',
     blurTranslation: 'Ndryshoni përkthimin e segmentit (kliko për të zbuluar)',
-    showIntermediateResult: 'Shfaq rezultatin e ndërmjetëm'
+    showIntermediateResult: 'Shfaq rezultatin e ndërmjetëm',
+    intermediateResultModes: {
+      off: 'Kurrë',
+      auto: 'Auto',
+      always: 'Gjithmonë',
+    }
   },
   protectedLayout: {
     profile: 'Shtëpi',

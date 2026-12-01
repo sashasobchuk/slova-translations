@@ -494,7 +494,12 @@ export const yo: TranslationSchema = {
     blurOriginal: 'Mú ẹ̀dà àkọ́kọ́ apá di bàìbàì (tẹ̀ — fi hàn)',
     interactiveTranslation: 'Ìtumọ̀ onírànṣọ̀rọ̀ (ń dín iṣẹ́ kù)',
     blurTranslation: 'Mú ìtumọ̀ apá di bàìbàì (tẹ̀ — fi hàn)',
-    showIntermediateResult: 'Fi abajade agbedemeji han'
+    showIntermediateResult: 'Fi abajade agbedemeji han',
+    intermediateResultModes: {
+      off: 'Rárá',
+      auto: 'Aládàáṣiṣẹ́',
+      always: 'Nígbà gbogbo',
+    }
   },
   protectedLayout: {
     profile: 'Ilé',

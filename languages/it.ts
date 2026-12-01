@@ -494,7 +494,12 @@ export const it: TranslationSchema = {
     blurOriginal: 'Sfoca l\'originale del segmento (tocca — mostra)',
     interactiveTranslation: 'Traduzione interattiva (riduce le prestazioni)',
     blurTranslation: 'Sfoca la traduzione del segmento (tocca — mostra)',
-    showIntermediateResult: 'Mostra il risultato intermedio'
+    showIntermediateResult: 'Mostra il risultato intermedio',
+    intermediateResultModes: {
+      off: 'Mai',
+      auto: 'Auto',
+      always: 'Sempre',
+    }
   },
   protectedLayout: {
     profile: 'Home',

@@ -493,7 +493,12 @@ export const yi: TranslationSchema = {
     blurOriginal: 'בלאָר די אָפּשניט אָריגינעל (טאַפּ צו אַנטדעקן)',
     interactiveTranslation: 'ינטעראַקטיוו איבערזעצונג (ראַדוסאַז פאָרשטעלונג)',
     blurTranslation: 'בלור די אָפּשניט איבערזעצונג (טאַפּ צו אַנטפּלעקן)',
-    showIntermediateResult: 'ווײַז דעם צווישן־רעזולטאַט'
+    showIntermediateResult: 'ווײַז דעם צווישן־רעזולטאַט',
+    intermediateResultModes: {
+      off: 'קײנמאל',
+      auto: 'אויטאָ',
+      always: 'תּמיד',
+    }
   },
   protectedLayout: {
     profile: 'היים',

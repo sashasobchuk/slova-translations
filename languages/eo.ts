@@ -493,7 +493,12 @@ export const eo: TranslationSchema = {
     blurOriginal: 'Malprecizigu la originalan parton (tuŝu por malkaŝi)',
     interactiveTranslation: 'Interaga tradukado (redukas efikecon)',
     blurTranslation: 'Malprecizigu la tradukon de la segmento (tuŝu por malkaŝi)',
-    showIntermediateResult: 'Montri meznivelan rezulton'
+    showIntermediateResult: 'Montri meznivelan rezulton',
+    intermediateResultModes: {
+      off: 'Neniam',
+      auto: 'Aŭto',
+      always: 'Ĉiam',
+    }
   },
   protectedLayout: {
     profile: 'Hejme',

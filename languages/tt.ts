@@ -493,7 +493,12 @@ export const tt: TranslationSchema = {
     blurOriginal: 'Баштагы сегментны томалау (күрсәтү өчен кагыгыз)',
     interactiveTranslation: 'Интерактив тәрҗемә (җитәкчелекне киметә)',
     blurTranslation: 'Сегментның тәрҗемәсен томалау (күрсәтү өчен кагыгыз)',
-    showIntermediateResult: 'Арадагы нәтиҗәне күрсәтергә'
+    showIntermediateResult: 'Арадагы нәтиҗәне күрсәтергә',
+    intermediateResultModes: {
+      off: 'Беркайчан',
+      auto: 'Авто',
+      always: 'Һәрвакыт',
+    }
   },
   protectedLayout: {
     profile: 'Өйгә',

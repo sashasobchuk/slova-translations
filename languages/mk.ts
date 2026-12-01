@@ -493,7 +493,12 @@ export const mk: TranslationSchema = {
     blurOriginal: 'Нејасен оригиналниот сегмент (притиснете за да го откриете)',
     interactiveTranslation: 'Интерактивен превод (понижува перформансите)',
     blurTranslation: 'Нејасен превод на сегмент (нагласување за да се открие)',
-    showIntermediateResult: 'Прикажи меѓурезултат'
+    showIntermediateResult: 'Прикажи меѓурезултат',
+    intermediateResultModes: {
+      off: 'Никогаш',
+      auto: 'Авто',
+      always: 'Секогаш',
+    }
   },
   protectedLayout: {
     profile: 'Домот',

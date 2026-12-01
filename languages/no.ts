@@ -494,7 +494,12 @@ export const no: TranslationSchema = {
     blurOriginal: 'Gjør original av segmentet uskarp (trykk — vis)',
     interactiveTranslation: 'Interaktiv oversettelse (reduserer ytelsen)',
     blurTranslation: 'Gjør oversettelse av segmentet uskarp (trykk — vis)',
-    showIntermediateResult: 'Vis mellomresultat'
+    showIntermediateResult: 'Vis mellomresultat',
+    intermediateResultModes: {
+      off: 'Aldri',
+      auto: 'Auto',
+      always: 'Alltid',
+    }
   },
   protectedLayout: {
     profile: 'Hjem',
