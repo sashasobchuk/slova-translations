@@ -1676,12 +1676,12 @@ export const mt: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Għajnuna biex ittejjeb Slova?',
-      consentText: 'It-trażmissjoni ta\' statistika anonima: pajjiż, lingwi, isem tal-pjattaforma (eż. YouTube), żbalji fis-sottotitolu u t-traduzzjoni, u l-ħin ta\' użu. Ebda indirizzi ta\' paġni, titoli ta\' vidjows, kliem jew sottotitli. Tista\' tbiddel dan fis-settings tal-estensjoni, fis-sezzjoni Statistika anonima.',
+      consentText: 'It-trażmissjoni ta\' statistika psewdonimizzata: pajjiż, lingwi, isem tal-pjattaforma (eż. YouTube), żbalji fis-sottotitolu u t-traduzzjoni, u l-ħin ta\' użu. Ebda indirizzi ta\' paġni, titoli ta\' vidjows, kliem jew sottotitli. Tista\' tbiddel dan fis-settings tal-estensjoni, fis-sezzjoni Statistika psewdonimizzata.',
       consentAllow: 'Ħalli',
       consentDeny: 'M\'għandekx tibgħat',
-      sectionTitle: 'Statistika anonima',
-      settingsLabel: 'Ibgħat statistika anonima (pajjiż, lingwi, pjattaforma, żbalji, ħin ta\' użu). Ebda indirizzi ta\' paġni, titoli ta\' vidjows, kliem jew sottotitli.',
-      settingsDetails: 'Dak li jintbagħat:\n• ID ta\' installazzjoni anonima każwali (mhux marbuta miegħek)\n• pajjiż (Google jiddeterminah mill-IP; l-indirizz IP nnifsu mhuwiex disponibbli fir-rapporti)\n• il-lingwi ta\' interfaċċja, ta\' tagħlim u ta\' traduzzjoni\n• il-verżjoni tal-estensjoni u l-brawżer\n• isem il-pjattaforma fejn infetħu s-sottotitli (YouTube, Netflix, eċċ. jew  oħra), u jekk sottotitli mgħobbija jew għaliex dawn ma rnexxilhomx\n• il-ħin u l-jiem ta\' użu mill-installazzjoni\nQatt ma ntbagħtet: l-indirizzi tal-paġna jew tas-sit, it-titoli tal-vidjo, il-kliem, is-sottotitli, it-traduzzjonijiet.'
+      sectionTitle: 'Statistika psewdonimizzata',
+      settingsLabel: 'Ibgħat statistika psewdonimizzata (pajjiż, lingwi, pjattaforma, żbalji, ħin ta\' użu). Ebda indirizzi ta\' paġni, titoli ta\' vidjows, kliem jew sottotitli.',
+      settingsDetails: 'Dak li jintbagħat:\n• ID ta\' installazzjoni każwali (mhux marbuta miegħek)\n• pajjiż (Google jiddeterminah mill-IP; l-indirizz IP nnifsu mhuwiex disponibbli fir-rapporti)\n• il-lingwi ta\' interfaċċja, ta\' tagħlim u ta\' traduzzjoni\n• il-verżjoni tal-estensjoni u l-brawżer\n• isem il-pjattaforma fejn infetħu s-sottotitli (YouTube, Netflix, eċċ. jew  oħra), u jekk sottotitli mgħobbija jew għaliex dawn ma rnexxilhomx\n• il-ħin u l-jiem ta\' użu mill-installazzjoni\nQatt ma ntbagħtet: l-indirizzi tal-paġna jew tas-sit, it-titoli tal-vidjo, il-kliem, is-sottotitli, it-traduzzjonijiet.'
     },
     translateSettings: {
       engineCustom: 'Traduttur personalizzat',

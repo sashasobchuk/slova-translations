@@ -1676,12 +1676,12 @@ export const tk: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Slova gowulandyrmaga kömek et?',
-      consentText: 'Anonim statistika ibermek: ýurt, diller, platforma ady (mes. YouTube), sözbaşy we terjime hatalary, we ulanylma wagty. Hiç bir sahypa adresi, wideonyň ady, sözi ýa-da sözbaşysy ýok. Siz muny Anonym statistika bölüminde üýtgedip bilersiňiz.',
+      consentText: 'Şahsyýetsizleşdirilen statistika ibermek: ýurt, diller, platforma ady (mes. YouTube), sözbaşy we terjime hatalary, we ulanylma wagty. Hiç bir sahypa adresi, wideonyň ady, sözi ýa-da sözbaşysy ýok. Siz muny Şahsyýetsizleşdirilen statistika bölüminde üýtgedip bilersiňiz.',
       consentAllow: 'Goý',
       consentDeny: 'Ýol berme',
-      sectionTitle: 'Anonim statistikalar',
-      settingsLabel: 'Adsyz statistika (ülke, diller, platforma, hatalar, ulanylýan wagt) ibermek. Hiç bir sahypa adresi, wideonyň ady, sözi ýa-da sözbaşysy ýok.',
-      settingsDetails: 'Nämeler iberilýär:\n• Siziň bilen baglanyşykly bolmadyk bir näbelli anonim gurluşyk ID-i\n• ýurt (Google IP-den kesgitleýär; IP-iň ady hasabatlarda berilmeýär)\n• aragatnaşyk dilleri, öwrenilýän we terjime edilýän diller\n• uzynlama nusgasy we ahtarçy\n• alty söz açylýan platformanyň ady (YouTube, Netflix, we ş.m. subtitleler ýüklenip başarmady ýa-da näme üçin ýüklenip başarmady\n• ulanmak wagty we gurluşygyndan bäri geçen günleri\nHiç iberilmedi: sahypa ýa-da sayt adresleri, wideonyň atlary, sözler, sözbaşlar, terjimeler.'
+      sectionTitle: 'Şahsyýetsizleşdirilen statistikalar',
+      settingsLabel: 'Şahsyýetsizleşdirilen statistika (ülke, diller, platforma, hatalar, ulanylýan wagt) ibermek. Hiç bir sahypa adresi, wideonyň ady, sözi ýa-da sözbaşysy ýok.',
+      settingsDetails: 'Nämeler iberilýär:\n• tötänleýin gurnama ID-si (siziň bilen baglanyşykly däl)\n• ýurt (Google IP-den kesgitleýär; IP-iň ady hasabatlarda berilmeýär)\n• aragatnaşyk dilleri, öwrenilýän we terjime edilýän diller\n• uzynlama nusgasy we ahtarçy\n• alty söz açylýan platformanyň ady (YouTube, Netflix, we ş.m. subtitleler ýüklenip başarmady ýa-da näme üçin ýüklenip başarmady\n• ulanmak wagty we gurluşygyndan bäri geçen günleri\nHiç iberilmedi: sahypa ýa-da sayt adresleri, wideonyň atlary, sözler, sözbaşlar, terjimeler.'
     },
     translateSettings: {
       engineCustom: 'Adatça terjimeçi',

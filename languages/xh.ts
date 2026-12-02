@@ -1676,12 +1676,12 @@ export const xh: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Uncedise ukuphucula Slova?',
-      consentText: 'Ukuthumela iinkcukacha-manani ezingaziwayo: ilizwe, iilwimi, igama leqonga (umz. YouTube), ii-subtitle kunye neempazamo zoguqulo, kunye nexesha lokusetyenziswa. Azikho iidilesi zamaphepha, izihloko zevidiyo, amagama okanye imibhalo engezantsi. Ungalutshintsha olu lwazi kwicandelo elithi "Anonymous statistics" kwicandelo elithi "Extension settings".',
+      consentText: 'Ukuthumela iinkcukacha-manani ezingenazo iinkcukacha zobuqu: ilizwe, iilwimi, igama leqonga (umz. YouTube), ii-subtitle kunye neempazamo zoguqulo, kunye nexesha lokusetyenziswa. Azikho iidilesi zamaphepha, izihloko zevidiyo, amagama okanye imibhalo engezantsi. Ungalutshintsha olu lwazi kwicandelo elithi "Iinkcukacha-manani ezingenazo iinkcukacha zobuqu" kwicandelo elithi "Extension settings".',
       consentAllow: 'Vumela',
       consentDeny: 'Musa ukuthumela',
-      sectionTitle: 'Iinkcukacha-manani ezingaziwayo',
-      settingsLabel: 'Thumela iinkcukacha-manani ezingaziwayo (ilizwe, iilwimi, iqonga, iimpazamo, ixesha lokusetyenziswa). Azikho iidilesi zamaphepha, izihloko zevidiyo, amagama okanye imibhalo engezantsi.',
-      settingsDetails: 'Yintoni ethunyelwayo:\n• i-ID yofakelo engaziwayo (engadibananga nawe)\n• ilizwe (Google liyibeka kwi-IP; idilesi ye-IP ngokwayo ayifumaneki kwiingxelo)\n• Iilwimi zokunxibelelana, zokufunda nezokuguqulela\n• inguqulelo yolwandiso nesikhangeli\n• igama leqonga apho imibhalo engezantsi ivuliwe khona (YouTube, Netflix, njl.njl. okanye enye), nokuba ingaba imibhalo engezantsi ilayishwe okanye kutheni ingaphumelelanga\n• ixesha lokusetyenziswa kunye neentsuku ukusukela ekufakweni\nAkukaze kuthunyelwe: iidilesi zamaphepha okanye zeendawo, izihloko zevidiyo, amagama, imibhalo engezantsi, iinguqulelo.'
+      sectionTitle: 'Iinkcukacha-manani ezingenazo iinkcukacha zobuqu',
+      settingsLabel: 'Thumela iinkcukacha-manani ezingenazo iinkcukacha zobuqu (ilizwe, iilwimi, iqonga, iimpazamo, ixesha lokusetyenziswa). Azikho iidilesi zamaphepha, izihloko zevidiyo, amagama okanye imibhalo engezantsi.',
+      settingsDetails: 'Yintoni ethunyelwayo:\n• i-ID yofakelo engacwangciswanga (engadibananga nawe)\n• ilizwe (Google liyibeka kwi-IP; idilesi ye-IP ngokwayo ayifumaneki kwiingxelo)\n• Iilwimi zokunxibelelana, zokufunda nezokuguqulela\n• inguqulelo yolwandiso nesikhangeli\n• igama leqonga apho imibhalo engezantsi ivuliwe khona (YouTube, Netflix, njl.njl. okanye enye), nokuba ingaba imibhalo engezantsi ilayishwe okanye kutheni ingaphumelelanga\n• ixesha lokusetyenziswa kunye neentsuku ukusukela ekufakweni\nAkukaze kuthunyelwe: iidilesi zamaphepha okanye zeendawo, izihloko zevidiyo, amagama, imibhalo engezantsi, iinguqulelo.'
     },
     translateSettings: {
       engineCustom: 'Isiguquli esenziwe ngokwezifiso',

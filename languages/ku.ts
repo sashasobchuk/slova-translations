@@ -1673,12 +1673,12 @@ export const ku: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Alîkariya baştirkirina Slova bikî?',
-      consentText: 'Statîstîkên nenas bişîne: welat, ziman, navê platformê (mînak YouTube), çewtiyên jêrnivîs û wergerê û dema bikaranînê. Bêyî navnîşanên rûpelan, sernavên vîdyoyan, peyv an jêrnivîsan. Tu dikarî vê hilbijartinê di mîhengên pêvekê de, beşa “Statîstîkên nenas”, biguherînî.',
+      consentText: 'Statîstîkên bê nasnameya kesane bişîne: welat, ziman, navê platformê (mînak YouTube), çewtiyên jêrnivîs û wergerê û dema bikaranînê. Bêyî navnîşanên rûpelan, sernavên vîdyoyan, peyv an jêrnivîsan. Tu dikarî vê hilbijartinê di mîhengên pêvekê de, beşa “Statîstîkên bê nasnameya kesane”, biguherînî.',
       consentAllow: 'Destûr bide',
       consentDeny: 'Neşîne',
-      sectionTitle: 'Statîstîkên nenas',
-      settingsLabel: 'Statîstîkên nenas bişîne (welat, ziman, platform, çewtî, dema bikaranînê). Bêyî navnîşanên rûpelan, sernavên vîdyoyan, peyv an jêrnivîsan.',
-      settingsDetails: 'Çi tê şandin:\n• nasnameyeke sazkirinê ya nenas û rasthatî (bi te ve ne girêdayî)\n• welat (Google ji IP’yê diyar dike; navnîşana IP bi xwe di raporan de tune ye)\n• zimanên navrû, fêrbûn û wergerê\n• guhertoya pêvekê û gerokê\n• navê platforma ku jêrnivîs lê hatine vekirin (YouTube, Netflix hwd. an “yên din”), û gelo jêrnivîs hatine barkirin an sedema têkçûnê\n• dema bikaranînê û hejmara rojên ji sazkirinê\nTu carî nayê şandin: navnîşanên rûpel an malperan, sernavên vîdyoyan, peyv, jêrnivîs, werger.'
+      sectionTitle: 'Statîstîkên bê nasnameya kesane',
+      settingsLabel: 'Statîstîkên bê nasnameya kesane bişîne (welat, ziman, platform, çewtî, dema bikaranînê). Bêyî navnîşanên rûpelan, sernavên vîdyoyan, peyv an jêrnivîsan.',
+      settingsDetails: 'Çi tê şandin:\n• nasnameyeke sazkirinê ya rasthatî (bi te ve ne girêdayî)\n• welat (Google ji IP’yê diyar dike; navnîşana IP bi xwe di raporan de tune ye)\n• zimanên navrû, fêrbûn û wergerê\n• guhertoya pêvekê û gerokê\n• navê platforma ku jêrnivîs lê hatine vekirin (YouTube, Netflix hwd. an “yên din”), û gelo jêrnivîs hatine barkirin an sedema têkçûnê\n• dema bikaranînê û hejmara rojên ji sazkirinê\nTu carî nayê şandin: navnîşanên rûpel an malperan, sernavên vîdyoyan, peyv, jêrnivîs, werger.'
     },
     translateSettings: {
       engineCustom: 'Wergêrê taybet',

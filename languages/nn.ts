@@ -1676,12 +1676,12 @@ export const nn: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Hjelp til med å forbetre Slova?',
-      consentText: 'Send anonym statistikk: land, språk, plattformnamn (t.d. YouTube), undertekst- og omsetjingsfeil, og brukstid. Det fins ikkje nokon adressar, videoar, tekstar eller undertekstar. Du kan endra dette i innstillingane til utvidinga, i seksjonen Anonyme statistikkar.',
+      consentText: 'Send pseudonymisert statistikk: land, språk, plattformnamn (t.d. YouTube), undertekst- og omsetjingsfeil, og brukstid. Det fins ikkje nokon adressar, videoar, tekstar eller undertekstar. Du kan endra dette i innstillingane til utvidinga, i seksjonen Pseudonymiserte statistikkar.',
       consentAllow: 'Lat vera',
       consentDeny: 'Ikkje send',
-      sectionTitle: 'Anonyme statistikkar',
-      settingsLabel: 'Send anonym statistikk (land, språk, plattform, feil, brukstid). Det fins ikkje nokon adressar, videoar, tekstar eller undertekstar.',
-      settingsDetails: 'Kva blir sendt:\n• ein tilfeldig anonym installasjons-ID (som ikkje er knytt til deg)\n• land (Google bestemmer det frå IP; IP-adressen sjølv er ikkje tilgjengeleg i rapportane)\n• grensesnitt, lærings- og omsetjingsspråk\n• Utvidingsversjon og nettlesar\n• Namnet på plattformen der undertekstane vart opna (YouTube, Netflix, etc. eller "andra") og om undertekstane vart lasta eller ikkje\n• Bruketid og dagar sidan installasjonen\nIkkje sendt: side eller nettadresse, videotitlar, ord, undertekstar, omsetjingar.'
+      sectionTitle: 'Pseudonymiserte statistikkar',
+      settingsLabel: 'Send pseudonymisert statistikk (land, språk, plattform, feil, brukstid). Det fins ikkje nokon adressar, videoar, tekstar eller undertekstar.',
+      settingsDetails: 'Kva blir sendt:\n• ein tilfeldig installasjons-ID (som ikkje er knytt til deg)\n• land (Google bestemmer det frå IP; IP-adressen sjølv er ikkje tilgjengeleg i rapportane)\n• grensesnitt, lærings- og omsetjingsspråk\n• Utvidingsversjon og nettlesar\n• Namnet på plattformen der undertekstane vart opna (YouTube, Netflix, etc. eller "andra") og om undertekstane vart lasta eller ikkje\n• Bruketid og dagar sidan installasjonen\nIkkje sendt: side eller nettadresse, videotitlar, ord, undertekstar, omsetjingar.'
     },
     translateSettings: {
       engineCustom: 'Omsetjar tilpassa',

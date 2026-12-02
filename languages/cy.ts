@@ -1676,12 +1676,12 @@ export const cy: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Helpu gwella Slova?',
-      consentText: 'Anfon ystadegau anhysbys: gwlad, ieithoedd, enw platfform (e.e. YouTube), camgymeriadau is-deitl a thraddodi, a\'r amser defnydd. Dim cyfeiriadau tudalennau, teitlau fideo, geiriau na isdeitlau. Gallwch newid hyn yn y gosodiadau estyniad, adran Ystadegau anhysbys.',
+      consentText: 'Anfon ystadegau wedi’u dad-adnabod: gwlad, ieithoedd, enw platfform (e.e. YouTube), camgymeriadau is-deitl a thraddodi, a\'r amser defnydd. Dim cyfeiriadau tudalennau, teitlau fideo, geiriau na isdeitlau. Gallwch newid hyn yn y gosodiadau estyniad, adran Ystadegau wedi’u dad-adnabod.',
       consentAllow: 'Caniatáu',
       consentDeny: 'Peidiwch â\'i hanfon',
-      sectionTitle: 'Ystadegau anhysbys',
-      settingsLabel: 'Anfon ystadegau anhysbys (wladwriaeth, ieithoedd, platfform, camgymeriadau, amser defnydd). Dim cyfeiriadau tudalennau, teitlau fideo, geiriau na isdeitlau.',
-      settingsDetails: 'Beth sy\'n cael ei anfon:\n• ID gosod anhysbys ar hap (nid yw\'n gysylltiedig â chi)\n• gwlad (Google yn ei bennu o\'r IP; nid yw\'r cyfeiriad IP ei hun ar gael mewn adroddiadau)\n• ieithoedd rhyngwyneb, dysgu a chyfieithu\n• fersiwn estyniad a porwr\n• enw\'r platfform lle agorwyd isdeitlau (YouTube, Netflix, ac ati. neu other), a ph\'un a oedd isdeitlau\'n cael eu llwytho neu pam eu bod wedi methu\n• amser defnyddio a diwrnodau ers ei osod\nNi anfonwyd erioed: cyfeiriadau tudalennau neu safleoedd, teitlau fideos, geiriau, isdeitlau, cyfieithiadau.'
+      sectionTitle: 'Ystadegau wedi’u dad-adnabod',
+      settingsLabel: 'Anfon ystadegau wedi’u dad-adnabod (wladwriaeth, ieithoedd, platfform, camgymeriadau, amser defnydd). Dim cyfeiriadau tudalennau, teitlau fideo, geiriau na isdeitlau.',
+      settingsDetails: 'Beth sy\'n cael ei anfon:\n• ID gosod ar hap (nid yw\'n gysylltiedig â chi)\n• gwlad (Google yn ei bennu o\'r IP; nid yw\'r cyfeiriad IP ei hun ar gael mewn adroddiadau)\n• ieithoedd rhyngwyneb, dysgu a chyfieithu\n• fersiwn estyniad a porwr\n• enw\'r platfform lle agorwyd isdeitlau (YouTube, Netflix, ac ati. neu other), a ph\'un a oedd isdeitlau\'n cael eu llwytho neu pam eu bod wedi methu\n• amser defnyddio a diwrnodau ers ei osod\nNi anfonwyd erioed: cyfeiriadau tudalennau neu safleoedd, teitlau fideos, geiriau, isdeitlau, cyfieithiadau.'
     },
     translateSettings: {
       engineCustom: 'cyfieithydd arferol',

@@ -1676,12 +1676,12 @@ export const sr: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Pomoći u poboljšanju Slova?',
-      consentText: 'Šalji anonimnu statistiku: zemlja, jezici, naziv platforme (npr. YouTube), greške titlova i prevoda i vreme korišćenja. Bez adresa stranica, naslova videa, reči ili titlova. Ovo možete promeniti u podešavanjima ekstenzije, u odeljku „Anonimna statistika“.',
+      consentText: 'Šalji depersonalizovanu statistiku: zemlja, jezici, naziv platforme (npr. YouTube), greške titlova i prevoda i vreme korišćenja. Bez adresa stranica, naslova videa, reči ili titlova. Ovo možete promeniti u podešavanjima ekstenzije, u odeljku „Depersonalizovana statistika“.',
       consentAllow: 'Dozvoli',
       consentDeny: 'Ne šalji',
-      sectionTitle: 'Anonimna statistika',
-      settingsLabel: 'Šalji anonimnu statistiku (zemlja, jezici, platforma, greške, vreme korišćenja). Bez adresa stranica, naslova videa, reči ili titlova.',
-      settingsDetails: 'Šta se šalje:\n• nasumični anonimni ID instalacije (nije povezan sa vama)\n• zemlja (Google je određuje na osnovu IP adrese; sama IP adresa nije dostupna u izveštajima)\n• jezik interfejsa, učenja i prevoda\n• verzija ekstenzije i pregledač\n• naziv platforme na kojoj su otvoreni titlovi (YouTube, Netflix itd. ili „ostalo“) i da li su se titlovi učitali ili zašto nisu uspeli\n• vreme korišćenja i dani od instalacije\nNikada se ne šalje: adrese stranica ili sajtova, naslovi videa, reči, titlovi, prevodi.'
+      sectionTitle: 'Depersonalizovana statistika',
+      settingsLabel: 'Šalji depersonalizovanu statistiku (zemlja, jezici, platforma, greške, vreme korišćenja). Bez adresa stranica, naslova videa, reči ili titlova.',
+      settingsDetails: 'Šta se šalje:\n• nasumični ID instalacije (nije povezan sa vama)\n• zemlja (Google je određuje na osnovu IP adrese; sama IP adresa nije dostupna u izveštajima)\n• jezik interfejsa, učenja i prevoda\n• verzija ekstenzije i pregledač\n• naziv platforme na kojoj su otvoreni titlovi (YouTube, Netflix itd. ili „ostalo“) i da li su se titlovi učitali ili zašto nisu uspeli\n• vreme korišćenja i dani od instalacije\nNikada se ne šalje: adrese stranica ili sajtova, naslovi videa, reči, titlovi, prevodi.'
     },
     translateSettings: {
       engineCustom: 'Prilagođeni prevodilac',

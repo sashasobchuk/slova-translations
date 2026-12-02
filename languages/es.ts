@@ -1692,12 +1692,12 @@ export const es: TranslationSchema = {
     },
     analytics: {
       consentTitle: '¿Ayudar a mejorar Slova?',
-      consentText: 'Enviar estadísticas anónimas: país, idiomas, nombre de la plataforma (por ejemplo, YouTube), errores de subtítulos y de traducción, y tiempo de uso. Sin direcciones de páginas, títulos de vídeos, palabras ni subtítulos. Puedes cambiarlo en los ajustes de la extensión, sección «Estadísticas anónimas».',
+      consentText: 'Enviar estadísticas seudonimizadas: país, idiomas, nombre de la plataforma (por ejemplo, YouTube), errores de subtítulos y de traducción, y tiempo de uso. Sin direcciones de páginas, títulos de vídeos, palabras ni subtítulos. Puedes cambiarlo en los ajustes de la extensión, sección «Estadísticas seudonimizadas».',
       consentAllow: 'Permitir',
       consentDeny: 'No enviar',
-      sectionTitle: 'Estadísticas anónimas',
-      settingsLabel: 'Enviar estadísticas anónimas (país, idiomas, plataforma, errores, tiempo de uso). Sin direcciones de páginas, títulos de vídeos, palabras ni subtítulos.',
-      settingsDetails: 'Qué se envía:\n• un identificador de instalación anónimo y aleatorio (no vinculado a ti)\n• el país (Google lo determina por la IP; la dirección IP no está disponible en los informes)\n• los idiomas de la interfaz, de aprendizaje y de traducción\n• la versión de la extensión y el navegador\n• el nombre de la plataforma donde se abrieron los subtítulos (YouTube, Netflix, etc. u «otra») y si los subtítulos se cargaron o el motivo del fallo\n• el tiempo de uso y los días desde la instalación\nNunca se envía: direcciones de páginas o sitios, títulos de vídeos, palabras, subtítulos ni traducciones.'
+      sectionTitle: 'Estadísticas seudonimizadas',
+      settingsLabel: 'Enviar estadísticas seudonimizadas (país, idiomas, plataforma, errores, tiempo de uso). Sin direcciones de páginas, títulos de vídeos, palabras ni subtítulos.',
+      settingsDetails: 'Qué se envía:\n• un identificador de instalación aleatorio (no vinculado a ti)\n• el país (Google lo determina por la IP; la dirección IP no está disponible en los informes)\n• los idiomas de la interfaz, de aprendizaje y de traducción\n• la versión de la extensión y el navegador\n• el nombre de la plataforma donde se abrieron los subtítulos (YouTube, Netflix, etc. u «otra») y si los subtítulos se cargaron o el motivo del fallo\n• el tiempo de uso y los días desde la instalación\nNunca se envía: direcciones de páginas o sitios, títulos de vídeos, palabras, subtítulos ni traducciones.'
     },
     translateSettings: {
       engineCustom: 'Traductor personalizado',

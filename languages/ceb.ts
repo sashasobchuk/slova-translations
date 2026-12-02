@@ -1676,12 +1676,12 @@ export const ceb: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Makatabang sa pagpauswag sa Slova?',
-      consentText: 'Ipadala ang dili-maila nga estadistika: nasud, mga pinulongan, ngalan sa plataporma (pananglitan. YouTube), subtitle ug mga sayop sa paghubad, ug panahon sa paggamit. Walay mga adres sa panid, mga titulo sa video, mga pulong o subtitles. Mahimo nimong usbon kini diha sa mga setting sa extension, seksyon Anonymous statistics.',
+      consentText: 'Ipadala ang walay personal nga pagkaila nga estadistika: nasud, mga pinulongan, ngalan sa plataporma (pananglitan. YouTube), subtitle ug mga sayop sa paghubad, ug panahon sa paggamit. Walay mga adres sa panid, mga titulo sa video, mga pulong o subtitles. Mahimo nimong usbon kini diha sa mga setting sa extension, seksyon Walay personal nga pagkaila statistics.',
       consentAllow: 'Pasagdi',
       consentDeny: 'Ayaw ipadala',
-      sectionTitle: 'Anonymous nga mga estadistika',
+      sectionTitle: 'Walay personal nga pagkaila nga mga estadistika',
       settingsLabel: 'Ipadala ang wala mailhi nga mga estadistika ( nasud, mga pinulongan, plataporma, mga sayop, oras sa paggamit). Walay mga adres sa panid, mga titulo sa video, mga pulong o subtitles.',
-      settingsDetails: 'Unsa ang gipadala:\n• usa ka random nga wala mailhi nga ID sa pag-instalar (dili nalangkit kanimo)\n• nasod (Google nagdeterminar niini gikan sa IP; ang IP address mismo dili makita diha sa mga taho)\n• mga pinulongan sa interface, pagkat-on ug paghubad\n• bersyon sa extension ug browser\n• ngalan sa plataporma diin gibuksan ang mga subtitle (YouTube, Netflix, ug uban pa. o other), ug kon ang mga subtitles loaded o ngano nga sila wala\n• panahon sa paggamit ug mga adlaw sukad sa pag-instalar\nWala gayud gipadala: mga adres sa panid o site, mga titulo sa video, mga pulong, mga subtitle, mga hubad.'
+      settingsDetails: 'Unsa ang gipadala:\n• usa ka random nga ID sa pag-instalar (dili nalangkit kanimo)\n• nasod (Google nagdeterminar niini gikan sa IP; ang IP address mismo dili makita diha sa mga taho)\n• mga pinulongan sa interface, pagkat-on ug paghubad\n• bersyon sa extension ug browser\n• ngalan sa plataporma diin gibuksan ang mga subtitle (YouTube, Netflix, ug uban pa. o other), ug kon ang mga subtitles loaded o ngano nga sila wala\n• panahon sa paggamit ug mga adlaw sukad sa pag-instalar\nWala gayud gipadala: mga adres sa panid o site, mga titulo sa video, mga pulong, mga subtitle, mga hubad.'
     },
     translateSettings: {
       engineCustom: 'Custom nga maghuhubad',

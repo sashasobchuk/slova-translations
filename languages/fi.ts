@@ -1676,12 +1676,12 @@ export const fi: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Auta parantamaan Slovaa?',
-      consentText: 'Lähetä anonyymejä tilastoja: maa, kielet, alustan nimi (esim. YouTube), tekstitys- ja käännösvirheet sekä käyttöaika. Ei verkko-osoitteita, videoiden otsikoita, sanoja tai tekstityksiä. Voit muuttaa tätä laajennuksen asetuksissa osiossa ”Anonyymit tilastot”.',
+      consentText: 'Lähetä pseudonymisoituja tilastoja: maa, kielet, alustan nimi (esim. YouTube), tekstitys- ja käännösvirheet sekä käyttöaika. Ei verkko-osoitteita, videoiden otsikoita, sanoja tai tekstityksiä. Voit muuttaa tätä laajennuksen asetuksissa osiossa ”Pseudonymisoidut tilastot”.',
       consentAllow: 'Salli',
       consentDeny: 'Älä lähetä',
-      sectionTitle: 'Anonyymit tilastot',
-      settingsLabel: 'Lähetä anonyymejä tilastoja (maa, kielet, alusta, virheet, käyttöaika). Ei verkko-osoitteita, videoiden otsikoita, sanoja tai tekstityksiä.',
-      settingsDetails: 'Mitä lähetetään:\n• satunnainen anonyymi asennustunnus (ei sidottu sinuun)\n• maa (Google määrittää sen IP-osoitteesta; itse IP-osoite ei näy raporteissa)\n• käyttöliittymä-, opiskelu- ja käännöskielet\n• laajennuksen versio ja selain\n• sen alustan nimi, jossa tekstitykset avattiin (YouTube, Netflix jne. tai ”muu”), ja latautuivatko tekstitykset tai miksi ne epäonnistuivat\n• käyttöaika ja päivät asennuksesta\nEi koskaan lähetetä: sivu- tai sivusto-osoitteita, videoiden otsikoita, sanoja, tekstityksiä, käännöksiä.'
+      sectionTitle: 'Pseudonymisoidut tilastot',
+      settingsLabel: 'Lähetä pseudonymisoituja tilastoja (maa, kielet, alusta, virheet, käyttöaika). Ei verkko-osoitteita, videoiden otsikoita, sanoja tai tekstityksiä.',
+      settingsDetails: 'Mitä lähetetään:\n• satunnainen asennustunnus (ei sidottu sinuun)\n• maa (Google määrittää sen IP-osoitteesta; itse IP-osoite ei näy raporteissa)\n• käyttöliittymä-, opiskelu- ja käännöskielet\n• laajennuksen versio ja selain\n• sen alustan nimi, jossa tekstitykset avattiin (YouTube, Netflix jne. tai ”muu”), ja latautuivatko tekstitykset tai miksi ne epäonnistuivat\n• käyttöaika ja päivät asennuksesta\nEi koskaan lähetetä: sivu- tai sivusto-osoitteita, videoiden otsikoita, sanoja, tekstityksiä, käännöksiä.'
     },
     translateSettings: {
       engineCustom: 'Mukautettu kääntäjä',

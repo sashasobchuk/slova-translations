@@ -1676,12 +1676,12 @@ export const sq: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Ndihmon për të përmirësuar Slova?',
-      consentText: 'Dërgoni statistika anonime: vend, gjuhë, emër i platformës (p.sh. YouTube), titrat dhe gabimet e përkthimit, dhe koha e përdorimit. Nuk ka adresa të faqeve, tituj të videove, fjalë ose titra. Ju mund ta ndryshoni këtë në cilësimet e shtojcës, në seksionin "Statistika anonime".',
+      consentText: 'Dërgoni statistika të pseudonimizuara: vend, gjuhë, emër i platformës (p.sh. YouTube), titrat dhe gabimet e përkthimit, dhe koha e përdorimit. Nuk ka adresa të faqeve, tituj të videove, fjalë ose titra. Ju mund ta ndryshoni këtë në cilësimet e shtojcës, në seksionin "Statistika të pseudonimizuara".',
       consentAllow: 'Lejoni',
       consentDeny: 'Mos e dërgo',
-      sectionTitle: 'Statistikat anonime',
-      settingsLabel: 'Dërgoni statistika anonime (vend, gjuhë, platformë, gabime, kohë përdorimi). Nuk ka adresa të faqeve, tituj të videove, fjalë ose titra.',
-      settingsDetails: 'Çfarë është dërguar:\n• një ID i rastësishëm i instalimit anonim (jo i lidhur me ju)\n• vendi (Google e përcakton atë nga IP; vetë adresa IP nuk është në dispozicion në raporte)\n• gjuhët e ndërfaqeve, të mësimit dhe të përkthimit\n• versionin e shtojcës dhe shfletuesin\n• emri i platformës ku u hapën titrat (YouTube, Netflix, etj. ose të tjera), dhe nëse titrat janë ngarkuar apo pse nuk kanë arritur\n• koha e përdorimit dhe ditët që nga instalimi\nAsnjëherë nuk është dërguar: adresat e faqeve ose faqeve, titujt e videove, fjalët, titrat, përkthimet.'
+      sectionTitle: 'Statistikat të pseudonimizuara',
+      settingsLabel: 'Dërgoni statistika të pseudonimizuara (vend, gjuhë, platformë, gabime, kohë përdorimi). Nuk ka adresa të faqeve, tituj të videove, fjalë ose titra.',
+      settingsDetails: 'Çfarë është dërguar:\n• një ID i rastësishëm i instalimit (jo i lidhur me ju)\n• vendi (Google e përcakton atë nga IP; vetë adresa IP nuk është në dispozicion në raporte)\n• gjuhët e ndërfaqeve, të mësimit dhe të përkthimit\n• versionin e shtojcës dhe shfletuesin\n• emri i platformës ku u hapën titrat (YouTube, Netflix, etj. ose të tjera), dhe nëse titrat janë ngarkuar apo pse nuk kanë arritur\n• koha e përdorimit dhe ditët që nga instalimi\nAsnjëherë nuk është dërguar: adresat e faqeve ose faqeve, titujt e videove, fjalët, titrat, përkthimet.'
     },
     translateSettings: {
       engineCustom: 'Përkthyes i personalizuar',

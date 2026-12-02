@@ -1676,12 +1676,12 @@ export const zu: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Ukusiza ukuthuthukisa Slova?',
-      consentText: 'Thumela izibalo ezingaziwa: izwe, izilimi, igama lesiteji (isib. YouTube), izihlokwana namaphutha okuhumusha, nesikhathi sokusetshenziswa. Awekho amakheli ekhasi, izihloko zamavidiyo, amagama noma imibhalo engezansi. Ungakushintsha lokhu kuzilungiselelo zesandiso, esigabeni Izibalo ezingaziwa.',
+      consentText: 'Thumela izibalo ezingenayo imininingwane yomuntu siqu: izwe, izilimi, igama lesiteji (isib. YouTube), izihlokwana namaphutha okuhumusha, nesikhathi sokusetshenziswa. Awekho amakheli ekhasi, izihloko zamavidiyo, amagama noma imibhalo engezansi. Ungakushintsha lokhu kuzilungiselelo zesandiso, esigabeni Izibalo ezingenayo imininingwane yomuntu siqu.',
       consentAllow: 'Vumela',
       consentDeny: 'Ungathumeli',
-      sectionTitle: 'Izibalo ezingaziwa',
-      settingsLabel: 'Thumela izibalo ezingaziwa (izwe, izilimi, ipulatifomu, amaphutha, isikhathi sokusetshenziswa). Awekho amakheli ekhasi, izihloko zamavidiyo, amagama noma imibhalo engezansi.',
-      settingsDetails: 'Okuthunyelwayo:\n• i-ID yokufaka engaziwa (engaxhunyanisiwe nawe)\n• izwe (Google lilinquma kusuka ku-IP; ikheli le-IP ngokwalo alitholakali emibikweni)\n• izilimi zokuxhumana, zokufunda nezokuhumusha\n• inguqulo yesandiso nesiphequluli\n• igama lesiteji lapho kwavulwa khona imibhalo engezansi (YouTube, Netflix, njll. noma other), nokuthi ngabe imibhalo engezansi ilayishiwe noma kungani yehlulekile\n• isikhathi sokusetshenziswa nezinsuku kusukela ekufakweni\nAkukaze kuthunyelwe: ikheli lekhasi noma lesayithi, izihloko zamavidiyo, amagama, imibhalo engezansi, ukuhumusha.'
+      sectionTitle: 'Izibalo ezingenayo imininingwane yomuntu siqu',
+      settingsLabel: 'Thumela izibalo ezingenayo imininingwane yomuntu siqu (izwe, izilimi, ipulatifomu, amaphutha, isikhathi sokusetshenziswa). Awekho amakheli ekhasi, izihloko zamavidiyo, amagama noma imibhalo engezansi.',
+      settingsDetails: 'Okuthunyelwayo:\n• i-ID yokufaka engahleliwe (engaxhunyanisiwe nawe)\n• izwe (Google lilinquma kusuka ku-IP; ikheli le-IP ngokwalo alitholakali emibikweni)\n• izilimi zokuxhumana, zokufunda nezokuhumusha\n• inguqulo yesandiso nesiphequluli\n• igama lesiteji lapho kwavulwa khona imibhalo engezansi (YouTube, Netflix, njll. noma other), nokuthi ngabe imibhalo engezansi ilayishiwe noma kungani yehlulekile\n• isikhathi sokusetshenziswa nezinsuku kusukela ekufakweni\nAkukaze kuthunyelwe: ikheli lekhasi noma lesayithi, izihloko zamavidiyo, amagama, imibhalo engezansi, ukuhumusha.'
     },
     translateSettings: {
       engineCustom: 'Umhumushi Ngokwezifiso',

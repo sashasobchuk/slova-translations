@@ -1676,12 +1676,12 @@ export const sn: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Kubatsira kuvandudza Slova?',
-      consentText: 'Tumira nhamba dzisingazivikanwe: nyika, mitauro, zita repuratifomu (semuenzaniso YouTube), subtitle uye shanduro zvikanganiso, uye kushandiswa nguva. Hapana kero dzepeji, mazita evhidhiyo, mazwi kana zvinyorwa zvidiki. Unogona kuchinja izvi muzvirongwa zvekuwedzera, chikamu Anonymous statistics.',
+      consentText: 'Tumira nhamba dzisina ruzivo rwemunhu: nyika, mitauro, zita repuratifomu (semuenzaniso YouTube), subtitle uye shanduro zvikanganiso, uye kushandiswa nguva. Hapana kero dzepeji, mazita evhidhiyo, mazwi kana zvinyorwa zvidiki. Unogona kuchinja izvi muzvirongwa zvekuwedzera, chikamu Nhamba dzisina ruzivo rwemunhu.',
       consentAllow: 'Bvumira',
       consentDeny: 'Usatumira',
-      sectionTitle: 'Nhamba dzisingazivikanwi',
-      settingsLabel: 'Tumira nhamba dzisingazivikanwe (nyika, mitauro, chikuva, zvikanganiso, nguva yekushandisa). Hapana kero dzepeji, mazita evhidhiyo, mazwi kana zvinyorwa zvidiki.',
-      settingsDetails: 'Chinotumirwa:\n• ID yokugadza isingazivikanwi isingazivikanwi (isina kubatana newe)\n• nyika (Google inozvisarudzira kubva kuIP; kero yeIP pachayo haisi kuwanika mumishumo)\n• mitauro yokukurukura nayo, yokudzidza uye yokushandura\n• shanduro yokuwedzera uye mubrowser\n• zita repuratifomu apo zvinyorwa zviduku zvakazarurwa (YouTube, Netflix, nezvimwewo. kana other), uye kana Subtitles akatakurwa kana nei vakakundikana\n• nguva yokushandisa uye mazuva kubvira pakuiswa\nNever sent: mapeji kana nzvimbo dzekero, mavhidhiyo mazita, mazwi, subtitles, shanduro.'
+      sectionTitle: 'Nhamba dzisina ruzivo rwemunhu',
+      settingsLabel: 'Tumira nhamba dzisina ruzivo rwemunhu (nyika, mitauro, chikuva, zvikanganiso, nguva yekushandisa). Hapana kero dzepeji, mazita evhidhiyo, mazwi kana zvinyorwa zvidiki.',
+      settingsDetails: 'Chinotumirwa:\n• ID yokugadza yakasarudzwa zvisina hurongwa (isina kubatana newe)\n• nyika (Google inozvisarudzira kubva kuIP; kero yeIP pachayo haisi kuwanika mumishumo)\n• mitauro yokukurukura nayo, yokudzidza uye yokushandura\n• shanduro yokuwedzera uye mubrowser\n• zita repuratifomu apo zvinyorwa zviduku zvakazarurwa (YouTube, Netflix, nezvimwewo. kana other), uye kana Subtitles akatakurwa kana nei vakakundikana\n• nguva yokushandisa uye mazuva kubvira pakuiswa\nNever sent: mapeji kana nzvimbo dzekero, mavhidhiyo mazita, mazwi, subtitles, shanduro.'
     },
     translateSettings: {
       engineCustom: 'Mushanduri Akasarudzika',

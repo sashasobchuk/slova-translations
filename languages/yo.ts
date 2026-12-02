@@ -1685,12 +1685,12 @@ export const yo: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Ṣe ìrànlọ́wọ́ láti mú Slova dára síi?',
-      consentText: 'Fi ìṣirò aláìdámọ̀ ránṣẹ́: orílẹ̀-èdè, èdè, orúkọ pẹpẹ (fún àpẹẹrẹ YouTube), àṣìṣe àkọlé àti ìtúmọ̀, àti àkókò lílò. Láìsí àdírẹ́sì ojú-ewé, àkọlé fídíò, ọ̀rọ̀ tàbí àkọlé. O lè yí yíyàn padà nínú àwọn ètò ẹ̀yà àfikún, abala “Ìṣirò aláìdámọ̀”.',
+      consentText: 'Fi ìṣirò tí a ti yọ ìdánimọ̀ kúrò ránṣẹ́: orílẹ̀-èdè, èdè, orúkọ pẹpẹ (fún àpẹẹrẹ YouTube), àṣìṣe àkọlé àti ìtúmọ̀, àti àkókò lílò. Láìsí àdírẹ́sì ojú-ewé, àkọlé fídíò, ọ̀rọ̀ tàbí àkọlé. O lè yí yíyàn padà nínú àwọn ètò ẹ̀yà àfikún, abala “Ìṣirò tí a ti yọ ìdánimọ̀ kúrò”.',
       consentAllow: 'Gbà láàyè',
       consentDeny: 'Má ṣe fi ránṣẹ́',
-      sectionTitle: 'Ìṣirò aláìdámọ̀',
-      settingsLabel: 'Fi ìṣirò aláìdámọ̀ ránṣẹ́ (orílẹ̀-èdè, èdè, pẹpẹ, àṣìṣe, àkókò lílò). Láìsí àdírẹ́sì ojú-ewé, àkọlé fídíò, ọ̀rọ̀ tàbí àkọlé.',
-      settingsDetails: 'Ohun tí a fi ránṣẹ́:\n• ID fífi sórí ẹ̀rọ aláìdámọ̀ àìròtẹ́lẹ̀ (kò ní í ṣe pẹ̀lú rẹ)\n• orílẹ̀-èdè (Google ló ń pinnu rẹ̀ láti IP; àdírẹ́sì IP fúnra rẹ̀ kò sí nínú àwọn ìròyìn)\n• èdè ìbáṣepọ̀, èdè ìkẹ́kọ̀ọ́ àti èdè ìtúmọ̀\n• ẹ̀yà ẹ̀yà àfikún àti aṣàwákiri\n• orúkọ pẹpẹ tí a ti ṣí àkọlé (YouTube, Netflix àti bẹ́ẹ̀ bẹ́ẹ̀ lọ tàbí “òmíràn”), àti bóyá àkọlé gbé tàbí ìdí tí ó fi kùnà\n• àkókò lílò àti iye ọjọ́ láti ìgbà tí a ti fi sórí ẹ̀rọ\nA kì í fi ránṣẹ́ láé: àdírẹ́sì ojú-ewé tàbí ojú-òpó, àkọlé fídíò, ọ̀rọ̀, àkọlé, ìtúmọ̀.'
+      sectionTitle: 'Ìṣirò tí a ti yọ ìdánimọ̀ kúrò',
+      settingsLabel: 'Fi ìṣirò tí a ti yọ ìdánimọ̀ kúrò ránṣẹ́ (orílẹ̀-èdè, èdè, pẹpẹ, àṣìṣe, àkókò lílò). Láìsí àdírẹ́sì ojú-ewé, àkọlé fídíò, ọ̀rọ̀ tàbí àkọlé.',
+      settingsDetails: 'Ohun tí a fi ránṣẹ́:\n• ID fífi sórí ẹ̀rọ àìròtẹ́lẹ̀ (kò ní í ṣe pẹ̀lú rẹ)\n• orílẹ̀-èdè (Google ló ń pinnu rẹ̀ láti IP; àdírẹ́sì IP fúnra rẹ̀ kò sí nínú àwọn ìròyìn)\n• èdè ìbáṣepọ̀, èdè ìkẹ́kọ̀ọ́ àti èdè ìtúmọ̀\n• ẹ̀yà ẹ̀yà àfikún àti aṣàwákiri\n• orúkọ pẹpẹ tí a ti ṣí àkọlé (YouTube, Netflix àti bẹ́ẹ̀ bẹ́ẹ̀ lọ tàbí “òmíràn”), àti bóyá àkọlé gbé tàbí ìdí tí ó fi kùnà\n• àkókò lílò àti iye ọjọ́ láti ìgbà tí a ti fi sórí ẹ̀rọ\nA kì í fi ránṣẹ́ láé: àdírẹ́sì ojú-ewé tàbí ojú-òpó, àkọlé fídíò, ọ̀rọ̀, àkọlé, ìtúmọ̀.'
     },
     translateSettings: {
       engineCustom: 'Olùtúmọ̀ tirẹ̀',

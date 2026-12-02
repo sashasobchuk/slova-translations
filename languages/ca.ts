@@ -1675,12 +1675,12 @@ export const ca: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Vols ajudar a millorar Slova?',
-      consentText: 'Envia estadístiques anònimes: país, idiomes, nom de la plataforma (p. ex. YouTube), errors de subtítols i traducció, i temps d\'ús. Sense adreces de pàgines, títols de vídeos, paraules ni subtítols. Pots canviar això a la configuració de l\'extensió, secció «Estadístiques anònimes».',
+      consentText: 'Envia estadístiques despersonalitzades: país, idiomes, nom de la plataforma (p. ex. YouTube), errors de subtítols i traducció, i temps d\'ús. Sense adreces de pàgines, títols de vídeos, paraules ni subtítols. Pots canviar això a la configuració de l\'extensió, secció «Estadístiques despersonalitzades».',
       consentAllow: 'Permet',
       consentDeny: 'No ho enviïs',
-      sectionTitle: 'Estadístiques anònimes',
-      settingsLabel: 'Envia estadístiques anònimes (país, idiomes, plataforma, errors, temps d\'ús). Sense adreces de pàgines, títols de vídeos, paraules ni subtítols.',
-      settingsDetails: 'Què s\'envia:\n• un identificador d\'instal·lació anònim aleatori (no vinculat a tu)\n• el país (Google el determina a partir de la IP; l\'adreça IP en si no apareix als informes)\n• idiomes de la interfície, d\'aprenentatge i de traducció\n• versió de l\'extensió i navegador\n• nom de la plataforma on s\'han obert els subtítols (YouTube, Netflix, etc. o «altres»), i si els subtítols s\'han carregat o per què han fallat\n• temps d\'ús i dies des de la instal·lació\nMai s\'envia: adreces de pàgines o llocs, títols de vídeos, paraules, subtítols, traduccions.'
+      sectionTitle: 'Estadístiques despersonalitzades',
+      settingsLabel: 'Envia estadístiques despersonalitzades (país, idiomes, plataforma, errors, temps d\'ús). Sense adreces de pàgines, títols de vídeos, paraules ni subtítols.',
+      settingsDetails: 'Què s\'envia:\n• un identificador d\'instal·lació aleatori (no vinculat a tu)\n• el país (Google el determina a partir de la IP; l\'adreça IP en si no apareix als informes)\n• idiomes de la interfície, d\'aprenentatge i de traducció\n• versió de l\'extensió i navegador\n• nom de la plataforma on s\'han obert els subtítols (YouTube, Netflix, etc. o «altres»), i si els subtítols s\'han carregat o per què han fallat\n• temps d\'ús i dies des de la instal·lació\nMai s\'envia: adreces de pàgines o llocs, títols de vídeos, paraules, subtítols, traduccions.'
     },
     translateSettings: {
       engineCustom: 'Traductor personalitzat',

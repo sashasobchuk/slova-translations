@@ -1676,12 +1676,12 @@ export const eo: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Helpu plibonigi Slova?',
-      consentText: 'Sendu anonimajn statistikojn: lando, lingvoj, platformo nomo (ekz. YouTube), subtekstoj kaj tradukaj eraroj, kaj uzotempo. Sen adresoj, sen videoj, sen vortoj, sen subtekstoj. Vi povas ŝanĝi tion en la agordoj de la etendaĵo, sekcio "Anonimaj statistikoj".',
+      consentText: 'Sendu senpersonigitajn statistikojn: lando, lingvoj, platformo nomo (ekz. YouTube), subtekstoj kaj tradukaj eraroj, kaj uzotempo. Sen adresoj, sen videoj, sen vortoj, sen subtekstoj. Vi povas ŝanĝi tion en la agordoj de la etendaĵo, sekcio "Senpersonigitaj statistikoj".',
       consentAllow: 'Permesu',
       consentDeny: 'Ne sendu',
-      sectionTitle: 'Anonimaj statistikoj',
-      settingsLabel: 'Sendu anonimajn statistikojn (lando, lingvoj, platformo, eraroj, uzotempo). Sen adresoj, sen videoj, sen vortoj, sen subtekstoj.',
-      settingsDetails: 'Kio estas sendita:\n• hazarda anonima instalado ID (ne ligita al vi)\n• lando (Google determinas ĝin de la IP; la IP-adreso mem ne estas havebla en raportoj)\n• interfaco, lernado kaj traduklingvoj\n• plilongigversio kaj retumilo\n• nomo de la platformo kie subtekstoj estis malfermitaj (YouTube, Netflix, ktp. aŭ "alio"), kaj se la titoloj de la filmeto estis streĉitaj aŭ ne estis streĉitaj\n• uzotempo kaj tagoj post instalado\nNeniam sendita: paĝaj aŭ retejaj adresoj, videotitoloj, vortoj, subtekstoj, tradukoj.'
+      sectionTitle: 'Senpersonigitaj statistikoj',
+      settingsLabel: 'Sendu senpersonigitajn statistikojn (lando, lingvoj, platformo, eraroj, uzotempo). Sen adresoj, sen videoj, sen vortoj, sen subtekstoj.',
+      settingsDetails: 'Kio estas sendita:\n• hazarda instalado ID (ne ligita al vi)\n• lando (Google determinas ĝin de la IP; la IP-adreso mem ne estas havebla en raportoj)\n• interfaco, lernado kaj traduklingvoj\n• plilongigversio kaj retumilo\n• nomo de la platformo kie subtekstoj estis malfermitaj (YouTube, Netflix, ktp. aŭ "alio"), kaj se la titoloj de la filmeto estis streĉitaj aŭ ne estis streĉitaj\n• uzotempo kaj tagoj post instalado\nNeniam sendita: paĝaj aŭ retejaj adresoj, videotitoloj, vortoj, subtekstoj, tradukoj.'
     },
     translateSettings: {
       engineCustom: 'Persona tradukilo',

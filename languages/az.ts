@@ -1676,12 +1676,12 @@ export const az: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Slova yaxşılaşdırmaq kömək?',
-      consentText: 'Anonim statistika göndərin: ölkə, dillər, platforma adı (məsələn. YouTube), altyazı və tərcümə səhvləri və istifadə müddəti. Səhifə ünvanları, video başlıqları, sözlər və ya altyazı yoxdur. Bunu Anonim statistika bölməsindəki uzantı parametrlərində dəyişdirə bilərsiniz.',
+      consentText: 'Şəxsiyyətsizləşdirilmiş statistika göndərin: ölkə, dillər, platforma adı (məsələn. YouTube), altyazı və tərcümə səhvləri və istifadə müddəti. Səhifə ünvanları, video başlıqları, sözlər və ya altyazı yoxdur. Bunu Şəxsiyyətsizləşdirilmiş statistika bölməsindəki uzantı parametrlərində dəyişdirə bilərsiniz.',
       consentAllow: 'İcazə verin',
       consentDeny: 'Göndərmə',
-      sectionTitle: 'Anonim statistika',
-      settingsLabel: 'Anonim statistika göndərin (ölkə, dillər, platforma, səhvlər, istifadə müddəti). Səhifə ünvanları, video başlıqları, sözlər və ya altyazı yoxdur.',
-      settingsDetails: 'Nə göndərilir:\n• təsadüfi anonim quraşdırma ID (sizinlə əlaqəli deyil)\n• ölkə (Google onu IP-dən təyin edir; IP ünvanının özü hesabatlarda mövcud deyil)\n• interfeys, öyrənmə və tərcümə dilləri\n• uzantı versiyası və brauzer\n• altyazıların açıldığı platformanın adı (YouTube, Netflix və s. və ya other), və ya altyazı yükləndi və ya niyə onlar uğursuz\n• İstifadə müddəti və quraşdırıldıqdan sonra günlər\nHeç vaxt göndərilmədi: səhifə və ya sayt ünvanları, video başlıqları, sözlər, altyazılar, tərcümələr.'
+      sectionTitle: 'Şəxsiyyətsizləşdirilmiş statistika',
+      settingsLabel: 'Şəxsiyyətsizləşdirilmiş statistika göndərin (ölkə, dillər, platforma, səhvlər, istifadə müddəti). Səhifə ünvanları, video başlıqları, sözlər və ya altyazı yoxdur.',
+      settingsDetails: 'Nə göndərilir:\n• təsadüfi quraşdırma ID (sizinlə əlaqəli deyil)\n• ölkə (Google onu IP-dən təyin edir; IP ünvanının özü hesabatlarda mövcud deyil)\n• interfeys, öyrənmə və tərcümə dilləri\n• uzantı versiyası və brauzer\n• altyazıların açıldığı platformanın adı (YouTube, Netflix və s. və ya other), və ya altyazı yükləndi və ya niyə onlar uğursuz\n• İstifadə müddəti və quraşdırıldıqdan sonra günlər\nHeç vaxt göndərilmədi: səhifə və ya sayt ünvanları, video başlıqları, sözlər, altyazılar, tərcümələr.'
     },
     translateSettings: {
       engineCustom: 'Xüsusi tərcüməçi',

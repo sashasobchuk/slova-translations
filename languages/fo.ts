@@ -1676,12 +1676,12 @@ export const fo: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Hjálp at betra Slova?',
-      consentText: 'Send anonymar hagtøl: land, mál, navnið á pallinum (t.d. YouTube), undirtekst- og umsetingarfeilur, og brúkstíðin. Ongar síðuadressur, videotitlar, orð ella undirtitlar. Tú kanst broyta hetta í útstykkingarinnstillingunum, í partinum Anonyma hagtøl.',
+      consentText: 'Send dulnevnd hagtøl: land, mál, navnið á pallinum (t.d. YouTube), undirtekst- og umsetingarfeilur, og brúkstíðin. Ongar síðuadressur, videotitlar, orð ella undirtitlar. Tú kanst broyta hetta í útstykkingarinnstillingunum, í partinum Dulnevnd hagtøl.',
       consentAllow: 'Lat tað vera',
       consentDeny: 'Send ikki',
-      sectionTitle: 'Anonymar hagtøl',
-      settingsLabel: 'Send anonymar hagtøl (land, mál, platform, feilir, tíð í brúki). Ongar síðuadressur, videotitlar, orð ella undirtitlar.',
-      settingsDetails: 'Hvat verður sent:\n• eitt tilvildarligt, anonymt skipanar-ID (sum ikki er tengt at tær)\n• land (Google metir tað út frá IP-adressuni; sjálv IP-adressan er ikki tøk í frágreiðingunum)\n• samskiftismál, læringar- og týðingarmál\n• útstykkingarútgávu og brúkara\n• navnið á platforminum, har tekningarnar vórðu latnar upp (YouTube, Netflix v.m. ella  annað), og um undirtøkurnar vóru løddar, ella hví tær ikki eydnaðust\n• nýtslutími og dagar frá innrætting\nOngantíð send: síður ella síða adressur, videotitlar, orð, undirtitlar, umsetingar.'
+      sectionTitle: 'Dulnevnd hagtøl',
+      settingsLabel: 'Send dulnevnd hagtøl (land, mál, platform, feilir, tíð í brúki). Ongar síðuadressur, videotitlar, orð ella undirtitlar.',
+      settingsDetails: 'Hvat verður sent:\n• eitt tilvildarligt skipanar-ID (sum ikki er tengt at tær)\n• land (Google metir tað út frá IP-adressuni; sjálv IP-adressan er ikki tøk í frágreiðingunum)\n• samskiftismál, læringar- og týðingarmál\n• útstykkingarútgávu og brúkara\n• navnið á platforminum, har tekningarnar vórðu latnar upp (YouTube, Netflix v.m. ella  annað), og um undirtøkurnar vóru løddar, ella hví tær ikki eydnaðust\n• nýtslutími og dagar frá innrætting\nOngantíð send: síður ella síða adressur, videotitlar, orð, undirtitlar, umsetingar.'
     },
     translateSettings: {
       engineCustom: 'Viðgjørdur týðari',

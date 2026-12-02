@@ -1676,12 +1676,12 @@ export const et: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Aitad Slovat paremaks muuta?',
-      consentText: 'Saada anonüümset statistikat: riik, keeled, platvormi nimi (nt YouTube), subtiitrite ja tõlke vead ning kasutusaeg. Ilma leheaadresside, videote pealkirjade, sõnade ja subtiitriteta. Saad seda muuta laienduse seadetes jaotises „Anonüümne statistika“.',
+      consentText: 'Saada pseudonüümitud statistikat: riik, keeled, platvormi nimi (nt YouTube), subtiitrite ja tõlke vead ning kasutusaeg. Ilma leheaadresside, videote pealkirjade, sõnade ja subtiitriteta. Saad seda muuta laienduse seadetes jaotises „Pseudonüümitud statistika“.',
       consentAllow: 'Luba',
       consentDeny: 'Ära saada',
-      sectionTitle: 'Anonüümne statistika',
-      settingsLabel: 'Saada anonüümset statistikat (riik, keeled, platvorm, vead, kasutusaeg). Ilma leheaadresside, videote pealkirjade, sõnade ja subtiitriteta.',
-      settingsDetails: 'Mida saadetakse:\n• juhuslik anonüümne paigalduse ID (pole sinuga seotud)\n• riik (Google määrab selle IP järgi; IP-aadress ise pole aruannetes nähtav)\n• liidese, õpitav ja tõlkekeel\n• laienduse versioon ja brauser\n• platvormi nimi, kus subtiitrid avati (YouTube, Netflix jne või „muu“), ning kas subtiitrid laaditi või miks need ebaõnnestusid\n• kasutusaeg ja päevad alates paigaldamisest\nKunagi ei saadeta: lehtede või saitide aadresse, videote pealkirju, sõnu, subtiitreid, tõlkeid.'
+      sectionTitle: 'Pseudonüümitud statistika',
+      settingsLabel: 'Saada pseudonüümitud statistikat (riik, keeled, platvorm, vead, kasutusaeg). Ilma leheaadresside, videote pealkirjade, sõnade ja subtiitriteta.',
+      settingsDetails: 'Mida saadetakse:\n• juhuslik paigalduse ID (pole sinuga seotud)\n• riik (Google määrab selle IP järgi; IP-aadress ise pole aruannetes nähtav)\n• liidese, õpitav ja tõlkekeel\n• laienduse versioon ja brauser\n• platvormi nimi, kus subtiitrid avati (YouTube, Netflix jne või „muu“), ning kas subtiitrid laaditi või miks need ebaõnnestusid\n• kasutusaeg ja päevad alates paigaldamisest\nKunagi ei saadeta: lehtede või saitide aadresse, videote pealkirju, sõnu, subtiitreid, tõlkeid.'
     },
     translateSettings: {
       engineCustom: 'Kohandatud tõlkija',

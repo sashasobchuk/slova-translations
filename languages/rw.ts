@@ -1676,11 +1676,11 @@ export const rw: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Gufasha kongera Slova?',
-      consentText: 'Kohereza imibare itazwi: igihugu, indimi, izina rya platform (urugero. YouTube), subtitle n\'amakosa y\'ubuhinduzi, n\'igihe cyo gukoresha. Nta aderesi y\'urubuga, umutwe w\'amashusho, amagambo cyangwa inyuguti. Urashobora guhindura ibi muburyo bwo kwagura, igice Ibarurishamibare ritamenyekanye.',
+      consentText: 'Kohereza imibare idafite umwirondoro bwite: igihugu, indimi, izina rya platform (urugero. YouTube), subtitle n\'amakosa y\'ubuhinduzi, n\'igihe cyo gukoresha. Nta aderesi y\'urubuga, umutwe w\'amashusho, amagambo cyangwa inyuguti. Urashobora guhindura ibi muburyo bwo kwagura, igice Ibarurishamibare ritamenyekanye.',
       consentAllow: 'Kwemerera',
       consentDeny: 'Ntukajye utuma',
-      sectionTitle: 'Imibare itazwi',
-      settingsLabel: 'Kohereza imibare itazwi (igihugu, indimi, urubuga, amakosa, igihe cyo gukoresha). Nta aderesi y\'urubuga, umutwe w\'amashusho, amagambo cyangwa inyuguti.',
+      sectionTitle: 'Imibare idafite umwirondoro bwite',
+      settingsLabel: 'Kohereza imibare idafite umwirondoro bwite (igihugu, indimi, urubuga, amakosa, igihe cyo gukoresha). Nta aderesi y\'urubuga, umutwe w\'amashusho, amagambo cyangwa inyuguti.',
       settingsDetails: 'Icyo cyoherejwe:\n• indangamuntu idatangajwe mu buryo bw\'impanuka (idashingiye kuri wowe)\n• igihugu (Google kibigena hifashishijwe IP; IP address ubwayo ntabwo iboneka muri raporo)\n• indimi z\'imikoranire, indimi zo kwiga n\'iz\'ubuhinduzi\n• verisiyo y\'inyongera na porogaramu\n• izina rya platform aho subtitles yafunguwe (YouTube, Netflix, n\'ibindi. cyangwa  ibindi), kandi niba subtitles loaded cyangwa impamvu bananiwe\n• igihe cyo gukoreshwa n\'iminsi uhereye igihe cyashyizweho\nNtibyigeze byoherezwa: aderesi y\'urubuga, amazina y\'amashusho, amagambo, subtitles, ubuhinduzi.'
     },
     translateSettings: {

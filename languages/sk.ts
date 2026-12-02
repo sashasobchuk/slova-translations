@@ -1674,12 +1674,12 @@ export const sk: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Pomôcť vylepšiť Slova?',
-      consentText: 'Odosielať anonymné štatistiky: krajina, jazyky, názov platformy (napr. YouTube), chyby titulkov a prekladu a čas používania. Žiadne adresy stránok, názvy videí, slová ani titulky. Toto môžete zmeniť v nastaveniach rozšírenia v sekcii „Anonymné štatistiky“.',
+      consentText: 'Odosielať pseudonymné štatistiky: krajina, jazyky, názov platformy (napr. YouTube), chyby titulkov a prekladu a čas používania. Žiadne adresy stránok, názvy videí, slová ani titulky. Toto môžete zmeniť v nastaveniach rozšírenia v sekcii „Pseudonymné štatistiky“.',
       consentAllow: 'Povoliť',
       consentDeny: 'Neposielať',
-      sectionTitle: 'Anonymné štatistiky',
-      settingsLabel: 'Odosielať anonymné štatistiky (krajina, jazyky, platforma, chyby, čas používania). Žiadne adresy stránok, názvy videí, slová ani titulky.',
-      settingsDetails: 'Čo sa odosiela:\n• náhodné anonymné ID inštalácie (nie je prepojené s vami)\n  • krajina (Google ju určuje z IP adresy; samotná IP adresa nie je v správach dostupná)\n  • jazyk rozhrania, učený jazyk a jazyk prekladu\n• verzia rozšírenia a prehliadač\n• názov platformy, kde boli otvorené titulky (YouTube, Netflix atď. alebo „iné“), a či sa titulky načítali alebo prečo zlyhali\n• čas používania a dni od inštalácie\n    Nikdy sa neodosiela: adresy stránok alebo webov, názvy videí, slová, titulky, preklady.'
+      sectionTitle: 'Pseudonymné štatistiky',
+      settingsLabel: 'Odosielať pseudonymné štatistiky (krajina, jazyky, platforma, chyby, čas používania). Žiadne adresy stránok, názvy videí, slová ani titulky.',
+      settingsDetails: 'Čo sa odosiela:\n• náhodné ID inštalácie (nie je prepojené s vami)\n  • krajina (Google ju určuje z IP adresy; samotná IP adresa nie je v správach dostupná)\n  • jazyk rozhrania, učený jazyk a jazyk prekladu\n• verzia rozšírenia a prehliadač\n• názov platformy, kde boli otvorené titulky (YouTube, Netflix atď. alebo „iné“), a či sa titulky načítali alebo prečo zlyhali\n• čas používania a dni od inštalácie\n    Nikdy sa neodosiela: adresy stránok alebo webov, názvy videí, slová, titulky, preklady.'
     },
     translateSettings: {
       engineCustom: 'Vlastný prekladač',

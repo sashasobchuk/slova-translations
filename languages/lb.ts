@@ -1676,12 +1676,12 @@ export const lb: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Hëlleft verbesseren Slova?',
-      consentText: 'Schéckt anonym Statistiken: Land, Sproochen, Numm vun der Plattform (z. YouTube), Ënnertitelen an Iwwersetzungsfehler, an d\'Benotzungszäit. Keng Säitenadressen, Videotitelen, Wierder oder Ënnertitelen. Dir kënnt dat an den Extensiouns-Astellunge Anonyme Statistiken änneren.',
+      consentText: 'Schéckt pseudonymiséiert Statistiken: Land, Sproochen, Numm vun der Plattform (z. YouTube), Ënnertitelen an Iwwersetzungsfehler, an d\'Benotzungszäit. Keng Säitenadressen, Videotitelen, Wierder oder Ënnertitelen. Dir kënnt dat an den Extensiouns-Astellunge Pseudonymiséierte Statistiken änneren.',
       consentAllow: 'Loosst',
       consentDeny: 'Net schécken',
-      sectionTitle: 'Anonym Statistiken',
-      settingsLabel: 'Verschéckt anonym Statistiken (Land, Sproochen, Plattform, Feeler, Benotzungszäit). Keng Säitenadressen, Videotitelen, Wierder oder Ënnertitelen.',
-      settingsDetails: 'Wat gëtt geschéckt:\n• eng zoufälleg anonym Installatiouns-ID (net mat Iech verbonne)\n• Land (Google bestëmmt et aus dem IP; d\'IP Adress selwer ass net an de Berichter verfügbar)\n• Interface, Léier- a Iwwersetzungssproochen\n• Extensioun a Browser\n• Numm vun der Plattform wou Ënnertitelen opgemaach goufen (YouTube, Netflix, etc. oder aner), an ob Ënnertitelen geladen goufen oder firwat se ausgefall sinn\n• d\'Benotzungszäit an d\'Deeg zënter der Installatioun\nNie geschéckt: Säit oder Site Adressen, Video Titelen, Wierder, Ënnertitelen, Iwwersetzungen.'
+      sectionTitle: 'Pseudonymiséiert Statistiken',
+      settingsLabel: 'Verschéckt pseudonymiséiert Statistiken (Land, Sproochen, Plattform, Feeler, Benotzungszäit). Keng Säitenadressen, Videotitelen, Wierder oder Ënnertitelen.',
+      settingsDetails: 'Wat gëtt geschéckt:\n• eng zoufälleg Installatiouns-ID (net mat Iech verbonne)\n• Land (Google bestëmmt et aus dem IP; d\'IP Adress selwer ass net an de Berichter verfügbar)\n• Interface, Léier- a Iwwersetzungssproochen\n• Extensioun a Browser\n• Numm vun der Plattform wou Ënnertitelen opgemaach goufen (YouTube, Netflix, etc. oder aner), an ob Ënnertitelen geladen goufen oder firwat se ausgefall sinn\n• d\'Benotzungszäit an d\'Deeg zënter der Installatioun\nNie geschéckt: Säit oder Site Adressen, Video Titelen, Wierder, Ënnertitelen, Iwwersetzungen.'
     },
     translateSettings: {
       engineCustom: 'Benotzerdefinéiert Iwwersetzer',

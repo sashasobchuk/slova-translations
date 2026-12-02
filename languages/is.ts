@@ -1676,12 +1676,12 @@ export const is: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Hjálpa bæta Slova?',
-      consentText: 'Senda nafnlausa tölfræði: land, tungumál, nafn á vettvangi (t.d. YouTube), titla- og þýðingarvillur og notkunartími. Engar síður, titlar myndbanda, orð eða undirtitlar. Þú getur breytt þessu í stillingum viðbyggingarinnar, í kaflanum "Anónískar tölfræði".',
+      consentText: 'Senda gerviauðkennda tölfræði: land, tungumál, nafn á vettvangi (t.d. YouTube), titla- og þýðingarvillur og notkunartími. Engar síður, titlar myndbanda, orð eða undirtitlar. Þú getur breytt þessu í stillingum viðbyggingarinnar, í kaflanum "Anónískar tölfræði".',
       consentAllow: 'Leyfðu',
       consentDeny: 'Ekki senda',
-      sectionTitle: 'Gagnlausar tölfræði',
-      settingsLabel: 'Senda nafnlausa tölfræði (land, tungumál, vettvangur, villur, notkunartími). Engar síður, titlar myndbanda, orð eða undirtitlar.',
-      settingsDetails: 'Hvað er sent:\n• handahófi, nafnlaust uppsetningarnúmer (sem er ekki tengt þér)\n• land (Google ákvarðar það út frá IP; IP-töluin sjálf er ekki í boði í skýrslum)\n• tengiliði, nám og þýðingarmál\n• útbreiðsluútgáfa og vafra\n• nafn miðilsins þar sem titlar voru opnir (YouTube, Netflix o.s.frv. eða other), og hvort texta hlaðið eða hvers vegna þeir mistókst\n• notkunartími og dagar frá uppsetningu\nAldrei send: síður eða vefsíður, titlar myndbanda, orð, undirtitlar, þýðingar.'
+      sectionTitle: 'Gerviauðkennd tölfræði',
+      settingsLabel: 'Senda gerviauðkennda tölfræði (land, tungumál, vettvangur, villur, notkunartími). Engar síður, titlar myndbanda, orð eða undirtitlar.',
+      settingsDetails: 'Hvað er sent:\n• handahófskennt uppsetningarnúmer (sem er ekki tengt þér)\n• land (Google ákvarðar það út frá IP; IP-töluin sjálf er ekki í boði í skýrslum)\n• tengiliði, nám og þýðingarmál\n• útbreiðsluútgáfa og vafra\n• nafn miðilsins þar sem titlar voru opnir (YouTube, Netflix o.s.frv. eða other), og hvort texta hlaðið eða hvers vegna þeir mistókst\n• notkunartími og dagar frá uppsetningu\nAldrei send: síður eða vefsíður, titlar myndbanda, orð, undirtitlar, þýðingar.'
     },
     translateSettings: {
       engineCustom: 'Sérsniðin þýðandi',

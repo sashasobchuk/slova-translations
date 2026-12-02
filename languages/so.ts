@@ -1676,12 +1676,12 @@ export const so: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Caawinta hagaajinta Slova?',
-      consentText: 'U dir tirakoob qarsoodi ah: dalka, luuqadaha, magaca madal (tusaale. YouTube), khaladaadka subtitle iyo turjumaad, iyo waqtiga isticmaalka. Majiro cinwaan bog ah, magac muuqaal ah, kelmado ama subtitles. Waxaad ku bedeli kartaa goobaha kordhinta, qeybta  Tirakoobka qarsoodiga ah.',
+      consentText: 'U dir tirakoob aqoonsiga laga saaray: dalka, luuqadaha, magaca madal (tusaale. YouTube), khaladaadka subtitle iyo turjumaad, iyo waqtiga isticmaalka. Majiro cinwaan bog ah, magac muuqaal ah, kelmado ama subtitles. Waxaad ku bedeli kartaa goobaha kordhinta, qeybta  Tirakoobka aqoonsiga laga saaray.',
       consentAllow: 'U ogolow',
       consentDeny: 'Ha soo dirin',
-      sectionTitle: 'Tirakoobka qarsoodiga ah',
-      settingsLabel: 'U dir tirakoob qarsoodi ah (dalka, luqadaha, barnaamijka, khaladaadka, waqtiga isticmaalka). Majiro cinwaan bog ah, magac muuqaal ah, kelmado ama subtitles.',
-      settingsDetails: 'Waxa la soo diray:\n• Aqoonsiga rakibida ee aan la aqoonsiga lahayn (oo aan adiga kugu xirnayn)\n• wadanka (Google wuxuu ka go\'aamiyaa IP-ga; cinwaanka IP-ga laftiisa lagama heli karo warbixinnada)\n• Isku xirnaanta luqadaha, barashada iyo turjumaadda\n• nooca kordhinta iyo biraawsarka\n• magaca bogga aad ka furtay qoraalka hoostiisa (YouTube, Netflix, iwm. ama kale), iyo in subtitles la raray ama sababta ay u guuldareysteen\n• waqtiga isticmaalka iyo maalmaha la rakibay\nWeligaa ma soo dirin: cinwaanada bogagga ama boggaga, cinwaanada fiidiyowyada, ereyada, subtitles, turjumaadaha.'
+      sectionTitle: 'Tirakoobka aqoonsiga laga saaray',
+      settingsLabel: 'U dir tirakoob aqoonsiga laga saaray (dalka, luqadaha, barnaamijka, khaladaadka, waqtiga isticmaalka). Majiro cinwaan bog ah, magac muuqaal ah, kelmado ama subtitles.',
+      settingsDetails: 'Waxa la soo diray:\n• aqoonsi rakibeed oo si nasiib ah loo sameeyay (oo aan adiga kugu xirnayn)\n• wadanka (Google wuxuu ka go\'aamiyaa IP-ga; cinwaanka IP-ga laftiisa lagama heli karo warbixinnada)\n• Isku xirnaanta luqadaha, barashada iyo turjumaadda\n• nooca kordhinta iyo biraawsarka\n• magaca bogga aad ka furtay qoraalka hoostiisa (YouTube, Netflix, iwm. ama kale), iyo in subtitles la raray ama sababta ay u guuldareysteen\n• waqtiga isticmaalka iyo maalmaha la rakibay\nWeligaa ma soo dirin: cinwaanada bogagga ama boggaga, cinwaanada fiidiyowyada, ereyada, subtitles, turjumaadaha.'
     },
     translateSettings: {
       engineCustom: 'Turjubaanka gaarka ah',

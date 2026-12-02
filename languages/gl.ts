@@ -1676,12 +1676,12 @@ export const gl: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Axudar a mellorar Slova?',
-      consentText: 'Enviar estatísticas anónimas: país, idiomas, nome da plataforma (por exemplo: YouTube), subtítulos e erros de tradución, e tempo de uso. Non hai enderezos de páxinas, títulos de vídeos, palabras ou subtítulos. Pode cambialo nas configuracións da extensión, sección "Estadísticas anónimas".',
+      consentText: 'Enviar estatísticas seudonimizadas: país, idiomas, nome da plataforma (por exemplo: YouTube), subtítulos e erros de tradución, e tempo de uso. Non hai enderezos de páxinas, títulos de vídeos, palabras ou subtítulos. Pode cambialo nas configuracións da extensión, sección "Estadísticas seudonimizadas".',
       consentAllow: 'Permitir',
       consentDeny: 'Non envíes',
-      sectionTitle: 'Estatísticas anónimas',
-      settingsLabel: 'Enviar estatísticas anónimas (país, idiomas, plataforma, erros, tempo de uso). Non hai enderezos de páxinas, títulos de vídeos, palabras ou subtítulos.',
-      settingsDetails: 'O que se envía:\n• un identificador de instalación anónimo aleatorio (non vinculado a vostede)\n• país (Google o determina a partir do IP; o enderezo IP non está dispoñible nos informes)\n• Interface, linguaxes de aprendizaxe e tradución\n• versión de extensión e navegador\n• nome da plataforma onde se abriron os subtítulos (YouTube, Netflix, etc. ou outro), e se os subtítulos cargados ou por que non\n• tempo de uso e días desde a instalación\nNunca enviado: enderezos de páxinas ou sitios, títulos de vídeos, palabras, subtítulos, traducións.'
+      sectionTitle: 'Estatísticas seudonimizadas',
+      settingsLabel: 'Enviar estatísticas seudonimizadas (país, idiomas, plataforma, erros, tempo de uso). Non hai enderezos de páxinas, títulos de vídeos, palabras ou subtítulos.',
+      settingsDetails: 'O que se envía:\n• un identificador de instalación aleatorio (non vinculado a vostede)\n• país (Google o determina a partir do IP; o enderezo IP non está dispoñible nos informes)\n• Interface, linguaxes de aprendizaxe e tradución\n• versión de extensión e navegador\n• nome da plataforma onde se abriron os subtítulos (YouTube, Netflix, etc. ou outro), e se os subtítulos cargados ou por que non\n• tempo de uso e días desde a instalación\nNunca enviado: enderezos de páxinas ou sitios, títulos de vídeos, palabras, subtítulos, traducións.'
     },
     translateSettings: {
       engineCustom: 'Traductor personalizado',

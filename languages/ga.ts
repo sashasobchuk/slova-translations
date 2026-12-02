@@ -1676,12 +1676,12 @@ export const ga: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Cabhair chun Slova a fheabhsú?',
-      consentText: 'Seol staitisticí gan ainm: tír, teangacha, ainm ardáin (m.sh. YouTube), fo-theideal agus earráidí aistriúcháin, agus am úsáide. Níl aon seoltaí leathanaigh, teidil físeáin, fo-theangacha nó fo-theangacha. Is féidir leat é seo a athrú sna socruithe síneadh, rannán staitisticí gan ainm.',
+      consentText: 'Seol staitisticí dí-aitheanta: tír, teangacha, ainm ardáin (m.sh. YouTube), fo-theideal agus earráidí aistriúcháin, agus am úsáide. Níl aon seoltaí leathanaigh, teidil físeáin, fo-theangacha nó fo-theangacha. Is féidir leat é seo a athrú sna socruithe síneadh, rannán staitisticí dí-aitheanta.',
       consentAllow: 'Ceadaigh',
       consentDeny: 'Ná seol',
-      sectionTitle: 'Staitisticí gan ainm',
-      settingsLabel: 'Staitisticí gan ainm a sheoladh (tír, teangacha, ardán, earráidí, am úsáide). Níl aon seoltaí leathanaigh, teidil físeáin, fo-theangacha nó fo-theangacha.',
-      settingsDetails: 'Cad a seoltar:\n• ID suiteála gan ainm randamach (nach bhfuil nasctha leat)\n• tír (Google é a chinneadh ón IP; níl an seoladh IP féin ar fáil sna tuarascálacha)\n• teangacha comhéadan, foghlama agus aistriúcháin\n• leagan síneadh agus brabhsálaí\n• ainm an ardáin inar osclaíodh fo-theangacha (YouTube, Netflix, etc. nó other), agus an raibh fo-scríbhinní luchtaithe nó cén fáth nár éirigh leo\n• am úsáide agus laethanta ó shuiteáil\nNíor seoladh riamh: seoltaí leathanaigh nó suíomhanna, teidil físeáin, fo-theangacha, fo-theangacha, aistriúcháin.'
+      sectionTitle: 'Staitisticí dí-aitheanta',
+      settingsLabel: 'Staitisticí dí-aitheanta a sheoladh (tír, teangacha, ardán, earráidí, am úsáide). Níl aon seoltaí leathanaigh, teidil físeáin, fo-theangacha nó fo-theangacha.',
+      settingsDetails: 'Cad a seoltar:\n• ID suiteála randamach (nach bhfuil nasctha leat)\n• tír (Google é a chinneadh ón IP; níl an seoladh IP féin ar fáil sna tuarascálacha)\n• teangacha comhéadan, foghlama agus aistriúcháin\n• leagan síneadh agus brabhsálaí\n• ainm an ardáin inar osclaíodh fo-theangacha (YouTube, Netflix, etc. nó other), agus an raibh fo-scríbhinní luchtaithe nó cén fáth nár éirigh leo\n• am úsáide agus laethanta ó shuiteáil\nNíor seoladh riamh: seoltaí leathanaigh nó suíomhanna, teidil físeáin, fo-theangacha, fo-theangacha, aistriúcháin.'
     },
     translateSettings: {
       engineCustom: 'Aistritheoir saincheaptha',

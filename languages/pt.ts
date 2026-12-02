@@ -1690,12 +1690,12 @@ export const pt: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Ajudar a melhorar o Slova?',
-      consentText: 'Enviar estatísticas anônimas: país, idiomas, nome da plataforma (por exemplo, YouTube), erros de legendas e de tradução e tempo de uso. Sem endereços de páginas, títulos de vídeos, palavras nem legendas. Você pode alterar a escolha nas configurações da extensão, seção «Estatísticas anônimas».',
+      consentText: 'Enviar estatísticas pseudonimizadas: país, idiomas, nome da plataforma (por exemplo, YouTube), erros de legendas e de tradução e tempo de uso. Sem endereços de páginas, títulos de vídeos, palavras nem legendas. Você pode alterar a escolha nas configurações da extensão, seção «Estatísticas pseudonimizadas».',
       consentAllow: 'Permitir',
       consentDeny: 'Não enviar',
-      sectionTitle: 'Estatísticas anônimas',
-      settingsLabel: 'Enviar estatísticas anônimas (país, idiomas, plataforma, erros, tempo de uso). Sem endereços de páginas, títulos de vídeos, palavras nem legendas.',
-      settingsDetails: 'O que é enviado:\n• um ID de instalação anônimo e aleatório (não vinculado a você)\n• o país (o Google o determina pelo IP; o endereço IP em si não fica disponível nos relatórios)\n• os idiomas da interface, de aprendizado e de tradução\n• a versão da extensão e o navegador\n• o nome da plataforma em que as legendas foram abertas (YouTube, Netflix etc. ou «outra») e se as legendas foram carregadas ou o motivo da falha\n• o tempo de uso e os dias desde a instalação\nNunca são enviados: endereços de páginas ou sites, títulos de vídeos, palavras, legendas e traduções.'
+      sectionTitle: 'Estatísticas pseudonimizadas',
+      settingsLabel: 'Enviar estatísticas pseudonimizadas (país, idiomas, plataforma, erros, tempo de uso). Sem endereços de páginas, títulos de vídeos, palavras nem legendas.',
+      settingsDetails: 'O que é enviado:\n• um ID de instalação aleatório (não vinculado a você)\n• o país (o Google o determina pelo IP; o endereço IP em si não fica disponível nos relatórios)\n• os idiomas da interface, de aprendizado e de tradução\n• a versão da extensão e o navegador\n• o nome da plataforma em que as legendas foram abertas (YouTube, Netflix etc. ou «outra») e se as legendas foram carregadas ou o motivo da falha\n• o tempo de uso e os dias desde a instalação\nNunca são enviados: endereços de páginas ou sites, títulos de vídeos, palavras, legendas e traduções.'
     },
     translateSettings: {
       engineCustom: 'Tradutor personalizado',

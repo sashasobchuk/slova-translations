@@ -1676,12 +1676,12 @@ export const uz: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Slovani yaxshilashga yordam berasizmi?',
-      consentText: 'Anonim statistik ma\'lumotlarni yuborish: mamlakat, tillar, platforma nomi (masalan. YouTube), subtitr va tarjima xatolari va foydalanish vaqti. Sahifa manzillari, video sarlavhalari, so\'zlar yoki subtitrlar yo\'q. Siz buni kengaytma sozlamalarida, Anonim statistika bo\'limida o\'zgartirishingiz mumkin.',
+      consentText: 'Shaxssizlashtirilgan statistik ma\'lumotlarni yuborish: mamlakat, tillar, platforma nomi (masalan. YouTube), subtitr va tarjima xatolari va foydalanish vaqti. Sahifa manzillari, video sarlavhalari, so\'zlar yoki subtitrlar yo\'q. Siz buni kengaytma sozlamalarida, Shaxssizlashtirilgan statistika bo\'limida o\'zgartirishingiz mumkin.',
       consentAllow: 'Ruxsat berish',
       consentDeny: 'Joʻnatmang',
-      sectionTitle: 'Anonim statistik maʼlumotlar',
-      settingsLabel: 'Anonim statistik ma\'lumotlarni yuborish (mamlakat, tillar, platforma, xatolar, foydalanish vaqti). Sahifa manzillari, video sarlavhalari, so\'zlar yoki subtitrlar yo\'q.',
-      settingsDetails: 'Ne yuboriladi:\n• tasodifiy anonim o \' rnatish identifikatori (siz bilan bog \' liq bo \' lmagan)\n• mamlakat (Google uni IP dan aniqlaydi; IP manzili o\'zi hisobotlarda mavjud emas)\n• interfeys, o\'rganish va tarjima tillari\n• kengaytma versiyasi va brauzer\n• subtitrlar ochilgan platforma nomi (YouTube, Netflix, va boshqalar) yoki  boshqa) va subtitrlar yuklanganmi yoki nega ular muvaffaqiyatsiz bo\'ldi\n• foydalanish vaqti va o \' rnatilgandan beri kunlar\nHech qachon yuborilmagan: sahifa yoki sayt manzili, video sarlavhalari, so\'zlar, subtitrlar, tarjimalar.'
+      sectionTitle: 'Shaxssizlashtirilgan statistik maʼlumotlar',
+      settingsLabel: 'Shaxssizlashtirilgan statistik ma\'lumotlarni yuborish (mamlakat, tillar, platforma, xatolar, foydalanish vaqti). Sahifa manzillari, video sarlavhalari, so\'zlar yoki subtitrlar yo\'q.',
+      settingsDetails: 'Ne yuboriladi:\n• tasodifiy oʻrnatish identifikatori (siz bilan bogʻliq boʻlmagan)\n• mamlakat (Google uni IP dan aniqlaydi; IP manzili o\'zi hisobotlarda mavjud emas)\n• interfeys, o\'rganish va tarjima tillari\n• kengaytma versiyasi va brauzer\n• subtitrlar ochilgan platforma nomi (YouTube, Netflix, va boshqalar) yoki  boshqa) va subtitrlar yuklanganmi yoki nega ular muvaffaqiyatsiz bo\'ldi\n• foydalanish vaqti va o \' rnatilgandan beri kunlar\nHech qachon yuborilmagan: sahifa yoki sayt manzili, video sarlavhalari, so\'zlar, subtitrlar, tarjimalar.'
     },
     translateSettings: {
       engineCustom: 'Maxsus tarjimon',

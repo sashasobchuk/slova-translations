@@ -1676,12 +1676,12 @@ export const lv: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Palīdz uzlabot Slova?',
-      consentText: 'Nosūtīt anonimās statistikas datus: valsts, valodas, platformas nosaukums (piem. YouTube), subtitru un tulkošanas kļūdas un lietošanas laiks. Nekādas lapas adreses, video nosaukumi, vārdi vai teksti. Jūs varat to mainīt paplašinājuma iestatījumos, sadaļā "Anonīma statistika".',
+      consentText: 'Nosūtīt pseidonimizētās statistikas datus: valsts, valodas, platformas nosaukums (piem. YouTube), subtitru un tulkošanas kļūdas un lietošanas laiks. Nekādas lapas adreses, video nosaukumi, vārdi vai teksti. Jūs varat to mainīt paplašinājuma iestatījumos, sadaļā "Pseidonimizēta statistika".',
       consentAllow: 'Atļaut',
       consentDeny: 'Nesūtīt',
-      sectionTitle: 'Anonīma statistika',
-      settingsLabel: 'Nosūtīt anonimās statistikas datus (valsts, valodas, platforma, kļūdas, lietošanas laiks). Nekādas lapas adreses, video nosaukumi, vārdi vai teksti.',
-      settingsDetails: 'Kas tiek nosūtīts:\n• nejauša, anonīma uzstādīšanas ID (kas nav saistīta ar jums)\n• valsts (Google nosaka no IP; pati IP adrese ziņojumos nav pieejama)\n• saskarnes, mācību un tulkošanas valodas\n• paplašinājuma versija un pārlūks\n• platformas nosaukums, kurā tika atvērti subtitri (YouTube, Netflix utt. vai  citi), un vai subtitri uzlādēti vai kāpēc tie neveicās\n• lietošanas laiks un dienas kopš uzstādīšanas\nNeesūtīts: lapas vai vietnes adreses, video nosaukumi, vārdi, subtitri, tulkojumi.'
+      sectionTitle: 'Pseidonimizēta statistika',
+      settingsLabel: 'Nosūtīt pseidonimizētās statistikas datus (valsts, valodas, platforma, kļūdas, lietošanas laiks). Nekādas lapas adreses, video nosaukumi, vārdi vai teksti.',
+      settingsDetails: 'Kas tiek nosūtīts:\n• nejauša uzstādīšanas ID (kas nav saistīta ar jums)\n• valsts (Google nosaka no IP; pati IP adrese ziņojumos nav pieejama)\n• saskarnes, mācību un tulkošanas valodas\n• paplašinājuma versija un pārlūks\n• platformas nosaukums, kurā tika atvērti subtitri (YouTube, Netflix utt. vai  citi), un vai subtitri uzlādēti vai kāpēc tie neveicās\n• lietošanas laiks un dienas kopš uzstādīšanas\nNeesūtīts: lapas vai vietnes adreses, video nosaukumi, vārdi, subtitri, tulkojumi.'
     },
     translateSettings: {
       engineCustom: 'Personalizēts tulkotājs',

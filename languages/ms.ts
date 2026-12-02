@@ -1676,12 +1676,12 @@ export const ms: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Bantu menambah baik Slova?',
-      consentText: 'Hantar statistik tanpa nama: negara, bahasa, nama platform (cth. YouTube), ralat sari kata dan terjemahan, serta masa penggunaan. Tiada alamat halaman, tajuk video, perkataan atau sari kata. Anda boleh menukar ini dalam tetapan sambungan, bahagian “Statistik tanpa nama”.',
+      consentText: 'Hantar statistik tanpa identiti peribadi: negara, bahasa, nama platform (cth. YouTube), ralat sari kata dan terjemahan, serta masa penggunaan. Tiada alamat halaman, tajuk video, perkataan atau sari kata. Anda boleh menukar ini dalam tetapan sambungan, bahagian “Statistik tanpa identiti peribadi”.',
       consentAllow: 'Benarkan',
       consentDeny: 'Jangan hantar',
-      sectionTitle: 'Statistik tanpa nama',
-      settingsLabel: 'Hantar statistik tanpa nama (negara, bahasa, platform, ralat, masa penggunaan). Tiada alamat halaman, tajuk video, perkataan atau sari kata.',
-      settingsDetails: 'Apa yang dihantar:\n• ID pemasangan tanpa nama rawak (tidak dipautkan kepada anda)\n• negara (Google menentukannya daripada IP; alamat IP itu sendiri tidak tersedia dalam laporan)\n• bahasa antara muka, pembelajaran dan terjemahan\n• versi sambungan dan pelayar\n• nama platform tempat sari kata dibuka (YouTube, Netflix, dll. atau “lain”), dan sama ada sari kata dimuatkan atau sebab ia gagal\n• masa penggunaan dan hari sejak pemasangan\nTidak pernah dihantar: alamat halaman atau tapak, tajuk video, perkataan, sari kata, terjemahan.'
+      sectionTitle: 'Statistik tanpa identiti peribadi',
+      settingsLabel: 'Hantar statistik tanpa identiti peribadi (negara, bahasa, platform, ralat, masa penggunaan). Tiada alamat halaman, tajuk video, perkataan atau sari kata.',
+      settingsDetails: 'Apa yang dihantar:\n• ID pemasangan rawak (tidak dipautkan kepada anda)\n• negara (Google menentukannya daripada IP; alamat IP itu sendiri tidak tersedia dalam laporan)\n• bahasa antara muka, pembelajaran dan terjemahan\n• versi sambungan dan pelayar\n• nama platform tempat sari kata dibuka (YouTube, Netflix, dll. atau “lain”), dan sama ada sari kata dimuatkan atau sebab ia gagal\n• masa penggunaan dan hari sejak pemasangan\nTidak pernah dihantar: alamat halaman atau tapak, tajuk video, perkataan, sari kata, terjemahan.'
     },
     translateSettings: {
       engineCustom: 'Penterjemah tersuai',

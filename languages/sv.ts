@@ -1685,12 +1685,12 @@ export const sv: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Hjälpa till att förbättra Slova?',
-      consentText: 'Skicka anonym statistik: land, språk, plattformens namn (till exempel YouTube), fel med undertexter och översättning samt användningstid. Inga sidadresser, videotitlar, ord eller undertexter. Du kan ändra valet i tilläggets inställningar, avsnittet ”Anonym statistik”.',
+      consentText: 'Skicka pseudonymiserad statistik: land, språk, plattformens namn (till exempel YouTube), fel med undertexter och översättning samt användningstid. Inga sidadresser, videotitlar, ord eller undertexter. Du kan ändra valet i tilläggets inställningar, avsnittet ”Pseudonymiserad statistik”.',
       consentAllow: 'Tillåt',
       consentDeny: 'Skicka inte',
-      sectionTitle: 'Anonym statistik',
-      settingsLabel: 'Skicka anonym statistik (land, språk, plattform, fel, användningstid). Inga sidadresser, videotitlar, ord eller undertexter.',
-      settingsDetails: 'Vad som skickas:\n• ett slumpmässigt anonymt installations-ID (inte kopplat till dig)\n• land (Google fastställer det utifrån IP; själva IP-adressen finns inte i rapporterna)\n• gränssnitts-, inlärnings- och översättningsspråk\n• tilläggets version och webbläsare\n• namnet på plattformen där undertexter öppnades (YouTube, Netflix osv. eller ”annan”), och om undertexterna lästes in eller varför det misslyckades\n• användningstid och antal dagar sedan installationen\nSkickas aldrig: sid- eller webbplatsadresser, videotitlar, ord, undertexter, översättningar.'
+      sectionTitle: 'Pseudonymiserad statistik',
+      settingsLabel: 'Skicka pseudonymiserad statistik (land, språk, plattform, fel, användningstid). Inga sidadresser, videotitlar, ord eller undertexter.',
+      settingsDetails: 'Vad som skickas:\n• ett slumpmässigt installations-ID (inte kopplat till dig)\n• land (Google fastställer det utifrån IP; själva IP-adressen finns inte i rapporterna)\n• gränssnitts-, inlärnings- och översättningsspråk\n• tilläggets version och webbläsare\n• namnet på plattformen där undertexter öppnades (YouTube, Netflix osv. eller ”annan”), och om undertexterna lästes in eller varför det misslyckades\n• användningstid och antal dagar sedan installationen\nSkickas aldrig: sid- eller webbplatsadresser, videotitlar, ord, undertexter, översättningar.'
     },
     translateSettings: {
       engineCustom: 'Egen översättare',

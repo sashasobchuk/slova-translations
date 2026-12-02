@@ -1676,12 +1676,12 @@ export const sl: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Želite pomagati izboljšati Slova?',
-      consentText: 'Pošiljajte anonimno statistiko: država, jeziki, ime platforme (npr. YouTube), napake podnapisov in prevodov ter čas uporabe. Brez naslovov strani, naslovov videoposnetkov, besed ali podnapisov. To lahko spremenite v nastavitvah razširitve v razdelku »Anonimna statistika«.',
+      consentText: 'Pošiljajte psevdonimizirano statistiko: država, jeziki, ime platforme (npr. YouTube), napake podnapisov in prevodov ter čas uporabe. Brez naslovov strani, naslovov videoposnetkov, besed ali podnapisov. To lahko spremenite v nastavitvah razširitve v razdelku »Psevdonimizirana statistika«.',
       consentAllow: 'Dovoli',
       consentDeny: 'Ne pošiljaj',
-      sectionTitle: 'Anonimna statistika',
-      settingsLabel: 'Pošiljaj anonimno statistiko (država, jeziki, platforma, napake, čas uporabe). Brez naslovov strani, naslovov videoposnetkov, besed ali podnapisov.',
-      settingsDetails: 'Kaj se pošilja:\n• naključni anonimni ID namestitve (ni povezan z vami)\n• država (Google jo določi iz naslova IP; sam naslov IP v poročilih ni na voljo)\n• jezik vmesnika, učenja in prevoda\n• različica razširitve in brskalnik\n• ime platforme, kjer so bili odprti podnapisi (YouTube, Netflix itd. ali »drugo«), ter ali so se podnapisi naložili oziroma zakaj niso\n• čas uporabe in dnevi od namestitve\nNikoli se ne pošilja: naslovi strani ali spletnih mest, naslovi videoposnetkov, besede, podnapisi, prevodi.'
+      sectionTitle: 'Psevdonimizirana statistika',
+      settingsLabel: 'Pošiljaj psevdonimizirano statistiko (država, jeziki, platforma, napake, čas uporabe). Brez naslovov strani, naslovov videoposnetkov, besed ali podnapisov.',
+      settingsDetails: 'Kaj se pošilja:\n• naključni ID namestitve (ni povezan z vami)\n• država (Google jo določi iz naslova IP; sam naslov IP v poročilih ni na voljo)\n• jezik vmesnika, učenja in prevoda\n• različica razširitve in brskalnik\n• ime platforme, kjer so bili odprti podnapisi (YouTube, Netflix itd. ali »drugo«), ter ali so se podnapisi naložili oziroma zakaj niso\n• čas uporabe in dnevi od namestitve\nNikoli se ne pošilja: naslovi strani ali spletnih mest, naslovi videoposnetkov, besede, podnapisi, prevodi.'
     },
     translateSettings: {
       engineCustom: 'Prevajalnik po meri',

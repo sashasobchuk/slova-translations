@@ -1676,12 +1676,12 @@ export const om: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Slova fooyyeffachuuf gargaaraa?',
-      consentText: 'Istaatistiksii maqaan isaa hin beekamne erguu: biyyaa, afaanota, maqaa waltajjii (fak. YouTube), subtitle fi translation errors, and usage time. Teessoo fuula, mata duree viidiyoo, jechoota yookiin qubee gadii hin qabu. Qophii kana kutaa \'Anonymous statistics\' keessatti jijjiiruu ni dandeessa.',
+      consentText: 'Istaatistiksii eenyummaan dhuunfaa irraa haqame erguu: biyyaa, afaanota, maqaa waltajjii (fak. YouTube), subtitle fi translation errors, and usage time. Teessoo fuula, mata duree viidiyoo, jechoota yookiin qubee gadii hin qabu. Qophii kana kutaa \'Istaatistiksii eenyummaan dhuunfaa irraa haqame\' keessatti jijjiiruu ni dandeessa.',
       consentAllow: 'Eeyyamni',
       consentDeny: 'Hin ergin',
-      sectionTitle: 'Istaatistiksii maqaan isaa hin beekamne',
-      settingsLabel: 'Istaatistiksii maqaan isaa hin beekamne (biyya, afaan, waltajjii, dogongora, yeroo itti fayyadama) erguu. Teessoo fuula, mata duree viidiyoo, jechoota yookiin qubee gadii hin qabu.',
-      settingsDetails: 'Maaltu ergama:\n• ID dhaabbii hin beekamne (siif hin hidhamne)\n• biyya (Google IP irraa murteessa; teessoon IP ofii isaa gabaasa keessatti hin argamu)\n• afaanota walqunnamtii, baruu fi hiikkaa\n• maxxansa daballii fi browser\n• Maqaa waltajjii mata dureen itti baname (YouTube, Netflix, kkf. yookiin  kan biraa), akkasumas teessoon barreeffamaa kan fe\'ame yookaan maaliif akka hin fe\'amne\n• yeroo itti fayyadamuufi guyyoota erga kaa\'amee booda\nHin ergamne: teessoo fuula ykn weebsaayitii, mata duree viidiyoo, jechoota, teessoo gadii, hiikkaa.'
+      sectionTitle: 'Istaatistiksii eenyummaan dhuunfaa irraa haqame',
+      settingsLabel: 'Istaatistiksii eenyummaan dhuunfaa irraa haqame (biyya, afaan, waltajjii, dogongora, yeroo itti fayyadama) erguu. Teessoo fuula, mata duree viidiyoo, jechoota yookiin qubee gadii hin qabu.',
+      settingsDetails: 'Maaltu ergama:\n• ID dhaabbii akkasumaan uumame (siif hin hidhamne)\n• biyya (Google IP irraa murteessa; teessoon IP ofii isaa gabaasa keessatti hin argamu)\n• afaanota walqunnamtii, baruu fi hiikkaa\n• maxxansa daballii fi browser\n• Maqaa waltajjii mata dureen itti baname (YouTube, Netflix, kkf. yookiin  kan biraa), akkasumas teessoon barreeffamaa kan fe\'ame yookaan maaliif akka hin fe\'amne\n• yeroo itti fayyadamuufi guyyoota erga kaa\'amee booda\nHin ergamne: teessoo fuula ykn weebsaayitii, mata duree viidiyoo, jechoota, teessoo gadii, hiikkaa.'
     },
     translateSettings: {
       engineCustom: 'Hiikkaa aadaa',

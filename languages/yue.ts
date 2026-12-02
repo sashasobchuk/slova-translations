@@ -1676,12 +1676,12 @@ export const yue: TranslationSchema = {
     },
     analytics: {
       consentTitle: '有助於改善 Slova?',
-      consentText: '傳送匿名統計數據:國家,語言,平台名稱 (例如: YouTube),字幕同翻譯錯誤,同埋使用時間. 無頁面地址,無影片標題,無文字或者字幕. 你可以喺 "匿名統計" 欄位嘅擴展設定更改.',
+      consentText: '傳送去識別化統計數據:國家,語言,平台名稱 (例如: YouTube),字幕同翻譯錯誤,同埋使用時間. 無頁面地址,無影片標題,無文字或者字幕. 你可以喺 "去識別化統計" 欄位嘅擴展設定更改.',
       consentAllow: '允許',
       consentDeny: '唔好發送',
-      sectionTitle: '匿名統計',
-      settingsLabel: '傳送匿名統計數據 (國家,語言,平台,錯誤,使用時間). 無頁面地址,無影片標題,無文字或者字幕.',
-      settingsDetails: '寄出嘅信息:\n• 一個隨機嘅匿名安裝ID (無關到你)\n• country (Google 由IP来确定;IP地址本身不在报告中)\n• 接口語言,學習語言同翻譯語言\n• 擴展版同覽器\n• 開啟字幕嘅平台名YouTube,Netflix等等. 又或者"其他"字幕加载,或者为什么加载失败\n• 使用時間同埋安裝後嘅幾日\n從來冇發過: 頁面或者網站地址,影片標題,文字,字幕,翻譯'
+      sectionTitle: '去識別化統計',
+      settingsLabel: '傳送去識別化統計數據 (國家,語言,平台,錯誤,使用時間). 無頁面地址,無影片標題,無文字或者字幕.',
+      settingsDetails: '寄出嘅信息:\n• 一個隨機嘅安裝ID (無關到你)\n• country (Google 由IP来确定;IP地址本身不在报告中)\n• 接口語言,學習語言同翻譯語言\n• 擴展版同覽器\n• 開啟字幕嘅平台名YouTube,Netflix等等. 又或者"其他"字幕加载,或者为什么加载失败\n• 使用時間同埋安裝後嘅幾日\n從來冇發過: 頁面或者網站地址,影片標題,文字,字幕,翻譯'
     },
     translateSettings: {
       engineCustom: '專用譯者',

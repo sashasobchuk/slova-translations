@@ -1676,12 +1676,12 @@ export const ts: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Ku pfuna ku antswisa Slova?',
-      consentText: 'Rhumela tinhlayo-nhlayo leti nga tiviwiki: tiko, tindzimi, vito ra pulatifomo (xik. YouTube), swihoxo swa tinhlamuselo ta le hansi ni ku hundzuluxela, ni nkarhi wa ku tirhisiwa. A ku na tiadirese ta matluka, mavito ya tivhidiyo, marito kumbe swihlokwana. Leswi u nga swi cinca eka fambiselo ra ndlandlamuxo, xiyenge xa Tinhlayo-nhlayo leti nga tiviwiki.',
+      consentText: 'Rhumela tinhlayo-nhlayo leti nga riki na vutivi bya munhu: tiko, tindzimi, vito ra pulatifomo (xik. YouTube), swihoxo swa tinhlamuselo ta le hansi ni ku hundzuluxela, ni nkarhi wa ku tirhisiwa. A ku na tiadirese ta matluka, mavito ya tivhidiyo, marito kumbe swihlokwana. Leswi u nga swi cinca eka fambiselo ra ndlandlamuxo, xiyenge xa Tinhlayo-nhlayo leti nga riki na vutivi bya munhu.',
       consentAllow: 'Pfumelela',
       consentDeny: 'U nga rhumeli',
-      sectionTitle: 'Tinhlayo-nhlayo leti nga tiviwiki',
-      settingsLabel: 'Rhumela tinhlayo-nhlayo leti nga tiviwiki (tiko, tindzimi, fambiselo, swihoxo, nkarhi wo tirhisa). A ku na tiadirese ta matluka, mavito ya tivhidiyo, marito kumbe swihlokwana.',
-      settingsDetails: 'Leswi rhumeriwaka:\n• nomboro leyi nga tivekiki ya khompyuta leyi u yi tirhisaka (leyi nga fambisaniki na wena)\n• tiko (Google ri yi kumile eka IP; adirese ya IP hi yoxe a yi kona eka swiviko)\n• tindzimi leti tirhisiwaka, ku dyondza ni ku hundzuluxela\n• nkandziyiso lowu engeteriweke ni broxara\n• vito ra xitirhisiwa lexi marito ma tsariweke eka xona (YouTube, Netflix, ni swin\'wana) kumbe  swin\'wana), ni leswaku xana ti-subtitle ti hoxiwile kumbe hikwalaho ka yini ti tsandzekile\n• nkarhi lowu yi tirhisiweke ha wona ni masiku lama hundzeke ku sukela loko yi nghenisiwile\nA yi rhumeriwanga: tiadirese ta matluka kumbe ta ti-website, mavito ya tivhidiyo, marito, tinhlamuselo ta le hansi, vuhundzuluxeri.'
+      sectionTitle: 'Tinhlayo-nhlayo leti nga riki na vutivi bya munhu',
+      settingsLabel: 'Rhumela tinhlayo-nhlayo leti nga riki na vutivi bya munhu (tiko, tindzimi, fambiselo, swihoxo, nkarhi wo tirhisa). A ku na tiadirese ta matluka, mavito ya tivhidiyo, marito kumbe swihlokwana.',
+      settingsDetails: 'Leswi rhumeriwaka:\n• nomboro ya ku nghenisa leyi hlawuriweke hi ku pfumala nawu (leyi nga fambisaniki na wena)\n• tiko (Google ri yi kumile eka IP; adirese ya IP hi yoxe a yi kona eka swiviko)\n• tindzimi leti tirhisiwaka, ku dyondza ni ku hundzuluxela\n• nkandziyiso lowu engeteriweke ni broxara\n• vito ra xitirhisiwa lexi marito ma tsariweke eka xona (YouTube, Netflix, ni swin\'wana) kumbe  swin\'wana), ni leswaku xana ti-subtitle ti hoxiwile kumbe hikwalaho ka yini ti tsandzekile\n• nkarhi lowu yi tirhisiweke ha wona ni masiku lama hundzeke ku sukela loko yi nghenisiwile\nA yi rhumeriwanga: tiadirese ta matluka kumbe ta ti-website, mavito ya tivhidiyo, marito, tinhlamuselo ta le hansi, vuhundzuluxeri.'
     },
     translateSettings: {
       engineCustom: 'Muhundzuluxeri La Endleriweke Wena',

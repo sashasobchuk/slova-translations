@@ -1676,12 +1676,12 @@ export const ast: TranslationSchema = {
     },
     analytics: {
       consentTitle: '¿Ayuda a ameyorar Slova?',
-      consentText: 'Enviar estadístiques anónimes: país, idiomes, nome de plataforma (por exemplu: YouTube), errores de traducción y subtítulos, y tiempu d\'usu. Nun hai direiciones de páxines, títulos de vídeos, palabres o subtítulos. Ye posible cambialo nos axustes d\'estensión, na sección "Estadístiques anónimes".',
+      consentText: 'Enviar estadístiques despersonalizaes: país, idiomes, nome de plataforma (por exemplu: YouTube), errores de traducción y subtítulos, y tiempu d\'usu. Nun hai direiciones de páxines, títulos de vídeos, palabres o subtítulos. Ye posible cambialo nos axustes d\'estensión, na sección "Estadístiques despersonalizaes".',
       consentAllow: 'Permitir',
       consentDeny: 'Nun mandes',
-      sectionTitle: 'Estadístiques anónimes',
-      settingsLabel: 'Enviar estadístiques anónimes (país, idiomes, plataforma, errores, tiempu d\'usu). Nun hai direiciones de páxines, títulos de vídeos, palabres o subtítulos.',
-      settingsDetails: 'Lo qu\'envía:\n• un identificador d\'instalación anónimu y aleatoriu (que nun ta rellacionáu contigo)\n• país (Google lo determina a partir del IP; la propia dirección IP nun ta disponible nos informes)\n• llinguaxes d\'interfaz, d\'aprendizaxe y de traducción\n• versión de la estensión y navegador\n• nome de la plataforma onde s\'abrieron los subtítulos (YouTube, Netflix, etc. O "otra"), y si se cargaron los subtítulos o por qué nun se cargaron\n• tiempu d\'usu y díes dende la instalación\nNunca enviáu: direiciones de páxines o sitios, títulos de vídeos, palabres, subtítulos, traducciones.'
+      sectionTitle: 'Estadístiques despersonalizaes',
+      settingsLabel: 'Enviar estadístiques despersonalizaes (país, idiomes, plataforma, errores, tiempu d\'usu). Nun hai direiciones de páxines, títulos de vídeos, palabres o subtítulos.',
+      settingsDetails: 'Lo qu\'envía:\n• un identificador d\'instalación aleatoriu (que nun ta rellacionáu contigo)\n• país (Google lo determina a partir del IP; la propia dirección IP nun ta disponible nos informes)\n• llinguaxes d\'interfaz, d\'aprendizaxe y de traducción\n• versión de la estensión y navegador\n• nome de la plataforma onde s\'abrieron los subtítulos (YouTube, Netflix, etc. O "otra"), y si se cargaron los subtítulos o por qué nun se cargaron\n• tiempu d\'usu y díes dende la instalación\nNunca enviáu: direiciones de páxines o sitios, títulos de vídeos, palabres, subtítulos, traducciones.'
     },
     translateSettings: {
       engineCustom: 'Traductor personalizáu',

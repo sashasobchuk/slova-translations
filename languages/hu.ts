@@ -1676,12 +1676,12 @@ export const hu: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Segítesz fejleszteni a Slovát?',
-      consentText: 'Anonim statisztika küldése: ország, nyelvek, platformnév (pl. YouTube), felirat- és fordítási hibák, valamint használati idő. Oldalcímek, videócímek, szavak vagy feliratok nélkül. Ezt a bővítmény beállításaiban, az „Anonim statisztika” szakaszban módosíthatod.',
+      consentText: 'Álnevesített statisztika küldése: ország, nyelvek, platformnév (pl. YouTube), felirat- és fordítási hibák, valamint használati idő. Oldalcímek, videócímek, szavak vagy feliratok nélkül. Ezt a bővítmény beállításaiban, az „Álnevesített statisztika” szakaszban módosíthatod.',
       consentAllow: 'Engedélyezés',
       consentDeny: 'Ne küldje',
-      sectionTitle: 'Anonim statisztika',
-      settingsLabel: 'Anonim statisztika küldése (ország, nyelvek, platform, hibák, használati idő). Oldalcímek, videócímek, szavak vagy feliratok nélkül.',
-      settingsDetails: 'Amit elküldünk:\n• véletlenszerű anonim telepítési azonosító (nincs összekapcsolva veled)\n• ország (a Google az IP-cím alapján határozza meg; maga az IP-cím nem érhető el a jelentésekben)\n• felületi, tanult és fordítási nyelvek\n• bővítményverzió és böngésző\n• annak a platformnak a neve, ahol a feliratokat megnyitották (YouTube, Netflix stb. vagy „egyéb”), és hogy betöltöttek-e a feliratok, vagy miért hiúsultak meg\n• használati idő és a telepítés óta eltelt napok\nSoha nem küldjük el: oldal- vagy webhelycímek, videócímek, szavak, feliratok, fordítások.'
+      sectionTitle: 'Álnevesített statisztika',
+      settingsLabel: 'Álnevesített statisztika küldése (ország, nyelvek, platform, hibák, használati idő). Oldalcímek, videócímek, szavak vagy feliratok nélkül.',
+      settingsDetails: 'Amit elküldünk:\n• véletlenszerű telepítési azonosító (nincs összekapcsolva veled)\n• ország (a Google az IP-cím alapján határozza meg; maga az IP-cím nem érhető el a jelentésekben)\n• felületi, tanult és fordítási nyelvek\n• bővítményverzió és böngésző\n• annak a platformnak a neve, ahol a feliratokat megnyitották (YouTube, Netflix stb. vagy „egyéb”), és hogy betöltöttek-e a feliratok, vagy miért hiúsultak meg\n• használati idő és a telepítés óta eltelt napok\nSoha nem küldjük el: oldal- vagy webhelycímek, videócímek, szavak, feliratok, fordítások.'
     },
     translateSettings: {
       engineCustom: 'Egyéni fordító',

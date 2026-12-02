@@ -1676,12 +1676,12 @@ export const ig: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Nyere aka melite Slova?',
-      consentText: 'Zipu ọnụ ọgụgụ na-enweghị aha: mba, asụsụ, aha ikpo okwu (dịka. YouTube), ndepụta okwu na njehie ntụgharị, na oge ojiji. Enweghị adreesị peeji, aha vidiyo, okwu ma ọ bụ ndepụta okwu. Ị nwere ike ịgbanwe nke a na ndọtị ntọala, ngalaba Anonymous ọnụ ọgụgụ.',
+      consentText: 'Zipu ọnụ ọgụgụ na-enweghị njirimara onwe: mba, asụsụ, aha ikpo okwu (dịka. YouTube), ndepụta okwu na njehie ntụgharị, na oge ojiji. Enweghị adreesị peeji, aha vidiyo, okwu ma ọ bụ ndepụta okwu. Ị nwere ike ịgbanwe nke a na ndọtị ntọala, ngalaba Ndekọ ọnụ ọgụgụ na-enweghị njirimara onwe.',
       consentAllow: 'Kwe ka',
       consentDeny: 'Ezipụla ozi',
-      sectionTitle: 'Ndekọ ọnụ ọgụgụ na-enweghị aha',
-      settingsLabel: 'Ziga ọnụ ọgụgụ na-enweghị aha (mba, asụsụ, ikpo okwu, njehie, oge ojiji). Enweghị adreesị peeji, aha vidiyo, okwu ma ọ bụ ndepụta okwu.',
-      settingsDetails: 'Ihe a na-eziga:\n• ID ntinye aha na-enweghị aha (ejikọtaghị gị)\n• mba (Google na-ekpebi ya site na IP; adreesị IP n\'onwe ya adịghị na akụkọ)\n• asụsụ interface, mmụta na ntụgharị asụsụ\n• mbipute ndọtị na ihe nchọgharị\n• aha nke ikpo okwu ebe e meghere ndepụta okwu (YouTube, Netflix, wdg. ma ọ bụ ọzọ), na ma na ndepụta okwu kwajuru ma ọ bụ ihe mere ha na-emezughị\n• oge o ji mee ihe na ụbọchị o ji mee ya\nỌ dịghị mgbe e zigara: adreesị peeji ma ọ bụ saịtị, aha vidiyo, okwu, ndepụta okwu, nsụgharị.'
+      sectionTitle: 'Ndekọ ọnụ ọgụgụ na-enweghị njirimara onwe',
+      settingsLabel: 'Ziga ọnụ ọgụgụ na-enweghị njirimara onwe (mba, asụsụ, ikpo okwu, njehie, oge ojiji). Enweghị adreesị peeji, aha vidiyo, okwu ma ọ bụ ndepụta okwu.',
+      settingsDetails: 'Ihe a na-eziga:\n• ID ntinye a họpụtara na-enweghị usoro (ejikọtaghị gị)\n• mba (Google na-ekpebi ya site na IP; adreesị IP n\'onwe ya adịghị na akụkọ)\n• asụsụ interface, mmụta na ntụgharị asụsụ\n• mbipute ndọtị na ihe nchọgharị\n• aha nke ikpo okwu ebe e meghere ndepụta okwu (YouTube, Netflix, wdg. ma ọ bụ ọzọ), na ma na ndepụta okwu kwajuru ma ọ bụ ihe mere ha na-emezughị\n• oge o ji mee ihe na ụbọchị o ji mee ya\nỌ dịghị mgbe e zigara: adreesị peeji ma ọ bụ saịtị, aha vidiyo, okwu, ndepụta okwu, nsụgharị.'
     },
     translateSettings: {
       engineCustom: 'Onye ntụgharị ahaziri iche',

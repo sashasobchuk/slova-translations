@@ -1676,12 +1676,12 @@ export const lt: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Padėti tobulinti „Slova“?',
-      consentText: 'Siųsti anoniminę statistiką: šalį, kalbas, platformos pavadinimą (pvz., „YouTube“), subtitrų ir vertimo klaidas bei naudojimo laiką. Jokių puslapių adresų, vaizdo įrašų pavadinimų, žodžių ar subtitrų. Tai galite pakeisti plėtinio nustatymuose, skyriuje „Anoniminė statistika“.',
+      consentText: 'Siųsti pseudonimizuotą statistiką: šalį, kalbas, platformos pavadinimą (pvz., „YouTube“), subtitrų ir vertimo klaidas bei naudojimo laiką. Jokių puslapių adresų, vaizdo įrašų pavadinimų, žodžių ar subtitrų. Tai galite pakeisti plėtinio nustatymuose, skyriuje „Pseudonimizuota statistika“.',
       consentAllow: 'Leisti',
       consentDeny: 'Nesiųsti',
-      sectionTitle: 'Anoniminė statistika',
-      settingsLabel: 'Siųsti anoniminę statistiką (šalis, kalbos, platforma, klaidos, naudojimo laikas). Jokių puslapių adresų, vaizdo įrašų pavadinimų, žodžių ar subtitrų.',
-      settingsDetails: 'Kas siunčiama:\n• atsitiktinis anoniminis diegimo ID (nesusietas su jumis)\n• šalis („Google“ nustato ją pagal IP; pats IP adresas ataskaitose nepasiekiamas)\n• sąsajos, mokoma ir vertimo kalbos\n• plėtinio versija ir naršyklė\n• platformos, kurioje buvo atidaryti subtitrai, pavadinimas („YouTube“, „Netflix“ ir pan. arba „kita“), ir ar subtitrai įsikėlė, ar kodėl nepavyko\n• naudojimo laikas ir dienos nuo įdiegimo\nNiekada nesiunčiama: puslapių ar svetainių adresai, vaizdo įrašų pavadinimai, žodžiai, subtitrai, vertimai.'
+      sectionTitle: 'Pseudonimizuota statistika',
+      settingsLabel: 'Siųsti pseudonimizuotą statistiką (šalis, kalbos, platforma, klaidos, naudojimo laikas). Jokių puslapių adresų, vaizdo įrašų pavadinimų, žodžių ar subtitrų.',
+      settingsDetails: 'Kas siunčiama:\n• atsitiktinis diegimo ID (nesusietas su jumis)\n• šalis („Google“ nustato ją pagal IP; pats IP adresas ataskaitose nepasiekiamas)\n• sąsajos, mokoma ir vertimo kalbos\n• plėtinio versija ir naršyklė\n• platformos, kurioje buvo atidaryti subtitrai, pavadinimas („YouTube“, „Netflix“ ir pan. arba „kita“), ir ar subtitrai įsikėlė, ar kodėl nepavyko\n• naudojimo laikas ir dienos nuo įdiegimo\nNiekada nesiunčiama: puslapių ar svetainių adresai, vaizdo įrašų pavadinimai, žodžiai, subtitrai, vertimai.'
     },
     translateSettings: {
       engineCustom: 'Pasirinktinis vertėjas',

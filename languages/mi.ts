@@ -1676,12 +1676,12 @@ export const mi: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Āwhina ki te whakapai ake i te Slova?',
-      consentText: 'Tukuna nga tatauranga kore ingoa: whenua, reo, ingoa papa (hei tauira. YouTube), hapa hauraro me te whakamaoritanga, me te wa whakamahi. Kāore he wāhitau whārangi, he taitara ataata, he kupu, he hauraro rānei. Ka taea e koe te huri i tēnei i roto i te tautuhinga toronga, wāhanga Anonymous tatauranga.',
+      consentText: 'Tukuna nga tatauranga kua tangohia te tuakiri: whenua, reo, ingoa papa (hei tauira. YouTube), hapa hauraro me te whakamaoritanga, me te wa whakamahi. Kāore he wāhitau whārangi, he taitara ataata, he kupu, he hauraro rānei. Ka taea e koe te huri i tēnei i roto i te tautuhinga toronga, wāhanga Ngā tatauranga kua tangohia te tuakiri.',
       consentAllow: 'Whakaaetia',
       consentDeny: 'Kaua e tukuna',
-      sectionTitle: 'Ngā tatauranga kore ingoa',
-      settingsLabel: 'Tukuna nga tatauranga kore ingoa (motu, reo, papa, hapa, wa whakamahi). Kāore he wāhitau whārangi, he taitara ataata, he kupu, he hauraro rānei.',
-      settingsDetails: 'He aha te mea ka tukuna:\n• he ID tāutanga mōrearea (kāore i hono ki a koe)\n• whenua (Google whakatau i te reira i te IP; e kore te wāhitau IP ake e wātea ana i roto i ngā pūrongo)\n• ngā reo atanga, te ako me te whakamāoritanga\n• putanga toronga me te pūtirotiro\n• ingoa o te tūāpapa i whakatuwheratia ai ngā hauraro (YouTube, Netflix, etc. ranei other), a ahakoa utaina hauraro ranei he aha i kore ratou\n• te wā whakamahi me ngā rā mai i te tāutanga\nKāore i tukuna: wāhitau whārangi, wāhitau pae, taitara ataata, kupu, hauraro, whakamāoritanga.'
+      sectionTitle: 'Ngā tatauranga kua tangohia te tuakiri',
+      settingsLabel: 'Tukuna nga tatauranga kua tangohia te tuakiri (motu, reo, papa, hapa, wa whakamahi). Kāore he wāhitau whārangi, he taitara ataata, he kupu, he hauraro rānei.',
+      settingsDetails: 'He aha te mea ka tukuna:\n• he ID tāutanga matapōkere (kāore i hono ki a koe)\n• whenua (Google whakatau i te reira i te IP; e kore te wāhitau IP ake e wātea ana i roto i ngā pūrongo)\n• ngā reo atanga, te ako me te whakamāoritanga\n• putanga toronga me te pūtirotiro\n• ingoa o te tūāpapa i whakatuwheratia ai ngā hauraro (YouTube, Netflix, etc. ranei other), a ahakoa utaina hauraro ranei he aha i kore ratou\n• te wā whakamahi me ngā rā mai i te tāutanga\nKāore i tukuna: wāhitau whārangi, wāhitau pae, taitara ataata, kupu, hauraro, whakamāoritanga.'
     },
     translateSettings: {
       engineCustom: 'Kaiwhakamāori ritenga',

@@ -1694,12 +1694,12 @@ export const fil: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Tulungan pagandahin ang Slova?',
-      consentText: 'Magpadala ng anonymous na istatistika: bansa, mga wika, pangalan ng platform (hal. YouTube), mga error sa subtitle at pagsasalin, at oras ng paggamit. Walang address ng pahina, pamagat ng video, salita o subtitle. Mababago mo ito sa mga setting ng extension, seksyong “Anonymous na istatistika”.',
+      consentText: 'Magpadala ng de-identified na istatistika: bansa, mga wika, pangalan ng platform (hal. YouTube), mga error sa subtitle at pagsasalin, at oras ng paggamit. Walang address ng pahina, pamagat ng video, salita o subtitle. Mababago mo ito sa mga setting ng extension, seksyong “De-identified na istatistika”.',
       consentAllow: 'Payagan',
       consentDeny: 'Huwag ipadala',
-      sectionTitle: 'Anonymous na istatistika',
-      settingsLabel: 'Magpadala ng anonymous na istatistika (bansa, mga wika, platform, mga error, oras ng paggamit). Walang address ng pahina, pamagat ng video, salita o subtitle.',
-      settingsDetails: 'Ang ipinapadala:\n• isang random na anonymous na ID ng pag-install (hindi nakakabit sa iyo)\n• bansa (tinutukoy ito ng Google mula sa IP; hindi available sa mga ulat ang mismong IP address)\n• mga wika ng interface, pag-aaral at pagsasalin\n• bersyon ng extension at browser\n• pangalan ng platform kung saan binuksan ang mga subtitle (YouTube, Netflix, atbp. o “iba pa”), at kung nag-load ang mga subtitle o ang dahilan ng pagkabigo\n• oras ng paggamit at bilang ng araw mula nang mag-install\nHindi kailanman ipinapadala: mga address ng pahina o site, pamagat ng video, salita, subtitle, pagsasalin.'
+      sectionTitle: 'De-identified na istatistika',
+      settingsLabel: 'Magpadala ng de-identified na istatistika (bansa, mga wika, platform, mga error, oras ng paggamit). Walang address ng pahina, pamagat ng video, salita o subtitle.',
+      settingsDetails: 'Ang ipinapadala:\n• isang random na ID ng pag-install (hindi nakakabit sa iyo)\n• bansa (tinutukoy ito ng Google mula sa IP; hindi available sa mga ulat ang mismong IP address)\n• mga wika ng interface, pag-aaral at pagsasalin\n• bersyon ng extension at browser\n• pangalan ng platform kung saan binuksan ang mga subtitle (YouTube, Netflix, atbp. o “iba pa”), at kung nag-load ang mga subtitle o ang dahilan ng pagkabigo\n• oras ng paggamit at bilang ng araw mula nang mag-install\nHindi kailanman ipinapadala: mga address ng pahina o site, pamagat ng video, salita, subtitle, pagsasalin.'
     },
     translateSettings: {
       engineCustom: 'Custom na tagapagsalin',

@@ -1676,12 +1676,12 @@ export const mg: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Manampy amin\'ny fanatsarana Slova?',
-      consentText: 'Alefaso ny antontan\'isa tsy mitonona anarana: firenena, fiteny, anaran\'ny sehatra (ohatra. YouTube), fahadisoana amin\'ny dikanteny sy ny fandikan-teny, ary ny fotoana fampiasana. Tsy misy adiresy pejy, lohateninà lahatsary, teny na dikanteny. Azonao atao ny manova izany ao amin\'ny fanitarana toe-javatra, fizarana Anonymous antontan\'isa.',
+      consentText: 'Alefaso ny antontan\'isa tsy misy mombamomba manokana: firenena, fiteny, anaran\'ny sehatra (ohatra. YouTube), fahadisoana amin\'ny dikanteny sy ny fandikan-teny, ary ny fotoana fampiasana. Tsy misy adiresy pejy, lohateninà lahatsary, teny na dikanteny. Azonao atao ny manova izany ao amin\'ny fanitarana toe-javatra, fizarana Antontan\'isa tsy misy mombamomba manokana.',
       consentAllow: 'Avelao',
       consentDeny: 'Aza mandefa',
-      sectionTitle: 'Antontan\'isa tsy fantatra anarana',
-      settingsLabel: 'Mandefa antontan\'isa tsy mitonona anarana (firenena, fiteny, sehatra, hadisoana, fotoana fampiasana). Tsy misy adiresy pejy, lohateninà lahatsary, teny na dikanteny.',
-      settingsDetails: 'Inona no nalefa:\n• ID fametrahana tsy mitonona anarana (tsy mifandray aminao)\n• firenena (Google mamaritra izany avy amin\'ny IP; ny adiresy IP dia tsy hita ao amin\'ny tatitra)\n• fiteny fifandraisana, fianarana ary fandikan-teny\n• dikan\'ny fanitarana sy ny navigateur\n• anaran\'ny sehatra nanokafana ny dikanteny (YouTube, Netflix, sns. na  hafa), ary na nampidirina ny dikanteny na nahoana izy ireo no tsy nahomby\n• Fotoana fampiasana sy andro hatramin\'ny fametrahana\nTsy nalefa mihitsy: adiresy pejy na tranokala, lohatenin\'ny lahatsary, teny, dikanteny, dikanteny.'
+      sectionTitle: 'Antontan\'isa tsy misy mombamomba manokana',
+      settingsLabel: 'Mandefa antontan\'isa tsy misy mombamomba manokana (firenena, fiteny, sehatra, hadisoana, fotoana fampiasana). Tsy misy adiresy pejy, lohateninà lahatsary, teny na dikanteny.',
+      settingsDetails: 'Inona no nalefa:\n• ID fametrahana kisendrasendra (tsy mifandray aminao)\n• firenena (Google mamaritra izany avy amin\'ny IP; ny adiresy IP dia tsy hita ao amin\'ny tatitra)\n• fiteny fifandraisana, fianarana ary fandikan-teny\n• dikan\'ny fanitarana sy ny navigateur\n• anaran\'ny sehatra nanokafana ny dikanteny (YouTube, Netflix, sns. na  hafa), ary na nampidirina ny dikanteny na nahoana izy ireo no tsy nahomby\n• Fotoana fampiasana sy andro hatramin\'ny fametrahana\nTsy nalefa mihitsy: adiresy pejy na tranokala, lohatenin\'ny lahatsary, teny, dikanteny, dikanteny.'
     },
     translateSettings: {
       engineCustom: 'Mpandika teny manokana',

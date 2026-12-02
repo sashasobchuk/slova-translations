@@ -1687,12 +1687,12 @@ export const it: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Aiutaci a migliorare Slova?',
-      consentText: 'Invia statistiche anonime: paese, lingue, nome della piattaforma (ad esempio YouTube), errori di sottotitoli e traduzione e tempo di utilizzo. Senza indirizzi di pagine, titoli di video, parole o sottotitoli. Puoi cambiare la scelta nelle impostazioni dell’estensione, sezione «Statistiche anonime».',
+      consentText: 'Invia statistiche pseudonimizzate: paese, lingue, nome della piattaforma (ad esempio YouTube), errori di sottotitoli e traduzione e tempo di utilizzo. Senza indirizzi di pagine, titoli di video, parole o sottotitoli. Puoi cambiare la scelta nelle impostazioni dell’estensione, sezione «Statistiche pseudonimizzate».',
       consentAllow: 'Consenti',
       consentDeny: 'Non inviare',
-      sectionTitle: 'Statistiche anonime',
-      settingsLabel: 'Invia statistiche anonime (paese, lingue, piattaforma, errori, tempo di utilizzo). Senza indirizzi di pagine, titoli di video, parole o sottotitoli.',
-      settingsDetails: 'Cosa viene inviato:\n• un ID di installazione anonimo e casuale (non collegato a te)\n• il paese (lo determina Google dall’IP; l’indirizzo IP stesso non è disponibile nei report)\n• le lingue dell’interfaccia, di apprendimento e di traduzione\n• la versione dell’estensione e il browser\n• il nome della piattaforma in cui sono stati aperti i sottotitoli (YouTube, Netflix, ecc. o «altra») e se i sottotitoli sono stati caricati o il motivo dell’errore\n• il tempo di utilizzo e i giorni dall’installazione\nNon vengono mai inviati: indirizzi di pagine o siti, titoli di video, parole, sottotitoli, traduzioni.'
+      sectionTitle: 'Statistiche pseudonimizzate',
+      settingsLabel: 'Invia statistiche pseudonimizzate (paese, lingue, piattaforma, errori, tempo di utilizzo). Senza indirizzi di pagine, titoli di video, parole o sottotitoli.',
+      settingsDetails: 'Cosa viene inviato:\n• un ID di installazione casuale (non collegato a te)\n• il paese (lo determina Google dall’IP; l’indirizzo IP stesso non è disponibile nei report)\n• le lingue dell’interfaccia, di apprendimento e di traduzione\n• la versione dell’estensione e il browser\n• il nome della piattaforma in cui sono stati aperti i sottotitoli (YouTube, Netflix, ecc. o «altra») e se i sottotitoli sono stati caricati o il motivo dell’errore\n• il tempo di utilizzo e i giorni dall’installazione\nNon vengono mai inviati: indirizzi di pagine o siti, titoli di video, parole, sottotitoli, traduzioni.'
     },
     translateSettings: {
       engineCustom: 'Traduttore personalizzato',

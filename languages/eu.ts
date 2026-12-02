@@ -1676,12 +1676,12 @@ export const eu: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Laguntza hobetzeko Slova?',
-      consentText: 'Bidali estatistika anonimoak: herria, hizkuntzak, plataformaren izena (adibidez. YouTube), azpitituluak eta itzulpen akatsak, eta erabilera denbora. Ez dago orrien arrastorik, ez bideoen izenbururik, ez hitzik, ez azpititulerik. Ezarpenak aldatu ditzakezu, "Estatistika anonimoak" atalean.',
+      consentText: 'Bidali estatistika pseudonimizatuak: herria, hizkuntzak, plataformaren izena (adibidez. YouTube), azpitituluak eta itzulpen akatsak, eta erabilera denbora. Ez dago orrien arrastorik, ez bideoen izenbururik, ez hitzik, ez azpititulerik. Ezarpenak aldatu ditzakezu, "Estatistika pseudonimizatuak" atalean.',
       consentAllow: 'Utzidazu',
       consentDeny: 'Ez bidali mezurik',
-      sectionTitle: 'Estatistikak anonimoak',
-      settingsLabel: 'Estatistika anonimoak bidaltzea (herria, hizkuntzak, plataforma, akatsak, erabilera-denbora). Ez dago orrien arrastorik, ez bideoen izenbururik, ez hitzik, ez azpititulerik.',
-      settingsDetails: 'Zer bidaltzen den:\n• ausazko instalazio ID anonimo bat (zurekin loturik ez dagoena)\n• herria (Google IPtik zehazten du; IP helbidea bera ez dago txostenetan)\n• interfaze, ikaskuntza eta itzulpen hizkuntzak\n• luzapen bertsioa eta nabigatzailea\n• azpitituluak ireki zireneko plataformaren izena (YouTube, Netflix, etab. edo "Beste zerbait") azpimarratzen dute eta huts egiten dute\n• Erabilera-denbora eta instalaziotik egunak\nEz dira sekula igortzen: orrialde edo gune baten helbidea, bideo baten izenburua, hitz batzuk, azpitituluak, itzulpenak.'
+      sectionTitle: 'Estatistikak pseudonimizatuak',
+      settingsLabel: 'Estatistika pseudonimizatuak bidaltzea (herria, hizkuntzak, plataforma, akatsak, erabilera-denbora). Ez dago orrien arrastorik, ez bideoen izenbururik, ez hitzik, ez azpititulerik.',
+      settingsDetails: 'Zer bidaltzen den:\n• ausazko instalazio ID bat (zurekin loturik ez dagoena)\n• herria (Google IPtik zehazten du; IP helbidea bera ez dago txostenetan)\n• interfaze, ikaskuntza eta itzulpen hizkuntzak\n• luzapen bertsioa eta nabigatzailea\n• azpitituluak ireki zireneko plataformaren izena (YouTube, Netflix, etab. edo "Beste zerbait") azpimarratzen dute eta huts egiten dute\n• Erabilera-denbora eta instalaziotik egunak\nEz dira sekula igortzen: orrialde edo gune baten helbidea, bideo baten izenburua, hitz batzuk, azpitituluak, itzulpenak.'
     },
     translateSettings: {
       engineCustom: 'Pertsonalizatutako itzultzailea',

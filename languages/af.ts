@@ -1676,12 +1676,12 @@ export const af: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Help verbeter Slova?',
-      consentText: 'Stuur anonieme statistieke: land, tale, platform naam (bv. YouTube), ondertitel en vertaling foute, en gebruik tyd. Geen bladsy adresse, video titels, woorde of onderskrifte. Jy kan dit verander in die uitbreiding instellings, afdeling Anonieme statistiek.',
+      consentText: 'Stuur ontpersoonlikte statistieke: land, tale, platform naam (bv. YouTube), ondertitel en vertaling foute, en gebruik tyd. Geen bladsy adresse, video titels, woorde of onderskrifte. Jy kan dit verander in die uitbreiding instellings, afdeling Ontpersoonlikte statistiek.',
       consentAllow: 'Laat toe',
       consentDeny: 'Moenie stuur nie',
-      sectionTitle: 'Anonieme statistiek',
-      settingsLabel: 'Stuur anonieme statistieke (land, tale, platform, foute, gebruik tyd). Geen bladsy adresse, video titels, woorde of onderskrifte.',
-      settingsDetails: 'Wat word gestuur:\n• \'n ewekansige anonieme installasie-ID (nie aan jou gekoppel nie)\n• land (Google bepaal dit uit die IP; die IP-adres self is nie beskikbaar in verslae nie)\n• koppelvlak, leer- en vertaal tale\n• uitbreiding weergawe en blaaier\n• naam van die platform waar onderskrifte oopgemaak is (YouTube, Netflix, ens. of other), en of onderskrifte gelaai of waarom hulle nie\n• gebruikstyd en dae sedert installasie\nNooit gestuur: bladsy of werf adresse, video titels, woorde, onderskrifte, vertalings.'
+      sectionTitle: 'Ontpersoonlikte statistiek',
+      settingsLabel: 'Stuur ontpersoonlikte statistieke (land, tale, platform, foute, gebruik tyd). Geen bladsy adresse, video titels, woorde of onderskrifte.',
+      settingsDetails: 'Wat word gestuur:\n• \'n ewekansige installasie-ID (nie aan jou gekoppel nie)\n• land (Google bepaal dit uit die IP; die IP-adres self is nie beskikbaar in verslae nie)\n• koppelvlak, leer- en vertaal tale\n• uitbreiding weergawe en blaaier\n• naam van die platform waar onderskrifte oopgemaak is (YouTube, Netflix, ens. of other), en of onderskrifte gelaai of waarom hulle nie\n• gebruikstyd en dae sedert installasie\nNooit gestuur: bladsy of werf adresse, video titels, woorde, onderskrifte, vertalings.'
     },
     translateSettings: {
       engineCustom: 'Aangepaste vertaler',

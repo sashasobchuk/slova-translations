@@ -1676,12 +1676,12 @@ export const gd: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Cuidich le Slova a leasachadh?',
-      consentText: 'Cuir staitistig gun ainm a-steach: dùthaich, cànanan, ainm àrd-ùrlar (m.e. YouTube), fo-thiotalan agus mearachdan eadar-theangachaidh, agus ùine cleachdaidh. Chan eil seòlaidhean duilleag, tiotalan bhidio, faclan no fo-thiotalan. Faodaidh tu seo atharrachadh anns na roghainnean leudachaidh, earrann Anonymous statistics.',
+      consentText: 'Cuir staitistig dì-aithnichte a-steach: dùthaich, cànanan, ainm àrd-ùrlar (m.e. YouTube), fo-thiotalan agus mearachdan eadar-theangachaidh, agus ùine cleachdaidh. Chan eil seòlaidhean duilleag, tiotalan bhidio, faclan no fo-thiotalan. Faodaidh tu seo atharrachadh anns na roghainnean leudachaidh, earrann Staitistig dì-aithnichte.',
       consentAllow: 'Ceadaich',
       consentDeny: 'Na cuir',
-      sectionTitle: 'Staitistig neo-ainmeil',
-      settingsLabel: 'Cuir staitistig neo-ainmeil ( dùthaich, cànanan, àrd-ùrlar, mearachdan, ùine cleachdaidh). Chan eil seòlaidhean duilleag, tiotalan bhidio, faclan no fo-thiotalan.',
-      settingsDetails: 'Dè a thèid a chuir:\n• ID stàlaidh neo-aithnichte air thuaiream (nach eil ceangailte riut)\n• dùthaich (Google a \'dearbhadh e bhon IP; chan eil an seòladh IP fhèin ri fhaighinn ann an aithisgean)\n• cànanan eadar-aghaidh, ionnsachadh agus eadar-theangachadh\n• dreach leudachaidh agus brabhsair\n• ainm an àrd-ùrlar far an deach fo-thiotalan fhosgladh (YouTube, Netflix, etc. no other), agus an deach fo-thiotalan a luchdachadh no carson nach do dh \'fhàillig iad\n• ùine cleachdaidh agus làithean bhon stàladh\nCha deach a chuir a-riamh: seòlaidhean duilleag no làrach, tiotalan bhidio, faclan, fo-thiotalan, eadar-theangachaidhean.'
+      sectionTitle: 'Staitistig dì-aithnichte',
+      settingsLabel: 'Cuir staitistig dì-aithnichte ( dùthaich, cànanan, àrd-ùrlar, mearachdan, ùine cleachdaidh). Chan eil seòlaidhean duilleag, tiotalan bhidio, faclan no fo-thiotalan.',
+      settingsDetails: 'Dè a thèid a chuir:\n• ID stàlaidh air thuaiream (nach eil ceangailte riut)\n• dùthaich (Google a \'dearbhadh e bhon IP; chan eil an seòladh IP fhèin ri fhaighinn ann an aithisgean)\n• cànanan eadar-aghaidh, ionnsachadh agus eadar-theangachadh\n• dreach leudachaidh agus brabhsair\n• ainm an àrd-ùrlar far an deach fo-thiotalan fhosgladh (YouTube, Netflix, etc. no other), agus an deach fo-thiotalan a luchdachadh no carson nach do dh \'fhàillig iad\n• ùine cleachdaidh agus làithean bhon stàladh\nCha deach a chuir a-riamh: seòlaidhean duilleag no làrach, tiotalan bhidio, faclan, fo-thiotalan, eadar-theangachaidhean.'
     },
     translateSettings: {
       engineCustom: 'Eadar-theangaiche gnàthaichte',

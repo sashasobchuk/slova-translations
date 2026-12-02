@@ -1676,12 +1676,12 @@ export const da: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Hjælp med at forbedre Slova?',
-      consentText: 'Send anonym statistik: land, sprog, platformsnavn (f.eks. YouTube), undertekst- og oversættelsesfejl samt brugstid. Ingen sideadresser, videotitler, ord eller undertekster. Du kan ændre dette i udvidelsesindstillingerne under “Anonym statistik”.',
+      consentText: 'Send pseudonymiseret statistik: land, sprog, platformsnavn (f.eks. YouTube), undertekst- og oversættelsesfejl samt brugstid. Ingen sideadresser, videotitler, ord eller undertekster. Du kan ændre dette i udvidelsesindstillingerne under “Pseudonymiseret statistik”.',
       consentAllow: 'Tillad',
       consentDeny: 'Send ikke',
-      sectionTitle: 'Anonym statistik',
-      settingsLabel: 'Send anonym statistik (land, sprog, platform, fejl, brugstid). Ingen sideadresser, videotitler, ord eller undertekster.',
-      settingsDetails: 'Hvad der sendes:\n• et tilfældigt anonymt installations-ID (ikke knyttet til dig)\n• land (Google bestemmer det ud fra IP-adressen; selve IP-adressen er ikke tilgængelig i rapporter)\n• grænseflade-, lærings- og oversættelsessprog\n• udvidelsesversion og browser\n• navnet på den platform, hvor undertekster blev åbnet (YouTube, Netflix osv. eller “andet”), og om undertekster blev indlæst eller hvorfor de fejlede\n• brugstid og dage siden installation\nSendes aldrig: side- eller webstedsadresser, videotitler, ord, undertekster, oversættelser.'
+      sectionTitle: 'Pseudonymiseret statistik',
+      settingsLabel: 'Send pseudonymiseret statistik (land, sprog, platform, fejl, brugstid). Ingen sideadresser, videotitler, ord eller undertekster.',
+      settingsDetails: 'Hvad der sendes:\n• et tilfældigt installations-ID (ikke knyttet til dig)\n• land (Google bestemmer det ud fra IP-adressen; selve IP-adressen er ikke tilgængelig i rapporter)\n• grænseflade-, lærings- og oversættelsessprog\n• udvidelsesversion og browser\n• navnet på den platform, hvor undertekster blev åbnet (YouTube, Netflix osv. eller “andet”), og om undertekster blev indlæst eller hvorfor de fejlede\n• brugstid og dage siden installation\nSendes aldrig: side- eller webstedsadresser, videotitler, ord, undertekster, oversættelser.'
     },
     translateSettings: {
       engineCustom: 'Brugerdefineret oversætter',

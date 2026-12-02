@@ -1676,12 +1676,12 @@ export const id: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Bantu tingkatkan Slova?',
-      consentText: 'Kirim statistik anonim: negara, bahasa, nama platform (mis. YouTube), kesalahan subtitel dan terjemahan, serta waktu penggunaan. Tanpa alamat halaman, judul video, kata, atau subtitel. Anda dapat mengubah ini di pengaturan ekstensi, bagian “Statistik anonim”.',
+      consentText: 'Kirim statistik tanpa identitas pribadi: negara, bahasa, nama platform (mis. YouTube), kesalahan subtitel dan terjemahan, serta waktu penggunaan. Tanpa alamat halaman, judul video, kata, atau subtitel. Anda dapat mengubah ini di pengaturan ekstensi, bagian “Statistik tanpa identitas pribadi”.',
       consentAllow: 'Izinkan',
       consentDeny: 'Jangan kirim',
-      sectionTitle: 'Statistik anonim',
-      settingsLabel: 'Kirim statistik anonim (negara, bahasa, platform, kesalahan, waktu penggunaan). Tanpa alamat halaman, judul video, kata, atau subtitel.',
-      settingsDetails: 'Apa yang dikirim:\n• ID instalasi anonim acak (tidak tertaut ke Anda)\n• negara (Google menentukannya dari IP; alamat IP itu sendiri tidak tersedia di laporan)\n• bahasa antarmuka, bahasa yang dipelajari, dan bahasa terjemahan\n• versi ekstensi dan browser\n• nama platform tempat subtitel dibuka (YouTube, Netflix, dll. atau “lainnya”), serta apakah subtitel dimuat atau mengapa gagal\n• waktu penggunaan dan hari sejak pemasangan\nTidak pernah dikirim: alamat halaman atau situs, judul video, kata, subtitel, terjemahan.'
+      sectionTitle: 'Statistik tanpa identitas pribadi',
+      settingsLabel: 'Kirim statistik tanpa identitas pribadi (negara, bahasa, platform, kesalahan, waktu penggunaan). Tanpa alamat halaman, judul video, kata, atau subtitel.',
+      settingsDetails: 'Apa yang dikirim:\n• ID instalasi acak (tidak tertaut ke Anda)\n• negara (Google menentukannya dari IP; alamat IP itu sendiri tidak tersedia di laporan)\n• bahasa antarmuka, bahasa yang dipelajari, dan bahasa terjemahan\n• versi ekstensi dan browser\n• nama platform tempat subtitel dibuka (YouTube, Netflix, dll. atau “lainnya”), serta apakah subtitel dimuat atau mengapa gagal\n• waktu penggunaan dan hari sejak pemasangan\nTidak pernah dikirim: alamat halaman atau situs, judul video, kata, subtitel, terjemahan.'
     },
     translateSettings: {
       engineCustom: 'Penerjemah kustom',

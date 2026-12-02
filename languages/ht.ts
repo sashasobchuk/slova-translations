@@ -1676,12 +1676,12 @@ export const ht: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Ede amelyore Slova?',
-      consentText: 'Voye estatistik anonim: peyi, lang, non platfòm (eg. YouTube), sous-titre ak tradiksyon erè, ak tan itilizasyon. Pa gen adrès paj, tit videyo, mo oswa subtitles. Ou ka chanje sa nan anviwònman yo ekstansyon, seksyon  Estatistik anonim .',
+      consentText: 'Voye estatistik san idantite pèsonèl: peyi, lang, non platfòm (eg. YouTube), sous-titre ak tradiksyon erè, ak tan itilizasyon. Pa gen adrès paj, tit videyo, mo oswa subtitles. Ou ka chanje sa nan anviwònman yo ekstansyon, seksyon  Estatistik san idantite pèsonèl .',
       consentAllow: 'Pèmèt',
       consentDeny: 'Pa voye',
-      sectionTitle: 'Estatistik anonim',
-      settingsLabel: 'Voye estatistik anonim (peyi, lang, platfòm, erè, tan itilizasyon). Pa gen adrès paj, tit videyo, mo oswa subtitles.',
-      settingsDetails: 'Ki sa ki voye:\n• yon ID enstalasyon o aza anonim (ki pa lye avèk ou)\n• peyi (Google detèmine li nan IP la; adrès IP la li menm pa disponib nan rapò yo)\n• lang entèfas, aprantisaj ak tradiksyon\n• vèsyon ekstansyon ak navigatè\n• non platfòm la kote sous-titres yo te louvri (YouTube, Netflix, elatriye. oswa other), ak si sous-titres chaje oswa poukisa yo echwe\n• tan itilize ak jou depi enstalasyon\nPa janm voye: paj oswa sit adrès, tit videyo, mo, sous-titres, tradiksyon.'
+      sectionTitle: 'Estatistik san idantite pèsonèl',
+      settingsLabel: 'Voye estatistik san idantite pèsonèl (peyi, lang, platfòm, erè, tan itilizasyon). Pa gen adrès paj, tit videyo, mo oswa subtitles.',
+      settingsDetails: 'Ki sa ki voye:\n• yon ID enstalasyon o aza (ki pa lye avèk ou)\n• peyi (Google detèmine li nan IP la; adrès IP la li menm pa disponib nan rapò yo)\n• lang entèfas, aprantisaj ak tradiksyon\n• vèsyon ekstansyon ak navigatè\n• non platfòm la kote sous-titres yo te louvri (YouTube, Netflix, elatriye. oswa other), ak si sous-titres chaje oswa poukisa yo echwe\n• tan itilize ak jou depi enstalasyon\nPa janm voye: paj oswa sit adrès, tit videyo, mo, sous-titres, tradiksyon.'
     },
     translateSettings: {
       engineCustom: 'Tradiktè Custom',

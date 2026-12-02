@@ -1693,12 +1693,12 @@ export const pl: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Pomóc ulepszać Slova?',
-      consentText: 'Wysyłać anonimowe statystyki: kraj, języki, nazwę platformy (np. YouTube), błędy napisów i tłumaczenia oraz czas użytkowania. Bez adresów stron, tytułów filmów, słów i napisów. Wybór można zmienić w ustawieniach rozszerzenia, sekcja „Anonimowe statystyki”.',
+      consentText: 'Wysyłać odpersonalizowane statystyki: kraj, języki, nazwę platformy (np. YouTube), błędy napisów i tłumaczenia oraz czas użytkowania. Bez adresów stron, tytułów filmów, słów i napisów. Wybór można zmienić w ustawieniach rozszerzenia, sekcja „Odpersonalizowane statystyki”.',
       consentAllow: 'Zezwól',
       consentDeny: 'Nie wysyłaj',
-      sectionTitle: 'Anonimowe statystyki',
-      settingsLabel: 'Wysyłaj anonimowe statystyki (kraj, języki, platforma, błędy, czas użytkowania). Bez adresów stron, tytułów filmów, słów i napisów.',
-      settingsDetails: 'Co jest wysyłane:\n• losowy anonimowy identyfikator instalacji (niepowiązany z Tobą)\n• kraj (Google ustala go na podstawie IP; sam adres IP nie jest dostępny w raportach)\n• język interfejsu, nauki i tłumaczenia\n• wersja rozszerzenia i przeglądarka\n• nazwa platformy, na której otwarto napisy (YouTube, Netflix itd. lub „inna”), oraz czy napisy się wczytały albo przyczyna błędu\n• czas użytkowania i liczba dni od instalacji\nNigdy nie wysyłamy: adresów stron i witryn, tytułów filmów, słów, napisów ani tłumaczeń.'
+      sectionTitle: 'Odpersonalizowane statystyki',
+      settingsLabel: 'Wysyłaj odpersonalizowane statystyki (kraj, języki, platforma, błędy, czas użytkowania). Bez adresów stron, tytułów filmów, słów i napisów.',
+      settingsDetails: 'Co jest wysyłane:\n• losowy identyfikator instalacji (niepowiązany z Tobą)\n• kraj (Google ustala go na podstawie IP; sam adres IP nie jest dostępny w raportach)\n• język interfejsu, nauki i tłumaczenia\n• wersja rozszerzenia i przeglądarka\n• nazwa platformy, na której otwarto napisy (YouTube, Netflix itd. lub „inna”), oraz czy napisy się wczytały albo przyczyna błędu\n• czas użytkowania i liczba dni od instalacji\nNigdy nie wysyłamy: adresów stron i witryn, tytułów filmów, słów, napisów ani tłumaczeń.'
     },
     translateSettings: {
       engineCustom: 'Własny tłumacz',

@@ -1689,12 +1689,12 @@ export const sw: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Saidia kuboresha Slova?',
-      consentText: 'Tuma takwimu zisizo na utambulisho: nchi, lugha, jina la jukwaa (kwa mfano YouTube), hitilafu za manukuu na tafsiri, na muda wa matumizi. Bila anwani za kurasa, mada za video, maneno wala manukuu. Unaweza kubadilisha chaguo katika mipangilio ya kiendelezi, sehemu ya “Takwimu zisizo na utambulisho”.',
+      consentText: 'Tuma takwimu zisizo na utambulisho binafsi: nchi, lugha, jina la jukwaa (kwa mfano YouTube), hitilafu za manukuu na tafsiri, na muda wa matumizi. Bila anwani za kurasa, mada za video, maneno wala manukuu. Unaweza kubadilisha chaguo katika mipangilio ya kiendelezi, sehemu ya “Takwimu zisizo na utambulisho binafsi”.',
       consentAllow: 'Ruhusu',
       consentDeny: 'Usitume',
-      sectionTitle: 'Takwimu zisizo na utambulisho',
-      settingsLabel: 'Tuma takwimu zisizo na utambulisho (nchi, lugha, jukwaa, hitilafu, muda wa matumizi). Bila anwani za kurasa, mada za video, maneno wala manukuu.',
-      settingsDetails: 'Kinachotumwa:\n• kitambulisho cha usakinishaji kisicho na jina cha nasibu (hakihusiani nawe)\n• nchi (Google huitambua kupitia IP; anwani ya IP yenyewe haipatikani kwenye ripoti)\n• lugha za kiolesura, za kujifunza na za tafsiri\n• toleo la kiendelezi na kivinjari\n• jina la jukwaa ambako manukuu yalifunguliwa (YouTube, Netflix n.k. au “nyingine”), na kama manukuu yalipakiwa au sababu ya kushindwa\n• muda wa matumizi na idadi ya siku tangu usakinishaji\nHakitumwi kamwe: anwani za kurasa au tovuti, mada za video, maneno, manukuu, tafsiri.'
+      sectionTitle: 'Takwimu zisizo na utambulisho binafsi',
+      settingsLabel: 'Tuma takwimu zisizo na utambulisho binafsi (nchi, lugha, jukwaa, hitilafu, muda wa matumizi). Bila anwani za kurasa, mada za video, maneno wala manukuu.',
+      settingsDetails: 'Kinachotumwa:\n• kitambulisho cha nasibu cha usakinishaji (hakihusiani nawe)\n• nchi (Google huitambua kupitia IP; anwani ya IP yenyewe haipatikani kwenye ripoti)\n• lugha za kiolesura, za kujifunza na za tafsiri\n• toleo la kiendelezi na kivinjari\n• jina la jukwaa ambako manukuu yalifunguliwa (YouTube, Netflix n.k. au “nyingine”), na kama manukuu yalipakiwa au sababu ya kushindwa\n• muda wa matumizi na idadi ya siku tangu usakinishaji\nHakitumwi kamwe: anwani za kurasa au tovuti, mada za video, maneno, manukuu, tafsiri.'
     },
     translateSettings: {
       engineCustom: 'Mfasiri maalum',

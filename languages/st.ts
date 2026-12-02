@@ -1676,12 +1676,12 @@ export const st: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Ho thusa ho ntlafatsa Slova?',
-      consentText: 'Ho romela lipalo-palo tse sa tsejoeng: naha, lipuo, lebitso la sethala (mohlala. YouTube), liphoso tsa li-subtitle le phetolelo, le nako ea tšebeliso. Ha ho na liaterese tsa maqephe, lihlooho tsa livideo, mantsoe kapa lihloohoana. U ka fetola sena litlhophisong tsa katoloso, karolong ea Lipalo-palo tse sa tsejoeng.',
+      consentText: 'Ho romela lipalo-palo tse tlositsoeng boitsebiso ba motho: naha, lipuo, lebitso la sethala (mohlala. YouTube), liphoso tsa li-subtitle le phetolelo, le nako ea tšebeliso. Ha ho na liaterese tsa maqephe, lihlooho tsa livideo, mantsoe kapa lihloohoana. U ka fetola sena litlhophisong tsa katoloso, karolong ea Lipalo-palo tse tlositsoeng boitsebiso ba motho.',
       consentAllow: 'Lumella',
       consentDeny: 'U se ke ua romela',
-      sectionTitle: 'Lipalo-palo tse sa tsejoeng',
-      settingsLabel: 'Romela lipalo-palo tse sa tsejoeng (naha, lipuo, sethala, liphoso, nako ea tšebeliso). Ha ho na liaterese tsa maqephe, lihlooho tsa livideo, mantsoe kapa lihloohoana.',
-      settingsDetails: 'Se rometsoeng:\n• ID ea ho kenya e sa tsejoeng (e sa amaneng le uena)\n• naha (Google e e fumana ho tsoa IP; aterese ea IP ka boeona ha e fumanehe litlalehong)\n• lipuo tsa lipuisano, tsa ho ithuta le tsa phetolelo\n• phetolelo ea katoloso le sebatli\n• lebitso la sethala moo litlatsetso li ileng tsa buloa teng (YouTube, Netflix, joalo-joalo. kapa  tse ling), le hore na li-subtitles li laetsoe kapa ke hobane\'ng ha li sa atleha\n• nako ea tšebeliso le matsatsi ho tloha ha e kenngoa\nHa ho mohla e rometsoeng: liaterese tsa maqephe kapa liwebsaete, lihlooho tsa livideo, mantsoe, li-subtitles, liphetolelo.'
+      sectionTitle: 'Lipalo-palo tse tlositsoeng boitsebiso ba motho',
+      settingsLabel: 'Romela lipalo-palo tse tlositsoeng boitsebiso ba motho (naha, lipuo, sethala, liphoso, nako ea tšebeliso). Ha ho na liaterese tsa maqephe, lihlooho tsa livideo, mantsoe kapa lihloohoana.',
+      settingsDetails: 'Se rometsoeng:\n• ID ea ho kenya e khethiloeng ka mokhoa o sa reroang (e sa amaneng le uena)\n• naha (Google e e fumana ho tsoa IP; aterese ea IP ka boeona ha e fumanehe litlalehong)\n• lipuo tsa lipuisano, tsa ho ithuta le tsa phetolelo\n• phetolelo ea katoloso le sebatli\n• lebitso la sethala moo litlatsetso li ileng tsa buloa teng (YouTube, Netflix, joalo-joalo. kapa  tse ling), le hore na li-subtitles li laetsoe kapa ke hobane\'ng ha li sa atleha\n• nako ea tšebeliso le matsatsi ho tloha ha e kenngoa\nHa ho mohla e rometsoeng: liaterese tsa maqephe kapa liwebsaete, lihlooho tsa livideo, mantsoe, li-subtitles, liphetolelo.'
     },
     translateSettings: {
       engineCustom: 'Mofetoleli oa tloaelo',

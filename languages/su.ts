@@ -1676,12 +1676,12 @@ export const su: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Bantuan ningkatkeun Slova?',
-      consentText: 'Kirimkeun statistik anonim: nagara, basa, ngaran platform (mis. YouTube), subtitle jeung kasalahan panarjamahan, jeung waktu pamakéan. Teu aya alamat kaca, judul video, kecap atawa subjudul. Anjeun bisa ngarobah ieu dina setelan extension, bagian Anonymous statistik.',
+      consentText: 'Kirimkeun statistik tanpa identitas pribadi: nagara, basa, ngaran platform (mis. YouTube), subtitle jeung kasalahan panarjamahan, jeung waktu pamakéan. Teu aya alamat kaca, judul video, kecap atawa subjudul. Anjeun bisa ngarobah ieu dina setelan extension, bagian Statistik tanpa identitas pribadi.',
       consentAllow: 'Ngidinan',
       consentDeny: 'Ulah ngirim',
-      sectionTitle: 'Statistik anonim',
-      settingsLabel: 'Kirimkeun statistik anonim (nagara, basa, platform, kasalahan, waktu pamakéan). Teu aya alamat kaca, judul video, kecap atawa subjudul.',
-      settingsDetails: 'Naon anu dikirim:\n• ID instalasi anonim acak (teu numbu ka anjeun)\n• nagara (Google nangtukeun eta ti IP; Alamat IP sorangan teu sadia dina laporan)\n• basa panganteur, diajar jeung panarjamahan\n• versi extension jeung browser\n• ngaran platform di mana terjemahan dibuka (YouTube, Netflix, jsb. atawa other), jeung naha subtitles dimuat atawa naha maranéhanana gagal\n• waktu pamakéan jeung poé saprak instalasi\nTeu kungsi dikirim: alamat kaca atawa situs, judul video, kecap, subjudul, tarjamahan.'
+      sectionTitle: 'Statistik tanpa identitas pribadi',
+      settingsLabel: 'Kirimkeun statistik tanpa identitas pribadi (nagara, basa, platform, kasalahan, waktu pamakéan). Teu aya alamat kaca, judul video, kecap atawa subjudul.',
+      settingsDetails: 'Naon anu dikirim:\n• ID instalasi acak (teu numbu ka anjeun)\n• nagara (Google nangtukeun eta ti IP; Alamat IP sorangan teu sadia dina laporan)\n• basa panganteur, diajar jeung panarjamahan\n• versi extension jeung browser\n• ngaran platform di mana terjemahan dibuka (YouTube, Netflix, jsb. atawa other), jeung naha subtitles dimuat atawa naha maranéhanana gagal\n• waktu pamakéan jeung poé saprak instalasi\nTeu kungsi dikirim: alamat kaca atawa situs, judul video, kecap, subjudul, tarjamahan.'
     },
     translateSettings: {
       engineCustom: 'Panarjamah custom',

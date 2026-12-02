@@ -1689,12 +1689,12 @@ export const de: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Slova verbessern helfen?',
-      consentText: 'Anonyme Statistiken senden: Land, Sprachen, Plattformname (z. B. YouTube), Fehler bei Untertiteln und Übersetzung sowie Nutzungszeit. Keine Seitenadressen, Videotitel, Wörter oder Untertitel. Die Auswahl lässt sich in den Einstellungen der Erweiterung ändern, Bereich „Anonyme Statistik“.',
+      consentText: 'Pseudonymisierte Statistiken senden: Land, Sprachen, Plattformname (z. B. YouTube), Fehler bei Untertiteln und Übersetzung sowie Nutzungszeit. Keine Seitenadressen, Videotitel, Wörter oder Untertitel. Die Auswahl lässt sich in den Einstellungen der Erweiterung ändern, Bereich „Pseudonymisierte Statistik“.',
       consentAllow: 'Erlauben',
       consentDeny: 'Nicht senden',
-      sectionTitle: 'Anonyme Statistik',
-      settingsLabel: 'Anonyme Statistik senden (Land, Sprachen, Plattform, Fehler, Nutzungszeit). Keine Seitenadressen, Videotitel, Wörter oder Untertitel.',
-      settingsDetails: 'Was gesendet wird:\n• eine zufällige anonyme Installations-ID (nicht mit Ihnen verknüpft)\n• Land (Google ermittelt es anhand der IP; die IP-Adresse selbst ist in Berichten nicht verfügbar)\n• Oberflächen-, Lern- und Übersetzungssprache\n• Version der Erweiterung und Browser\n• Name der Plattform, auf der Untertitel geöffnet wurden (YouTube, Netflix usw. oder „andere“), und ob die Untertitel geladen wurden bzw. der Fehlergrund\n• Nutzungszeit und Tage seit der Installation\nNie gesendet: Seiten- oder Website-Adressen, Videotitel, Wörter, Untertitel, Übersetzungen.'
+      sectionTitle: 'Pseudonymisierte Statistik',
+      settingsLabel: 'Pseudonymisierte Statistik senden (Land, Sprachen, Plattform, Fehler, Nutzungszeit). Keine Seitenadressen, Videotitel, Wörter oder Untertitel.',
+      settingsDetails: 'Was gesendet wird:\n• eine zufällige Installations-ID (nicht mit Ihnen verknüpft)\n• Land (Google ermittelt es anhand der IP; die IP-Adresse selbst ist in Berichten nicht verfügbar)\n• Oberflächen-, Lern- und Übersetzungssprache\n• Version der Erweiterung und Browser\n• Name der Plattform, auf der Untertitel geöffnet wurden (YouTube, Netflix usw. oder „andere“), und ob die Untertitel geladen wurden bzw. der Fehlergrund\n• Nutzungszeit und Tage seit der Installation\nNie gesendet: Seiten- oder Website-Adressen, Videotitel, Wörter, Untertitel, Übersetzungen.'
     },
     translateSettings: {
       engineCustom: 'Eigener Übersetzer',

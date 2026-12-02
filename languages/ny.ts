@@ -1676,12 +1676,12 @@ export const ny: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Thandizani kusintha Slova?',
-      consentText: 'Tumizani ziwerengero zosadziwika: dziko, zilankhulo, dzina la nsanja (mwachitsanzo. YouTube), subtitle ndi kumasulira zolakwa, ndi ntchito nthawi. Palibe maadiresi a masamba, maudindo a mavidiyo, mawu kapena mawu am\'munsi. Mungasinthe zimenezi mu zoikamo extension, chigawo Anonymous ziŵerengero.',
+      consentText: 'Tumizani ziwerengero zopanda chizindikiritso cha munthu: dziko, zilankhulo, dzina la nsanja (mwachitsanzo. YouTube), subtitle ndi kumasulira zolakwa, ndi ntchito nthawi. Palibe maadiresi a masamba, maudindo a mavidiyo, mawu kapena mawu am\'munsi. Mungasinthe zimenezi mu zoikamo extension, chigawo Ziŵerengero zopanda chizindikiritso cha munthu.',
       consentAllow: 'Lolani',
       consentDeny: 'Musatumize',
-      sectionTitle: 'Ziŵerengero zosadziwika',
-      settingsLabel: 'Tumizani ziwerengero zosadziwika (dziko, zilankhulo, nsanja, zolakwika, nthawi yogwiritsira ntchito). Palibe maadiresi a masamba, maudindo a mavidiyo, mawu kapena mawu am\'munsi.',
-      settingsDetails: 'Zimene zimatumizidwa:\n• ID yosadziwika ya kukhazikitsa (osagwirizana ndi inu)\n• dziko (Google amalipeza kuchokera ku IP; adilesi ya IP yokha siilipo mu malipoti)\n• kuyanjana, kuphunzira ndi kumasulira zinenero\n• mtundu wa pulogalamu yowonjezera ndi msakatuli\n• dzina la nsanja kumene omasulira anatsegula (YouTube, Netflix, etc. kapena  zina), ndipo ngati omasulira anaika kapena chifukwa iwo analephera\n• nthawi yogwiritsira ntchito ndi masiku kuyambira pa kukhazikitsa\nOsatumizidwa konse: ma adiresi a masamba kapena malo, maudindo a mavidiyo, mawu, mawu am\'munsi, matembenuzidwe.'
+      sectionTitle: 'Ziŵerengero zopanda chizindikiritso cha munthu',
+      settingsLabel: 'Tumizani ziwerengero zopanda chizindikiritso cha munthu (dziko, zilankhulo, nsanja, zolakwika, nthawi yogwiritsira ntchito). Palibe maadiresi a masamba, maudindo a mavidiyo, mawu kapena mawu am\'munsi.',
+      settingsDetails: 'Zimene zimatumizidwa:\n• ID yachisawawa ya kukhazikitsa (osagwirizana ndi inu)\n• dziko (Google amalipeza kuchokera ku IP; adilesi ya IP yokha siilipo mu malipoti)\n• kuyanjana, kuphunzira ndi kumasulira zinenero\n• mtundu wa pulogalamu yowonjezera ndi msakatuli\n• dzina la nsanja kumene omasulira anatsegula (YouTube, Netflix, etc. kapena  zina), ndipo ngati omasulira anaika kapena chifukwa iwo analephera\n• nthawi yogwiritsira ntchito ndi masiku kuyambira pa kukhazikitsa\nOsatumizidwa konse: ma adiresi a masamba kapena malo, maudindo a mavidiyo, mawu, mawu am\'munsi, matembenuzidwe.'
     },
     translateSettings: {
       engineCustom: 'Wotembenuza Makonda',

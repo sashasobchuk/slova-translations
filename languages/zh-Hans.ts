@@ -1689,12 +1689,12 @@ export const zhHans: TranslationSchema = {
     },
     analytics: {
       consentTitle: '帮助改进 Slova？',
-      consentText: '发送匿名统计数据：国家、语言、平台名称（例如 YouTube）、字幕和翻译错误以及使用时长。不包含页面地址、视频标题、单词和字幕。你可以在扩展程序设置的“匿名统计”部分更改此选择。',
+      consentText: '发送去标识化统计数据：国家、语言、平台名称（例如 YouTube）、字幕和翻译错误以及使用时长。不包含页面地址、视频标题、单词和字幕。你可以在扩展程序设置的“去标识化统计”部分更改此选择。',
       consentAllow: '允许',
       consentDeny: '不发送',
-      sectionTitle: '匿名统计',
-      settingsLabel: '发送匿名统计数据（国家、语言、平台、错误、使用时长）。不包含页面地址、视频标题、单词和字幕。',
-      settingsDetails: '发送的内容：\n• 随机的匿名安装 ID（与你无关联）\n• 国家（由 Google 根据 IP 判断，报告中无法看到 IP 地址本身）\n• 界面语言、学习语言和翻译语言\n• 扩展程序版本和浏览器\n• 打开字幕的平台名称（YouTube、Netflix 等或“其他”），以及字幕是否加载成功或失败原因\n• 使用时长和安装后的天数\n绝不发送：页面或网站地址、视频标题、单词、字幕、翻译。'
+      sectionTitle: '去标识化统计',
+      settingsLabel: '发送去标识化统计数据（国家、语言、平台、错误、使用时长）。不包含页面地址、视频标题、单词和字幕。',
+      settingsDetails: '发送的内容：\n• 随机的安装 ID（与你无关联）\n• 国家（由 Google 根据 IP 判断，报告中无法看到 IP 地址本身）\n• 界面语言、学习语言和翻译语言\n• 扩展程序版本和浏览器\n• 打开字幕的平台名称（YouTube、Netflix 等或“其他”），以及字幕是否加载成功或失败原因\n• 使用时长和安装后的天数\n绝不发送：页面或网站地址、视频标题、单词、字幕、翻译。'
     },
     translateSettings: {
       engineCustom: '自定义翻译器',

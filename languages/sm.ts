@@ -1676,12 +1676,12 @@ export const sm: TranslationSchema = {
     },
     analytics: {
       consentTitle: 'Fesoasoani e faaleleia Slova?',
-      consentText: 'Auina atu fuainumera e aunoa ma se igoa: atunuu, gagana, igoa o le tulaga (eg. YouTube), mea sese i ulutala ma faaliliuga, ma le taimi e faaaogāina ai. E leai ni tuatusi o itulau, igoa o vitiō, upu po o ni ulutala. E mafai ona e suia lenei i le faatulagaga faalauteleina, fuaiupu Anonymous fuainumera.',
+      consentText: 'Auina atu fuainumera e lē faailoaina ai le tagata: atunuu, gagana, igoa o le tulaga (eg. YouTube), mea sese i ulutala ma faaliliuga, ma le taimi e faaaogāina ai. E leai ni tuatusi o itulau, igoa o vitiō, upu po o ni ulutala. E mafai ona e suia lenei i le faatulagaga faalauteleina, fuaiupu Fuainumera lē faailoaina ai le tagata.',
       consentAllow: 'Faataga',
       consentDeny: 'Aua le auina atu',
-      sectionTitle: 'Fuainumera lē faailoaina igoa',
-      settingsLabel: 'Auina atu fuainumera e aunoa ma se igoa (atunuu, gagana, tulaga, mea sese, taimi o le faaaogaina). E leai ni tuatusi o itulau, igoa o vitiō, upu po o ni ulutala.',
-      settingsDetails: 'O le a le mea ua auina atu:\n• o se ID faapipiiina faafuasei lē faailoaina (e lē fesootaʻi atu iā te oe)\n• atunuu (Google fuafuaina mai le IP; e le o maua le tuatusi IP lava ia i lipoti)\n• gagana o fesootaʻiga, aʻoaʻoina ma faaliliuga\n• lomiga faaopoopoga ma le browser\n• igoa o le tulaga lea na tatalaina ai ulutala (YouTube, Netflix, ma isi. poʻo isi), ma pe na utaina faʻaupuga pe aisea na latou le manuia ai\n• taimi o le faaaogāina ma aso talu ona faapipii\nE leʻi lafoina: itulau poʻo tuatusi o nofoaga, ulutala o vitio, upu, ulutala, faaliliuga.'
+      sectionTitle: 'Fuainumera lē faailoaina ai le tagata',
+      settingsLabel: 'Auina atu fuainumera e lē faailoaina ai le tagata (atunuu, gagana, tulaga, mea sese, taimi o le faaaogaina). E leai ni tuatusi o itulau, igoa o vitiō, upu po o ni ulutala.',
+      settingsDetails: 'O le a le mea ua auina atu:\n• o se ID faapipiiina faafuasei (e lē fesootaʻi atu iā te oe)\n• atunuu (Google fuafuaina mai le IP; e le o maua le tuatusi IP lava ia i lipoti)\n• gagana o fesootaʻiga, aʻoaʻoina ma faaliliuga\n• lomiga faaopoopoga ma le browser\n• igoa o le tulaga lea na tatalaina ai ulutala (YouTube, Netflix, ma isi. poʻo isi), ma pe na utaina faʻaupuga pe aisea na latou le manuia ai\n• taimi o le faaaogāina ma aso talu ona faapipii\nE leʻi lafoina: itulau poʻo tuatusi o nofoaga, ulutala o vitio, upu, ulutala, faaliliuga.'
     },
     translateSettings: {
       engineCustom: 'Faaliliu upu',
