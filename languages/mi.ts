@@ -3665,17 +3665,17 @@ export const mi: TranslationSchema = {
   analytics: {
     consent: {
       title: 'Āwhina ki te whakapai ake Slova',
-      body: 'Ka kohikohia e mātou ngā tatauranga kore ingoa: he aha ngā mata ka whakatuwheratia, he aha ngā hapa ka puta, he aha ngā reo ka kōwhiria. Kāore ngā kuputuhi kupu, ngā ataata me ngā raraunga whaiaro e kohia, ā, kāore he pānuitanga e whakamahia ana. Ka taea e koe te huri i tō whakaaetanga ā muri ake.',
+      body: 'Ka kohikohia e mātou ngā tatauranga kua tangohia te tuakiri: he aha ngā mata ka whakatuwheratia, he aha ngā hapa ka puta, he aha ngā reo ka kōwhiria. Kāore ngā kuputuhi kupu, ngā ataata me ngā raraunga whaiaro e kohia, ā, kāore he pānuitanga e whakamahia ana. Ka taea e koe te huri i tō whakaaetanga ā muri ake.',
       accept: 'Whakaaetia',
       acceptA11y: 'Whakaaetia ngā tātaritanga',
       decline: 'Kāore i tēnei wā',
       declineA11y: 'Kaua e whakaaetia ngā tātaritanga'
     },
     settings: {
-      title: 'He tātaritanga kore ingoa',
-      body: 'Mena kua whakaaetia e koe, ka tukuna e te taupānga nga tatauranga kore ingoa ki Google Firebase: whenua, reo, nga mata e whakatuwherahia ana e koe, te wa e whakapau ana ki a raatau, me nga hapa, nga hinganga ranei. Kāore e tukuna ngā kuputuhi kupu me ngā rerenga kōrero, ngā ataata me ngā raraunga whaiaro. Whakakorea te paatene i raro nei, ā, ka mutu te tuku. Ko ngā raraunga kua tukuna kē e noho ana i te Google.',
-      toggle: 'Tukuna ngā tatauranga kore ingoa',
-      toggleA11y: 'Tukuna ngā tatauranga kore ingoa'
+      title: 'He tātaritanga kua tangohia te tuakiri',
+      body: 'Mena kua whakaaetia e koe, ka tukuna e te taupānga nga tatauranga kua tangohia te tuakiri ki Google Firebase: whenua, reo, nga mata e whakatuwherahia ana e koe, te wa e whakapau ana ki a raatau, me nga hapa, nga hinganga ranei. Kāore e tukuna ngā kuputuhi kupu me ngā rerenga kōrero, ngā ataata me ngā raraunga whaiaro. Whakakorea te paatene i raro nei, ā, ka mutu te tuku. Ko ngā raraunga kua tukuna kē e noho ana i te Google.',
+      toggle: 'Tukuna ngā tatauranga kua tangohia te tuakiri',
+      toggleA11y: 'Tukuna ngā tatauranga kua tangohia te tuakiri'
     }
   },
   translateEnginesPage: {

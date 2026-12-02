@@ -3665,17 +3665,17 @@ export const id: TranslationSchema = {
   analytics: {
     consent: {
       title: 'Membantu meningkatkan Slova',
-      body: 'Kami mengumpulkan statistik anonim: layar mana yang dibuka, di mana kesalahan terjadi, bahasa mana yang dipilih. Teks kata-kata, video dan data pribadi tidak dikumpulkan, dan tidak ada iklan yang digunakan. Anda dapat mengubah persetujuan Anda nanti.',
+      body: 'Kami mengumpulkan statistik tanpa identitas pribadi: layar mana yang dibuka, di mana kesalahan terjadi, bahasa mana yang dipilih. Teks kata-kata, video dan data pribadi tidak dikumpulkan, dan tidak ada iklan yang digunakan. Anda dapat mengubah persetujuan Anda nanti.',
       accept: 'Biarkan',
       acceptA11y: 'Memungkinkan analisis',
       decline: 'Tidak sekarang',
       declineA11y: 'Tidak mengizinkan analisis'
     },
     settings: {
-      title: 'Analisis anonim',
-      body: 'Jika Anda mengizinkannya, aplikasi mengirim statistik anonim ke Google Firebase: negara, bahasa, layar yang Anda buka, waktu yang dihabiskan untuk mereka, dan kesalahan atau crash. Teks kata-kata dan kalimat, video dan data pribadi tidak dikirim. Matikan saklar di bawah dan pengiriman akan berhenti. Data yang sudah dikirim tetap di Google.',
-      toggle: 'Kirim statistik anonim',
-      toggleA11y: 'Kirim statistik anonim'
+      title: 'Analisis tanpa identitas pribadi',
+      body: 'Jika Anda mengizinkannya, aplikasi mengirim statistik tanpa identitas pribadi ke Google Firebase: negara, bahasa, layar yang Anda buka, waktu yang dihabiskan untuk mereka, dan kesalahan atau crash. Teks kata-kata dan kalimat, video dan data pribadi tidak dikirim. Matikan saklar di bawah dan pengiriman akan berhenti. Data yang sudah dikirim tetap di Google.',
+      toggle: 'Kirim statistik tanpa identitas pribadi',
+      toggleA11y: 'Kirim statistik tanpa identitas pribadi'
     }
   },
   translateEnginesPage: {

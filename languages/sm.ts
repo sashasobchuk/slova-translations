@@ -3665,17 +3665,17 @@ export const sm: TranslationSchema = {
   analytics: {
     consent: {
       title: 'Fesoasoani e faaleleia Slova',
-      body: 'E matou te aoina fuainumera e lē o faailoaina igoa: o fea faavaa o loo tatala, o fea o loo tutupu ai mea sesē, o ā gagana o loo filifilia. E lē o aoina mai ni tusitusiga, vitiō ma faamatalaga patino, ma e lē faaaogāina foʻi ni faasalalauga. E mafai ona e suia lau maliega i se taimi mulimuli ane.',
+      body: 'E matou te aoina fuainumera e lē faailoaina ai le tagata: o fea faavaa o loo tatala, o fea o loo tutupu ai mea sesē, o ā gagana o loo filifilia. E lē o aoina mai ni tusitusiga, vitiō ma faamatalaga patino, ma e lē faaaogāina foʻi ni faasalalauga. E mafai ona e suia lau maliega i se taimi mulimuli ane.',
       accept: 'Faataga',
       acceptA11y: 'Faʻatagaina suʻesuʻega',
       decline: 'E lē o le taimi lenei',
       declineA11y: 'Aua le faatagaina le aoina o fuainumera'
     },
     settings: {
-      title: 'Suʻesuʻega e lē faailoaina igoa',
-      body: 'Afai e te faatagaina, o le polokalama e auina atu fuainumera e le mailoa i Google Firebase: atunuu, gagana, o le lau e te tatalaina, taimi faaalu i ai, ma mea sese po o faalavelave. E lē mafai ona lafoina atu tusitusiga o upu ma fuaiupu, vitiō ma faamatalaga patino. Pe a tape le ki o loo i lalo, o le a lē toe auina mai ai ni feʻau. O faamatalaga ua uma ona auina atu e tumau pea i le Google.',
-      toggle: 'Auina atu fuainumera lē faailoaina igoa',
-      toggleA11y: 'Auina atu fuainumera lē faailoaina igoa'
+      title: 'Suʻesuʻega e lē faailoaina ai le tagata',
+      body: 'Afai e te faatagaina, o le polokalama e auina atu fuainumera e lē faailoaina ai le tagata i Google Firebase: atunuu, gagana, o le lau e te tatalaina, taimi faaalu i ai, ma mea sese po o faalavelave. E lē mafai ona lafoina atu tusitusiga o upu ma fuaiupu, vitiō ma faamatalaga patino. Pe a tape le ki o loo i lalo, o le a lē toe auina mai ai ni feʻau. O faamatalaga ua uma ona auina atu e tumau pea i le Google.',
+      toggle: 'Auina atu fuainumera lē faailoaina ai le tagata',
+      toggleA11y: 'Auina atu fuainumera lē faailoaina ai le tagata'
     }
   },
   translateEnginesPage: {

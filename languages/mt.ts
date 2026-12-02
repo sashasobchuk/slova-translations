@@ -3665,17 +3665,17 @@ export const mt: TranslationSchema = {
   analytics: {
     consent: {
       title: 'Għajnuna biex titjieb Slova',
-      body: 'Aħna niġbru statistika anonima: liema skrins jinfetħu, fejn iseħħu żbalji, liema lingwi jintgħażlu. Ma jiġbrux testi ta\' kliem, vidjows u data personali, u ma tintuża l-ebda reklamar. Tista\' tibdel il-kunsens tiegħek aktar tard.',
+      body: 'Aħna niġbru statistika psewdonimizzata: liema skrins jinfetħu, fejn iseħħu żbalji, liema lingwi jintgħażlu. Ma jiġbrux testi ta\' kliem, vidjows u data personali, u ma tintuża l-ebda reklamar. Tista\' tibdel il-kunsens tiegħek aktar tard.',
       accept: 'Ħalli',
       acceptA11y: 'Ħalli analitika',
       decline: 'Mhux issa',
       declineA11y: 'Tħallix analitika'
     },
     settings: {
-      title: 'Analiżi anonima',
-      body: 'Jekk tkun ippermettilha, l-app tibgħat statistika anonima lil Google Firebase: il-pajjiż, il-lingwi, l-iskrins li tiftaħ, il-ħin li tqatta\' fuqhom, u żbalji jew ħsarat. Ma jintbagħtux testi ta\' kliem u sentenzi, vidjows u data personali. Itfi l- iswiċċ ta \' isfel u l- mibgħut se tieqaf. Id-dejta li diġà ntbagħtet tibqa\' f\'Google.',
-      toggle: 'Ibgħat statistika anonima',
-      toggleA11y: 'Ibgħat statistika anonima'
+      title: 'Analiżi psewdonimizzata',
+      body: 'Jekk tkun ippermettilha, l-app tibgħat statistika psewdonimizzata lil Google Firebase: il-pajjiż, il-lingwi, l-iskrins li tiftaħ, il-ħin li tqatta\' fuqhom, u żbalji jew ħsarat. Ma jintbagħtux testi ta\' kliem u sentenzi, vidjows u data personali. Itfi l- iswiċċ ta \' isfel u l- mibgħut se tieqaf. Id-dejta li diġà ntbagħtet tibqa\' f\'Google.',
+      toggle: 'Ibgħat statistika psewdonimizzata',
+      toggleA11y: 'Ibgħat statistika psewdonimizzata'
     }
   },
   translateEnginesPage: {

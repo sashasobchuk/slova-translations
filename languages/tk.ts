@@ -3665,17 +3665,17 @@ export const tk: TranslationSchema = {
   analytics: {
     consent: {
       title: 'Slova gowulandyrmaga kömek et',
-      body: 'Biz anonim statistika toplaýarys: haýsy ekranalar açylýar, nähilerinde hatalar bolýar, haýsy diller saýlanýar. Sözler, wideolar we şahsy maglumatlar ýygnalmaýar we reklama ulanylmaýar. Sen öz razylygyňy soňra üýtgedip bilersiň.',
+      body: 'Biz şahsyýetsizleşdirilen statistika toplaýarys: haýsy ekranalar açylýar, nähilerinde hatalar bolýar, haýsy diller saýlanýar. Sözler, wideolar we şahsy maglumatlar ýygnalmaýar we reklama ulanylmaýar. Sen öz razylygyňy soňra üýtgedip bilersiň.',
       accept: 'Goý',
       acceptA11y: 'Saýlawyň ahtar',
       decline: 'Häzir däl',
       declineA11y: 'Synap açma'
     },
     settings: {
-      title: 'Anonim analizler',
-      body: 'Eger siz rugsat berseňiz, program Google Firebase: ýurda, dillere, açan ekranalaryňyza, olara sarp edilen wagtyňyza, we hatalary ýa-da ýykylyşlary barada anonim statistika iberýär. Sözleriň we jümleleriň metinleri, wideolar we şahsy maglumatlar ugratylmaýar. Aşakdaky açary söndür we ibermek togtadar. Öndürilen maglumatlar Google da galýar.',
-      toggle: 'Anonim statistika ýolla',
-      toggleA11y: 'Anonim statistika ýolla'
+      title: 'Şahsyýetsizleşdirilen analizler',
+      body: 'Eger siz rugsat berseňiz, program Google Firebase: ýurda, dillere, açan ekranalaryňyza, olara sarp edilen wagtyňyza, we hatalary ýa-da ýykylyşlary barada şahsyýetsizleşdirilen statistika iberýär. Sözleriň we jümleleriň metinleri, wideolar we şahsy maglumatlar ugratylmaýar. Aşakdaky açary söndür we ibermek togtadar. Öndürilen maglumatlar Google da galýar.',
+      toggle: 'Şahsyýetsizleşdirilen statistika ýolla',
+      toggleA11y: 'Şahsyýetsizleşdirilen statistika ýolla'
     }
   },
   translateEnginesPage: {

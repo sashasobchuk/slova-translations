@@ -3665,17 +3665,17 @@ export const sl: TranslationSchema = {
   analytics: {
     consent: {
       title: 'Pomoč pri izboljšanju Slova',
-      body: 'Zbiramo anonimne statistične podatke: kateri zasloni so odprti, kje se pojavijo napake, kateri jeziki so izbrani. Besedila, videoposnetki in osebni podatki se ne zbirajo, oglaševanje pa se ne uporablja. Svoje soglasje lahko spremenite pozneje.',
+      body: 'Zbiramo psevdonimizirane statistične podatke: kateri zasloni so odprti, kje se pojavijo napake, kateri jeziki so izbrani. Besedila, videoposnetki in osebni podatki se ne zbirajo, oglaševanje pa se ne uporablja. Svoje soglasje lahko spremenite pozneje.',
       accept: 'Dovoli',
       acceptA11y: 'Dovoli analizo',
       decline: 'Ne zdaj',
       declineA11y: 'Ne dovolite analiziranja'
     },
     settings: {
-      title: 'Anonimni analitiki',
-      body: 'Če to dovolite, aplikacija pošlje anonimne statistične podatke na Google Firebase: državo, jezike, zaslone, ki jih odprete, čas, porabljen na njih, in napake ali padce. Besedila besed in stavkov, videoposnetki in osebni podatki se ne pošiljajo. Izklopite stikalo spodaj in pošiljanje se bo ustavilo. Podatki, ki so že bili poslani, ostanejo pri Google.',
-      toggle: 'Pošiljanje anonimne statistike',
-      toggleA11y: 'Pošiljanje anonimne statistike'
+      title: 'Psevdonimizirani analitiki',
+      body: 'Če to dovolite, aplikacija pošlje psevdonimizirane statistične podatke na Google Firebase: državo, jezike, zaslone, ki jih odprete, čas, porabljen na njih, in napake ali padce. Besedila besed in stavkov, videoposnetki in osebni podatki se ne pošiljajo. Izklopite stikalo spodaj in pošiljanje se bo ustavilo. Podatki, ki so že bili poslani, ostanejo pri Google.',
+      toggle: 'Pošiljanje psevdonimizirane statistike',
+      toggleA11y: 'Pošiljanje psevdonimizirane statistike'
     }
   },
   translateEnginesPage: {

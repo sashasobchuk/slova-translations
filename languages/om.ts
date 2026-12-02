@@ -3665,17 +3665,17 @@ export const om: TranslationSchema = {
   analytics: {
     consent: {
       title: 'Gargaarsa fooyya\'insa Slova',
-      body: 'Istaatistiksii maqaan isaa hin beekamne walitti qabna: shaashamanni kam akka banaman, bakki dogoggorri itti mul\'atu, afaan kam akka filataman. Barreeffamni jechootaa, viidiyoo fi odeeffannoon dhuunfaa hin sassaabamu, beeksisnis hin hojjetamu. Yeroo boodas yaada kee jijjiiruu dandeessa.',
+      body: 'Istaatistiksii eenyummaan dhuunfaa irraa haqame walitti qabna: shaashamanni kam akka banaman, bakki dogoggorri itti mul\'atu, afaan kam akka filataman. Barreeffamni jechootaa, viidiyoo fi odeeffannoon dhuunfaa hin sassaabamu, beeksisnis hin hojjetamu. Yeroo boodas yaada kee jijjiiruu dandeessa.',
       accept: 'Eeyyamni',
       acceptA11y: 'Qorannoo hayyamsiisuu',
       decline: 'Amma miti',
       declineA11y: 'Qorannoo hin hayyaminaa'
     },
     settings: {
-      title: 'Qorannoowwan maqaa hin beekne',
-      body: 'Yoo ati heyyamte, appiin kun istaatistiksii maqaan isaa hin beekamne Google Firebase: biyyaa, afaanota, ekraan ati bante, yeroo isaan irratti dabarsite, fi dogongora ykn caccabaa ni erga. Barreeffamni jechootaa fi jechoota, viidiyoo fi odeeffannoo dhuunfaa hin ergamu. Wantoota gaditti argaman kana yoo dhabamsiiste, ergichi ni dhaabata. Odeeffannoon duraan ergame Google irra jiraata.',
-      toggle: 'Istaatistiksii maqaan isaa hin beekamne erguu',
-      toggleA11y: 'Istaatistiksii maqaan isaa hin beekamne erguu'
+      title: 'Qorannoowwan eenyummaan dhuunfaa irraa haqame',
+      body: 'Yoo ati heyyamte, appiin kun istaatistiksii eenyummaan dhuunfaa irraa haqame Google Firebase: biyyaa, afaanota, ekraan ati bante, yeroo isaan irratti dabarsite, fi dogongora ykn caccabaa ni erga. Barreeffamni jechootaa fi jechoota, viidiyoo fi odeeffannoo dhuunfaa hin ergamu. Wantoota gaditti argaman kana yoo dhabamsiiste, ergichi ni dhaabata. Odeeffannoon duraan ergame Google irra jiraata.',
+      toggle: 'Istaatistiksii eenyummaan dhuunfaa irraa haqame erguu',
+      toggleA11y: 'Istaatistiksii eenyummaan dhuunfaa irraa haqame erguu'
     }
   },
   translateEnginesPage: {

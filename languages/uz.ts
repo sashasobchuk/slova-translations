@@ -3665,17 +3665,17 @@ export const uz: TranslationSchema = {
   analytics: {
     consent: {
       title: 'Slova yaxshilanishiga yordam berish',
-      body: 'Biz anonim statistik ma\'lumotlarni yig\'amiz: qaysi ekranlar ochilgan, qayerda xatolar sodir bo\'lgan, qaysi tillar tanlangan. So\'z matnlari, videolar va shaxsiy ma\'lumotlar to\'planmaydi va hech qanday reklama ishlatilmaydi. Siz roziligingizni keyinroq o\'zgartirishingiz mumkin.',
+      body: 'Biz shaxssizlashtirilgan statistik ma\'lumotlarni yig\'amiz: qaysi ekranlar ochilgan, qayerda xatolar sodir bo\'lgan, qaysi tillar tanlangan. So\'z matnlari, videolar va shaxsiy ma\'lumotlar to\'planmaydi va hech qanday reklama ishlatilmaydi. Siz roziligingizni keyinroq o\'zgartirishingiz mumkin.',
       accept: 'Ruxsat berish',
       acceptA11y: 'Tahlillarga ruxsat berish',
       decline: 'Hozir emas ',
       declineA11y: 'Tahlilga ruxsat berilmasin'
     },
     settings: {
-      title: 'Anonim tahlillar',
-      body: 'Agar siz bunga ruxsat bergan bo\'lsangiz, ilova Google Firebase ga anonim statistik ma\'lumotlarni yuboradi: mamlakat, tillar, siz ochgan ekranlar, ularga sarflangan vaqt va xatolar yoki to\'xtashlar. So\'zlar va gaplarning matnlari, videolar va shaxsiy ma\'lumotlar yuborilmaydi. Pastdagi o\'chirishni o\'chiring va jo\'natish to\'xtatiladi. Joʻnatilgan maʼlumotlar Google da qoladi.',
-      toggle: 'Anonim statistik maʼlumotlarni yuborish',
-      toggleA11y: 'Anonim statistik maʼlumotlarni yuborish'
+      title: 'Shaxssizlashtirilgan tahlillar',
+      body: 'Agar siz bunga ruxsat bergan bo\'lsangiz, ilova Google Firebase ga shaxssizlashtirilgan statistik ma\'lumotlarni yuboradi: mamlakat, tillar, siz ochgan ekranlar, ularga sarflangan vaqt va xatolar yoki to\'xtashlar. So\'zlar va gaplarning matnlari, videolar va shaxsiy ma\'lumotlar yuborilmaydi. Pastdagi o\'chirishni o\'chiring va jo\'natish to\'xtatiladi. Joʻnatilgan maʼlumotlar Google da qoladi.',
+      toggle: 'Shaxssizlashtirilgan statistik maʼlumotlarni yuborish',
+      toggleA11y: 'Shaxssizlashtirilgan statistik maʼlumotlarni yuborish'
     }
   },
   translateEnginesPage: {

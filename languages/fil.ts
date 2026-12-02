@@ -3682,10 +3682,10 @@ export const fil: TranslationSchema = {
       declineA11y: 'Huwag payagan ang analytics',
     },
     settings: {
-      title: 'Anonymous na analytics',
-      body: 'Kung pinayagan mo, nagpapadala ang app ng anonymous na istatistika sa Google Firebase: bansa, mga wika, mga screen na binubuksan mo, oras na ginugol sa mga ito, at mga error o pag-crash. Hindi ipinapadala ang teksto ng mga salita at pangungusap, mga video, at personal na datos. I-off ang switch sa ibaba at titigil ang pagpapadala. Ang naipadala na ay nananatili sa Google.',
-      toggle: 'Magpadala ng anonymous na istatistika',
-      toggleA11y: 'Magpadala ng anonymous na istatistika',
+      title: 'De-identified na analytics',
+      body: 'Kung pinayagan mo, nagpapadala ang app ng de-identified na istatistika sa Google Firebase: bansa, mga wika, mga screen na binubuksan mo, oras na ginugol sa mga ito, at mga error o pag-crash. Hindi ipinapadala ang teksto ng mga salita at pangungusap, mga video, at personal na datos. I-off ang switch sa ibaba at titigil ang pagpapadala. Ang naipadala na ay nananatili sa Google.',
+      toggle: 'Magpadala ng de-identified na istatistika',
+      toggleA11y: 'Magpadala ng de-identified na istatistika',
     },
   },
   translateEnginesPage: {

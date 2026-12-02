@@ -3672,10 +3672,10 @@ export const ig: TranslationSchema = {
       declineA11y: 'Ekwela ka nyocha'
     },
     settings: {
-      title: 'Nchịkọta na-enweghị aha',
-      body: 'Ọ bụrụ na ị kwere ya, ngwa ahụ na-eziga ọnụ ọgụgụ na-enweghị aha na Google Firebase: mba, asụsụ, ihuenyo ị mepee, oge ejiri na ha, na njehie ma ọ bụ nkwụsị. A naghị ezipụ ederede nke okwu na ahịrịokwu, vidiyo na data nkeonwe. Gbanyụọ mgba ọkụ dị n\'okpuru ma izipu ga-akwụsị. Data eziterela na-anọgide na Google.',
-      toggle: 'Na-eziga ọnụ ọgụgụ na-enweghị aha',
-      toggleA11y: 'Na-eziga ọnụ ọgụgụ na-enweghị aha'
+      title: 'Nchịkọta na-enweghị njirimara onwe',
+      body: 'Ọ bụrụ na ị kwere ya, ngwa ahụ na-eziga ọnụ ọgụgụ na-enweghị njirimara onwe na Google Firebase: mba, asụsụ, ihuenyo ị mepee, oge ejiri na ha, na njehie ma ọ bụ nkwụsị. A naghị ezipụ ederede nke okwu na ahịrịokwu, vidiyo na data nkeonwe. Gbanyụọ mgba ọkụ dị n\'okpuru ma izipu ga-akwụsị. Data eziterela na-anọgide na Google.',
+      toggle: 'Na-eziga ọnụ ọgụgụ na-enweghị njirimara onwe',
+      toggleA11y: 'Na-eziga ọnụ ọgụgụ na-enweghị njirimara onwe'
     }
   },
   translateEnginesPage: {

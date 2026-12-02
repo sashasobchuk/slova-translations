@@ -3665,17 +3665,17 @@ export const nn: TranslationSchema = {
   analytics: {
     consent: {
       title: 'Hjelp til å forbetre Slova',
-      body: 'Me samlar inn anonyme statistikkar: kva for skjermar som vert opna, kva for feil som skjer, kva for språk som vert valt. Tekster, videoar og personlege data blir ikkje samla inn, og det blir ikkje brukt reklame. Du kan endre ditt samtykke seinare.',
+      body: 'Me samlar inn pseudonymiserte statistikkar: kva for skjermar som vert opna, kva for feil som skjer, kva for språk som vert valt. Tekster, videoar og personlege data blir ikkje samla inn, og det blir ikkje brukt reklame. Du kan endre ditt samtykke seinare.',
       accept: 'Lat vera',
       acceptA11y: 'Lat analysar skje',
       decline: 'Ikkje no',
       declineA11y: 'Ikkje tillat analysar'
     },
     settings: {
-      title: 'Anonyme analysar',
-      body: 'Om du har gjeve det tillating, sender appen anonym statistikk til Google Firebase: land, språk, skjermar du opna, tid brukt på dei, og feil eller krasj. Tekster med ord og setningar, videoar og personlege data blir ikkje send. Slukka av, og sendinga stoppar. Dei data som er send blir verande på Google.',
-      toggle: 'Send anonym statistikk',
-      toggleA11y: 'Send anonym statistikk'
+      title: 'Pseudonymiserte analysar',
+      body: 'Om du har gjeve det tillating, sender appen pseudonymisert statistikk til Google Firebase: land, språk, skjermar du opna, tid brukt på dei, og feil eller krasj. Tekster med ord og setningar, videoar og personlege data blir ikkje send. Slukka av, og sendinga stoppar. Dei data som er send blir verande på Google.',
+      toggle: 'Send pseudonymisert statistikk',
+      toggleA11y: 'Send pseudonymisert statistikk'
     }
   },
   translateEnginesPage: {

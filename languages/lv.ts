@@ -3665,17 +3665,17 @@ export const lv: TranslationSchema = {
   analytics: {
     consent: {
       title: 'Palīdz uzlabot Slova',
-      body: 'Mēs apkopojam anonīmas statistikas datus: kuras ekrānās tiek atvērtas, kur rodas kļūdas, kuras valodas tiek izvēlētas. Vārdu teksts, video un personas dati netiek savākti, un netiek izmantota reklāma. Jūs varat mainīt savu piekrišanu vēlāk.',
+      body: 'Mēs apkopojam pseidonimizētas statistikas datus: kuras ekrānās tiek atvērtas, kur rodas kļūdas, kuras valodas tiek izvēlētas. Vārdu teksts, video un personas dati netiek savākti, un netiek izmantota reklāma. Jūs varat mainīt savu piekrišanu vēlāk.',
       accept: 'Atļaut',
       acceptA11y: 'Atļaut analīzi',
       decline: 'Ne tagad',
       declineA11y: 'Neļauj analizēt'
     },
     settings: {
-      title: 'Anonīma analīze',
-      body: 'Ja jūs to pieļaujat, programma nosūta anonīmas statistikas Google Firebase: valsts, valodas, atvērto ekrāni, uz tiem pavadītais laiks un kļūdas vai avārijas. Vārdu un teikumu teksts, video un personas dati netiek nosūtīti. Izslēdziet slēdzienu, un sūtījums tiks pārtraukts. Jau nosūtītie dati paliek Google.',
-      toggle: 'Anonīma statistikas nosūtīšana',
-      toggleA11y: 'Anonīma statistikas nosūtīšana'
+      title: 'Pseidonimizēta analīze',
+      body: 'Ja jūs to pieļaujat, programma nosūta pseidonimizētas statistikas Google Firebase: valsts, valodas, atvērto ekrāni, uz tiem pavadītais laiks un kļūdas vai avārijas. Vārdu un teikumu teksts, video un personas dati netiek nosūtīti. Izslēdziet slēdzienu, un sūtījums tiks pārtraukts. Jau nosūtītie dati paliek Google.',
+      toggle: 'Pseidonimizēta statistikas nosūtīšana',
+      toggleA11y: 'Pseidonimizēta statistikas nosūtīšana'
     }
   },
   translateEnginesPage: {

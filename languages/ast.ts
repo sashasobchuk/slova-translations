@@ -3665,17 +3665,17 @@ export const ast: TranslationSchema = {
   analytics: {
     consent: {
       title: 'Ayudar a ameyorar Slova',
-      body: 'Recopilamos estadístiques anónimes: qué pantalles abríen, onde se producen errores, qué idiomes escueyen. Los testos de palabres, vídeos y datos personales nun se recopilen, y nun s\'utiliza publicidá. Puede cambiase\'l consentimientu más tarde.',
+      body: 'Recopilamos estadístiques despersonalizaes: qué pantalles abríen, onde se producen errores, qué idiomes escueyen. Los testos de palabres, vídeos y datos personales nun se recopilen, y nun s\'utiliza publicidá. Puede cambiase\'l consentimientu más tarde.',
       accept: 'Permitir',
       acceptA11y: 'Permitir l\'analís',
       decline: 'Agora non',
       declineA11y: 'Nun permita l\'analís'
     },
     settings: {
-      title: 'Analís anónimu',
-      body: 'Si lo permitís, la aplicación envía estadístiques anónimes a Google Firebase: país, idiomes, les pantalles qu\'abrir, el tiempu dedicáu a elles, y errores o bloqueos. Los testos de palabres y frases, vídeos y datos personales nun se remiten. Si apaez l\'interruptor, l\'envíu va parar. Los datos ya enviaos permanecen en Google.',
-      toggle: 'Enviar estadístiques anónimes',
-      toggleA11y: 'Enviar estadístiques anónimes'
+      title: 'Analís despersonalizáu',
+      body: 'Si lo permitís, la aplicación envía estadístiques despersonalizaes a Google Firebase: país, idiomes, les pantalles qu\'abrir, el tiempu dedicáu a elles, y errores o bloqueos. Los testos de palabres y frases, vídeos y datos personales nun se remiten. Si apaez l\'interruptor, l\'envíu va parar. Los datos ya enviaos permanecen en Google.',
+      toggle: 'Enviar estadístiques despersonalizaes',
+      toggleA11y: 'Enviar estadístiques despersonalizaes'
     }
   },
   translateEnginesPage: {

@@ -3665,17 +3665,17 @@ export const eu: TranslationSchema = {
   analytics: {
     consent: {
       title: 'Slova hobetzen laguntzea',
-      body: 'Estatistika anonimoak jasotzen ditugu: zein pantaila ireki den, akatsak non gertatu diren, zein hizkuntza aukeratu diren. Testuak, bideoak eta datu pertsonalak ez dira biltzen, eta ez da publizitaterik erabiltzen. Geroago, akordioa berriztatuko dugu.',
+      body: 'Estatistika pseudonimizatuak jasotzen ditugu: zein pantaila ireki den, akatsak non gertatu diren, zein hizkuntza aukeratu diren. Testuak, bideoak eta datu pertsonalak ez dira biltzen, eta ez da publizitaterik erabiltzen. Geroago, akordioa berriztatuko dugu.',
       accept: 'Utzidazu',
       acceptA11y: 'Utzi analisiak egiten',
       decline: 'Orain ez',
       declineA11y: 'Ezin da analisirik egin'
     },
     settings: {
-      title: 'Anonimotasun analisiak',
+      title: 'Analisi pseudonimizatuak',
       body: 'Baimenduz gero, aplikazioak estatistikak bidaliko dizkio Google Firebase-ri: herria, hizkuntzak, irekitako pantailak, horretan igarotako denbora, eta akatsak edo istripuak. Ez dira bidaltzen hitzen eta esaldien testuak, bideoak eta datu pertsonalak. Itzali argia eta ez da gehiago igoko. Dagoeneko igorritako datuak Google dira.',
-      toggle: 'Estatistika anonimoak bidaltzea',
-      toggleA11y: 'Estatistika anonimoak bidaltzea'
+      toggle: 'Estatistika pseudonimizatuak bidaltzea',
+      toggleA11y: 'Estatistika pseudonimizatuak bidaltzea'
     }
   },
   translateEnginesPage: {

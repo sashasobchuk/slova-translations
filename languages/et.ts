@@ -3665,17 +3665,17 @@ export const et: TranslationSchema = {
   analytics: {
     consent: {
       title: 'Aitab parandada Slova',
-      body: 'Me kogume anonüümseid statistikat: milliseid ekraane avatakse, kus esinevad vead, milliseid keeli valiakse. Sõnad, videoid ja isikuandmeid ei koguta ning reklaami ei kasutata. Võite oma nõusolekut hiljem muuta.',
+      body: 'Me kogume pseudonüümitudid statistikat: milliseid ekraane avatakse, kus esinevad vead, milliseid keeli valiakse. Sõnad, videoid ja isikuandmeid ei koguta ning reklaami ei kasutata. Võite oma nõusolekut hiljem muuta.',
       accept: 'Lubada',
       acceptA11y: 'Lubada analüüsi',
       decline: 'Mitte praegu',
       declineA11y: 'Analüüs ei ole lubatud'
     },
     settings: {
-      title: 'Anonüümne analüüs',
-      body: 'Kui lubate, saadab rakendus anonüümse statistika Google Firebase-le: riik, keeled, avatud ekraanid, nendele kulutatud aeg ja vead või kokkukukkumised. Sõnade ja lause teksti, videoid ja isikuandmeid ei saadeta. Lülita allpool olev lüliti välja ja saatmine peatub. Juba saadetud andmed jäävad Google.',
-      toggle: 'Anonüümse statistika saatmine',
-      toggleA11y: 'Anonüümse statistika saatmine'
+      title: 'Pseudonüümitud analüüs',
+      body: 'Kui lubate, saadab rakendus pseudonüümitud statistika Google Firebase-le: riik, keeled, avatud ekraanid, nendele kulutatud aeg ja vead või kokkukukkumised. Sõnade ja lause teksti, videoid ja isikuandmeid ei saadeta. Lülita allpool olev lüliti välja ja saatmine peatub. Juba saadetud andmed jäävad Google.',
+      toggle: 'Pseudonüümitud statistika saatmine',
+      toggleA11y: 'Pseudonüümitud statistika saatmine'
     }
   },
   translateEnginesPage: {

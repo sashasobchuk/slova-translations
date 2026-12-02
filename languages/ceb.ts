@@ -3672,10 +3672,10 @@ export const ceb: TranslationSchema = {
       declineA11y: 'Ayaw tugoti ang pagkolekta sa mga estadistika'
     },
     settings: {
-      title: 'Dili-maila nga mga estadistika',
-      body: 'Kon imong gitugotan kini, ang app magpadala sa dili-maila nga mga estadistika ngadto sa Google Firebase: nasod, mga pinulongan, ang mga screen nga imong gibuksan, panahon nga gigugol diha kanila, ug mga sayop o mga pag-crash. Ang mga teksto sa mga pulong ug mga pulong, mga video ug personal nga impormasyon dili ipadala. Patya ang switch sa ubos ug ang pagpadala mohunong. Data nga gipadala na magpabilin sa Google.',
-      toggle: 'Ipadala ang dili-maila nga mga estadistika',
-      toggleA11y: 'Ipadala ang dili-maila nga mga estadistika'
+      title: 'Walay personal nga pagkaila nga mga estadistika',
+      body: 'Kon imong gitugotan kini, ang app magpadala sa walay personal nga pagkaila nga mga estadistika ngadto sa Google Firebase: nasod, mga pinulongan, ang mga screen nga imong gibuksan, panahon nga gigugol diha kanila, ug mga sayop o mga pag-crash. Ang mga teksto sa mga pulong ug mga pulong, mga video ug personal nga impormasyon dili ipadala. Patya ang switch sa ubos ug ang pagpadala mohunong. Data nga gipadala na magpabilin sa Google.',
+      toggle: 'Ipadala ang walay personal nga pagkaila nga mga estadistika',
+      toggleA11y: 'Ipadala ang walay personal nga pagkaila nga mga estadistika'
     }
   },
   translateEnginesPage: {

@@ -3665,17 +3665,17 @@ export const sq: TranslationSchema = {
   analytics: {
     consent: {
       title: 'Ndihmë për të përmirësuar Slova',
-      body: 'Ne mbledhim statistika anonime: cilat ekrane hapen, ku ndodhin gabime, cilat gjuhë zgjidhen. Tekstet e fjalëve, videot dhe të dhënat personale nuk mblidhen dhe nuk përdoren reklama. Ju mund të ndryshoni pëlqimin tuaj më vonë.',
+      body: 'Ne mbledhim statistika të pseudonimizuara: cilat ekrane hapen, ku ndodhin gabime, cilat gjuhë zgjidhen. Tekstet e fjalëve, videot dhe të dhënat personale nuk mblidhen dhe nuk përdoren reklama. Ju mund të ndryshoni pëlqimin tuaj më vonë.',
       accept: 'Lejoni',
       acceptA11y: 'Lejo analitikë',
       decline: 'Jo tani',
       declineA11y: 'Mos lejo analitikë'
     },
     settings: {
-      title: 'Analizat anonime',
-      body: 'Nëse e lejoni, aplikacioni dërgon statistika anonime në Google Firebase: vend, gjuhë, ekranet që hapni, kohën e shpenzuar në to dhe gabimet ose përplasjet. Nuk dërgohen tekste me fjalë dhe fjali, video dhe të dhëna personale. Fikni çelësin poshtë dhe dërgimi do të ndalet. Të dhënat tashmë të dërguara qëndrojnë në Google.',
-      toggle: 'Dërgo statistikat anonime',
-      toggleA11y: 'Dërgo statistikat anonime'
+      title: 'Analizat të pseudonimizuara',
+      body: 'Nëse e lejoni, aplikacioni dërgon statistika të pseudonimizuara në Google Firebase: vend, gjuhë, ekranet që hapni, kohën e shpenzuar në to dhe gabimet ose përplasjet. Nuk dërgohen tekste me fjalë dhe fjali, video dhe të dhëna personale. Fikni çelësin poshtë dhe dërgimi do të ndalet. Të dhënat tashmë të dërguara qëndrojnë në Google.',
+      toggle: 'Dërgo statistikat të pseudonimizuara',
+      toggleA11y: 'Dërgo statistikat të pseudonimizuara'
     }
   },
   translateEnginesPage: {

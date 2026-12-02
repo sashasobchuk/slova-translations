@@ -3665,17 +3665,17 @@ export const ht: TranslationSchema = {
   analytics: {
     consent: {
       title: 'Ede amelyore Slova',
-      body: 'Nou kolekte estatistik anonim: ki ekran yo louvri, kote erè rive, ki lang yo chwazi. Tèks nan mo, videyo ak done pèsonèl yo pa kolekte, epi yo pa itilize piblisite. Ou ka chanje konsantman ou pita.',
+      body: 'Nou kolekte estatistik san idantite pèsonèl: ki ekran yo louvri, kote erè rive, ki lang yo chwazi. Tèks nan mo, videyo ak done pèsonèl yo pa kolekte, epi yo pa itilize piblisite. Ou ka chanje konsantman ou pita.',
       accept: 'Pèmèt',
       acceptA11y: 'Pèmèt analiz',
       decline: 'Pa kounye a',
       declineA11y: 'Pa pèmèt koleksyon estatistik'
     },
     settings: {
-      title: 'Analiz anonim',
-      body: 'Si ou te pèmèt li, app a voye estatistik anonim nan Google Firebase: peyi, lang, ekran yo ou louvri, tan pase sou yo, ak erè oswa aksidan. Tèks mo ak fraz, videyo ak done pèsonèl yo pa voye. Fèmen switch la anba a ak voye pral sispann. Done deja voye rete nan Google.',
-      toggle: 'Voye estatistik anonim',
-      toggleA11y: 'Voye estatistik anonim'
+      title: 'Analiz san idantite pèsonèl',
+      body: 'Si ou te pèmèt li, app a voye estatistik san idantite pèsonèl nan Google Firebase: peyi, lang, ekran yo ou louvri, tan pase sou yo, ak erè oswa aksidan. Tèks mo ak fraz, videyo ak done pèsonèl yo pa voye. Fèmen switch la anba a ak voye pral sispann. Done deja voye rete nan Google.',
+      toggle: 'Voye estatistik san idantite pèsonèl',
+      toggleA11y: 'Voye estatistik san idantite pèsonèl'
     }
   },
   translateEnginesPage: {

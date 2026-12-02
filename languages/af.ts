@@ -3665,17 +3665,17 @@ export const af: TranslationSchema = {
   analytics: {
     consent: {
       title: 'Help verbeter Slova',
-      body: 'Ons versamel anonieme statistieke: watter skerms oopgemaak word, waar foute voorkom, watter tale gekies word. Woorde, video\'s en persoonlike data word nie versamel nie, en geen advertensies word gebruik nie. Jy kan jou toestemming later verander.',
+      body: 'Ons versamel ontpersoonlikte statistieke: watter skerms oopgemaak word, waar foute voorkom, watter tale gekies word. Woorde, video\'s en persoonlike data word nie versamel nie, en geen advertensies word gebruik nie. Jy kan jou toestemming later verander.',
       accept: 'Laat toe',
       acceptA11y: 'Laat analise toe',
       decline: 'Nie nou nie',
       declineA11y: 'Moenie toelaat dat statistieke versamel word nie'
     },
     settings: {
-      title: 'Anonieme analise',
-      body: 'As jy dit toegelaat het, die app stuur anonieme statistieke om Google Firebase: land, tale, die skerms wat jy oopmaak, tyd spandeer op hulle, en foute of ineenstortings. Tekste van woorde en sinne, video\'s en persoonlike data word nie gestuur nie. Skakel die skakelaar af en die stuur sal stop. Data reeds gestuur bly by Google.',
-      toggle: 'Stuur anonieme statistieke',
-      toggleA11y: 'Stuur anonieme statistieke'
+      title: 'Ontpersoonlikte analise',
+      body: 'As jy dit toegelaat het, die app stuur ontpersoonlikte statistieke om Google Firebase: land, tale, die skerms wat jy oopmaak, tyd spandeer op hulle, en foute of ineenstortings. Tekste van woorde en sinne, video\'s en persoonlike data word nie gestuur nie. Skakel die skakelaar af en die stuur sal stop. Data reeds gestuur bly by Google.',
+      toggle: 'Stuur ontpersoonlikte statistieke',
+      toggleA11y: 'Stuur ontpersoonlikte statistieke'
     }
   },
   translateEnginesPage: {

@@ -3665,17 +3665,17 @@ export const sn: TranslationSchema = {
   analytics: {
     consent: {
       title: 'Kubatsira kuvandudza Slova',
-      body: 'Tinounganidza zviverengero zvisingazivikanwi: izvo zvikwangwani zvinovhurwa, apo zvikanganiso zvinoitika, mitauro ipi inosarudzwa. Mashoko akanyorwa, mavhidhiyo uye mashoko omunhu oga haaunganidzwi, uye hapana kushambadzira kunoshandiswa. Unogona kuchinja mvumo yako gare gare.',
+      body: 'Tinounganidza zviverengero zvisina ruzivo rwemunhu: izvo zvikwangwani zvinovhurwa, apo zvikanganiso zvinoitika, mitauro ipi inosarudzwa. Mashoko akanyorwa, mavhidhiyo uye mashoko omunhu oga haaunganidzwi, uye hapana kushambadzira kunoshandiswa. Unogona kuchinja mvumo yako gare gare.',
       accept: 'Bvumira',
       acceptA11y: 'Kubvumira kuunganidzwa kwezviverengero',
       decline: 'Kwete zvino',
       declineA11y: 'Usarega kuunganidzwa kwezviverengero'
     },
     settings: {
-      title: 'Kuongorora kusingazivikanwi',
-      body: 'Kana ukabvumira, purogiramu yacho inotumira mashoko asingazivikanwi ku Google Firebase: nyika, mitauro, zvikwangwani zvaunovhura, nguva yaunopedza uchizviona, uye zvikanganiso kana kuti zvigumbuso. Magwaro emashoko nemitsara, mavhidhiyo uye mashoko ane chokuita nemunhu oga haatumwi. Dzima chinja chiri pasi apa uye kutumira kuchamira. Data yatotumirwa inoramba iri pa Google.',
-      toggle: 'Tumira nhamba dzisingazivikanwi',
-      toggleA11y: 'Tumira nhamba dzisingazivikanwi'
+      title: 'Kuongorora kusina ruzivo rwemunhu',
+      body: 'Kana ukabvumira, purogiramu yacho inotumira mashoko asina ruzivo rwemunhu ku Google Firebase: nyika, mitauro, zvikwangwani zvaunovhura, nguva yaunopedza uchizviona, uye zvikanganiso kana kuti zvigumbuso. Magwaro emashoko nemitsara, mavhidhiyo uye mashoko ane chokuita nemunhu oga haatumwi. Dzima chinja chiri pasi apa uye kutumira kuchamira. Data yatotumirwa inoramba iri pa Google.',
+      toggle: 'Tumira nhamba dzisina ruzivo rwemunhu',
+      toggleA11y: 'Tumira nhamba dzisina ruzivo rwemunhu'
     }
   },
   translateEnginesPage: {

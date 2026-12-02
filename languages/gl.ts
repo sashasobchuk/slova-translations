@@ -3665,17 +3665,17 @@ export const gl: TranslationSchema = {
   analytics: {
     consent: {
       title: 'Axudar a mellorar Slova',
-      body: 'Recollemos estatísticas anónimas: que pantallas se abren, onde se producen erros, que idiomas se elixen. Non se recollen textos de palabras, vídeos e datos persoais, nin se utiliza publicidade. Podes cambiar o teu consentimento máis tarde.',
+      body: 'Recollemos estatísticas seudonimizadas: que pantallas se abren, onde se producen erros, que idiomas se elixen. Non se recollen textos de palabras, vídeos e datos persoais, nin se utiliza publicidade. Podes cambiar o teu consentimento máis tarde.',
       accept: 'Permitir',
       acceptA11y: 'Permitir análises',
       decline: 'Agora non',
       declineA11y: 'Non permitir análises'
     },
     settings: {
-      title: 'Análise anónima',
-      body: 'Se o permite, a aplicación envía estatísticas anónimas a Google Firebase: país, idiomas, as pantallas que abre, o tempo gasto nelas e erros ou fallas. Non se envían textos de palabras e frases, vídeos e datos persoais. Apaga o interruptor de abaixo e o envío parará. Os datos xa enviados permanecen en Google.',
-      toggle: 'Enviar estatísticas anónimas',
-      toggleA11y: 'Enviar estatísticas anónimas'
+      title: 'Análise seudonimizada',
+      body: 'Se o permite, a aplicación envía estatísticas seudonimizadas a Google Firebase: país, idiomas, as pantallas que abre, o tempo gasto nelas e erros ou fallas. Non se envían textos de palabras e frases, vídeos e datos persoais. Apaga o interruptor de abaixo e o envío parará. Os datos xa enviados permanecen en Google.',
+      toggle: 'Enviar estatísticas seudonimizadas',
+      toggleA11y: 'Enviar estatísticas seudonimizadas'
     }
   },
   translateEnginesPage: {

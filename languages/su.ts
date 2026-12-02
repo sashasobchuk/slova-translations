@@ -3665,17 +3665,17 @@ export const su: TranslationSchema = {
   analytics: {
     consent: {
       title: 'Bantuan ngaronjatkeun Slova',
-      body: 'Urang ngumpulkeun statistik anonim: nu layar nu dibuka, dimana kasalahan lumangsung, nu basa dipilih. Téks kecap, video sareng data pribadi henteu dikumpulkeun, sareng henteu aya iklan anu dianggo. Anjeun bisa ngarobah idin Anjeun engké.',
+      body: 'Urang ngumpulkeun statistik tanpa identitas pribadi: nu layar nu dibuka, dimana kasalahan lumangsung, nu basa dipilih. Téks kecap, video sareng data pribadi henteu dikumpulkeun, sareng henteu aya iklan anu dianggo. Anjeun bisa ngarobah idin Anjeun engké.',
       accept: 'Ngidinan',
       acceptA11y: 'Ngidinan analitik',
       decline: 'Teu ayeuna',
       declineA11y: 'Ulah ngidinan ngumpulkeun statistik'
     },
     settings: {
-      title: 'Analisis anonim',
-      body: 'Upami anjeun ngantepkeunana, aplikasi ngirimkeun statistik anonim ka Google Firebase: nagara, basa, layar anu anjeun buka, waktos anu diséépkeun pikeun aranjeunna, sareng kasalahan atanapi kacilakaan. Téks kecap jeung kalimah, video jeung data pribadi teu dikirim. Pareuman saklar di handap jeung ngirim bakal ngeureunkeun. Data nu geus dikirim tetep di Google.',
-      toggle: 'Kirimkeun statistik anonim',
-      toggleA11y: 'Kirimkeun statistik anonim'
+      title: 'Analisis tanpa identitas pribadi',
+      body: 'Upami anjeun ngantepkeunana, aplikasi ngirimkeun statistik tanpa identitas pribadi ka Google Firebase: nagara, basa, layar anu anjeun buka, waktos anu diséépkeun pikeun aranjeunna, sareng kasalahan atanapi kacilakaan. Téks kecap jeung kalimah, video jeung data pribadi teu dikirim. Pareuman saklar di handap jeung ngirim bakal ngeureunkeun. Data nu geus dikirim tetep di Google.',
+      toggle: 'Kirimkeun statistik tanpa identitas pribadi',
+      toggleA11y: 'Kirimkeun statistik tanpa identitas pribadi'
     }
   },
   translateEnginesPage: {

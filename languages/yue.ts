@@ -3665,17 +3665,17 @@ export const yue: TranslationSchema = {
   analytics: {
     consent: {
       title: 'Slova 幫助改善',
-      body: '我哋收集匿名數據 譬如話係咩屏幕,邊度有錯誤,用咩語言 文字,視頻同埋個人資料都冇被收集,亦冇使用廣告. 你之後可以改變你嘅承諾.',
+      body: '我哋收集去識別化數據 譬如話係咩屏幕,邊度有錯誤,用咩語言 文字,視頻同埋個人資料都冇被收集,亦冇使用廣告. 你之後可以改變你嘅承諾.',
       accept: '允許',
       acceptA11y: '允許分析',
       decline: '唔係宜家',
       declineA11y: '唔允許分析'
     },
     settings: {
-      title: '匿名分析',
-      body: '如果您允許,應用程式會向 Google Firebase 傳送匿名統計:國家,語言,您打開的幕,使用時間,以及錯誤或故障. 文字,句子,視頻同埋個人資料並唔會被發送. 如果咗下面嘅開關,傳輸就會停止 已發送嘅數據保持喺 Google.',
-      toggle: '傳送匿名統計數據',
-      toggleA11y: '傳送匿名統計數據'
+      title: '去識別化分析',
+      body: '如果您允許,應用程式會向 Google Firebase 傳送去識別化統計:國家,語言,您打開的幕,使用時間,以及錯誤或故障. 文字,句子,視頻同埋個人資料並唔會被發送. 如果咗下面嘅開關,傳輸就會停止 已發送嘅數據保持喺 Google.',
+      toggle: '傳送去識別化統計數據',
+      toggleA11y: '傳送去識別化統計數據'
     }
   },
   translateEnginesPage: {

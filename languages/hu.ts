@@ -3665,17 +3665,17 @@ export const hu: TranslationSchema = {
   analytics: {
     consent: {
       title: 'Slova javítani',
-      body: 'Anonim statisztikákat gyűjtünk: mely képernyőket nyitnak meg, hol keletkeznek hibák, mely nyelveket választanak. Nem gyűjtenek szövegeket, videókat és személyes adatokat, és nem használnak reklámokat. Később megváltoztathatja a beleegyezését.',
+      body: 'Álnevesített statisztikákat gyűjtünk: mely képernyőket nyitnak meg, hol keletkeznek hibák, mely nyelveket választanak. Nem gyűjtenek szövegeket, videókat és személyes adatokat, és nem használnak reklámokat. Később megváltoztathatja a beleegyezését.',
       accept: 'Engedjék meg',
       acceptA11y: 'Statisztikai adatgyűjtés engedélyezése',
       decline: 'Most nem',
       declineA11y: 'Nem engedélyezi az elemzést'
     },
     settings: {
-      title: 'Névtelen elemzés',
-      body: 'Ha engedélyezte, az alkalmazás névtelen statisztikákat küld Google Firebase: ország, nyelvek, a megnyitott képernyők, a rájuk fordított idő, és hibák vagy összeomlások. Szavak és mondatok szövegét, videókat és személyes adatokat nem küldünk el. Ha kikapcsolja a kapcsolót, a küldés leáll. A már elküldött adat Google-on marad.',
-      toggle: 'Névtelen statisztikák küldése',
-      toggleA11y: 'Névtelen statisztikák küldése'
+      title: 'Álnevesített elemzés',
+      body: 'Ha engedélyezte, az alkalmazás álnevesített statisztikákat küld Google Firebase: ország, nyelvek, a megnyitott képernyők, a rájuk fordított idő, és hibák vagy összeomlások. Szavak és mondatok szövegét, videókat és személyes adatokat nem küldünk el. Ha kikapcsolja a kapcsolót, a küldés leáll. A már elküldött adat Google-on marad.',
+      toggle: 'Álnevesített statisztikák küldése',
+      toggleA11y: 'Álnevesített statisztikák küldése'
     }
   },
   translateEnginesPage: {

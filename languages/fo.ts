@@ -3665,17 +3665,17 @@ export const fo: TranslationSchema = {
   analytics: {
     consent: {
       title: 'Hjálp at betra Slova',
-      body: 'Vit savna anonymar hagtøl: hvørjar skermar verða latnar upp, hvar feilir henda, hvørji mál verða valt. Tekst, video og persónsupplýsingar verða ikki savnaðir, og ongin lýsing verður brúkt. Tú kanst broyta samtykki títt seinni.',
+      body: 'Vit savna dulnevnd hagtøl: hvørjar skermar verða latnar upp, hvar feilir henda, hvørji mál verða valt. Tekst, video og persónsupplýsingar verða ikki savnaðir, og ongin lýsing verður brúkt. Tú kanst broyta samtykki títt seinni.',
       accept: 'Lat tað vera',
       acceptA11y: 'Loyv at greina',
       decline: 'Ikki nú',
       declineA11y: 'Loyvir ikki analysur'
     },
     settings: {
-      title: 'Anonyma greining',
-      body: 'Um tú hevur givið loyvi til tað, sendir appin anonymar hagtøl til Google Firebase: land, mál, tær skermar, tú letur upp, tíð, tú brúkar á teimum, og feilir ella niðurstøður. Tekstir við orðum og setningum, video og persónsupplýsingar verða ikki sendir. Sløkkið knøttin niðanfyri, og sendingin steðgar. Uppgávur, sum longu eru sendar, verða verandi á Google.',
-      toggle: 'At senda anonymar hagtøl',
-      toggleA11y: 'At senda anonymar hagtøl'
+      title: 'Dulnevnd greining',
+      body: 'Um tú hevur givið loyvi til tað, sendir appin dulnevnd hagtøl til Google Firebase: land, mál, tær skermar, tú letur upp, tíð, tú brúkar á teimum, og feilir ella niðurstøður. Tekstir við orðum og setningum, video og persónsupplýsingar verða ikki sendir. Sløkkið knøttin niðanfyri, og sendingin steðgar. Uppgávur, sum longu eru sendar, verða verandi á Google.',
+      toggle: 'At senda dulnevnd hagtøl',
+      toggleA11y: 'At senda dulnevnd hagtøl'
     }
   },
   translateEnginesPage: {

@@ -3665,17 +3665,17 @@ export const is: TranslationSchema = {
   analytics: {
     consent: {
       title: 'Hjálpaðu að bæta Slova',
-      body: 'Við söfnum nafnlausri tölfræði: hvaða skjáir eru opnir, hvar villur eiga sér stað, hvaða tungumál eru valin. Ekki er safnað texta, myndskeiðum og persónuupplýsingum og engin auglýsing er notuð. Þú getur breytt samþykki þínu síðar.',
+      body: 'Við söfnum gerviauðkenndri tölfræði: hvaða skjáir eru opnir, hvar villur eiga sér stað, hvaða tungumál eru valin. Ekki er safnað texta, myndskeiðum og persónuupplýsingum og engin auglýsing er notuð. Þú getur breytt samþykki þínu síðar.',
       accept: 'Leyfðu',
       acceptA11y: 'Leyfa greiningu',
       decline: 'Ekki núna',
       declineA11y: 'Ekki leyfa greiningu'
     },
     settings: {
-      title: 'Gagnlaus greining',
-      body: 'Ef þú leyfir það sendir forritið nafnlausar tölfræði til Google Firebase: land, tungumál, skjáir sem þú opnar, tíma sem þú eyðir í þá og villur eða hrun. Ekki eru sendir textar með orðum og setningum, myndbönd og persónuupplýsingar. Slökktu á slökkvunni niđur og sendingin hættir. Upplýsingar sem þegar hafa verið sendar standa við Google.',
-      toggle: 'Senda nafnlaus tölfræði',
-      toggleA11y: 'Senda nafnlaus tölfræði'
+      title: 'Gerviauðkennd greining',
+      body: 'Ef þú leyfir það sendir forritið gerviauðkenndar tölfræði til Google Firebase: land, tungumál, skjáir sem þú opnar, tíma sem þú eyðir í þá og villur eða hrun. Ekki eru sendir textar með orðum og setningum, myndbönd og persónuupplýsingar. Slökktu á slökkvunni niđur og sendingin hættir. Upplýsingar sem þegar hafa verið sendar standa við Google.',
+      toggle: 'Senda gerviauðkennd tölfræði',
+      toggleA11y: 'Senda gerviauðkennd tölfræði'
     }
   },
   translateEnginesPage: {

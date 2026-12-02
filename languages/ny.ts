@@ -3665,17 +3665,17 @@ export const ny: TranslationSchema = {
   analytics: {
     consent: {
       title: 'Thandizani kusintha Slova',
-      body: 'Timasonkhanitsa ziŵerengero zosadziwika: ndi masikirini ati omwe amatsegulidwa, kumene zolakwika zimachitika, ndi zinenero ziti zomwe zimasankhidwa. Malemba a mawu, mavidiyo ndi deta yaumwini sizimasonkhanitsidwa, ndipo palibe malonda omwe amagwiritsidwa ntchito. Mungasinthe chilolezo chanu pambuyo pake.',
+      body: 'Timasonkhanitsa ziŵerengero zopanda chizindikiritso cha munthu: ndi masikirini ati omwe amatsegulidwa, kumene zolakwika zimachitika, ndi zinenero ziti zomwe zimasankhidwa. Malemba a mawu, mavidiyo ndi deta yaumwini sizimasonkhanitsidwa, ndipo palibe malonda omwe amagwiritsidwa ntchito. Mungasinthe chilolezo chanu pambuyo pake.',
       accept: 'Lolani',
       acceptA11y: 'Lolani kusonkhanitsa ziŵerengero',
       decline: 'Osati tsopano',
       declineA11y: 'Musalole kusonkhanitsa ziŵerengero'
     },
     settings: {
-      title: 'Ziŵerengero zosadziwika',
-      body: 'Ngati munaloleza, pulogalamuyi imatumiza ziwerengero zosadziwika ku Google Firebase: dziko, zilankhulo, zowonetsera zomwe mumatsegula, nthawi yomwe mumagwiritsa ntchito, ndi zolakwika kapena kuwonongeka. Malemba a mawu ndi ziganizo, mavidiyo ndi deta yaumwini sizitumizidwa. Tsekani chosinthira m\'munsi ndipo kutumiza kudzatha. Data kale anatumiza amakhala pa Google.',
-      toggle: 'Kutumiza ziwerengero zosadziwika',
-      toggleA11y: 'Kutumiza ziwerengero zosadziwika'
+      title: 'Ziŵerengero zopanda chizindikiritso cha munthu',
+      body: 'Ngati munaloleza, pulogalamuyi imatumiza ziwerengero zopanda chizindikiritso cha munthu ku Google Firebase: dziko, zilankhulo, zowonetsera zomwe mumatsegula, nthawi yomwe mumagwiritsa ntchito, ndi zolakwika kapena kuwonongeka. Malemba a mawu ndi ziganizo, mavidiyo ndi deta yaumwini sizitumizidwa. Tsekani chosinthira m\'munsi ndipo kutumiza kudzatha. Data kale anatumiza amakhala pa Google.',
+      toggle: 'Kutumiza ziwerengero zopanda chizindikiritso cha munthu',
+      toggleA11y: 'Kutumiza ziwerengero zopanda chizindikiritso cha munthu'
     }
   },
   translateEnginesPage: {

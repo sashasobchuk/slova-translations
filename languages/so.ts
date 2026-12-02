@@ -3665,17 +3665,17 @@ export const so: TranslationSchema = {
   analytics: {
     consent: {
       title: 'Caawinta hagaajinta Slova',
-      body: 'Waxaan aruurinaa tirakoob qarsoodi ah: shaashadaha la furay, meelaha khaladaadka ay ka dhacaan, luuqadaha la doortay. Qoraalada, fiidiyowyada iyo xogta shakhsiga ah lama ururiyo, xayeysiina looma adeegsado. Waad ka bedeli kartaa ogolaanshahaada goor dambe.',
+      body: 'Waxaan aruurinaa tirakoob aqoonsiga laga saaray: shaashadaha la furay, meelaha khaladaadka ay ka dhacaan, luuqadaha la doortay. Qoraalada, fiidiyowyada iyo xogta shakhsiga ah lama ururiyo, xayeysiina looma adeegsado. Waad ka bedeli kartaa ogolaanshahaada goor dambe.',
       accept: 'U ogolow',
       acceptA11y: 'U ogolow falanqaynta',
       decline: 'Hadda ma aha',
       declineA11y: 'Ha ogolaan falanqaynta'
     },
     settings: {
-      title: 'Falanqaynta qarsoodiga ah',
-      body: 'Haddii aad ogolaato, barnaamijku wuxuu u diraa tirakoob qarsoodi ah Google Firebase: waddanka, luqadaha, shaashadaha aad furto, waqtiga aad ku qaadatay iyaga, iyo khaladaadka ama burburka. Qoraalka ereyada iyo jumladaha, fiidiyowyada iyo macluumaadka shakhsiga ah lama soo diro. Furaha hoos ka dami kadibna dirista ayaa istaagaysa. Xogta horay loo diray waxay ku jirtaa Google.',
-      toggle: 'U dir tirakoob qarsoodi ah',
-      toggleA11y: 'U dir tirakoob qarsoodi ah'
+      title: 'Falanqaynta aqoonsiga laga saaray',
+      body: 'Haddii aad ogolaato, barnaamijku wuxuu u diraa tirakoob aqoonsiga laga saaray Google Firebase: waddanka, luqadaha, shaashadaha aad furto, waqtiga aad ku qaadatay iyaga, iyo khaladaadka ama burburka. Qoraalka ereyada iyo jumladaha, fiidiyowyada iyo macluumaadka shakhsiga ah lama soo diro. Furaha hoos ka dami kadibna dirista ayaa istaagaysa. Xogta horay loo diray waxay ku jirtaa Google.',
+      toggle: 'U dir tirakoob aqoonsiga laga saaray',
+      toggleA11y: 'U dir tirakoob aqoonsiga laga saaray'
     }
   },
   translateEnginesPage: {

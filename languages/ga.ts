@@ -3665,17 +3665,17 @@ export const ga: TranslationSchema = {
   analytics: {
     consent: {
       title: 'Cuidigh le Slova a fheabhsú',
-      body: 'Bailímid staitisticí gan ainm: cén scáileán a osclaítear, cén áit a dtarlaíonn earráidí, cén teanga a roghnaítear. Ní bhailítear téacsanna, físeáin agus sonraí pearsanta, agus ní úsáidtear aon fhógraíocht. Is féidir leat do thoiliú a athrú níos déanaí.',
+      body: 'Bailímid staitisticí dí-aitheanta: cén scáileán a osclaítear, cén áit a dtarlaíonn earráidí, cén teanga a roghnaítear. Ní bhailítear téacsanna, físeáin agus sonraí pearsanta, agus ní úsáidtear aon fhógraíocht. Is féidir leat do thoiliú a athrú níos déanaí.',
       accept: 'Ceadaigh',
       acceptA11y: 'Anailísíocht a cheadú',
       decline: 'Ní anois',
       declineA11y: 'Ná lig anailíse'
     },
     settings: {
-      title: 'Anailísíocht gan ainm',
-      body: 'Má cheadaíonn tú é, seolann an aip staitisticí gan ainm chuig Google Firebase: tír, teangacha, na scáileáin a osclaíonn tú, an t-am a chaitear orthu, agus earráidí nó timpistí. Ní dhéantar téacsanna focail agus abairtí, físeáin agus sonraí pearsanta a sheoladh. Dún an casadh thíos agus seolfaidh sé stop. Fanann sonraí a seoladh cheana féin ag Google.',
-      toggle: 'Staitisticí gan ainm a sheoladh',
-      toggleA11y: 'Staitisticí gan ainm a sheoladh'
+      title: 'Anailísíocht dí-aitheanta',
+      body: 'Má cheadaíonn tú é, seolann an aip staitisticí dí-aitheanta chuig Google Firebase: tír, teangacha, na scáileáin a osclaíonn tú, an t-am a chaitear orthu, agus earráidí nó timpistí. Ní dhéantar téacsanna focail agus abairtí, físeáin agus sonraí pearsanta a sheoladh. Dún an casadh thíos agus seolfaidh sé stop. Fanann sonraí a seoladh cheana féin ag Google.',
+      toggle: 'Staitisticí dí-aitheanta a sheoladh',
+      toggleA11y: 'Staitisticí dí-aitheanta a sheoladh'
     }
   },
   translateEnginesPage: {

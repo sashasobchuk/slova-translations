@@ -3666,17 +3666,17 @@ export const yo: TranslationSchema = {
   analytics: {
     consent: {
       title: 'Ràn wá lọ́wọ́ láti mú Slova dára sí i',
-      body: 'À ń kó àwọn ìṣirò àìlórúkọ jọ: àwọn ojú-ìwé tí a ṣí, ibi tí àṣìṣe ti ń ṣẹlẹ̀, àti àwọn èdè tí a yàn. A kì í kó ọ̀rọ̀ inú àwọn ọ̀rọ̀, fídíò àti dátà ara-ẹni jọ, a kì í sì lo ìpolówó. O lè yí ìfọwọ́sí rẹ padà lẹ́yìn náà.',
+      body: 'À ń kó àwọn ìṣirò tí a ti yọ ìdánimọ̀ kúrò jọ: àwọn ojú-ìwé tí a ṣí, ibi tí àṣìṣe ti ń ṣẹlẹ̀, àti àwọn èdè tí a yàn. A kì í kó ọ̀rọ̀ inú àwọn ọ̀rọ̀, fídíò àti dátà ara-ẹni jọ, a kì í sì lo ìpolówó. O lè yí ìfọwọ́sí rẹ padà lẹ́yìn náà.',
       accept: 'Gbà láàyè',
       acceptA11y: 'Gba ìtúpalẹ̀ láàyè',
       decline: 'Kì í ṣe báyìí',
       declineA11y: 'Má ṣe gba ìtúpalẹ̀ láàyè',
     },
     settings: {
-      title: 'Ìtúpalẹ̀ àìlórúkọ',
-      body: 'Tí o bá gbà láàyè, ohun-èlò náà ń fi àwọn ìṣirò àìlórúkọ ránṣẹ́ sí Google Firebase: orílẹ̀-èdè, àwọn èdè, àwọn ojú-ìwé tí o ṣí, àkókò tí o lò lórí wọn, àti àṣìṣe tàbí ìkọlù. A kì í fi ọ̀rọ̀ inú àwọn ọ̀rọ̀ àti gbólóhùn, fídíò àti dátà ara-ẹni ránṣẹ́. Pa ìyípadà tí ó wà nísàlẹ̀, fífiranṣẹ́ yóò sì dúró. Ohun tí a ti fi ránṣẹ́ ṣáájú wà ní Google.',
-      toggle: 'Fi ìṣirò àìlórúkọ ránṣẹ́',
-      toggleA11y: 'Fi ìṣirò àìlórúkọ ránṣẹ́',
+      title: 'Ìtúpalẹ̀ tí a ti yọ ìdánimọ̀ kúrò',
+      body: 'Tí o bá gbà láàyè, ohun-èlò náà ń fi àwọn ìṣirò tí a ti yọ ìdánimọ̀ kúrò ránṣẹ́ sí Google Firebase: orílẹ̀-èdè, àwọn èdè, àwọn ojú-ìwé tí o ṣí, àkókò tí o lò lórí wọn, àti àṣìṣe tàbí ìkọlù. A kì í fi ọ̀rọ̀ inú àwọn ọ̀rọ̀ àti gbólóhùn, fídíò àti dátà ara-ẹni ránṣẹ́. Pa ìyípadà tí ó wà nísàlẹ̀, fífiranṣẹ́ yóò sì dúró. Ohun tí a ti fi ránṣẹ́ ṣáájú wà ní Google.',
+      toggle: 'Fi ìṣirò tí a ti yọ ìdánimọ̀ kúrò ránṣẹ́',
+      toggleA11y: 'Fi ìṣirò tí a ti yọ ìdánimọ̀ kúrò ránṣẹ́',
     },
   },
   translateEnginesPage: {

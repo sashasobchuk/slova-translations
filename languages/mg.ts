@@ -3665,17 +3665,17 @@ export const mg: TranslationSchema = {
   analytics: {
     consent: {
       title: 'Ampio hanatsara Slova',
-      body: 'Manangona antontan\'isa tsy mitonona anarana izahay: izay efijery misokatra, izay misy lesoka, izay fiteny voafidy. Tsy angonina ny soratra, ny horonan-tsary ary ny angon-drakitra manokana, ary tsy misy dokam-barotra ampiasaina. Azonao atao ny manova ny fanekenao any aoriana.',
+      body: 'Manangona antontan\'isa tsy misy mombamomba manokana izahay: izay efijery misokatra, izay misy lesoka, izay fiteny voafidy. Tsy angonina ny soratra, ny horonan-tsary ary ny angon-drakitra manokana, ary tsy misy dokam-barotra ampiasaina. Azonao atao ny manova ny fanekenao any aoriana.',
       accept: 'Avelao',
       acceptA11y: 'Avelao ny fandalinana',
       decline: 'Tsy izao',
       declineA11y: 'Aza avela ny fanangonana antontan\'isa'
     },
     settings: {
-      title: 'Fanadihadiana tsy mitonona anarana',
-      body: 'Raha avelanao izany, ny fampiharana dia mandefa antontan\'isa tsy mitonona anarana amin\'ny Google Firebase: firenena, fiteny, ny efijery nosokafanao, ny fotoana laninao amin\'izy ireo, ary ny lesoka na ny fianjerana. Tsy alefa ny lahatsoratra misy teny sy fehezanteny, horonan-tsary ary angona manokana. Vonoy ny switch etsy ambany ary hitsahatra ny fandefasana. Ny angon-drakitra efa nalefa dia mijanona ao amin\'ny Google.',
-      toggle: 'Alefaso ny antontanisa tsy mitonona anarana',
-      toggleA11y: 'Alefaso ny antontanisa tsy mitonona anarana'
+      title: 'Fanadihadiana tsy misy mombamomba manokana',
+      body: 'Raha avelanao izany, ny fampiharana dia mandefa antontan\'isa tsy misy mombamomba manokana amin\'ny Google Firebase: firenena, fiteny, ny efijery nosokafanao, ny fotoana laninao amin\'izy ireo, ary ny lesoka na ny fianjerana. Tsy alefa ny lahatsoratra misy teny sy fehezanteny, horonan-tsary ary angona manokana. Vonoy ny switch etsy ambany ary hitsahatra ny fandefasana. Ny angon-drakitra efa nalefa dia mijanona ao amin\'ny Google.',
+      toggle: 'Alefaso ny antontanisa tsy misy mombamomba manokana',
+      toggleA11y: 'Alefaso ny antontanisa tsy misy mombamomba manokana'
     }
   },
   translateEnginesPage: {

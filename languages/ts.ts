@@ -3665,17 +3665,17 @@ export const ts: TranslationSchema = {
   analytics: {
     consent: {
       title: 'Pfuna ku antswisa Slova',
-      body: 'Hi hlengeleta tinhlayo-nhlayo leti nga tiviwiki: hi swihi swikrini leswi pfuriwaka, hi kwihi laha swihoxo swi humelelaka kona, hi tihi tindzimi leti hlawuriwaka. Matsalwa ya marito, tivhidiyo ni vuxokoxoko bya munhu hi yexe a swi hlengeletiwi, naswona a ku tirhisiwi vunavetisi. U nga cinca mpfumelelo wa wena endzhaku.',
+      body: 'Hi hlengeleta tinhlayo-nhlayo leti nga riki na vutivi bya munhu: hi swihi swikrini leswi pfuriwaka, hi kwihi laha swihoxo swi humelelaka kona, hi tihi tindzimi leti hlawuriwaka. Matsalwa ya marito, tivhidiyo ni vuxokoxoko bya munhu hi yexe a swi hlengeletiwi, naswona a ku tirhisiwi vunavetisi. U nga cinca mpfumelelo wa wena endzhaku.',
       accept: 'Pfumelela',
       acceptA11y: 'Ku pfumelela ku hlengeletiwa ka tinhlayo-nhlayo',
       decline: 'Ku nga ri sweswi',
       declineA11y: 'U nga pfumeleli ku kambisisa'
     },
     settings: {
-      title: 'Vuxokoxoko lebyi nga tiviwiki',
-      body: 'Loko u swi pfumelerile, app yi rhumela tinhlayo-nhlayo leti nga tiviwiki eka Google Firebase: tiko, tindzimi, swikrini leswi u swi pfulaka, nkarhi lowu hetiwaka eka swona, ni swihoxo kumbe ku tshoveka. Matsalwa ya marito ni swivulwa, tivhidiyo ni rungula ra munhu hi yexe a swi rhumeriwi. Tima xitirho lexi nga laha hansi kutani ku rhumela ku ta yima. Rungula leri se ri rhumeriweke ri tshama eka Google.',
-      toggle: 'Rhumela tinhlayo-nhlayo leti nga tiviwiki',
-      toggleA11y: 'Rhumela tinhlayo-nhlayo leti nga tiviwiki'
+      title: 'Vuxokoxoko lebyi nga riki na vutivi bya munhu',
+      body: 'Loko u swi pfumelerile, app yi rhumela tinhlayo-nhlayo leti nga riki na vutivi bya munhu eka Google Firebase: tiko, tindzimi, swikrini leswi u swi pfulaka, nkarhi lowu hetiwaka eka swona, ni swihoxo kumbe ku tshoveka. Matsalwa ya marito ni swivulwa, tivhidiyo ni rungula ra munhu hi yexe a swi rhumeriwi. Tima xitirho lexi nga laha hansi kutani ku rhumela ku ta yima. Rungula leri se ri rhumeriweke ri tshama eka Google.',
+      toggle: 'Rhumela tinhlayo-nhlayo leti nga riki na vutivi bya munhu',
+      toggleA11y: 'Rhumela tinhlayo-nhlayo leti nga riki na vutivi bya munhu'
     }
   },
   translateEnginesPage: {

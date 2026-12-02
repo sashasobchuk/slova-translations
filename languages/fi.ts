@@ -3665,17 +3665,17 @@ export const fi: TranslationSchema = {
   analytics: {
     consent: {
       title: 'Auta parantamaan Slova',
-      body: 'Keräämme nimettömiä tilastoja: mitkä näytöt avataan, missä virheitä esiintyy, mitkä kielet valitaan. Tekstejä, videoita ja henkilötietoja ei kerätä, eikä mainoksia käytetä. Voit muuttaa suostumustasi myöhemmin.',
+      body: 'Keräämme pseudonymisoituja tilastoja: mitkä näytöt avataan, missä virheitä esiintyy, mitkä kielet valitaan. Tekstejä, videoita ja henkilötietoja ei kerätä, eikä mainoksia käytetä. Voit muuttaa suostumustasi myöhemmin.',
       accept: 'Sallitaan',
       acceptA11y: 'Salli analyysit',
       decline: 'Ei nyt ',
       declineA11y: 'Analysointi ei sallita'
     },
     settings: {
-      title: 'Anonyymit analyysit',
-      body: 'Jos sallit sen, sovellus lähettää nimettömiä tilastoja Google Firebase: maa, kielet, avatut näytöt, niihin käytetty aika ja virheet tai kaatumiset. Sanan ja lauseiden tekstejä, videoita ja henkilötietoja ei lähetetä. Sammuta kytkin, niin lähetys loppuu. Lähetetty tieto pysyy Google.',
-      toggle: 'Anonyymien tilastojen lähettäminen',
-      toggleA11y: 'Anonyymien tilastojen lähettäminen'
+      title: 'Pseudonymisoidut analyysit',
+      body: 'Jos sallit sen, sovellus lähettää pseudonymisoituja tilastoja Google Firebase: maa, kielet, avatut näytöt, niihin käytetty aika ja virheet tai kaatumiset. Sanan ja lauseiden tekstejä, videoita ja henkilötietoja ei lähetetä. Sammuta kytkin, niin lähetys loppuu. Lähetetty tieto pysyy Google.',
+      toggle: 'Pseudonymisoitujen tilastojen lähettäminen',
+      toggleA11y: 'Pseudonymisoitujen tilastojen lähettäminen'
     }
   },
   translateEnginesPage: {

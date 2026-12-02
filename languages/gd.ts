@@ -3665,17 +3665,17 @@ export const gd: TranslationSchema = {
   analytics: {
     consent: {
       title: 'Cuidich a \'leasachadh Slova',
-      body: 'Bidh sinn a\' cruinneachadh staitistig neo-ainmeil: dè na sgrìn a tha air fhosgladh, far a bheil mearachdan a\' tachairt, dè na cànanan a tha air an taghadh. Chan eil teacsaichean faclan, bhideothan agus dàta pearsanta air an cruinneachadh, agus chan eil sanasachd air a chleachdadh. Faodaidh tu do chead atharrachadh nas fhaide air adhart.',
+      body: 'Bidh sinn a\' cruinneachadh staitistig dì-aithnichte: dè na sgrìn a tha air fhosgladh, far a bheil mearachdan a\' tachairt, dè na cànanan a tha air an taghadh. Chan eil teacsaichean faclan, bhideothan agus dàta pearsanta air an cruinneachadh, agus chan eil sanasachd air a chleachdadh. Faodaidh tu do chead atharrachadh nas fhaide air adhart.',
       accept: 'Ceadaich',
       acceptA11y: 'Leig le anailis',
       decline: 'Chan e a-nis',
       declineA11y: 'Na leig le anailis'
     },
     settings: {
-      title: 'Anailis neo-ainmeil',
-      body: 'Ma leig thu leis, bidh an aplacaid a \'cur staitistig neo-ainmeil gu Google Firebase: dùthaich, cànanan, na scrionaichean a dh\' fhosglas tu, an ùine a chaidh a chaitheamh orra, agus mearachdan no tubaistean. Chan eil teacsaichean de fhaclan agus abairtean, bhideothan agus dàta pearsanta air an cur. Cuir dheth an tionndadh gu h-ìosal agus stadidh an t-sgaoileadh. Tha dàta a chaidh a chuir mu thràth a \'fuireach aig Google.',
-      toggle: 'Seòladh staitistig neo-ainmeil',
-      toggleA11y: 'Seòladh staitistig neo-ainmeil'
+      title: 'Anailis dì-aithnichte',
+      body: 'Ma leig thu leis, bidh an aplacaid a \'cur staitistig dì-aithnichte gu Google Firebase: dùthaich, cànanan, na scrionaichean a dh\' fhosglas tu, an ùine a chaidh a chaitheamh orra, agus mearachdan no tubaistean. Chan eil teacsaichean de fhaclan agus abairtean, bhideothan agus dàta pearsanta air an cur. Cuir dheth an tionndadh gu h-ìosal agus stadidh an t-sgaoileadh. Tha dàta a chaidh a chuir mu thràth a \'fuireach aig Google.',
+      toggle: 'Seòladh staitistig dì-aithnichte',
+      toggleA11y: 'Seòladh staitistig dì-aithnichte'
     }
   },
   translateEnginesPage: {

@@ -3663,17 +3663,17 @@ export const sk: TranslationSchema = {
   analytics: {
     consent: {
       title: 'Pomoc pri zlepšovaní Slova',
-      body: 'Zhromažďujeme anonymné štatistiky: ktoré obrazovky sa otvárajú, kde sa vyskytujú chyby, ktoré jazyky sa vyberajú. Texty slov, videá a osobné údaje sa nezhromažďujú a nepoužíva sa žiadna reklama. Svoj súhlas môžete zmeniť neskôr.',
+      body: 'Zhromažďujeme pseudonymné štatistiky: ktoré obrazovky sa otvárajú, kde sa vyskytujú chyby, ktoré jazyky sa vyberajú. Texty slov, videá a osobné údaje sa nezhromažďujú a nepoužíva sa žiadna reklama. Svoj súhlas môžete zmeniť neskôr.',
       accept: 'Povolenie',
       acceptA11y: 'Umožniť analýzu',
       decline: 'Teraz nie ',
       declineA11y: 'Neumožniť analýzu'
     },
     settings: {
-      title: 'Anonymná analýza',
-      body: 'Ak ste to povolili, aplikácia posiela anonymné štatistiky Google Firebase: krajinu, jazyky, obrazovky, ktoré otvoríte, čas strávený na nich a chyby alebo zlyhania. Texty slov a vetí, videá a osobné údaje sa neposielajú. Vypnite vypínač dole a vysielanie sa zastaví. Už odoslané údaje zostávajú na Google.',
-      toggle: 'Posielať anonymné štatistiky',
-      toggleA11y: 'Posielať anonymné štatistiky'
+      title: 'Pseudonymná analýza',
+      body: 'Ak ste to povolili, aplikácia posiela pseudonymné štatistiky Google Firebase: krajinu, jazyky, obrazovky, ktoré otvoríte, čas strávený na nich a chyby alebo zlyhania. Texty slov a vetí, videá a osobné údaje sa neposielajú. Vypnite vypínač dole a vysielanie sa zastaví. Už odoslané údaje zostávajú na Google.',
+      toggle: 'Posielať pseudonymné štatistiky',
+      toggleA11y: 'Posielať pseudonymné štatistiky'
     }
   },
   translateEnginesPage: {

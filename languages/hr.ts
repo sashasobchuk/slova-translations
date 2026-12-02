@@ -3668,17 +3668,17 @@ export const hr: TranslationSchema = {
   analytics: {
     consent: {
       title: 'Pomoći poboljšati Slova',
-      body: 'Prikupljamo anonimne statističke podatke: koji su ekrani otvoreni, gdje se pojavljuju pogreške, koji su jezici izabrani. Tekstovi riječi, videozapisi i osobni podaci se ne prikupljaju, a ne koristi se oglašavanje. Možete promijeniti svoju suglasnost kasnije.',
+      body: 'Prikupljamo depersonalizirane statističke podatke: koji su ekrani otvoreni, gdje se pojavljuju pogreške, koji su jezici izabrani. Tekstovi riječi, videozapisi i osobni podaci se ne prikupljaju, a ne koristi se oglašavanje. Možete promijeniti svoju suglasnost kasnije.',
       accept: 'Dozvoli',
       acceptA11y: 'Omogućiti analizu',
       decline: 'Ne sada',
       declineA11y: 'Ne dopuštajte analizu'
     },
     settings: {
-      title: 'Anonimna analiza',
-      body: 'Ako ste to dopustili, aplikacija šalje anonimne statistike na Google Firebase: zemlju, jezike, ekrane koje otvarate, vrijeme provedeno na njima i greške ili padove. Tekstovi riječi i rečenica, videozapisi i osobni podaci se ne šalju. Isključite prekidač ispod i slanje će prestati. Podaci koji su već poslani ostaju na Google.',
-      toggle: 'Slanje anonimne statistike',
-      toggleA11y: 'Slanje anonimne statistike'
+      title: 'Depersonalizirana analiza',
+      body: 'Ako ste to dopustili, aplikacija šalje depersonalizirane statistike na Google Firebase: zemlju, jezike, ekrane koje otvarate, vrijeme provedeno na njima i greške ili padove. Tekstovi riječi i rečenica, videozapisi i osobni podaci se ne šalju. Isključite prekidač ispod i slanje će prestati. Podaci koji su već poslani ostaju na Google.',
+      toggle: 'Slanje depersonalizirane statistike',
+      toggleA11y: 'Slanje depersonalizirane statistike'
     }
   },
   translateEnginesPage: {

@@ -3665,17 +3665,17 @@ export const lt: TranslationSchema = {
   analytics: {
     consent: {
       title: 'Padėti pagerinti Slova',
-      body: 'Mes renkame anoniminę statistiką: kurie ekranai yra atidaromi, kur atsiranda klaidų, kokios kalbos yra pasirinktos. Žodžių tekstai, vaizdo įrašai ir asmens duomenys nėra renkami, o reklama nėra naudojama. Galite vėliau pakeisti savo sutikimą.',
+      body: 'Mes renkame pseudonimizuotą statistiką: kurie ekranai yra atidaromi, kur atsiranda klaidų, kokios kalbos yra pasirinktos. Žodžių tekstai, vaizdo įrašai ir asmens duomenys nėra renkami, o reklama nėra naudojama. Galite vėliau pakeisti savo sutikimą.',
       accept: 'Leiskite',
       acceptA11y: 'Leisti atlikti analizę',
       decline: 'Ne dabar',
       declineA11y: 'Neleisti analizės'
     },
     settings: {
-      title: 'Anoniminė analizė',
-      body: 'Jei leidote, programa siunčia anoniminę statistiką Google Firebase: šalis, kalbos, ekranai, kuriuos atidarėte, jiems praleistas laikas ir klaidos ar avarijos. Žodžių ir sakinių tekstai, vaizdo įrašai ir asmens duomenys nesiunčiami. Išjunkite jungiklį žemiau ir siuntimas pasibaigs. Jau siunčiami duomenys lieka Google.',
-      toggle: 'Anoniminės statistikos siuntimas',
-      toggleA11y: 'Anoniminės statistikos siuntimas'
+      title: 'Pseudonimizuota analizė',
+      body: 'Jei leidote, programa siunčia pseudonimizuotą statistiką Google Firebase: šalis, kalbos, ekranai, kuriuos atidarėte, jiems praleistas laikas ir klaidos ar avarijos. Žodžių ir sakinių tekstai, vaizdo įrašai ir asmens duomenys nesiunčiami. Išjunkite jungiklį žemiau ir siuntimas pasibaigs. Jau siunčiami duomenys lieka Google.',
+      toggle: 'Pseudonimizuotos statistikos siuntimas',
+      toggleA11y: 'Pseudonimizuotos statistikos siuntimas'
     }
   },
   translateEnginesPage: {

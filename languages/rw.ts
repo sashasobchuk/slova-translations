@@ -3665,17 +3665,17 @@ export const rw: TranslationSchema = {
   analytics: {
     consent: {
       title: 'Gufasha kunonosora Slova',
-      body: 'Dukusanya imibare itazwi: ni ayahe mashusho afunguwe, aho amakosa aboneka, ni izihe ndimi zatoranijwe. Inyandiko z\'amagambo, amashusho n\'amakuru yihariye ntabwo bikusanywa, kandi nta matangazo akoreshwa. Ushobora guhindura icyemezo cyawe nyuma.',
+      body: 'Dukusanya imibare idafite umwirondoro bwite: ni ayahe mashusho afunguwe, aho amakosa aboneka, ni izihe ndimi zatoranijwe. Inyandiko z\'amagambo, amashusho n\'amakuru yihariye ntabwo bikusanywa, kandi nta matangazo akoreshwa. Ushobora guhindura icyemezo cyawe nyuma.',
       accept: 'Kwemerera',
       acceptA11y: 'Kwemerera gusesengura',
       decline: 'Ubu si ko bimeze',
       declineA11y: 'Kwirinda gusesengura'
     },
     settings: {
-      title: 'Ibizamini bitamenyekana',
-      body: 'Niba ubyemereye, porogaramu yohereza imibare itazwi kuri Google Firebase: igihugu, indimi, imbonerahamwe ufungura, igihe ukoresheje kuri bo, n\'amakosa cyangwa impanuka. Inyandiko z\'amagambo n\'interuro, amashusho n\'amakuru yihariye ntabwo byoherezwa. Jya uzimya ikinyabiziga kiri hasi maze ibyo byoherezwa bihagarare. Amakuru yamaze koherezwa aguma kuri Google.',
-      toggle: 'Kohereza imibare itazwi',
-      toggleA11y: 'Kohereza imibare itazwi'
+      title: 'Ibizamini bidafite umwirondoro bwite',
+      body: 'Niba ubyemereye, porogaramu yohereza imibare idafite umwirondoro bwite kuri Google Firebase: igihugu, indimi, imbonerahamwe ufungura, igihe ukoresheje kuri bo, n\'amakosa cyangwa impanuka. Inyandiko z\'amagambo n\'interuro, amashusho n\'amakuru yihariye ntabwo byoherezwa. Jya uzimya ikinyabiziga kiri hasi maze ibyo byoherezwa bihagarare. Amakuru yamaze koherezwa aguma kuri Google.',
+      toggle: 'Kohereza imibare idafite umwirondoro bwite',
+      toggleA11y: 'Kohereza imibare idafite umwirondoro bwite'
     }
   },
   translateEnginesPage: {

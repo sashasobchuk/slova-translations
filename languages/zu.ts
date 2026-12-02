@@ -3665,17 +3665,17 @@ export const zu: TranslationSchema = {
   analytics: {
     consent: {
       title: 'Siza ukuthuthukisa Slova',
-      body: 'Siqoqa izibalo ezingaziwa: yiziphi izikrini ezivuliwe, lapho kuvela khona amaphutha, yiziphi izilimi ezikhethiwe. Imibhalo yamazwi, ama-video nemininingwane yomuntu siqu ayiqoqiwe, futhi akukho ukukhangisa okusetshenzisiwe. Ungashintsha imvume yakho kamuva.',
+      body: 'Siqoqa izibalo ezingenayo imininingwane yomuntu siqu: yiziphi izikrini ezivuliwe, lapho kuvela khona amaphutha, yiziphi izilimi ezikhethiwe. Imibhalo yamazwi, ama-video nemininingwane yomuntu siqu ayiqoqiwe, futhi akukho ukukhangisa okusetshenzisiwe. Ungashintsha imvume yakho kamuva.',
       accept: 'Vumela',
       acceptA11y: 'Vumela ukuhlaziywa',
       decline: 'Hhayi manje',
       declineA11y: 'Ungavumeli ukuhlaziywa'
     },
     settings: {
-      title: 'Ukuhlaziya okungaziwa',
-      body: 'Uma uyivumele, uhlelo lokusebenza luthumela izibalo ezingaziwa ku-Google Firebase: izwe, izilimi, izikrini ozivulayo, isikhathi osichitha kuzo, namaphutha noma ukuphahlazeka. Imibhalo yamagama nemisho, amavidiyo nemininingwane yomuntu siqu ayithunyelwa. Cisha inkinobho engezansi bese ukuthumela kuzophela. Idatha ethunyelwe kakade ihlala ku- Google.',
-      toggle: 'Thumela izibalo ezingaziwa',
-      toggleA11y: 'Thumela izibalo ezingaziwa'
+      title: 'Ukuhlaziya okungenayo imininingwane yomuntu siqu',
+      body: 'Uma uyivumele, uhlelo lokusebenza luthumela izibalo ezingenayo imininingwane yomuntu siqu ku-Google Firebase: izwe, izilimi, izikrini ozivulayo, isikhathi osichitha kuzo, namaphutha noma ukuphahlazeka. Imibhalo yamagama nemisho, amavidiyo nemininingwane yomuntu siqu ayithunyelwa. Cisha inkinobho engezansi bese ukuthumela kuzophela. Idatha ethunyelwe kakade ihlala ku- Google.',
+      toggle: 'Thumela izibalo ezingenayo imininingwane yomuntu siqu',
+      toggleA11y: 'Thumela izibalo ezingenayo imininingwane yomuntu siqu'
     }
   },
   translateEnginesPage: {

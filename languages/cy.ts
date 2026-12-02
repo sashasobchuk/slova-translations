@@ -3672,10 +3672,10 @@ export const cy: TranslationSchema = {
       declineA11y: 'Peidiwch â chaniatáu dadansoddi'
     },
     settings: {
-      title: 'dadansoddiadau anhysbys',
-      body: 'Os ydych chi wedi caniatáu iddo, mae\'r app yn anfon ystadegau anhysbys i Google Firebase: gwlad, ieithoedd, y sgriniau rydych chi\'n eu hagor, yr amser a dreulir arnynt, a chamgymeriadau neu dorriadau. Nid yw testunau o eiriau a brawddegau, fideos a data personol yn cael eu hanfon. Tynnwch i ffwrdd y switsh isod a bydd anfon yn stopio. Mae data sydd eisoes wedi\'i hanfon yn aros yn Google.',
-      toggle: 'Anfon ystadegau anhysbys',
-      toggleA11y: 'Anfon ystadegau anhysbys'
+      title: 'dadansoddiadau wedi’u dad-adnabod',
+      body: 'Os ydych chi wedi caniatáu iddo, mae\'r app yn anfon ystadegau wedi’u dad-adnabod i Google Firebase: gwlad, ieithoedd, y sgriniau rydych chi\'n eu hagor, yr amser a dreulir arnynt, a chamgymeriadau neu dorriadau. Nid yw testunau o eiriau a brawddegau, fideos a data personol yn cael eu hanfon. Tynnwch i ffwrdd y switsh isod a bydd anfon yn stopio. Mae data sydd eisoes wedi\'i hanfon yn aros yn Google.',
+      toggle: 'Anfon ystadegau wedi’u dad-adnabod',
+      toggleA11y: 'Anfon ystadegau wedi’u dad-adnabod'
     }
   },
   translateEnginesPage: {

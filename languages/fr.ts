@@ -3672,17 +3672,17 @@ export const fr: TranslationSchema = {
   analytics: {
     consent: {
       title: 'Aidez-nous à améliorer Slova',
-      body: 'Nous collectons des statistiques anonymes : quels écrans sont ouverts, où surviennent les erreurs et quelles langues sont choisies. Les textes des mots, les vidéos et les données personnelles ne sont pas collectés, et aucune publicité n\'est utilisée. Vous pourrez modifier votre consentement plus tard.',
+      body: 'Nous collectons des statistiques pseudonymisées : quels écrans sont ouverts, où surviennent les erreurs et quelles langues sont choisies. Les textes des mots, les vidéos et les données personnelles ne sont pas collectés, et aucune publicité n\'est utilisée. Vous pourrez modifier votre consentement plus tard.',
       accept: 'Autoriser',
       acceptA11y: 'Autoriser l\'analyse',
       decline: 'Pas maintenant',
       declineA11y: 'Ne pas autoriser l\'analyse',
     },
     settings: {
-      title: 'Analyse anonyme',
-      body: 'Si vous l\'avez autorisé, l\'application envoie à Google Firebase des statistiques anonymes : pays, langues, écrans que vous ouvrez, temps passé dessus, erreurs ou plantages. Les textes des mots et des phrases, les vidéos et les données personnelles ne sont pas envoyés. Désactivez l\'interrupteur ci-dessous et l\'envoi s\'arrêtera. Les données déjà envoyées restent chez Google.',
-      toggle: 'Envoyer des statistiques anonymes',
-      toggleA11y: 'Envoyer des statistiques anonymes',
+      title: 'Analyse pseudonymisée',
+      body: 'Si vous l\'avez autorisé, l\'application envoie à Google Firebase des statistiques pseudonymisées : pays, langues, écrans que vous ouvrez, temps passé dessus, erreurs ou plantages. Les textes des mots et des phrases, les vidéos et les données personnelles ne sont pas envoyés. Désactivez l\'interrupteur ci-dessous et l\'envoi s\'arrêtera. Les données déjà envoyées restent chez Google.',
+      toggle: 'Envoyer des statistiques pseudonymisées',
+      toggleA11y: 'Envoyer des statistiques pseudonymisées',
     },
   },
   translateEnginesPage: {

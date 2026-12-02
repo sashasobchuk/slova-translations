@@ -3665,17 +3665,17 @@ export const lb: TranslationSchema = {
   analytics: {
     consent: {
       title: 'Hëllef verbesseren Slova',
-      body: 'Mir sammelen anonym Statistiken: wéi eng Bildschirmer opgemaach ginn, wou Feeler optrieden, wéi eng Sprooche gewielt ginn. Texter vu Wierder, Videoen a perséinlech Donnéeë ginn net gesammelt, an et gëtt keng Reklamm benotzt. Dir kënnt Är Zoustëmmung spéider änneren.',
+      body: 'Mir sammelen pseudonymiséiert Statistiken: wéi eng Bildschirmer opgemaach ginn, wou Feeler optrieden, wéi eng Sprooche gewielt ginn. Texter vu Wierder, Videoen a perséinlech Donnéeë ginn net gesammelt, an et gëtt keng Reklamm benotzt. Dir kënnt Är Zoustëmmung spéider änneren.',
       accept: 'Loosst',
       acceptA11y: 'Analysen erlaben',
       decline: 'Net elo',
       declineA11y: 'Analysen net erlaben'
     },
     settings: {
-      title: 'Anonym Analysen',
-      body: 'Wann Dir et erlaabt hutt, schéckt d\'Applikatioun anonym Statistiken op Google Firebase: Land, Sproochen, d\'Bildschirmer déi Dir opmaacht, d\'Zäit déi Dir op hinnen verbruecht hutt, a Feeler oder Crashen. Texter vu Wierder a Sätz, Videoen a perséinlech Donnéeë ginn net geschéckt. Schalt de Schalter ënnen aus an d\'Sendung stoppt. D\'Daten, déi scho geschéckt goufen, bleiwen bei Google.',
-      toggle: 'Verschécken anonym Statistiken',
-      toggleA11y: 'Verschécken anonym Statistiken'
+      title: 'Pseudonymiséiert Analysen',
+      body: 'Wann Dir et erlaabt hutt, schéckt d\'Applikatioun pseudonymiséiert Statistiken op Google Firebase: Land, Sproochen, d\'Bildschirmer déi Dir opmaacht, d\'Zäit déi Dir op hinnen verbruecht hutt, a Feeler oder Crashen. Texter vu Wierder a Sätz, Videoen a perséinlech Donnéeë ginn net geschéckt. Schalt de Schalter ënnen aus an d\'Sendung stoppt. D\'Daten, déi scho geschéckt goufen, bleiwen bei Google.',
+      toggle: 'Verschécken pseudonymiséiert Statistiken',
+      toggleA11y: 'Verschécken pseudonymiséiert Statistiken'
     }
   },
   translateEnginesPage: {

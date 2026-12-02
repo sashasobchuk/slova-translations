@@ -3665,17 +3665,17 @@ export const xh: TranslationSchema = {
   analytics: {
     consent: {
       title: 'Ukunceda ukuphucula Slova',
-      body: 'Siqokelela izibalo ezingaziwayo: zeziphi izikrini ezivuliweyo, apho iimpazamo zenzeka khona, zeziphi iilwimi ezikhethiweyo. Imibhalo yamagama, iividiyo kunye nedatha yobuqu ayiqokelelwanga, kwaye akukho ntengiso isetyenzisiweyo. Ungayitshintsha imvume yakho kamva.',
+      body: 'Siqokelela izibalo ezingenazo iinkcukacha zobuqu: zeziphi izikrini ezivuliweyo, apho iimpazamo zenzeka khona, zeziphi iilwimi ezikhethiweyo. Imibhalo yamagama, iividiyo kunye nedatha yobuqu ayiqokelelwanga, kwaye akukho ntengiso isetyenzisiweyo. Ungayitshintsha imvume yakho kamva.',
       accept: 'Vumela',
       acceptA11y: 'Vumela uhlalutyo',
       decline: 'Hayi ngoku',
       declineA11y: 'Musa ukuvumela uhlalutyo'
     },
     settings: {
-      title: 'Uhlalutyo olungaziwayo',
-      body: 'Ukuba uyivumile, iapp ithumela izibalo ezingaziwayo kwi Google Firebase: ilizwe, iilwimi, izikrini ozivulayo, ixesha olichithe kuzo, kunye neempazamo okanye ukuwa. Imibhalo yamagama kunye nezivakalisi, iividiyo kunye nedatha yobuqu ayithunyelwa. Cima iswitshi esingezantsi kwaye ukuthumela kuya kuyeka. Idata esele ithunyelwe ihlala kwi Google.',
-      toggle: 'Ukuthumela iinkcukacha-manani ezingaziwayo',
-      toggleA11y: 'Ukuthumela iinkcukacha-manani ezingaziwayo'
+      title: 'Uhlalutyo olungenazo iinkcukacha zobuqu',
+      body: 'Ukuba uyivumile, iapp ithumela izibalo ezingenazo iinkcukacha zobuqu kwi Google Firebase: ilizwe, iilwimi, izikrini ozivulayo, ixesha olichithe kuzo, kunye neempazamo okanye ukuwa. Imibhalo yamagama kunye nezivakalisi, iividiyo kunye nedatha yobuqu ayithunyelwa. Cima iswitshi esingezantsi kwaye ukuthumela kuya kuyeka. Idata esele ithunyelwe ihlala kwi Google.',
+      toggle: 'Ukuthumela iinkcukacha-manani ezingenazo iinkcukacha zobuqu',
+      toggleA11y: 'Ukuthumela iinkcukacha-manani ezingenazo iinkcukacha zobuqu'
     }
   },
   translateEnginesPage: {

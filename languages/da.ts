@@ -3665,17 +3665,17 @@ export const da: TranslationSchema = {
   analytics: {
     consent: {
       title: 'Hjælp til at forbedre Slova',
-      body: 'Vi indsamler anonym statistik: hvilke skærme der åbnes, hvor der opstår fejl, hvilke sprog der vælges. Tekster af ord, videoer og personlige data indsamles ikke, og der anvendes ikke reklame. Du kan ændre dit samtykke senere.',
+      body: 'Vi indsamler pseudonymiseret statistik: hvilke skærme der åbnes, hvor der opstår fejl, hvilke sprog der vælges. Tekster af ord, videoer og personlige data indsamles ikke, og der anvendes ikke reklame. Du kan ændre dit samtykke senere.',
       accept: 'Tillad',
       acceptA11y: 'Tillad analyser',
       decline: 'Ikke nu',
       declineA11y: 'Tillad ikke analyser'
     },
     settings: {
-      title: 'Anonym analyse',
-      body: 'Hvis du har tilladt det, sender appen anonym statistik til Google Firebase: land, sprog, de skærme, du åbner, den tid, du bruger på dem, og fejl eller nedbrud. Tekster med ord og sætninger, videoer og personoplysninger sendes ikke. Hvis du slukker for den, stopper sendingen. Data, der allerede er sendt, forbliver på Google.',
-      toggle: 'Sende anonym statistik',
-      toggleA11y: 'Sende anonym statistik'
+      title: 'Pseudonymiseret analyse',
+      body: 'Hvis du har tilladt det, sender appen pseudonymiseret statistik til Google Firebase: land, sprog, de skærme, du åbner, den tid, du bruger på dem, og fejl eller nedbrud. Tekster med ord og sætninger, videoer og personoplysninger sendes ikke. Hvis du slukker for den, stopper sendingen. Data, der allerede er sendt, forbliver på Google.',
+      toggle: 'Sende pseudonymiseret statistik',
+      toggleA11y: 'Sende pseudonymiseret statistik'
     }
   },
   translateEnginesPage: {

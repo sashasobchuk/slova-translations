@@ -3665,17 +3665,17 @@ export const az: TranslationSchema = {
   analytics: {
     consent: {
       title: 'Slova yaxşılaşdırmağa kömək edin',
-      body: 'Biz anonim statistika toplayırıq: hansı ekranlar açılır, hansı səhvlər baş verir, hansı dillər seçilir. Sözlərin mətnləri, videolar və şəxsi məlumatlar toplanmır və heç bir reklam istifadə edilmir. Razılığınızı sonra dəyişə bilərsiniz.',
+      body: 'Biz şəxsiyyətsizləşdirilmiş statistika toplayırıq: hansı ekranlar açılır, hansı səhvlər baş verir, hansı dillər seçilir. Sözlərin mətnləri, videolar və şəxsi məlumatlar toplanmır və heç bir reklam istifadə edilmir. Razılığınızı sonra dəyişə bilərsiniz.',
       accept: 'İcazə verin',
       acceptA11y: 'Analizə icazə verin',
       decline: 'İndi yox',
       declineA11y: 'Analitiklərə icazə verilməsin'
     },
     settings: {
-      title: 'Anonim analitik',
-      body: 'İcazə versəniz, tətbiq anonim statistik məlumatları Google Firebase-a göndərir: ölkə, dillər, açdığınız ekranlar, onlara sərf olunan vaxt və səhvlər və ya qəzalar. Söz və cümlə mətnləri, videolar və şəxsi məlumatlar göndərilmir. Aşağıdakı açarı söndürün və göndərmə dayanacaq. Artıq göndərilmiş məlumatlar Google-də qalır.',
-      toggle: 'Anonim statistika göndərmək',
-      toggleA11y: 'Anonim statistika göndərmək'
+      title: 'Şəxsiyyətsizləşdirilmiş analitik',
+      body: 'İcazə versəniz, tətbiq şəxsiyyətsizləşdirilmiş statistik məlumatları Google Firebase-a göndərir: ölkə, dillər, açdığınız ekranlar, onlara sərf olunan vaxt və səhvlər və ya qəzalar. Söz və cümlə mətnləri, videolar və şəxsi məlumatlar göndərilmir. Aşağıdakı açarı söndürün və göndərmə dayanacaq. Artıq göndərilmiş məlumatlar Google-də qalır.',
+      toggle: 'Şəxsiyyətsizləşdirilmiş statistika göndərmək',
+      toggleA11y: 'Şəxsiyyətsizləşdirilmiş statistika göndərmək'
     }
   },
   translateEnginesPage: {

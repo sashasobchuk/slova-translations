@@ -3665,17 +3665,17 @@ export const st: TranslationSchema = {
   analytics: {
     consent: {
       title: 'Thusa ho ntlafatsa Slova',
-      body: 'Re bokella lipalo-palo tse sa tsejoeng: ke li-skrini life tse buloang, ke liphoso life tse etsahalang, ke lipuo life tse khethiloeng. Litemana tsa mantsoe, livideo le boitsebiso ba botho ha li bokelloe, \'me ha ho lipapatso tse sebelisoang. U ka fetola tumello ea hao hamorao.',
+      body: 'Re bokella lipalo-palo tse tlositsoeng boitsebiso ba motho: ke li-skrini life tse buloang, ke liphoso life tse etsahalang, ke lipuo life tse khethiloeng. Litemana tsa mantsoe, livideo le boitsebiso ba botho ha li bokelloe, \'me ha ho lipapatso tse sebelisoang. U ka fetola tumello ea hao hamorao.',
       accept: 'Lumella',
       acceptA11y: 'Lumella pokello ea lipalo-palo',
       decline: 'Eseng hona joale',
       declineA11y: 'U se ke ua lumella pokello ea lipalo-palo'
     },
     settings: {
-      title: 'Litlhahlobo tse sa tsejoeng',
-      body: 'Haeba u e lumelletse, app e romela lipalo-palo tse sa tsejoeng ho Google Firebase: naha, lipuo, li-skrini tseo u li bulang, nako e sebelisitsoeng ho tsona, le liphoso kapa ho oa. Litemana tsa mantsoe le lipolelo, livideo le boitsebiso ba botho ha li romeloe. Tima konopo e ka tlaase \'me ho romela ho tla khaotsa. Lintlha tse seng li rometsoe li lula ho Google.',
-      toggle: 'Ho romela lipalo-palo tse sa tsejoeng',
-      toggleA11y: 'Ho romela lipalo-palo tse sa tsejoeng'
+      title: 'Litlhahlobo tse tlositsoeng boitsebiso ba motho',
+      body: 'Haeba u e lumelletse, app e romela lipalo-palo tse tlositsoeng boitsebiso ba motho ho Google Firebase: naha, lipuo, li-skrini tseo u li bulang, nako e sebelisitsoeng ho tsona, le liphoso kapa ho oa. Litemana tsa mantsoe le lipolelo, livideo le boitsebiso ba botho ha li romeloe. Tima konopo e ka tlaase \'me ho romela ho tla khaotsa. Lintlha tse seng li rometsoe li lula ho Google.',
+      toggle: 'Ho romela lipalo-palo tse tlositsoeng boitsebiso ba motho',
+      toggleA11y: 'Ho romela lipalo-palo tse tlositsoeng boitsebiso ba motho'
     }
   },
   translateEnginesPage: {
