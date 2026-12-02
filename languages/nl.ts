@@ -506,7 +506,8 @@ export const nl: TranslationSchema = {
       off: 'Nooit',
       auto: 'Auto',
       always: 'Altijd',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Scrollen automatisch hervatten na ${seconds} s`
   },
 
   protectedLayout: {
@@ -3766,5 +3767,13 @@ export const nl: TranslationSchema = {
   },
   subtitles: {
     noSubtitles: 'Geen ondertitels'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Automatisch scrollen hervat over ${seconds} s`,
+    title: 'Automatisch scrollen hervatten',
+    description: (seconds) => `Na handmatig scrollen hervat automatisch scrollen vanzelf na ${seconds} seconden. Het getal naast de ⬍-knop toont de resterende tijd. Tik op ⬍ om meteen te hervatten.`,
+    toggle: 'Automatisch hervatten',
+    closeA11y: 'Sluiten',
+    close: 'Sluiten',
   }
 }

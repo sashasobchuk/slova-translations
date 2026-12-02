@@ -498,7 +498,8 @@ export const hu: TranslationSchema = {
       off: 'Soha',
       auto: 'Auto',
       always: 'Mindig',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Görgetés folytatása ${seconds} mp után`
   },
   protectedLayout: {
     profile: 'Kezdőlap',
@@ -3753,5 +3754,13 @@ export const hu: TranslationSchema = {
     sizeUnknown: 'A méret még nem ismert, tehát nincs százalékos arány.',
     percentReal: 'A százalékos arány valós és 2 másodpercenként frissül.',
     showExplanationA11y: 'Mutatni a magyarázatot'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Az automatikus görgetés ${seconds} mp múlva folytatódik`,
+    title: 'Automatikus görgetés folytatása',
+    description: (seconds) => `Kézi görgetés után az automatikus görgetés ${seconds} másodperc múlva magától folytatódik. A ⬍ gomb melletti szám a hátralévő időt mutatja. Koppints a ⬍ gombra az azonnali folytatáshoz.`,
+    toggle: 'Automatikus folytatás',
+    closeA11y: 'Bezárás',
+    close: 'Bezárás',
   }
 }

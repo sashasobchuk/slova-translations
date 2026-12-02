@@ -499,7 +499,8 @@ export const no: TranslationSchema = {
       off: 'Aldri',
       auto: 'Auto',
       always: 'Alltid',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Fortsett rullingen etter ${seconds} s`
   },
   protectedLayout: {
     profile: 'Hjem',
@@ -3756,5 +3757,13 @@ export const no: TranslationSchema = {
   },
   subtitles: {
     noSubtitles: 'Ingen undertekster'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Automatisk rulling fortsetter om ${seconds} s`,
+    title: 'Fortsett automatisk rulling',
+    description: (seconds) => `Etter manuell rulling fortsetter automatisk rulling av seg selv etter ${seconds} sekunder. Tallet ved siden av ⬍-knappen viser hvor mye tid som er igjen. Trykk på ⬍ for å fortsette med en gang.`,
+    toggle: 'Automatisk fortsettelse',
+    closeA11y: 'Lukk',
+    close: 'Lukk',
   }
 }

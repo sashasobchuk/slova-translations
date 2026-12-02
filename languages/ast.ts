@@ -498,7 +498,8 @@ export const ast: TranslationSchema = {
       off: 'Nunca',
       auto: 'Automáticu',
       always: 'Siempre',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Reanudar el desplazamientu a los ${seconds} s`
   },
   protectedLayout: {
     profile: 'Na casa',
@@ -3753,5 +3754,13 @@ export const ast: TranslationSchema = {
     sizeUnknown: 'El tamañu nun se conoz, polo que nun hai porcentaxe.',
     percentReal: 'El porcentaxe ye real y actualiza cada 2 segundos.',
     showExplanationA11y: 'Mostrar esplicación'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `El desplazamientu automáticu sigue en ${seconds} s`,
+    title: 'Reanudar desplazamientu automáticu',
+    description: (seconds) => `Dempués d'un desplazamientu manual, el desplazamientu automáticu sigue por sí solu a los ${seconds} segundos. El númberu xunto al botón ⬍ amuesa'l tiempu que queda. Toca ⬍ pa siguir de secute.`,
+    toggle: 'Reanudación automática',
+    closeA11y: 'Zarrar',
+    close: 'Zarrar',
   }
 }

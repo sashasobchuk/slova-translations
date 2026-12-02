@@ -498,7 +498,8 @@ export const sn: TranslationSchema = {
       off: 'Kwete',
       auto: 'Otomatiki',
       always: 'Nguva dzose',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Enderera kutenderera mushure me${seconds} s`
   },
   protectedLayout: {
     profile: 'Musha',
@@ -3753,5 +3754,13 @@ export const sn: TranslationSchema = {
     sizeUnknown: 'Kukura kwacho hakusati kwazivikanwa, naizvozvo hapana muzana.',
     percentReal: 'Chikamu chacho ndechechokwadi uye chinovandudzwa pamasekonzi maviri oga oga.',
     showExplanationA11y: 'Ratidza tsananguro'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Kutenderera kwega kuchaenderera mu ${seconds} s`,
+    title: 'Kuenderera nekutenderera kwega',
+    description: (seconds) => `Mushure mekutenderera nemaoko, kutenderera kwega kunoenderera pakwako mushure me${seconds} masekondi. Nhamba iri padyo nebhatani ⬍ inoratidza nguva yasara. Dzvanya ⬍ kuti uenderere pakarepo.`,
+    toggle: 'Kuenderera kwega',
+    closeA11y: 'Vhara',
+    close: 'Vhara',
   }
 }

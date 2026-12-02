@@ -498,7 +498,8 @@ export const hr: TranslationSchema = {
       off: 'Nikad',
       auto: 'Auto',
       always: 'Uvijek',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Automatski nastavi listanje nakon ${seconds} s`
   },
   protectedLayout: {
     profile: 'Početna',
@@ -3756,6 +3757,14 @@ export const hr: TranslationSchema = {
     sizeUnknown: 'Veličina još nije poznata, tako da nema postotka.',
     percentReal: 'Procenti su stvarni i ažuriraju se svake 2 sekunde.',
     showExplanationA11y: 'Pokaži objašnjenje'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Automatsko listanje nastavlja se za ${seconds} s`,
+    title: 'Nastavak automatskog listanja',
+    description: (seconds) => `Nakon ručnog listanja automatsko listanje samo se nastavlja nakon ${seconds} sekundi. Broj pokraj tipke ⬍ pokazuje koliko je vremena preostalo. Dodirni ⬍ za trenutni nastavak.`,
+    toggle: 'Automatski nastavak',
+    closeA11y: 'Zatvori',
+    close: 'Zatvori',
   }
 }
 

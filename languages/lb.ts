@@ -498,7 +498,8 @@ export const lb: TranslationSchema = {
       off: 'Ni',
       auto: 'Auto',
       always: 'Ëmmer',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Scrollen no ${seconds} s automatesch weiderféieren`
   },
   protectedLayout: {
     profile: 'Heem',
@@ -3753,5 +3754,13 @@ export const lb: TranslationSchema = {
     sizeUnknown: 'D\'Gréisst ass nach net bekannt, sou datt et kee Prozentsaz gëtt.',
     percentReal: 'De Prozentsaz ass real an aktualiséiert all 2 Sekonnen.',
     showExplanationA11y: 'Erklärung weisen'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Automatescht Scrollen geet an ${seconds} s weider`,
+    title: 'Automatescht Scrollen weiderféieren',
+    description: (seconds) => `Nom manuelle Scrollen geet automatescht Scrollen no ${seconds} Sekonnen vun eleng weider. D'Zuel nieft dem ⬍-Knäppchen weist wéi vill Zäit nach bleift. Tipp op ⬍, fir direkt weiderzemaachen.`,
+    toggle: 'Automatesch weiderféieren',
+    closeA11y: 'Zoumaachen',
+    close: 'Zoumaachen',
   }
 }

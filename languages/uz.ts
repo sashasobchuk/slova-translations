@@ -498,7 +498,8 @@ export const uz: TranslationSchema = {
       off: 'Hech qachon',
       auto: 'Avto',
       always: 'Doim',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Aylantirishni ${seconds} soniyadan keyin avtomatik davom ettirish`
   },
   protectedLayout: {
     profile: 'Uyga',
@@ -3753,5 +3754,13 @@ export const uz: TranslationSchema = {
     sizeUnknown: 'Uning hajmi hali ma\'lum emas, shuning uchun foiz ham yo\'q.',
     percentReal: 'Foiz haqiqiy va har 2 soniyada yangilanadi.',
     showExplanationA11y: 'Tushuntirishni koʻrsatish'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Avtomatik aylantirish ${seconds} soniyadan keyin davom etadi`,
+    title: 'Avtomatik aylantirishni davom ettirish',
+    description: (seconds) => `Qo‘lda aylantirgandan so‘ng avtomatik aylantirish ${seconds} soniyadan keyin o‘zi davom etadi. ⬍ tugmasi yonidagi raqam qolgan vaqtni ko‘rsatadi. Darhol davom ettirish uchun ⬍ tugmasini bosing.`,
+    toggle: 'Avtomatik davom',
+    closeA11y: 'Yopish',
+    close: 'Yopish',
   }
 }

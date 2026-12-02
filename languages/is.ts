@@ -498,7 +498,8 @@ export const is: TranslationSchema = {
       off: 'Aldrei',
       auto: 'Sjálfvirkt',
       always: 'Alltaf',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Halda skruni áfram eftir ${seconds} sek.`
   },
   protectedLayout: {
     profile: 'Heimilið',
@@ -3753,5 +3754,13 @@ export const is: TranslationSchema = {
     sizeUnknown: 'Stærðin er ekki þekkt ennþá, svo það er engin hlutfall.',
     percentReal: 'Hlutfallið er raunverulegt og uppfært á 2 sekúndum fresti.',
     showExplanationA11y: 'Sýna skýringu'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Sjálfvirk skrun heldur áfram eftir ${seconds} sek.`,
+    title: 'Halda sjálfvirkri skrun áfram',
+    description: (seconds) => `Eftir handvirka skrun heldur sjálfvirk skrun sjálf áfram eftir ${seconds} sekúndur. Talan við hlið ⬍ hnappsins sýnir hve langur tími er eftir. Ýttu á ⬍ til að halda strax áfram.`,
+    toggle: 'Sjálfvirkt framhald',
+    closeA11y: 'Loka',
+    close: 'Loka',
   }
 }

@@ -498,7 +498,8 @@ export const mt: TranslationSchema = {
       off: 'Qatt',
       auto: 'Awtomatiku',
       always: 'Dejjem',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Kompli l-iscrolljar wara ${seconds} s`
   },
   protectedLayout: {
     profile: 'Id-dar',
@@ -3753,5 +3754,13 @@ export const mt: TranslationSchema = {
     sizeUnknown: 'Id-daqs għadu mhux magħruf, għalhekk m\'hemm l-ebda perċentwal.',
     percentReal: 'Il-persentaġġ huwa reali u jiġi aġġornat kull 2 sekondi.',
     showExplanationA11y: 'Ara spjegazzjoni'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `L-iscrolljar awtomatiku jkompli f'${seconds} s`,
+    title: 'Tkomplija tal-iscrolljar awtomatiku',
+    description: (seconds) => `Wara scrolljar manwali, l-iscrolljar awtomatiku jkompli waħdu wara ${seconds} sekondi. In-numru ħdejn il-buttuna ⬍ juri kemm fadal ħin. Agħfas ⬍ biex tkompli minnufih.`,
+    toggle: 'Tkomplija awtomatika',
+    closeA11y: 'Agħlaq',
+    close: 'Agħlaq',
   }
 }

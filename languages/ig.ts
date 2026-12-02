@@ -498,7 +498,8 @@ export const ig: TranslationSchema = {
       off: 'Mba',
       auto: 'Akpaghị aka',
       always: 'Mgbe niile',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Gaa n'ihu na ikpọga mgbe ${seconds} sek gasịrị`
   },
   protectedLayout: {
     profile: 'Ụlọ',
@@ -3753,5 +3754,13 @@ export const ig: TranslationSchema = {
     sizeUnknown: 'A mabeghị otú ha hà, n\'ihi ya, e nweghị pasent.',
     percentReal: 'Pasent ahụ bụ eziokwu ma na-emelite kwa sekọnd abụọ.',
     showExplanationA11y: 'Gosi nkọwa'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Ịkpọga akpaaka ga-aga n'ihu na ${seconds} sek`,
+    title: 'Ịga n\'ihu na ikpọga akpaaka',
+    description: (seconds) => `Mgbe ị kpọgara aka, ikpọga akpaaka na-aga n'ihu n'onwe ya mgbe sekọnd ${seconds} gasịrị. Nọmba dị n'akụkụ bọtịnụ ⬍ na-egosi oge fọdụrụ. Pịa ⬍ ka ọ gaa n'ihu ozugbo.`,
+    toggle: 'Ịga n\'ihu akpaaka',
+    closeA11y: 'Mechie',
+    close: 'Mechie',
   }
 }

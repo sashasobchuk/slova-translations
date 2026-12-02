@@ -498,7 +498,8 @@ export const su: TranslationSchema = {
       off: 'Henteu pernah',
       auto: 'Otomatis',
       always: 'Salawasna',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Terus gulung sanggeus ${seconds} detik`
   },
   protectedLayout: {
     profile: 'Imah',
@@ -3753,5 +3754,13 @@ export const su: TranslationSchema = {
     sizeUnknown: 'Ukuran teu dipikanyaho acan, jadi teu aya persentase.',
     percentReal: 'Persentase nu nyata jeung ngamutahirkeun unggal 2 detik.',
     showExplanationA11y: 'Témbongkeun katerangan'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Gulung otomatis bakal neruskeun dina ${seconds} detik`,
+    title: 'Neruskeun gulung otomatis',
+    description: (seconds) => `Sanggeus ngagulung manual, gulung otomatis neruskeun sorangan sanggeus ${seconds} detik. Angka di gigireun tombol ⬍ nuduhkeun sésa waktu. Ketok ⬍ pikeun neruskeun ayeuna.`,
+    toggle: 'Terus otomatis',
+    closeA11y: 'Tutup',
+    close: 'Tutup',
   }
 }

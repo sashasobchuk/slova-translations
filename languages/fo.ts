@@ -498,7 +498,8 @@ export const fo: TranslationSchema = {
       off: 'Aldrin',
       auto: 'Sjálvvirkt',
       always: 'Altíð',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Halda fram við skrollan eftir ${seconds} s`
   },
   protectedLayout: {
     profile: 'Heimið',
@@ -3753,5 +3754,13 @@ export const fo: TranslationSchema = {
     sizeUnknown: 'Størvurin er ikki kendur enn, og tí er ongin prosentpartur.',
     percentReal: 'Procenttalið er veruligt og verður dagført hvørt 2. sekund.',
     showExplanationA11y: 'Vísa frágreiðing'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Sjálvvirkandi skrollan heldur fram um ${seconds} s`,
+    title: 'Halda fram við sjálvvirkandi skrollan',
+    description: (seconds) => `Eftir handskrollan heldur sjálvvirkandi skrollan fram av sær sjálvum eftir ${seconds} sekund. Talið við síðuna av ⬍-knøttinum vísir, hvussu nógv tíð er eftir. Trýst á ⬍ fyri at halda fram beinanvegin.`,
+    toggle: 'Sjálvvirkandi framhald',
+    closeA11y: 'Lat aftur',
+    close: 'Lat aftur',
   }
 }

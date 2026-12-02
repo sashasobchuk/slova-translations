@@ -498,7 +498,8 @@ export const sa: TranslationSchema = {
       off: 'कदापि न',
       auto: 'स्वयम्',
       always: 'सदा',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `${seconds} सेकण्डानन्तरं स्क्रोल स्वयं पुनरारभताम्`
   },
   protectedLayout: {
     profile: 'गृहम्',
@@ -3753,5 +3754,13 @@ export const sa: TranslationSchema = {
     sizeUnknown: 'आकारः अद्यापि ज्ञातः न भवति, अतः प्रतिशतं न भवति।',
     percentReal: 'प्रतिशतं वास्तविकं भवति तथा प्रति द्विसकं अद्यतनं भवति।',
     showExplanationA11y: 'व्याख्यां दर्शयतु'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `स्वयंचालित स्क्रोल ${seconds} सेकण्डेषु पुनः आरभते`,
+    title: 'स्वयंचालित स्क्रोल पुनरारम्भः',
+    description: (seconds) => `हस्तेन स्क्रोल कृते ${seconds} सेकण्डानन्तरं स्वयंचालित स्क्रोल स्वयमेव पुनः आरभते। ⬍ बटनस्य समीपस्था सङ्ख्या अवशिष्टं समयं दर्शयति। तत्क्षणं पुनरारम्भाय ⬍ स्पृशतु।`,
+    toggle: 'स्वयं पुनरारम्भः',
+    closeA11y: 'पिधत्स्व',
+    close: 'पिधत्स्व',
   }
 }

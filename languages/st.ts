@@ -498,7 +498,8 @@ export const st: TranslationSchema = {
       off: 'Ha ho mohla',
       auto: 'Ka bo-ona',
       always: 'Kamehla',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Tsoela pele ho sutumelletsa kamora ${seconds} s`
   },
   protectedLayout: {
     profile: 'Lehae',
@@ -3753,5 +3754,13 @@ export const st: TranslationSchema = {
     sizeUnknown: 'Boholo ba eona ha bo e-s\'o tsejoe, kahoo ha ho na peresente.',
     percentReal: 'Liphesente ke tsa sebele \'me li nchafatsoa metsotsoana e meng le e meng e \'meli.',
     showExplanationA11y: 'Bontša tlhaloso'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Ho sutumelletsa ka othomathike ho tla tsoela pele ka ${seconds} s`,
+    title: 'Ho tsoela pele ho sutumelletsa ka othomathike',
+    description: (seconds) => `Ka mor'a ho sutumelletsa ka letsoho, ho sutumelletsa ka othomathike ho ipapisa ho tsoela pele ka mor'a metsotsoana e ${seconds}. Nomoro e haufi le konopo ⬍ e bonts'a nako e setseng. Tobetsa ⬍ ho tsoela pele hang-hang.`,
+    toggle: 'Ho tsoela pele ka othomathike',
+    closeA11y: 'Koala',
+    close: 'Koala',
   }
 }

@@ -506,7 +506,8 @@ export const fil: TranslationSchema = {
       off: 'Hindi kailanman',
       auto: 'Awtomatiko',
       always: 'Palagi',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Ipagpatuloy ang pag-scroll pagkalipas ng ${seconds} s`
   },
 
   protectedLayout: {
@@ -3766,5 +3767,13 @@ export const fil: TranslationSchema = {
   },
   subtitles: {
     noSubtitles: 'Walang subtitle'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Magpapatuloy ang auto-scroll sa ${seconds} s`,
+    title: 'Pagpapatuloy ng auto-scroll',
+    description: (seconds) => `Pagkatapos ng manu-manong pag-scroll, kusang magpapatuloy ang auto-scroll pagkalipas ng ${seconds} segundo. Ang numero sa tabi ng ⬍ button ay nagpapakita kung gaano katagal pa. I-tap ang ⬍ para ipagpatuloy agad.`,
+    toggle: 'Auto-resume',
+    closeA11y: 'Isara',
+    close: 'Isara',
   }
 }

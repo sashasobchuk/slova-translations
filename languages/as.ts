@@ -498,7 +498,8 @@ export const as: TranslationSchema = {
       off: 'কেতিয়াও নহয়',
       auto: 'স্বয়ংক্ৰিয়',
       always: 'সদায়',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `${seconds} ছেকেণ্ডৰ পিছত স্ক্ৰল স্বয়ংক্ৰিয়ভাৱে পুনৰ আৰম্ভ কৰক`
   },
   protectedLayout: {
     profile: 'ঘৰ',
@@ -3753,5 +3754,13 @@ export const as: TranslationSchema = {
     sizeUnknown: 'আকাৰটো এতিয়াও জানিব পৰা হোৱা নাই, গতিকে কোনো শতাংশ নাই।',
     percentReal: 'এই শতাংশ প্ৰকৃত আৰু প্ৰতি ২ ছেকেণ্ডত আপডেট হয়।',
     showExplanationA11y: 'ব্যাখ্যা দেখুৱাওক'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `স্বয়ংক্ৰিয় স্ক্ৰল ${seconds} ছেকেণ্ডত পুনৰ আৰম্ভ হ’ব`,
+    title: 'স্বয়ংক্ৰিয় স্ক্ৰল পুনৰ আৰম্ভ',
+    description: (seconds) => `হাতেৰে স্ক্ৰল কৰাৰ পিছত ${seconds} ছেকেণ্ডৰ পিছত স্বয়ংক্ৰিয় স্ক্ৰল নিজে নিজে পুনৰ আৰম্ভ হয়। ⬍ বুটামৰ কাষৰ সংখ্যাটোৱে বাকী থকা সময় দেখুৱায়। লগে লগে পুনৰ আৰম্ভ কৰিবলৈ ⬍ টিপক।`,
+    toggle: 'স্বয়ংক্ৰিয় পুনৰ আৰম্ভ',
+    closeA11y: 'বন্ধ কৰক',
+    close: 'বন্ধ কৰক',
   }
 }

@@ -498,7 +498,8 @@ export const ka: TranslationSchema = {
       off: 'არასოდეს',
       auto: 'ავტო',
       always: 'ყოველთვის',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `სქროლის ავტომატური განახლება ${seconds} წმ-ის შემდეგ`
   },
   protectedLayout: {
     profile: 'მთავარი',
@@ -3753,5 +3754,13 @@ export const ka: TranslationSchema = {
     sizeUnknown: 'ზომა ჯერჯერობით უცნობია, ამიტომ პროცენტული მაჩვენებელი არ არსებობს.',
     percentReal: 'პროცენტული მაჩვენებელი რეალურია და განახლდება ყოველ 2 წამში.',
     showExplanationA11y: 'აჩვენე ახსნა'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `ავტოსქროლი განახლდება ${seconds} წმ-ში`,
+    title: 'ავტოსქროლის განახლება',
+    description: (seconds) => `ხელით გადახვევის შემდეგ ავტოსქროლი თავისით განახლდება ${seconds} წამში. ⬍ ღილაკის გვერდით რიცხვი აჩვენებს დარჩენილ დროს. დააჭირე ⬍-ს დაუყოვნებლივ განსაახლებლად.`,
+    toggle: 'ავტომატური განახლება',
+    closeA11y: 'დახურვა',
+    close: 'დახურვა',
   }
 }

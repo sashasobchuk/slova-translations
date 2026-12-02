@@ -499,7 +499,8 @@ export const he: TranslationSchema = {
       off: 'אף פעם',
       auto: 'אוטומטי',
       always: 'תמיד',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `חידוש הגלילה אוטומטית אחרי ${seconds} שנ׳`
   },
   protectedLayout: {
     profile: 'דף הבית',
@@ -3757,5 +3758,13 @@ export const he: TranslationSchema = {
   },
   subtitles: {
     noSubtitles: 'אין כתוביות'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `הגלילה האוטומטית תתחדש בעוד ${seconds} שנ׳`,
+    title: 'חידוש גלילה אוטומטית',
+    description: (seconds) => `לאחר גלילה ידנית הגלילה האוטומטית מתחדשת מעצמה אחרי ${seconds} שניות. המספר ליד הכפתור ⬍ מראה כמה זמן נותר. הקש על ⬍ כדי לחדש מיד.`,
+    toggle: 'חידוש אוטומטי',
+    closeA11y: 'סגור',
+    close: 'סגור',
   }
 }

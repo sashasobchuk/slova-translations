@@ -498,7 +498,8 @@ export const tk: TranslationSchema = {
       off: 'Hiç wagt',
       auto: 'Awto',
       always: 'Hemişe',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Aýlamany ${seconds} s-dan soň awtomatiki dowam etdir`
   },
   protectedLayout: {
     profile: 'Öý',
@@ -3753,5 +3754,13 @@ export const tk: TranslationSchema = {
     sizeUnknown: 'Heniz ululygy belli däl, şonuň üçin hem netijesi belli däl.',
     percentReal: 'Hasabat hakyky we her 2 sekuntda täzelenýär.',
     showExplanationA11y: 'Ýagtylamany görkez'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Awtomatiki aýlama ${seconds} s-dan soň dowam eder`,
+    title: 'Awtomatiki aýlamany dowam etdirmek',
+    description: (seconds) => `El bilen aýlanyndan soň awtomatiki aýlama ${seconds} sekuntdan soň özi dowam edýär. ⬍ düwmesiniň ýanyndaky san galan wagty görkezýär. Derrew dowam etdirmek üçin ⬍ düwmesine basyň.`,
+    toggle: 'Awtomatiki dowam',
+    closeA11y: 'Ýap',
+    close: 'Ýap',
   }
 }

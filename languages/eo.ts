@@ -498,7 +498,8 @@ export const eo: TranslationSchema = {
       off: 'Neniam',
       auto: 'Aŭto',
       always: 'Ĉiam',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Daŭrigi rulumon post ${seconds} s`
   },
   protectedLayout: {
     profile: 'Hejme',
@@ -3753,5 +3754,13 @@ export const eo: TranslationSchema = {
     sizeUnknown: 'La grandeco ankoraŭ ne estas konata, do ne ekzistas procento.',
     percentReal: 'La procento estas reala kaj ĝisdatigas ĉiun 2 sekundojn.',
     showExplanationA11y: 'Montru klarigon'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Aŭtomata rulumo daŭrigos post ${seconds} s`,
+    title: 'Daŭrigo de aŭtomata rulumo',
+    description: (seconds) => `Post mana rulumo la aŭtomata rulumo mem daŭrigas post ${seconds} sekundoj. La nombro apud la butono ⬍ montras kiom da tempo restas. Tuŝetu ⬍ por daŭrigi tuj.`,
+    toggle: 'Aŭtomata daŭrigo',
+    closeA11y: 'Fermi',
+    close: 'Fermi',
   }
 }

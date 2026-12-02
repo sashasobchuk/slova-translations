@@ -505,7 +505,8 @@ export const hi: TranslationSchema = {
       off: 'कभी नहीं',
       auto: 'ऑटो',
       always: 'हमेशा',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `${seconds} सेकंड बाद स्क्रॉल अपने आप फिर शुरू करें`
   },
   protectedLayout: {
     profile: 'होम',
@@ -3764,5 +3765,13 @@ export const hi: TranslationSchema = {
   },
   subtitles: {
     noSubtitles: 'कोई उपशीर्षक नहीं'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `ऑटो-स्क्रॉल ${seconds} सेकंड में फिर शुरू होगा`,
+    title: 'ऑटो-स्क्रॉल फिर से शुरू',
+    description: (seconds) => `मैन्युअल स्क्रॉल के बाद ऑटो-स्क्रॉल ${seconds} सेकंड में अपने आप फिर शुरू हो जाता है। ⬍ बटन के पास की संख्या बचा हुआ समय दिखाती है। तुरंत शुरू करने के लिए ⬍ दबाएं।`,
+    toggle: 'ऑटो-रिज़्यूम',
+    closeA11y: 'बंद करें',
+    close: 'बंद करें',
   }
 }

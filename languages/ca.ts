@@ -498,7 +498,8 @@ export const ca: TranslationSchema = {
       off: 'Mai',
       auto: 'Auto',
       always: 'Sempre',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Reprèn el desplaçament després de ${seconds} s`
   },
   protectedLayout: {
     profile: 'Inici',
@@ -3752,5 +3753,13 @@ export const ca: TranslationSchema = {
     sizeUnknown: 'La mida encara no es coneix, així que no hi ha percentatge.',
     percentReal: 'El percentatge és real i s\'actualitza cada 2 segons.',
     showExplanationA11y: 'Mostrar explicació'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `El desplaçament automàtic es reprèn d'aquí a ${seconds} s`,
+    title: 'Represa del desplaçament automàtic',
+    description: (seconds) => `Després d'un desplaçament manual, el desplaçament automàtic es reprèn tot sol al cap de ${seconds} segons. El número al costat del botó ⬍ mostra el temps que queda. Toca ⬍ per reprendre'l a l'instant.`,
+    toggle: 'Represa automàtica',
+    closeA11y: 'Tanca',
+    close: 'Tanca',
   }
 }

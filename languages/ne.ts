@@ -498,7 +498,8 @@ export const ne: TranslationSchema = {
       off: 'कहिल्यै होइन',
       auto: 'स्वचालित',
       always: 'सधैं',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `${seconds} सेकेन्डपछि स्क्रोल आफैं फेरि सुरु गर्नुहोस्`
   },
   protectedLayout: {
     profile: 'घर',
@@ -3753,5 +3754,13 @@ export const ne: TranslationSchema = {
     sizeUnknown: 'आकार अझै थाहा छैन, त्यसैले कुनै प्रतिशत छैन।',
     percentReal: 'प्रतिशत वास्तविक छ र हरेक २ सेकेन्डमा अपडेट हुन्छ।',
     showExplanationA11y: 'स्पष्टीकरण देखाउनुहोस्'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `अटो-स्क्रोल ${seconds} सेकेन्डमा फेरि सुरु हुन्छ`,
+    title: 'अटो-स्क्रोल फेरि सुरु',
+    description: (seconds) => `म्यानुअल स्क्रोल गरेपछि ${seconds} सेकेन्डमा अटो-स्क्रोल आफैं फेरि सुरु हुन्छ। ⬍ बटनको छेउको संख्याले बाँकी समय देखाउँछ। तुरुन्तै सुरु गर्न ⬍ थिच्नुहोस्।`,
+    toggle: 'अटो फेरि सुरु',
+    closeA11y: 'बन्द गर्नुहोस्',
+    close: 'बन्द गर्नुहोस्',
   }
 }

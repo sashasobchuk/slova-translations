@@ -506,7 +506,8 @@ export const pl: TranslationSchema = {
       off: 'Nigdy',
       auto: 'Auto',
       always: 'Zawsze',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Wznów przewijanie po ${seconds} s`
   },
 
   protectedLayout: {
@@ -3765,5 +3766,13 @@ export const pl: TranslationSchema = {
   },
   subtitles: {
     noSubtitles: 'Brak napisów'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Autoprzewijanie wznowi się za ${seconds} s`,
+    title: 'Wznowienie autoprzewijania',
+    description: (seconds) => `Po ręcznym przewinięciu autoprzewijanie samo wznawia się po ${seconds} sekundach. Liczba obok przycisku ⬍ pokazuje, ile czasu zostało. Stuknij ⬍, aby wznowić od razu.`,
+    toggle: 'Automatyczne wznawianie',
+    closeA11y: 'Zamknij',
+    close: 'Zamknij',
   }
 }

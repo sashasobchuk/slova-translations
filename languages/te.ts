@@ -503,7 +503,8 @@ export const te: TranslationSchema = {
       off: 'ఎప్పుడూ కాదు',
       auto: 'ఆటో',
       always: 'ఎల్లప్పుడూ',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `${seconds} సెకన్ల తర్వాత స్క్రోల్‌ను ఆటోమేటిక్‌గా పునఃప్రారంభించు`
   },
 
   protectedLayout: {
@@ -3762,5 +3763,13 @@ export const te: TranslationSchema = {
   },
   subtitles: {
     noSubtitles: 'ఉపశీర్షికలు లేవు'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `ఆటో-స్క్రోల్ ${seconds} సెకన్లలో తిరిగి ప్రారంభమవుతుంది`,
+    title: 'ఆటో-స్క్రోల్ పునఃప్రారంభం',
+    description: (seconds) => `చేతితో స్క్రోల్ చేసిన తర్వాత ${seconds} సెకన్లకు ఆటో-స్క్రోల్ దానంతట అదే తిరిగి ప్రారంభమవుతుంది. ⬍ బటన్ పక్కన ఉన్న సంఖ్య మిగిలిన సమయాన్ని చూపుతుంది. వెంటనే ప్రారంభించడానికి ⬍ నొక్కండి.`,
+    toggle: 'ఆటో పునఃప్రారంభం',
+    closeA11y: 'మూసివేయి',
+    close: 'మూసివేయి',
   }
 }

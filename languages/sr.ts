@@ -498,7 +498,8 @@ export const sr: TranslationSchema = {
       off: 'Nikada',
       auto: 'Auto',
       always: 'Uvek',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Аутоматски настави скроловање након ${seconds} с`
   },
   protectedLayout: {
     profile: 'Početna',
@@ -3753,5 +3754,13 @@ export const sr: TranslationSchema = {
     sizeUnknown: 'Veličina još nije poznata, tako da nema procenta.',
     percentReal: 'Procenti su stvarni i ažuriraju se svake 2 sekunde.',
     showExplanationA11y: 'Pokazati objašnjenje'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Аутоматско скроловање се наставља за ${seconds} с`,
+    title: 'Наставак аутоматског скроловања',
+    description: (seconds) => `После ручног скроловања аутоматско скроловање се само наставља након ${seconds} секунди. Броj поред дугмета ⬍ показуjе колико jе времена преостало. Додирни ⬍ да наставиш одмах.`,
+    toggle: 'Аутоматски наставак',
+    closeA11y: 'Затвори',
+    close: 'Затвори',
   }
 }

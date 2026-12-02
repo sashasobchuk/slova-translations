@@ -499,7 +499,8 @@ export const ro: TranslationSchema = {
       off: 'Niciodată',
       auto: 'Auto',
       always: 'Întotdeauna',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Reia derularea după ${seconds} s`
   },
   protectedLayout: {
     profile: 'Acasă',
@@ -3756,5 +3757,13 @@ export const ro: TranslationSchema = {
   },
   subtitles: {
     noSubtitles: 'Fără subtitrări'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Derularea automată se reia în ${seconds} s`,
+    title: 'Reluarea derulării automate',
+    description: (seconds) => `După o derulare manuală, derularea automată se reia singură după ${seconds} secunde. Numărul de lângă butonul ⬍ arată cât timp a mai rămas. Atinge ⬍ pentru a relua imediat.`,
+    toggle: 'Reluare automată',
+    closeA11y: 'Închide',
+    close: 'Închide',
   }
 }

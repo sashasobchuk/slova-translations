@@ -506,7 +506,8 @@ export const ar: TranslationSchema = {
       off: 'أبدًا',
       auto: 'تلقائي',
       always: 'دائمًا',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `استئناف التمرير تلقائيًا بعد ${seconds} ث`
   },
   protectedLayout: {
     profile: 'الرئيسية',
@@ -3764,5 +3765,13 @@ export const ar: TranslationSchema = {
   },
   subtitles: {
     noSubtitles: 'لا توجد ترجمات'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `يستأنف التمرير التلقائي خلال ${seconds} ث`,
+    title: 'استئناف التمرير التلقائي',
+    description: (seconds) => `بعد التمرير اليدوي يستأنف التمرير التلقائي نفسه بعد ${seconds} ثانية. الرقم بجانب زر ⬍ يوضح الوقت المتبقي. اضغط ⬍ للاستئناف فورًا.`,
+    toggle: 'الاستئناف التلقائي',
+    closeA11y: 'إغلاق',
+    close: 'إغلاق',
   }
 }

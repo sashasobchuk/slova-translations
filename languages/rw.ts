@@ -498,7 +498,8 @@ export const rw: TranslationSchema = {
       off: 'Ntabwo',
       auto: 'Byikora',
       always: 'Buri gihe',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Komeza gusimbuka nyuma ya ${seconds} s`
   },
   protectedLayout: {
     profile: 'Iwacu',
@@ -3753,5 +3754,13 @@ export const rw: TranslationSchema = {
     sizeUnknown: 'Ingano yayo ntiramenyekana, bityo nta na porogaramu ifite.',
     percentReal: 'Ijanisha ni iry\'ukuri kandi rivugururwa buri masegonda 2.',
     showExplanationA11y: 'Garagaza ibisobanuro'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Gusimbuka mu buryo bwikora bizakomeza muri ${seconds} s`,
+    title: 'Gukomeza gusimbuka mu buryo bwikora',
+    description: (seconds) => `Nyuma yo gusimbuka ukoresheje intoki, gusimbuka mu buryo bwikora bizakomeza byonyine nyuma ya ${seconds} amasegonda. Umubare uri iruhande rw'akabuto ⬍ werekana igihe gisigaye. Kanda ⬍ ngo bikomeze ako kanya.`,
+    toggle: 'Gukomeza byikora',
+    closeA11y: 'Funga',
+    close: 'Funga',
   }
 }

@@ -498,7 +498,8 @@ export const ckb: TranslationSchema = {
       off: 'هەرگیز',
       auto: 'خۆکار',
       always: 'هەمیشە',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `هەڵکشان دوای ${seconds} چ خۆکارانە بەردەوام بکە`
   },
   protectedLayout: {
     profile: 'ماڵەوە',
@@ -3753,5 +3754,13 @@ export const ckb: TranslationSchema = {
     sizeUnknown: 'قەبارەکەی هێشتا نەزانراوە، بۆیە هیچ ڕێژەیەکی نییە.',
     percentReal: 'رێژەکە ڕاستەقینە و هەر دوو چرکەیەک نوێ دەبێتەوە.',
     showExplanationA11y: 'ڕوونکردنەوە نیشان بدە'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `هەڵکشانی خۆکار دوای ${seconds} چ بەردەوام دەبێت`,
+    title: 'دەستپێکردنەوەی هەڵکشانی خۆکار',
+    description: (seconds) => `دوای هەڵکشانی دەستی، هەڵکشانی خۆکار دوای ${seconds} چرکە خۆی بەردەوام دەبێت. ژمارەی تەنیشت دوگمەی ⬍ کاتی ماوە پیشان دەدات. بۆ بەردەوامبوونی یەکسەر ⬍ بپەستێنە.`,
+    toggle: 'دەستپێکردنەوەی خۆکار',
+    closeA11y: 'داخستن',
+    close: 'داخستن',
   }
 }

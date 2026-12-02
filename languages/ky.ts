@@ -498,7 +498,8 @@ export const ky: TranslationSchema = {
       off: 'Эч качан',
       auto: 'Авто',
       always: 'Дайыма',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Тегеретүүнү ${seconds} с кийин автоматтык улантуу`
   },
   protectedLayout: {
     profile: 'Үй',
@@ -3753,5 +3754,13 @@ export const ky: TranslationSchema = {
     sizeUnknown: 'Анын көлөмү азырынча белгисиз, ошондуктан пайыздык көрсөткүч жок.',
     percentReal: 'Проценттер реалдуу жана ар 2 секунд сайын жаңыланып турат.',
     showExplanationA11y: 'Түшүндүрмөсүн көрсөтүү'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Авто-тегеретүү ${seconds} с кийин улантылат`,
+    title: 'Авто-тегеретүүнү улантуу',
+    description: (seconds) => `Кол менен тегеретүүдөн кийин авто-тегеретүү ${seconds} секундадан соң өзү улантылат. ⬍ баскычынын жанындагы сан калган убакытты көрсөтөт. Дароо улантуу үчүн ⬍ баскычын бас.`,
+    toggle: 'Авто-улантуу',
+    closeA11y: 'Жабуу',
+    close: 'Жабуу',
   }
 }

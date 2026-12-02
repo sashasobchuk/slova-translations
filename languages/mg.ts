@@ -498,7 +498,8 @@ export const mg: TranslationSchema = {
       off: 'Tsy mba',
       auto: 'Automatika',
       always: 'Foana',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Tohizo ny scroll aorian'ny ${seconds} s`
   },
   protectedLayout: {
     profile: 'Any an-trano',
@@ -3753,5 +3754,13 @@ export const mg: TranslationSchema = {
     sizeUnknown: 'Tsy mbola fantatra ny habeny, ka tsy misy ny isan-jato.',
     percentReal: 'Ny isan-jato dia tena izy ary havaozina isaky ny 2 segondra.',
     showExplanationA11y: 'Asehoy ny fanazavana'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Hanohy ny scroll mandeha ho azy afaka ${seconds} s`,
+    title: 'Fanohizana ny scroll mandeha ho azy',
+    description: (seconds) => `Aorian'ny scroll tanana, ny scroll mandeha ho azy dia manohy irery aorian'ny ${seconds} segondra. Ny isa eo akaikin'ny bokotra ⬍ dia mampiseho ny fotoana sisa. Tsindrio ny ⬍ raha hanohy avy hatrany.`,
+    toggle: 'Fanohizana ho azy',
+    closeA11y: 'Akatony',
+    close: 'Akatony',
   }
 }

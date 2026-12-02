@@ -498,7 +498,8 @@ export const zu: TranslationSchema = {
       off: 'Ungalokothi',
       auto: 'Okuzenzakalelayo',
       always: 'Njalo',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Qhubeka nokuskrola ngemva kwe-${seconds} s`
   },
   protectedLayout: {
     profile: 'Ikhaya',
@@ -3753,5 +3754,13 @@ export const zu: TranslationSchema = {
     sizeUnknown: 'Ubukhulu abukaziwa okwamanje, ngakho ayikho iphesenti.',
     percentReal: 'Amaphesenti ayiqiniso futhi avuselelwa njalo ngemizuzwana emibili.',
     showExplanationA11y: 'Bonisa incazelo'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Ukuskrola okuzenzakalelayo kuzoqhubeka ngo-${seconds} s`,
+    title: 'Ukuqhubeka nokuskrola okuzenzakalelayo',
+    description: (seconds) => `Ngemva kokuskrola ngesandla, ukuskrola okuzenzakalelayo kuqhubeka kuphela ngemva kwemizuzwana engu-${seconds}. Inombolo eduze kwenkinobho ye-⬍ ibonisa isikhathi esisele. Thepha i-⬍ ukuqhubeka ngokushesha.`,
+    toggle: 'Ukuqhubeka okuzenzakalelayo',
+    closeA11y: 'Vala',
+    close: 'Vala',
   }
 }

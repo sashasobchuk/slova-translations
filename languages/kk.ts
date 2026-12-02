@@ -498,7 +498,8 @@ export const kk: TranslationSchema = {
       off: 'Ешқашан',
       auto: 'Авто',
       always: 'Әрқашан',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Айналдыруды ${seconds} с кейін автоматты жалғастыру`
   },
   protectedLayout: {
     profile: 'Басты бет',
@@ -3755,5 +3756,13 @@ export const kk: TranslationSchema = {
   },
   subtitles: {
     noSubtitles: 'Субтитрлер жоқ'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Автоайналдыру ${seconds} с кейін жалғасады`,
+    title: 'Автоайналдыруды жалғастыру',
+    description: (seconds) => `Қолмен айналдырғаннан кейін автоайналдыру ${seconds} секундтан соң өзі жалғасады. ⬍ түймесінің жанындағы сан қалған уақытты көрсетеді. Дереу жалғастыру үшін ⬍ түймесін бас.`,
+    toggle: 'Автожалғастыру',
+    closeA11y: 'Жабу',
+    close: 'Жабу',
   }
 }

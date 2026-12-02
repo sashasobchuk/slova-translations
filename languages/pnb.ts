@@ -499,7 +499,8 @@ export const pnb: TranslationSchema = {
       off: 'کدی نہیں',
       auto: 'آٹو',
       always: 'ہمیشہ',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `${seconds} سیکنڈ بعد سکرول آپے دوبارہ شروع کرو`
   },
   protectedLayout: {
     profile: 'گھر',
@@ -3756,5 +3757,13 @@ export const pnb: TranslationSchema = {
   },
   subtitles: {
     noSubtitles: 'کوئی سب ٹائٹل نہیں'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `آٹو سکرول ${seconds} سیکنڈ وچ دوبارہ شروع ہووے گا`,
+    title: 'آٹو سکرول دوبارہ شروع',
+    description: (seconds) => `ہتھ نال سکرول کرن پچھوں آٹو سکرول ${seconds} سیکنڈ بعد آپے دوبارہ شروع ہو جاندا اے۔ ⬍ بٹن دے کول نمبر بچیا ہویا ویلا دسدا اے۔ فوراً شروع کرن لئی ⬍ دبو۔`,
+    toggle: 'آٹو دوبارہ شروع',
+    closeA11y: 'بند کرو',
+    close: 'بند کرو',
   }
 }

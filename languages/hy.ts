@@ -498,7 +498,8 @@ export const hy: TranslationSchema = {
       off: 'Երբեք',
       auto: 'Ավտո',
       always: 'Միշտ',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Ոլորումը ավտոմատ վերսկսել ${seconds} վրկ հետո`
   },
   protectedLayout: {
     profile: 'Տուն',
@@ -3753,5 +3754,13 @@ export const hy: TranslationSchema = {
     sizeUnknown: 'Մեծությունը դեռ հայտնի չէ, ուստի տոկոսային ցուցանիշ չկա:',
     percentReal: 'Տոկոսը իրական է եւ թարմացվում է յուրաքանչյուր 2 վայրկյանում:',
     showExplanationA11y: 'Բացատրություն ցույց տալ'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Ավտոմատ ոլորումը կվերսկսվի ${seconds} վրկ հետո`,
+    title: 'Ավտոմատ ոլորման վերսկսում',
+    description: (seconds) => `Ձեռքով ոլորելուց հետո ավտոմատ ոլորումը ${seconds} վայրկյան անց ինքնուրույն վերսկսվում է։ ⬍ կոճակի կողքի թիվը ցույց է տալիս մնացած ժամանակը։ Հպիր ⬍՝ անմիջապես վերսկսելու համար։`,
+    toggle: 'Ավտոմատ վերսկսում',
+    closeA11y: 'Փակել',
+    close: 'Փակել',
   }
 }

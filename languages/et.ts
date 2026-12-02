@@ -498,7 +498,8 @@ export const et: TranslationSchema = {
       off: 'Mitte kunagi',
       auto: 'Automaatne',
       always: 'Alati',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Jätka kerimist ${seconds} s pärast`
   },
   protectedLayout: {
     profile: 'Avaleht',
@@ -3753,5 +3754,13 @@ export const et: TranslationSchema = {
     sizeUnknown: 'Suurus ei ole veel teada, seega ei ole protsendimäära.',
     percentReal: 'See protsent on reaalne ja uuendatakse iga kahe sekundi tagant.',
     showExplanationA11y: 'Selgitus'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Automaatne kerimine jätkub ${seconds} s pärast`,
+    title: 'Automaatse kerimise jätkamine',
+    description: (seconds) => `Pärast käsitsi kerimist jätkub automaatne kerimine ise ${seconds} sekundi pärast. Nupu ⬍ kõrval olev number näitab, kui palju aega on jäänud. Puuduta ⬍, et kohe jätkata.`,
+    toggle: 'Automaatne jätkamine',
+    closeA11y: 'Sulge',
+    close: 'Sulge',
   }
 }

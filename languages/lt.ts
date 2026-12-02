@@ -498,7 +498,8 @@ export const lt: TranslationSchema = {
       off: 'Niekada',
       auto: 'Auto',
       always: 'Visada',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Atnaujinti slinkimą po ${seconds} s`
   },
   protectedLayout: {
     profile: 'Pradžia',
@@ -3753,5 +3754,13 @@ export const lt: TranslationSchema = {
     sizeUnknown: 'Jų dydis dar nežinomas, todėl procentinio skaičiaus nėra.',
     percentReal: 'Procentas yra tikras ir atnaujinamas kas 2 sekundes.',
     showExplanationA11y: 'Parodyti paaiškinimą'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Automatinis slinkimas atsinaujins po ${seconds} s`,
+    title: 'Automatinio slinkimo atnaujinimas',
+    description: (seconds) => `Po rankinio slinkimo automatinis slinkimas pats atsinaujina po ${seconds} sekundžių. Skaičius šalia mygtuko ⬍ rodo likusį laiką. Palieskite ⬍, kad atnaujintumėte iškart.`,
+    toggle: 'Automatinis atnaujinimas',
+    closeA11y: 'Uždaryti',
+    close: 'Uždaryti',
   }
 }

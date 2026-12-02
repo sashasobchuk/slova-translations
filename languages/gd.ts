@@ -498,7 +498,8 @@ export const gd: TranslationSchema = {
       off: 'Gu bràth',
       auto: 'Fèin-obrachail',
       always: 'An-còmhnaidh',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Tòisich an sgroladh às ùr an ceann ${seconds} diog`
   },
   protectedLayout: {
     profile: 'Dachaigh',
@@ -3753,5 +3754,13 @@ export const gd: TranslationSchema = {
     sizeUnknown: 'Chan eil an meud aithnichte fhathast, agus mar sin chan eil àireamh sa cheud ann.',
     percentReal: 'Tha an àireamh sa cheud fìor agus bidh e ag ùrachadh gach 2 diogan.',
     showExplanationA11y: 'Sealltainn mìneachadh'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Tòisichidh an fèin-sgroladh a-rithist ann an ${seconds} s`,
+    title: 'Tòiseachadh an fhèin-sgrolaidh a-rithist',
+    description: (seconds) => `Às dèidh sgrolaidh le làimh, tòisichidh an fèin-sgroladh às ùr leis fhèin an ceann ${seconds} diog. Tha an àireamh ri taobh a’ phutan ⬍ a’ sealltainn dè an ùine a tha air fhàgail. Thoir tap air ⬍ gus tòiseachadh sa bhad.`,
+    toggle: 'Fèin-thòiseachadh',
+    closeA11y: 'Dùin',
+    close: 'Dùin',
   }
 }

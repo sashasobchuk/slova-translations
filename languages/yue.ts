@@ -498,7 +498,8 @@ export const yue: TranslationSchema = {
       off: '從不',
       auto: '自動',
       always: '永遠',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `${seconds} 秒後自動繼續捲動`
   },
   protectedLayout: {
     profile: '返屋企',
@@ -3753,5 +3754,13 @@ export const yue: TranslationSchema = {
     sizeUnknown: '規模仲未知,所以冇百分比',
     percentReal: '呢個數字係真嘅 而且每兩秒就會更新一次',
     showExplanationA11y: '顯示解釋'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `自動捲動會喺 ${seconds} 秒後繼續`,
+    title: '繼續自動捲動',
+    description: (seconds) => `手動捲動之後，自動捲動會喺 ${seconds} 秒後自己繼續。⬍ 掣旁邊嘅數字顯示剩返幾耐。㩒 ⬍ 就可以即刻繼續。`,
+    toggle: '自動繼續',
+    closeA11y: '閂',
+    close: '閂',
   }
 }

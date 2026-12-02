@@ -498,7 +498,8 @@ export const pa: TranslationSchema = {
       off: 'ਕਦੇ ਨਹੀਂ',
       auto: 'ਆਟੋ',
       always: 'ਹਮੇਸ਼ਾ',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `${seconds} ਸਕਿੰਟ ਬਾਅਦ ਸਕ੍ਰੋਲ ਆਪਣੇ ਆਪ ਮੁੜ ਸ਼ੁਰੂ ਕਰੋ`
   },
   protectedLayout: {
     profile: 'ਘਰ',
@@ -3753,5 +3754,13 @@ export const pa: TranslationSchema = {
     sizeUnknown: 'ਇਸ ਦਾ ਆਕਾਰ ਅਜੇ ਤੱਕ ਪਤਾ ਨਹੀਂ ਹੈ, ਇਸ ਲਈ ਕੋਈ ਪ੍ਰਤੀਸ਼ਤਤਾ ਨਹੀਂ ਹੈ।',
     percentReal: 'ਪ੍ਰਤੀਸ਼ਤ ਅਸਲ ਹੈ ਅਤੇ ਹਰ 2 ਸਕਿੰਟਾਂ ਵਿੱਚ ਅਪਡੇਟ ਹੁੰਦਾ ਹੈ।',
     showExplanationA11y: 'ਵੇਰਵਾ ਦਿਖਾਓ'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `ਆਟੋ-ਸਕ੍ਰੋਲ ${seconds} ਸਕਿੰਟ ਵਿੱਚ ਮੁੜ ਸ਼ੁਰੂ ਹੋਵੇਗਾ`,
+    title: 'ਆਟੋ-ਸਕ੍ਰੋਲ ਮੁੜ ਸ਼ੁਰੂ',
+    description: (seconds) => `ਹੱਥੀਂ ਸਕ੍ਰੋਲ ਕਰਨ ਤੋਂ ਬਾਅਦ ${seconds} ਸਕਿੰਟ ਮਗਰੋਂ ਆਟੋ-ਸਕ੍ਰੋਲ ਆਪਣੇ ਆਪ ਮੁੜ ਸ਼ੁਰੂ ਹੋ ਜਾਂਦਾ ਹੈ। ⬍ ਬਟਨ ਕੋਲ ਦਾ ਨੰਬਰ ਬਾਕੀ ਸਮਾਂ ਦਿਖਾਉਂਦਾ ਹੈ। ਤੁਰੰਤ ਸ਼ੁਰੂ ਕਰਨ ਲਈ ⬍ ਟੈਪ ਕਰੋ।`,
+    toggle: 'ਆਟੋ ਮੁੜ ਸ਼ੁਰੂ',
+    closeA11y: 'ਬੰਦ ਕਰੋ',
+    close: 'ਬੰਦ ਕਰੋ',
   }
 }

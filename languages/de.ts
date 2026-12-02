@@ -501,7 +501,8 @@ export const de: TranslationSchema = {
       off: 'Nie',
       auto: 'Auto',
       always: 'Immer',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Scrollen nach ${seconds} s automatisch fortsetzen`
   },
 
   protectedLayout: {
@@ -3761,5 +3762,13 @@ export const de: TranslationSchema = {
   },
   subtitles: {
     noSubtitles: 'Keine Untertitel'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Automatisches Scrollen wird in ${seconds} s fortgesetzt`,
+    title: 'Automatisches Scrollen fortsetzen',
+    description: (seconds) => `Nach manuellem Scrollen wird das automatische Scrollen nach ${seconds} Sekunden von selbst fortgesetzt. Die Zahl neben der ⬍-Taste zeigt die verbleibende Zeit. Tippe auf ⬍, um sofort fortzufahren.`,
+    toggle: 'Automatisch fortsetzen',
+    closeA11y: 'Schließen',
+    close: 'Schließen',
   }
 }

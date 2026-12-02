@@ -498,7 +498,8 @@ export const gl: TranslationSchema = {
       off: 'Nunca',
       auto: 'Auto',
       always: 'Sempre',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Retomar o desprazamento tras ${seconds} s`
   },
   protectedLayout: {
     profile: 'Casa',
@@ -3753,5 +3754,13 @@ export const gl: TranslationSchema = {
     sizeUnknown: 'O tamaño aínda non se coñece, polo que non hai porcentaxe.',
     percentReal: 'A porcentaxe é real e actualízase cada 2 segundos.',
     showExplanationA11y: 'Mostrar explicación'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `O desprazamento automático retómase en ${seconds} s`,
+    title: 'Retomar desprazamento automático',
+    description: (seconds) => `Despois dun desprazamento manual, o desprazamento automático retómase só aos ${seconds} segundos. O número xunto ao botón ⬍ mostra canto tempo queda. Toca ⬍ para retomalo de inmediato.`,
+    toggle: 'Retoma automática',
+    closeA11y: 'Pechar',
+    close: 'Pechar',
   }
 }

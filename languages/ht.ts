@@ -498,7 +498,8 @@ export const ht: TranslationSchema = {
       off: 'Jamè',
       auto: 'Otomatik',
       always: 'Toujou',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Rekòmanse defilman an apre ${seconds} s`
   },
   protectedLayout: {
     profile: 'Kay',
@@ -3753,5 +3754,13 @@ export const ht: TranslationSchema = {
     sizeUnknown: 'Gwosè a pa konnen ankò, se konsa pa gen okenn pousantaj.',
     percentReal: 'Pousantaj la se reyèl ak mete ajou chak 2 segonn.',
     showExplanationA11y: 'Montre eksplikasyon'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Defilman otomatik la ap rekòmanse nan ${seconds} s`,
+    title: 'Rekòmanse defilman otomatik',
+    description: (seconds) => `Apre yon defilman manyèl, defilman otomatik la rekòmanse poukont li apre ${seconds} segonn. Nimewo ki bò bouton ⬍ a montre konbyen tan ki rete. Tape ⬍ pou rekòmanse touswit.`,
+    toggle: 'Rekòmansman otomatik',
+    closeA11y: 'Fèmen',
+    close: 'Fèmen',
   }
 }

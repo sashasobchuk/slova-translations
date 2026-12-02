@@ -502,7 +502,8 @@ export const ru: TranslationSchema = {
       off: 'Никогда',
       auto: 'Авто',
       always: 'Всегда',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Автовозврат прокрутки через ${seconds} с`
   },
 
   protectedLayout: {
@@ -3762,5 +3763,13 @@ export const ru: TranslationSchema = {
   },
   subtitles: {
     noSubtitles: 'Нет субтитров'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Автопрокрутка возобновится через ${seconds} с`,
+    title: 'Автовозврат прокрутки',
+    description: (seconds) => `После ручной прокрутки автопрокрутка возобновляется сама через ${seconds} секунд. Число рядом с кнопкой ⬍ показывает, сколько осталось. Нажми ⬍, чтобы вернуть сразу.`,
+    toggle: 'Автовозврат',
+    closeA11y: 'Закрыть',
+    close: 'Закрыть',
   }
 }

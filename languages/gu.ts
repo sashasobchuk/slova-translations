@@ -498,7 +498,8 @@ export const gu: TranslationSchema = {
       off: 'ક્યારેય નહીં',
       auto: 'ઑટો',
       always: 'હંમેશા',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `${seconds} સેકન્ડ પછી સ્ક્રોલ આપોઆપ ફરી શરૂ કરો`
   },
   protectedLayout: {
     profile: 'ઘર',
@@ -3753,5 +3754,13 @@ export const gu: TranslationSchema = {
     sizeUnknown: 'કદ હજુ સુધી જાણીતું નથી, તેથી કોઈ ટકાવારી નથી.',
     percentReal: 'ટકાવારી વાસ્તવિક છે અને દર 2 સેકંડમાં અપડેટ થાય છે.',
     showExplanationA11y: 'સમજૂતી બતાવો'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `ઓટો-સ્ક્રોલ ${seconds} સેકન્ડમાં ફરી શરૂ થશે`,
+    title: 'ઓટો-સ્ક્રોલ ફરી શરૂ',
+    description: (seconds) => `મેન્યુઅલ સ્ક્રોલ પછી ${seconds} સેકન્ડ બાદ ઓટો-સ્ક્રોલ જાતે ફરી શરૂ થાય છે. ⬍ બટન પાસેનો અંક બાકી રહેલો સમય બતાવે છે. તરત ફરી શરૂ કરવા ⬍ ટેપ કરો.`,
+    toggle: 'ઓટો ફરી શરૂ',
+    closeA11y: 'બંધ કરો',
+    close: 'બંધ કરો',
   }
 }

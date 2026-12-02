@@ -498,7 +498,8 @@ export const ti: TranslationSchema = {
       off: 'ፈጺሙ',
       auto: 'ኣውቶ',
       always: 'ሽዑ ሽዑ',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `ምሽርሻር ድሕሪ ${seconds} ሰ ባዕሉ ቀጽል`
   },
   protectedLayout: {
     profile: 'ገዛ',
@@ -3753,5 +3754,13 @@ export const ti: TranslationSchema = {
     sizeUnknown: 'እቲ ዓቐን ገና ኣይተፈልጠን፡ ስለዚ ፐርሰንት የለን።',
     percentReal: 'እቲ ሚእታዊት ሓቀኛን ኣብ ነፍሲ ወከፍ 2 ካልኢታት ዝሕደስን እዩ።',
     showExplanationA11y: 'መግለጺ ምርኣይ'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `ባዕላዊ ምሽርሻር ኣብ ${seconds} ሰ ይቕጽል`,
+    title: 'ባዕላዊ ምሽርሻር ምቕጻል',
+    description: (seconds) => `ብኢድ ድሕሪ ምሽርሻር፡ ባዕላዊ ምሽርሻር ድሕሪ ${seconds} ሰከንድ ባዕሉ ይቕጽል። ጥቓ ናይ ⬍ ቁልፊ ዘሎ ቁጽሪ ዝተረፈ ግዜ የርኢ። ብቕልጡፍ ንምቕጻል ⬍ ተንከፍ።`,
+    toggle: 'ባዕላዊ ምቕጻል',
+    closeA11y: 'ዕጸው',
+    close: 'ዕጸው',
   }
 }

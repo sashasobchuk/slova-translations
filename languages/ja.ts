@@ -502,7 +502,8 @@ export const ja: TranslationSchema = {
       off: 'しない',
       auto: '自動',
       always: '常に',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `${seconds}秒後にスクロールを自動再開`
   },
 
   protectedLayout: {
@@ -3763,5 +3764,13 @@ export const ja: TranslationSchema = {
   },
   subtitles: {
     noSubtitles: '字幕がありません'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `${seconds}秒後に自動スクロールを再開します`,
+    title: '自動スクロールの再開',
+    description: (seconds) => `手動でスクロールすると、${seconds}秒後に自動スクロールが自動的に再開します。⬍ボタンの横の数字は残り時間です。すぐに再開するには⬍をタップしてください。`,
+    toggle: '自動再開',
+    closeA11y: '閉じる',
+    close: '閉じる',
   }
 }

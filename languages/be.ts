@@ -498,7 +498,8 @@ export const be: TranslationSchema = {
       off: 'Ніколі',
       auto: 'Аўто',
       always: 'Заўсёды',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Аўтааднаўленне пракруткі праз ${seconds} с`
   },
   protectedLayout: {
     profile: 'Дом',
@@ -3753,5 +3754,13 @@ export const be: TranslationSchema = {
     sizeUnknown: 'Памер пакуль не вядомы, таму працэнтаў няма.',
     percentReal: 'Працэнт рэальны і абнаўляецца кожныя 2 секунды.',
     showExplanationA11y: 'Паказаць тлумачэнне'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Аўтапракрутка адновіцца праз ${seconds} с`,
+    title: 'Аўтааднаўленне пракруткі',
+    description: (seconds) => `Пасля ручной пракруткі аўтапракрутка вяртаецца сама праз ${seconds} секунд. Лічба каля кнопкі ⬍ паказвае, колькі засталося. Націсні ⬍, каб вярнуць адразу.`,
+    toggle: 'Аўтааднаўленне',
+    closeA11y: 'Закрыць',
+    close: 'Закрыць',
   }
 }

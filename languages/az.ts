@@ -498,7 +498,8 @@ export const az: TranslationSchema = {
       off: 'Heç vaxt',
       auto: 'Avto',
       always: 'Həmişə',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Sürüşdürməni ${seconds} san sonra avtomatik bərpa et`
   },
   protectedLayout: {
     profile: 'Ev',
@@ -3753,5 +3754,13 @@ export const az: TranslationSchema = {
     sizeUnknown: 'Ölçüsü hələ məlum deyil, buna görə heç bir faiz yoxdur.',
     percentReal: 'Faiz həqiqi və hər 2 saniyədə yenilənir.',
     showExplanationA11y: 'Açıqlama göstər'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Avtomatik sürüşdürmə ${seconds} san sonra davam edəcək`,
+    title: 'Avtomatik sürüşdürmənin bərpası',
+    description: (seconds) => `Əllə sürüşdürdükdən sonra avtomatik sürüşdürmə ${seconds} saniyə sonra özü davam edir. ⬍ düyməsinin yanındakı rəqəm qalan vaxtı göstərir. Dərhal davam etmək üçün ⬍ düyməsinə toxun.`,
+    toggle: 'Avtomatik bərpa',
+    closeA11y: 'Bağla',
+    close: 'Bağla',
   }
 }

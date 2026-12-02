@@ -498,7 +498,8 @@ export const sm: TranslationSchema = {
       off: 'Leai lava',
       auto: 'Otometi',
       always: 'Pea lava',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Toe faaauau le scroll pe a mavae le ${seconds} sec`
   },
   protectedLayout: {
     profile: 'Aiga',
@@ -3753,5 +3754,13 @@ export const sm: TranslationSchema = {
     sizeUnknown: 'E lē o iloa le telē, o lea e lē o iai se pasene.',
     percentReal: 'O le pasene e moni ma e faafou i le 2 sekone.',
     showExplanationA11y: 'Faaali faamatalaga'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `O le a toe faaauau le scroll otometi i le ${seconds} sec`,
+    title: 'Toe faaauau le scroll otometi',
+    description: (seconds) => `A mae'a le scroll lima, e toe faaauau lava e le scroll otometi pe a mavae le ${seconds} sekone. O le numera i tafatafa o le ⬍ faamau e faaalia ai le taimi o totoe. Oomi le ⬍ e toe faaauau i le taimi lava lea.`,
+    toggle: 'Toe faaauau otometi',
+    closeA11y: 'Tapuni',
+    close: 'Tapuni',
   }
 }

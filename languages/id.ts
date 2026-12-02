@@ -498,7 +498,8 @@ export const id: TranslationSchema = {
       off: 'Tidak pernah',
       auto: 'Otomatis',
       always: 'Selalu',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Lanjutkan gulir setelah ${seconds} dtk`
   },
   protectedLayout: {
     profile: 'Beranda',
@@ -3753,5 +3754,13 @@ export const id: TranslationSchema = {
     sizeUnknown: 'Ukuran belum diketahui, jadi tidak ada persentase.',
     percentReal: 'Persentase ini nyata dan diperbarui setiap 2 detik.',
     showExplanationA11y: 'Tampilkan penjelasan'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Gulir otomatis dilanjutkan dalam ${seconds} dtk`,
+    title: 'Lanjutkan gulir otomatis',
+    description: (seconds) => `Setelah menggulir manual, gulir otomatis dilanjutkan sendiri setelah ${seconds} detik. Angka di samping tombol ⬍ menunjukkan sisa waktu. Ketuk ⬍ untuk melanjutkan sekarang juga.`,
+    toggle: 'Lanjut otomatis',
+    closeA11y: 'Tutup',
+    close: 'Tutup',
   }
 }

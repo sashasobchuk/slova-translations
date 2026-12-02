@@ -498,7 +498,8 @@ export const ny: TranslationSchema = {
       off: 'Ayi',
       auto: 'Zokha',
       always: 'Nthawi zonse',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Pitirizani kuyendetsa pakadutsa ${seconds} s`
   },
   protectedLayout: {
     profile: 'Kunyumba',
@@ -3753,5 +3754,13 @@ export const ny: TranslationSchema = {
     sizeUnknown: 'Kukula kwake sikudziŵikabe, chotero palibe peresenti.',
     percentReal: 'Maperesentiwo ndi enieni ndipo amasintha masekondi aŵiri alionse.',
     showExplanationA11y: 'Onetsani mafotokozedwe'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Kuyendetsa kokha kudzapitirira mu ${seconds} s`,
+    title: 'Kupitiriza kuyendetsa kokha',
+    description: (seconds) => `Mukayendetsa ndi dzanja, kuyendetsa kokha kumapitirira kokha pakadutsa masekondi ${seconds}. Nambala yoyandikira batani la ⬍ imasonyeza nthawi yotsala. Dinani ⬍ kuti mupitirize nthawi yomweyo.`,
+    toggle: 'Kupitiriza kokha',
+    closeA11y: 'Tsekani',
+    close: 'Tsekani',
   }
 }

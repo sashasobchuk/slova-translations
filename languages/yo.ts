@@ -499,7 +499,8 @@ export const yo: TranslationSchema = {
       off: 'Rárá',
       auto: 'Aládàáṣiṣẹ́',
       always: 'Nígbà gbogbo',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Tẹ̀síwájú yíyí lẹ́yìn ${seconds} àá`
   },
   protectedLayout: {
     profile: 'Ilé',
@@ -3757,5 +3758,13 @@ export const yo: TranslationSchema = {
   },
   subtitles: {
     noSubtitles: 'Kò sí àkọlé'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Yíyí aládàáṣe yóò tẹ̀síwájú ní ${seconds} àá`,
+    title: 'Títẹ̀síwájú yíyí aládàáṣe',
+    description: (seconds) => `Lẹ́yìn yíyí pẹ̀lú ọwọ́, yíyí aládàáṣe yóò tẹ̀síwájú fúnrarẹ̀ lẹ́yìn ìṣẹ́jú-àáyá ${seconds}. Nọ́mbà tó wà lẹ́gbẹ̀ẹ́ bọ́tìnì ⬍ ń fi àkókò tó kù hàn. Tẹ ⬍ láti tẹ̀síwájú lójúkan náà.`,
+    toggle: 'Títẹ̀síwájú aládàáṣe',
+    closeA11y: 'Padé',
+    close: 'Padé',
   }
 }

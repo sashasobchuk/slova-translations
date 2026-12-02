@@ -498,7 +498,8 @@ export const lv: TranslationSchema = {
       off: 'Nekad',
       auto: 'Auto',
       always: 'Vienmēr',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Atsākt ritināšanu pēc ${seconds} s`
   },
   protectedLayout: {
     profile: 'Mājoklis',
@@ -3753,5 +3754,13 @@ export const lv: TranslationSchema = {
     sizeUnknown: 'Izmērs vēl nav zināms, tāpēc nav procentu.',
     percentReal: 'Procents ir reāls un tiek atjaunināts ik pēc 2 sekundēm.',
     showExplanationA11y: 'Paskaidrojums'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Automātiskā ritināšana atsāksies pēc ${seconds} s`,
+    title: 'Automātiskās ritināšanas atsākšana',
+    description: (seconds) => `Pēc manuālas ritināšanas automātiskā ritināšana pati atsāksies pēc ${seconds} sekundēm. Skaitlis blakus pogai ⬍ rāda atlikušo laiku. Pieskaries ⬍, lai atsāktu uzreiz.`,
+    toggle: 'Automātiska atsākšana',
+    closeA11y: 'Aizvērt',
+    close: 'Aizvērt',
   }
 }

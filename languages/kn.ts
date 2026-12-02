@@ -498,7 +498,8 @@ export const kn: TranslationSchema = {
       off: 'ಎಂದಿಗೂ ಇಲ್ಲ',
       auto: 'ಸ್ವಯಂ',
       always: 'ಯಾವಾಗಲೂ',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `${seconds} ಸೆಕೆಂಡ್ ನಂತರ ಸ್ಕ್ರಾಲ್ ಸ್ವಯಂ ಮುಂದುವರಿಸಿ`
   },
   protectedLayout: {
     profile: 'ಮನೆ',
@@ -3753,5 +3754,13 @@ export const kn: TranslationSchema = {
     sizeUnknown: 'ಗಾತ್ರ ಇನ್ನೂ ತಿಳಿದಿಲ್ಲ, ಆದ್ದರಿಂದ ಯಾವುದೇ ಶೇಕಡಾವಾರು ಇಲ್ಲ.',
     percentReal: 'ಶೇಕಡಾವಾರು ನೈಜವಾಗಿದೆ ಮತ್ತು ಪ್ರತಿ 2 ಸೆಕೆಂಡುಗಳಲ್ಲಿ ನವೀಕರಿಸುತ್ತದೆ.',
     showExplanationA11y: 'ವಿವರಣೆಯನ್ನು ತೋರಿಸು'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `ಸ್ವಯಂ-ಸ್ಕ್ರಾಲ್ ${seconds} ಸೆಕೆಂಡ್‌ನಲ್ಲಿ ಮುಂದುವರಿಯುತ್ತದೆ`,
+    title: 'ಸ್ವಯಂ-ಸ್ಕ್ರಾಲ್ ಮುಂದುವರಿಕೆ',
+    description: (seconds) => `ಕೈಯಾರೆ ಸ್ಕ್ರಾಲ್ ಮಾಡಿದ ನಂತರ ${seconds} ಸೆಕೆಂಡ್‌ಗಳ ಬಳಿಕ ಸ್ವಯಂ-ಸ್ಕ್ರಾಲ್ ತಾನಾಗಿಯೇ ಮುಂದುವರಿಯುತ್ತದೆ. ⬍ ಬಟನ್ ಪಕ್ಕದ ಸಂಖ್ಯೆ ಉಳಿದ ಸಮಯವನ್ನು ತೋರಿಸುತ್ತದೆ. ತಕ್ಷಣ ಮುಂದುವರಿಸಲು ⬍ ಟ್ಯಾಪ್ ಮಾಡಿ.`,
+    toggle: 'ಸ್ವಯಂ ಮುಂದುವರಿಕೆ',
+    closeA11y: 'ಮುಚ್ಚಿ',
+    close: 'ಮುಚ್ಚಿ',
   }
 }

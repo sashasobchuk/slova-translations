@@ -498,7 +498,8 @@ export const sk: TranslationSchema = {
       off: 'Nikdy',
       auto: 'Auto',
       always: 'Vždy',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Obnoviť posúvanie po ${seconds} s`
   },
   protectedLayout: {
     profile: 'Domov',
@@ -3751,5 +3752,13 @@ export const sk: TranslationSchema = {
     sizeUnknown: 'Veľkosť ešte nie je známa, takže nie je žiadne percento.',
     percentReal: 'Percento je reálne a aktualizuje sa každých 2 sekundy.',
     showExplanationA11y: 'Zobraziť vysvetlenie'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Automatické posúvanie sa obnoví o ${seconds} s`,
+    title: 'Obnovenie automatického posúvania',
+    description: (seconds) => `Po ručnom posunutí sa automatické posúvanie samo obnoví po ${seconds} sekundách. Číslo vedľa tlačidla ⬍ ukazuje, koľko času zostáva. Ťuknutím na ⬍ ho obnovíš hneď.`,
+    toggle: 'Automatické obnovenie',
+    closeA11y: 'Zavrieť',
+    close: 'Zavrieť',
   }
 }

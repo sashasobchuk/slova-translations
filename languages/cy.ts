@@ -498,7 +498,8 @@ export const cy: TranslationSchema = {
       off: 'Byth',
       auto: 'Awto',
       always: 'Bob amser',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Ailddechrau sgrolio ar ôl ${seconds} eiliad`
   },
   protectedLayout: {
     profile: 'Cartref',
@@ -3753,5 +3754,13 @@ export const cy: TranslationSchema = {
     sizeUnknown: 'Nid yw\'r maint yn hysbys eto, felly nid oes unrhyw ganran.',
     percentReal: 'Mae\'r canran yn wir ac yn cael ei ddiweddaru bob 2 eiliad.',
     showExplanationA11y: 'Dangos esboniad'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Bydd sgrolio awtomatig yn ailddechrau ymhen ${seconds} eiliad`,
+    title: 'Ailddechrau sgrolio awtomatig',
+    description: (seconds) => `Ar ôl sgrolio â llaw, mae sgrolio awtomatig yn ailddechrau ar ei ben ei hun ar ôl ${seconds} eiliad. Mae'r rhif wrth ymyl y botwm ⬍ yn dangos faint o amser sydd ar ôl. Tapia ⬍ i ailddechrau ar unwaith.`,
+    toggle: 'Ailddechrau awtomatig',
+    closeA11y: 'Cau',
+    close: 'Cau',
   }
 }

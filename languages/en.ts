@@ -509,7 +509,8 @@ export const en: TranslationSchema = {
       off: 'Never',
       auto: 'Auto',
       always: 'Always',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Auto-resume scroll after ${seconds} s`
   },
   protectedLayout: {
     profile: 'Home',
@@ -3764,5 +3765,13 @@ export const en: TranslationSchema = {
     sizeUnknown: 'The size is not known yet, so there is no percentage.',
     percentReal: 'The percentage is real and updates every 2 seconds.',
     showExplanationA11y: 'Show explanation'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Auto-scroll resumes in ${seconds} s`,
+    title: 'Auto-scroll resume',
+    description: (seconds) => `After manual scrolling, auto-scroll resumes by itself after ${seconds} seconds. The number next to the ⬍ button shows how much time is left. Tap ⬍ to resume right away.`,
+    toggle: 'Auto-resume',
+    closeA11y: 'Close',
+    close: 'Close',
   }
 }

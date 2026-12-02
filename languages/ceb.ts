@@ -498,7 +498,8 @@ export const ceb: TranslationSchema = {
       off: 'Dili gyud',
       auto: 'Awtomatiko',
       always: 'Kanunay',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Ipadayon ang scroll human sa ${seconds} s`
   },
   protectedLayout: {
     profile: 'Balay',
@@ -3753,5 +3754,13 @@ export const ceb: TranslationSchema = {
     sizeUnknown: 'Ang gidak-on wala pa mailhi, busa walay porsyento.',
     percentReal: 'Ang porsyento tinuod ug gi-update matag duha ka segundo.',
     showExplanationA11y: 'Ipakita ang pagpatin-aw'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Ang auto-scroll mopadayon sa ${seconds} s`,
+    title: 'Pagpadayon sa auto-scroll',
+    description: (seconds) => `Human sa manwal nga pag-scroll, ang auto-scroll mopadayon sa iyang kaugalingon human sa ${seconds} segundo. Ang numero tapad sa ⬍ nga button nagpakita kon pila na lang ang nahabilin. I-tap ang ⬍ aron mopadayon dayon.`,
+    toggle: 'Auto-padayon',
+    closeA11y: 'Isira',
+    close: 'Isira',
   }
 }

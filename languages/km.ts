@@ -498,7 +498,8 @@ export const km: TranslationSchema = {
       off: 'មិនដែល',
       auto: 'ស្វ័យប្រវត្តិ',
       always: 'ជានិច្ច',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `បន្តការរំកិលដោយស្វ័យប្រវត្តិក្រោយ ${seconds} វិ`
   },
   protectedLayout: {
     profile: 'ផ្ទះ',
@@ -3753,5 +3754,13 @@ export const km: TranslationSchema = {
     sizeUnknown: 'ទំហំមិនត្រូវបានគេស្គាល់នៅឡើយទេ ដូច្នេះគ្មានភាគរយទេ។',
     percentReal: 'ភាគរយនេះពិតជាពិត និងកែប្រែរាល់ 2 វិនាទីម្តង។',
     showExplanationA11y: 'បង្ហាញការពន្យល់'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `ការរំកិលស្វ័យប្រវត្តិនឹងបន្តក្នុងរយៈពេល ${seconds} វិ`,
+    title: 'បន្តការរំកិលស្វ័យប្រវត្តិ',
+    description: (seconds) => `បន្ទាប់ពីរំកិលដោយដៃ ការរំកិលស្វ័យប្រវត្តិនឹងបន្តដោយខ្លួនឯងក្រោយ ${seconds} វិនាទី។ លេខនៅក្បែរប៊ូតុង ⬍ បង្ហាញពេលវេលាដែលនៅសល់។ ចុច ⬍ ដើម្បីបន្តភ្លាមៗ។`,
+    toggle: 'បន្តដោយស្វ័យប្រវត្តិ',
+    closeA11y: 'បិទ',
+    close: 'បិទ',
   }
 }

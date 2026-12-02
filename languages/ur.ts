@@ -498,7 +498,8 @@ export const ur: TranslationSchema = {
       off: 'کبھی نہیں',
       auto: 'خودکار',
       always: 'ہمیشہ',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `${seconds} سیکنڈ بعد اسکرول خود بخود دوبارہ شروع کریں`
   },
   protectedLayout: {
     profile: 'ہوم',
@@ -3753,5 +3754,13 @@ export const ur: TranslationSchema = {
     sizeUnknown: 'سائز ابھی تک معلوم نہیں ہے، لہذا کوئی فیصد نہیں ہے.',
     percentReal: 'فی صد حقیقی ہے اور ہر 2 سیکنڈ کو اپ ڈیٹ کرتا ہے.',
     showExplanationA11y: 'وضاحت دکھائیں'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `آٹو اسکرول ${seconds} سیکنڈ میں دوبارہ شروع ہوگا`,
+    title: 'آٹو اسکرول دوبارہ شروع',
+    description: (seconds) => `دستی اسکرول کے بعد آٹو اسکرول ${seconds} سیکنڈ بعد خود بخود دوبارہ شروع ہو جاتا ہے۔ ⬍ بٹن کے ساتھ والا نمبر باقی وقت دکھاتا ہے۔ فوراً شروع کرنے کے لیے ⬍ کو ٹیپ کریں۔`,
+    toggle: 'آٹو دوبارہ شروع',
+    closeA11y: 'بند کریں',
+    close: 'بند کریں',
   }
 }

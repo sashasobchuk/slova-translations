@@ -498,7 +498,8 @@ export const or: TranslationSchema = {
       off: 'କେବେ ନୁହେଁ',
       auto: 'ସ୍ୱୟଂଚାଳିତ',
       always: 'ସର୍ବଦା',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `${seconds} ସେକେଣ୍ଡ ପରେ ସ୍କ୍ରୋଲ୍ ସ୍ୱୟଂ ପୁଣି ଆରମ୍ଭ କରନ୍ତୁ`
   },
   protectedLayout: {
     profile: 'ଘର',
@@ -3753,5 +3754,13 @@ export const or: TranslationSchema = {
     sizeUnknown: 'ଏହାର ଆକାର ଏପର୍ଯ୍ୟନ୍ତ ଜଣା ପଡିନାହିଁ, ତେଣୁ କୌଣସି ପ୍ରତିଶତ ନାହିଁ ।',
     percentReal: 'ଏହି ଶତକଡା ବାସ୍ତବ ଅଟେ ଏବଂ ପ୍ରତି ୨ ସେକେଣ୍ଡରେ ଅପଡେଟ ହୋଇଥାଏ ।',
     showExplanationA11y: 'ବିବରଣୀ ଦର୍ଶାନ୍ତୁ'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `ଅଟୋ-ସ୍କ୍ରୋଲ୍ ${seconds} ସେକେଣ୍ଡରେ ପୁଣି ଆରମ୍ଭ ହେବ`,
+    title: 'ଅଟୋ-ସ୍କ୍ରୋଲ୍ ପୁନଃ ଆରମ୍ଭ',
+    description: (seconds) => `ମାନୁଆଲ୍ ସ୍କ୍ରୋଲ୍ ପରେ ${seconds} ସେକେଣ୍ଡ ପରେ ଅଟୋ-ସ୍କ୍ରୋଲ୍ ନିଜେ ପୁଣି ଆରମ୍ଭ ହୁଏ। ⬍ ବଟନ୍ ପାଖରେ ଥିବା ସଂଖ୍ୟା ବାକି ସମୟ ଦେଖାଏ। ତୁରନ୍ତ ଆରମ୍ଭ କରିବାକୁ ⬍ ଟ୍ୟାପ୍ କରନ୍ତୁ।`,
+    toggle: 'ଅଟୋ ପୁନଃ ଆରମ୍ଭ',
+    closeA11y: 'ବନ୍ଦ କରନ୍ତୁ',
+    close: 'ବନ୍ଦ କରନ୍ତୁ',
   }
 }

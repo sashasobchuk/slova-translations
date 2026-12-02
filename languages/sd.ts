@@ -498,7 +498,8 @@ export const sd: TranslationSchema = {
       off: 'ڪڏهن به نه',
       auto: 'خودڪار',
       always: 'هميشه',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `${seconds} سيڪنڊن بعد اسڪرول پاڻمرادو ٻيهر شروع ڪريو`
   },
   protectedLayout: {
     profile: 'گهر',
@@ -3753,5 +3754,13 @@ export const sd: TranslationSchema = {
     sizeUnknown: 'سائيز اڃا تائين معلوم نه آهي، تنهنڪري ڪوبه سيڪڙو ناهي.',
     percentReal: 'اهو سيڪڙو حقيقي آهي ۽ هر 2 سيڪنڊن ۾ اپڊيٽ ٿئي ٿو.',
     showExplanationA11y: 'وضاحت ڏيکاريو'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `آٽو اسڪرول ${seconds} سيڪنڊن ۾ ٻيهر شروع ٿيندو`,
+    title: 'آٽو اسڪرول ٻيهر شروع',
+    description: (seconds) => `هٿ سان اسڪرول ڪرڻ کان پوءِ آٽو اسڪرول ${seconds} سيڪنڊن بعد پاڻمرادو ٻيهر شروع ٿئي ٿو. ⬍ بٽڻ جي ڀرسان انگ بچيل وقت ڏيکاري ٿو. فوري شروع ڪرڻ لاءِ ⬍ تي ٽيپ ڪريو.`,
+    toggle: 'آٽو ٻيهر شروع',
+    closeA11y: 'بند ڪريو',
+    close: 'بند ڪريو',
   }
 }

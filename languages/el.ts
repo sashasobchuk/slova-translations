@@ -498,7 +498,8 @@ export const el: TranslationSchema = {
       off: 'Ποτέ',
       auto: 'Αυτόματα',
       always: 'Πάντα',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Αυτόματη συνέχιση κύλισης μετά από ${seconds} δ`
   },
   protectedLayout: {
     profile: 'Αρχική',
@@ -3754,5 +3755,13 @@ export const el: TranslationSchema = {
     sizeUnknown: 'Το μέγεθος δεν είναι ακόμα γνωστό, οπότε δεν υπάρχει ποσοστό.',
     percentReal: 'Το ποσοστό είναι πραγματικό και ενημερώνεται κάθε 2 δευτερόλεπτα.',
     showExplanationA11y: 'Εμφάνιση εξήγησης'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Η αυτόματη κύλιση συνεχίζεται σε ${seconds} δ`,
+    title: 'Συνέχιση αυτόματης κύλισης',
+    description: (seconds) => `Μετά από χειροκίνητη κύλιση, η αυτόματη κύλιση συνεχίζεται μόνη της έπειτα από ${seconds} δευτερόλεπτα. Ο αριθμός δίπλα στο κουμπί ⬍ δείχνει πόσος χρόνος απομένει. Πάτα ⬍ για άμεση συνέχιση.`,
+    toggle: 'Αυτόματη συνέχιση',
+    closeA11y: 'Κλείσιμο',
+    close: 'Κλείσιμο',
   }
 }

@@ -499,7 +499,8 @@ export const ku: TranslationSchema = {
       off: 'Qet',
       auto: 'Otomatîk',
       always: 'Her dem',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Piştî ${seconds} çirkeyan gerandinê otomatîk dewam bike`
   },
   protectedLayout: {
     profile: 'Destpêk',
@@ -3753,5 +3754,13 @@ export const ku: TranslationSchema = {
   },
   subtitles: {
     noSubtitles: 'Binnivîs tune ne'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Gerandina otomatîk di ${seconds} çirk de dewam dike`,
+    title: 'Dewamkirina gerandina otomatîk',
+    description: (seconds) => `Piştî gerandina bi destan, gerandina otomatîk piştî ${seconds} çirkeyan bi xwe dewam dike. Hejmara li kêleka bişkoja ⬍ dema mayî nîşan dide. Ji bo dewamkirina yekser li ⬍ bide.`,
+    toggle: 'Dewamkirina otomatîk',
+    closeA11y: 'Bigire',
+    close: 'Bigire',
   }
 }

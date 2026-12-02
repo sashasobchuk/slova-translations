@@ -499,7 +499,8 @@ export const sv: TranslationSchema = {
       off: 'Aldrig',
       auto: 'Auto',
       always: 'Alltid',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Återuppta rullningen efter ${seconds} s`
   },
   protectedLayout: {
     profile: 'Hem',
@@ -3757,5 +3758,13 @@ export const sv: TranslationSchema = {
   },
   subtitles: {
     noSubtitles: 'Inga undertexter'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Automatisk rullning återupptas om ${seconds} s`,
+    title: 'Återuppta automatisk rullning',
+    description: (seconds) => `Efter manuell rullning återupptas automatisk rullning av sig själv efter ${seconds} sekunder. Siffran bredvid ⬍-knappen visar hur lång tid som återstår. Tryck på ⬍ för att återuppta direkt.`,
+    toggle: 'Automatisk återupptagning',
+    closeA11y: 'Stäng',
+    close: 'Stäng',
   }
 }

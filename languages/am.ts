@@ -506,7 +506,8 @@ export const am: TranslationSchema = {
       off: 'በጭራሽ',
       auto: 'ራስ-ሰር',
       always: 'ሁልጊዜ',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `ማሸብለልን ከ${seconds} ሴ በኋላ በራስ-ሰር ቀጥል`
   },
 
   protectedLayout: {
@@ -3761,5 +3762,13 @@ export const am: TranslationSchema = {
   },
   subtitles: {
     noSubtitles: 'ንዑስ ርዕሶች የሉም'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `በራስ-ሰር ማሸብለል በ${seconds} ሴ ይቀጥላል`,
+    title: 'በራስ-ሰር ማሸብለል መቀጠል',
+    description: (seconds) => `በእጅ ካሸለቡ በኋላ በራስ-ሰር ማሸብለል ከ${seconds} ሰከንዶች በኋላ በራሱ ይቀጥላል። ከ⬍ አዝራር አጠገብ ያለው ቁጥር የቀረውን ጊዜ ያሳያል። ወዲያውኑ ለመቀጠል ⬍ ን ይንኩ።`,
+    toggle: 'በራስ-ሰር መቀጠል',
+    closeA11y: 'ዝጋ',
+    close: 'ዝጋ',
   }
 }

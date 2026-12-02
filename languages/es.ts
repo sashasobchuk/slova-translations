@@ -504,7 +504,8 @@ export const es: TranslationSchema = {
       off: 'Nunca',
       auto: 'Auto',
       always: 'Siempre',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Reanudar el desplazamiento tras ${seconds} s`
   },
   protectedLayout: {
     profile: 'Inicio',
@@ -3764,5 +3765,13 @@ export const es: TranslationSchema = {
   },
   subtitles: {
     noSubtitles: 'Sin subtítulos'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `El desplazamiento automático se reanuda en ${seconds} s`,
+    title: 'Reanudar desplazamiento automático',
+    description: (seconds) => `Tras un desplazamiento manual, el desplazamiento automático se reanuda solo al cabo de ${seconds} segundos. El número junto al botón ⬍ muestra cuánto tiempo queda. Toca ⬍ para reanudarlo al instante.`,
+    toggle: 'Reanudación automática',
+    closeA11y: 'Cerrar',
+    close: 'Cerrar',
   }
 }

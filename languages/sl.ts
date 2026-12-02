@@ -498,7 +498,8 @@ export const sl: TranslationSchema = {
       off: 'Nikoli',
       auto: 'Samodejno',
       always: 'Vedno',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Nadaljuj drsenje po ${seconds} s`
   },
   protectedLayout: {
     profile: 'Domov',
@@ -3753,5 +3754,13 @@ export const sl: TranslationSchema = {
     sizeUnknown: 'Velikost še ni znana, zato ni nobenega odstotka.',
     percentReal: 'Odstotek je resničen in se posodablja vsaki dve sekundi.',
     showExplanationA11y: 'Pokaži razlago'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Samodejno drsenje se nadaljuje čez ${seconds} s`,
+    title: 'Nadaljevanje samodejnega drsenja',
+    description: (seconds) => `Po ročnem drsenju se samodejno drsenje samo nadaljuje po ${seconds} sekundah. Število ob gumbu ⬍ kaže, koliko časa je še ostalo. Tapni ⬍ za takojšnje nadaljevanje.`,
+    toggle: 'Samodejno nadaljevanje',
+    closeA11y: 'Zapri',
+    close: 'Zapri',
   }
 }

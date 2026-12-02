@@ -503,7 +503,8 @@ export const mr: TranslationSchema = {
       off: 'कधीही नाही',
       auto: 'ऑटो',
       always: 'नेहमी',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `${seconds} सेकंदांनंतर स्क्रोल आपोआप पुन्हा सुरू करा`
   },
 
   protectedLayout: {
@@ -3763,5 +3764,13 @@ export const mr: TranslationSchema = {
   },
   subtitles: {
     noSubtitles: 'उपशीर्षके नाहीत'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `ऑटो-स्क्रोल ${seconds} सेकंदात पुन्हा सुरू होईल`,
+    title: 'ऑटो-स्क्रोल पुन्हा सुरू',
+    description: (seconds) => `मॅन्युअल स्क्रोल केल्यानंतर ${seconds} सेकंदांनी ऑटो-स्क्रोल आपोआप पुन्हा सुरू होते. ⬍ बटणाशेजारील आकडा उरलेला वेळ दाखवतो. लगेच सुरू करण्यासाठी ⬍ टॅप करा.`,
+    toggle: 'ऑटो पुन्हा सुरू',
+    closeA11y: 'बंद करा',
+    close: 'बंद करा',
   }
 }

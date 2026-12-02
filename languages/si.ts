@@ -498,7 +498,8 @@ export const si: TranslationSchema = {
       off: 'කිසිවිටෙක නැත',
       auto: 'ස්වයංක්‍රීය',
       always: 'සැමවිටම',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `තත්පර ${seconds} කට පසු අනුචලනය ස්වයංක්‍රීයව නැවත ආරම්භ කරන්න`
   },
   protectedLayout: {
     profile: 'නිවස',
@@ -3753,5 +3754,13 @@ export const si: TranslationSchema = {
     sizeUnknown: 'ප් රමාණය තාම දන්නේ නෑ, ඒ නිසා ප් රතිශතයක් නෑ.',
     percentReal: 'ප් රතිශතය ඇත්ත සහ සෑම තත්පර 2 කට වරක් යාවත්කාලීන වේ.',
     showExplanationA11y: 'පැහැදිලි කිරීම පෙන්වන්න'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `ස්වයංක්‍රීය අනුචලනය තත්පර ${seconds} කින් නැවත ආරම්භ වේ`,
+    title: 'ස්වයංක්‍රීය අනුචලනය නැවත ආරම්භ',
+    description: (seconds) => `අතින් අනුචලනය කළ පසු තත්පර ${seconds} කට පසු ස්වයංක්‍රීය අනුචලනය තනිවම නැවත ආරම්භ වේ. ⬍ බොත්තම අසල ඇති අංකය ඉතිරි කාලය පෙන්වයි. වහාම ආරම්භ කිරීමට ⬍ ඔබන්න.`,
+    toggle: 'ස්වයං නැවත ආරම්භය',
+    closeA11y: 'වසන්න',
+    close: 'වසන්න',
   }
 }

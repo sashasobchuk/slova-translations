@@ -498,7 +498,8 @@ export const da: TranslationSchema = {
       off: 'Aldrig',
       auto: 'Auto',
       always: 'Altid',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Genoptag rulning efter ${seconds} s`
   },
   protectedLayout: {
     profile: 'Hjem',
@@ -3753,5 +3754,13 @@ export const da: TranslationSchema = {
     sizeUnknown: 'Størrelsen er endnu ikke kendt, så der er ingen procentsats.',
     percentReal: 'Procentandelen er reel og opdateres hvert 2. sekund.',
     showExplanationA11y: 'Vis forklaring'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Automatisk rulning genoptages om ${seconds} s`,
+    title: 'Genoptag automatisk rulning',
+    description: (seconds) => `Efter manuel rulning genoptages automatisk rulning af sig selv efter ${seconds} sekunder. Tallet ved siden af ⬍-knappen viser, hvor lang tid der er tilbage. Tryk på ⬍ for at genoptage med det samme.`,
+    toggle: 'Automatisk genoptagelse',
+    closeA11y: 'Luk',
+    close: 'Luk',
   }
 }

@@ -498,7 +498,8 @@ export const ba: TranslationSchema = {
       off: 'Бер ҙә',
       auto: 'Авто',
       always: 'Һәр саҡ',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Һуҙыуҙы ${seconds} с-тан һуң автоматик тергеҙергә`
   },
   protectedLayout: {
     profile: 'Йорт',
@@ -3753,5 +3754,13 @@ export const ba: TranslationSchema = {
     sizeUnknown: 'Уның күләме әлегә билдәле түгел, шуға күрә проценты юҡ.',
     percentReal: 'Процент реаль һәм 2 секунд һайын яңыртыла.',
     showExplanationA11y: 'Аңлатыуҙы күрһәтеү'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Автоматик һуҙыу ${seconds} с-тан һуң дауам итәсәк`,
+    title: 'Автоматик һуҙыуҙы тергеҙеү',
+    description: (seconds) => `Ҡул менән һуҙғандан һуң автоматик һуҙыу ${seconds} секундтан үҙе дауам итә. ⬍ төймәһе янындағы һан ҡалған ваҡытты күрһәтә. Шунда уҡ дауам итеү өсөн ⬍ төймәһенә баҫ.`,
+    toggle: 'Автоматик тергеҙеү',
+    closeA11y: 'Ябыу',
+    close: 'Ябыу',
   }
 }

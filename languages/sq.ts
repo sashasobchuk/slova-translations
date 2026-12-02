@@ -498,7 +498,8 @@ export const sq: TranslationSchema = {
       off: 'Kurrë',
       auto: 'Auto',
       always: 'Gjithmonë',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Rifillo zhvendosjen pas ${seconds} s`
   },
   protectedLayout: {
     profile: 'Shtëpi',
@@ -3753,5 +3754,13 @@ export const sq: TranslationSchema = {
     sizeUnknown: 'Madhësia nuk dihet ende, kështu që nuk ka asnjë përqindje.',
     percentReal: 'Përqindja është e vërtetë dhe azhurnohet çdo 2 sekonda.',
     showExplanationA11y: 'Shfaqja e shpjegimit'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Zhvendosja automatike rinis pas ${seconds} s`,
+    title: 'Rifillimi i zhvendosjes automatike',
+    description: (seconds) => `Pas zhvendosjes manuale, zhvendosja automatike rifillon vetë pas ${seconds} sekondash. Numri pranë butonit ⬍ tregon sa kohë ka mbetur. Prek ⬍ për ta rifilluar menjëherë.`,
+    toggle: 'Rifillim automatik',
+    closeA11y: 'Mbyll',
+    close: 'Mbyll',
   }
 }

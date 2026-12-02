@@ -498,7 +498,8 @@ export const mk: TranslationSchema = {
       off: 'Никогаш',
       auto: 'Авто',
       always: 'Секогаш',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Автоматски продолжи го лизгањето по ${seconds} с`
   },
   protectedLayout: {
     profile: 'Домот',
@@ -3753,5 +3754,13 @@ export const mk: TranslationSchema = {
     sizeUnknown: 'Големината уште не е позната, па нема процент.',
     percentReal: 'Процентот е реален и се ажурира на секои 2 секунди.',
     showExplanationA11y: 'Покажи објаснување'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Автоматското лизгање продолжува за ${seconds} с`,
+    title: 'Продолжување на автоматското лизгање',
+    description: (seconds) => `По рачно лизгање, автоматското лизгање само продолжува по ${seconds} секунди. Броjот до копчето ⬍ го покажува преостанатото време. Допри ⬍ за веднаш да продолжиш.`,
+    toggle: 'Автоматско продолжување',
+    closeA11y: 'Затвори',
+    close: 'Затвори',
   }
 }

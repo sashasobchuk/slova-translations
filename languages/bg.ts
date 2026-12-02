@@ -498,7 +498,8 @@ export const bg: TranslationSchema = {
       off: 'Никога',
       auto: 'Авто',
       always: 'Винаги',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Автоматично възобновяване на превъртането след ${seconds} с`
   },
   protectedLayout: {
     profile: 'Начало',
@@ -3753,5 +3754,13 @@ export const bg: TranslationSchema = {
     sizeUnknown: 'Размерът все още не е известен, така че няма процент.',
     percentReal: 'Процентът е реален и се актуализира на всеки 2 секунди.',
     showExplanationA11y: 'Покажи обяснение'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Автоматичното превъртане се възобновява след ${seconds} с`,
+    title: 'Автоматично възобновяване на превъртането',
+    description: (seconds) => `След ръчно превъртане автоматичното превъртане се възобновява само след ${seconds} секунди. Числото до бутона ⬍ показва колко време остава. Докосни ⬍, за да възобновиш веднага.`,
+    toggle: 'Автоматично възобновяване',
+    closeA11y: 'Затвори',
+    close: 'Затвори',
   }
 }

@@ -498,7 +498,8 @@ export const ts: TranslationSchema = {
       off: 'Never',
       auto: 'Auto',
       always: 'Always',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Ya emahlweni ni ku tsintsela endzhaku ka ${seconds} s`
   },
   protectedLayout: {
     profile: 'Ekaya',
@@ -3753,5 +3754,13 @@ export const ts: TranslationSchema = {
     sizeUnknown: 'Mpimo wa kona a wu si tiviwa, hikwalaho a ku na tiphesente ta kona.',
     percentReal: 'Tiphesente ta kona i ta xiviri naswona ti cinciwa eka tisekoni tin\'wana ni tin\'wana timbirhi.',
     showExplanationA11y: 'Kombisa nhlamuselo'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Ku tsintsela hi ku tihanyela ku ta ya emahlweni hi ${seconds} s`,
+    title: 'Ku ya emahlweni ku tsintsela hi ku tihanyela',
+    description: (seconds) => `Endzhaku ka ku tsintsela hi voko, ku tsintsela hi ku tihanyela ku ya emahlweni ku ri ra ndzhaku ka tisekoni ta ${seconds}. Nomboro leyi nga ekusuhi ni buti ya ⬍ yi kombisa nkarhi lowu saleke. Tshikelela ⬍ ku ya emahlweni hi ku hatlisa.`,
+    toggle: 'Ku ya emahlweni hi ku tihanyela',
+    closeA11y: 'Pfala',
+    close: 'Pfala',
   }
 }

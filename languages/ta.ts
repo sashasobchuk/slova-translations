@@ -498,7 +498,8 @@ export const ta: TranslationSchema = {
       off: 'ஒருபோதும் இல்லை',
       auto: 'தானியங்கி',
       always: 'எப்போதும்',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `${seconds} வினாடிக்குப் பிறகு ஸ்க்ரோலைத் தானாகத் தொடரவும்`
   },
   protectedLayout: {
     profile: 'முகப்பு',
@@ -3753,5 +3754,13 @@ export const ta: TranslationSchema = {
     sizeUnknown: 'அளவு இன்னும் அறியப்படவில்லை, எனவே சதவீதம் இல்லை.',
     percentReal: 'சதவிகிதம் உண்மையானது மற்றும் ஒவ்வொரு 2 விநாடிகளிலும் புதுப்பிக்கப்படுகிறது.',
     showExplanationA11y: 'விளக்கத்தை காண்பி'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `தானியங்கு ஸ்க்ரோல் ${seconds} வினாடியில் தொடரும்`,
+    title: 'தானியங்கு ஸ்க்ரோல் தொடர்தல்',
+    description: (seconds) => `கைமுறையாக ஸ்க்ரோல் செய்த பிறகு ${seconds} வினாடிகளில் தானியங்கு ஸ்க்ரோல் தானாகத் தொடரும். ⬍ பொத்தானுக்கு அருகிலுள்ள எண் மீதமுள்ள நேரத்தைக் காட்டும். உடனே தொடர ⬍ தட்டவும்.`,
+    toggle: 'தானாகத் தொடர்தல்',
+    closeA11y: 'மூடு',
+    close: 'மூடு',
   }
 }

@@ -498,7 +498,8 @@ export const fi: TranslationSchema = {
       off: 'Ei koskaan',
       auto: 'Auto',
       always: 'Aina',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Jatka vieritystä ${seconds} s kuluttua`
   },
   protectedLayout: {
     profile: 'Etusivu',
@@ -3753,5 +3754,13 @@ export const fi: TranslationSchema = {
     sizeUnknown: 'Suuruus ei ole vielä tiedossa, joten prosenttiosuutta ei ole.',
     percentReal: 'Prosenttiosuus on todellinen ja päivitetään joka toinen sekunti.',
     showExplanationA11y: 'Näytä selitys'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Automaattinen vieritys jatkuu ${seconds} s kuluttua`,
+    title: 'Automaattisen vierityksen jatkaminen',
+    description: (seconds) => `Käsin vierittämisen jälkeen automaattinen vieritys jatkuu itsestään ${seconds} sekunnin kuluttua. ⬍-painikkeen vieressä oleva luku näyttää jäljellä olevan ajan. Napauta ⬍ jatkaaksesi heti.`,
+    toggle: 'Automaattinen jatko',
+    closeA11y: 'Sulje',
+    close: 'Sulje',
   }
 }

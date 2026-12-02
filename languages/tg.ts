@@ -498,7 +498,8 @@ export const tg: TranslationSchema = {
       off: 'Ҳеҷ гоҳ',
       auto: 'Авто',
       always: 'Ҳамеша',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Ҳаракатро баъд аз ${seconds} с худкор идома деҳ`
   },
   protectedLayout: {
     profile: 'Хона',
@@ -3753,5 +3754,13 @@ export const tg: TranslationSchema = {
     sizeUnknown: 'Андоза ҳанӯз маълум нест, бинобар ин фоиз вуҷуд надорад.',
     percentReal: 'Фоизи воқеӣ аст ва ҳар 2 сония нав карда мешавад.',
     showExplanationA11y: 'Тавзеҳотро нишон диҳед'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Ҳаракати худкор баъд аз ${seconds} с идома меёбад`,
+    title: 'Идомаи ҳаракати худкор',
+    description: (seconds) => `Пас аз ҳаракати дастӣ ҳаракати худкор баъд аз ${seconds} сония худаш идома меёбад. Рақами дар паҳлӯи тугмаи ⬍ вақти мондаро нишон медиҳад. Барои фавран идома додан ба ⬍ ламс кун.`,
+    toggle: 'Идомаи худкор',
+    closeA11y: 'Пӯшидан',
+    close: 'Пӯшидан',
   }
 }

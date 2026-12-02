@@ -498,7 +498,8 @@ export const ks: TranslationSchema = {
       off: 'کَہنہِ نہ',
       auto: 'آٹو',
       always: 'ہمیشہ',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `${seconds} سیکنڈن پتہ سکرول آٹو دوبارہ شروع کریو`
   },
   protectedLayout: {
     profile: 'خانہٕ دار',
@@ -3753,5 +3754,13 @@ export const ks: TranslationSchema = {
     sizeUnknown: 'سائز چُھنہٕ وننہٕ آمُت، لہذا چُھنہٕ کنہہ فیصد۔',
     percentReal: 'یہٕ فیصد چُھ حقیقی تہٕ ہر دوٛن سیکنڈن منٛز چُھ اپ ڈیٹ گژان۔',
     showExplanationA11y: 'وضاحت کٔرِتھ'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `آٹو سکرول ${seconds} سیکنڈن ہندس بعد دوبارہ شروع گژھِ`,
+    title: 'آٹو سکرول دوبارہ شروع',
+    description: (seconds) => `ہاتھ سان سکرول کرنہ پتہ آٹو سکرول ${seconds} سیکنڈن پتہ پانے دوبارہ شروع گژھان چھُ۔ ⬍ بٹنک نیب نمبر چھُ بچیومت وقت ہیوان۔ فوراً شروع کرنہ خاطرٕ ⬍ ٹیپ کریو۔`,
+    toggle: 'آٹو دوبارہ شروع',
+    closeA11y: 'بند کریو',
+    close: 'بند کریو',
   }
 }

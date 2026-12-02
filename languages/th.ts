@@ -506,7 +506,8 @@ export const th: TranslationSchema = {
       off: 'ไม่เลย',
       auto: 'อัตโนมัติ',
       always: 'เสมอ',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `เริ่มการเลื่อนอัตโนมัติอีกครั้งหลัง ${seconds} วิ`
   },
 
   protectedLayout: {
@@ -3765,5 +3766,13 @@ export const th: TranslationSchema = {
   },
   subtitles: {
     noSubtitles: 'ไม่มีคำบรรยาย'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `การเลื่อนอัตโนมัติจะกลับมาทำงานใน ${seconds} วิ`,
+    title: 'เริ่มการเลื่อนอัตโนมัติอีกครั้ง',
+    description: (seconds) => `หลังจากเลื่อนเอง การเลื่อนอัตโนมัติจะกลับมาทำงานเองหลัง ${seconds} วินาที ตัวเลขข้างปุ่ม ⬍ แสดงเวลาที่เหลือ แตะ ⬍ เพื่อเริ่มต่อทันที`,
+    toggle: 'เริ่มต่ออัตโนมัติ',
+    closeA11y: 'ปิด',
+    close: 'ปิด',
   }
 }

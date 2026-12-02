@@ -498,7 +498,8 @@ export const mn: TranslationSchema = {
       off: 'Хэзээ ч үгүй',
       auto: 'Авто',
       always: 'Үргэлж',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Гүйлгэлтийг ${seconds} с-ийн дараа автоматаар үргэлжлүүлэх`
   },
   protectedLayout: {
     profile: 'Гэртээ',
@@ -3753,5 +3754,13 @@ export const mn: TranslationSchema = {
     sizeUnknown: 'Өндөр хэмжээ нь одоогоор тодорхойгүй тул хувь нь тодорхойгүй байна.',
     percentReal: 'Процент нь бодит бөгөөд 2 секунд тутамд шинэчлэгддэг.',
     showExplanationA11y: 'тайлбар үзүүлэх'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Авто гүйлгэлт ${seconds} с-ийн дараа үргэлжилнэ`,
+    title: 'Авто гүйлгэлтийг үргэлжлүүлэх',
+    description: (seconds) => `Гараар гүйлгэсний дараа авто гүйлгэлт ${seconds} секундийн дараа өөрөө үргэлжилнэ. ⬍ товчны хажуугийн тоо үлдсэн хугацааг харуулна. Шууд үргэлжлүүлэхийн тулд ⬍ дээр дар.`,
+    toggle: 'Авто үргэлжлүүлэх',
+    closeA11y: 'Хаах',
+    close: 'Хаах',
   }
 }

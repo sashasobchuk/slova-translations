@@ -506,7 +506,8 @@ export const tr: TranslationSchema = {
       off: 'Hiçbir zaman',
       auto: 'Otomatik',
       always: 'Her zaman',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Kaydırmayı ${seconds} sn sonra otomatik sürdür`
   },
 
   protectedLayout: {
@@ -3766,5 +3767,13 @@ export const tr: TranslationSchema = {
   },
   subtitles: {
     noSubtitles: 'Altyazı yok'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Otomatik kaydırma ${seconds} sn sonra devam edecek`,
+    title: 'Otomatik kaydırmayı sürdür',
+    description: (seconds) => `Elle kaydırdıktan sonra otomatik kaydırma ${seconds} saniye sonra kendiliğinden devam eder. ⬍ düğmesinin yanındaki sayı kalan süreyi gösterir. Hemen devam etmek için ⬍ simgesine dokun.`,
+    toggle: 'Otomatik devam',
+    closeA11y: 'Kapat',
+    close: 'Kapat',
   }
 }

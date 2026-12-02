@@ -498,7 +498,8 @@ export const om: TranslationSchema = {
       off: 'Gonkumaa',
       auto: 'Ofumaan',
       always: 'Yeroo hundaa',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Iskirooliin sekondii ${seconds} booda ofumaan itti fufa`
   },
   protectedLayout: {
     profile: 'Manatti',
@@ -3753,5 +3754,13 @@ export const om: TranslationSchema = {
     sizeUnknown: 'Guddinni isaa hanga ammaatti waan hin beekamneef, dhibbantaa hin qabu.',
     percentReal: 'Lakkoofsi dhibbantaa kun kan dhugaafi sa\'aatii 2 keessatti kan haareffamu dha.',
     showExplanationA11y: 'Ibsa agarsiisuu'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Iskirooliin ofumaa sekondii ${seconds} keessatti itti fufa`,
+    title: 'Iskirooliin ofumaa deebisuu',
+    description: (seconds) => `Erga harkaan iskirooli goonee booda, iskirooliin ofumaa sekondii ${seconds} booda ofumaan itti fufa. Lakkoofsi cuqaasa ⬍ biratti argamu yeroo hafe agarsiisa. Battaluma deebisuuf ⬍ tuqi.`,
+    toggle: 'Ofumaan itti fufuu',
+    closeA11y: 'Cufi',
+    close: 'Cufi',
   }
 }

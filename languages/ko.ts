@@ -499,7 +499,8 @@ export const ko: TranslationSchema = {
       off: '사용 안 함',
       auto: '자동',
       always: '항상',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `${seconds}초 후 스크롤 자동 재개`
   },
   protectedLayout: {
     profile: '홈',
@@ -3752,5 +3753,13 @@ export const ko: TranslationSchema = {
   },
   subtitles: {
     noSubtitles: '자막 없음'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `${seconds}초 후 자동 스크롤이 다시 시작됩니다`,
+    title: '자동 스크롤 재개',
+    description: (seconds) => `수동으로 스크롤한 뒤 ${seconds}초가 지나면 자동 스크롤이 저절로 다시 시작됩니다. ⬍ 버튼 옆의 숫자는 남은 시간입니다. 바로 재개하려면 ⬍를 탭하세요.`,
+    toggle: '자동 재개',
+    closeA11y: '닫기',
+    close: '닫기',
   }
 }

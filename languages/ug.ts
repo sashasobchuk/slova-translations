@@ -498,7 +498,8 @@ export const ug: TranslationSchema = {
       off: 'ھەرگىز',
       auto: 'ئاپتوماتىك',
       always: 'ھەمىشە',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `سۈرۈشنى ${seconds} سېكۇنتتىن كېيىن ئاپتوماتىك داۋاملاشتۇرۇش`
   },
   protectedLayout: {
     profile: 'ئۆي',
@@ -3753,5 +3754,13 @@ export const ug: TranslationSchema = {
     sizeUnknown: 'بۇنچە چوڭ-كىچىك ئىشلارنى بىلەلمەيۋاتىمىز. شۇڭا، سانلىق مەلۇماتىمىز يوق.',
     percentReal: 'پىرسەنتى رېئال، ھەر ئىككى سېكۇنتتا بىر قېتىم يېڭىلىنىدۇ.',
     showExplanationA11y: 'چۈشەندۈرۈشنى كۆرسەت'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `ئاپتوماتىك سۈرۈش ${seconds} سېكۇنتتىن كېيىن داۋاملىشىدۇ`,
+    title: 'ئاپتوماتىك سۈرۈشنى داۋاملاشتۇرۇش',
+    description: (seconds) => `قولدا سۈرگەندىن كېيىن ئاپتوماتىك سۈرۈش ${seconds} سېكۇنتتىن كېيىن ئۆزلۈكىدىن داۋاملىشىدۇ. ⬍ كۇنۇپكىسى يېنىدىكى سان قالغان ۋاقىتنى كۆرسىتىدۇ. دەرھال داۋاملاشتۇرۇش ئۈچۈن ⬍ نى چېكىڭ.`,
+    toggle: 'ئاپتوماتىك داۋاملاشتۇرۇش',
+    closeA11y: 'يېپىش',
+    close: 'يېپىش',
   }
 }

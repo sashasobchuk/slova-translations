@@ -504,7 +504,8 @@ export const bn: TranslationSchema = {
       off: 'কখনও না',
       auto: 'স্বয়ংক্রিয়',
       always: 'সবসময়',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `${seconds} সেকেন্ড পরে স্ক্রল স্বয়ংক্রিয়ভাবে চালু করুন`
   },
   protectedLayout: {
     profile: 'হোম',
@@ -3763,5 +3764,13 @@ export const bn: TranslationSchema = {
   },
   subtitles: {
     noSubtitles: 'কোনো সাবটাইটেল নেই'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `স্বয়ংক্রিয় স্ক্রল ${seconds} সেকেন্ডে আবার শুরু হবে`,
+    title: 'স্বয়ংক্রিয় স্ক্রল পুনরায় চালু',
+    description: (seconds) => `ম্যানুয়ালি স্ক্রল করার পর ${seconds} সেকেন্ড পরে স্বয়ংক্রিয় স্ক্রল নিজে থেকেই আবার চালু হয়। ⬍ বোতামের পাশের সংখ্যাটি বাকি সময় দেখায়। এখনই চালু করতে ⬍ চাপুন।`,
+    toggle: 'স্বয়ংক্রিয় পুনরায় চালু',
+    closeA11y: 'বন্ধ করুন',
+    close: 'বন্ধ করুন',
   }
 }

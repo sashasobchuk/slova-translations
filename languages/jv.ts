@@ -499,7 +499,8 @@ export const jv: TranslationSchema = {
       off: 'Ora tau',
       auto: 'Otomatis',
       always: 'Tansah',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Terusake gulung sawise ${seconds} dtk`
   },
   protectedLayout: {
     profile: 'Omah',
@@ -3756,5 +3757,13 @@ export const jv: TranslationSchema = {
   },
   subtitles: {
     noSubtitles: 'Ora ana subtitle'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Gulung otomatis diterusake ing ${seconds} dtk`,
+    title: 'Nerusake gulung otomatis',
+    description: (seconds) => `Sawise nggulung manual, gulung otomatis diterusake dhewe sawise ${seconds} detik. Angka ing jejere tombol ⬍ nuduhake wektu sing isih ana. Tutul ⬍ kanggo nerusake saiki uga.`,
+    toggle: 'Terus otomatis',
+    closeA11y: 'Tutup',
+    close: 'Tutup',
   }
 }

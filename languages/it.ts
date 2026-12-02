@@ -499,7 +499,8 @@ export const it: TranslationSchema = {
       off: 'Mai',
       auto: 'Auto',
       always: 'Sempre',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Riprendi lo scorrimento dopo ${seconds} s`
   },
   protectedLayout: {
     profile: 'Home',
@@ -3759,5 +3760,13 @@ export const it: TranslationSchema = {
   },
   subtitles: {
     noSubtitles: 'Nessun sottotitolo'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Lo scorrimento automatico riprende tra ${seconds} s`,
+    title: 'Ripresa dello scorrimento automatico',
+    description: (seconds) => `Dopo uno scorrimento manuale, lo scorrimento automatico riprende da solo dopo ${seconds} secondi. Il numero accanto al pulsante ⬍ mostra il tempo rimasto. Tocca ⬍ per riprendere subito.`,
+    toggle: 'Ripresa automatica',
+    closeA11y: 'Chiudi',
+    close: 'Chiudi',
   }
 }

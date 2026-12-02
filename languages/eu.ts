@@ -498,7 +498,8 @@ export const eu: TranslationSchema = {
       off: 'Inoiz ez',
       auto: 'Automatikoa',
       always: 'Beti',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Berrekin korritzea ${seconds} s igarotakoan`
   },
   protectedLayout: {
     profile: 'Nire etxea',
@@ -3753,5 +3754,13 @@ export const eu: TranslationSchema = {
     sizeUnknown: 'Tamaina ezezaguna. Ez dago ehunekorik.',
     percentReal: 'Ehunekoa benetakoa da, eta egunero eguneratzen da.',
     showExplanationA11y: 'Erakutsi esplikazioa'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Korritze automatikoa ${seconds} s barru berrekingo da`,
+    title: 'Korritze automatikoa berrekitea',
+    description: (seconds) => `Eskuzko korritzearen ondoren, korritze automatikoa bere kabuz berrekingo da ${seconds} segundo igarotakoan. ⬍ botoiaren ondoko zenbakiak geratzen den denbora erakusten du. Sakatu ⬍ berehala berrekiteko.`,
+    toggle: 'Berrekite automatikoa',
+    closeA11y: 'Itxi',
+    close: 'Itxi',
   }
 }

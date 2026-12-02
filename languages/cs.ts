@@ -498,7 +498,8 @@ export const cs: TranslationSchema = {
       off: 'Nikdy',
       auto: 'Auto',
       always: 'Vždy',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Obnovit posouvání po ${seconds} s`
   },
   protectedLayout: {
     profile: 'Domů',
@@ -3756,5 +3757,13 @@ export const cs: TranslationSchema = {
   },
   subtitles: {
     noSubtitles: 'Žádné titulky'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Automatické posouvání se obnoví za ${seconds} s`,
+    title: 'Obnovení automatického posouvání',
+    description: (seconds) => `Po ručním posunutí se automatické posouvání samo obnoví po ${seconds} sekundách. Číslo vedle tlačítka ⬍ ukazuje, kolik času zbývá. Klepnutím na ⬍ ho obnovíš hned.`,
+    toggle: 'Automatické obnovení',
+    closeA11y: 'Zavřít',
+    close: 'Zavřít',
   }
 }

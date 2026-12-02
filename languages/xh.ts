@@ -498,7 +498,8 @@ export const xh: TranslationSchema = {
       off: 'Ungaze',
       auto: 'Ngokwakhe',
       always: 'Rhoqo',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Qhubeka nokushukumisa emva kwe-${seconds} s`
   },
   protectedLayout: {
     profile: 'Ikhaya',
@@ -3753,5 +3754,13 @@ export const xh: TranslationSchema = {
     sizeUnknown: 'Ubungakanani abukaziwa okwangoku, ngoko ke akukho phesenti.',
     percentReal: 'Ipesenti iyinyani kwaye ihlaziywa qho ngemizuzwana emibini.',
     showExplanationA11y: 'Bonisa inkcazo'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Ukushukumisa ngokuzenzekelayo kuza kuqhubeka kwi-${seconds} s`,
+    title: 'Ukuqhubeka nokushukumisa ngokuzenzekelayo',
+    description: (seconds) => `Emva kokushukumisa ngesandla, ukushukumisa ngokuzenzekelayo kuqhubeka ngokwako emva kwemizuzwana engama-${seconds}. Inani elikufutshane nebhatani ye-⬍ libonisa ixesha eliseleyo. Cofa i-⬍ ukuqhubeka kwangoko.`,
+    toggle: 'Ukuqhubeka ngokuzenzekelayo',
+    closeA11y: 'Vala',
+    close: 'Vala',
   }
 }

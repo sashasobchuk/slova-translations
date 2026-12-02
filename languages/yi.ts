@@ -498,7 +498,8 @@ export const yi: TranslationSchema = {
       off: 'קײנמאל',
       auto: 'אויטאָ',
       always: 'תּמיד',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `סקראָל אויטאָמאַטיש פֿאָרזעצן נאָך ${seconds} סעק`
   },
   protectedLayout: {
     profile: 'היים',
@@ -3753,5 +3754,13 @@ export const yi: TranslationSchema = {
     sizeUnknown: 'די גרייס איז נאָך נישט באַוווסט, אַזוי עס איז קיין פּראָצענט.',
     percentReal: 'דער פּראָצענט איז אמת און דערהייַנטיקן יעדער 2 סעקונדעס.',
     showExplanationA11y: 'ווייַזן דערקלערונג'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `אויטאָ־סקראָל װעט פֿאָרזעצן אין ${seconds} סעק`,
+    title: 'אויטאָ־סקראָל פֿאָרזעצן',
+    description: (seconds) => `נאָך מאַנועלן סקראָלן פֿאָרזעצט אויטאָ־סקראָל זיך אַליין נאָך ${seconds} סעקונדעס. די נומער לעבן דער ⬍ קנעפּל ווײַזט װיפֿל צײַט איז פֿאַרבליבן. טאַפּ ⬍ כּדי צו פֿאָרזעצן גלײַך.`,
+    toggle: 'אויטאָמאַטישע פֿאָרזעצונג',
+    closeA11y: 'פֿאַרמאַכן',
+    close: 'פֿאַרמאַכן',
   }
 }

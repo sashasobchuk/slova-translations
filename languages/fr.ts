@@ -505,7 +505,8 @@ export const fr: TranslationSchema = {
       off: 'Jamais',
       auto: 'Auto',
       always: 'Toujours',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Reprendre le défilement après ${seconds} s`
   },
   protectedLayout: {
     profile: 'Accueil',
@@ -3763,5 +3764,13 @@ export const fr: TranslationSchema = {
   },
   subtitles: {
     noSubtitles: 'Pas de sous-titres'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Le défilement automatique reprend dans ${seconds} s`,
+    title: 'Reprise du défilement automatique',
+    description: (seconds) => `Après un défilement manuel, le défilement automatique reprend tout seul au bout de ${seconds} secondes. Le nombre à côté du bouton ⬍ indique le temps restant. Touche ⬍ pour reprendre tout de suite.`,
+    toggle: 'Reprise automatique',
+    closeA11y: 'Fermer',
+    close: 'Fermer',
   }
 }

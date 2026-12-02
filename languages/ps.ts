@@ -498,7 +498,8 @@ export const ps: TranslationSchema = {
       off: 'هېڅکله',
       auto: 'اتوماتیک',
       always: 'تل',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `سکرول د ${seconds} ثانیو وروسته په اتوماتیک ډول بیا پیل کړئ`
   },
   protectedLayout: {
     profile: 'کور ته',
@@ -3753,5 +3754,13 @@ export const ps: TranslationSchema = {
     sizeUnknown: 'اندازه لا تر اوسه نه ده معلومه، نو په سلو کې نه شته.',
     percentReal: 'سلنه ریښتیا ده او په هرو دوو ثانیو کې تازه کیږي.',
     showExplanationA11y: 'توضیحات ښکاره کړئ'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `اتوماتیک سکرول په ${seconds} ثانیو کې بیا پیلیږي`,
+    title: 'د اتوماتیک سکرول بیا پیلول',
+    description: (seconds) => `د لاسي سکرول وروسته اتوماتیک سکرول د ${seconds} ثانیو وروسته پخپله بیا پیلیږي. د ⬍ تڼۍ ترڅنګ شمیره پاتې وخت ښيي. د سمدستي بیا پیلولو لپاره ⬍ ټاپ کړئ.`,
+    toggle: 'اتوماتیک بیا پیلول',
+    closeA11y: 'بندول',
+    close: 'بندول',
   }
 }

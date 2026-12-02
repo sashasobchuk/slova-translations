@@ -507,7 +507,8 @@ export const zhHant: TranslationSchema = {
       off: '從不',
       auto: '自動',
       always: '始終',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `${seconds} 秒後自動恢復捲動`
   },
   protectedLayout: {
     profile: '首頁',
@@ -3764,5 +3765,13 @@ export const zhHant: TranslationSchema = {
   },
   subtitles: {
     noSubtitles: '沒有字幕'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `自動捲動將在 ${seconds} 秒後恢復`,
+    title: '自動恢復捲動',
+    description: (seconds) => `手動捲動後，自動捲動會在 ${seconds} 秒後自行恢復。⬍ 按鈕旁邊的數字表示剩餘時間。點按 ⬍ 可立即恢復。`,
+    toggle: '自動恢復',
+    closeA11y: '關閉',
+    close: '關閉',
   }
 }

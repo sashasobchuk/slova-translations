@@ -502,7 +502,8 @@ export const sw: TranslationSchema = {
       off: 'Kamwe',
       auto: 'Otomatiki',
       always: 'Daima',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Endelea kusogeza baada ya sek ${seconds}`
   },
 
   protectedLayout: {
@@ -3761,5 +3762,13 @@ export const sw: TranslationSchema = {
   },
   subtitles: {
     noSubtitles: 'Hakuna manukuu'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Kusogeza kiotomatiki kutaendelea baada ya sek ${seconds}`,
+    title: 'Kuendelea kusogeza kiotomatiki',
+    description: (seconds) => `Baada ya kusogeza kwa mkono, kusogeza kiotomatiki hurejea chenyewe baada ya sekunde ${seconds}. Nambari karibu na kitufe cha ⬍ inaonyesha muda uliobaki. Gusa ⬍ ili uendelee mara moja.`,
+    toggle: 'Kuendelea kiotomatiki',
+    closeA11y: 'Funga',
+    close: 'Funga',
   }
 }

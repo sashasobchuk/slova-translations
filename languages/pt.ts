@@ -505,7 +505,8 @@ export const pt: TranslationSchema = {
       off: 'Nunca',
       auto: 'Auto',
       always: 'Sempre',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Retomar a rolagem após ${seconds} s`
   },
   protectedLayout: {
     profile: 'Início',
@@ -3762,5 +3763,13 @@ export const pt: TranslationSchema = {
   },
   subtitles: {
     noSubtitles: 'Sem legendas'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `A rolagem automática retoma em ${seconds} s`,
+    title: 'Retomada da rolagem automática',
+    description: (seconds) => `Depois de rolar manualmente, a rolagem automática retoma sozinha após ${seconds} segundos. O número ao lado do botão ⬍ mostra o tempo restante. Toque em ⬍ para retomar já.`,
+    toggle: 'Retomada automática',
+    closeA11y: 'Fechar',
+    close: 'Fechar',
   }
 }

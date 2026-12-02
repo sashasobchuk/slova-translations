@@ -498,7 +498,8 @@ export const mi: TranslationSchema = {
       off: 'Kāore rawa',
       auto: 'Aunoa',
       always: 'Āke tonu',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Whakahoki te takitaki aunoa i muri i te ${seconds} hēkona`
   },
   protectedLayout: {
     profile: 'Te kāinga',
@@ -3753,5 +3754,13 @@ export const mi: TranslationSchema = {
     sizeUnknown: 'Kāore i te mōhiotia te rahi, nō reira kāore he ōrau.',
     percentReal: 'He tūturu te ōrau, ā, ka whakahoutia ia 2 hēkona.',
     showExplanationA11y: 'Whakaaturia te whakamārama'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Ka haere tonu te taki-aunoa i roto i te ${seconds} hēkona`,
+    title: 'Te haere tonu o te taki-aunoa',
+    description: (seconds) => `Whai muri i te takitaki ā-ringa, ka haere tonu te taki-aunoa mā tōna ake i muri i te ${seconds} hēkona. Ko te tau i te taha o te pātene ⬍ e whakaatu ana i te wā e toe ana. Pāwhiri i te ⬍ kia haere tonu i te wā tonu.`,
+    toggle: 'Haere tonu aunoa',
+    closeA11y: 'Katia',
+    close: 'Katia',
   }
 }

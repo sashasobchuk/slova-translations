@@ -498,7 +498,8 @@ export const so: TranslationSchema = {
       off: 'Weligaa',
       auto: 'Toos',
       always: 'Mar walba',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Scroll-ka dib u bilow ${seconds} s ka dib`
   },
   protectedLayout: {
     profile: 'Guriga',
@@ -3753,5 +3754,13 @@ export const so: TranslationSchema = {
     sizeUnknown: 'Weli lama oga inta uu le\'eg yahay, marka boqolkiiba inta uu le\'eg yahay lama oga.',
     percentReal: 'Boqolkiiba waa mid dhab ah waxaana la cusbooneysiiyaa 2 ilbiriqsi kasta.',
     showExplanationA11y: 'Caddeynta tus'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Scroll-ka automatiga ah wuxuu sii socon doonaa ${seconds} s gudahood`,
+    title: 'Dib u bilaabista scroll-ka automatiga ah',
+    description: (seconds) => `Ka dib scroll gacanta, scroll-ka automatiga ah wuxuu is bilaabaa ${seconds} ilbiriqsi ka dib. Lambarka ku xiga badhanka ⬍ wuxuu muujinayaa waqtiga haray. Taabo ⬍ si aad isla markiiba u sii wadato.`,
+    toggle: 'Dib u bilaabid automatig ah',
+    closeA11y: 'Xir',
+    close: 'Xir',
   }
 }

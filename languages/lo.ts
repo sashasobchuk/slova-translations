@@ -498,7 +498,8 @@ export const lo: TranslationSchema = {
       off: 'ບໍ່ເຄີຍ',
       auto: 'ອັດຕະໂນມັດ',
       always: 'ສະເໝີ',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `ສືບຕໍ່ການເລື່ອນອັດຕະໂນມັດຫຼັງ ${seconds} ວິ`
   },
   protectedLayout: {
     profile: 'ບ້ານ',
@@ -3753,5 +3754,13 @@ export const lo: TranslationSchema = {
     sizeUnknown: 'ຂະ ຫນາດ ຍັງບໍ່ທັນຮູ້ເທື່ອ, ສະນັ້ນບໍ່ມີອັດຕາສ່ວນ.',
     percentReal: 'ອັດຕາສ່ວນແມ່ນແທ້ແລະປັບປຸງທຸກໆ 2 ວິນາທີ.',
     showExplanationA11y: 'ສະແດງຄໍາອະທິບາຍ'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `ການເລື່ອນອັດຕະໂນມັດຈະສືບຕໍ່ໃນ ${seconds} ວິ`,
+    title: 'ສືບຕໍ່ການເລື່ອນອັດຕະໂນມັດ',
+    description: (seconds) => `ຫຼັງຈາກເລື່ອນດ້ວຍມື ການເລື່ອນອັດຕະໂນມັດຈະສືບຕໍ່ເອງຫຼັງ ${seconds} ວິນາທີ. ຕົວເລກຂ້າງປຸ່ມ ⬍ ສະແດງເວລາທີ່ເຫຼືອ. ແຕະ ⬍ ເພື່ອສືບຕໍ່ທັນທີ.`,
+    toggle: 'ສືບຕໍ່ອັດຕະໂນມັດ',
+    closeA11y: 'ປິດ',
+    close: 'ປິດ',
   }
 }

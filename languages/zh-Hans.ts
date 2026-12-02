@@ -505,7 +505,8 @@ export const zhHans: TranslationSchema = {
       off: '从不',
       auto: '自动',
       always: '始终',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `${seconds} 秒后自动恢复滚动`
   },
   protectedLayout: {
     profile: '首页',
@@ -3761,5 +3762,13 @@ export const zhHans: TranslationSchema = {
   },
   subtitles: {
     noSubtitles: '没有字幕'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `自动滚动将在 ${seconds} 秒后恢复`,
+    title: '自动恢复滚动',
+    description: (seconds) => `手动滚动后，自动滚动会在 ${seconds} 秒后自行恢复。⬍ 按钮旁边的数字表示剩余时间。点按 ⬍ 可立即恢复。`,
+    toggle: '自动恢复',
+    closeA11y: '关闭',
+    close: '关闭',
   }
 }

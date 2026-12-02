@@ -503,7 +503,8 @@ export const vi: TranslationSchema = {
       off: 'Không bao giờ',
       auto: 'Tự động',
       always: 'Luôn luôn',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Tự động tiếp tục cuộn sau ${seconds} giây`
   },
 
   protectedLayout: {
@@ -3762,5 +3763,13 @@ export const vi: TranslationSchema = {
   },
   subtitles: {
     noSubtitles: 'Không có phụ đề'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Cuộn tự động sẽ tiếp tục sau ${seconds} giây`,
+    title: 'Tiếp tục cuộn tự động',
+    description: (seconds) => `Sau khi cuộn thủ công, cuộn tự động sẽ tự tiếp tục sau ${seconds} giây. Số bên cạnh nút ⬍ cho biết thời gian còn lại. Chạm vào ⬍ để tiếp tục ngay.`,
+    toggle: 'Tự động tiếp tục',
+    closeA11y: 'Đóng',
+    close: 'Đóng',
   }
 }

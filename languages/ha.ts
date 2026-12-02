@@ -499,7 +499,8 @@ export const ha: TranslationSchema = {
       off: 'Ba a taɓa ba',
       auto: 'Atomatik',
       always: 'Koyaushe',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Ci gaba da gungurawa bayan ${seconds} s`
   },
   protectedLayout: {
     profile: 'Gida',
@@ -3758,5 +3759,13 @@ export const ha: TranslationSchema = {
   },
   subtitles: {
     noSubtitles: 'Babu rubutun fassara'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Gungurawa ta atomatik za ta ci gaba cikin ${seconds} s`,
+    title: 'Ci gaba da gungurawa ta atomatik',
+    description: (seconds) => `Bayan gungurawa da hannu, gungurawa ta atomatik tana ci gaba da kanta bayan daƙiƙa ${seconds}. Lambar da ke kusa da maɓallin ⬍ tana nuna lokacin da ya rage. Taɓa ⬍ don ci gaba nan take.`,
+    toggle: 'Ci gaba ta atomatik',
+    closeA11y: 'Rufe',
+    close: 'Rufe',
   }
 }

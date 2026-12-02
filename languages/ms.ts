@@ -498,7 +498,8 @@ export const ms: TranslationSchema = {
       off: 'Tidak pernah',
       auto: 'Auto',
       always: 'Sentiasa',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Sambung semula tatal selepas ${seconds} s`
   },
   protectedLayout: {
     profile: 'Utama',
@@ -3753,5 +3754,13 @@ export const ms: TranslationSchema = {
     sizeUnknown: 'Saiznya belum diketahui, jadi tidak ada peratusan.',
     percentReal: 'Peratusan itu nyata dan dikemas kini setiap 2 saat.',
     showExplanationA11y: 'Tunjukkan penjelasan'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Tatal automatik disambung dalam ${seconds} s`,
+    title: 'Sambung semula tatal automatik',
+    description: (seconds) => `Selepas menatal secara manual, tatal automatik disambung semula dengan sendirinya selepas ${seconds} saat. Nombor di sebelah butang ⬍ menunjukkan masa yang tinggal. Ketik ⬍ untuk menyambung serta-merta.`,
+    toggle: 'Sambung automatik',
+    closeA11y: 'Tutup',
+    close: 'Tutup',
   }
 }

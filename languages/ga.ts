@@ -498,7 +498,8 @@ export const ga: TranslationSchema = {
       off: 'Choíche',
       auto: 'Uath',
       always: 'I gcónaí',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Atosaigh an scrollú tar éis ${seconds} s`
   },
   protectedLayout: {
     profile: 'Baile',
@@ -3753,5 +3754,13 @@ export const ga: TranslationSchema = {
     sizeUnknown: 'Níl an méid ar eolas go fóill, mar sin níl aon chéatadán ann.',
     percentReal: 'Tá an céatadán fíor agus déantar é a nuashonrú gach 2 soicind.',
     showExplanationA11y: 'Léargas a thaispeáint'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Atosóidh an uathscrollú i gceann ${seconds} s`,
+    title: 'Atosú an uathscrollaithe',
+    description: (seconds) => `Tar éis scrollú de láimh, atosaíonn an t-uathscrollú de féin tar éis ${seconds} soicind. Léiríonn an uimhir cois an chnaipe ⬍ an t-am atá fágtha. Tapáil ⬍ chun atosú láithreach.`,
+    toggle: 'Uath-atosú',
+    closeA11y: 'Dún',
+    close: 'Dún',
   }
 }

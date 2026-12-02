@@ -498,7 +498,8 @@ export const nn: TranslationSchema = {
       off: 'Aldri',
       auto: 'Auto',
       always: 'Alltid',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Hald fram rullinga etter ${seconds} s`
   },
   protectedLayout: {
     profile: 'Hjem',
@@ -3753,5 +3754,13 @@ export const nn: TranslationSchema = {
     sizeUnknown: 'Storleiken er ikkje kjend enno, så det finst ingen prosent.',
     percentReal: 'Desse prosentane er reelle og vert oppdaterte kvart andre sekund.',
     showExplanationA11y: 'Vis forklaring'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Automatisk rulling held fram om ${seconds} s`,
+    title: 'Hald fram automatisk rulling',
+    description: (seconds) => `Etter manuell rulling held automatisk rulling fram av seg sjølv etter ${seconds} sekund. Talet ved sida av ⬍-knappen viser kor mykje tid som er att. Trykk på ⬍ for å halde fram med ein gong.`,
+    toggle: 'Automatisk framhald',
+    closeA11y: 'Lukk',
+    close: 'Lukk',
   }
 }

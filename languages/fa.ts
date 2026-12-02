@@ -506,7 +506,8 @@ export const fa: TranslationSchema = {
       off: 'هرگز',
       auto: 'خودکار',
       always: 'همیشه',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `ازسرگیری خودکار پیمایش پس از ${seconds} ثانیه`
   },
 
   protectedLayout: {
@@ -3766,5 +3767,13 @@ export const fa: TranslationSchema = {
   },
   subtitles: {
     noSubtitles: 'زیرنویس وجود ندارد'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `پیمایش خودکار تا ${seconds} ثانیه دیگر ادامه می‌یابد`,
+    title: 'ازسرگیری پیمایش خودکار',
+    description: (seconds) => `پس از پیمایش دستی، پیمایش خودکار پس از ${seconds} ثانیه خودش ادامه می‌یابد. عدد کنار دکمه ⬍ زمان باقی‌مانده را نشان می‌دهد. برای ازسرگیری فوری روی ⬍ بزنید.`,
+    toggle: 'ازسرگیری خودکار',
+    closeA11y: 'بستن',
+    close: 'بستن',
   }
 }

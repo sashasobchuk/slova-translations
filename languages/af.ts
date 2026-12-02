@@ -498,7 +498,8 @@ export const af: TranslationSchema = {
       off: 'Nooit',
       auto: 'Outo',
       always: 'Altyd',
-    }
+    },
+    autoScrollCountdownLabel: (seconds) => `Hervat blaai outomaties ná ${seconds} s`
   },
   protectedLayout: {
     profile: 'Tuis',
@@ -3753,5 +3754,13 @@ export const af: TranslationSchema = {
     sizeUnknown: 'Die grootte is nog nie bekend nie, so daar is geen persentasie nie.',
     percentReal: 'Die persentasie is werklik en word elke 2 sekondes opgedateer.',
     showExplanationA11y: 'Vertoon verduideliking'
+  },
+  autoScrollCountdown: {
+    badgeA11y: (seconds) => `Outo-blaai hervat oor ${seconds} s`,
+    title: 'Outo-blaai hervat',
+    description: (seconds) => `Ná handmatige blaai hervat outo-blaai self ná ${seconds} sekondes. Die getal langs die ⬍-knoppie wys hoeveel tyd oor is. Tik ⬍ om dadelik te hervat.`,
+    toggle: 'Outo-hervat',
+    closeA11y: 'Sluit',
+    close: 'Sluit',
   }
 }
