@@ -419,14 +419,19 @@ export const yue: TranslationSchema = {
         settings: ' 設定',
         restoreScroll: ' 恢复自动滚动',
         retry: ' 再試一次',
-        close: ' 接近'
+        close: ' 接近',
+        tutorial: '教學（影片提示）',
+        hint: '燈膽 💡（動態提示）',
+        translate: '句子翻譯（文）',
+        share: '點樣分享影片（↗）'
       },
       buttonsVisibility: '👁 按可見性',
       popupTitle: '字幕翻译弹出窗口',
       headerButtons: '標題按',
       furigana: '漢字上面嘅 Furigana',
       functionWords: ' 函數詞 (粒子,連結)',
-      unknownWords: ' 字典之外嘅詞 (俗語,名稱)'
+      unknownWords: ' 字典之外嘅詞 (俗語,名稱)',
+      highlightAsColor: '用字詞顏色代替底線'
     },
     subtitleThresholds: {
       title: '字幕自动滚动值',

@@ -419,14 +419,19 @@ export const sa: TranslationSchema = {
         settings: ' विन्यासः',
         restoreScroll: ' स्वतः स्क्रोलः पुनः स्थापयतु',
         retry: ' पुनः प्रयत्नं कुरुत',
-        close: ' समीपम्'
+        close: ' समीपम्',
+        tutorial: 'शिक्षा (वीडियो सूचना)',
+        hint: 'दीपः 💡 (गतिशीला सूचना)',
+        translate: 'वाक्यानुवादः (文)',
+        share: 'वीडियो कथं साझा करणीयम् (↗)'
       },
       buttonsVisibility: '👁 बटन दृश्यता',
       popupTitle: 'उपशीर्षक अनुवाद पॉपअप',
       headerButtons: 'हेडर-बटन्',
       furigana: 'काञ्जीयाः उपरि फुरिगाना',
       functionWords: ' कार्यशब्दः (कण, लिङ्)',
-      unknownWords: ' शब्दकोशस्य बहिः शब्दः (स्लेङ्गः, नामानि)'
+      unknownWords: ' शब्दकोशस्य बहिः शब्दः (स्लेङ्गः, नामानि)',
+      highlightAsColor: 'रेखाङ्कनस्थाने शब्दस्य वर्णः'
     },
     subtitleThresholds: {
       title: 'उपशीर्षक-स्वतः स्क्रोल सीमाः',

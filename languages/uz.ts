@@ -419,14 +419,19 @@ export const uz: TranslationSchema = {
         settings: ' Sozlamalar',
         restoreScroll: ' Avtomatik oʻtishni tiklash',
         retry: ' Yana urinib koʻring',
-        close: ' Yaqin'
+        close: ' Yaqin',
+        tutorial: 'Qo\'llanma (video maslahat)',
+        hint: 'Lampochka 💡 (dinamik maslahat)',
+        translate: 'Gaplarni tarjima qilish (文)',
+        share: 'Videoni qanday ulashish mumkin (↗)'
       },
       buttonsVisibility: '👁 Tugma koʻrinishi',
       popupTitle: 'Subtitrlar tarjimasi paydo boʻladi',
       headerButtons: 'Sarlavha tugmalari',
       furigana: 'Kanji ustida Furigana',
       functionWords: ' Funksiya so\'zlari (qismlar, bog\'lanishlar)',
-      unknownWords: ' Lug\'atdan tashqari so\'zlar (slang, ismlar)'
+      unknownWords: ' Lug\'atdan tashqari so\'zlar (slang, ismlar)',
+      highlightAsColor: 'Tagchiziq o\'rniga so\'z rangi'
     },
     subtitleThresholds: {
       title: 'Subtitrlarni avtomatik oʻchirish chegarasi',

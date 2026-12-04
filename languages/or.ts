@@ -419,14 +419,19 @@ export const or: TranslationSchema = {
         settings: ' ସଂରଚନା',
         restoreScroll: ' ଅଟୋସ୍କ୍ରୋଲକୁ ପୁନଃସ୍ଥାପନ କରନ୍ତୁ',
         retry: ' ପୁଣିଥରେ ଚେଷ୍ଟା କରନ୍ତୁ',
-        close: ' ବନ୍ଦ କରିବା'
+        close: ' ବନ୍ଦ କରିବା',
+        tutorial: 'ଟ୍ୟୁଟୋରିଆଲ୍ (ଭିଡିଓ ସଙ୍କେତ)',
+        hint: 'ବଲ୍ବ 💡 (ଡାଇନାମିକ୍ ସଙ୍କେତ)',
+        translate: 'ବାକ୍ୟ ଅନୁବାଦ (文)',
+        share: 'ଭିଡିଓ କିପରି ସେୟାର କରିବେ (↗)'
       },
       buttonsVisibility: '👁 ବଟନ ଦୃଶ୍ୟମାନତା',
       popupTitle: 'ସବଟାଇଟଲ ଅନୁବାଦ ପପଅପ',
       headerButtons: 'ହେଡର ବଟନ',
       furigana: 'କାଞ୍ଜି ଉପରେ ଫୁରିଗାନା',
       functionWords: ' କାର୍ଯ୍ୟ ଶବ୍ଦ (କଣିକା, ଲିଙ୍କ୍)',
-      unknownWords: ' ଶବ୍ଦକୋଷ ବାହାରେ ଥିବା ଶବ୍ଦ (ଶ୍ଲଙ୍ଗ, ନାମ)'
+      unknownWords: ' ଶବ୍ଦକୋଷ ବାହାରେ ଥିବା ଶବ୍ଦ (ଶ୍ଲଙ୍ଗ, ନାମ)',
+      highlightAsColor: 'ଅଣ୍ଡରଲାଇନ୍ ବଦଳରେ ଶବ୍ଦର ରଙ୍ଗ'
     },
     subtitleThresholds: {
       title: 'ସ୍ୱୟଂଚାଳିତ ସବଟାଇଟଲ୍ ସ୍କ୍ରୋଲ୍ ସୀମା',

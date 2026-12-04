@@ -419,14 +419,19 @@ export const gu: TranslationSchema = {
         settings: ' સેટિંગ્સ',
         restoreScroll: ' સ્વયંસંચાલિત સ્ક્રોલ પુનઃસ્થાપિત કરો',
         retry: ' ફરી પ્રયાસ કરો',
-        close: ' બંધ'
+        close: ' બંધ',
+        tutorial: 'ટ્યુટોરિયલ (વિડિઓ સંકેત)',
+        hint: 'બલ્બ 💡 (ગતિશીલ સંકેત)',
+        translate: 'વાક્યોનો અનુવાદ (文)',
+        share: 'વિડિઓ કેવી રીતે શેર કરવો (↗)'
       },
       buttonsVisibility: '👁 બટન દૃશ્યતા',
       popupTitle: 'સબટાઈટલ અનુવાદ પોપઅપ',
       headerButtons: 'હેડર બટનો',
       furigana: 'કાન્જી ઉપર ફુરિગાના',
       functionWords: ' કાર્ય શબ્દો (કણો, લિંક્સ)',
-      unknownWords: ' શબ્દકોશની બહારના શબ્દો (સ્લેંગ, નામો)'
+      unknownWords: ' શબ્દકોશની બહારના શબ્દો (સ્લેંગ, નામો)',
+      highlightAsColor: 'અન્ડરલાઇનને બદલે શબ્દનો રંગ'
     },
     subtitleThresholds: {
       title: 'સબટાઈટલ ઓટો-સ્ક્રોલ થ્રેશોલ્ડ્સ',

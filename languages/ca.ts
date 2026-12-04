@@ -419,14 +419,19 @@ export const ca: TranslationSchema = {
         settings: '⚙ Configuració',
         restoreScroll: '⬍ Restaura el desplaçament automàtic',
         retry: '↻ Torna-ho a provar',
-        close: '✕ Tanca'
+        close: '✕ Tanca',
+        tutorial: 'Tutorial (pista en vídeo)',
+        hint: 'Bombeta 💡 (pista dinàmica)',
+        translate: 'Traducció de frases (文)',
+        share: 'Com compartir un vídeo (↗)'
       },
       buttonsVisibility: '👁 Visibilitat dels botons',
       popupTitle: 'Finestra emergent de traducció de subtítols',
       headerButtons: 'Botons de la capçalera',
       furigana: 'Furigana sobre els kanji',
       functionWords: '🔗 Paraules funcionals (partícules, nexes)',
-      unknownWords: '❔ Paraules fora del diccionari (argot, noms)'
+      unknownWords: '❔ Paraules fora del diccionari (argot, noms)',
+      highlightAsColor: 'Color de les paraules en lloc del subratllat'
     },
     subtitleThresholds: {
       title: 'Llindars de desplaçament automàtic dels subtítols',

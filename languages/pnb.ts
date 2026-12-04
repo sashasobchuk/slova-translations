@@ -420,14 +420,19 @@ export const pnb: TranslationSchema = {
         settings: '⚙ سیٹنگاں',
         restoreScroll: '⬍ آٹو سکرول بحال کرو',
         retry: '↻ فیر کوشش کرو',
-        close: '✕ بند کرو'
+        close: '✕ بند کرو',
+        tutorial: 'ٹیوٹوریل (ویڈیو اشارہ)',
+        hint: 'بلب 💡 (متحرک اشارہ)',
+        translate: 'جملیاں دا ترجمہ (文)',
+        share: 'ویڈیو کیویں شیئر کرنی اے (↗)'
       },
       buttonsVisibility: '👁 بٹن دی نمائش',
       popupTitle: 'سب ٹائٹل ترجمہ پاپ اپ',
       headerButtons: 'ہیڈر بٹن',
       furigana: 'کانجی دے اتے فوریگانا',
       functionWords: '🔗 فنکشنل الفاظ (ذرات، ربط)',
-      unknownWords: '❔ لغت توں باہر الفاظ (سلینگ، ناں)'
+      unknownWords: '❔ لغت توں باہر الفاظ (سلینگ، ناں)',
+      highlightAsColor: 'انڈرلائن دی تھاں لفظ دا رنگ'
     },
     subtitleThresholds: {
       title: 'سب ٹائٹل آٹو سکرول تھریشولڈز',

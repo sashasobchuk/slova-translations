@@ -419,14 +419,19 @@ export const sq: TranslationSchema = {
         settings: ' Parametrat',
         restoreScroll: ' Rivendoseni rrotullimin automatik',
         retry: ' Provoni përsëri',
-        close: ' Afër'
+        close: ' Afër',
+        tutorial: 'Udhëzues (këshillë video)',
+        hint: 'Llamba 💡 (këshillë dinamike)',
+        translate: 'Përkthimi i fjalive (文)',
+        share: 'Si ta ndash një video (↗)'
       },
       buttonsVisibility: '👁 Dukshmëria e butonit',
       popupTitle: 'Përkthimi i titrave',
       headerButtons: 'Butonat e kokës',
       furigana: 'Furigana mbi Kanji',
       functionWords: ' Fjalët funksionale (grimcat, lidhjet)',
-      unknownWords: ' Fjalë jashtë fjalorit (slang, emra)'
+      unknownWords: ' Fjalë jashtë fjalorit (slang, emra)',
+      highlightAsColor: 'Ngjyra e fjalëve në vend të nënvizimit'
     },
     subtitleThresholds: {
       title: 'Pragu i rrotullimit automatik të titrave',

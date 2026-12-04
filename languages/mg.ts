@@ -419,14 +419,19 @@ export const mg: TranslationSchema = {
         settings: ' Famaritana',
         restoreScroll: ' Famerenana ny fihodinana mandeha ho azy',
         retry: ' Andramo indray',
-        close: ' Manakaiky'
+        close: ' Manakaiky',
+        tutorial: 'Fampianarana (toromarika horonan-tsary)',
+        hint: 'Lamba 💡 (toromarika mihetsika)',
+        translate: 'Fandikana fehezanteny (文)',
+        share: 'Ahoana ny fizarana horonan-tsary (↗)'
       },
       buttonsVisibility: '👁 Ny fahitana ny bokotra',
       popupTitle: 'Fandikana dikanteny popup',
       headerButtons: 'Bokotra lohateny',
       furigana: 'Furigana eo ambonin\'ny Kanji',
       functionWords: ' Teny fiasa (fizarana, rohy)',
-      unknownWords: ' Teny tsy ao amin\'ny rakibolana (slang, anarana)'
+      unknownWords: ' Teny tsy ao amin\'ny rakibolana (slang, anarana)',
+      highlightAsColor: 'Loko teny fa tsy tsipika ambany'
     },
     subtitleThresholds: {
       title: 'Tombontsoa ho an\'ny fihodinan\'ny dikanteny',

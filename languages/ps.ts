@@ -419,14 +419,19 @@ export const ps: TranslationSchema = {
         settings: ' تنظیمات',
         restoreScroll: ' د اتوماتیک سکرول بیرته راګرځول',
         retry: ' یو ځل بیا هڅه وکړئ',
-        close: ' نږدې'
+        close: ' نږدې',
+        tutorial: 'ښوونه (د ویډیو اشاره)',
+        hint: 'څراغ 💡 (متحرک اشاره)',
+        translate: 'د جملو ژباړه (文)',
+        share: 'ویډیو څنګه شریکول (↗)'
       },
       buttonsVisibility: '👁 د تڼۍ لیدلوری',
       popupTitle: 'د فرعي سرلیکونو ژباړه پاپ اپ',
       headerButtons: 'د سرلیک تڼۍ',
       furigana: 'د کانجي څخه پورته فوريګانا',
       functionWords: ' دندې کلمې (پارټیکلونه ، لینکونه)',
-      unknownWords: ' د لغت څخه بهر کلمې (سلنګ ، نومونه)'
+      unknownWords: ' د لغت څخه بهر کلمې (سلنګ ، نومونه)',
+      highlightAsColor: 'د لاندې کرښې پر ځای د کلمې رنګ'
     },
     subtitleThresholds: {
       title: 'د فرعي سرلیکونو د اتومات سکرول حدونه',

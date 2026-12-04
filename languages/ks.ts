@@ -419,14 +419,19 @@ export const ks: TranslationSchema = {
         settings: ' ترتیبات',
         restoreScroll: ' آٹو سکرول بحال',
         retry: 'دوبارہ چھان بین کریں',
-        close: ' بند چِھ گژھان'
+        close: ' بند چِھ گژھان',
+        tutorial: 'ٹیوٹوریَل (ویڈیو اشارہ)',
+        hint: 'بلب 💡 (متحرک اشارہ)',
+        translate: 'جملن ہُنٛد ترجمہ (文)',
+        share: 'ویڈیو کیازِ شیئر کرُن (↗)'
       },
       buttonsVisibility: '👁 بٹن کی مرئیت',
       popupTitle: 'سب ٹائٹل ترجمہ پاپ اپ',
       headerButtons: 'ہیڈر بٹن',
       furigana: 'کانجی پیٹھ فوریگانا',
       functionWords: ' فنکشنل ورڈز (پارٹیکلز، لنکس)',
-      unknownWords: 'ڈکشنری نیبر لفظ (سلنگ، ناو)'
+      unknownWords: 'ڈکشنری نیبر لفظ (سلنگ، ناو)',
+      highlightAsColor: 'انڈرلائن ہِشہ لفظن ہُند رنگ'
     },
     subtitleThresholds: {
       title: 'سب ٹائٹل آٹو اسکرول تھریسلز',

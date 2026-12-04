@@ -420,14 +420,19 @@ export const jv: TranslationSchema = {
         settings: '⚙ Setelan',
         restoreScroll: '⬍ Pulihake gulung otomatis',
         retry: '↻ Coba maneh',
-        close: '✕ Tutup'
+        close: '✕ Tutup',
+        tutorial: 'Tutorial (pitunjuk video)',
+        hint: 'Bolam 💡 (pitunjuk dinamis)',
+        translate: 'Terjemahan ukara (文)',
+        share: 'Cara nuduhake video (↗)'
       },
       buttonsVisibility: '👁 Visibilitas tombol',
       popupTitle: 'Popup terjemahan subtitle',
       headerButtons: 'Tombol irah-irah',
       furigana: 'Furigana ing ndhuwur Kanji',
       functionWords: '🔗 Tembung fungsi (partikel, penghubung)',
-      unknownWords: '❔ Tembung ing njaba kamus (slang, jeneng)'
+      unknownWords: '❔ Tembung ing njaba kamus (slang, jeneng)',
+      highlightAsColor: 'Warna tembung tinimbang garis ngisor'
     },
     subtitleThresholds: {
       title: 'Ambang batas gulir otomatis subtitle',

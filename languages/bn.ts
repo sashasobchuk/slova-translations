@@ -425,14 +425,19 @@ export const bn: TranslationSchema = {
         settings: '⚙ সেটিংস',
         restoreScroll: '⬍ অটোস্ক্রল পুনরুদ্ধার করুন',
         retry: '↻ আবার চেষ্টা করুন',
-        close: '✕ বন্ধ করুন'
+        close: '✕ বন্ধ করুন',
+        tutorial: 'টিউটোরিয়াল (ভিডিও ইঙ্গিত)',
+        hint: 'বাল্ব 💡 (ডায়নামিক ইঙ্গিত)',
+        translate: 'বাক্যের অনুবাদ (文)',
+        share: 'কীভাবে ভিডিও শেয়ার করবেন (↗)'
       },
       buttonsVisibility: '👁 বাটনের দৃশ্যমানতা',
       popupTitle: 'সাবটাইটেল অনুবাদ পপআপ',
       headerButtons: 'হেডার বোতাম',
       furigana: 'কাঞ্জির উপর ফুরিগানা',
       functionWords: '🔗 কার্যকরী শব্দ (কণা, সংযোজক)',
-      unknownWords: '❔ অভিধানের বাইরের শব্দ (স্ল্যাং, নাম)'
+      unknownWords: '❔ অভিধানের বাইরের শব্দ (স্ল্যাং, নাম)',
+      highlightAsColor: 'আন্ডারলাইনের বদলে শব্দের রং'
     },
     subtitleThresholds: {
       title: 'সাবটাইটেল অটো-স্ক্রোল থ্রেশহোল্ড',

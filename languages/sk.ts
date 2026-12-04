@@ -419,14 +419,19 @@ export const sk: TranslationSchema = {
         settings: '⚙ Nastavenia',
         restoreScroll: '⬍ Obnoviť automatické posúvanie',
         retry: '↻ Skúsiť znova',
-        close: '✕ Zavrieť'
+        close: '✕ Zavrieť',
+        tutorial: 'Návod (video nápoveda)',
+        hint: 'Žiarovka 💡 (dynamická nápoveda)',
+        translate: 'Preklad viet (文)',
+        share: 'Ako zdieľať video (↗)'
       },
       buttonsVisibility: '👁 Viditeľnosť tlačidiel',
       popupTitle: 'Vyskakovacie okno prekladu titulkov',
       headerButtons: 'Tlačidlá hlavičky',
       furigana: 'Furigana nad kandži',
       functionWords: '🔗 Funkčné slová (častice, spojky)',
-      unknownWords: '❔ Slová mimo slovníka (slang, mená)'
+      unknownWords: '❔ Slová mimo slovníka (slang, mená)',
+      highlightAsColor: 'Farba slov namiesto podčiarknutia'
     },
     subtitleThresholds: {
       title: 'Prahové hodnoty automatického posúvania titulkov',

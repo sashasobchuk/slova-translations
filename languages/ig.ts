@@ -419,14 +419,19 @@ export const ig: TranslationSchema = {
         settings: ' Ntọala',
         restoreScroll: ' Weghachite akpaaka',
         retry: ' Gbalịa ọzọ',
-        close: ' Nso'
+        close: ' Nso',
+        tutorial: 'Ntuziaka (ndụmọdụ vidiyo)',
+        hint: 'Bọlbụ 💡 (ndụmọdụ na-agbanwe)',
+        translate: 'Ntụgharị okwu (文)',
+        share: 'Otu esi kerịta vidiyo (↗)'
       },
       buttonsVisibility: '👁 bọtịnụ visibiliti',
       popupTitle: 'Subtitle translation mmapụta',
       headerButtons: 'Bọtịnụ isi',
       furigana: 'Furigana dị n\'elu Kanji',
       functionWords: ' Okwu ọrụ (ụyọkọ, njikọ)',
-      unknownWords: ' Okwu ndị na-adịghị n\'akwụkwọ ọkọwa okwu (okwu ndị e ji eme ihe n\'oge ochie, aha)'
+      unknownWords: ' Okwu ndị na-adịghị n\'akwụkwọ ọkọwa okwu (okwu ndị e ji eme ihe n\'oge ochie, aha)',
+      highlightAsColor: 'Agba okwu kama akara n\'okpuru'
     },
     subtitleThresholds: {
       title: 'Nkọwa okwu akpaaka-ịgagharị thresholds',

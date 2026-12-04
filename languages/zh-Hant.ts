@@ -428,14 +428,19 @@ export const zhHant: TranslationSchema = {
         settings: '⚙ 設定',
         restoreScroll: '⬍ 恢復自動捲動',
         retry: '↻ 重試',
-        close: '✕ 關閉'
+        close: '✕ 關閉',
+        tutorial: '教學（影片提示）',
+        hint: '燈泡 💡（動態提示）',
+        translate: '句子翻譯（文）',
+        share: '如何分享影片（↗）'
       },
       buttonsVisibility: '👁 按鈕可見性',
       popupTitle: '字幕翻譯彈窗',
       headerButtons: '頁首按鈕',
       furigana: '假名注音於漢字上方',
       functionWords: '🔗 功能詞（助詞、連詞）',
-      unknownWords: '❔ 詞典之外的詞彙（俚語、人名等）'
+      unknownWords: '❔ 詞典之外的詞彙（俚語、人名等）',
+      highlightAsColor: '用單字顏色取代底線'
     },
     subtitleThresholds: {
       title: '字幕自動滾動閾值',

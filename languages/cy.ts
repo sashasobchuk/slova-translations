@@ -419,14 +419,19 @@ export const cy: TranslationSchema = {
         settings: ' Gosodiadau',
         restoreScroll: ' Adfer llywio awtomatig',
         retry: ' Ceisiwch eto',
-        close: ' Ymunwch'
+        close: ' Ymunwch',
+        tutorial: 'Tiwtorial (awgrym fideo)',
+        hint: 'Bwlb golau 💡 (awgrym deinamig)',
+        translate: 'Cyfieithu brawddegau (文)',
+        share: 'Sut i rannu fideo (↗)'
       },
       buttonsVisibility: '👁 Gwelygedd botwm',
       popupTitle: 'Popup cyfieithu is-deitlau',
       headerButtons: 'Cwcis pennawd',
       furigana: 'Furigana uwchben Kanji',
       functionWords: ' geiriau swyddogaethol (particle, links)',
-      unknownWords: ' Geiriau y tu allan i\'r geiriadur (slang, enwau)'
+      unknownWords: ' Geiriau y tu allan i\'r geiriadur (slang, enwau)',
+      highlightAsColor: 'Lliw geiriau yn lle tanlinellu'
     },
     subtitleThresholds: {
       title: 'Trothwyni llywio is-deitl yn awtomatig',

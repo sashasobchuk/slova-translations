@@ -419,14 +419,19 @@ export const el: TranslationSchema = {
         settings: '⚙ Ρυθμίσεις',
         restoreScroll: '⬍ Επαναφορά αυτόματης κύλισης',
         retry: '↻ Δοκιμάστε ξανά',
-        close: '✕ Κλείσιμο'
+        close: '✕ Κλείσιμο',
+        tutorial: 'Οδηγός (βίντεο υπόδειξη)',
+        hint: 'Λαμπτήρας 💡 (δυναμική υπόδειξη)',
+        translate: 'Μετάφραση προτάσεων (文)',
+        share: 'Πώς να μοιραστείτε ένα βίντεο (↗)'
       },
       buttonsVisibility: '👁 Ορατότητα κουμπιών',
       popupTitle: 'Αναδυόμενο παράθυρο μετάφρασης υποτίτλων',
       headerButtons: 'Κουμπιά κεφαλίδας',
       furigana: 'Furigana πάνω από Kanji',
       functionWords: '🔗 Λειτουργικές λέξεις (μόρια, σύνδεσμοι)',
-      unknownWords: '❔ Λέξεις εκτός λεξικού (αργκό, ονόματα)'
+      unknownWords: '❔ Λέξεις εκτός λεξικού (αργκό, ονόματα)',
+      highlightAsColor: 'Χρώμα λέξεων αντί για υπογράμμιση'
     },
     subtitleThresholds: {
       title: 'Όρια αυτόματης κύλισης υποτίτλων',

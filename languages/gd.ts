@@ -419,14 +419,19 @@ export const gd: TranslationSchema = {
         settings: ' Suidhichidhean',
         restoreScroll: ' Ath-thòiseachadh fèin-ghluasad',
         retry: ' Feuch a-rithist',
-        close: ' Dìreach'
+        close: ' Dìreach',
+        tutorial: 'Oideachadh (hint bhidio)',
+        hint: 'Bulb 💡 (hint dynamach)',
+        translate: 'Eadar-theangachadh seantansan (文)',
+        share: 'Mar a cho-roinneas tu video (↗)'
       },
       buttonsVisibility: '👁 Sealladh a\' phutan',
       popupTitle: 'Popup eadar-theangachadh fo-thiotalan',
       headerButtons: 'Butan ceann-sgrìobhainn',
       furigana: 'Furigana os cionn Kanji',
       functionWords: ' Focail gnìomh (cuibhrichean, ceanglaichean)',
-      unknownWords: ' Facail taobh a-muigh an fhaclair (slang, ainmean)'
+      unknownWords: ' Facail taobh a-muigh an fhaclair (slang, ainmean)',
+      highlightAsColor: 'Dath fhaclan an àite fo-loidhne'
     },
     subtitleThresholds: {
       title: 'Àrd-ìre fèin-scrollaidh fo-thiotalan',

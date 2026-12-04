@@ -419,14 +419,19 @@ export const ga: TranslationSchema = {
         settings: ' Suímh',
         restoreScroll: ' Autoscroll a athbhunú',
         retry: ' Déan iarracht arís',
-        close: ' Dlúth'
+        close: ' Dlúth',
+        tutorial: 'Teagasc (leid físe)',
+        hint: 'Bolgán solais 💡 (leid dinimiciúil)',
+        translate: 'Aistriú abairtí (文)',
+        share: 'Conas físeán a roinnt (↗)'
       },
       buttonsVisibility: '👁 Léitheoireacht cnaipí',
       popupTitle: 'Aistriúchán fo-theanga popup',
       headerButtons: 'Cnaipí ceannteideal',
       furigana: 'Furigana os cionn Kanji',
       functionWords: ' Focail fheidhmiúla (páirtíní, naisc)',
-      unknownWords: ' Focail lasmuigh den foclóir (slang, ainmneacha)'
+      unknownWords: ' Focail lasmuigh den foclóir (slang, ainmneacha)',
+      highlightAsColor: 'Dath focal in ionad tanalaithe'
     },
     subtitleThresholds: {
       title: 'Tairseacha scrollaithe uathoibríoch fo-theanga',

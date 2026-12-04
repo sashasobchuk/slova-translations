@@ -419,14 +419,19 @@ export const az: TranslationSchema = {
         settings: ' Ayarlar',
         restoreScroll: ' Avtomatik sürüşməni bərpa edin',
         retry: ' Yenidən cəhd edin',
-        close: ' Yaxın'
+        close: ' Yaxın',
+        tutorial: 'Təlimat (video ipucu)',
+        hint: 'Lampa 💡 (dinamik ipucu)',
+        translate: 'Cümlə tərcüməsi (文)',
+        share: 'Videonu necə paylaşmaq olar (↗)'
       },
       buttonsVisibility: '👁 Düğmənin görünürlüyü',
       popupTitle: 'Altyazı tərcümə popup',
       headerButtons: 'Başlıq düymələri',
       furigana: 'Furigana Kanji\'nin üstündə',
       functionWords: ' Funksiya sözləri (hissəciklər, əlaqələr)',
-      unknownWords: ' Lüğətdən kənar sözlər (slang, adlar)'
+      unknownWords: ' Lüğətdən kənar sözlər (slang, adlar)',
+      highlightAsColor: 'Altından xətt əvəzinə söz rəngi'
     },
     subtitleThresholds: {
       title: 'Altyazı avtomatik sürüşmə hədləri',

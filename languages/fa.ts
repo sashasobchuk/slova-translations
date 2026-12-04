@@ -427,14 +427,19 @@ export const fa: TranslationSchema = {
         settings: '⚙ تنظیمات',
         restoreScroll: '⬍ بازیابی اسکرول خودکار',
         retry: '↻ تلاش مجدد',
-        close: '✕ بستن'
+        close: '✕ بستن',
+        tutorial: 'آموزش (راهنمای ویدیویی)',
+        hint: 'لامپ 💡 (راهنمای پویا)',
+        translate: 'ترجمه جمله‌ها (文)',
+        share: 'چگونه ویدیو را به اشتراک بگذاریم (↗)'
       },
       buttonsVisibility: '👁 قابلیت دید دکمه‌ها',
       popupTitle: 'پنجره پاپ‌آپ ترجمه زیرنویس',
       headerButtons: 'دکمه‌های هدر',
       furigana: 'فوریگانا بالای کانجی',
       functionWords: '🔗 کلمات عملکردی (ذرات، پیوندها)',
-      unknownWords: '❔ کلمات خارج از فرهنگ لغت (عامه‌پسند، اسامی)'
+      unknownWords: '❔ کلمات خارج از فرهنگ لغت (عامه‌پسند، اسامی)',
+      highlightAsColor: 'رنگ کلمه به‌جای زیرخط'
     },
     subtitleThresholds: {
       title: 'آستانه‌های پیمایش خودکار زیرنویس',

@@ -419,14 +419,19 @@ export const be: TranslationSchema = {
         settings: ' Налады',
         restoreScroll: ' Аднаўленне аўтазвароту',
         retry: ' Паспрабуйце яшчэ раз',
-        close: ' Блізка'
+        close: ' Блізка',
+        tutorial: 'Туторыял (відэа-падказка)',
+        hint: 'Лямпачка 💡 (дынамічная падказка)',
+        translate: 'Пераклад сказаў (文)',
+        share: 'Як падзяліцца відэа (↗)'
       },
       buttonsVisibility: '👁 Бачнасць кнопкі',
       popupTitle: 'Папулярнае акно перакладу субтытраў',
       headerButtons: 'Нагалоўе кнопкі',
       furigana: 'Фурыгана над кандзі',
       functionWords: ' Функцыянальныя словы (часціцы, спасылкі)',
-      unknownWords: ' Словы па-за слоўнікам (слэнг, імёны)'
+      unknownWords: ' Словы па-за слоўнікам (слэнг, імёны)',
+      highlightAsColor: 'Колер слоў замест падкрэслівання'
     },
     subtitleThresholds: {
       title: 'Парог аўтаматычнага пракруткі субтытраў',

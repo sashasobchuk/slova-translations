@@ -419,14 +419,19 @@ export const ht: TranslationSchema = {
         settings: ' Anviwònman',
         restoreScroll: ' Retabli otomatikman',
         retry: ' Eseye ankò',
-        close: ' Fèmen'
+        close: ' Fèmen',
+        tutorial: 'Tutoryèl (konsèy videyo)',
+        hint: 'Anpoul 💡 (konsèy dinamik)',
+        translate: 'Tradiksyon fraz (文)',
+        share: 'Kijan pou pataje yon videyo (↗)'
       },
       buttonsVisibility: '👁 Bouton vizibilite',
       popupTitle: 'Subtitles tradiksyon popup',
       headerButtons: 'Bouton tèt',
       furigana: 'Furigana pi wo pase Kanji',
       functionWords: ' Pawòl fonksyon (patikil, lyen)',
-      unknownWords: ' Mo ki pa nan diksyonè a (lang, non)'
+      unknownWords: ' Mo ki pa nan diksyonè a (lang, non)',
+      highlightAsColor: 'Koulè mo olye de souliyen'
     },
     subtitleThresholds: {
       title: 'Tèm Auto-Scroll nan subtitles',

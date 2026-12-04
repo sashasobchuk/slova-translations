@@ -419,14 +419,19 @@ export const ur: TranslationSchema = {
         settings: '⚙ ترتیبات',
         restoreScroll: '⬍ آٹو اسکرول بحال کریں',
         retry: '↻ دوبارہ کوشش کریں',
-        close: '✕ بند کریں'
+        close: '✕ بند کریں',
+        tutorial: 'ٹیوٹوریل (ویڈیو اشارہ)',
+        hint: 'بلب 💡 (متحرک اشارہ)',
+        translate: 'جملوں کا ترجمہ (文)',
+        share: 'ویڈیو کیسے شیئر کریں (↗)'
       },
       buttonsVisibility: '👁 بٹنوں کی مرئیت',
       popupTitle: 'سب ٹائٹل ترجمہ پاپ اپ',
       headerButtons: 'ہیڈر بٹن',
       furigana: 'کانجی کے اوپر فوریگانا',
       functionWords: '🔗 وظیفائی الفاظ (حروف ربط، روابط)',
-      unknownWords: '❔ لغت سے باہر کے الفاظ (سلینگ، نام)'
+      unknownWords: '❔ لغت سے باہر کے الفاظ (سلینگ، نام)',
+      highlightAsColor: 'انڈر لائن کے بجائے لفظ کا رنگ'
     },
     subtitleThresholds: {
       title: 'سب ٹائٹل آٹو اسکرول کی حدیں',

@@ -419,14 +419,19 @@ export const mt: TranslationSchema = {
         settings: ' Settings',
         restoreScroll: ' Irrestawra l- awtoskroll',
         retry: ' Ipprova mill-ġdid',
-        close: ' Qrib'
+        close: ' Qrib',
+        tutorial: 'Tutorja (suġġeriment tal-video)',
+        hint: 'Bozza 💡 (suġġeriment dinamiku)',
+        translate: 'Traduzzjoni tas-sentenzi (文)',
+        share: 'Kif taqsam video (↗)'
       },
       buttonsVisibility: '👁 Viżibilità tal-buttuna',
       popupTitle: 'Popup tat-traduzzjoni tas-sottotitli',
       headerButtons: 'Il-buttuni tal-intestatura',
       furigana: 'Furigana \' l fuq minn Kanji',
       functionWords: ' Kelmiet ta\' funzjoni (partiċelli, rabtiet)',
-      unknownWords: ' Kelmiet barra mid-dizzjunarju (slang, ismijiet)'
+      unknownWords: ' Kelmiet barra mid-dizzjunarju (slang, ismijiet)',
+      highlightAsColor: 'Kulur tal-kliem minflok sottolinjar'
     },
     subtitleThresholds: {
       title: 'Il-limiti tas-scrolling awtomatiku tas-sottotitli',

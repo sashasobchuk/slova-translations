@@ -420,14 +420,19 @@ export const ku: TranslationSchema = {
         settings: '⚙ Mîheng',
         restoreScroll: '⬍ Vegerandina xwegerê',
         retry: '↻ Dîsa biceribîne',
-        close: '✕ Girtin'
+        close: '✕ Girtin',
+        tutorial: 'Rêbernameyî (ramana vîdyoyê)',
+        hint: 'Gilop 💡 (ramana dînamîk)',
+        translate: 'Wergera hevokan (文)',
+        share: 'Çawa vîdyoyekê parve bikî (↗)'
       },
       buttonsVisibility: '👁 Dîtinbariya bişkokan',
       popupTitle: 'Pencereya wergera binnivîsê',
       headerButtons: 'Bişkokên sernivîsê',
       furigana: 'Furigana li ser Kanji',
       functionWords: '🔗 Peyvên fonksîyonel (partîkul, girêdan)',
-      unknownWords: '❔ Peyvên li derveyî ferhengê (slang, nav)'
+      unknownWords: '❔ Peyvên li derveyî ferhengê (slang, nav)',
+      highlightAsColor: 'Rengê peyvan li şûna binxetê'
     },
     subtitleThresholds: {
       title: 'Rêjeyên xweser-xuyakirina jêrnivîsan',

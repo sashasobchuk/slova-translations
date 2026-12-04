@@ -419,14 +419,19 @@ export const lb: TranslationSchema = {
         settings: ' Astellunge',
         restoreScroll: ' Autoscroll restauréieren',
         retry: ' Probéiert nach eng Kéier',
-        close: ' Géint'
+        close: ' Géint',
+        tutorial: 'Tutorial (Videoshiweis)',
+        hint: 'Glühbir 💡 (dynamesche Hiweis)',
+        translate: 'Saz-Iwwersetzung (文)',
+        share: 'Wéi een e Video deelt (↗)'
       },
       buttonsVisibility: '👁 Knäppchen Visibilitéit',
       popupTitle: 'Ënnertitel Iwwersetzung Popup',
       headerButtons: 'Header Knäppchen',
       furigana: 'Furigana iwwer Kanji',
       functionWords: ' Funktiounswierder (Partikelen, Links)',
-      unknownWords: ' Wierder ausserhalb vum Wörterbuch (Slang, Nimm)'
+      unknownWords: ' Wierder ausserhalb vum Wörterbuch (Slang, Nimm)',
+      highlightAsColor: 'Wuertfaarf amplaz Ënnerstreechung'
     },
     subtitleThresholds: {
       title: 'Ënnertitelen Auto-Scroll Schwellen',

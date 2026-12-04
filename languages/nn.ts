@@ -419,14 +419,19 @@ export const nn: TranslationSchema = {
         settings: ' Innstillingar',
         restoreScroll: ' Gjenopprett automatisk rulling',
         retry: ' Prøv igjen',
-        close: ' Nær'
+        close: ' Nær',
+        tutorial: 'Rettleiing (videohint)',
+        hint: 'Lyspære 💡 (dynamisk hint)',
+        translate: 'Setningsomsetjing (文)',
+        share: 'Korleis dele ein video (↗)'
       },
       buttonsVisibility: '👁 Synlegheit for knapp',
       popupTitle: 'Omsetjing av undertekstar',
       headerButtons: 'Hovudknappar',
       furigana: 'Furigana ovanfor Kanji',
       functionWords: ' Funksjonsord (partiklar, lenkar)',
-      unknownWords: ' Ord utanfor ordbok (slang, namn)'
+      unknownWords: ' Ord utanfor ordbok (slang, namn)',
+      highlightAsColor: 'Ordfarge i staden for understreking'
     },
     subtitleThresholds: {
       title: 'Tråskel for automatisk rulling av undertekstar',

@@ -427,14 +427,19 @@ export const ar: TranslationSchema = {
         settings: '⚙ الإعدادات',
         restoreScroll: '⬍ استعادة التمرير التلقائي',
         retry: '↻ حاول مرة أخرى',
-        close: '✕ إغلاق'
+        close: '✕ إغلاق',
+        tutorial: 'الدليل (تلميح فيديو)',
+        hint: 'مصباح 💡 (تلميح ديناميكي)',
+        translate: 'ترجمة الجمل (文)',
+        share: 'كيفية مشاركة فيديو (↗)'
       },
       buttonsVisibility: '👁 رؤية الأزرار',
       popupTitle: 'نافذة ترجمة الترجمات',
       headerButtons: 'أزرار رأس الصفحة',
       furigana: 'فوريغانا فوق الكانجي',
       functionWords: '🔗 الكلمات الوظيفية (الجزيئات، الروابط)',
-      unknownWords: '❔ كلمات خارج القاموس (عامية، أسماء)'
+      unknownWords: '❔ كلمات خارج القاموس (عامية، أسماء)',
+      highlightAsColor: 'لون الكلمات بدل التسطير'
     },
     subtitleThresholds: {
       title: 'عتبات التمرير التلقائي للترجمة',

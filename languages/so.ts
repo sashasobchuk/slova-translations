@@ -419,14 +419,19 @@ export const so: TranslationSchema = {
         settings: ' Qaababka',
         restoreScroll: ' Dib u soo celinta tooska ah',
         retry: ' Isku day mar kale',
-        close: ' Ku dhow'
+        close: ' Ku dhow',
+        tutorial: 'Casharka (tilmaan muuqaal)',
+        hint: 'Gilgilka 💡 (tilmaan firfircoon)',
+        translate: 'Turjumaadda jumlado (文)',
+        share: 'Sida fiidiyoow loo wadaago (↗)'
       },
       buttonsVisibility: 'Muuqaalka badhanka',
       popupTitle: 'Daaqada soo baxda ee turjumaadda subtitle',
       headerButtons: 'Badhanka madaxa',
       furigana: 'Furigana oo ka sareysa Kanji',
       functionWords: ' Erayada shaqada (qaybaha, isku xidhka)',
-      unknownWords: ' Erayada aan ku jirin qaamuuska (qoraalka, magacyada)'
+      unknownWords: ' Erayada aan ku jirin qaamuuska (qoraalka, magacyada)',
+      highlightAsColor: 'Midabka erayada halkii hoosta laga xariijin lahaa'
     },
     subtitleThresholds: {
       title: 'Khadka tooska ah ee isku wareejinta qoraalka',

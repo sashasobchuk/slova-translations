@@ -420,14 +420,19 @@ export const he: TranslationSchema = {
         settings: '⚙ הגדרות',
         restoreScroll: '⬍ שחזר גלילה אוטומטית',
         retry: '↻ נסה שוב',
-        close: '✕ סגור'
+        close: '✕ סגור',
+        tutorial: 'מדריך (רמז וידאו)',
+        hint: 'נורה 💡 (רמז דינמי)',
+        translate: 'תרגום משפטים (文)',
+        share: 'איך לשתף סרטון (↗)'
       },
       buttonsVisibility: '👁 נראות כפתורים',
       popupTitle: 'חלון קופץ לתרגום כתוביות',
       headerButtons: 'כפתורי כותרת עליונה',
       furigana: 'פוריגאנה מעל קאנג\'י',
       functionWords: '🔗 מילות תפקיד (חלקי דיבר, קישורים)',
-      unknownWords: '❔ מילות חוץ-מילוניות (סלנג, שמות)'
+      unknownWords: '❔ מילות חוץ-מילוניות (סלנג, שמות)',
+      highlightAsColor: 'צבע מילים במקום קו תחתון'
     },
     subtitleThresholds: {
       title: 'ספי גלילה אוטומטית של כתוביות',

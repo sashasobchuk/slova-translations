@@ -419,14 +419,19 @@ export const ceb: TranslationSchema = {
         settings: ' Mga Setting',
         restoreScroll: ' Ibalik ang awtomatikong pag-scroll',
         retry: ' Sulayi pag-usab',
-        close: ' Hapit'
+        close: ' Hapit',
+        tutorial: 'Tutorial (video nga hint)',
+        hint: 'Bombilya 💡 (dinamikong hint)',
+        translate: 'Hubad sa mga sentensya (文)',
+        share: 'Unsaon pagpaambit og video (↗)'
       },
       buttonsVisibility: '👁 Pagpakita sa Button',
       popupTitle: 'Subtitle hubad popup',
       headerButtons: 'Mga butones sa ulohan',
       furigana: 'Furigana ibabaw sa Kanji',
       functionWords: ' Mga pulong sa gimbuhaton (mga partikulo, mga sumpay)',
-      unknownWords: ' Mga pulong sa gawas sa diksiyonaryo (slang, mga ngalan)'
+      unknownWords: ' Mga pulong sa gawas sa diksiyonaryo (slang, mga ngalan)',
+      highlightAsColor: 'Kolor sa pulong imbes nga ilalom nga linya'
     },
     subtitleThresholds: {
       title: 'Mga threshold sa auto-scroll sa subtitle',

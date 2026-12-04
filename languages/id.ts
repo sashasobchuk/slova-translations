@@ -419,14 +419,19 @@ export const id: TranslationSchema = {
         settings: '⚙ Pengaturan',
         restoreScroll: '⬍ Pulihkan gulir otomatis',
         retry: '↻ Coba lagi',
-        close: '✕ Tutup'
+        close: '✕ Tutup',
+        tutorial: 'Tutorial (petunjuk video)',
+        hint: 'Bohlam 💡 (petunjuk dinamis)',
+        translate: 'Terjemahan kalimat (文)',
+        share: 'Cara membagikan video (↗)'
       },
       buttonsVisibility: '👁 Visibilitas tombol',
       popupTitle: 'Popup terjemahan subtitel',
       headerButtons: 'Tombol header',
       furigana: 'Furigana di atas Kanji',
       functionWords: '🔗 Kata tugas (partikel, penghubung)',
-      unknownWords: '❔ Kata di luar kamus (slang, nama)'
+      unknownWords: '❔ Kata di luar kamus (slang, nama)',
+      highlightAsColor: 'Warna kata, bukan garis bawah'
     },
     subtitleThresholds: {
       title: 'Ambang batas gulir otomatis subtitel',

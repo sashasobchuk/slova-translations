@@ -419,14 +419,19 @@ export const pa: TranslationSchema = {
         settings: ' ਸੈਟਿੰਗ',
         restoreScroll: ' ਆਟੋਮੈਟਿਕ ਸਕਰੋਲ ਰੀਸਟੋਰ ਕਰੋ',
         retry: ' ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ',
-        close: ' ਨੇੜੇ'
+        close: ' ਨੇੜੇ',
+        tutorial: 'ਟਿਊਟੋਰਿਅਲ (ਵੀਡੀਓ ਸੰਕੇਤ)',
+        hint: 'ਬਲਬ 💡 (ਡਾਇਨਾਮਿਕ ਸੰਕੇਤ)',
+        translate: 'ਵਾਕਾਂ ਦਾ ਅਨੁਵਾਦ (文)',
+        share: 'ਵੀਡੀਓ ਕਿਵੇਂ ਸਾਂਝਾ ਕਰੀਏ (↗)'
       },
       buttonsVisibility: '👁 ਬਟਨ ਦੀ ਦਿੱਖ',
       popupTitle: 'ਉਪਸਿਰਲੇਖ ਅਨੁਵਾਦ ਪੌਪ-ਅਪ',
       headerButtons: 'ਸਿਰਲੇਖ ਬਟਨ',
       furigana: 'ਕਾਂਜੀ ਤੋਂ ਉੱਪਰ ਫੁਰਿਗਾਨਾ',
       functionWords: ' ਫੰਕਸ਼ਨ ਸ਼ਬਦ (ਕਣ, ਲਿੰਕ)',
-      unknownWords: ' ਸ਼ਬਦਕੋਸ਼ ਤੋਂ ਬਾਹਰ ਦੇ ਸ਼ਬਦ (ਸ਼ਬਦਾਵਲੀ, ਨਾਮ)'
+      unknownWords: ' ਸ਼ਬਦਕੋਸ਼ ਤੋਂ ਬਾਹਰ ਦੇ ਸ਼ਬਦ (ਸ਼ਬਦਾਵਲੀ, ਨਾਮ)',
+      highlightAsColor: 'ਰੇਖਾਂਕਨ ਦੀ ਥਾਂ ਸ਼ਬਦ ਦਾ ਰੰਗ'
     },
     subtitleThresholds: {
       title: 'ਉਪਸਿਰਲੇਖ ਆਟੋ-ਸਕਰੋਲ ਥ੍ਰੈਸ਼ਹੋਲਡਸ',

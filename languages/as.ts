@@ -419,14 +419,19 @@ export const as: TranslationSchema = {
         settings: ' ছেটিংছ',
         restoreScroll: ' স্বয়ংক্ৰিয়ভাৱে স্ক্ৰল কৰা পুনৰুদ্ধাৰ কৰক',
         retry: ' পুনৰ চেষ্টা কৰক',
-        close: ' বন্ধ কৰক'
+        close: ' বন্ধ কৰক',
+        tutorial: 'টিউটৰিয়েল (ভিডিঅ\' ইংগিত)',
+        hint: 'বাল্ব 💡 (গতিশীল ইংগিত)',
+        translate: 'বাক্যৰ অনুবাদ (文)',
+        share: 'ভিডিঅ\' কেনেকৈ শ্বেয়াৰ কৰিব (↗)'
       },
       buttonsVisibility: '👁 বাটন দৃশ্যমানতা',
       popupTitle: 'উপশাৰী অনুবাদ পপআপ',
       headerButtons: 'হেডাৰ বুটামসমূহ',
       furigana: 'কানজিৰ ওপৰত ফুৰিগানা',
       functionWords: ' কাৰ্য্য শব্দ (কণা, লিংক)',
-      unknownWords: ' অভিধানৰ বাহিৰৰ শব্দ (স্লেং, নাম)'
+      unknownWords: ' অভিধানৰ বাহিৰৰ শব্দ (স্লেং, নাম)',
+      highlightAsColor: 'তলদাগৰ ঠাইত শব্দৰ ৰং'
     },
     subtitleThresholds: {
       title: 'স্বয়ংক্ৰিয়ভাৱে স্ক্ৰোল কৰিব পৰা উপশীৰ্ষকসমূহ',

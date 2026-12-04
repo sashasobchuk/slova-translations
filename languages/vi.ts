@@ -424,14 +424,19 @@ export const vi: TranslationSchema = {
         settings: '⚙ Cài đặt',
         restoreScroll: '⬍ Khôi phục cuộn tự động',
         retry: '↻ Thử lại',
-        close: '✕ Đóng'
+        close: '✕ Đóng',
+        tutorial: 'Hướng dẫn (gợi ý video)',
+        hint: 'Bóng đèn 💡 (gợi ý động)',
+        translate: 'Dịch câu (文)',
+        share: 'Cách chia sẻ video (↗)'
       },
       buttonsVisibility: '👁 Hiển thị các nút',
       popupTitle: 'Cửa sổ bật lên dịch phụ đề',
       headerButtons: 'Nút tiêu đề',
       furigana: 'Furigana trên Kanji',
       functionWords: '🔗 Từ chức năng (trợ từ, liên từ)',
-      unknownWords: '❔ Từ ngoài từ điển (tiếng lóng, tên riêng)'
+      unknownWords: '❔ Từ ngoài từ điển (tiếng lóng, tên riêng)',
+      highlightAsColor: 'Màu chữ thay cho gạch chân'
     },
     subtitleThresholds: {
       title: 'Ngưỡng tự động cuộn phụ đề',

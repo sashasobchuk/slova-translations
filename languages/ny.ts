@@ -419,14 +419,19 @@ export const ny: TranslationSchema = {
         settings: ' Makonda',
         restoreScroll: ' Kubwezeretsa AutoScroll',
         retry: ' Yesaninso',
-        close: ' Pafupi'
+        close: ' Pafupi',
+        tutorial: 'Phunzirani (chidziwitso cha kanema)',
+        hint: 'Babu 💡 (chidziwitso chosinthika)',
+        translate: 'Kumasulira ziganizo (文)',
+        share: 'Momwe mungagawire kanema (↗)'
       },
       buttonsVisibility: '👁 Kuoneka kwa batani',
       popupTitle: 'Omasulira mawu am\'munsi mphukira',
       headerButtons: 'Mabatani a mutu',
       furigana: 'Furigana pamwamba pa Kanji',
       functionWords: ' Mawu a ntchito (zigawo, maulalo)',
-      unknownWords: ' Mawu osapezeka m\'dikishonale (mawu achisawawa, mayina)'
+      unknownWords: ' Mawu osapezeka m\'dikishonale (mawu achisawawa, mayina)',
+      highlightAsColor: 'Mtundu wa mawu m\'malo mwa mzere'
     },
     subtitleThresholds: {
       title: 'Mipata yosunthira mawu am\'munsi',

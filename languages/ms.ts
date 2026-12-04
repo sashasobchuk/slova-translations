@@ -419,14 +419,19 @@ export const ms: TranslationSchema = {
         settings: '⚙ Tetapan',
         restoreScroll: '⬍ Pulihkan tatal auto',
         retry: '↻ Cuba lagi',
-        close: '✕ Tutup'
+        close: '✕ Tutup',
+        tutorial: 'Tutorial (petunjuk video)',
+        hint: 'Mentol 💡 (petunjuk dinamik)',
+        translate: 'Terjemahan ayat (文)',
+        share: 'Cara berkongsi video (↗)'
       },
       buttonsVisibility: '👁 Keterlihatan butang',
       popupTitle: 'Tetingkap timbul terjemahan sari kata',
       headerButtons: 'Butang pengepala',
       furigana: 'Furigana di atas Kanji',
       functionWords: '🔗 Kata tugas (partikel, kata hubung)',
-      unknownWords: '❔ Perkataan di luar kamus (slanga, nama)'
+      unknownWords: '❔ Perkataan di luar kamus (slanga, nama)',
+      highlightAsColor: 'Warna perkataan, bukan garis bawah'
     },
     subtitleThresholds: {
       title: 'Ambang tatal auto sari kata',

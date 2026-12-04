@@ -426,14 +426,19 @@ export const zhHans: TranslationSchema = {
         settings: '⚙ 设置',
         restoreScroll: '⬍ 恢复自动滚动',
         retry: '↻ 重试',
-        close: '✕ 关闭'
+        close: '✕ 关闭',
+        tutorial: '教程（视频提示）',
+        hint: '灯泡 💡（动态提示）',
+        translate: '句子翻译（文）',
+        share: '如何分享视频（↗）'
       },
       buttonsVisibility: '👁 按钮可见性',
       popupTitle: '字幕翻译弹窗',
       headerButtons: '页眉按钮',
       furigana: '假名注音于汉字上方',
       functionWords: '🔗 功能词（助词、连词）',
-      unknownWords: '❔ 词典之外的词汇（俚语、人名等）'
+      unknownWords: '❔ 词典之外的词汇（俚语、人名等）',
+      highlightAsColor: '用单词颜色代替下划线'
     },
     subtitleThresholds: {
       title: '字幕自动滚动阈值',

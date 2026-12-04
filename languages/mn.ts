@@ -419,14 +419,19 @@ export const mn: TranslationSchema = {
         settings: ' Тодорхойлолт',
         restoreScroll: ' Авто шууданг сэргээх',
         retry: ' Дахин туршаад үзээрэй',
-        close: ' Ойрхон'
+        close: ' Ойрхон',
+        tutorial: 'Заавар (видео зөвлөмж)',
+        hint: 'Чийдэн 💡 (динамик зөвлөмж)',
+        translate: 'Өгүүлбэр орчуулга (文)',
+        share: 'Видеог хэрхэн хуваалцах (↗)'
       },
       buttonsVisibility: '👁 Дугуйн харагдах байдал',
       popupTitle: 'Субтитр орчуулгын дэлгэц',
       headerButtons: 'Үргэлж товчоо',
       furigana: 'Фуригана Канжигийн дээр',
       functionWords: 'Function words (particles, links) функцийн үгс',
-      unknownWords: ' Өгөгдлийн бус үгс (слэнг, нэрс)'
+      unknownWords: ' Өгөгдлийн бус үгс (слэнг, нэрс)',
+      highlightAsColor: 'Доогуур зураасны оронд үгийн өнгө'
     },
     subtitleThresholds: {
       title: 'Субтитрийн авто шуудангийн хязгаар',

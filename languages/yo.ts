@@ -420,14 +420,19 @@ export const yo: TranslationSchema = {
         settings: '⚙ Ètò',
         restoreScroll: '⬍ Mú yíká-aládàáṣiṣẹ́ padà',
         retry: '↻ Gbiyanju lẹẹkan si',
-        close: '✕ Pa'
+        close: '✕ Pa',
+        tutorial: 'Ìtọ́sọ́nà (àmọ̀ràn fídíò)',
+        hint: 'Gílóòbù 💡 (àmọ̀ràn alágbára)',
+        translate: 'Ìtumọ̀ gbólóhùn (文)',
+        share: 'Bí a ṣe ń pín fídíò (↗)'
       },
       buttonsVisibility: '👁 Hihan bọtini',
       popupTitle: 'Ferese ìtúmọ̀ àkọlé',
       headerButtons: 'Bọtini akọle',
       furigana: 'Furigana loke Kanji',
       functionWords: '🔗 Awọn ọrọ iṣẹ (awọn patiku, awọn asopọ)',
-      unknownWords: '❔ Awọn ọrọ ti o wa ni ita iwe-itumọ (slang, awọn orukọ)'
+      unknownWords: '❔ Awọn ọrọ ti o wa ni ita iwe-itumọ (slang, awọn orukọ)',
+      highlightAsColor: 'Àwọ̀ ọ̀rọ̀ dípò ìlà ìsàlẹ̀'
     },
     subtitleThresholds: {
       title: 'Awọn ala yiyl-alawọye-laifọwọyi fun àwọn atunkọ',

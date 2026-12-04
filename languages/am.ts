@@ -427,14 +427,19 @@ export const am: TranslationSchema = {
         settings: '⚙ ቅንብሮች',
         restoreScroll: '⬍ ራስ-ሸብልልን ወደነበረበት መልስ',
         retry: '↻ እንደገና ይሞክሩ',
-        close: '✕ ዝጋ'
+        close: '✕ ዝጋ',
+        tutorial: 'መማሪያ (የቪዲዮ ፍንጭ)',
+        hint: 'አምፖል 💡 (ተለዋዋጭ ፍንጭ)',
+        translate: 'የዓረፍተ ነገር ትርጉም (文)',
+        share: 'ቪዲዮ እንዴት ማጋራት እንደሚቻል (↗)'
       },
       buttonsVisibility: '👁 የአዝራር ታይነት',
       popupTitle: 'የትርጉም ጽሑፍ ትርጉም ብቅ-ባይ',
       headerButtons: 'የርዕስ አዝራሮች',
       furigana: 'ፉሪጋና ከካንጂ በላይ',
       functionWords: '🔗 የስራ ቃላት (ክፍሎች፣ ማገናኛዎች)',
-      unknownWords: '❔ ከ መዝገበ ቃላት ውጪ ያሉ ቃላት (ስለኝ፣ ስሞች)'
+      unknownWords: '❔ ከ መዝገበ ቃላት ውጪ ያሉ ቃላት (ስለኝ፣ ስሞች)',
+      highlightAsColor: 'ከስር መስመር ይልቅ የቃል ቀለም'
     },
     subtitleThresholds: {
       title: 'የግርጌ ጽሑፍ አውቶማቲክ ማሸብለል ደጃፎች',

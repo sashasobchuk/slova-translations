@@ -419,14 +419,19 @@ export const om: TranslationSchema = {
         settings: ' Qophii',
         restoreScroll: ' Auto-scroll deebisi',
         retry: ' Deebitee yaali',
-        close: ' Dhihaadhu'
+        close: ' Dhihaadhu',
+        tutorial: 'Qajeelfama (yaada viidiyoo)',
+        hint: 'Boolbii 💡 (yaada jijjiiramaa)',
+        translate: 'Hiikkaa hima (文)',
+        share: 'Viidiyoo akkamitti qooduu (↗)'
       },
       buttonsVisibility: '👁 Button visibility',
       popupTitle: 'Subtitle translation popup',
       headerButtons: 'Buttoowwan mata duree',
       furigana: 'Furigana kan Kaanjii irra jiru',
       functionWords: ' Jechoota hojii (particles, links)',
-      unknownWords: ' Jechoota galmee jechootaa keessa hin jirre (sagalee, maqaa)'
+      unknownWords: ' Jechoota galmee jechootaa keessa hin jirre (sagalee, maqaa)',
+      highlightAsColor: 'Halluu jecha sararaa bakka'
     },
     subtitleThresholds: {
       title: 'Sadarkaa dalagaa auto-scroll',

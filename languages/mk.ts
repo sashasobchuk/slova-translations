@@ -419,14 +419,19 @@ export const mk: TranslationSchema = {
         settings: ' Поставки',
         restoreScroll: ' Враќање на автоскрол',
         retry: 'Пробај повторно',
-        close: ' Блиску'
+        close: ' Блиску',
+        tutorial: 'Упатство (видео совет)',
+        hint: 'Сијалица 💡 (динамичен совет)',
+        translate: 'Превод на реченици (文)',
+        share: 'Како да споделите видео (↗)'
       },
       buttonsVisibility: 'Видимоста на копчето',
       popupTitle: 'Поп-ап превод на субтитри',
       headerButtons: 'Главни копчиња',
       furigana: 'Фуригана над Канџи',
       functionWords: ' Функционални зборови (частици, врски)',
-      unknownWords: ' Зборовите надвор од речникот (слонг, имиња)'
+      unknownWords: ' Зборовите надвор од речникот (слонг, имиња)',
+      highlightAsColor: 'Боја на зборови наместо подвлекување'
     },
     subtitleThresholds: {
       title: 'Прагови за автоматско прелистување на субтитрите',

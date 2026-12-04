@@ -419,14 +419,19 @@ export const lv: TranslationSchema = {
         settings: ' Iestādes',
         restoreScroll: ' Autoskrāsošanas atjaunošana',
         retry: ' Pamēģiniet vēlreiz',
-        close: ' Tuvu'
+        close: ' Tuvu',
+        tutorial: 'Pamācība (video norāde)',
+        hint: 'Spuldze 💡 (dinamiska norāde)',
+        translate: 'Teikumu tulkojums (文)',
+        share: 'Kā kopīgot video (↗)'
       },
       buttonsVisibility: '👁 Slēpņu redzamība',
       popupTitle: 'Subtitru tulkojums popup',
       headerButtons: 'Galvdaļas maisiņi',
       furigana: 'Furigana virs Kanji',
       functionWords: ' Funkcijas vārdi (daļiņas, saites)',
-      unknownWords: ' vārdi, kas nav vārdnīcā (slangs, vārdi)'
+      unknownWords: ' vārdi, kas nav vārdnīcā (slangs, vārdi)',
+      highlightAsColor: 'Vārdu krāsa pasvītrojuma vietā'
     },
     subtitleThresholds: {
       title: 'Subtitru automātiskās skrūves robežvērtības',

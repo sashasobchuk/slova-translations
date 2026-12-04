@@ -423,14 +423,19 @@ export const ja: TranslationSchema = {
         settings: '⚙ 設定',
         restoreScroll: '⬍ 自動スクロールを復元',
         retry: '↻ もう一度試す',
-        close: '✕ 閉じる'
+        close: '✕ 閉じる',
+        tutorial: 'チュートリアル（動画ヒント）',
+        hint: '電球 💡（動的ヒント）',
+        translate: '文の翻訳（文）',
+        share: '動画の共有方法（↗）'
       },
       buttonsVisibility: '👁 ボタンの表示設定',
       popupTitle: '字幕翻訳ポップアップ',
       headerButtons: 'ヘッダーボタン',
       furigana: '漢字上のルビ（ふりがな）',
       functionWords: '🔗 機能語（助詞、接続詞など）',
-      unknownWords: '❔ 辞書外の単語（スラング、人名など）'
+      unknownWords: '❔ 辞書外の単語（スラング、人名など）',
+      highlightAsColor: '下線の代わりに単語の色'
     },
     subtitleThresholds: {
       title: '字幕自動スクロールのしきい値',

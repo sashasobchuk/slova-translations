@@ -420,14 +420,19 @@ export const it: TranslationSchema = {
         settings: '⚙ Impostazioni',
         restoreScroll: '⬍ Ripristina scorrimento automatico',
         retry: '↻ Riprova',
-        close: '✕ Chiudi'
+        close: '✕ Chiudi',
+        tutorial: 'Tutorial (suggerimento video)',
+        hint: 'Lampadina 💡 (suggerimento dinamico)',
+        translate: 'Traduzione delle frasi (文)',
+        share: 'Come condividere un video (↗)'
       },
       buttonsVisibility: '👁 Visibilità dei pulsanti',
       popupTitle: 'Popup di traduzione dei sottotitoli',
       headerButtons: 'Pulsanti dell’intestazione',
       furigana: 'Furigana sopra i kanji',
       functionWords: '🔗 Parole funzionali (particelle, collegamenti)',
-      unknownWords: '❔ Parole fuori dal dizionario (slang, nomi)'
+      unknownWords: '❔ Parole fuori dal dizionario (slang, nomi)',
+      highlightAsColor: 'Colore delle parole invece della sottolineatura'
     },
     subtitleThresholds: {
       title: 'Soglie di scorrimento automatico dei sottotitoli',

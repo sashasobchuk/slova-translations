@@ -419,14 +419,19 @@ export const rw: TranslationSchema = {
         settings: ' Ibikoresho',
         restoreScroll: ' Gusubizaho guhinduranya',
         retry: ' Ongera ugerageze',
-        close: ' Gufunga'
+        close: ' Gufunga',
+        tutorial: 'Inyigisho (inama ya videwo)',
+        hint: 'Itara 💡 (inama ihinduka)',
+        translate: 'Guhindura interuro (文)',
+        share: 'Uko wasangiza videwo (↗)'
       },
       buttonsVisibility: '👁 Ikirangantego cya buto',
       popupTitle: 'Igishushanyo mbonera cyo guhindura subtitle',
       headerButtons: 'Iboneza ry\'umutwe',
       furigana: 'Furigana hejuru ya Kanji',
       functionWords: ' Amagambo y\'imikorere (ibice, amahuza)',
-      unknownWords: ' Amagambo ataboneka mu nkoranyamagambo (amagambo y\'urukozasoni, amazina)'
+      unknownWords: ' Amagambo ataboneka mu nkoranyamagambo (amagambo y\'urukozasoni, amazina)',
+      highlightAsColor: 'Ibara ry\'ijambo aho gushyiraho umurongo'
     },
     subtitleThresholds: {
       title: 'Ibipimo byo guhinduranya inyuguti byikora',

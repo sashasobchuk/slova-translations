@@ -419,14 +419,19 @@ export const ne: TranslationSchema = {
         settings: ' सेटिङहरू',
         restoreScroll: ' स्वतः स्क्रोल पुनः स्थापना गर्नुहोस्',
         retry: ' फेरि प्रयास गर्नुहोस्',
-        close: ' नजिक'
+        close: ' नजिक',
+        tutorial: 'ट्युटोरियल (भिडियो संकेत)',
+        hint: 'बल्ब 💡 (डायनामिक संकेत)',
+        translate: 'वाक्य अनुवाद (文)',
+        share: 'भिडियो कसरी सेयर गर्ने (↗)'
       },
       buttonsVisibility: '👁 बटन दृश्यता',
       popupTitle: 'उपशीर्षक अनुवाद पपअप',
       headerButtons: 'हेडर बटनहरू',
       furigana: 'कान्जीको माथि फुरिगाना',
       functionWords: ' फंक्शन शब्दहरू (कणहरू, लिंकहरू)',
-      unknownWords: ' शब्दकोष बाहिरका शब्दहरू (स्लैंग, नामहरू)'
+      unknownWords: ' शब्दकोष बाहिरका शब्दहरू (स्लैंग, नामहरू)',
+      highlightAsColor: 'रेखांकनको सट्टा शब्दको रङ'
     },
     subtitleThresholds: {
       title: 'उपशीर्षक स्वतः स्क्रोल थ्रेसहोल्डहरू',

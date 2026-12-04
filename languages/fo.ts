@@ -419,14 +419,19 @@ export const fo: TranslationSchema = {
         settings: ' Umstøður',
         restoreScroll: ' Endurnýggja sjálvvirkandi rull',
         retry: ' Royn aftur',
-        close: ' Stuttligt'
+        close: ' Stuttligt',
+        tutorial: 'Leiðbeining (video-bending)',
+        hint: 'Ljósapera 💡 (dynamisk bending)',
+        translate: 'Setningsvend (文)',
+        share: 'Hvussu deila video (↗)'
       },
       buttonsVisibility: '👁 At síggja knøttin',
       popupTitle: 'Popup-vitjan fyri týðing av undirtekstum',
       headerButtons: 'Høvðuknappir',
       furigana: 'Furigana oman fyri Kanji',
       functionWords: ' Funktiónsorð (partiklar, leinkjur)',
-      unknownWords: ' Orð uttan fyri orðabókina (slang, nøvn)'
+      unknownWords: ' Orð uttan fyri orðabókina (slang, nøvn)',
+      highlightAsColor: 'Litur á orðum í staðin fyri undirstrikan'
     },
     subtitleThresholds: {
       title: 'Tærmar fyri sjálvvirkandi rulling av undirtøkum',

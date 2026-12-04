@@ -419,14 +419,19 @@ export const km: TranslationSchema = {
         settings: ' ការកំណត់',
         restoreScroll: ' ស្តារការពង្រីកដោយខ្លួនឯង',
         retry: ' សាកល្បងម្តងទៀត',
-        close: ' ជិត'
+        close: ' ជិត',
+        tutorial: 'មេរៀន (ព័ត៌មានវីដេអូ)',
+        hint: 'អំពូល 💡 (ព័ត៌មានថាមវន្ត)',
+        translate: 'ការបកប្រែប្រយោគ (文)',
+        share: 'របៀបចែករំលែកវីដេអូ (↗)'
       },
       buttonsVisibility: '👁 ការមើលឃើញប៊ូតុង',
       popupTitle: 'ការបកប្រែ Subtitle popup',
       headerButtons: 'ប៊ូតុង Header',
       furigana: 'Furigana នៅលើ Kanji',
       functionWords: ' Function words (particles, links)  Function words (particles, links)  Function words (particles, links)',
-      unknownWords: ' ពាក្យដែលមិនស្ថិតនៅក្នុងបញ្ជី (ពាក្យសាមញ្ញ, ឈ្មោះ)'
+      unknownWords: ' ពាក្យដែលមិនស្ថិតនៅក្នុងបញ្ជី (ពាក្យសាមញ្ញ, ឈ្មោះ)',
+      highlightAsColor: 'ពណ៌ពាក្យជំនួសការគូសបន្ទាត់ក្រោម'
     },
     subtitleThresholds: {
       title: 'កម្រិតទ្វេដង នៃការពង្រីក Subtitle',

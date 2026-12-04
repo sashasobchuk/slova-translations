@@ -427,14 +427,19 @@ export const nl: TranslationSchema = {
         settings: '⚙ Instellingen',
         restoreScroll: '⬍ Autoscroll herstellen',
         retry: '↻ Opnieuw proberen',
-        close: '✕ Sluiten'
+        close: '✕ Sluiten',
+        tutorial: 'Handleiding (videohint)',
+        hint: 'Gloeilamp 💡 (dynamische hint)',
+        translate: 'Zinsvertaling (文)',
+        share: 'Hoe deel je een video (↗)'
       },
       buttonsVisibility: '👁 Zichtbaarheid van knoppen',
       popupTitle: 'Vertaalpopup voor ondertitels',
       headerButtons: 'Koptekstknoppen',
       furigana: 'Furigana boven Kanji',
       functionWords: '🔗 Functiewoorden (partikels, verbindingswoorden)',
-      unknownWords: '❔ Woorden buiten het woordenboek (slang, namen)'
+      unknownWords: '❔ Woorden buiten het woordenboek (slang, namen)',
+      highlightAsColor: 'Woordkleur in plaats van onderstreping'
     },
     subtitleThresholds: {
       title: 'Drempelwaarden voor automatisch scrollen van ondertitels',

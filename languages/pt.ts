@@ -426,14 +426,19 @@ export const pt: TranslationSchema = {
         settings: '⚙ Configurações',
         restoreScroll: '⬍ Restaurar rolagem automática',
         retry: '↻ Tentar novamente',
-        close: '✕ Fechar'
+        close: '✕ Fechar',
+        tutorial: 'Tutorial (dica em vídeo)',
+        hint: 'Lâmpada 💡 (dica dinâmica)',
+        translate: 'Tradução de frases (文)',
+        share: 'Como compartilhar um vídeo (↗)'
       },
       buttonsVisibility: '👁 Visibilidade dos botões',
       popupTitle: 'Pop-up de tradução de legendas',
       headerButtons: 'Botões do cabeçalho',
       furigana: 'Furigana acima do kanji',
       functionWords: '🔗 Palavras funcionais (partículas, ligações)',
-      unknownWords: '❔ Palavras fora do dicionário (gíria, nomes)'
+      unknownWords: '❔ Palavras fora do dicionário (gíria, nomes)',
+      highlightAsColor: 'Cor das palavras em vez de sublinhado'
     },
     subtitleThresholds: {
       title: 'Limiares de rolagem automática de legendas',

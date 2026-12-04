@@ -419,14 +419,19 @@ export const zu: TranslationSchema = {
         settings: ' Izilungiselelo',
         restoreScroll: ' Buyisela ukuskrola okuzenzakalelayo',
         retry: ' Zama futhi',
-        close: ' Cishe'
+        close: ' Cishe',
+        tutorial: 'Isifundo (ucingo lwevidiyo)',
+        hint: 'Isibani 💡 (ucingo oluguquguqukayo)',
+        translate: 'Ukuhumusha imishwana (文)',
+        share: 'Indlela yokwabelana ngevidiyo (↗)'
       },
       buttonsVisibility: '👁 Ukubonakala kwenkinobho',
       popupTitle: 'Ukuhumusha imibhalo engezansi popup',
       headerButtons: 'Izinkinobho zekhanda',
       furigana: 'UFurigana ngenhla kweKanji',
       functionWords: ' Amagama emisebenzi (izinhlayiya, izixhumanisi)',
-      unknownWords: ' Amagama angekho esichazamazwini (ama-slang, amagama)'
+      unknownWords: ' Amagama angekho esichazamazwini (ama-slang, amagama)',
+      highlightAsColor: 'Umbala wamagama esikhundleni somugqa ongezansi'
     },
     subtitleThresholds: {
       title: 'Imingcele yokuhambisa ngokuzenzakalela imibhalo engezansi',

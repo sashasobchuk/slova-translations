@@ -420,14 +420,19 @@ export const ha: TranslationSchema = {
         settings: '⚙ Saituna',
         restoreScroll: '⬍ Maido da gungurawa',
         retry: '↻ Sake gwadawa',
-        close: '✕ Rufe'
+        close: '✕ Rufe',
+        tutorial: 'Koyawa (shawarar bidiyo)',
+        hint: 'Fitila 💡 (shawara mai canzawa)',
+        translate: 'Fassarar jimloli (文)',
+        share: 'Yadda ake raba bidiyo (↗)'
       },
       buttonsVisibility: '👁 Ganuwar maɓalli',
       popupTitle: 'Fashin fassarar subtitle',
       headerButtons: 'Maɓallin kai',
       furigana: 'Furigana sama da Kanji',
       functionWords: '🔗 Kalmomin aiki (sassan magana, haɗin gwiwa)',
-      unknownWords: '❔ Kalmomin da ba su cikin ƙamus (maganganun titi, suna)'
+      unknownWords: '❔ Kalmomin da ba su cikin ƙamus (maganganun titi, suna)',
+      highlightAsColor: 'Launin kalmomi maimakon ja layi'
     },
     subtitleThresholds: {
       title: 'Matsalolin skrola subtitles ta atomatik',

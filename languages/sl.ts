@@ -419,14 +419,19 @@ export const sl: TranslationSchema = {
         settings: '⚙ Nastavitve',
         restoreScroll: '⬍ Obnovi samodejno drsenje',
         retry: '↻ Poskusi znova',
-        close: '✕ Zapri'
+        close: '✕ Zapri',
+        tutorial: 'Vodič (video namig)',
+        hint: 'Žarnica 💡 (dinamični namig)',
+        translate: 'Prevod stavkov (文)',
+        share: 'Kako deliti video (↗)'
       },
       buttonsVisibility: '👁 Vidnost gumbov',
       popupTitle: 'Pojavno okno prevoda podnapisov',
       headerButtons: 'Gumbi v glavi',
       furigana: 'Furigana nad kandžiji',
       functionWords: '🔗 Funkcijske besede (členki, vezniki)',
-      unknownWords: '❔ Besede zunaj slovarja (sleng, imena)'
+      unknownWords: '❔ Besede zunaj slovarja (sleng, imena)',
+      highlightAsColor: 'Barva besed namesto podčrtavanja'
     },
     subtitleThresholds: {
       title: 'Pragi samodejnega drsenja podnapisov',

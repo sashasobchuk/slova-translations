@@ -419,14 +419,19 @@ export const gl: TranslationSchema = {
         settings: ' Configuración',
         restoreScroll: ' Restaurar o desprazamento automático',
         retry: ' Tenta de novo',
-        close: ' Aproximación'
+        close: ' Aproximación',
+        tutorial: 'Titorial (pista en vídeo)',
+        hint: 'Lámpada 💡 (pista dinámica)',
+        translate: 'Tradución de frases (文)',
+        share: 'Como compartir un vídeo (↗)'
       },
       buttonsVisibility: '👁 Visibilidade do botón',
       popupTitle: 'Subtítulos de tradución pop-up',
       headerButtons: 'Botóns de cabeceira',
       furigana: 'Furigana por encima de Kanji',
       functionWords: ' Palabras de función (partículas, ligazóns)',
-      unknownWords: ' Palabras fóra do dicionario (argot, nomes)'
+      unknownWords: ' Palabras fóra do dicionario (argot, nomes)',
+      highlightAsColor: 'Cor das palabras en lugar de subliñado'
     },
     subtitleThresholds: {
       title: 'Os limiares de rolamento automático de subtítulos',

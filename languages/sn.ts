@@ -419,14 +419,19 @@ export const sn: TranslationSchema = {
         settings: ' Zvirongwa',
         restoreScroll: ' Kudzorera auto scroll',
         retry: ' Edza zvakare',
-        close: ' Pedyo'
+        close: ' Pedyo',
+        tutorial: 'Tsananguro (mazano evhidhiyo)',
+        hint: 'Bhalubhu 💡 (mazano anochinja)',
+        translate: 'Kushandurudza mitsara (文)',
+        share: 'Maitiro ekugovera vhidhiyo (↗)'
       },
       buttonsVisibility: '👁 Kuonekwa kwebhatani',
       popupTitle: 'Subtitle shanduro Popup',
       headerButtons: 'Mabhatani emusoro',
       furigana: 'Furigana pamusoro peKanji',
       functionWords: ' Mashoko anoshanda (zvikamu zviduku, zvinobatanidza)',
-      unknownWords: ' Mashoko asiri muduramanzwi (mazita, mazita)'
+      unknownWords: ' Mashoko asiri muduramanzwi (mazita, mazita)',
+      highlightAsColor: 'Ruvara rwemashoko panzvimbo yemutsetse'
     },
     subtitleThresholds: {
       title: 'Subtitle auto-scroll miganhu',

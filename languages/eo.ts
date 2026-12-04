@@ -419,14 +419,19 @@ export const eo: TranslationSchema = {
         settings: ' Agordoj',
         restoreScroll: ' Reestigi aŭtomatan rulkuron',
         retry: ' Provu denove',
-        close: ' Proksime'
+        close: ' Proksime',
+        tutorial: 'Lernilo (video-sugesto)',
+        hint: 'Ampolo 💡 (dinamika sugesto)',
+        translate: 'Traduko de frazoj (文)',
+        share: 'Kiel dividi videon (↗)'
       },
       buttonsVisibility: '👁 Videbleco de butono',
       popupTitle: 'Subteksto traduko pop-up',
       headerButtons: 'Titolbutonoj',
       furigana: 'Furigana super Kanji',
       functionWords: ' Funkciaj vortoj (partikloj, ligiloj)',
-      unknownWords: ' Vortoj ekster la vortaro (slango, nomoj)'
+      unknownWords: ' Vortoj ekster la vortaro (slango, nomoj)',
+      highlightAsColor: 'Koloro de vortoj anstataŭ substreko'
     },
     subtitleThresholds: {
       title: 'Sendependa subtekstigilo',

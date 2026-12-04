@@ -427,14 +427,19 @@ export const th: TranslationSchema = {
         settings: '⚙ การตั้งค่า',
         restoreScroll: '⬍ เลื่อนอัตโนมัติอีกครั้ง',
         retry: '↻ ลองอีกครั้ง',
-        close: '✕ ปิด'
+        close: '✕ ปิด',
+        tutorial: 'บทสอน (คำใบ้วิดีโอ)',
+        hint: 'หลอดไฟ 💡 (คำใบ้แบบไดนามิก)',
+        translate: 'แปลประโยค (文)',
+        share: 'วิธีแชร์วิดีโอ (↗)'
       },
       buttonsVisibility: '👁 การมองเห็นปุ่ม',
       popupTitle: 'ป๊อปอัปแปลคำบรรยาย',
       headerButtons: 'ปุ่มส่วนหัว',
       furigana: 'ฟูริงานะเหนือคันจิ',
       functionWords: '🔗 คำหน้าที่ (คำช่วย, คำเชื่อม)',
-      unknownWords: '❔ คำศัพท์นอกพจนานุกรม (แสลง, ชื่อเฉพาะ)'
+      unknownWords: '❔ คำศัพท์นอกพจนานุกรม (แสลง, ชื่อเฉพาะ)',
+      highlightAsColor: 'สีคำแทนการขีดเส้นใต้'
     },
     subtitleThresholds: {
       title: 'เกณฑ์การเลื่อนคำบรรยายอัตโนมัติ',

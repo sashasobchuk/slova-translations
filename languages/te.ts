@@ -424,14 +424,19 @@ export const te: TranslationSchema = {
         settings: '⚙ సెట్టింగ్‌లు',
         restoreScroll: '⬍ ఆటోస్క్రోల్‌ని పునరుద్ధరించండి',
         retry: '↻ మళ్ళీ ప్రయత్నించండి',
-        close: '✕ మూసివేయి'
+        close: '✕ మూసివేయి',
+        tutorial: 'ట్యుటోరియల్ (వీడియో సూచన)',
+        hint: 'బల్బ్ 💡 (డైనమిక్ సూచన)',
+        translate: 'వాక్య అనువాదం (文)',
+        share: 'వీడియోను ఎలా షేర్ చేయాలి (↗)'
       },
       buttonsVisibility: '👁 బటన్ దృశ్యమానత',
       popupTitle: 'సబ్‌టైటిల్ అనువాద పాపప్',
       headerButtons: 'హెడర్ బటన్లు',
       furigana: 'కాన్జి పైన ఫురిగన',
       functionWords: '🔗 ఫంక్షన్ పదాలు (కణాలు, లింకులు)',
-      unknownWords: '❔ నిఘంటువు వెలుపలి పదాలు (స్లాంగ్, పేర్లు)'
+      unknownWords: '❔ నిఘంటువు వెలుపలి పదాలు (స్లాంగ్, పేర్లు)',
+      highlightAsColor: 'అండర్‌లైన్‌కు బదులుగా పదం రంగు'
     },
     subtitleThresholds: {
       title: 'సబ్‌టైటిల్ ఆటో-స్క్రోల్ పరిమితులు',

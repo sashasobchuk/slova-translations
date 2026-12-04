@@ -419,14 +419,19 @@ export const ast: TranslationSchema = {
         settings: ' Configuración',
         restoreScroll: ' Restaurar el desplazamientu automáticu',
         retry: ' Intenta otra vegada',
-        close: ' Proximidá'
+        close: ' Proximidá',
+        tutorial: 'Tutorial (pista en vídeu)',
+        hint: 'Bombilla 💡 (pista dinámica)',
+        translate: 'Traducción de frases (文)',
+        share: 'Cómo compartir un vídeu (↗)'
       },
       buttonsVisibility: '👁 Visibilidá del botón',
       popupTitle: 'Pop-up de traducción de subtítulos',
       headerButtons: 'Botones de cabezaleru',
       furigana: 'Furigana sobre\'l kanji',
       functionWords: ' Palabras de función (partícules, enllaces)',
-      unknownWords: ' Les palabres fora del diccionariu (argot, nomes)'
+      unknownWords: ' Les palabres fora del diccionariu (argot, nomes)',
+      highlightAsColor: 'Color de les pallabres en cuantes de subrayáu'
     },
     subtitleThresholds: {
       title: 'Los llendes de desplazamientu automáticu de subtítulos',

@@ -419,14 +419,19 @@ export const ti: TranslationSchema = {
         settings: ' ቅጥዕታት',
         restoreScroll: ' ርእሰ-መጎዓዝያ ምምላስ',
         retry: ' ደጊምካ ፈትን',
-        close: ' ቀረባ'
+        close: ' ቀረባ',
+        tutorial: 'መምሃሪ (ናይ ቪድዮ ሓሳብ)',
+        hint: 'ሞንጣ 💡 (ተለዋዋጢ ሓሳብ)',
+        translate: 'ትርጉም ሓረጋት (文)',
+        share: 'ቪድዮ ከመይ ከም እትካፈል (↗)'
       },
       buttonsVisibility: '👁 ናይ ጠለባት ርኡይነት',
       popupTitle: 'ናይ ንኡስ ኣርእስቲ ትርጕም popup',
       headerButtons: 'ናይ ርእሲ ጠለባት',
       furigana: 'ፉሪጋና ኣብ ልዕሊ ካንጂ',
       functionWords: ' ናይ ተግባር ቃላት (ክፋላት፡ ኣገናባት)',
-      unknownWords: ' ካብ መዝገበ-ቃላት ወጻኢ ዝኾኑ ቃላት (ስላንግ፣ ኣስማት)'
+      unknownWords: ' ካብ መዝገበ-ቃላት ወጻኢ ዝኾኑ ቃላት (ስላንግ፣ ኣስማት)',
+      highlightAsColor: 'ካብ ኣብ ታሕቲ መስመር ክንዲ ሕብሪ ቃል'
     },
     subtitleThresholds: {
       title: 'ናይ ርእሰ-ጽሑፍ ኣውቶማቲክ ምንቅስቓስ ደረት',

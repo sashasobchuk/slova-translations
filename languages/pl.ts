@@ -427,14 +427,19 @@ export const pl: TranslationSchema = {
         settings: '⚙ Ustawienia',
         restoreScroll: '⬍ Przywróć autoscroll',
         retry: '↻ Spróbuj ponownie',
-        close: '✕ Zamknij'
+        close: '✕ Zamknij',
+        tutorial: 'Samouczek (wskazówka wideo)',
+        hint: 'Żarówka 💡 (dynamiczna wskazówka)',
+        translate: 'Tłumaczenie zdań (文)',
+        share: 'Jak udostępnić wideo (↗)'
       },
       buttonsVisibility: '👁 Widoczność przycisków',
       popupTitle: 'Okno tłumaczenia napisów',
       headerButtons: 'Przyciski nagłówka',
       furigana: 'Furigana nad kanji',
       functionWords: '🔗 Słowa funkcyjne (partykuły, spójniki)',
-      unknownWords: '❔ Słowa poza słownikiem (slang, imiona)'
+      unknownWords: '❔ Słowa poza słownikiem (slang, imiona)',
+      highlightAsColor: 'Kolor słów zamiast podkreślenia'
     },
     subtitleThresholds: {
       title: 'Progi automatycznego przewijania napisów',

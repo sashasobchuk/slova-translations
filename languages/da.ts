@@ -419,14 +419,19 @@ export const da: TranslationSchema = {
         settings: '⚙ Indstillinger',
         restoreScroll: '⬍ Gendan autorul',
         retry: '↻ Prøv igen',
-        close: '✕ Luk'
+        close: '✕ Luk',
+        tutorial: 'Vejledning (videohint)',
+        hint: 'Pære 💡 (dynamisk hint)',
+        translate: 'Sætningsoversættelse (文)',
+        share: 'Sådan deler du en video (↗)'
       },
       buttonsVisibility: '👁 Knapsynlighed',
       popupTitle: 'Pop op for undertekstoversættelse',
       headerButtons: 'Topknapper',
       furigana: 'Furigana over Kanji',
       functionWords: '🔗 Funktionsord (partikler, bindeord)',
-      unknownWords: '❔ Ord uden for ordbogen (slang, navne)'
+      unknownWords: '❔ Ord uden for ordbogen (slang, navne)',
+      highlightAsColor: 'Ordfarve i stedet for understregning'
     },
     subtitleThresholds: {
       title: 'Tærskler for automatisk rulning af undertekster',

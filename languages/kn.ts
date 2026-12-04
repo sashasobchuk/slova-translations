@@ -419,14 +419,19 @@ export const kn: TranslationSchema = {
         settings: ' ಸೆಟ್ಟಿಂಗ್ಗಳು',
         restoreScroll: ' ಸ್ವಯಂಚಾಲಿತ ಸ್ಕ್ರಾಲ್ ಅನ್ನು ಮರುಸ್ಥಾಪಿಸಿ',
         retry: ' ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ',
-        close: ' ಹತ್ತಿರ'
+        close: ' ಹತ್ತಿರ',
+        tutorial: 'ಟ್ಯುಟೋರಿಯಲ್ (ವೀಡಿಯೊ ಸುಳಿವು)',
+        hint: 'ಬಲ್ಬ್ 💡 (ಡೈನಾಮಿಕ್ ಸುಳಿವು)',
+        translate: 'ವಾಕ್ಯ ಅನುವಾದ (文)',
+        share: 'ವೀಡಿಯೊವನ್ನು ಹೇಗೆ ಹಂಚಿಕೊಳ್ಳುವುದು (↗)'
       },
       buttonsVisibility: '👁 ಬಟನ್ ಗೋಚರತೆ',
       popupTitle: 'ಉಪಶೀರ್ಷಿಕೆ ಅನುವಾದ ಪಾಪ್ಅಪ್',
       headerButtons: 'ಹೆಡರ್ ಬಟನ್ಗಳು',
       furigana: 'ಕಾಂಜಿ ಮೇಲಿನ ಫುರಿಗಾನಾ',
       functionWords: ' ಕಾರ್ಯ ಪದಗಳು (ಕಣಗಳು, ಕೊಂಡಿಗಳು)',
-      unknownWords: ' ನಿಘಂಟಿನ ಹೊರಗಿನ ಪದಗಳು (ಸ್ಲ್ಯಾಂಗ್, ಹೆಸರುಗಳು)'
+      unknownWords: ' ನಿಘಂಟಿನ ಹೊರಗಿನ ಪದಗಳು (ಸ್ಲ್ಯಾಂಗ್, ಹೆಸರುಗಳು)',
+      highlightAsColor: 'ಅಂಡರ್‌ಲೈನ್ ಬದಲು ಪದದ ಬಣ್ಣ'
     },
     subtitleThresholds: {
       title: 'ಉಪಶೀರ್ಷಿಕೆ ಸ್ವಯಂಚಾಲಿತ ಸ್ಕ್ರಾಲ್ ಮಿತಿಗಳು',

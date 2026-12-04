@@ -419,14 +419,19 @@ export const cs: TranslationSchema = {
         settings: '⚙ Nastavení',
         restoreScroll: '⬍ Obnovit autoscroll',
         retry: '↻ Zkusit znovu',
-        close: '✕ Zavřít'
+        close: '✕ Zavřít',
+        tutorial: 'Návod (video nápověda)',
+        hint: 'Žárovka 💡 (dynamická nápověda)',
+        translate: 'Překlad vět (文)',
+        share: 'Jak sdílet video (↗)'
       },
       buttonsVisibility: '👁 Viditelnost tlačítek',
       popupTitle: 'Vyskakovací okno překladu titulků',
       headerButtons: 'Tlačítka hlavičky',
       furigana: 'Furigana nad kandži',
       functionWords: '🔗 Funkční slova (částice, spojky)',
-      unknownWords: '❔ Slova mimo slovník (slang, jména)'
+      unknownWords: '❔ Slova mimo slovník (slang, jména)',
+      highlightAsColor: 'Barva slov místo podtržení'
     },
     subtitleThresholds: {
       title: 'Prahové hodnoty automatického posunu titulků',

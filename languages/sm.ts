@@ -419,14 +419,19 @@ export const sm: TranslationSchema = {
         settings: ' Faatulagaina',
         restoreScroll: ' Toe faʻafoʻi le taʻavale',
         retry: ' Toe taumafai',
-        close: ' Latalata'
+        close: ' Latalata',
+        tutorial: 'Aoaoga (fautuaga vitio)',
+        hint: 'Moli 💡 (fautuaga fesuiaʻi)',
+        translate: 'Faaliliuga o fuaiupu (文)',
+        share: 'Auala e faasoa ai se vitio (↗)'
       },
       buttonsVisibility: '👁 Faʻamau vaʻaia',
       popupTitle: 'Faʻaliliuga faʻaliliuga popup',
       headerButtons: 'Faʻamau ulutala',
       furigana: 'Furigana i luga o le Kanji',
       functionWords: ' Upu o galuega tauave (vaega, sootaga)',
-      unknownWords: ' Upu e lē o taʻua i le lomifefiloi (slang, igoa)'
+      unknownWords: ' Upu e lē o taʻua i le lomifefiloi (slang, igoa)',
+      highlightAsColor: 'Lanu o upu nai lo le laina i lalo'
     },
     subtitleThresholds: {
       title: 'Faʻasologa o le auto-scroll thresholds',

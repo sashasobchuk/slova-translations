@@ -419,14 +419,19 @@ export const ts: TranslationSchema = {
         settings: ' Swiyimiso',
         restoreScroll: ' Pfuxeta ndzandzelelano',
         retry: ' Ringeta nakambe',
-        close: ' Ku pfala'
+        close: ' Ku pfala',
+        tutorial: 'Dyondzo (xikhutazo xa vhidiyo)',
+        hint: 'Bulubu 💡 (xikhutazo xa ku cinca)',
+        translate: 'Ku hundzuluxa tinhlokomhaka (文)',
+        share: 'Ndlela yo avelana vhidiyo (↗)'
       },
       buttonsVisibility: '👁 Ku voniwa ka tikunupu',
       popupTitle: 'Vuhundzuluxeri bya Xitsonga byi humelela',
       headerButtons: 'Swikhweketo swa nhloko',
       furigana: 'Furigana ehenhla ka Kanji',
       functionWords: ' Marito ya ntirho (swiphemu-phemu, swihlanganisi)',
-      unknownWords: ' Marito lama nga humiki eka xihlamusela-marito (mavulavulelo ya nhlambha, mavito)'
+      unknownWords: ' Marito lama nga humiki eka xihlamusela-marito (mavulavulelo ya nhlambha, mavito)',
+      highlightAsColor: 'Muhlovo wa marito ematshan\'weni ya xivalo'
     },
     subtitleThresholds: {
       title: 'Mindzilakana ya ndzandzelelano wa tikhompyuta',

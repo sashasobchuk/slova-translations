@@ -419,14 +419,19 @@ export const af: TranslationSchema = {
         settings: ' Instellings',
         restoreScroll: ' Herstel van outomatiese blaai',
         retry: ' Probeer weer',
-        close: ' Naby'
+        close: ' Naby',
+        tutorial: 'Handleiding (video-wenk)',
+        hint: 'Gloeilamp 💡 (dinamiese wenk)',
+        translate: 'Sinvertaling (文)',
+        share: 'Hoe om \'n video te deel (↗)'
       },
       buttonsVisibility: '👁 Knoppie sigbaarheid',
       popupTitle: 'Ondertitel vertaling pop-up',
       headerButtons: 'Kopknoppies',
       furigana: 'Furigana bo die Kanji',
       functionWords: ' Funksionele woorde (deeltjies, skakels)',
-      unknownWords: ' Woorde buite die woordeboek (slang, name)'
+      unknownWords: ' Woorde buite die woordeboek (slang, name)',
+      highlightAsColor: 'Woordkleur in plaas van onderstreping'
     },
     subtitleThresholds: {
       title: 'Ondertitel outomatiese scroll drempels',

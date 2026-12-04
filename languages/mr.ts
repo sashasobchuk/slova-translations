@@ -424,14 +424,19 @@ export const mr: TranslationSchema = {
         settings: '⚙ सेटिंग्ज',
         restoreScroll: '⬍ ऑटोस्क्रोल पुनर्संचयित करा',
         retry: '↻ पुन्हा प्रयत्न करा',
-        close: '✕ बंद करा'
+        close: '✕ बंद करा',
+        tutorial: 'ट्युटोरियल (व्हिडिओ सूचना)',
+        hint: 'बल्ब 💡 (डायनॅमिक सूचना)',
+        translate: 'वाक्य भाषांतर (文)',
+        share: 'व्हिडिओ कसा शेअर करावा (↗)'
       },
       buttonsVisibility: '👁 बटणाची दृश्यता',
       popupTitle: 'सबटायटल भाषांतर पॉपअप',
       headerButtons: 'शीर्षक बटणे',
       furigana: 'कान्जीच्या वर फुरिगाना',
       functionWords: '🔗 कार्य शब्द (कण, जोडशब्द)',
-      unknownWords: '❔ शब्दकोशाबाहेरील शब्द (स्लँग, नावे)'
+      unknownWords: '❔ शब्दकोशाबाहेरील शब्द (स्लँग, नावे)',
+      highlightAsColor: 'अधोरेखनाऐवजी शब्दाचा रंग'
     },
     subtitleThresholds: {
       title: 'उपशीर्षक ऑटो-स्क्रोल थ्रेशोल्ड',

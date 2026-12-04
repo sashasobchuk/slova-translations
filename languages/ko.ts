@@ -420,14 +420,19 @@ export const ko: TranslationSchema = {
         settings: '⚙ 설정',
         restoreScroll: '⬍ 자동 스크롤 복원',
         retry: '↻ 다시 시도',
-        close: '✕ 닫기'
+        close: '✕ 닫기',
+        tutorial: '튜토리얼 (영상 힌트)',
+        hint: '전구 💡 (동적 힌트)',
+        translate: '문장 번역 (文)',
+        share: '영상 공유 방법 (↗)'
       },
       buttonsVisibility: '👁 버튼 표시 여부',
       popupTitle: '자막 번역 팝업',
       headerButtons: '헤더 버튼',
       furigana: '한자 위의 후리가나',
       functionWords: '🔗 기능어 (조사, 접속사 등)',
-      unknownWords: '❔ 사전 외 단어 (속어, 이름 등)'
+      unknownWords: '❔ 사전 외 단어 (속어, 이름 등)',
+      highlightAsColor: '밑줄 대신 단어 색상'
     },
     subtitleThresholds: {
       title: '자막 자동 스크롤 임계값',

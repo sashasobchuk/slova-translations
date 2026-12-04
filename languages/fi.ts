@@ -419,14 +419,19 @@ export const fi: TranslationSchema = {
         settings: '⚙ Asetukset',
         restoreScroll: '⬍ Palauta automaattivieritys',
         retry: '↻ Yritä uudelleen',
-        close: '✕ Sulje'
+        close: '✕ Sulje',
+        tutorial: 'Opas (videovihje)',
+        hint: 'Hehkulamppu 💡 (dynaaminen vihje)',
+        translate: 'Lauseiden käännös (文)',
+        share: 'Videon jakaminen (↗)'
       },
       buttonsVisibility: '👁 Painikkeiden näkyvyys',
       popupTitle: 'Tekstityksen käännösikkuna',
       headerButtons: 'Yläpalkin painikkeet',
       furigana: 'Furigana kanjien yläpuolella',
       functionWords: '🔗 Apusanat (partikkelit, konjunktiot)',
-      unknownWords: '❔ Sanakirjan ulkopuoliset sanat (slangi, nimet)'
+      unknownWords: '❔ Sanakirjan ulkopuoliset sanat (slangi, nimet)',
+      highlightAsColor: 'Sanan väri alleviivauksen sijaan'
     },
     subtitleThresholds: {
       title: 'Tekstityksen automaattivierityksen rajat',

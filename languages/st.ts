@@ -419,14 +419,19 @@ export const st: TranslationSchema = {
         settings: ' Litlhophiso',
         restoreScroll: ' Khutlisa AutoScroll',
         retry: ' Leka hape',
-        close: ' Haufi'
+        close: ' Haufi',
+        tutorial: 'Thuto (tlhahiso ea video)',
+        hint: 'Boloto 💡 (tlhahiso e fetohang)',
+        translate: 'Phetolelo ea lipolelo (文)',
+        share: 'Mokhoa oa ho arolelana video (↗)'
       },
       buttonsVisibility: '👁 Ponahalo ea konopo',
       popupTitle: 'Popup ea phetolelo ea li-subtitle',
       headerButtons: 'Li-button tsa lihlooho',
       furigana: 'Furigana e ka holimo ho Kanji',
       functionWords: ' Mantsoe a sebetsang (likaroloana, likhokahano)',
-      unknownWords: ' Mantsoe a ka thōko ho dikishinari (mantsoe a tloaelehileng, mabitso)'
+      unknownWords: ' Mantsoe a ka thōko ho dikishinari (mantsoe a tloaelehileng, mabitso)',
+      highlightAsColor: 'Mmala oa mantsoe sebakeng sa mola o ka tlase'
     },
     subtitleThresholds: {
       title: 'Li-subtitle auto-scroll thresholds',

@@ -427,14 +427,19 @@ export const fil: TranslationSchema = {
         settings: '⚙ Mga Setting',
         restoreScroll: '⬍ Ibalik ang autoscroll',
         retry: '↻ Subukan muli',
-        close: '✕ Isara'
+        close: '✕ Isara',
+        tutorial: 'Tutorial (video hint)',
+        hint: 'Bombilya 💡 (dynamic hint)',
+        translate: 'Pagsasalin ng pangungusap (文)',
+        share: 'Paano magbahagi ng video (↗)'
       },
       buttonsVisibility: '👁 Pagkamakita ng mga button',
       popupTitle: 'Popup ng pagsasalin ng subtitle',
       headerButtons: 'Mga pindutan ng header',
       furigana: 'Furigana sa itaas ng Kanji',
       functionWords: '🔗 Mga salitang pampasigla (mga particle, link)',
-      unknownWords: '❔ Mga salitang wala sa diksyunaryo (slang, mga pangalan)'
+      unknownWords: '❔ Mga salitang wala sa diksyunaryo (slang, mga pangalan)',
+      highlightAsColor: 'Kulay ng salita sa halip na salungguhit'
     },
     subtitleThresholds: {
       title: 'Mga threshold ng auto-scroll ng subtitle',

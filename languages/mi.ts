@@ -419,14 +419,19 @@ export const mi: TranslationSchema = {
         settings: ' Ngā tautuhinga',
         restoreScroll: ' Whakahokia te rerenga aunoa',
         retry: ' Whakamātauria anō',
-        close: ' E tata ana'
+        close: ' E tata ana',
+        tutorial: 'Ako (tohu ataata)',
+        hint: 'Pēra 💡 (tohu hihiri)',
+        translate: 'Whakamāoritanga rerenga (文)',
+        share: 'Me pēhea te tiri ataata (↗)'
       },
       buttonsVisibility: '👁 Te kitea o te pātene',
       popupTitle: 'Whakaaturanga o te hauraro',
       headerButtons: 'Ngā pātene pane',
       furigana: 'Ko Furigana kei runga ake i te Kanji',
       functionWords: ' Nga kupu mahi (nga matūriki, nga hononga)',
-      unknownWords: ' Ngā kupu i waho o te papakupu (slang, ingoa)'
+      unknownWords: ' Ngā kupu i waho o te papakupu (slang, ingoa)',
+      highlightAsColor: 'Tae kupu hei utu i te raina raro'
     },
     subtitleThresholds: {
       title: 'Ko ngā paepae whakatere aunoa o te hauraro',

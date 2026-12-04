@@ -423,14 +423,19 @@ export const sw: TranslationSchema = {
         settings: '⚙ Mipangilio',
         restoreScroll: '⬍ Rejesha usogezaji otomatiki',
         retry: '↻ Jaribu tena',
-        close: '✕ Funga'
+        close: '✕ Funga',
+        tutorial: 'Mafunzo (kidokezo cha video)',
+        hint: 'Balbu 💡 (kidokezo kinachobadilika)',
+        translate: 'Tafsiri ya sentensi (文)',
+        share: 'Jinsi ya kushiriki video (↗)'
       },
       buttonsVisibility: '👁 Muonekano wa vitufe',
       popupTitle: 'Dirisha la tafsiri ya manukuu',
       headerButtons: 'Vifungo vya kichwa',
       furigana: 'Furigana juu ya Kanji',
       functionWords: '🔗 Maneno ya kazi (chembechembe, viunganishi)',
-      unknownWords: '❔ Maneno yaliyo nje ya kamusi (slang, majina)'
+      unknownWords: '❔ Maneno yaliyo nje ya kamusi (slang, majina)',
+      highlightAsColor: 'Rangi ya maneno badala ya mstari chini'
     },
     subtitleThresholds: {
       title: 'Viwango vya usogezaji otomatiki wa manukuu',

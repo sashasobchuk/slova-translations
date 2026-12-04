@@ -427,14 +427,19 @@ export const tr: TranslationSchema = {
         settings: '⚙ Ayarlar',
         restoreScroll: '⬍ Otomatik kaydırmayı geri yükle',
         retry: '↻ Tekrar dene',
-        close: '✕ Kapat'
+        close: '✕ Kapat',
+        tutorial: 'Rehber (video ipucu)',
+        hint: 'Ampul 💡 (dinamik ipucu)',
+        translate: 'Cümle çevirisi (文)',
+        share: 'Video nasıl paylaşılır (↗)'
       },
       buttonsVisibility: '👁 Buton görünürlüğü',
       popupTitle: 'Altyazı çeviri açılır penceresi',
       headerButtons: 'Başlık düğmeleri',
       furigana: 'Kanji üzerinde Furigana',
       functionWords: '🔗 İşlev sözcükleri (edatlar, bağlaçlar)',
-      unknownWords: '❔ Sözlük dışı kelimeler (arsıulusal/argo, isimler)'
+      unknownWords: '❔ Sözlük dışı kelimeler (arsıulusal/argo, isimler)',
+      highlightAsColor: 'Alt çizgi yerine kelime rengi'
     },
     subtitleThresholds: {
       title: 'Altyazı otomatik kaydırma eşikleri',

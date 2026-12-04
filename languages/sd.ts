@@ -419,14 +419,19 @@ export const sd: TranslationSchema = {
         settings: ' سيٽنگون',
         restoreScroll: ' آٽو سکرول بحال ڪريو',
         retry: ' ٻيهر ڪوشش ڪريو',
-        close: ' ويجهو'
+        close: ' ويجهو',
+        tutorial: 'سبق (وڊيو اشارو)',
+        hint: 'بلب 💡 (متحرڪ اشارو)',
+        translate: 'جملن جو ترجمو (文)',
+        share: 'وڊيو ڪيئن شيئر ڪجي (↗)'
       },
       buttonsVisibility: '👁 بٽڻ ڏسڻ',
       popupTitle: 'ذيلي عنوان ترجمو پاپ اپ',
       headerButtons: 'هيڊر بٽڻ',
       furigana: 'ڪنجي کان مٿي فوريگانا',
       functionWords: ' فنڪشن لفظ (پارٽيڪل، لنڪس)',
-      unknownWords: ' لغت کان ٻاهر جا لفظ (اسلنگ، نالا)'
+      unknownWords: ' لغت کان ٻاهر جا لفظ (اسلنگ، نالا)',
+      highlightAsColor: 'انڊرلائن جي بدران لفظ جو رنگ'
     },
     subtitleThresholds: {
       title: 'ذيلي عنوانن جي خودڪار اسڪرولنگ حدون',

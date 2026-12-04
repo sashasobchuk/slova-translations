@@ -419,14 +419,19 @@ export const yi: TranslationSchema = {
         settings: ' סעטטינגס',
         restoreScroll: ' ריסטאָר אַוטאָסקראָלל',
         retry: ' פּרוּווט ווידער',
-        close: ' נאָענט'
+        close: ' נאָענט',
+        tutorial: 'טוטאריאַל (ווידעא עצה)',
+        hint: 'לאָמפּ 💡 (דינאַמישע עצה)',
+        translate: 'איבערזעצונג פון זאַצן (文)',
+        share: 'ווי אַזוי צו טיילן אַ ווידעא (↗)'
       },
       buttonsVisibility: '👁 קנעפּל וויזאַביליטי',
       popupTitle: 'סובטייטל איבערזעצונג פּאָפּפּאַפּ',
       headerButtons: 'כעדער קנעפּלעך',
       furigana: 'פֿוריגאַנאַ אויבן קאַנדזשי',
       functionWords: ' פֿונקציע ווערטער (פּאַרטיקלעס, לינקס)',
-      unknownWords: ' ווערטער אויסער דעם ווערטערבוך (סלענג, נעמען)'
+      unknownWords: ' ווערטער אויסער דעם ווערטערבוך (סלענג, נעמען)',
+      highlightAsColor: 'וואָרט קאָלירן אַנשטאָט אונטערשטרייכן'
     },
     subtitleThresholds: {
       title: 'אַוטאָ-סקראָלל טרעסעלס',

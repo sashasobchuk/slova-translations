@@ -419,14 +419,19 @@ export const bs: TranslationSchema = {
         settings: ' Postavke',
         restoreScroll: ' Obnoviti automatsko pomicanje',
         retry: ' Pokušaj ponovo',
-        close: ' Približno'
+        close: ' Približno',
+        tutorial: 'Vodič (video savjet)',
+        hint: 'Sijalica 💡 (dinamički savjet)',
+        translate: 'Prijevod rečenica (文)',
+        share: 'Kako podijeliti video (↗)'
       },
       buttonsVisibility: '👁 Vidljivost dugmeta',
       popupTitle: 'Pop-up sa prevodom titlova',
       headerButtons: 'Gumbi za zaglavlje',
       furigana: 'Furigana iznad Kanji',
       functionWords: ' Reči za funkcije (čestice, veze)',
-      unknownWords: ' Riječi izvan rječnika (sleng, imena)'
+      unknownWords: ' Riječi izvan rječnika (sleng, imena)',
+      highlightAsColor: 'Boja riječi umjesto podvlačenja'
     },
     subtitleThresholds: {
       title: 'pragovi za automatsko pomicanje titlova',

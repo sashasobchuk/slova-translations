@@ -430,14 +430,19 @@ export const en: TranslationSchema = {
         settings: '⚙ Settings',
         restoreScroll: '⬍ Restore autoscroll',
         retry: '↻ Try again',
-        close: '✕ Close'
+        close: '✕ Close',
+        tutorial: 'Tutorial (video hint)',
+        hint: 'Light bulb 💡 (dynamic hint)',
+        translate: 'Sentence translation (文)',
+        share: 'How to share a video (↗)'
       },
       buttonsVisibility: '👁 Button visibility',
       popupTitle: 'Subtitle translation popup',
       headerButtons: 'Header buttons',
       furigana: 'Furigana above Kanji',
       functionWords: '🔗 Function words (particles, links)',
-      unknownWords: '❔ Words outside the dictionary (slang, names)'
+      unknownWords: '❔ Words outside the dictionary (slang, names)',
+      highlightAsColor: 'Word color instead of underline'
     },
     subtitleThresholds: {
       title: 'Subtitle auto-scroll thresholds',

@@ -419,14 +419,19 @@ export const tk: TranslationSchema = {
         settings: ' Düzenlemeler',
         restoreScroll: ' Otomatik gaýd et',
         retry: ' Ýene synanyş',
-        close: ' Ýakyn'
+        close: ' Ýakyn',
+        tutorial: 'Gollanma (wideo maslahat)',
+        hint: 'Lampa 💡 (dinamiki maslahat)',
+        translate: 'Sözlemleriň terjimesi (文)',
+        share: 'Wideony nädip paýlaşmaly (↗)'
       },
       buttonsVisibility: '👁 Batonyň aýanlyky',
       popupTitle: 'Metin terjimesiniň açylan äpişgesi',
       headerButtons: 'Başlyg düymleri',
       furigana: 'Kanjy üstündäki Furigana',
       functionWords: ' Funksiýa sözleri (partiküller, baglaýjylar)',
-      unknownWords: ' Sözlükden daşary sözler (slang, atlar)'
+      unknownWords: ' Sözlükden daşary sözler (slang, atlar)',
+      highlightAsColor: 'Aşagy çyzmagyň ýerine sözüň reňki'
     },
     subtitleThresholds: {
       title: 'Metinleriň otomatik gaýşartma çäkleri',

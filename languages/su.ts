@@ -419,14 +419,19 @@ export const su: TranslationSchema = {
         settings: ' Setélan',
         restoreScroll: ' Mulangkeun gulung otomatis',
         retry: ' Coba deui',
-        close: ' Deukeut'
+        close: ' Deukeut',
+        tutorial: 'Tutorial (pitunjuk video)',
+        hint: 'Bolam 💡 (pitunjuk dinamis)',
+        translate: 'Tarjamahan kalimah (文)',
+        share: 'Cara ngabagi video (↗)'
       },
       buttonsVisibility: '👁 Visibilitas tombol',
       popupTitle: 'Popup panarjamahan subtitle',
       headerButtons: 'Tombol header',
       furigana: 'Furigana di luhur Kanji',
       functionWords: ' Kecap fungsi (partikel, tautan)',
-      unknownWords: ' Kecap-kecap nu teu aya dina kamus (slang, ngaran)'
+      unknownWords: ' Kecap-kecap nu teu aya dina kamus (slang, ngaran)',
+      highlightAsColor: 'Warna kecap gaganti garis handap'
     },
     subtitleThresholds: {
       title: 'Subtitle otomatis-scrolling ambang',

@@ -423,14 +423,19 @@ export const ru: TranslationSchema = {
         settings: '⚙ Настройки',
         restoreScroll: '⬍ Восстановить автоскролл',
         retry: '↻ Попробовать еще',
-        close: '✕ Закрыть'
+        close: '✕ Закрыть',
+        tutorial: 'Туториал (видеоподсказка)',
+        hint: 'Лампочка 💡 (динамическая подсказка)',
+        translate: 'Перевод предложений (文)',
+        share: 'Как поделиться видео (↗)'
       },
       buttonsVisibility: '👁 Видимость кнопок',
       popupTitle: 'Попап перевода субтитров',
       headerButtons: 'Кнопки в шапке',
       furigana: 'Фуригана над кандзи',
       functionWords: '🔗 Служебные слова (частицы, связки)',
-      unknownWords: '❔ Слова вне словаря (сленг, имена)'
+      unknownWords: '❔ Слова вне словаря (сленг, имена)',
+      highlightAsColor: 'Цвет слов вместо подчёркивания'
     },
     subtitleThresholds: {
       title: 'Пороги автоскролла субтитров',

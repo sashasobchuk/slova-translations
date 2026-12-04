@@ -419,14 +419,19 @@ export const lt: TranslationSchema = {
         settings: '⚙ Nustatymai',
         restoreScroll: '⬍ Atkurti automatinį slinkimą',
         retry: '↻ Bandyti dar kartą',
-        close: '✕ Uždaryti'
+        close: '✕ Uždaryti',
+        tutorial: 'Pamoka (vaizdo užuomina)',
+        hint: 'Lemputė 💡 (dinaminė užuomina)',
+        translate: 'Sakinių vertimas (文)',
+        share: 'Kaip pasidalyti vaizdo įrašu (↗)'
       },
       buttonsVisibility: '👁 Mygtukų matomumas',
       popupTitle: 'Subtitrų vertimo langas',
       headerButtons: 'Antraštės mygtukai',
       furigana: 'Furigana virš kandži',
       functionWords: '🔗 Tarnybiniai žodžiai (dalelytės, jungtukai)',
-      unknownWords: '❔ Žodžiai ne iš žodyno (žargonas, vardai)'
+      unknownWords: '❔ Žodžiai ne iš žodyno (žargonas, vardai)',
+      highlightAsColor: 'Žodžių spalva vietoj pabraukimo'
     },
     subtitleThresholds: {
       title: 'Subtitrų automatinio slinkimo slenksčiai',

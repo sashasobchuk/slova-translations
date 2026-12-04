@@ -426,14 +426,19 @@ export const fr: TranslationSchema = {
         settings: '⚙ Paramètres',
         restoreScroll: '⬍ Restaurer le défilement automatique',
         retry: '↻ Réessayer',
-        close: '✕ Fermer'
+        close: '✕ Fermer',
+        tutorial: 'Tutoriel (astuce vidéo)',
+        hint: 'Ampoule 💡 (astuce dynamique)',
+        translate: 'Traduction des phrases (文)',
+        share: 'Comment partager une vidéo (↗)'
       },
       buttonsVisibility: '👁 Visibilité des boutons',
       popupTitle: 'Fenêtre de traduction des sous-titres',
       headerButtons: 'Boutons d’en-tête',
       furigana: 'Furigana au-dessus des kanjis',
       functionWords: '🔗 Mots fonctionnels (particules, liens)',
-      unknownWords: '❔ Mots hors dictionnaire (argot, noms)'
+      unknownWords: '❔ Mots hors dictionnaire (argot, noms)',
+      highlightAsColor: 'Couleur des mots au lieu du soulignement'
     },
     subtitleThresholds: {
       title: 'Seuils de défilement automatique des sous-titres',

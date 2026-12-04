@@ -419,14 +419,19 @@ export const et: TranslationSchema = {
         settings: '⚙ Seaded',
         restoreScroll: '⬍ Taasta automaatkerimine',
         retry: '↻ Proovi uuesti',
-        close: '✕ Sulge'
+        close: '✕ Sulge',
+        tutorial: 'Õpetus (videovihje)',
+        hint: 'Lambipirn 💡 (dünaamiline vihje)',
+        translate: 'Lausete tõlge (文)',
+        share: 'Kuidas videot jagada (↗)'
       },
       buttonsVisibility: '👁 Nuppude nähtavus',
       popupTitle: 'Subtiitrite tõlke hüpikaken',
       headerButtons: 'Päise nupud',
       furigana: 'Furigana kanjide kohal',
       functionWords: '🔗 Abisõnad (partiklid, sidesõnad)',
-      unknownWords: '❔ Sõnastiku välised sõnad (släng, nimed)'
+      unknownWords: '❔ Sõnastiku välised sõnad (släng, nimed)',
+      highlightAsColor: 'Sõna värv allajoonimise asemel'
     },
     subtitleThresholds: {
       title: 'Subtiitrite automaatkerimise läved',

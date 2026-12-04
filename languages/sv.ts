@@ -420,14 +420,19 @@ export const sv: TranslationSchema = {
         settings: '⚙ Inställningar',
         restoreScroll: '⬍ Återställ autorullning',
         retry: '↻ Försök igen',
-        close: '✕ Stäng'
+        close: '✕ Stäng',
+        tutorial: 'Handledning (videotips)',
+        hint: 'Glödlampa 💡 (dynamiskt tips)',
+        translate: 'Meningsöversättning (文)',
+        share: 'Så delar du en video (↗)'
       },
       buttonsVisibility: '👁 Knapparnas synlighet',
       popupTitle: 'Översättningspopup för undertexter',
       headerButtons: 'Huvudknappar',
       furigana: 'Furigana ovanför Kanji',
       functionWords: '🔗 Funktionsord (partiklar, bindord)',
-      unknownWords: '❔ Ord utanför ordlistan (slang, namn)'
+      unknownWords: '❔ Ord utanför ordlistan (slang, namn)',
+      highlightAsColor: 'Ordfärg i stället för understrykning'
     },
     subtitleThresholds: {
       title: 'Trösklar för automatisk rullning av undertexter',

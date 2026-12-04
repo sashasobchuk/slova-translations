@@ -419,14 +419,19 @@ export const hu: TranslationSchema = {
         settings: '⚙ Beállítások',
         restoreScroll: '⬍ Automatikus görgetés visszaállítása',
         retry: '↻ Újra',
-        close: '✕ Bezárás'
+        close: '✕ Bezárás',
+        tutorial: 'Útmutató (videós tipp)',
+        hint: 'Villanykörte 💡 (dinamikus tipp)',
+        translate: 'Mondatok fordítása (文)',
+        share: 'Hogyan oszd meg a videót (↗)'
       },
       buttonsVisibility: '👁 Gombok láthatósága',
       popupTitle: 'Feliratfordítási előugró ablak',
       headerButtons: 'Fejlécvgombok',
       furigana: 'Furigana a kandzsi felett',
       functionWords: '🔗 Funkciószavak (partikulák, kötőszavak)',
-      unknownWords: '❔ Szótáron kívüli szavak (szleng, nevek)'
+      unknownWords: '❔ Szótáron kívüli szavak (szleng, nevek)',
+      highlightAsColor: 'Szószín az aláhúzás helyett'
     },
     subtitleThresholds: {
       title: 'Felirat automatikus görgetési küszöbértékei',

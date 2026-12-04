@@ -419,14 +419,19 @@ export const ckb: TranslationSchema = {
         settings: ' ڕێکخستنەکان',
         restoreScroll: ' گەڕاندنەوەی خۆگەڕ',
         retry: ' دووبارە هەوڵبدە',
-        close: ' نزیک'
+        close: ' نزیک',
+        tutorial: 'فێرکاری (ڕێنمایی ڤیدیۆ)',
+        hint: 'گلۆپ 💡 (ڕێنمایی داینامیک)',
+        translate: 'وەرگێڕانی رستە (文)',
+        share: 'چۆنیەتی هاوبەشکردنی ڤیدیۆ (↗)'
       },
       buttonsVisibility: '👁 بینینی دوگمەکە',
       popupTitle: 'پەڕەی وەرگێڕانی ژێرنووس',
       headerButtons: 'دوگمەی سەردێڕ',
       furigana: 'فوریگانا لە سەرووی کانجی',
       functionWords: ' وشەی فانکشن (پارتیکل، لینک)',
-      unknownWords: ' وشەکان لە دەرەوەی فەرهەنگەکە (زنگ، ناوەکان)'
+      unknownWords: ' وشەکان لە دەرەوەی فەرهەنگەکە (زنگ، ناوەکان)',
+      highlightAsColor: 'ڕەنگی وشە لە جیاتی هێڵی ژێرەوە'
     },
     subtitleThresholds: {
       title: 'سنووری خۆگەڕکردنی ژێرنووسەکان',

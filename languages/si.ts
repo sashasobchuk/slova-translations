@@ -419,14 +419,19 @@ export const si: TranslationSchema = {
         settings: ' සැකසුම්',
         restoreScroll: ' ස්වයංක් රීයව පෙරළීම නැවත ආරම්භ කරන්න',
         retry: ' නැවත උත්සාහ කරන්න',
-        close: ' සමීපයි'
+        close: ' සමීපයි',
+        tutorial: 'නිබන්ධනය (වීඩියෝ ඉඟිය)',
+        hint: 'බල්බය 💡 (ගතික ඉඟිය)',
+        translate: 'වාක්‍ය පරිවර්තනය (文)',
+        share: 'වීඩියෝවක් බෙදාගන්නේ කෙසේද (↗)'
       },
       buttonsVisibility: '👁 බොත්තම් පෙනීම',
       popupTitle: 'උපසිරැසි පරිවර්තන popup',
       headerButtons: 'ශීර්ෂ බොත්තම්',
       furigana: 'ෆුරිගනා කන්ජි වලට උඩින්',
       functionWords: ' ක් රියාකාරී වචන (අංශු, සබැඳි)',
-      unknownWords: ' ශබ්ද කෝෂයෙන් පිටත වචන (අභිභාෂිතය, නම්)'
+      unknownWords: ' ශබ්ද කෝෂයෙන් පිටත වචන (අභිභාෂිතය, නම්)',
+      highlightAsColor: 'යටි ඉරට වඩා වචන වර්ණය'
     },
     subtitleThresholds: {
       title: 'උපසිරැසි ස්වයංක් රීය පෙරළීමේ සීමාවන්',

@@ -419,14 +419,19 @@ export const lo: TranslationSchema = {
         settings: ' ການຕັ້ງຄ່າ',
         restoreScroll: ' ຟື້ນຟູການເລື່ອນແບບອັດຕະໂນມັດ',
         retry: ' ພະຍາຍາມອີກຄັ້ງ',
-        close: ' ໃກ້'
+        close: ' ໃກ້',
+        tutorial: 'ບົດສອນ (ຄຳແນະນຳວິດີໂອ)',
+        hint: 'ຫຼອດໄຟ 💡 (ຄຳແນະນຳແບບໄດນາມິກ)',
+        translate: 'ການແປປະໂຫຍກ (文)',
+        share: 'ວິທີແບ່ງປັນວິດີໂອ (↗)'
       },
       buttonsVisibility: '👁 ການເບິ່ງເຫັນປຸ່ມ',
       popupTitle: 'ການແປພາສາຄໍາບັນຍາຍ popup',
       headerButtons: 'ປຸ່ມຫົວຂໍ້',
       furigana: 'Furigana ເທິງ Kanji',
       functionWords: ' Function words (particles, links)  ຄໍາສັບທີ່ໃຊ້ໃນພາລະບົດບາດ (particles, links)',
-      unknownWords: ' ຄໍາສັບທີ່ຢູ່ນອກວັດຈະນານຸກົມ (ພາສາອັງກິດ, ຊື່)'
+      unknownWords: ' ຄໍາສັບທີ່ຢູ່ນອກວັດຈະນານຸກົມ (ພາສາອັງກິດ, ຊື່)',
+      highlightAsColor: 'ສີຂອງຄຳແທນການຂີດກ້ອງ'
     },
     subtitleThresholds: {
       title: 'ຂອບເຂດອັດຕະໂນມັດການເລື່ອນ subtitle',

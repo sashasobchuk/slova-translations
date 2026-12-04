@@ -422,14 +422,19 @@ export const de: TranslationSchema = {
         settings: '⚙ Einstellungen',
         restoreScroll: '⬍ Autoscroll wiederherstellen',
         retry: '↻ Erneut versuchen',
-        close: '✕ Schließen'
+        close: '✕ Schließen',
+        tutorial: 'Tutorial (Videohinweis)',
+        hint: 'Glühbirne 💡 (dynamischer Hinweis)',
+        translate: 'Satzübersetzung (文)',
+        share: 'So teilst du ein Video (↗)'
       },
       buttonsVisibility: '👁 Sichtbarkeit der Schaltflächen',
       popupTitle: 'Übersetzungs-Popup für Untertitel',
       headerButtons: 'Kopfleisten-Buttons',
       furigana: 'Furigana über Kanji',
       functionWords: '🔗 Funktionswörter (Partikeln, Konjunktionen)',
-      unknownWords: '❔ Wörter außerhalb des Wörterbuchs (Slang, Namen)'
+      unknownWords: '❔ Wörter außerhalb des Wörterbuchs (Slang, Namen)',
+      highlightAsColor: 'Wortfarbe statt Unterstreichung'
     },
     subtitleThresholds: {
       title: 'Schwellenwerte für automatisches Untertitel-Scrollen',

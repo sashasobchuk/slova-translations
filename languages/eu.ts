@@ -419,14 +419,19 @@ export const eu: TranslationSchema = {
         settings: ' Doitzeak',
         restoreScroll: ' Autoskrolla berrezartzea',
         retry: ' Saiatu berriro',
-        close: ' Itxi'
+        close: ' Itxi',
+        tutorial: 'Tutoriala (bideo-aholkua)',
+        hint: 'Bonbilla 💡 (aholku dinamikoa)',
+        translate: 'Esaldien itzulpena (文)',
+        share: 'Nola partekatu bideo bat (↗)'
       },
       buttonsVisibility: 'Botoiaren ikusgarritasuna',
       popupTitle: 'Azpititulua itzulpena pop-up',
       headerButtons: 'Goiburuko botoiak',
       furigana: 'Furigana Kanji-ren gainetik',
       functionWords: ' Funtzio hitzak (partikulak, loturak)',
-      unknownWords: ' Hiztegian agertzen ez diren hitzak (arrunta, izenak)'
+      unknownWords: ' Hiztegian agertzen ez diren hitzak (arrunta, izenak)',
+      highlightAsColor: 'Hitzen kolorea azpimarraren ordez'
     },
     subtitleThresholds: {
       title: 'Azpitituluak automatikoki biratzeko mugak',

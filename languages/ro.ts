@@ -420,14 +420,19 @@ export const ro: TranslationSchema = {
         settings: '⚙ Setări',
         restoreScroll: '⬍ Restabilește derularea automată',
         retry: '↻ Încearcă din nou',
-        close: '✕ Închide'
+        close: '✕ Închide',
+        tutorial: 'Tutorial (indiciu video)',
+        hint: 'Bec 💡 (indiciu dinamic)',
+        translate: 'Traducerea propozițiilor (文)',
+        share: 'Cum partajezi un videoclip (↗)'
       },
       buttonsVisibility: '👁 Vizibilitatea butoanelor',
       popupTitle: 'Fereastră de traducere a subtitrărilor',
       headerButtons: 'Butoane antet',
       furigana: 'Furigana deasupra Kanji',
       functionWords: '🔗 Cuvinte funcționale (particule, legături)',
-      unknownWords: '❔ Cuvinte în afara dicționarului (slang, nume)'
+      unknownWords: '❔ Cuvinte în afara dicționarului (slang, nume)',
+      highlightAsColor: 'Culoarea cuvintelor în loc de subliniere'
     },
     subtitleThresholds: {
       title: 'Praguri de derulare automată a subtitrărilor',

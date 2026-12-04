@@ -419,14 +419,19 @@ export const is: TranslationSchema = {
         settings: ' Stillingar',
         restoreScroll: ' Endurnýja sjálfvirka rennsli',
         retry: 'Prófaðu aftur',
-        close: ' Nálægt'
+        close: ' Nálægt',
+        tutorial: 'Leiðbeiningar (myndbandsábending)',
+        hint: 'Ljósapera 💡 (kvikt ráð)',
+        translate: 'Þýðing setninga (文)',
+        share: 'Hvernig á að deila myndbandi (↗)'
       },
       buttonsVisibility: '👁 Sýn á hnappinn',
       popupTitle: 'Undirskrift þýðing popup',
       headerButtons: 'Hæðar hnappar',
       furigana: 'Furigana fyrir ofan Kanji',
       functionWords: ' Hlutverk orða (hlutar, tenglar)',
-      unknownWords: ' Orð utan orðabókarinnar (slang, nöfn)'
+      unknownWords: ' Orð utan orðabókarinnar (slang, nöfn)',
+      highlightAsColor: 'Orðalitur í stað undirstrikunar'
     },
     subtitleThresholds: {
       title: 'Þröskuldar fyrir sjálfvirka rúllu á texta',
