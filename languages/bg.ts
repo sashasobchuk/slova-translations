@@ -428,6 +428,7 @@ export const bg: TranslationSchema = {
       buttonsVisibility: '👁 Видимост на бутоните',
       popupTitle: 'Изскачащ прозорец за превод на субтитри',
       headerButtons: 'Бутони в горната лента',
+      compactSubtitles: 'Компактни субтитри/книга',
       furigana: 'Фуригана над канджи',
       functionWords: '🔗 Служебни думи (частици, съюзи)',
       unknownWords: '❔ Думи извън речника (жаргон, имена)',

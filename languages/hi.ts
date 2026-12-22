@@ -435,6 +435,7 @@ export const hi: TranslationSchema = {
       buttonsVisibility: '👁 बटन की दृश्यता',
       popupTitle: 'सबटाइटल अनुवाद पॉपअप',
       headerButtons: 'शीर्षलेख बटन',
+      compactSubtitles: 'कॉम्पैक्ट सबटाइटल/किताब',
       furigana: 'कान्जी के ऊपर फुरिगाना',
       functionWords: '🔗 कार्य शब्द (कण, योजक)',
       unknownWords: '❔ शब्दकोश से बाहर के शब्द (स्लैंग, नाम)',

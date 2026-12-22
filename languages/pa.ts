@@ -428,6 +428,7 @@ export const pa: TranslationSchema = {
       buttonsVisibility: '👁 ਬਟਨ ਦੀ ਦਿੱਖ',
       popupTitle: 'ਉਪਸਿਰਲੇਖ ਅਨੁਵਾਦ ਪੌਪ-ਅਪ',
       headerButtons: 'ਸਿਰਲੇਖ ਬਟਨ',
+      compactSubtitles: 'ਸੰਖੇਪ ਉਪਸਿਰਲੇਖ/ਕਿਤਾਬ',
       furigana: 'ਕਾਂਜੀ ਤੋਂ ਉੱਪਰ ਫੁਰਿਗਾਨਾ',
       functionWords: ' ਫੰਕਸ਼ਨ ਸ਼ਬਦ (ਕਣ, ਲਿੰਕ)',
       unknownWords: ' ਸ਼ਬਦਕੋਸ਼ ਤੋਂ ਬਾਹਰ ਦੇ ਸ਼ਬਦ (ਸ਼ਬਦਾਵਲੀ, ਨਾਮ)',

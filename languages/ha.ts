@@ -429,6 +429,7 @@ export const ha: TranslationSchema = {
       buttonsVisibility: '👁 Ganuwar maɓalli',
       popupTitle: 'Fashin fassarar subtitle',
       headerButtons: 'Maɓallin kai',
+      compactSubtitles: 'Matsattsen rubutun bidiyo/littafi',
       furigana: 'Furigana sama da Kanji',
       functionWords: '🔗 Kalmomin aiki (sassan magana, haɗin gwiwa)',
       unknownWords: '❔ Kalmomin da ba su cikin ƙamus (maganganun titi, suna)',

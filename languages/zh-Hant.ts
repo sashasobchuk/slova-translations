@@ -437,6 +437,7 @@ export const zhHant: TranslationSchema = {
       buttonsVisibility: '👁 按鈕可見性',
       popupTitle: '字幕翻譯彈窗',
       headerButtons: '頁首按鈕',
+      compactSubtitles: '緊湊字幕/書籍',
       furigana: '假名注音於漢字上方',
       functionWords: '🔗 功能詞（助詞、連詞）',
       unknownWords: '❔ 詞典之外的詞彙（俚語、人名等）',

@@ -432,6 +432,7 @@ export const sw: TranslationSchema = {
       buttonsVisibility: '👁 Muonekano wa vitufe',
       popupTitle: 'Dirisha la tafsiri ya manukuu',
       headerButtons: 'Vifungo vya kichwa',
+      compactSubtitles: 'Manukuu/kitabu kilichobanwa',
       furigana: 'Furigana juu ya Kanji',
       functionWords: '🔗 Maneno ya kazi (chembechembe, viunganishi)',
       unknownWords: '❔ Maneno yaliyo nje ya kamusi (slang, majina)',

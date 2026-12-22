@@ -433,6 +433,7 @@ export const vi: TranslationSchema = {
       buttonsVisibility: '👁 Hiển thị các nút',
       popupTitle: 'Cửa sổ bật lên dịch phụ đề',
       headerButtons: 'Nút tiêu đề',
+      compactSubtitles: 'Phụ đề/sách thu gọn',
       furigana: 'Furigana trên Kanji',
       functionWords: '🔗 Từ chức năng (trợ từ, liên từ)',
       unknownWords: '❔ Từ ngoài từ điển (tiếng lóng, tên riêng)',

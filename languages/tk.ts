@@ -428,6 +428,7 @@ export const tk: TranslationSchema = {
       buttonsVisibility: '👁 Batonyň aýanlyky',
       popupTitle: 'Metin terjimesiniň açylan äpişgesi',
       headerButtons: 'Başlyg düymleri',
+      compactSubtitles: 'Ykjam subtitrler/kitap',
       furigana: 'Kanjy üstündäki Furigana',
       functionWords: ' Funksiýa sözleri (partiküller, baglaýjylar)',
       unknownWords: ' Sözlükden daşary sözler (slang, atlar)',

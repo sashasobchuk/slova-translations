@@ -428,6 +428,7 @@ export const xh: TranslationSchema = {
       buttonsVisibility: '👁 Ukubonakala kweqhosha',
       popupTitle: 'Ukuguqulelwa kwemibhalo engezantsi popup',
       headerButtons: 'Amaqhosha entloko',
+      compactSubtitles: 'Imibhalo engezantsi/incwadi exineneyo',
       furigana: 'UFurigana ngaphezulu kweKanji',
       functionWords: ' Amagama asebenzayo (amasuntswana, amakhonkco)',
       unknownWords: ' Amagama angekhoyo kwisichazi-magama (islang, amagama)',

@@ -428,6 +428,7 @@ export const be: TranslationSchema = {
       buttonsVisibility: '👁 Бачнасць кнопкі',
       popupTitle: 'Папулярнае акно перакладу субтытраў',
       headerButtons: 'Нагалоўе кнопкі',
+      compactSubtitles: 'Кампактныя субцітры/кніга',
       furigana: 'Фурыгана над кандзі',
       functionWords: ' Функцыянальныя словы (часціцы, спасылкі)',
       unknownWords: ' Словы па-за слоўнікам (слэнг, імёны)',

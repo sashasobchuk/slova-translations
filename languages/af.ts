@@ -428,6 +428,7 @@ export const af: TranslationSchema = {
       buttonsVisibility: '👁 Knoppie sigbaarheid',
       popupTitle: 'Ondertitel vertaling pop-up',
       headerButtons: 'Kopknoppies',
+      compactSubtitles: 'Kompakte ondertitels/boek',
       furigana: 'Furigana bo die Kanji',
       functionWords: ' Funksionele woorde (deeltjies, skakels)',
       unknownWords: ' Woorde buite die woordeboek (slang, name)',

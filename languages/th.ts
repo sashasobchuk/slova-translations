@@ -436,6 +436,7 @@ export const th: TranslationSchema = {
       buttonsVisibility: '👁 การมองเห็นปุ่ม',
       popupTitle: 'ป๊อปอัปแปลคำบรรยาย',
       headerButtons: 'ปุ่มส่วนหัว',
+      compactSubtitles: 'คำบรรยาย/หนังสือแบบกะทัดรัด',
       furigana: 'ฟูริงานะเหนือคันจิ',
       functionWords: '🔗 คำหน้าที่ (คำช่วย, คำเชื่อม)',
       unknownWords: '❔ คำศัพท์นอกพจนานุกรม (แสลง, ชื่อเฉพาะ)',

@@ -429,6 +429,7 @@ export const yo: TranslationSchema = {
       buttonsVisibility: '👁 Hihan bọtini',
       popupTitle: 'Ferese ìtúmọ̀ àkọlé',
       headerButtons: 'Bọtini akọle',
+      compactSubtitles: 'Àkọlé/ìwé tó ṣù pọ̀',
       furigana: 'Furigana loke Kanji',
       functionWords: '🔗 Awọn ọrọ iṣẹ (awọn patiku, awọn asopọ)',
       unknownWords: '❔ Awọn ọrọ ti o wa ni ita iwe-itumọ (slang, awọn orukọ)',

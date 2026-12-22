@@ -429,6 +429,7 @@ export const jv: TranslationSchema = {
       buttonsVisibility: '👁 Visibilitas tombol',
       popupTitle: 'Popup terjemahan subtitle',
       headerButtons: 'Tombol irah-irah',
+      compactSubtitles: 'Subtitle/buku ringkes',
       furigana: 'Furigana ing ndhuwur Kanji',
       functionWords: '🔗 Tembung fungsi (partikel, penghubung)',
       unknownWords: '❔ Tembung ing njaba kamus (slang, jeneng)',

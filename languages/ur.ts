@@ -428,6 +428,7 @@ export const ur: TranslationSchema = {
       buttonsVisibility: '👁 بٹنوں کی مرئیت',
       popupTitle: 'سب ٹائٹل ترجمہ پاپ اپ',
       headerButtons: 'ہیڈر بٹن',
+      compactSubtitles: 'کمپیکٹ سب ٹائٹلز/کتاب',
       furigana: 'کانجی کے اوپر فوریگانا',
       functionWords: '🔗 وظیفائی الفاظ (حروف ربط، روابط)',
       unknownWords: '❔ لغت سے باہر کے الفاظ (سلینگ، نام)',

@@ -428,6 +428,7 @@ export const fi: TranslationSchema = {
       buttonsVisibility: '👁 Painikkeiden näkyvyys',
       popupTitle: 'Tekstityksen käännösikkuna',
       headerButtons: 'Yläpalkin painikkeet',
+      compactSubtitles: 'Tiivis tekstitys/kirja',
       furigana: 'Furigana kanjien yläpuolella',
       functionWords: '🔗 Apusanat (partikkelit, konjunktiot)',
       unknownWords: '❔ Sanakirjan ulkopuoliset sanat (slangi, nimet)',

@@ -428,6 +428,7 @@ export const sn: TranslationSchema = {
       buttonsVisibility: '👁 Kuonekwa kwebhatani',
       popupTitle: 'Subtitle shanduro Popup',
       headerButtons: 'Mabhatani emusoro',
+      compactSubtitles: 'Zvinyorwa zviduku/bhuku zvakamanikidzana',
       furigana: 'Furigana pamusoro peKanji',
       functionWords: ' Mashoko anoshanda (zvikamu zviduku, zvinobatanidza)',
       unknownWords: ' Mashoko asiri muduramanzwi (mazita, mazita)',

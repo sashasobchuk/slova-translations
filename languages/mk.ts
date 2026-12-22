@@ -428,6 +428,7 @@ export const mk: TranslationSchema = {
       buttonsVisibility: 'Видимоста на копчето',
       popupTitle: 'Поп-ап превод на субтитри',
       headerButtons: 'Главни копчиња',
+      compactSubtitles: 'Компактни преводи/книга',
       furigana: 'Фуригана над Канџи',
       functionWords: ' Функционални зборови (частици, врски)',
       unknownWords: ' Зборовите надвор од речникот (слонг, имиња)',

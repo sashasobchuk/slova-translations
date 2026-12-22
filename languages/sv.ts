@@ -429,6 +429,7 @@ export const sv: TranslationSchema = {
       buttonsVisibility: '👁 Knapparnas synlighet',
       popupTitle: 'Översättningspopup för undertexter',
       headerButtons: 'Huvudknappar',
+      compactSubtitles: 'Kompakta undertexter/bok',
       furigana: 'Furigana ovanför Kanji',
       functionWords: '🔗 Funktionsord (partiklar, bindord)',
       unknownWords: '❔ Ord utanför ordlistan (slang, namn)',

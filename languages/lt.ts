@@ -428,6 +428,7 @@ export const lt: TranslationSchema = {
       buttonsVisibility: '👁 Mygtukų matomumas',
       popupTitle: 'Subtitrų vertimo langas',
       headerButtons: 'Antraštės mygtukai',
+      compactSubtitles: 'Kompaktiški subtitrai/knyga',
       furigana: 'Furigana virš kandži',
       functionWords: '🔗 Tarnybiniai žodžiai (dalelytės, jungtukai)',
       unknownWords: '❔ Žodžiai ne iš žodyno (žargonas, vardai)',

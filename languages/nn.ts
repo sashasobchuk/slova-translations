@@ -428,6 +428,7 @@ export const nn: TranslationSchema = {
       buttonsVisibility: '👁 Synlegheit for knapp',
       popupTitle: 'Omsetjing av undertekstar',
       headerButtons: 'Hovudknappar',
+      compactSubtitles: 'Kompakte undertekstar/bok',
       furigana: 'Furigana ovanfor Kanji',
       functionWords: ' Funksjonsord (partiklar, lenkar)',
       unknownWords: ' Ord utanfor ordbok (slang, namn)',

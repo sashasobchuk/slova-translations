@@ -428,6 +428,7 @@ export const ny: TranslationSchema = {
       buttonsVisibility: '👁 Kuoneka kwa batani',
       popupTitle: 'Omasulira mawu am\'munsi mphukira',
       headerButtons: 'Mabatani a mutu',
+      compactSubtitles: 'Mawu omasulira/buku mothinana',
       furigana: 'Furigana pamwamba pa Kanji',
       functionWords: ' Mawu a ntchito (zigawo, maulalo)',
       unknownWords: ' Mawu osapezeka m\'dikishonale (mawu achisawawa, mayina)',

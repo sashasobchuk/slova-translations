@@ -428,6 +428,7 @@ export const ug: TranslationSchema = {
       buttonsVisibility: '👁 كۇنۇپكا كۆرۈنۈشچانلىقى',
       popupTitle: 'چۇشەندۇرمە تەرجىمە كۆزنىكى',
       headerButtons: 'باش قىسقۇچ كۇنۇپكىسى',
+      compactSubtitles: 'ئىخچام خەت/كىتاب',
       furigana: 'كانجى ئۈستىدىكى فۇرىگانا',
       functionWords: ' فۇنكسىيە سۆزلىرى (پارتىكىللار، ئۇلىنىشلار)',
       unknownWords: ' لۇغەتتىن سىرتقى سۆزلەر (ئادەت، ئىسىملار)',

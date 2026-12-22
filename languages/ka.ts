@@ -428,6 +428,7 @@ export const ka: TranslationSchema = {
       buttonsVisibility: '👁 ღილაკების ხილვადობა',
       popupTitle: 'სუბტიტრების თარგმანის ფანჯარა',
       headerButtons: 'სათაურის ღილაკები',
+      compactSubtitles: 'კომპაქტური სუბტიტრები/წიგნი',
       furigana: 'ფურიგანა კანჯის ზემოთ',
       functionWords: '🔗 სამსახურებრივი სიტყვები (ნაწილაკები, კავშირები)',
       unknownWords: '❔ ლექსიკონს გარეთ არსებული სიტყვები (ჟარგონი, სახელები)',

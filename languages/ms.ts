@@ -428,6 +428,7 @@ export const ms: TranslationSchema = {
       buttonsVisibility: '👁 Keterlihatan butang',
       popupTitle: 'Tetingkap timbul terjemahan sari kata',
       headerButtons: 'Butang pengepala',
+      compactSubtitles: 'Sari kata/buku padat',
       furigana: 'Furigana di atas Kanji',
       functionWords: '🔗 Kata tugas (partikel, kata hubung)',
       unknownWords: '❔ Perkataan di luar kamus (slanga, nama)',

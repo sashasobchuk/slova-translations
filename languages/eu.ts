@@ -428,6 +428,7 @@ export const eu: TranslationSchema = {
       buttonsVisibility: 'Botoiaren ikusgarritasuna',
       popupTitle: 'Azpititulua itzulpena pop-up',
       headerButtons: 'Goiburuko botoiak',
+      compactSubtitles: 'Azpititulu/liburu trinkoak',
       furigana: 'Furigana Kanji-ren gainetik',
       functionWords: ' Funtzio hitzak (partikulak, loturak)',
       unknownWords: ' Hiztegian agertzen ez diren hitzak (arrunta, izenak)',

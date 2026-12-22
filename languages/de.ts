@@ -431,6 +431,7 @@ export const de: TranslationSchema = {
       buttonsVisibility: '👁 Sichtbarkeit der Schaltflächen',
       popupTitle: 'Übersetzungs-Popup für Untertitel',
       headerButtons: 'Kopfleisten-Buttons',
+      compactSubtitles: 'Kompakte Untertitel/Buch',
       furigana: 'Furigana über Kanji',
       functionWords: '🔗 Funktionswörter (Partikeln, Konjunktionen)',
       unknownWords: '❔ Wörter außerhalb des Wörterbuchs (Slang, Namen)',

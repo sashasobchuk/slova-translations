@@ -428,6 +428,7 @@ export const ast: TranslationSchema = {
       buttonsVisibility: '👁 Visibilidá del botón',
       popupTitle: 'Pop-up de traducción de subtítulos',
       headerButtons: 'Botones de cabezaleru',
+      compactSubtitles: 'Subtítulos/llibru compactos',
       furigana: 'Furigana sobre\'l kanji',
       functionWords: ' Palabras de función (partícules, enllaces)',
       unknownWords: ' Les palabres fora del diccionariu (argot, nomes)',

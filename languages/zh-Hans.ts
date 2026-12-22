@@ -435,6 +435,7 @@ export const zhHans: TranslationSchema = {
       buttonsVisibility: '👁 按钮可见性',
       popupTitle: '字幕翻译弹窗',
       headerButtons: '页眉按钮',
+      compactSubtitles: '紧凑字幕/书籍',
       furigana: '假名注音于汉字上方',
       functionWords: '🔗 功能词（助词、连词）',
       unknownWords: '❔ 词典之外的词汇（俚语、人名等）',

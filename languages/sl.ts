@@ -428,6 +428,7 @@ export const sl: TranslationSchema = {
       buttonsVisibility: '👁 Vidnost gumbov',
       popupTitle: 'Pojavno okno prevoda podnapisov',
       headerButtons: 'Gumbi v glavi',
+      compactSubtitles: 'Strnjeni podnapisi/knjiga',
       furigana: 'Furigana nad kandžiji',
       functionWords: '🔗 Funkcijske besede (členki, vezniki)',
       unknownWords: '❔ Besede zunaj slovarja (sleng, imena)',

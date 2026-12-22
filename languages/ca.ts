@@ -428,6 +428,7 @@ export const ca: TranslationSchema = {
       buttonsVisibility: '👁 Visibilitat dels botons',
       popupTitle: 'Finestra emergent de traducció de subtítols',
       headerButtons: 'Botons de la capçalera',
+      compactSubtitles: 'Subtítols/llibre compactes',
       furigana: 'Furigana sobre els kanji',
       functionWords: '🔗 Paraules funcionals (partícules, nexes)',
       unknownWords: '❔ Paraules fora del diccionari (argot, noms)',

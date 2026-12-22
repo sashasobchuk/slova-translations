@@ -428,6 +428,7 @@ export const yue: TranslationSchema = {
       buttonsVisibility: '👁 按可見性',
       popupTitle: '字幕翻译弹出窗口',
       headerButtons: '標題按',
+      compactSubtitles: '緊湊字幕/書籍',
       furigana: '漢字上面嘅 Furigana',
       functionWords: ' 函數詞 (粒子,連結)',
       unknownWords: ' 字典之外嘅詞 (俗語,名稱)',

@@ -428,6 +428,7 @@ export const da: TranslationSchema = {
       buttonsVisibility: '👁 Knapsynlighed',
       popupTitle: 'Pop op for undertekstoversættelse',
       headerButtons: 'Topknapper',
+      compactSubtitles: 'Kompakte undertekster/bog',
       furigana: 'Furigana over Kanji',
       functionWords: '🔗 Funktionsord (partikler, bindeord)',
       unknownWords: '❔ Ord uden for ordbogen (slang, navne)',

@@ -436,6 +436,7 @@ export const fil: TranslationSchema = {
       buttonsVisibility: '👁 Pagkamakita ng mga button',
       popupTitle: 'Popup ng pagsasalin ng subtitle',
       headerButtons: 'Mga pindutan ng header',
+      compactSubtitles: 'Compact na subtitle/aklat',
       furigana: 'Furigana sa itaas ng Kanji',
       functionWords: '🔗 Mga salitang pampasigla (mga particle, link)',
       unknownWords: '❔ Mga salitang wala sa diksyunaryo (slang, mga pangalan)',

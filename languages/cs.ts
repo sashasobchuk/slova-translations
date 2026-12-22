@@ -428,6 +428,7 @@ export const cs: TranslationSchema = {
       buttonsVisibility: '👁 Viditelnost tlačítek',
       popupTitle: 'Vyskakovací okno překladu titulků',
       headerButtons: 'Tlačítka hlavičky',
+      compactSubtitles: 'Kompaktní titulky/kniha',
       furigana: 'Furigana nad kandži',
       functionWords: '🔗 Funkční slova (částice, spojky)',
       unknownWords: '❔ Slova mimo slovník (slang, jména)',

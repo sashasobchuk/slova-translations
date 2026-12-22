@@ -428,6 +428,7 @@ export const ga: TranslationSchema = {
       buttonsVisibility: '👁 Léitheoireacht cnaipí',
       popupTitle: 'Aistriúchán fo-theanga popup',
       headerButtons: 'Cnaipí ceannteideal',
+      compactSubtitles: 'Fotheidil/leabhar dlúth',
       furigana: 'Furigana os cionn Kanji',
       functionWords: ' Focail fheidhmiúla (páirtíní, naisc)',
       unknownWords: ' Focail lasmuigh den foclóir (slang, ainmneacha)',

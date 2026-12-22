@@ -428,6 +428,7 @@ export const is: TranslationSchema = {
       buttonsVisibility: '👁 Sýn á hnappinn',
       popupTitle: 'Undirskrift þýðing popup',
       headerButtons: 'Hæðar hnappar',
+      compactSubtitles: 'Þéttur skjátexti/bók',
       furigana: 'Furigana fyrir ofan Kanji',
       functionWords: ' Hlutverk orða (hlutar, tenglar)',
       unknownWords: ' Orð utan orðabókarinnar (slang, nöfn)',

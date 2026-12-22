@@ -428,6 +428,7 @@ export const si: TranslationSchema = {
       buttonsVisibility: '👁 බොත්තම් පෙනීම',
       popupTitle: 'උපසිරැසි පරිවර්තන popup',
       headerButtons: 'ශීර්ෂ බොත්තම්',
+      compactSubtitles: 'සංයුක්ත උපසිරැසි/පොත',
       furigana: 'ෆුරිගනා කන්ජි වලට උඩින්',
       functionWords: ' ක් රියාකාරී වචන (අංශු, සබැඳි)',
       unknownWords: ' ශබ්ද කෝෂයෙන් පිටත වචන (අභිභාෂිතය, නම්)',

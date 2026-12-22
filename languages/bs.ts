@@ -428,6 +428,7 @@ export const bs: TranslationSchema = {
       buttonsVisibility: '👁 Vidljivost dugmeta',
       popupTitle: 'Pop-up sa prevodom titlova',
       headerButtons: 'Gumbi za zaglavlje',
+      compactSubtitles: 'Kompaktni titlovi/knjiga',
       furigana: 'Furigana iznad Kanji',
       functionWords: ' Reči za funkcije (čestice, veze)',
       unknownWords: ' Riječi izvan rječnika (sleng, imena)',

@@ -428,6 +428,7 @@ export const tg: TranslationSchema = {
       buttonsVisibility: '👁 Нишондиҳии тугма',
       popupTitle: 'Фурӯшандаи тарҷумаи субтитрҳо',
       headerButtons: 'Тугмаҳои сарлавҳа',
+      compactSubtitles: 'Субтитрҳо/китоби фишурда',
       furigana: 'Фуригана дар болои Канҷи',
       functionWords: ' Калимаҳои функсионалӣ (қисмҳо, пайвандҳо)',
       unknownWords: ' Калимаҳои берун аз луғат (сленг, номҳо)',

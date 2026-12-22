@@ -428,6 +428,7 @@ export const ba: TranslationSchema = {
       buttonsVisibility: '👁 Төймәнең күренеүсәнлеге',
       popupTitle: 'Субтитрҙар тәржемәһе',
       headerButtons: 'Башлыҡ төймәләре',
+      compactSubtitles: 'Тығыҙ субтитрҙар/китап',
       furigana: 'Фуригана Канжи өҫтөндә',
       functionWords: ' Функциялы һүҙҙәр (киҫәксәләр, бәйләнештәр)',
       unknownWords: ' Һүҙлектәге һүҙҙәрҙән тыш (сленг, исемдәр)',

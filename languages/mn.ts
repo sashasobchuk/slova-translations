@@ -428,6 +428,7 @@ export const mn: TranslationSchema = {
       buttonsVisibility: '👁 Дугуйн харагдах байдал',
       popupTitle: 'Субтитр орчуулгын дэлгэц',
       headerButtons: 'Үргэлж товчоо',
+      compactSubtitles: 'Авсаархан хадмал/ном',
       furigana: 'Фуригана Канжигийн дээр',
       functionWords: 'Function words (particles, links) функцийн үгс',
       unknownWords: ' Өгөгдлийн бус үгс (слэнг, нэрс)',

@@ -434,6 +434,7 @@ export const es: TranslationSchema = {
       buttonsVisibility: '👁 Visibilidad de los botones',
       popupTitle: 'Ventana emergente de traducción de subtítulos',
       headerButtons: 'Botones de cabecera',
+      compactSubtitles: 'Subtítulos/libro compactos',
       furigana: 'Furigana sobre kanji',
       functionWords: '🔗 Palabras funcionales (partículas, enlaces)',
       unknownWords: '❔ Palabras fuera del diccionario (jerga, nombres)',

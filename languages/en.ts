@@ -439,6 +439,7 @@ export const en: TranslationSchema = {
       buttonsVisibility: '👁 Button visibility',
       popupTitle: 'Subtitle translation popup',
       headerButtons: 'Header buttons',
+      compactSubtitles: 'Compact subtitles/book',
       furigana: 'Furigana above Kanji',
       functionWords: '🔗 Function words (particles, links)',
       unknownWords: '❔ Words outside the dictionary (slang, names)',

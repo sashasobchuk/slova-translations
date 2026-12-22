@@ -428,6 +428,7 @@ export const sm: TranslationSchema = {
       buttonsVisibility: '👁 Faʻamau vaʻaia',
       popupTitle: 'Faʻaliliuga faʻaliliuga popup',
       headerButtons: 'Faʻamau ulutala',
+      compactSubtitles: 'Ulutala laiti/tusi fa\'apuupuu',
       furigana: 'Furigana i luga o le Kanji',
       functionWords: ' Upu o galuega tauave (vaega, sootaga)',
       unknownWords: ' Upu e lē o taʻua i le lomifefiloi (slang, igoa)',

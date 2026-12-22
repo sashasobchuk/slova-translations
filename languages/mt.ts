@@ -428,6 +428,7 @@ export const mt: TranslationSchema = {
       buttonsVisibility: '👁 Viżibilità tal-buttuna',
       popupTitle: 'Popup tat-traduzzjoni tas-sottotitli',
       headerButtons: 'Il-buttuni tal-intestatura',
+      compactSubtitles: 'Sottotitli/ktieb kompatti',
       furigana: 'Furigana \' l fuq minn Kanji',
       functionWords: ' Kelmiet ta\' funzjoni (partiċelli, rabtiet)',
       unknownWords: ' Kelmiet barra mid-dizzjunarju (slang, ismijiet)',

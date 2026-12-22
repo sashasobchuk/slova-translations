@@ -428,6 +428,7 @@ export const ks: TranslationSchema = {
       buttonsVisibility: '👁 بٹن کی مرئیت',
       popupTitle: 'سب ٹائٹل ترجمہ پاپ اپ',
       headerButtons: 'ہیڈر بٹن',
+      compactSubtitles: 'کمپیکٹ سب ٹائٹلز/کِتاب',
       furigana: 'کانجی پیٹھ فوریگانا',
       functionWords: ' فنکشنل ورڈز (پارٹیکلز، لنکس)',
       unknownWords: 'ڈکشنری نیبر لفظ (سلنگ، ناو)',

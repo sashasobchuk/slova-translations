@@ -428,6 +428,7 @@ export const ne: TranslationSchema = {
       buttonsVisibility: '👁 बटन दृश्यता',
       popupTitle: 'उपशीर्षक अनुवाद पपअप',
       headerButtons: 'हेडर बटनहरू',
+      compactSubtitles: 'कम्प्याक्ट उपशीर्षक/पुस्तक',
       furigana: 'कान्जीको माथि फुरिगाना',
       functionWords: ' फंक्शन शब्दहरू (कणहरू, लिंकहरू)',
       unknownWords: ' शब्दकोष बाहिरका शब्दहरू (स्लैंग, नामहरू)',

@@ -428,6 +428,7 @@ export const ml: TranslationSchema = {
       buttonsVisibility: '👁 ബട്ടണിന്റെ ദൃശ്യപരത',
       popupTitle: 'ഉപശീർഷക പരിഭാഷ പോപ്പ്അപ്പ്',
       headerButtons: 'തലക്കെട്ട് ബട്ടണുകൾ',
+      compactSubtitles: 'ഒതുക്കമുള്ള സബ്ടൈറ്റിലുകൾ/പുസ്തകം',
       furigana: 'കഞ്ചിക്ക് മുകളിലുള്ള ഫുറിഗാന',
       functionWords: ' ഫംഗ്ഷൻ വാക്കുകൾ (കണികകൾ, ലിങ്കുകൾ)',
       unknownWords: ' നിഘണ്ടുവിന് പുറത്തുള്ള വാക്കുകൾ (സ്ലങ്, പേരുകൾ)',

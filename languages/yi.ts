@@ -428,6 +428,7 @@ export const yi: TranslationSchema = {
       buttonsVisibility: '👁 קנעפּל וויזאַביליטי',
       popupTitle: 'סובטייטל איבערזעצונג פּאָפּפּאַפּ',
       headerButtons: 'כעדער קנעפּלעך',
+      compactSubtitles: 'קאָמפּאַקטע אונטערטיטלען/בוך',
       furigana: 'פֿוריגאַנאַ אויבן קאַנדזשי',
       functionWords: ' פֿונקציע ווערטער (פּאַרטיקלעס, לינקס)',
       unknownWords: ' ווערטער אויסער דעם ווערטערבוך (סלענג, נעמען)',

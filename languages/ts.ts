@@ -428,6 +428,7 @@ export const ts: TranslationSchema = {
       buttonsVisibility: '👁 Ku voniwa ka tikunupu',
       popupTitle: 'Vuhundzuluxeri bya Xitsonga byi humelela',
       headerButtons: 'Swikhweketo swa nhloko',
+      compactSubtitles: 'Tinhlokomhaka-ntsongo/buku leti tsindziyelaneke',
       furigana: 'Furigana ehenhla ka Kanji',
       functionWords: ' Marito ya ntirho (swiphemu-phemu, swihlanganisi)',
       unknownWords: ' Marito lama nga humiki eka xihlamusela-marito (mavulavulelo ya nhlambha, mavito)',

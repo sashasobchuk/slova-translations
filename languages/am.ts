@@ -436,6 +436,7 @@ export const am: TranslationSchema = {
       buttonsVisibility: '👁 የአዝራር ታይነት',
       popupTitle: 'የትርጉም ጽሑፍ ትርጉም ብቅ-ባይ',
       headerButtons: 'የርዕስ አዝራሮች',
+      compactSubtitles: 'የታመቀ ንዑስ ጽሑፍ/መጽሐፍ',
       furigana: 'ፉሪጋና ከካንጂ በላይ',
       functionWords: '🔗 የስራ ቃላት (ክፍሎች፣ ማገናኛዎች)',
       unknownWords: '❔ ከ መዝገበ ቃላት ውጪ ያሉ ቃላት (ስለኝ፣ ስሞች)',

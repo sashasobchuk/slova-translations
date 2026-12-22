@@ -428,6 +428,7 @@ export const su: TranslationSchema = {
       buttonsVisibility: '👁 Visibilitas tombol',
       popupTitle: 'Popup panarjamahan subtitle',
       headerButtons: 'Tombol header',
+      compactSubtitles: 'Subjudul/buku kompak',
       furigana: 'Furigana di luhur Kanji',
       functionWords: ' Kecap fungsi (partikel, tautan)',
       unknownWords: ' Kecap-kecap nu teu aya dina kamus (slang, ngaran)',

@@ -428,6 +428,7 @@ export const st: TranslationSchema = {
       buttonsVisibility: '👁 Ponahalo ea konopo',
       popupTitle: 'Popup ea phetolelo ea li-subtitle',
       headerButtons: 'Li-button tsa lihlooho',
+      compactSubtitles: 'Litlhaloso-tlase/buka e kopaneng',
       furigana: 'Furigana e ka holimo ho Kanji',
       functionWords: ' Mantsoe a sebetsang (likaroloana, likhokahano)',
       unknownWords: ' Mantsoe a ka thōko ho dikishinari (mantsoe a tloaelehileng, mabitso)',

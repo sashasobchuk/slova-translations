@@ -428,6 +428,7 @@ export const ht: TranslationSchema = {
       buttonsVisibility: '👁 Bouton vizibilite',
       popupTitle: 'Subtitles tradiksyon popup',
       headerButtons: 'Bouton tèt',
+      compactSubtitles: 'Soutit/liv konpak',
       furigana: 'Furigana pi wo pase Kanji',
       functionWords: ' Pawòl fonksyon (patikil, lyen)',
       unknownWords: ' Mo ki pa nan diksyonè a (lang, non)',

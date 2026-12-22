@@ -428,6 +428,7 @@ export const ta: TranslationSchema = {
       buttonsVisibility: '👁 பொத்தான் தெரிவுநிலை',
       popupTitle: 'வசனவரி மொழிபெயர்ப்பு பாப்-அப்',
       headerButtons: 'தலைப்புப் பொத்தான்கள்',
+      compactSubtitles: 'சுருக்கமான வசன வரிகள்/புத்தகம்',
       furigana: 'காஞ்சிக்கு மேல் ஃபுரிகானா',
       functionWords: '🔗 செயல்பாட்டுச் சொற்கள் (இடைச்சொற்கள், இணைப்புகள்)',
       unknownWords: '❔ அகராதிக்கு வெளியே உள்ள சொற்கள் (பேச்சுவழக்கு, பெயர்கள்)',

@@ -435,6 +435,7 @@ export const pt: TranslationSchema = {
       buttonsVisibility: '👁 Visibilidade dos botões',
       popupTitle: 'Pop-up de tradução de legendas',
       headerButtons: 'Botões do cabeçalho',
+      compactSubtitles: 'Legendas/livro compactos',
       furigana: 'Furigana acima do kanji',
       functionWords: '🔗 Palavras funcionais (partículas, ligações)',
       unknownWords: '❔ Palavras fora do dicionário (gíria, nomes)',

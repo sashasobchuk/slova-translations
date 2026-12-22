@@ -428,6 +428,7 @@ export const rw: TranslationSchema = {
       buttonsVisibility: '👁 Ikirangantego cya buto',
       popupTitle: 'Igishushanyo mbonera cyo guhindura subtitle',
       headerButtons: 'Iboneza ry\'umutwe',
+      compactSubtitles: 'Imirongo y\'inyongera/igitabo byegeranye',
       furigana: 'Furigana hejuru ya Kanji',
       functionWords: ' Amagambo y\'imikorere (ibice, amahuza)',
       unknownWords: ' Amagambo ataboneka mu nkoranyamagambo (amagambo y\'urukozasoni, amazina)',

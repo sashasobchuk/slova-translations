@@ -428,6 +428,7 @@ export const kn: TranslationSchema = {
       buttonsVisibility: '👁 ಬಟನ್ ಗೋಚರತೆ',
       popupTitle: 'ಉಪಶೀರ್ಷಿಕೆ ಅನುವಾದ ಪಾಪ್ಅಪ್',
       headerButtons: 'ಹೆಡರ್ ಬಟನ್ಗಳು',
+      compactSubtitles: 'ಕಾಂಪ್ಯಾಕ್ಟ್ ಉಪಶೀರ್ಷಿಕೆಗಳು/ಪುಸ್ತಕ',
       furigana: 'ಕಾಂಜಿ ಮೇಲಿನ ಫುರಿಗಾನಾ',
       functionWords: ' ಕಾರ್ಯ ಪದಗಳು (ಕಣಗಳು, ಕೊಂಡಿಗಳು)',
       unknownWords: ' ನಿಘಂಟಿನ ಹೊರಗಿನ ಪದಗಳು (ಸ್ಲ್ಯಾಂಗ್, ಹೆಸರುಗಳು)',

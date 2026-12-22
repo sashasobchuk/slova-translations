@@ -428,6 +428,7 @@ export const ky: TranslationSchema = {
       buttonsVisibility: '👁 Кнопканын көрүнүшү',
       popupTitle: 'Субтитр котормосу',
       headerButtons: 'Башкы бет баскычтары',
+      compactSubtitles: 'Ыкчам субтитрлер/китеп',
       furigana: 'Канжинин үстүндөгү Фуригана',
       functionWords: ' Функциялык сөздөр (бөлүкчөлөр, шилтемелер)',
       unknownWords: ' Сөздүктөн тышкаркы сөздөр (сленг, аталыштар)',

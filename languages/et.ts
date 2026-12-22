@@ -428,6 +428,7 @@ export const et: TranslationSchema = {
       buttonsVisibility: '👁 Nuppude nähtavus',
       popupTitle: 'Subtiitrite tõlke hüpikaken',
       headerButtons: 'Päise nupud',
+      compactSubtitles: 'Kompaktsed subtiitrid/raamat',
       furigana: 'Furigana kanjide kohal',
       functionWords: '🔗 Abisõnad (partiklid, sidesõnad)',
       unknownWords: '❔ Sõnastiku välised sõnad (släng, nimed)',

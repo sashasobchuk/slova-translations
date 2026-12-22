@@ -428,6 +428,7 @@ export const mi: TranslationSchema = {
       buttonsVisibility: '👁 Te kitea o te pātene',
       popupTitle: 'Whakaaturanga o te hauraro',
       headerButtons: 'Ngā pātene pane',
+      compactSubtitles: 'Kupu hauraro/pukapuka kiato',
       furigana: 'Ko Furigana kei runga ake i te Kanji',
       functionWords: ' Nga kupu mahi (nga matūriki, nga hononga)',
       unknownWords: ' Ngā kupu i waho o te papakupu (slang, ingoa)',

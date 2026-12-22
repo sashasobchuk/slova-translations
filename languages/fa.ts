@@ -436,6 +436,7 @@ export const fa: TranslationSchema = {
       buttonsVisibility: '👁 قابلیت دید دکمه‌ها',
       popupTitle: 'پنجره پاپ‌آپ ترجمه زیرنویس',
       headerButtons: 'دکمه‌های هدر',
+      compactSubtitles: 'زیرنویس/کتاب فشرده',
       furigana: 'فوریگانا بالای کانجی',
       functionWords: '🔗 کلمات عملکردی (ذرات، پیوندها)',
       unknownWords: '❔ کلمات خارج از فرهنگ لغت (عامه‌پسند، اسامی)',

@@ -428,6 +428,7 @@ export const om: TranslationSchema = {
       buttonsVisibility: '👁 Button visibility',
       popupTitle: 'Subtitle translation popup',
       headerButtons: 'Buttoowwan mata duree',
+      compactSubtitles: 'Barreeffama jalaa/kitaaba walitti qabame',
       furigana: 'Furigana kan Kaanjii irra jiru',
       functionWords: ' Jechoota hojii (particles, links)',
       unknownWords: ' Jechoota galmee jechootaa keessa hin jirre (sagalee, maqaa)',

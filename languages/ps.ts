@@ -428,6 +428,7 @@ export const ps: TranslationSchema = {
       buttonsVisibility: '👁 د تڼۍ لیدلوری',
       popupTitle: 'د فرعي سرلیکونو ژباړه پاپ اپ',
       headerButtons: 'د سرلیک تڼۍ',
+      compactSubtitles: 'کمپکټ فرعي سرلیکونه/کتاب',
       furigana: 'د کانجي څخه پورته فوريګانا',
       functionWords: ' دندې کلمې (پارټیکلونه ، لینکونه)',
       unknownWords: ' د لغت څخه بهر کلمې (سلنګ ، نومونه)',

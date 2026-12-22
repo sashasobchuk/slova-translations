@@ -428,6 +428,7 @@ export const lv: TranslationSchema = {
       buttonsVisibility: '👁 Slēpņu redzamība',
       popupTitle: 'Subtitru tulkojums popup',
       headerButtons: 'Galvdaļas maisiņi',
+      compactSubtitles: 'Kompakti subtitri/grāmata',
       furigana: 'Furigana virs Kanji',
       functionWords: ' Funkcijas vārdi (daļiņas, saites)',
       unknownWords: ' vārdi, kas nav vārdnīcā (slangs, vārdi)',

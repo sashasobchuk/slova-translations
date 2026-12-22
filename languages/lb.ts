@@ -428,6 +428,7 @@ export const lb: TranslationSchema = {
       buttonsVisibility: '👁 Knäppchen Visibilitéit',
       popupTitle: 'Ënnertitel Iwwersetzung Popup',
       headerButtons: 'Header Knäppchen',
+      compactSubtitles: 'Kompakt Ënnertitelen/Buch',
       furigana: 'Furigana iwwer Kanji',
       functionWords: ' Funktiounswierder (Partikelen, Links)',
       unknownWords: ' Wierder ausserhalb vum Wörterbuch (Slang, Nimm)',

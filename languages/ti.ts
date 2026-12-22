@@ -428,6 +428,7 @@ export const ti: TranslationSchema = {
       buttonsVisibility: '👁 ናይ ጠለባት ርኡይነት',
       popupTitle: 'ናይ ንኡስ ኣርእስቲ ትርጕም popup',
       headerButtons: 'ናይ ርእሲ ጠለባት',
+      compactSubtitles: 'ጽዑቕ ንኡስ ጽሑፍ/መጽሓፍ',
       furigana: 'ፉሪጋና ኣብ ልዕሊ ካንጂ',
       functionWords: ' ናይ ተግባር ቃላት (ክፋላት፡ ኣገናባት)',
       unknownWords: ' ካብ መዝገበ-ቃላት ወጻኢ ዝኾኑ ቃላት (ስላንግ፣ ኣስማት)',

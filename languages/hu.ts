@@ -428,6 +428,7 @@ export const hu: TranslationSchema = {
       buttonsVisibility: '👁 Gombok láthatósága',
       popupTitle: 'Feliratfordítási előugró ablak',
       headerButtons: 'Fejlécvgombok',
+      compactSubtitles: 'Kompakt feliratok/könyv',
       furigana: 'Furigana a kandzsi felett',
       functionWords: '🔗 Funkciószavak (partikulák, kötőszavak)',
       unknownWords: '❔ Szótáron kívüli szavak (szleng, nevek)',

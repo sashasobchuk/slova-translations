@@ -428,6 +428,7 @@ export const sq: TranslationSchema = {
       buttonsVisibility: '👁 Dukshmëria e butonit',
       popupTitle: 'Përkthimi i titrave',
       headerButtons: 'Butonat e kokës',
+      compactSubtitles: 'Titra/libër kompakt',
       furigana: 'Furigana mbi Kanji',
       functionWords: ' Fjalët funksionale (grimcat, lidhjet)',
       unknownWords: ' Fjalë jashtë fjalorit (slang, emra)',

@@ -428,6 +428,7 @@ export const sd: TranslationSchema = {
       buttonsVisibility: '👁 بٽڻ ڏسڻ',
       popupTitle: 'ذيلي عنوان ترجمو پاپ اپ',
       headerButtons: 'هيڊر بٽڻ',
+      compactSubtitles: 'ٺهيل سب ٽائيٽل/ڪتاب',
       furigana: 'ڪنجي کان مٿي فوريگانا',
       functionWords: ' فنڪشن لفظ (پارٽيڪل، لنڪس)',
       unknownWords: ' لغت کان ٻاهر جا لفظ (اسلنگ، نالا)',

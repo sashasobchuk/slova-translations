@@ -428,6 +428,7 @@ export const cy: TranslationSchema = {
       buttonsVisibility: '👁 Gwelygedd botwm',
       popupTitle: 'Popup cyfieithu is-deitlau',
       headerButtons: 'Cwcis pennawd',
+      compactSubtitles: 'Is-deitlau/llyfr cryno',
       furigana: 'Furigana uwchben Kanji',
       functionWords: ' geiriau swyddogaethol (particle, links)',
       unknownWords: ' Geiriau y tu allan i\'r geiriadur (slang, enwau)',

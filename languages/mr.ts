@@ -433,6 +433,7 @@ export const mr: TranslationSchema = {
       buttonsVisibility: '👁 बटणाची दृश्यता',
       popupTitle: 'सबटायटल भाषांतर पॉपअप',
       headerButtons: 'शीर्षक बटणे',
+      compactSubtitles: 'कॉम्पॅक्ट सबटायटल/पुस्तक',
       furigana: 'कान्जीच्या वर फुरिगाना',
       functionWords: '🔗 कार्य शब्द (कण, जोडशब्द)',
       unknownWords: '❔ शब्दकोशाबाहेरील शब्द (स्लँग, नावे)',

@@ -435,6 +435,7 @@ export const fr: TranslationSchema = {
       buttonsVisibility: '👁 Visibilité des boutons',
       popupTitle: 'Fenêtre de traduction des sous-titres',
       headerButtons: 'Boutons d’en-tête',
+      compactSubtitles: 'Sous-titres/livre compacts',
       furigana: 'Furigana au-dessus des kanjis',
       functionWords: '🔗 Mots fonctionnels (particules, liens)',
       unknownWords: '❔ Mots hors dictionnaire (argot, noms)',

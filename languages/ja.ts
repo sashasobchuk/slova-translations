@@ -432,6 +432,7 @@ export const ja: TranslationSchema = {
       buttonsVisibility: '👁 ボタンの表示設定',
       popupTitle: '字幕翻訳ポップアップ',
       headerButtons: 'ヘッダーボタン',
+      compactSubtitles: '字幕/本をコンパクトに表示',
       furigana: '漢字上のルビ（ふりがな）',
       functionWords: '🔗 機能語（助詞、接続詞など）',
       unknownWords: '❔ 辞書外の単語（スラング、人名など）',

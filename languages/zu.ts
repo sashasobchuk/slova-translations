@@ -428,6 +428,7 @@ export const zu: TranslationSchema = {
       buttonsVisibility: '👁 Ukubonakala kwenkinobho',
       popupTitle: 'Ukuhumusha imibhalo engezansi popup',
       headerButtons: 'Izinkinobho zekhanda',
+      compactSubtitles: 'Imibhalo engezansi/incwadi eminyene',
       furigana: 'UFurigana ngenhla kweKanji',
       functionWords: ' Amagama emisebenzi (izinhlayiya, izixhumanisi)',
       unknownWords: ' Amagama angekho esichazamazwini (ama-slang, amagama)',

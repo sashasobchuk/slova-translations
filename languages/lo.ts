@@ -428,6 +428,7 @@ export const lo: TranslationSchema = {
       buttonsVisibility: '👁 ການເບິ່ງເຫັນປຸ່ມ',
       popupTitle: 'ການແປພາສາຄໍາບັນຍາຍ popup',
       headerButtons: 'ປຸ່ມຫົວຂໍ້',
+      compactSubtitles: 'ຄຳບັນຍາຍ/ປຶ້ມແບບກະທັດຮັດ',
       furigana: 'Furigana ເທິງ Kanji',
       functionWords: ' Function words (particles, links)  ຄໍາສັບທີ່ໃຊ້ໃນພາລະບົດບາດ (particles, links)',
       unknownWords: ' ຄໍາສັບທີ່ຢູ່ນອກວັດຈະນານຸກົມ (ພາສາອັງກິດ, ຊື່)',

@@ -432,6 +432,7 @@ export const ru: TranslationSchema = {
       buttonsVisibility: '👁 Видимость кнопок',
       popupTitle: 'Попап перевода субтитров',
       headerButtons: 'Кнопки в шапке',
+      compactSubtitles: 'Компактные субтитры/книга',
       furigana: 'Фуригана над кандзи',
       functionWords: '🔗 Служебные слова (частицы, связки)',
       unknownWords: '❔ Слова вне словаря (сленг, имена)',

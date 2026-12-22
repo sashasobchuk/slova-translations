@@ -433,6 +433,7 @@ export const te: TranslationSchema = {
       buttonsVisibility: '👁 బటన్ దృశ్యమానత',
       popupTitle: 'సబ్‌టైటిల్ అనువాద పాపప్',
       headerButtons: 'హెడర్ బటన్లు',
+      compactSubtitles: 'కాంపాక్ట్ ఉపశీర్షికలు/పుస్తకం',
       furigana: 'కాన్జి పైన ఫురిగన',
       functionWords: '🔗 ఫంక్షన్ పదాలు (కణాలు, లింకులు)',
       unknownWords: '❔ నిఘంటువు వెలుపలి పదాలు (స్లాంగ్, పేర్లు)',

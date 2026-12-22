@@ -428,6 +428,7 @@ export const id: TranslationSchema = {
       buttonsVisibility: '👁 Visibilitas tombol',
       popupTitle: 'Popup terjemahan subtitel',
       headerButtons: 'Tombol header',
+      compactSubtitles: 'Subtitle/buku ringkas',
       furigana: 'Furigana di atas Kanji',
       functionWords: '🔗 Kata tugas (partikel, penghubung)',
       unknownWords: '❔ Kata di luar kamus (slang, nama)',

@@ -428,6 +428,7 @@ export const hr: TranslationSchema = {
       buttonsVisibility: '👁 Vidljivost gumba',
       popupTitle: 'Skočni prozor prijevoda titlova',
       headerButtons: 'Gumbi zaglavlja',
+      compactSubtitles: 'Kompaktni titlovi/knjiga',
       furigana: 'Furigana iznad kanjija',
       functionWords: '🔗 Funkcijske riječi (čestice, veznici)',
       unknownWords: '❔ Riječi izvan rječnika (sleng, imena)',

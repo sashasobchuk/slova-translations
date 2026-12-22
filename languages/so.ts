@@ -428,6 +428,7 @@ export const so: TranslationSchema = {
       buttonsVisibility: 'Muuqaalka badhanka',
       popupTitle: 'Daaqada soo baxda ee turjumaadda subtitle',
       headerButtons: 'Badhanka madaxa',
+      compactSubtitles: 'Qoraal-hoosaad/buug isku cufan',
       furigana: 'Furigana oo ka sareysa Kanji',
       functionWords: ' Erayada shaqada (qaybaha, isku xidhka)',
       unknownWords: ' Erayada aan ku jirin qaamuuska (qoraalka, magacyada)',

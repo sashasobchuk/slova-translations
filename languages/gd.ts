@@ -428,6 +428,7 @@ export const gd: TranslationSchema = {
       buttonsVisibility: '👁 Sealladh a\' phutan',
       popupTitle: 'Popup eadar-theangachadh fo-thiotalan',
       headerButtons: 'Butan ceann-sgrìobhainn',
+      compactSubtitles: 'Fo-thiotalan/leabhar dùmhail',
       furigana: 'Furigana os cionn Kanji',
       functionWords: ' Focail gnìomh (cuibhrichean, ceanglaichean)',
       unknownWords: ' Facail taobh a-muigh an fhaclair (slang, ainmean)',

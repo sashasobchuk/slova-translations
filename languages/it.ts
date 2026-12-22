@@ -429,6 +429,7 @@ export const it: TranslationSchema = {
       buttonsVisibility: '👁 Visibilità dei pulsanti',
       popupTitle: 'Popup di traduzione dei sottotitoli',
       headerButtons: 'Pulsanti dell’intestazione',
+      compactSubtitles: 'Sottotitoli/libro compatti',
       furigana: 'Furigana sopra i kanji',
       functionWords: '🔗 Parole funzionali (particelle, collegamenti)',
       unknownWords: '❔ Parole fuori dal dizionario (slang, nomi)',

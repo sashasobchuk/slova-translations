@@ -428,6 +428,7 @@ export const el: TranslationSchema = {
       buttonsVisibility: '👁 Ορατότητα κουμπιών',
       popupTitle: 'Αναδυόμενο παράθυρο μετάφρασης υποτίτλων',
       headerButtons: 'Κουμπιά κεφαλίδας',
+      compactSubtitles: 'Συμπαγείς υπότιτλοι/βιβλίο',
       furigana: 'Furigana πάνω από Kanji',
       functionWords: '🔗 Λειτουργικές λέξεις (μόρια, σύνδεσμοι)',
       unknownWords: '❔ Λέξεις εκτός λεξικού (αργκό, ονόματα)',

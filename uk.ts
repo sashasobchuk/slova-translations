@@ -522,6 +522,7 @@ export const uk = {
       },
       popupTitle: 'Попап перекладу субтитрів',
       headerButtons: 'Кнопки шапки',
+      compactSubtitles: 'Компактні субтитри/книга',
       furigana: 'Фуріґана над кандзі',
       functionWords: '🔗 Службові слова (частки, зв\'язки)',
       unknownWords: '❔ Слова поза словником (сленг, імена)',

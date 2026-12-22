@@ -436,6 +436,7 @@ export const tr: TranslationSchema = {
       buttonsVisibility: '👁 Buton görünürlüğü',
       popupTitle: 'Altyazı çeviri açılır penceresi',
       headerButtons: 'Başlık düğmeleri',
+      compactSubtitles: 'Kompakt altyazı/kitap',
       furigana: 'Kanji üzerinde Furigana',
       functionWords: '🔗 İşlev sözcükleri (edatlar, bağlaçlar)',
       unknownWords: '❔ Sözlük dışı kelimeler (arsıulusal/argo, isimler)',

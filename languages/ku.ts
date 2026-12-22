@@ -429,6 +429,7 @@ export const ku: TranslationSchema = {
       buttonsVisibility: '👁 Dîtinbariya bişkokan',
       popupTitle: 'Pencereya wergera binnivîsê',
       headerButtons: 'Bişkokên sernivîsê',
+      compactSubtitles: 'Binnivîs/pirtûka kompakt',
       furigana: 'Furigana li ser Kanji',
       functionWords: '🔗 Peyvên fonksîyonel (partîkul, girêdan)',
       unknownWords: '❔ Peyvên li derveyî ferhengê (slang, nav)',

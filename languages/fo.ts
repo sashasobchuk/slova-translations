@@ -428,6 +428,7 @@ export const fo: TranslationSchema = {
       buttonsVisibility: '👁 At síggja knøttin',
       popupTitle: 'Popup-vitjan fyri týðing av undirtekstum',
       headerButtons: 'Høvðuknappir',
+      compactSubtitles: 'Tættir undirtekstir/bók',
       furigana: 'Furigana oman fyri Kanji',
       functionWords: ' Funktiónsorð (partiklar, leinkjur)',
       unknownWords: ' Orð uttan fyri orðabókina (slang, nøvn)',

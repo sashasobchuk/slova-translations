@@ -428,6 +428,7 @@ export const km: TranslationSchema = {
       buttonsVisibility: '👁 ការមើលឃើញប៊ូតុង',
       popupTitle: 'ការបកប្រែ Subtitle popup',
       headerButtons: 'ប៊ូតុង Header',
+      compactSubtitles: 'ចំណងជើងរង/សៀវភៅបង្រួម',
       furigana: 'Furigana នៅលើ Kanji',
       functionWords: ' Function words (particles, links)  Function words (particles, links)  Function words (particles, links)',
       unknownWords: ' ពាក្យដែលមិនស្ថិតនៅក្នុងបញ្ជី (ពាក្យសាមញ្ញ, ឈ្មោះ)',

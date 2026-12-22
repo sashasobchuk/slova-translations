@@ -428,6 +428,7 @@ export const ckb: TranslationSchema = {
       buttonsVisibility: '👁 بینینی دوگمەکە',
       popupTitle: 'پەڕەی وەرگێڕانی ژێرنووس',
       headerButtons: 'دوگمەی سەردێڕ',
+      compactSubtitles: 'ژێرنووس/کتێبی چڕ',
       furigana: 'فوریگانا لە سەرووی کانجی',
       functionWords: ' وشەی فانکشن (پارتیکل، لینک)',
       unknownWords: ' وشەکان لە دەرەوەی فەرهەنگەکە (زنگ، ناوەکان)',

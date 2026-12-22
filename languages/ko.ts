@@ -429,6 +429,7 @@ export const ko: TranslationSchema = {
       buttonsVisibility: '👁 버튼 표시 여부',
       popupTitle: '자막 번역 팝업',
       headerButtons: '헤더 버튼',
+      compactSubtitles: '자막/책 촘촘하게 보기',
       furigana: '한자 위의 후리가나',
       functionWords: '🔗 기능어 (조사, 접속사 등)',
       unknownWords: '❔ 사전 외 단어 (속어, 이름 등)',

@@ -428,6 +428,7 @@ export const az: TranslationSchema = {
       buttonsVisibility: '👁 Düğmənin görünürlüyü',
       popupTitle: 'Altyazı tərcümə popup',
       headerButtons: 'Başlıq düymələri',
+      compactSubtitles: 'Yığcam altyazı/kitab',
       furigana: 'Furigana Kanji\'nin üstündə',
       functionWords: ' Funksiya sözləri (hissəciklər, əlaqələr)',
       unknownWords: ' Lüğətdən kənar sözlər (slang, adlar)',

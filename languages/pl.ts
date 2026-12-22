@@ -436,6 +436,7 @@ export const pl: TranslationSchema = {
       buttonsVisibility: '👁 Widoczność przycisków',
       popupTitle: 'Okno tłumaczenia napisów',
       headerButtons: 'Przyciski nagłówka',
+      compactSubtitles: 'Kompaktowe napisy/książka',
       furigana: 'Furigana nad kanji',
       functionWords: '🔗 Słowa funkcyjne (partykuły, spójniki)',
       unknownWords: '❔ Słowa poza słownikiem (slang, imiona)',

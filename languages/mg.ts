@@ -428,6 +428,7 @@ export const mg: TranslationSchema = {
       buttonsVisibility: '👁 Ny fahitana ny bokotra',
       popupTitle: 'Fandikana dikanteny popup',
       headerButtons: 'Bokotra lohateny',
+      compactSubtitles: 'Dikanteny/boky mitambatra',
       furigana: 'Furigana eo ambonin\'ny Kanji',
       functionWords: ' Teny fiasa (fizarana, rohy)',
       unknownWords: ' Teny tsy ao amin\'ny rakibolana (slang, anarana)',

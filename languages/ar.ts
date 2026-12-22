@@ -436,6 +436,7 @@ export const ar: TranslationSchema = {
       buttonsVisibility: '👁 رؤية الأزرار',
       popupTitle: 'نافذة ترجمة الترجمات',
       headerButtons: 'أزرار رأس الصفحة',
+      compactSubtitles: 'ترجمة نصية/كتاب بعرض مضغوط',
       furigana: 'فوريغانا فوق الكانجي',
       functionWords: '🔗 الكلمات الوظيفية (الجزيئات، الروابط)',
       unknownWords: '❔ كلمات خارج القاموس (عامية، أسماء)',

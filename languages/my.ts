@@ -428,6 +428,7 @@ export const my: TranslationSchema = {
       buttonsVisibility: '👁 ခလုတ်မြင်နိုင်မှု',
       popupTitle: 'စာတန်းထိုးဘာသာပြန် popup',
       headerButtons: 'ခေါင်းစဉ် ခလုတ်များ',
+      compactSubtitles: 'ကျစ်လျစ်သော စာတန်းထိုး/စာအုပ်',
       furigana: 'ကန်ဂျီအထက်ရှိ ဖူရီဂါနာ',
       functionWords: ' Function စကားလုံးများ (အမှုန်များ၊ ချိတ်ဆက်မှုများ)',
       unknownWords: ' အဘိဓာန်ပြင်ပ စကားလုံးများ (စကားဝှက်၊ အမည်များ)',

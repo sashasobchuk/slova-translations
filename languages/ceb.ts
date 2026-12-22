@@ -428,6 +428,7 @@ export const ceb: TranslationSchema = {
       buttonsVisibility: '👁 Pagpakita sa Button',
       popupTitle: 'Subtitle hubad popup',
       headerButtons: 'Mga butones sa ulohan',
+      compactSubtitles: 'Compact nga subtitle/libro',
       furigana: 'Furigana ibabaw sa Kanji',
       functionWords: ' Mga pulong sa gimbuhaton (mga partikulo, mga sumpay)',
       unknownWords: ' Mga pulong sa gawas sa diksiyonaryo (slang, mga ngalan)',

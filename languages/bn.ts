@@ -434,6 +434,7 @@ export const bn: TranslationSchema = {
       buttonsVisibility: '👁 বাটনের দৃশ্যমানতা',
       popupTitle: 'সাবটাইটেল অনুবাদ পপআপ',
       headerButtons: 'হেডার বোতাম',
+      compactSubtitles: 'কমপ্যাক্ট সাবটাইটেল/বই',
       furigana: 'কাঞ্জির উপর ফুরিগানা',
       functionWords: '🔗 কার্যকরী শব্দ (কণা, সংযোজক)',
       unknownWords: '❔ অভিধানের বাইরের শব্দ (স্ল্যাং, নাম)',

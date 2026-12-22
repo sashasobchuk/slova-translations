@@ -428,6 +428,7 @@ export const or: TranslationSchema = {
       buttonsVisibility: '👁 ବଟନ ଦୃଶ୍ୟମାନତା',
       popupTitle: 'ସବଟାଇଟଲ ଅନୁବାଦ ପପଅପ',
       headerButtons: 'ହେଡର ବଟନ',
+      compactSubtitles: 'କମ୍ପାକ୍ଟ ସବଟାଇଟଲ/ପୁସ୍ତକ',
       furigana: 'କାଞ୍ଜି ଉପରେ ଫୁରିଗାନା',
       functionWords: ' କାର୍ଯ୍ୟ ଶବ୍ଦ (କଣିକା, ଲିଙ୍କ୍)',
       unknownWords: ' ଶବ୍ଦକୋଷ ବାହାରେ ଥିବା ଶବ୍ଦ (ଶ୍ଲଙ୍ଗ, ନାମ)',

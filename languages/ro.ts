@@ -429,6 +429,7 @@ export const ro: TranslationSchema = {
       buttonsVisibility: '👁 Vizibilitatea butoanelor',
       popupTitle: 'Fereastră de traducere a subtitrărilor',
       headerButtons: 'Butoane antet',
+      compactSubtitles: 'Subtitrări/carte compacte',
       furigana: 'Furigana deasupra Kanji',
       functionWords: '🔗 Cuvinte funcționale (particule, legături)',
       unknownWords: '❔ Cuvinte în afara dicționarului (slang, nume)',

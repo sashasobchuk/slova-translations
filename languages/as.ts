@@ -428,6 +428,7 @@ export const as: TranslationSchema = {
       buttonsVisibility: '👁 বাটন দৃশ্যমানতা',
       popupTitle: 'উপশাৰী অনুবাদ পপআপ',
       headerButtons: 'হেডাৰ বুটামসমূহ',
+      compactSubtitles: 'সংক্ষিপ্ত উপশীৰ্ষক/কিতাপ',
       furigana: 'কানজিৰ ওপৰত ফুৰিগানা',
       functionWords: ' কাৰ্য্য শব্দ (কণা, লিংক)',
       unknownWords: ' অভিধানৰ বাহিৰৰ শব্দ (স্লেং, নাম)',

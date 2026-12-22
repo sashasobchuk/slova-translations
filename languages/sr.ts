@@ -428,6 +428,7 @@ export const sr: TranslationSchema = {
       buttonsVisibility: '👁 Vidljivost dugmadi',
       popupTitle: 'Iskačući prozor prevoda titlova',
       headerButtons: 'Dugmad zaglavlja',
+      compactSubtitles: 'Kompaktni titlovi/knjiga',
       furigana: 'Furigana iznad kandžija',
       functionWords: '🔗 Funkcionalne reči (rečce, veznici)',
       unknownWords: '❔ Reči van rečnika (sleng, imena)',

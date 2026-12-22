@@ -428,6 +428,7 @@ export const sa: TranslationSchema = {
       buttonsVisibility: '👁 बटन दृश्यता',
       popupTitle: 'उपशीर्षक अनुवाद पॉपअप',
       headerButtons: 'हेडर-बटन्',
+      compactSubtitles: 'सघनानि उपशीर्षकाणि/पुस्तकम्',
       furigana: 'काञ्जीयाः उपरि फुरिगाना',
       functionWords: ' कार्यशब्दः (कण, लिङ्)',
       unknownWords: ' शब्दकोशस्य बहिः शब्दः (स्लेङ्गः, नामानि)',

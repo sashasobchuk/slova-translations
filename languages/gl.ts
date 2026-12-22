@@ -428,6 +428,7 @@ export const gl: TranslationSchema = {
       buttonsVisibility: '👁 Visibilidade do botón',
       popupTitle: 'Subtítulos de tradución pop-up',
       headerButtons: 'Botóns de cabeceira',
+      compactSubtitles: 'Subtítulos/libro compactos',
       furigana: 'Furigana por encima de Kanji',
       functionWords: ' Palabras de función (partículas, ligazóns)',
       unknownWords: ' Palabras fóra do dicionario (argot, nomes)',

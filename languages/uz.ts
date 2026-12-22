@@ -428,6 +428,7 @@ export const uz: TranslationSchema = {
       buttonsVisibility: '👁 Tugma koʻrinishi',
       popupTitle: 'Subtitrlar tarjimasi paydo boʻladi',
       headerButtons: 'Sarlavha tugmalari',
+      compactSubtitles: 'Ixcham subtitrlar/kitob',
       furigana: 'Kanji ustida Furigana',
       functionWords: ' Funksiya so\'zlari (qismlar, bog\'lanishlar)',
       unknownWords: ' Lug\'atdan tashqari so\'zlar (slang, ismlar)',

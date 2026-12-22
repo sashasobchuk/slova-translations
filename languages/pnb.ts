@@ -429,6 +429,7 @@ export const pnb: TranslationSchema = {
       buttonsVisibility: '👁 بٹن دی نمائش',
       popupTitle: 'سب ٹائٹل ترجمہ پاپ اپ',
       headerButtons: 'ہیڈر بٹن',
+      compactSubtitles: 'کمپیکٹ سب ٹائٹل/کتاب',
       furigana: 'کانجی دے اتے فوریگانا',
       functionWords: '🔗 فنکشنل الفاظ (ذرات، ربط)',
       unknownWords: '❔ لغت توں باہر الفاظ (سلینگ، ناں)',

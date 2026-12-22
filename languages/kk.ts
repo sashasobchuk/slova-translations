@@ -428,6 +428,7 @@ export const kk: TranslationSchema = {
       buttonsVisibility: '👁 Түймелердің көрінуі',
       popupTitle: 'Субтитр аудармасының қалқымалы терезесі',
       headerButtons: 'Тақырып батырмалары',
+      compactSubtitles: 'Ықшам субтитрлер/кітап',
       furigana: 'Кандзи үстіндегі фуригана',
       functionWords: '🔗 Қызметші сөздер (шылаулар, жалғаулар)',
       unknownWords: '❔ Сөздіктен тыс сөздер (сленг, есімдер)',

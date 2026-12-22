@@ -428,6 +428,7 @@ export const ig: TranslationSchema = {
       buttonsVisibility: '👁 bọtịnụ visibiliti',
       popupTitle: 'Subtitle translation mmapụta',
       headerButtons: 'Bọtịnụ isi',
+      compactSubtitles: 'Ndepụta okwu/akwụkwọ dị mkpakọ',
       furigana: 'Furigana dị n\'elu Kanji',
       functionWords: ' Okwu ọrụ (ụyọkọ, njikọ)',
       unknownWords: ' Okwu ndị na-adịghị n\'akwụkwọ ọkọwa okwu (okwu ndị e ji eme ihe n\'oge ochie, aha)',

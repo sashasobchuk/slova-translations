@@ -428,6 +428,7 @@ export const eo: TranslationSchema = {
       buttonsVisibility: '👁 Videbleco de butono',
       popupTitle: 'Subteksto traduko pop-up',
       headerButtons: 'Titolbutonoj',
+      compactSubtitles: 'Kompaktaj subtekstoj/libro',
       furigana: 'Furigana super Kanji',
       functionWords: ' Funkciaj vortoj (partikloj, ligiloj)',
       unknownWords: ' Vortoj ekster la vortaro (slango, nomoj)',

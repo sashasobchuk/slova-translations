@@ -429,6 +429,7 @@ export const he: TranslationSchema = {
       buttonsVisibility: '👁 נראות כפתורים',
       popupTitle: 'חלון קופץ לתרגום כתוביות',
       headerButtons: 'כפתורי כותרת עליונה',
+      compactSubtitles: 'כתוביות/ספר בתצוגה צפופה',
       furigana: 'פוריגאנה מעל קאנג\'י',
       functionWords: '🔗 מילות תפקיד (חלקי דיבר, קישורים)',
       unknownWords: '❔ מילות חוץ-מילוניות (סלנג, שמות)',

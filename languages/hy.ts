@@ -428,6 +428,7 @@ export const hy: TranslationSchema = {
       buttonsVisibility: '👁 Կոճակի տեսանելիությունը',
       popupTitle: 'Թարգմանության թարգմանություն popup',
       headerButtons: 'Գլխավոր կոճակներ',
+      compactSubtitles: 'Սեղմ ենթագրեր/գիրք',
       furigana: 'Ֆուրիգանանան՝ Քանջիից վերեւ',
       functionWords: ' Ֆունկցիոնալ բառեր (մասիկներ, կապեր)',
       unknownWords: ' բառարանից դուրս բառեր (սլենգ, անուններ)',

@@ -436,6 +436,7 @@ export const nl: TranslationSchema = {
       buttonsVisibility: '👁 Zichtbaarheid van knoppen',
       popupTitle: 'Vertaalpopup voor ondertitels',
       headerButtons: 'Koptekstknoppen',
+      compactSubtitles: 'Compacte ondertitels/boek',
       furigana: 'Furigana boven Kanji',
       functionWords: '🔗 Functiewoorden (partikels, verbindingswoorden)',
       unknownWords: '❔ Woorden buiten het woordenboek (slang, namen)',

@@ -428,6 +428,7 @@ export const gu: TranslationSchema = {
       buttonsVisibility: '👁 બટન દૃશ્યતા',
       popupTitle: 'સબટાઈટલ અનુવાદ પોપઅપ',
       headerButtons: 'હેડર બટનો',
+      compactSubtitles: 'કોમ્પેક્ટ સબટાઇટલ/પુસ્તક',
       furigana: 'કાન્જી ઉપર ફુરિગાના',
       functionWords: ' કાર્ય શબ્દો (કણો, લિંક્સ)',
       unknownWords: ' શબ્દકોશની બહારના શબ્દો (સ્લેંગ, નામો)',
