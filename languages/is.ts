@@ -438,6 +438,8 @@ export const is: TranslationSchema = {
       viewOverVideo: 'Yfir myndbandinu',
       highlightNone: 'Ekkert',
       resetSizePosition: 'Endurstilla stærð og staðsetningu',
+      naturalWordOrder: 'Eðlileg röð (frá hægri til vinstri)',
+      centerText: 'Miðja texta',
       activeSegment: 'Virkur hluti',
       backgroundColor: 'Bakgrunnslitur',
       colorPreview: 'Forskoðun:',

@@ -446,6 +446,8 @@ export const pl: TranslationSchema = {
       viewOverVideo: 'Na filmie',
       highlightNone: 'Brak',
       resetSizePosition: 'Przywróć rozmiar i położenie',
+      naturalWordOrder: 'Naturalna kolejność (od prawej do lewej)',
+      centerText: 'Wyśrodkuj tekst',
       activeSegment: 'Aktywny segment',
       backgroundColor: 'Kolor tła',
       colorPreview: 'Podgląd:',

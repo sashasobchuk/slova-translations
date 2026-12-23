@@ -438,6 +438,8 @@ export const ml: TranslationSchema = {
       viewOverVideo: 'വീഡിയോയ്ക്ക് മുകളിൽ',
       highlightNone: 'ഒന്നുമില്ല',
       resetSizePosition: 'വലുപ്പവും സ്ഥാനവും റീസെറ്റ് ചെയ്യുക',
+      naturalWordOrder: 'സ്വാഭാവിക ക്രമം (വലത്തുനിന്ന് ഇടത്തോട്ട്)',
+      centerText: 'വാചകം മധ്യത്തിൽ',
       activeSegment: 'സജീവ ഭാഗം',
       backgroundColor: 'പശ്ചാത്തല നിറം',
       colorPreview: 'പ്രിവ്യൂ:',

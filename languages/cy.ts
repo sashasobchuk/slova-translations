@@ -438,6 +438,8 @@ export const cy: TranslationSchema = {
       viewOverVideo: 'Dros y fideo',
       highlightNone: 'Dim',
       resetSizePosition: 'Ailosod maint a safle',
+      naturalWordOrder: 'Trefn naturiol (o’r dde i’r chwith)',
+      centerText: 'Canoli’r testun',
       activeSegment: 'Segment gweithredol',
       backgroundColor: 'Lliw cefndir',
       colorPreview: 'Rhagolwg:',

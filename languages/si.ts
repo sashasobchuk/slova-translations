@@ -438,6 +438,8 @@ export const si: TranslationSchema = {
       viewOverVideo: 'වීඩියෝව මත',
       highlightNone: 'නැත',
       resetSizePosition: 'ප්‍රමාණය සහ ස්ථානය යළි සකසන්න',
+      naturalWordOrder: 'ස්වාභාවික අනුපිළිවෙළ (දකුණේ සිට වමට)',
+      centerText: 'පෙළ මැදට',
       activeSegment: 'සක්‍රිය කොටස',
       backgroundColor: 'පසුබිම් වර්ණය',
       colorPreview: 'පෙරදසුන:',

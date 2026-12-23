@@ -438,6 +438,8 @@ export const ks: TranslationSchema = {
       viewOverVideo: 'ویڈیو پیٹھ',
       highlightNone: 'کینہہ نہٕ',
       resetSizePosition: 'سائز تہٕ جاے ری سیٹ کٔرِو',
+      naturalWordOrder: 'قۄدرتی ترتیب (دَچھِنہٕ پؠٹھہٕ کھووُر)',
+      centerText: 'متن منٛزس منٛز',
       activeSegment: 'فعال حصہٕ',
       backgroundColor: 'پس منظرُک رنگ',
       colorPreview: 'پیش نظارہ:',

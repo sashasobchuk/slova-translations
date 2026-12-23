@@ -438,6 +438,8 @@ export const ny: TranslationSchema = {
       viewOverVideo: 'Pamwamba pa kanema',
       highlightNone: 'Palibe',
       resetSizePosition: 'Bwezeretsani kukula ndi malo',
+      naturalWordOrder: 'Dongosolo lachibadwa (kumanja kupita kumanzere)',
+      centerText: 'Mawu pakati',
       activeSegment: 'Gawo logwira ntchito',
       backgroundColor: 'Mtundu wakumbuyo',
       colorPreview: 'Chiwonetsero:',

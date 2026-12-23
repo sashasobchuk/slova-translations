@@ -446,6 +446,8 @@ export const fil: TranslationSchema = {
       viewOverVideo: 'Sa ibabaw ng video',
       highlightNone: 'Wala',
       resetSizePosition: 'I-reset ang laki at posisyon',
+      naturalWordOrder: 'Natural na ayos (kanan pakaliwa)',
+      centerText: 'Igitna ang teksto',
       activeSegment: 'Aktibong bahagi',
       backgroundColor: 'Kulay ng background',
       colorPreview: 'Preview:',

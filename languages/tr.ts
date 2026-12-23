@@ -446,6 +446,8 @@ export const tr: TranslationSchema = {
       viewOverVideo: 'Videonun üzerinde',
       highlightNone: 'Yok',
       resetSizePosition: 'Boyutu ve konumu sıfırla',
+      naturalWordOrder: 'Doğal sıra (sağdan sola)',
+      centerText: 'Metni ortala',
       activeSegment: 'Etkin bölüm',
       backgroundColor: 'Arka plan rengi',
       colorPreview: 'Önizleme:',

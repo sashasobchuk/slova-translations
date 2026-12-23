@@ -438,6 +438,8 @@ export const et: TranslationSchema = {
       viewOverVideo: 'Video peal',
       highlightNone: 'Puudub',
       resetSizePosition: 'Lähtesta suurus ja asukoht',
+      naturalWordOrder: 'Loomulik järjekord (paremalt vasakule)',
+      centerText: 'Tekst keskele',
       activeSegment: 'Aktiivne segment',
       backgroundColor: 'Taustavärv',
       colorPreview: 'Eelvaade:',

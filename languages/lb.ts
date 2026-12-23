@@ -438,6 +438,8 @@ export const lb: TranslationSchema = {
       viewOverVideo: 'Iwwer dem Video',
       highlightNone: 'Keng',
       resetSizePosition: 'Gréisst a Positioun zrécksetzen',
+      naturalWordOrder: 'Natierlech Reiefolleg (vu riets no lénks)',
+      centerText: 'Text zentréieren',
       activeSegment: 'Aktiivt Segment',
       backgroundColor: 'Hannergrondfaarf',
       colorPreview: 'Virschau:',

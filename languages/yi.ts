@@ -438,6 +438,8 @@ export const yi: TranslationSchema = {
       viewOverVideo: 'איבערן ווידעא',
       highlightNone: 'קיינער',
       resetSizePosition: 'צוריקשטעלן גרייס און פּאָזיציע',
+      naturalWordOrder: 'נאַטירלעכער סדר (פֿון רעכטס צו לינקס)',
+      centerText: 'טעקסט אין צענטער',
       activeSegment: 'אַקטיווער סעגמענט',
       backgroundColor: 'הינטערגרונט קאָליר',
       colorPreview: 'פֿאָרויסקוק:',

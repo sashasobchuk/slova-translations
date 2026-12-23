@@ -438,6 +438,8 @@ export const bg: TranslationSchema = {
       viewOverVideo: 'Върху видеото',
       highlightNone: 'Няма',
       resetSizePosition: 'Нулиране на размера и позицията',
+      naturalWordOrder: 'Естествен ред (отдясно наляво)',
+      centerText: 'Центриран текст',
       activeSegment: 'Активен сегмент',
       backgroundColor: 'Цвят на фона',
       colorPreview: 'Преглед:',

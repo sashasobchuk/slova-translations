@@ -438,6 +438,8 @@ export const fi: TranslationSchema = {
       viewOverVideo: 'Videon päällä',
       highlightNone: 'Ei mitään',
       resetSizePosition: 'Palauta koko ja sijainti',
+      naturalWordOrder: 'Luonnollinen järjestys (oikealta vasemmalle)',
+      centerText: 'Keskitä teksti',
       activeSegment: 'Aktiivinen osio',
       backgroundColor: 'Taustaväri',
       colorPreview: 'Esikatselu:',

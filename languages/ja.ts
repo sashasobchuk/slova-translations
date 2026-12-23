@@ -442,6 +442,8 @@ export const ja: TranslationSchema = {
       viewOverVideo: '動画の上',
       highlightNone: 'なし',
       resetSizePosition: 'サイズと位置をリセット',
+      naturalWordOrder: '自然な語順（右から左）',
+      centerText: 'テキストを中央揃え',
       activeSegment: '再生中のセグメント',
       backgroundColor: '背景色',
       colorPreview: 'プレビュー：',

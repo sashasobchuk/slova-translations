@@ -438,6 +438,8 @@ export const lt: TranslationSchema = {
       viewOverVideo: 'Virš vaizdo įrašo',
       highlightNone: 'Nėra',
       resetSizePosition: 'Atkurti dydį ir padėtį',
+      naturalWordOrder: 'Natūrali tvarka (iš dešinės į kairę)',
+      centerText: 'Tekstas centre',
       activeSegment: 'Aktyvus segmentas',
       backgroundColor: 'Fono spalva',
       colorPreview: 'Peržiūra:',

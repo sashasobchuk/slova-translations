@@ -438,6 +438,8 @@ export const gl: TranslationSchema = {
       viewOverVideo: 'Sobre o vídeo',
       highlightNone: 'Ningún',
       resetSizePosition: 'Restablecer tamaño e posición',
+      naturalWordOrder: 'Orde natural (de dereita a esquerda)',
+      centerText: 'Centrar o texto',
       activeSegment: 'Segmento activo',
       backgroundColor: 'Cor de fondo',
       colorPreview: 'Vista previa:',

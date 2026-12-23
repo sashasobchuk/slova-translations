@@ -438,6 +438,8 @@ export const cs: TranslationSchema = {
       viewOverVideo: 'Přes video',
       highlightNone: 'Ne',
       resetSizePosition: 'Obnovit velikost a polohu',
+      naturalWordOrder: 'Přirozené pořadí (zprava doleva)',
+      centerText: 'Text na střed',
       activeSegment: 'Aktivní segment',
       backgroundColor: 'Barva pozadí',
       colorPreview: 'Náhled:',

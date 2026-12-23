@@ -438,6 +438,8 @@ export const ca: TranslationSchema = {
       viewOverVideo: 'Sobre el vídeo',
       highlightNone: 'Cap',
       resetSizePosition: 'Restableix la mida i la posició',
+      naturalWordOrder: 'Ordre natural (de dreta a esquerra)',
+      centerText: 'Centra el text',
       activeSegment: 'Segment actiu',
       backgroundColor: 'Color de fons',
       colorPreview: 'Previsualització:',

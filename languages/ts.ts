@@ -438,6 +438,8 @@ export const ts: TranslationSchema = {
       viewOverVideo: 'Ehenhla ka vhidiyo',
       highlightNone: 'Ku hava',
       resetSizePosition: 'Vuyisela vukulu na ndhawu',
+      naturalWordOrder: 'Nxaxamelo wa ntumbuluko (xinene ku ya ximatsi)',
+      centerText: 'Veka marito exikarhi',
       activeSegment: 'Xiphemu lexi tirhaka',
       backgroundColor: 'Muvala wa le ndzhaku',
       colorPreview: 'Xikombiso:',

@@ -438,6 +438,8 @@ export const ti: TranslationSchema = {
       viewOverVideo: 'ኣብ ልዕሊ ቪድዮ',
       highlightNone: 'የለን',
       resetSizePosition: 'ዓቐንን ቦታን ዳግማይ ኣስተኻኽል',
+      naturalWordOrder: 'ባህርያዊ ስርዓት (ካብ የማን ናብ ጸጋም)',
+      centerText: 'ጽሑፍ ኣብ ማእከል',
       activeSegment: 'ንጡፍ ክፋል',
       backgroundColor: 'ሕብሪ ድሕረ-ባይታ',
       colorPreview: 'ቅድመ-ትርኢት፦',

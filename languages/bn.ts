@@ -444,6 +444,8 @@ export const bn: TranslationSchema = {
       viewOverVideo: 'ভিডিওর ওপরে',
       highlightNone: 'না',
       resetSizePosition: 'আকার ও অবস্থান রিসেট করুন',
+      naturalWordOrder: 'স্বাভাবিক ক্রম (ডান থেকে বামে)',
+      centerText: 'লেখা মাঝখানে',
       activeSegment: 'সক্রিয় অংশ',
       backgroundColor: 'পটভূমির রঙ',
       colorPreview: 'প্রিভিউ:',

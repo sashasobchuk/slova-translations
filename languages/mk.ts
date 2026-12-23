@@ -438,6 +438,8 @@ export const mk: TranslationSchema = {
       viewOverVideo: 'Врз видеото',
       highlightNone: 'Нема',
       resetSizePosition: 'Врати големина и позиција',
+      naturalWordOrder: 'Природен редослед (од десно кон лево)',
+      centerText: 'Центриран текст',
       activeSegment: 'Активен сегмент',
       backgroundColor: 'Боја на позадина',
       colorPreview: 'Преглед:',

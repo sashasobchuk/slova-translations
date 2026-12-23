@@ -438,6 +438,8 @@ export const ckb: TranslationSchema = {
       viewOverVideo: 'لەسەر ڤیدیۆ',
       highlightNone: 'هیچ',
       resetSizePosition: 'قەبارە و شوێن ڕێکبخەرەوە',
+      naturalWordOrder: 'ڕیزبەندی سروشتی (ڕاست بۆ چەپ)',
+      centerText: 'دەق لە ناوەڕاست',
       activeSegment: 'بەشی چالاک',
       backgroundColor: 'ڕەنگی پاشبنەما',
       colorPreview: 'پێشبینین:',

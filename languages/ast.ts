@@ -438,6 +438,8 @@ export const ast: TranslationSchema = {
       viewOverVideo: 'Sobre\'l videu',
       highlightNone: 'Nengún',
       resetSizePosition: 'Reafitar tamañu y posición',
+      naturalWordOrder: 'Orde natural (de drecha a izquierda)',
+      centerText: 'Centrar el testu',
       activeSegment: 'Segmentu activu',
       backgroundColor: 'Color del fondu',
       colorPreview: 'Vista previa:',

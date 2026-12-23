@@ -438,6 +438,8 @@ export const be: TranslationSchema = {
       viewOverVideo: 'Паверх відэа',
       highlightNone: 'Няма',
       resetSizePosition: 'Скінуць памер і пазіцыю',
+      naturalWordOrder: 'Натуральны парадак (справа налева)',
+      centerText: 'Тэкст па цэнтры',
       activeSegment: 'Актыўны сегмент',
       backgroundColor: 'Колер фону',
       colorPreview: 'Так будзе выглядаць:',

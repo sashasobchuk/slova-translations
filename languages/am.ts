@@ -446,6 +446,8 @@ export const am: TranslationSchema = {
       viewOverVideo: 'በቪዲዮው ላይ',
       highlightNone: 'የለም',
       resetSizePosition: 'መጠንና ቦታ ዳግም አስጀምር',
+      naturalWordOrder: 'ተፈጥሯዊ ቅደም ተከተል (ከቀኝ ወደ ግራ)',
+      centerText: 'ጽሑፍ ወደ መሃል',
       activeSegment: 'ንቁ ክፍል',
       backgroundColor: 'የዳራ ቀለም',
       colorPreview: 'ቅድመ እይታ፦',

@@ -438,6 +438,8 @@ export const ky: TranslationSchema = {
       viewOverVideo: 'Видеонун үстүндө',
       highlightNone: 'Жок',
       resetSizePosition: 'Өлчөмүн жана ордун баштапкыга кайтаруу',
+      naturalWordOrder: 'Табигый тартип (оңдон солго)',
+      centerText: 'Текст ортодо',
       activeSegment: 'Активдүү сегмент',
       backgroundColor: 'Фондун түсү',
       colorPreview: 'Алдын ала көрүү:',

@@ -438,6 +438,8 @@ export const sa: TranslationSchema = {
       viewOverVideo: 'चलचित्रस्य उपरि',
       highlightNone: 'नास्ति',
       resetSizePosition: 'आकारं स्थानं च पुनःस्थापयतु',
+      naturalWordOrder: 'स्वाभाविकः क्रमः (दक्षिणतः वामम्)',
+      centerText: 'पाठः मध्ये',
       activeSegment: 'सक्रियः खण्डः',
       backgroundColor: 'पृष्ठभूमेः वर्णः',
       colorPreview: 'पूर्वावलोकनम्:',

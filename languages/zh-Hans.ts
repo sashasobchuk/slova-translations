@@ -445,6 +445,8 @@ export const zhHans: TranslationSchema = {
       viewOverVideo: '覆盖在视频上',
       highlightNone: '无',
       resetSizePosition: '重置大小和位置',
+      naturalWordOrder: '自然顺序（从右到左）',
+      centerText: '文本居中',
       activeSegment: '当前片段',
       backgroundColor: '背景颜色',
       colorPreview: '预览：',

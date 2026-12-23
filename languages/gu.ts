@@ -438,6 +438,8 @@ export const gu: TranslationSchema = {
       viewOverVideo: 'વિડિઓ ઉપર',
       highlightNone: 'કંઈ નહીં',
       resetSizePosition: 'કદ અને સ્થાન રીસેટ કરો',
+      naturalWordOrder: 'કુદરતી ક્રમ (જમણેથી ડાબે)',
+      centerText: 'લખાણ વચ્ચે',
       activeSegment: 'સક્રિય ભાગ',
       backgroundColor: 'પૃષ્ઠભૂમિ રંગ',
       colorPreview: 'પૂર્વાવલોકન:',

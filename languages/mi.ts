@@ -438,6 +438,8 @@ export const mi: TranslationSchema = {
       viewOverVideo: 'I runga i te ataata',
       highlightNone: 'Kore',
       resetSizePosition: 'Tautuhi anō te rahi me te tūnga',
+      naturalWordOrder: 'Raupapa māori (matau ki mauī)',
+      centerText: 'Waenga te kupu',
       activeSegment: 'Wāhanga hohe',
       backgroundColor: 'Tae papamuri',
       colorPreview: 'Arokite:',

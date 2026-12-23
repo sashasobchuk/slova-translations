@@ -439,6 +439,8 @@ export const jv: TranslationSchema = {
       viewOverVideo: 'Ing ndhuwur video',
       highlightNone: 'Ora ana',
       resetSizePosition: 'Balèkaké ukuran lan posisi',
+      naturalWordOrder: 'Urutan alami (tengen ngiwa)',
+      centerText: 'Teks ing tengah',
       activeSegment: 'Bagéan aktif',
       backgroundColor: 'Werna latar',
       colorPreview: 'Pratinjau:',

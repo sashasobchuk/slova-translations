@@ -438,6 +438,8 @@ export const tt: TranslationSchema = {
       viewOverVideo: 'Видео өстендә',
       highlightNone: 'Юк',
       resetSizePosition: 'Зурлыгын һәм урынын ташлату',
+      naturalWordOrder: 'Табигый тәртип (уңнан сулга)',
+      centerText: 'Текст уртада',
       activeSegment: 'Актив сегмент',
       backgroundColor: 'Фон төсе',
       colorPreview: 'Алдан карау:',

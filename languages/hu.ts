@@ -438,6 +438,8 @@ export const hu: TranslationSchema = {
       viewOverVideo: 'A videó felett',
       highlightNone: 'Nincs',
       resetSizePosition: 'Méret és pozíció visszaállítása',
+      naturalWordOrder: 'Természetes sorrend (jobbról balra)',
+      centerText: 'Szöveg középre',
       activeSegment: 'Aktív szakasz',
       backgroundColor: 'Háttérszín',
       colorPreview: 'Előnézet:',

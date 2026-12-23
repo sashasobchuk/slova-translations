@@ -438,6 +438,8 @@ export const ur: TranslationSchema = {
       viewOverVideo: 'ویڈیو کے اوپر',
       highlightNone: 'کوئی نہیں',
       resetSizePosition: 'سائز اور مقام ری سیٹ کریں',
+      naturalWordOrder: 'قدرتی ترتیب (دائیں سے بائیں)',
+      centerText: 'متن درمیان میں',
       activeSegment: 'فعال حصہ',
       backgroundColor: 'پس منظر کا رنگ',
       colorPreview: 'پیش نظارہ:',

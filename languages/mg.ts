@@ -438,6 +438,8 @@ export const mg: TranslationSchema = {
       viewOverVideo: 'Eo ambonin\'ny video',
       highlightNone: 'Tsy misy',
       resetSizePosition: 'Avereno ny habe sy ny toerana',
+      naturalWordOrder: 'Filaharana voajanahary (avy havanana miankavia)',
+      centerText: 'Ampovoany ny soratra',
       activeSegment: 'Ampahany mandeha',
       backgroundColor: 'Lokon\'ny ambadika',
       colorPreview: 'Topi-maso:',

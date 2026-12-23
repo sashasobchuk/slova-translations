@@ -439,6 +439,8 @@ export const pnb: TranslationSchema = {
       viewOverVideo: 'ویڈیو دے اُتے',
       highlightNone: 'کوئی نئیں',
       resetSizePosition: 'سائز تے تھاں ری سیٹ کرو',
+      naturalWordOrder: 'قدرتی ترتیب (سجے توں کھبے)',
+      centerText: 'لکھت وچکار',
       activeSegment: 'چالو حصہ',
       backgroundColor: 'پچھوکڑ دا رنگ',
       colorPreview: 'جھلک:',

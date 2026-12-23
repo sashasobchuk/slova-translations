@@ -438,6 +438,8 @@ export const ne: TranslationSchema = {
       viewOverVideo: 'भिडियोमाथि',
       highlightNone: 'छैन',
       resetSizePosition: 'आकार र स्थान रिसेट गर्नुहोस्',
+      naturalWordOrder: 'स्वाभाविक क्रम (दायाँबाट बायाँ)',
+      centerText: 'पाठ बीचमा',
       activeSegment: 'सक्रिय खण्ड',
       backgroundColor: 'पृष्ठभूमिको रङ',
       colorPreview: 'पूर्वावलोकन:',

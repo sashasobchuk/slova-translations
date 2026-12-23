@@ -438,6 +438,8 @@ export const af: TranslationSchema = {
       viewOverVideo: 'Oor die video',
       highlightNone: 'Geen',
       resetSizePosition: 'Stel grootte en posisie terug',
+      naturalWordOrder: 'Natuurlike volgorde (regs na links)',
+      centerText: 'Sentreer teks',
       activeSegment: 'Aktiewe segment',
       backgroundColor: 'Agtergrondkleur',
       colorPreview: 'Voorskou:',

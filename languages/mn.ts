@@ -438,6 +438,8 @@ export const mn: TranslationSchema = {
       viewOverVideo: 'Видеоны дээр',
       highlightNone: 'Үгүй',
       resetSizePosition: 'Хэмжээ, байрлалыг сэргээх',
+      naturalWordOrder: 'Байгалийн дараалал (баруунаас зүүн)',
+      centerText: 'Текстийг голлуулах',
       activeSegment: 'Идэвхтэй хэсэг',
       backgroundColor: 'Дэвсгэр өнгө',
       colorPreview: 'Урьдчилан харах:',

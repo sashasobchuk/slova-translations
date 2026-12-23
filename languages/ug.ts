@@ -438,6 +438,8 @@ export const ug: TranslationSchema = {
       viewOverVideo: 'سىن ئۈستىدە',
       highlightNone: 'يوق',
       resetSizePosition: 'چوڭلۇقى ۋە ئورنىنى ئەسلىگە قايتۇرۇش',
+      naturalWordOrder: 'تەبىئىي تەرتىپ (ئوڭدىن سولغا)',
+      centerText: 'تېكىستنى ئوتتۇرىغا',
       activeSegment: 'ئاكتىپ بۆلەك',
       backgroundColor: 'تەگلىك رەڭگى',
       colorPreview: 'ئالدىن كۆرۈش:',

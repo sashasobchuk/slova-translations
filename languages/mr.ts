@@ -443,6 +443,8 @@ export const mr: TranslationSchema = {
       viewOverVideo: 'व्हिडिओवर',
       highlightNone: 'नाही',
       resetSizePosition: 'आकार आणि स्थान रीसेट करा',
+      naturalWordOrder: 'नैसर्गिक क्रम (उजवीकडून डावीकडे)',
+      centerText: 'मजकूर मध्यभागी',
       activeSegment: 'सक्रिय भाग',
       backgroundColor: 'पार्श्वभूमीचा रंग',
       colorPreview: 'पूर्वावलोकन:',

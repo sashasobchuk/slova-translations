@@ -438,6 +438,8 @@ export const km: TranslationSchema = {
       viewOverVideo: 'លើវីដេអូ',
       highlightNone: 'គ្មាន',
       resetSizePosition: 'កំណត់ទំហំ និងទីតាំងឡើងវិញ',
+      naturalWordOrder: 'លំដាប់ធម្មជាតិ (ពីស្ដាំទៅឆ្វេង)',
+      centerText: 'អត្ថបទនៅកណ្ដាល',
       activeSegment: 'ផ្នែកសកម្ម',
       backgroundColor: 'ពណ៌ផ្ទៃខាងក្រោយ',
       colorPreview: 'មើលជាមុន៖',

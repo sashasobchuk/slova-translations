@@ -438,6 +438,8 @@ export const su: TranslationSchema = {
       viewOverVideo: 'Dina luhureun video',
       highlightNone: 'Euweuh',
       resetSizePosition: 'Balikkeun ukuran jeung posisi',
+      naturalWordOrder: 'Urutan alami (katuhu ka kénca)',
+      centerText: 'Téks di tengah',
       activeSegment: 'Bagian aktip',
       backgroundColor: 'Warna latar',
       colorPreview: 'Pratinjau:',

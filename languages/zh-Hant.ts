@@ -447,6 +447,8 @@ export const zhHant: TranslationSchema = {
       viewOverVideo: '覆蓋在影片上',
       highlightNone: '無',
       resetSizePosition: '重設大小和位置',
+      naturalWordOrder: '自然順序（從右到左）',
+      centerText: '文字置中',
       activeSegment: '目前片段',
       backgroundColor: '背景顏色',
       colorPreview: '預覽：',

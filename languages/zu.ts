@@ -438,6 +438,8 @@ export const zu: TranslationSchema = {
       viewOverVideo: 'Phezu kwevidiyo',
       highlightNone: 'Lutho',
       resetSizePosition: 'Setha kabusha usayizi nendawo',
+      naturalWordOrder: 'Ukuhleleka kwemvelo (kwesokudla kuya kwesobunxele)',
+      centerText: 'Beka umbhalo phakathi',
       activeSegment: 'Ingxenye esebenzayo',
       backgroundColor: 'Umbala wangemuva',
       colorPreview: 'Ukubuka kuqala:',

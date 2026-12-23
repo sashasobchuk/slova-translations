@@ -438,6 +438,8 @@ export const mt: TranslationSchema = {
       viewOverVideo: 'Fuq il-vidjo',
       highlightNone: 'Xejn',
       resetSizePosition: 'Irrisettja d-daqs u l-pożizzjoni',
+      naturalWordOrder: 'Ordni naturali (mil-lemin għax-xellug)',
+      centerText: 'Iċċentra t-test',
       activeSegment: 'Segment attiv',
       backgroundColor: 'Kulur tal-isfond',
       colorPreview: 'Dehra minn qabel:',

@@ -438,6 +438,8 @@ export const ga: TranslationSchema = {
       viewOverVideo: 'Os cionn an fhíseáin',
       highlightNone: 'Dada',
       resetSizePosition: 'Athshocraigh méid agus suíomh',
+      naturalWordOrder: 'Ord nádúrtha (ó dheas go clé)',
+      centerText: 'Láraigh an téacs',
       activeSegment: 'Mír ghníomhach',
       backgroundColor: 'Dath an chúlra',
       colorPreview: 'Réamhamharc:',

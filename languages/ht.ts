@@ -438,6 +438,8 @@ export const ht: TranslationSchema = {
       viewOverVideo: 'Sou videyo a',
       highlightNone: 'Okenn',
       resetSizePosition: 'Reyinisyalize gwosè ak pozisyon',
+      naturalWordOrder: 'Lòd natirèl (dwat ale goch)',
+      centerText: 'Mete tèks la nan mitan',
       activeSegment: 'Segman aktif',
       backgroundColor: 'Koulè fon',
       colorPreview: 'Apèsi:',

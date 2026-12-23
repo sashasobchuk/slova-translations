@@ -438,6 +438,8 @@ export const sn: TranslationSchema = {
       viewOverVideo: 'Pamusoro pevhidhiyo',
       highlightNone: 'Hapana',
       resetSizePosition: 'Dzorera saizi nenzvimbo',
+      naturalWordOrder: 'Marongerwo echisikigo (kurudyi kuenda kuruboshwe)',
+      centerText: 'Isa mavara pakati',
       activeSegment: 'Chikamu chiri kushanda',
       backgroundColor: 'Ruvara rwekumashure',
       colorPreview: 'Muenzaniso:',

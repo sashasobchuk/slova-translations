@@ -438,6 +438,8 @@ export const so: TranslationSchema = {
       viewOverVideo: 'Muuqaalka dushiisa',
       highlightNone: 'Midna',
       resetSizePosition: 'Dib u deji cabbirka iyo booska',
+      naturalWordOrder: 'Habka dabiiciga ah (midig ilaa bidix)',
+      centerText: 'Qoraalka dhexda',
       activeSegment: 'Qaybta firfircoon',
       backgroundColor: 'Midabka gadaasha',
       colorPreview: 'Horu-eegis:',

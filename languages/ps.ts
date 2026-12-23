@@ -438,6 +438,8 @@ export const ps: TranslationSchema = {
       viewOverVideo: 'د ویډیو پر سر',
       highlightNone: 'هېڅ',
       resetSizePosition: 'اندازه او ځای بیا تنظیم کړئ',
+      naturalWordOrder: 'طبیعي ترتیب (له ښي نه کیڼ ته)',
+      centerText: 'متن په منځ کې',
       activeSegment: 'فعاله برخه',
       backgroundColor: 'د شالید رنګ',
       colorPreview: 'مخکتنه:',

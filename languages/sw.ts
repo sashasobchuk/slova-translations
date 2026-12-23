@@ -442,6 +442,8 @@ export const sw: TranslationSchema = {
       viewOverVideo: 'Juu ya video',
       highlightNone: 'Hakuna',
       resetSizePosition: 'Rejesha ukubwa na mahali',
+      naturalWordOrder: 'Mpangilio asilia (kulia kwenda kushoto)',
+      centerText: 'Weka maandishi katikati',
       activeSegment: 'Sehemu inayotumika',
       backgroundColor: 'Rangi ya usuli',
       colorPreview: 'Onyesho la awali:',

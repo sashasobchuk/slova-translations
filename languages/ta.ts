@@ -438,6 +438,8 @@ export const ta: TranslationSchema = {
       viewOverVideo: 'வீடியோவின் மேல்',
       highlightNone: 'எதுவுமில்லை',
       resetSizePosition: 'அளவையும் இடத்தையும் மீட்டமை',
+      naturalWordOrder: 'இயல்பான வரிசை (வலமிருந்து இடம்)',
+      centerText: 'உரை நடுவில்',
       activeSegment: 'செயலில் உள்ள பகுதி',
       backgroundColor: 'பின்னணி நிறம்',
       colorPreview: 'முன்னோட்டம்:',

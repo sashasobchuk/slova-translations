@@ -438,6 +438,8 @@ export const om: TranslationSchema = {
       viewOverVideo: 'Viidiyoo irratti',
       highlightNone: 'Hin jiru',
       resetSizePosition: 'Hammaa fi bakka deebisi',
+      naturalWordOrder: 'Tartiiba uumamaa (mirgaa gara bitaatti)',
+      centerText: 'Barreeffama gidduutti',
       activeSegment: 'Kutaa hojii irra jiru',
       backgroundColor: 'Halluu duubaa',
       colorPreview: 'Durargii:',

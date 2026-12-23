@@ -438,6 +438,8 @@ export const ceb: TranslationSchema = {
       viewOverVideo: 'Ibabaw sa video',
       highlightNone: 'Wala',
       resetSizePosition: 'I-reset ang gidak-on ug posisyon',
+      naturalWordOrder: 'Natural nga han-ay (tuo ngadto wala)',
+      centerText: 'Itunga ang teksto',
       activeSegment: 'Aktibong bahin',
       backgroundColor: 'Kolor sa background',
       colorPreview: 'Preview:',

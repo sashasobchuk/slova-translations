@@ -443,6 +443,8 @@ export const te: TranslationSchema = {
       viewOverVideo: 'వీడియోపై',
       highlightNone: 'ఏదీ లేదు',
       resetSizePosition: 'పరిమాణం, స్థానం రీసెట్ చేయండి',
+      naturalWordOrder: 'సహజ క్రమం (కుడి నుండి ఎడమకు)',
+      centerText: 'వచనం మధ్యలో',
       activeSegment: 'ప్రస్తుత భాగం',
       backgroundColor: 'నేపథ్య రంగు',
       colorPreview: 'ప్రివ్యూ:',

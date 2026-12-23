@@ -446,6 +446,8 @@ export const nl: TranslationSchema = {
       viewOverVideo: 'Over de video',
       highlightNone: 'Geen',
       resetSizePosition: 'Grootte en positie herstellen',
+      naturalWordOrder: 'Natuurlijke volgorde (rechts naar links)',
+      centerText: 'Tekst centreren',
       activeSegment: 'Actief segment',
       backgroundColor: 'Achtergrondkleur',
       colorPreview: 'Voorbeeld:',

@@ -438,6 +438,8 @@ export const gd: TranslationSchema = {
       viewOverVideo: 'Air muin a’ bhidio',
       highlightNone: 'Chan eil gin',
       resetSizePosition: 'Ath-shuidhich meud is àite',
+      naturalWordOrder: 'Òrdugh nàdarra (deas gu clì)',
+      centerText: 'Teacsa sa mheadhan',
       activeSegment: 'Earrann ghnìomhach',
       backgroundColor: 'Dath a’ chùlaibh',
       colorPreview: 'Ro-shealladh:',

@@ -438,6 +438,8 @@ export const az: TranslationSchema = {
       viewOverVideo: 'Videonun üzərində',
       highlightNone: 'Yox',
       resetSizePosition: 'Ölçü və mövqeyi sıfırla',
+      naturalWordOrder: 'Təbii sıra (sağdan sola)',
+      centerText: 'Mətni mərkəzə',
       activeSegment: 'Aktiv seqment',
       backgroundColor: 'Fon rəngi',
       colorPreview: 'Önizləmə:',

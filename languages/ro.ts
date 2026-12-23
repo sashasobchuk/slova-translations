@@ -439,6 +439,8 @@ export const ro: TranslationSchema = {
       viewOverVideo: 'Peste videoclip',
       highlightNone: 'Fără',
       resetSizePosition: 'Resetează dimensiunea și poziția',
+      naturalWordOrder: 'Ordine naturală (de la dreapta la stânga)',
+      centerText: 'Centrează textul',
       activeSegment: 'Segment activ',
       backgroundColor: 'Culoarea fundalului',
       colorPreview: 'Previzualizare:',

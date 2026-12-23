@@ -442,6 +442,8 @@ export const ru: TranslationSchema = {
       viewOverVideo: 'Поверх видео',
       highlightNone: 'Нет',
       resetSizePosition: 'Сбросить размер и положение',
+      naturalWordOrder: 'Естественный порядок (справа налево)',
+      centerText: 'Текст по центру',
       activeSegment: 'Активный сегмент',
       backgroundColor: 'Цвет фона',
       colorPreview: 'Так будет выглядеть:',

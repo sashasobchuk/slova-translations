@@ -445,6 +445,8 @@ export const hi: TranslationSchema = {
       viewOverVideo: 'वीडियो के ऊपर',
       highlightNone: 'कोई नहीं',
       resetSizePosition: 'आकार और स्थान रीसेट करें',
+      naturalWordOrder: 'स्वाभाविक क्रम (दाएँ से बाएँ)',
+      centerText: 'टेक्स्ट बीच में',
       activeSegment: 'सक्रिय खंड',
       backgroundColor: 'पृष्ठभूमि का रंग',
       colorPreview: 'पूर्वावलोकन:',

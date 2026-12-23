@@ -438,6 +438,8 @@ export const kk: TranslationSchema = {
       viewOverVideo: 'Бейне үстінде',
       highlightNone: 'Жоқ',
       resetSizePosition: 'Өлшемі мен орнын қалпына келтіру',
+      naturalWordOrder: 'Табиғи рет (оңнан солға)',
+      centerText: 'Мәтін ортада',
       activeSegment: 'Белсенді сегмент',
       backgroundColor: 'Фон түсі',
       colorPreview: 'Алдын ала көру:',

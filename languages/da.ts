@@ -438,6 +438,8 @@ export const da: TranslationSchema = {
       viewOverVideo: 'Over videoen',
       highlightNone: 'Ingen',
       resetSizePosition: 'Nulstil størrelse og placering',
+      naturalWordOrder: 'Naturlig rækkefølge (højre mod venstre)',
+      centerText: 'Centrer tekst',
       activeSegment: 'Aktivt segment',
       backgroundColor: 'Baggrundsfarve',
       colorPreview: 'Eksempel:',

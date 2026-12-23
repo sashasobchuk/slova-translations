@@ -438,6 +438,8 @@ export const tg: TranslationSchema = {
       viewOverVideo: 'Болои видео',
       highlightNone: 'Не',
       resetSizePosition: 'Барқарор кардани андоза ва мавқеъ',
+      naturalWordOrder: 'Тартиби табиӣ (аз рост ба чап)',
+      centerText: 'Матн дар марказ',
       activeSegment: 'Қисми фаъол',
       backgroundColor: 'Ранги замина',
       colorPreview: 'Пешнамоиш:',

@@ -446,6 +446,8 @@ export const th: TranslationSchema = {
       viewOverVideo: 'บนวิดีโอ',
       highlightNone: 'ไม่มี',
       resetSizePosition: 'รีเซ็ตขนาดและตำแหน่ง',
+      naturalWordOrder: 'ลำดับตามธรรมชาติ (ขวาไปซ้าย)',
+      centerText: 'จัดข้อความกึ่งกลาง',
       activeSegment: 'ส่วนที่กำลังเล่น',
       backgroundColor: 'สีพื้นหลัง',
       colorPreview: 'ตัวอย่าง:',

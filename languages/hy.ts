@@ -438,6 +438,8 @@ export const hy: TranslationSchema = {
       viewOverVideo: 'Տեսանյութի վրա',
       highlightNone: 'Ոչ մեկը',
       resetSizePosition: 'Վերականգնել չափն ու դիրքը',
+      naturalWordOrder: 'Բնական հերթականություն (աջից ձախ)',
+      centerText: 'Տեքստը կենտրոնում',
       activeSegment: 'Ակտիվ հատված',
       backgroundColor: 'Ֆոնի գույն',
       colorPreview: 'Նախադիտում՝',

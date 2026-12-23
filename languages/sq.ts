@@ -438,6 +438,8 @@ export const sq: TranslationSchema = {
       viewOverVideo: 'Mbi video',
       highlightNone: 'Asnjë',
       resetSizePosition: 'Rivendos madhësinë dhe pozicionin',
+      naturalWordOrder: 'Renditja natyrore (nga e djathta në të majtë)',
+      centerText: 'Qendërzo tekstin',
       activeSegment: 'Segmenti aktiv',
       backgroundColor: 'Ngjyra e sfondit',
       colorPreview: 'Pamja paraprake:',

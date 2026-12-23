@@ -438,6 +438,8 @@ export const st: TranslationSchema = {
       viewOverVideo: 'Ka holim\'a video',
       highlightNone: 'Ha ho letho',
       resetSizePosition: 'Khutlisetsa boholo le sebaka',
+      naturalWordOrder: 'Tatellano ya tlhaho (ho le letona ho ya le letshehadi)',
+      centerText: 'Beha mongolo bohareng',
       activeSegment: 'Karolo e sebetsang',
       backgroundColor: '\'Mala oa bokamorao',
       colorPreview: 'Ponelopele:',

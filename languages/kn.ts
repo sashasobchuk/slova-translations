@@ -438,6 +438,8 @@ export const kn: TranslationSchema = {
       viewOverVideo: 'ವೀಡಿಯೊ ಮೇಲೆ',
       highlightNone: 'ಯಾವುದೂ ಇಲ್ಲ',
       resetSizePosition: 'ಗಾತ್ರ ಮತ್ತು ಸ್ಥಾನ ಮರುಹೊಂದಿಸಿ',
+      naturalWordOrder: 'ಸಹಜ ಕ್ರಮ (ಬಲದಿಂದ ಎಡಕ್ಕೆ)',
+      centerText: 'ಪಠ್ಯ ಮಧ್ಯದಲ್ಲಿ',
       activeSegment: 'ಸಕ್ರಿಯ ಭಾಗ',
       backgroundColor: 'ಹಿನ್ನೆಲೆ ಬಣ್ಣ',
       colorPreview: 'ಮುನ್ನೋಟ:',

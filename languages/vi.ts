@@ -443,6 +443,8 @@ export const vi: TranslationSchema = {
       viewOverVideo: 'Trên video',
       highlightNone: 'Không',
       resetSizePosition: 'Đặt lại kích thước và vị trí',
+      naturalWordOrder: 'Thứ tự tự nhiên (phải sang trái)',
+      centerText: 'Căn giữa văn bản',
       activeSegment: 'Đoạn đang phát',
       backgroundColor: 'Màu nền',
       colorPreview: 'Xem trước:',

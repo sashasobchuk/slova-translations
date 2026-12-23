@@ -438,6 +438,8 @@ export const lo: TranslationSchema = {
       viewOverVideo: 'ເທິງວິດີໂອ',
       highlightNone: 'ບໍ່ມີ',
       resetSizePosition: 'ຣີເຊັດຂະໜາດ ແລະ ຕຳແໜ່ງ',
+      naturalWordOrder: 'ລຳດັບທຳມະຊາດ (ຂວາໄປຊ້າຍ)',
+      centerText: 'ຂໍ້ຄວາມຢູ່ກາງ',
       activeSegment: 'ສ່ວນທີ່ໃຊ້ງານຢູ່',
       backgroundColor: 'ສີພື້ນຫຼັງ',
       colorPreview: 'ຕົວຢ່າງ:',

@@ -438,6 +438,8 @@ export const pa: TranslationSchema = {
       viewOverVideo: 'ਵੀਡੀਓ ਦੇ ਉੱਪਰ',
       highlightNone: 'ਕੋਈ ਨਹੀਂ',
       resetSizePosition: 'ਆਕਾਰ ਅਤੇ ਥਾਂ ਰੀਸੈੱਟ ਕਰੋ',
+      naturalWordOrder: 'ਕੁਦਰਤੀ ਕ੍ਰਮ (ਸੱਜੇ ਤੋਂ ਖੱਬੇ)',
+      centerText: 'ਟੈਕਸਟ ਵਿਚਕਾਰ',
       activeSegment: 'ਕਿਰਿਆਸ਼ੀਲ ਹਿੱਸਾ',
       backgroundColor: 'ਪਿਛੋਕੜ ਦਾ ਰੰਗ',
       colorPreview: 'ਝਲਕ:',

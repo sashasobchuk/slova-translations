@@ -438,6 +438,8 @@ export const sd: TranslationSchema = {
       viewOverVideo: 'وڊيو مٿان',
       highlightNone: 'ڪوبه نه',
       resetSizePosition: 'سائيز ۽ جڳهه ري سيٽ ڪريو',
+      naturalWordOrder: 'قدرتي ترتيب (ساڄي کان کاٻي)',
+      centerText: 'متن وچ ۾',
       activeSegment: 'سرگرم حصو',
       backgroundColor: 'پس منظر جو رنگ',
       colorPreview: 'جھلڪ:',

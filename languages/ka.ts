@@ -438,6 +438,8 @@ export const ka: TranslationSchema = {
       viewOverVideo: 'ვიდეოს ზემოთ',
       highlightNone: 'არა',
       resetSizePosition: 'ზომისა და პოზიციის აღდგენა',
+      naturalWordOrder: 'ბუნებრივი თანმიმდევრობა (მარჯვნიდან მარცხნივ)',
+      centerText: 'ტექსტი ცენტრში',
       activeSegment: 'აქტიური სეგმენტი',
       backgroundColor: 'ფონის ფერი',
       colorPreview: 'გადახედვა:',

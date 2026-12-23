@@ -438,6 +438,8 @@ export const lv: TranslationSchema = {
       viewOverVideo: 'Virs video',
       highlightNone: 'Nav',
       resetSizePosition: 'Atiestatīt izmēru un pozīciju',
+      naturalWordOrder: 'Dabiskā secība (no labās uz kreiso)',
+      centerText: 'Centrēt tekstu',
       activeSegment: 'Aktīvais segments',
       backgroundColor: 'Fona krāsa',
       colorPreview: 'Priekšskatījums:',

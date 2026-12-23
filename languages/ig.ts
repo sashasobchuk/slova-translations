@@ -438,6 +438,8 @@ export const ig: TranslationSchema = {
       viewOverVideo: 'N\'elu vidiyo',
       highlightNone: 'Ọ dịghị',
       resetSizePosition: 'Tọgharịa nha na ọnọdụ',
+      naturalWordOrder: 'Usoro nkịtị (aka nri gaa aka ekpe)',
+      centerText: 'Tinye ederede n’etiti',
       activeSegment: 'Akụkụ na-arụ ọrụ',
       backgroundColor: 'Agba ndabere',
       colorPreview: 'Nhụchalụ:',

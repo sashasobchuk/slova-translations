@@ -532,6 +532,8 @@ export const uk = {
       viewOverVideo: 'Поверх відео',
       highlightNone: 'Ні',
       resetSizePosition: 'Скинути розмір і позицію',
+      naturalWordOrder: 'Природний порядок (справа наліво)',
+      centerText: 'Текст по центру',
       activeSegment: 'Активний сегмент',
       backgroundColor: 'Колір фону',
       colorPreview: 'Так виглядатиме:',

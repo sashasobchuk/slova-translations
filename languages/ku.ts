@@ -439,6 +439,8 @@ export const ku: TranslationSchema = {
       viewOverVideo: 'Li ser vîdyoyê',
       highlightNone: 'Tune',
       resetSizePosition: 'Mezinahî û cihê vegerîne',
+      naturalWordOrder: 'Rêza xwezayî (ji rastê ber bi çepê)',
+      centerText: 'Nivîsê bîne navendê',
       activeSegment: 'Beşa çalak',
       backgroundColor: 'Rengê paşxaneyê',
       colorPreview: 'Pêşdîtin:',

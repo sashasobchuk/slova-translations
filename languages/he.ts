@@ -439,6 +439,8 @@ export const he: TranslationSchema = {
       viewOverVideo: 'מעל הווידאו',
       highlightNone: 'ללא',
       resetSizePosition: 'איפוס גודל ומיקום',
+      naturalWordOrder: 'סדר טבעי (מימין לשמאל)',
+      centerText: 'מרכוז טקסט',
       activeSegment: 'מקטע פעיל',
       backgroundColor: 'צבע רקע',
       colorPreview: 'תצוגה מקדימה:',

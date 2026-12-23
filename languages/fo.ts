@@ -438,6 +438,8 @@ export const fo: TranslationSchema = {
       viewOverVideo: 'Oman á videoini',
       highlightNone: 'Eingin',
       resetSizePosition: 'Endurstilla stødd og støðu',
+      naturalWordOrder: 'Natúrlig raðfylgja (frá høgru til vinstru)',
+      centerText: 'Miðset tekstin',
       activeSegment: 'Virkin partur',
       backgroundColor: 'Bakgrundslitur',
       colorPreview: 'Forsýning:',

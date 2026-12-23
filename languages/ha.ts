@@ -439,6 +439,8 @@ export const ha: TranslationSchema = {
       viewOverVideo: 'A saman bidiyo',
       highlightNone: 'Babu',
       resetSizePosition: 'Mayar da girma da matsayi',
+      naturalWordOrder: 'Tsari na asali (dama zuwa hagu)',
+      centerText: 'Sanya rubutu a tsakiya',
       activeSegment: 'Sashe mai aiki',
       backgroundColor: 'Launin bango',
       colorPreview: 'Samfoti:',

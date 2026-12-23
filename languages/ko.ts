@@ -439,6 +439,8 @@ export const ko: TranslationSchema = {
       viewOverVideo: '동영상 위',
       highlightNone: '없음',
       resetSizePosition: '크기 및 위치 초기화',
+      naturalWordOrder: '자연스러운 순서 (오른쪽에서 왼쪽)',
+      centerText: '텍스트 가운데 정렬',
       activeSegment: '활성 구간',
       backgroundColor: '배경색',
       colorPreview: '미리보기:',

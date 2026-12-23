@@ -438,6 +438,8 @@ export const or: TranslationSchema = {
       viewOverVideo: 'ଭିଡିଓ ଉପରେ',
       highlightNone: 'କିଛି ନାହିଁ',
       resetSizePosition: 'ଆକାର ଓ ସ୍ଥାନ ରିସେଟ୍ କରନ୍ତୁ',
+      naturalWordOrder: 'ସ୍ୱାଭାବିକ କ୍ରମ (ଡାହାଣରୁ ବାମ)',
+      centerText: 'ପାଠ୍ୟ ମଝିରେ',
       activeSegment: 'ସକ୍ରିୟ ଅଂଶ',
       backgroundColor: 'ପୃଷ୍ଠଭୂମି ରଙ୍ଗ',
       colorPreview: 'ପୂର୍ବାବଲୋକନ:',

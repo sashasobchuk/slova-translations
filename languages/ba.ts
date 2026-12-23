@@ -438,6 +438,8 @@ export const ba: TranslationSchema = {
       viewOverVideo: 'Видео өҫтөндә',
       highlightNone: 'Юҡ',
       resetSizePosition: 'Күләмен һәм урынын ташлатыу',
+      naturalWordOrder: 'Тәбиғи тәртип (уңдан һулға)',
+      centerText: 'Текст уртала',
       activeSegment: 'Әүҙем сегмент',
       backgroundColor: 'Фон төҫө',
       colorPreview: 'Шулай күренәсәк:',

@@ -438,6 +438,8 @@ export const tk: TranslationSchema = {
       viewOverVideo: 'Wideonyň üstünde',
       highlightNone: 'Ýok',
       resetSizePosition: 'Ölçegini we ýerini dikelt',
+      naturalWordOrder: 'Tebigy tertip (sagdan çepe)',
+      centerText: 'Teksti merkeze',
       activeSegment: 'Işjeň bölek',
       backgroundColor: 'Fon reňki',
       colorPreview: 'Deslapky görnüş:',

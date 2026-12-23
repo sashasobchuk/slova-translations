@@ -438,6 +438,8 @@ export const uz: TranslationSchema = {
       viewOverVideo: 'Video ustida',
       highlightNone: 'Yo‘q',
       resetSizePosition: 'O‘lcham va joylashuvni tiklash',
+      naturalWordOrder: 'Tabiiy tartib (o‘ngdan chapga)',
+      centerText: 'Matn markazda',
       activeSegment: 'Faol segment',
       backgroundColor: 'Fon rangi',
       colorPreview: 'Oldindan ko‘rish:',

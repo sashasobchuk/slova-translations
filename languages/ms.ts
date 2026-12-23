@@ -438,6 +438,8 @@ export const ms: TranslationSchema = {
       viewOverVideo: 'Di atas video',
       highlightNone: 'Tiada',
       resetSizePosition: 'Tetapkan semula saiz dan kedudukan',
+      naturalWordOrder: 'Susunan semula jadi (kanan ke kiri)',
+      centerText: 'Teks di tengah',
       activeSegment: 'Segmen aktif',
       backgroundColor: 'Warna latar',
       colorPreview: 'Pratonton:',

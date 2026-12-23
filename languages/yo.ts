@@ -439,6 +439,8 @@ export const yo: TranslationSchema = {
       viewOverVideo: 'Lórí fídíò',
       highlightNone: 'Kò sí',
       resetSizePosition: 'Tún ìwọ̀n àti ipò ṣe',
+      naturalWordOrder: 'Ìtòlẹ́sẹẹsẹ àdánidá (ọ̀tún sí òsì)',
+      centerText: 'Fi ọ̀rọ̀ sí àárín',
       activeSegment: 'Apá tó ń ṣiṣẹ́',
       backgroundColor: 'Àwọ̀ ẹ̀yìn',
       colorPreview: 'Àwòtẹ́lẹ̀:',

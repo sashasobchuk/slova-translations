@@ -438,6 +438,8 @@ export const sm: TranslationSchema = {
       viewOverVideo: 'I luga o le vitio',
       highlightNone: 'Leai',
       resetSizePosition: 'Toe seti le tele ma le tulaga',
+      naturalWordOrder: 'Fa’asologa masani (taumatau i le tauagavale)',
+      centerText: 'Tusitusiga i le ogatotonu',
       activeSegment: 'Vaega o loo ola',
       backgroundColor: 'Lanu o le talaaga',
       colorPreview: 'Muai vaai:',

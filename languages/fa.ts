@@ -446,6 +446,8 @@ export const fa: TranslationSchema = {
       viewOverVideo: 'روی ویدیو',
       highlightNone: 'هیچ‌کدام',
       resetSizePosition: 'بازنشانی اندازه و موقعیت',
+      naturalWordOrder: 'ترتیب طبیعی (راست به چپ)',
+      centerText: 'متن در وسط',
       activeSegment: 'بخش فعال',
       backgroundColor: 'رنگ پس‌زمینه',
       colorPreview: 'پیش‌نمایش:',

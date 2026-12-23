@@ -438,6 +438,8 @@ export const eo: TranslationSchema = {
       viewOverVideo: 'Sur la video',
       highlightNone: 'Neniu',
       resetSizePosition: 'Restarigi grandon kaj pozicion',
+      naturalWordOrder: 'Natura ordo (de dekstre maldekstren)',
+      centerText: 'Centrigi la tekston',
       activeSegment: 'Aktiva segmento',
       backgroundColor: 'Fonkoloro',
       colorPreview: 'Antaŭrigardo:',

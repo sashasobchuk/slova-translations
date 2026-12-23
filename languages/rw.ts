@@ -438,6 +438,8 @@ export const rw: TranslationSchema = {
       viewOverVideo: 'Hejuru ya videwo',
       highlightNone: 'Nta na kimwe',
       resetSizePosition: 'Subizaho ingano n\'umwanya',
+      naturalWordOrder: 'Urutonde karemano (iburyo ujya ibumoso)',
+      centerText: 'Shyira umwandiko hagati',
       activeSegment: 'Igice gikora',
       backgroundColor: 'Ibara ry\'inyuma',
       colorPreview: 'Igaragazambere:',

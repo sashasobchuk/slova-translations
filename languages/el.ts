@@ -438,6 +438,8 @@ export const el: TranslationSchema = {
       viewOverVideo: 'Πάνω στο βίντεο',
       highlightNone: 'Κανένα',
       resetSizePosition: 'Επαναφορά μεγέθους και θέσης',
+      naturalWordOrder: 'Φυσική σειρά (δεξιά προς αριστερά)',
+      centerText: 'Κεντράρισμα κειμένου',
       activeSegment: 'Ενεργό τμήμα',
       backgroundColor: 'Χρώμα φόντου',
       colorPreview: 'Προεπισκόπηση:',

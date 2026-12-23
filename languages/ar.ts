@@ -446,6 +446,8 @@ export const ar: TranslationSchema = {
       viewOverVideo: 'فوق الفيديو',
       highlightNone: 'بدون',
       resetSizePosition: 'إعادة تعيين الحجم والموضع',
+      naturalWordOrder: 'الترتيب الطبيعي (من اليمين إلى اليسار)',
+      centerText: 'توسيط النص',
       activeSegment: 'المقطع النشط',
       backgroundColor: 'لون الخلفية',
       colorPreview: 'معاينة:',

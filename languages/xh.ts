@@ -438,6 +438,8 @@ export const xh: TranslationSchema = {
       viewOverVideo: 'Phezu kwevidiyo',
       highlightNone: 'Akukho',
       resetSizePosition: 'Buyisela ubungakanani nendawo',
+      naturalWordOrder: 'Ulandelelwano lwemvelo (ekunene ukuya ekhohlo)',
+      centerText: 'Beka umbhalo embindini',
       activeSegment: 'Icandelo elisebenzayo',
       backgroundColor: 'Umbala wangasemva',
       colorPreview: 'Umboniso wangaphambili:',

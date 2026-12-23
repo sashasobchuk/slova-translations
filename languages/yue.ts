@@ -438,6 +438,8 @@ export const yue: TranslationSchema = {
       viewOverVideo: '喺影片上面',
       highlightNone: '無',
       resetSizePosition: '重設大小同位置',
+      naturalWordOrder: '自然次序（由右至左）',
+      centerText: '文字置中',
       activeSegment: '目前句段',
       backgroundColor: '背景顏色',
       colorPreview: '預覽：',

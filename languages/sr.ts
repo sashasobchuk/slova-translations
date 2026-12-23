@@ -438,6 +438,8 @@ export const sr: TranslationSchema = {
       viewOverVideo: 'Preko videa',
       highlightNone: 'Ništa',
       resetSizePosition: 'Vrati veličinu i položaj',
+      naturalWordOrder: 'Prirodni redosled (zdesna nalevo)',
+      centerText: 'Centriraj tekst',
       activeSegment: 'Aktivni segment',
       backgroundColor: 'Boja pozadine',
       colorPreview: 'Pregled:',

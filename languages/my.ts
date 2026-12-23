@@ -438,6 +438,8 @@ export const my: TranslationSchema = {
       viewOverVideo: 'ဗီဒီယိုပေါ်တွင်',
       highlightNone: 'မရှိ',
       resetSizePosition: 'အရွယ်အစားနှင့် နေရာ ပြန်သတ်မှတ်ရန်',
+      naturalWordOrder: 'သဘာဝအစီအစဉ် (ညာမှဘယ်)',
+      centerText: 'စာသားကို အလယ်ထားရန်',
       activeSegment: 'လက်ရှိအပိုင်း',
       backgroundColor: 'နောက်ခံအရောင်',
       colorPreview: 'အစမ်းကြည့်ရန်-',

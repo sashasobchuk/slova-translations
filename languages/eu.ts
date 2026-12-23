@@ -438,6 +438,8 @@ export const eu: TranslationSchema = {
       viewOverVideo: 'Bideoaren gainean',
       highlightNone: 'Bat ere ez',
       resetSizePosition: 'Berrezarri tamaina eta kokapena',
+      naturalWordOrder: 'Ordena naturala (eskuinetik ezkerrera)',
+      centerText: 'Zentratu testua',
       activeSegment: 'Segmentu aktiboa',
       backgroundColor: 'Atzealdeko kolorea',
       colorPreview: 'Aurrebista:',
