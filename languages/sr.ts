@@ -420,10 +420,10 @@ export const sr: TranslationSchema = {
         restoreScroll: '⬍ Vrati automatsko pomeranje',
         retry: '↻ Pokušaj ponovo',
         close: '✕ Zatvori',
-        tutorial: 'Водич (видео савет)',
-        hint: 'Сијалица 💡 (динамички савет)',
-        translate: 'Превод реченица (文)',
-        share: 'Како да делите видео (↗)'
+        tutorial: 'Vodič (video savet)',
+        hint: 'Sijalica 💡 (dinamički savet)',
+        translate: 'Prevod rečenica (文)',
+        share: 'Kako da delite video (↗)'
       },
       buttonsVisibility: '👁 Vidljivost dugmadi',
       popupTitle: 'Iskačući prozor prevoda titlova',
@@ -432,7 +432,17 @@ export const sr: TranslationSchema = {
       furigana: 'Furigana iznad kandžija',
       functionWords: '🔗 Funkcionalne reči (rečce, veznici)',
       unknownWords: '❔ Reči van rečnika (sleng, imena)',
-      highlightAsColor: 'Боја речи уместо подвлачења'
+      highlightAsColor: 'Boja reči umesto podvlačenja',
+      viewLabel: 'Prikaz titlova',
+      viewPanel: 'Panel',
+      viewOverVideo: 'Preko videa',
+      highlightNone: 'Ništa',
+      resetSizePosition: 'Vrati veličinu i položaj',
+      activeSegment: 'Aktivni segment',
+      backgroundColor: 'Boja pozadine',
+      colorPreview: 'Pregled:',
+      saturationBrightness: 'Zasićenost i osvetljenost',
+      hue: 'Nijansa'
     },
     subtitleThresholds: {
       title: 'Pragovi automatskog pomeranja titlova',
@@ -505,7 +515,7 @@ export const sr: TranslationSchema = {
       auto: 'Auto',
       always: 'Uvek',
     },
-    autoScrollCountdownLabel: (seconds) => `Аутоматски настави скроловање након ${seconds} с`
+    autoScrollCountdownLabel: (seconds) => `Automatski nastavi skrolovanje nakon ${seconds} s`
   },
   protectedLayout: {
     profile: 'Početna',
@@ -675,6 +685,9 @@ export const sr: TranslationSchema = {
       overlayScrollMerged: 'Prevucite: red do kojeg se trenutni red pomera. Dodirnite za podešavanja',
       overlayShareVideo: 'Novi video-zapisi se otvaraju preko „Deli“ u YouTube-u ili TikTok-u. Zatim ću vam pokazati kako',
       overlaySegmentTap: 'Dodirnite reč: pauza, panel prevoda, skok na ovaj red. Dugi pritisak ili dvostruki dodir: izbor fraze',
+      overlayCaptionScroll: 'Prevuci tekst jednim prstom gore ili dole da pregledaš replike.\nDugme ⬍ vraća na trenutnu.',
+      overlayCaptionMove: 'Prevuci titlove sa dva prsta bilo gde.\nSkupi ili raširi prste da promeniš veličinu teksta.\nStavi jedan prst na tekst, a drugi odmah pored.',
+      overlayCaptionResize: 'Povuci bočnu ručku da promeniš širinu.\nRučke su skrivene? Dodirni prazno mesto pored teksta.',
       sheetHandle: 'Prevucite nagore ili nadole da promenite visinu panela. Prevucite skroz nadole da ga zatvorite',
       sheetEngineTabs: 'Mehanizam prevoda: promenite ako vam prevod ne odgovara',
       sheetContextToggle: 'Prevedi sa kontekstom: često bolje, ali može halucinirati ili dati previše specifično značenje. Koristite pažljivo',
@@ -2130,6 +2143,7 @@ export const sr: TranslationSchema = {
       loadFailed: 'Učitavanje knjige nije uspelo',
       saveFailed: 'Čuvanje knjige nije uspelo',
       fileNoText: 'U datoteci nije pronađen tekst',
+      untitled: 'Bez naslova',
       fileReadFailed: 'Čitanje datoteke nije uspelo',
       fileNotFound: 'Datoteka knjige nije pronađena na uređaju',
       saveChangesFailed: 'Čuvanje promena nije uspelo',
@@ -2320,6 +2334,7 @@ export const sr: TranslationSchema = {
       },
       ruleUnused: 'Prevod je tačan, ali ovo pravilo nije korišćeno u njemu',
       correct: 'Tačno:',
+      shouldBe: 'treba',
       extraLabel: 'Van izabranih pravila',
       spelling: (fixes) => `Greške u kucanju: ${fixes}`,
       proposalExtra: 'Greška van izabranih pravila',
@@ -3519,6 +3534,7 @@ export const sr: TranslationSchema = {
   },
   llmStream: {
     streamUnavailable: 'Strimovanje nije dostupno (prazno telo odgovora)',
+    blocked: 'Odgovor je blokiran',
     extraFieldsError: (name, error) => `${name}: dodatna polja zahteva — ${error}`,
     disabled: 'AI je onemogućen: Podešavanja → AI API → uključite prekidač',
     noService: 'Nije izabran servis: Podešavanja → AI API → dodajte servis i postavite ga kao aktivan',
@@ -3762,11 +3778,11 @@ export const sr: TranslationSchema = {
     showExplanationA11y: 'Pokazati objašnjenje'
   },
   autoScrollCountdown: {
-    badgeA11y: (seconds) => `Аутоматско скроловање се наставља за ${seconds} с`,
-    title: 'Наставак аутоматског скроловања',
-    description: (seconds) => `После ручног скроловања аутоматско скроловање се само наставља након ${seconds} секунди. Броj поред дугмета ⬍ показуjе колико jе времена преостало. Додирни ⬍ да наставиш одмах.`,
-    toggle: 'Аутоматски наставак',
-    closeA11y: 'Затвори',
-    close: 'Затвори',
+    badgeA11y: (seconds) => `Automatsko skrolovanje se nastavlja za ${seconds} s`,
+    title: 'Nastavak automatskog skrolovanja',
+    description: (seconds) => `Posle ručnog skrolovanja automatsko skrolovanje se samo nastavlja nakon ${seconds} sekundi. Broj pored dugmeta ⬍ pokazuje koliko je vremena preostalo. Dodirni ⬍ da nastaviš odmah.`,
+    toggle: 'Automatski nastavak',
+    closeA11y: 'Zatvori',
+    close: 'Zatvori',
   }
 }
