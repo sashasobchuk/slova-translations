@@ -476,13 +476,13 @@ export const az: TranslationSchema = {
         transparent: 'Şəffaf',
         dark: 'Qaranlıq',
         light: 'İşıq',
-        blur: 'Blur',
+        blur: 'Bulanıqlıq',
         custom: 'Adət'
       },
       bgCustom: {
         color: 'Rəng',
         opacity: 'Şəffaflıq',
-        blur: 'Blur',
+        blur: 'Bulanıqlıq',
         boxShadow: 'Gölgə (Qutu-gölgə)'
       }
     },

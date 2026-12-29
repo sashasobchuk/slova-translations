@@ -476,13 +476,13 @@ export const ht: TranslationSchema = {
         transparent: 'Li transparan',
         dark: 'Nwa',
         light: 'Limyè',
-        blur: 'Blur',
+        blur: 'Flou',
         custom: 'Koutim'
       },
       bgCustom: {
         color: 'Koulè',
         opacity: 'Opasite',
-        blur: 'Blur',
+        blur: 'Flou',
         boxShadow: 'lonbraj (Box-lonbraj)'
       }
     },
