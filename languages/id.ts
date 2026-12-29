@@ -467,7 +467,9 @@ export const id: TranslationSchema = {
       titleCenter: 'Mode: aktif di Tengah (klik — akan menjadi atas ke bawah)',
       titlePage: 'Mode: aktif Atas ke Bawah (klik — akan menjadi di tengah)',
       center: 'tengah',
-      page: 'halaman'
+      page: 'halaman',
+      titleScroll: 'Mode: scroll semua subtitle (klik untuk subtitle saat ini di tengah)',
+      titleTopDown: 'Mode: subtitle saat ini bergerak dari atas ke bawah (klik untuk menggulir semua subtitle)'
     },
     sectionsView: 'Tampilan bagian terjemahan',
     blurWordTranslationDefault: 'Buramkan terjemahan kata secara default',
@@ -1102,6 +1104,28 @@ export const id: TranslationSchema = {
           off: 'Tanpa penggulungan kembali',
           word: 'Ke awal kata',
           segment: 'Ke awal segmen'
+        },
+        originalCaption: {
+          label: 'Terjemahan di atas kata-kata (asli)',
+          hint: 'Tampilkan terjemahan kecil di atas kata-kata yang Anda pelajari dalam subtitle asli'
+        },
+        translationCaption: {
+          label: 'Terjemahan di atas kata-kata (baris diterjemahkan)',
+          hint: 'Tunjukkan terjemahan kecil di atas kata-kata yang Anda pelajari dalam baris yang diterjemahkan',
+          enableFirst: 'Aktifkan opsi ini dulu:'
+        },
+        sizeMode: {
+          label: 'Modus ukuran subtitle',
+          hint: 'Tinggi tetap dengan daftar, atau jumlah subtitle yang tepat',
+          height: 'Tinggi tetap (geser semua subtitle)',
+          center: 'Jumlah subtitle: satu saat ini di tengah',
+          page: 'Jumlah subtitle: yang saat ini bergerak dari atas ke bawah'
+        },
+        visibleCount: 'Jumlah subtitle pada layar',
+        pinVideo: {
+          attach: 'Pindahkan subtitle bersama dengan video',
+          detach: 'Simpan subtitle di satu tempat di layar',
+          noVideo: 'Pindahkan subtitle bersama dengan video (video tidak ditemukan)'
         },
         interactiveTranslation: {
           label: 'Terjemahan interaktif',

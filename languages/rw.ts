@@ -467,7 +467,9 @@ export const rw: TranslationSchema = {
       titleCenter: 'Uburyo: Active Centered (kanda  izaba iri hejuru igana hasi)',
       titlePage: 'Uburyo: bukora kuva hejuru kugeza hasi (kanda  izaba iri hagati)',
       center: 'rwagati',
-      page: 'urupapuro'
+      page: 'urupapuro',
+      titleScroll: 'Uburyo: guhinduranya inyuguti zose (kanda kuri iriho hagati)',
+      titleTopDown: 'Uburyo: umusogongero uriho uhera hejuru ujya hepfo (kanda kugira ngo utembere umusogongero wose)'
     },
     sectionsView: 'Reba ibice byubuhinduzi',
     blurWordTranslationDefault: 'Guhindura ijambo bitagaragara by default',
@@ -1102,6 +1104,28 @@ export const rw: TranslationSchema = {
           off: 'Utarimo gusubiramo',
           word: 'Ku ntangiriro y\'ijambo',
           segment: 'Kugera ku ntangiriro y\'igice'
+        },
+        originalCaption: {
+          label: 'Guhindura hejuru y\'amagambo (umwimerere)',
+          hint: 'Erekana ubuhinduzi buto hejuru y\'amagambo urimo kwiga mu bisobanuro by\'umwimerere'
+        },
+        translationCaption: {
+          label: 'Guhindura hejuru y\'amagambo (umurongo uhinduwe)',
+          hint: 'Erekana ubuhinduzi buto hejuru y\'amagambo urimo wiga mu murongo uhinduwe',
+          enableFirst: 'Banza ushyireho aya mahitamo:'
+        },
+        sizeMode: {
+          label: 'Uburyo bw\'ubunini bw\'amashusho',
+          hint: 'Uburebure buhamye hamwe nurutonde, cyangwa umubare nyawo wimirongo y\'inyongera',
+          height: 'Uburebure budahindagurika (gukata amashusho yose)',
+          center: 'Umubare w\'amashusho: iriho hagati',
+          page: 'Umubare w\'amashusho: iriho uhereye hejuru ujya hepfo'
+        },
+        visibleCount: 'Umubare wa subtitles kuri ecran',
+        pinVideo: {
+          attach: 'Kwimura subtitles hamwe na videwo',
+          detach: 'Gushyira subtitles ahantu hamwe kuri ecran',
+          noVideo: 'Kwimura inyuguti hamwe na videwo (videwo ntibonetse)'
         },
         interactiveTranslation: {
           label: 'Guhindura mu buryo bw\'ikoranabuhanga',

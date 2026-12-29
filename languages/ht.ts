@@ -467,7 +467,9 @@ export const ht: TranslationSchema = {
       titleCenter: 'Mòd: aktif Santre (klike sou  pral anwo anba)',
       titlePage: 'Mòd: aktif Top to Bottom (klike sou  ap santre)',
       center: 'sant',
-      page: 'paj'
+      page: 'paj',
+      titleScroll: 'Mòd: défilez tout sous-titres (klike pou aktyèl yon sèl nan mitan an)',
+      titleTopDown: 'Mòd: sous-titre aktyèl deplase de anwo a anba (klike sou pou woule tout sous-titres)'
     },
     sectionsView: 'View seksyon tradiksyon',
     blurWordTranslationDefault: 'Blur mo tradiksyon pa default',
@@ -1102,6 +1104,28 @@ export const ht: TranslationSchema = {
           off: 'San yo pa rwondi',
           word: 'Pou kòmansman mo a',
           segment: 'Pou kòmansman segman an'
+        },
+        originalCaption: {
+          label: 'Tradiksyon anlè mo (orijinal)',
+          hint: 'Montre yon ti tradiksyon pi wo a mo yo w ap aprann nan sous-titres orijinal la'
+        },
+        translationCaption: {
+          label: 'Tradiksyon pi wo pase mo (liy tradui)',
+          hint: 'Montre yon ti tradiksyon anlè mo w ap aprann yo nan liy tradui a',
+          enableFirst: 'Aktive opsyon sa a an premye:'
+        },
+        sizeMode: {
+          label: 'Mòd gwosè subtitle',
+          hint: 'Yon wotè fiks ak yon lis, oswa yon kantite egzak nan subtitles',
+          height: 'Fiks wotè (roulo tout sous-titres)',
+          center: 'Kantite subtitles: aktyèl yon sèl nan mitan',
+          page: 'Nimewo nan sous-titres: aktyèl yon sèl deplase soti nan tèt anba'
+        },
+        visibleCount: 'Kantite subtitles sou ekran',
+        pinVideo: {
+          attach: 'Deplase sous-titres ansanm ak videyo a',
+          detach: 'Kenbe sous-titres nan yon sèl kote sou ekran an',
+          noVideo: 'Deplase sous-titres ansanm ak videyo (videyo pa jwenn)'
         },
         interactiveTranslation: {
           label: 'Tradiksyon entèaktif',

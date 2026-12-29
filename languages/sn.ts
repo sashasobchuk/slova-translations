@@ -467,7 +467,9 @@ export const sn: TranslationSchema = {
       titleCenter: 'Mode: active Centered (click  will be top to bottom)',
       titlePage: 'Mode: Active Top to Bottom (click  will be centered)',
       center: 'pakati',
-      page: 'peji'
+      page: 'peji',
+      titleScroll: 'Mode: scroll all subtitles (click for current one in the middle)',
+      titleTopDown: 'Mode: subtitle yazvino inofamba kubva kumusoro kuenda pasi (tinya kuti upfuure ma subtitles ose)'
     },
     sectionsView: 'Shanduro zvikamu maonero',
     blurWordTranslationDefault: 'Blur shoko rokushandura default',
@@ -1102,6 +1104,28 @@ export const sn: TranslationSchema = {
           off: 'Pasina kudzokera shure',
           word: 'Pakutanga kweshoko racho',
           segment: 'Kusvikira pakutanga kwechikamu'
+        },
+        originalCaption: {
+          label: 'Shanduro iri pamusoro pemashoko (yepakutanga)',
+          hint: 'Ratidza shanduro duku pamusoro pemashoko aunodzidza mumashoko ekutanga'
+        },
+        translationCaption: {
+          label: 'Shanduro iri pamusoro pemashoko (mutsetse wakashandurwa)',
+          hint: 'Ratidza shanduro duku pamusoro pemashoko auri kudzidza mumutsetse wakashandurwa',
+          enableFirst: 'Bvumira iyi sarudzo kutanga:'
+        },
+        sizeMode: {
+          label: 'Subtitle size mode',
+          hint: 'Kureba kwakagadziriswa nerondedzero, kana nhamba chaiyo yemanyorerwo',
+          height: 'Fixed height (scroll all subtitles)',
+          center: 'Nhamba yema subtitles: yazvino iri pakati',
+          page: 'Nhamba yema subtitles: yazvino inofamba kubva kumusoro kuenda pasi'
+        },
+        visibleCount: 'Nhamba yema subtitles pachiratidziri',
+        pinVideo: {
+          attach: 'Kufambisa ma subtitles pamwe chete nevhidhiyo',
+          detach: 'Chengetedza zvinyorwa zvidiki munzvimbo imwechete pachiratidziri',
+          noVideo: 'Kufambisa zvinyorwa zvidiki pamwe chete nevhidhiyo (vhidhiyo haina kuwanikwa)'
         },
         interactiveTranslation: {
           label: 'Shanduro Inopindirana',

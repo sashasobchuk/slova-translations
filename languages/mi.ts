@@ -467,7 +467,9 @@ export const mi: TranslationSchema = {
       titleCenter: 'Aratau: Active Centered (pāwhiri  ka waiho i runga ki raro)',
       titlePage: 'Aratau: kaha Runga ki raro (paatohia te  hei pokapū)',
       center: 'pokapū',
-      page: 'whārangi'
+      page: 'whārangi',
+      titleScroll: 'Aratau: panuku i ngā hauraro katoa (pāwhiri mō te mea o nāianei i roto i te waenganui)',
+      titleTopDown: 'Aratau: nekehanga o nāianei hauraro i runga ki raro (pāwhiri ki te panuku i ngā hauraro katoa)'
     },
     sectionsView: 'Tirohanga wāhanga translation',
     blurWordTranslationDefault: 'Whakakape kupu translation i te taunoa',
@@ -1102,6 +1104,28 @@ export const mi: TranslationSchema = {
           off: 'Ki te kore e rewind',
           word: 'Ki te tīmatanga o te kupu',
           segment: 'Ki te tīmatanga o te wāhanga'
+        },
+        originalCaption: {
+          label: 'Te whakamāoritanga i runga ake i ngā kupu (tūturu)',
+          hint: 'Whakaatuhia he whakamaoritanga iti i runga ake i nga kupu e ako ana koe i roto i nga hauraro taketake'
+        },
+        translationCaption: {
+          label: 'Te whakamāoritanga i runga ake i ngā kupu (te rārangi kua whakamāoritia)',
+          hint: 'Whakaatuhia he whakamaoritanga iti i runga ake i nga kupu e akohia ana e koe i te rarangi kua whakamaoritia',
+          enableFirst: 'Whakahohe i tēnei kōwhiringa i te tuatahi:'
+        },
+        sizeMode: {
+          label: 'Aratau rahi hauraro',
+          hint: 'He teitei pūmau ki te rārangi, he tau tika o te hauraro ranei',
+          height: 'Te teitei pūmau (whakatere i ngā hauraro katoa)',
+          center: 'Te maha o ngā hauraro: kotahi o nāianei i te waenganui',
+          page: 'Te maha o ngā hauraro: neke te kotahi o nāianei i runga ki raro'
+        },
+        visibleCount: 'Te maha o ngā hauraro i runga i te mata',
+        pinVideo: {
+          attach: 'Neke hauraro tahi ki te ataata',
+          detach: 'Kia mau hauraro i roto i te wahi kotahi i runga i te mata',
+          noVideo: 'Neke hauraro me te ataata (kore kitea ataata)'
         },
         interactiveTranslation: {
           label: 'Whakamāoritanga pāhekoheko',

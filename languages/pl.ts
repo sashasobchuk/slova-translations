@@ -474,7 +474,9 @@ export const pl: TranslationSchema = {
       titleCenter: 'Tryb: aktywne na środku (kliknij — będzie z góry do dołu)',
       titlePage: 'Tryb: aktywne z góry do dołu (kliknij — będzie na środku)',
       center: 'środek',
-      page: 'strona'
+      page: 'strona',
+      titleScroll: 'Tryb: przewijanie wszystkich napisów (kliknij na bieżący w środku)',
+      titleTopDown: 'Tryb: bieżący napis przesuwa się z góry na dół (kliknij, aby przewinąć wszystkie napisy)'
     },
     sectionsView: 'Widok sekcji tłumaczenia',
     blurWordTranslationDefault: 'Rozmyj domyślnie tłumaczenie słowa',
@@ -1117,6 +1119,28 @@ export const pl: TranslationSchema = {
           off: 'Bez zwijania z powrotem',
           word: 'Na początek słowa',
           segment: 'Do początku segmentu'
+        },
+        originalCaption: {
+          label: 'Tłumaczenie powyżej słów (oryginał)',
+          hint: 'Pokaż małe tłumaczenie nad słowami, które uczysz się w oryginalnych napisów'
+        },
+        translationCaption: {
+          label: 'Tłumaczenie powyżej słów (tłumaczony wiersz)',
+          hint: 'Pokaż małe tłumaczenie nad słowami, które uczysz się w tłumaczonym wierszu',
+          enableFirst: 'Najpierw włącz tę opcję:'
+        },
+        sizeMode: {
+          label: 'Tryb wielkości napisu',
+          hint: 'Stała wysokość z listą lub dokładną liczbą napisów',
+          height: 'Stała wysokość (przewiń wszystkie napisy)',
+          center: 'Liczba napisów: aktualny w środku',
+          page: 'Liczba napisów: aktualny porusza się od góry do dołu'
+        },
+        visibleCount: 'Liczba napisów na ekranie',
+        pinVideo: {
+          attach: 'Przenieś napisy wraz z filmem',
+          detach: 'Utrzymuj napisy w jednym miejscu na ekranie',
+          noVideo: 'Przenieść napisy wraz z filmem (film nie został znaleziony)'
         },
         interactiveTranslation: {
           label: 'Tłumaczenie interaktywne',

@@ -470,7 +470,9 @@ export const ja: TranslationSchema = {
       titleCenter: 'モード：中央でアクティブ（クリックで上から下へ）',
       titlePage: 'モード：上から下へアクティブ（クリックで中央へ）',
       center: '中央',
-      page: 'ページ'
+      page: 'ページ',
+      titleScroll: 'モード: すべての字幕をスクロールします (中央の現在のものをクリックしてください)',
+      titleTopDown: 'モード: 現在の字幕を上から下に移動します (すべての字幕をスクロールするにはクリックします)'
     },
     sectionsView: '翻訳セクションの表示',
     blurWordTranslationDefault: '単語の翻訳をデフォルトでぼかす',
@@ -1114,6 +1116,28 @@ export const ja: TranslationSchema = {
           off: '巻き戻さない',
           word: 'この言葉の始まりに',
           segment: 'セグメントの開始まで'
+        },
+        originalCaption: {
+          label: '文字の上の翻訳 (オリジナル)',
+          hint: 'オリジナル字幕で学習している単語の上に小さな翻訳を表示します'
+        },
+        translationCaption: {
+          label: '文字の上の翻訳 (翻訳された行)',
+          hint: '翻訳 した 行 で 学ぶ 言葉 の 上 に 小さな 翻訳 を 示す',
+          enableFirst: 'まずこのオプションを有効にします.'
+        },
+        sizeMode: {
+          label: '字幕サイズモード',
+          hint: 'リスト,または字幕の正確な数の固定された高さ',
+          height: '固定された高さ (すべての字幕をスクロール)',
+          center: 'サブタイトルの数: 中央に1つ',
+          page: 'サブタイトルの数は,上から下に移動します'
+        },
+        visibleCount: 'スクリーン上の字幕数',
+        pinVideo: {
+          attach: '字幕を動画と共に移動します',
+          detach: '字幕をスクリーン上の1つの場所に保存する',
+          noVideo: '動画と一緒に字幕を移動する (動画が見つかりません)'
         },
         interactiveTranslation: {
           label: 'インタラクティブ翻訳',

@@ -467,7 +467,9 @@ export const ms: TranslationSchema = {
       titleCenter: 'Mod: aktif Di tengah (klik — akan jadi atas ke bawah)',
       titlePage: 'Mod: aktif Atas ke bawah (klik — akan jadi di tengah)',
       center: 'tengah',
-      page: 'halaman'
+      page: 'halaman',
+      titleScroll: 'Mod: scroll semua subtitle (klik untuk subtitle semasa di tengah)',
+      titleTopDown: 'Mod: subtitle semasa bergerak dari atas ke bawah (klik untuk menggulir semua subtitle)'
     },
     sectionsView: 'Paparan bahagian terjemahan',
     blurWordTranslationDefault: 'Kaburkan terjemahan perkataan secara lalai',
@@ -1102,6 +1104,28 @@ export const ms: TranslationSchema = {
           off: 'Tanpa penggulung semula',
           word: 'Ke permulaan perkataan',
           segment: 'Ke permulaan segmen'
+        },
+        originalCaption: {
+          label: 'Terjemahan di atas kata-kata (asli)',
+          hint: 'Tunjukkan terjemahan kecil di atas kata-kata yang anda sedang belajar dalam sarikata asal'
+        },
+        translationCaption: {
+          label: 'Terjemahan di atas perkataan (baris yang diterjemahkan)',
+          hint: 'Tunjukkan terjemahan kecil di atas perkataan yang anda pelajari dalam baris yang diterjemahkan',
+          enableFirst: 'Aktifkan pilihan ini terlebih dahulu:'
+        },
+        sizeMode: {
+          label: 'Mod saiz sarikata',
+          hint: 'Ketinggian tetap dengan senarai, atau jumlah tepat sarikata',
+          height: 'Ketinggian tetap (gulung semua sarikata)',
+          center: 'Bilangan sarikata: satu semasa di tengah',
+          page: 'Bilangan sarikata: satu semasa bergerak dari atas ke bawah'
+        },
+        visibleCount: 'Bilangan sarikata pada skrin',
+        pinVideo: {
+          attach: 'Pindahkan sarikata bersama dengan video',
+          detach: 'Simpan sarikata di satu tempat pada skrin',
+          noVideo: 'Pindahkan sarikata bersama-sama dengan video (video tidak ditemui)'
         },
         interactiveTranslation: {
           label: 'Terjemahan interaktif',

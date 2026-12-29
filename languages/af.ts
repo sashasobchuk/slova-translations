@@ -467,7 +467,9 @@ export const af: TranslationSchema = {
       titleCenter: 'Modus: aktief gesentreer (klik  sal van bo na onder wees)',
       titlePage: 'Modus: aktief van bo na onder (klik  sal gesentreer word)',
       center: 'middelpunt',
-      page: 'bladsy'
+      page: 'bladsy',
+      titleScroll: 'Modus: blaai al die onderskrifte (kliek vir die huidige een in die middel)',
+      titleTopDown: 'Modus: huidige onderskrif beweeg van bo na onder (klik om te blaai deur al die onderskrifte)'
     },
     sectionsView: 'Sien vertaling afdelings',
     blurWordTranslationDefault: 'Vervaag woord vertaling by verstek',
@@ -1102,6 +1104,28 @@ export const af: TranslationSchema = {
           off: 'Sonder om terug te draai',
           word: 'Aan die begin van die woord',
           segment: 'Tot aan die begin van die segment'
+        },
+        originalCaption: {
+          label: 'Vertaling bo woorde (oorspronklike)',
+          hint: 'Wys \'n klein vertaling bo die woorde wat jy leer in die oorspronklike onderskrifte'
+        },
+        translationCaption: {
+          label: 'Vertaling bo woorde (vertaalde reël)',
+          hint: 'Wys \' n klein vertaling bo die woorde wat jy leer in die vertaalde ry',
+          enableFirst: 'Aktiveer hierdie opsie eerste:'
+        },
+        sizeMode: {
+          label: 'Ondertitel grootte af',
+          hint: '\'N vaste hoogte met\' n lys, of \'n presiese aantal onderskrifte',
+          height: 'Vaste hoogte (blaai al die onderskrifte)',
+          center: 'Aantal onderskrifte: huidige een in die middel',
+          page: 'Aantal onderskrifte: huidige een beweeg van bo na onder'
+        },
+        visibleCount: 'Aantal onderskrifte op skerm',
+        pinVideo: {
+          attach: 'Beweeg onderskrifte saam met die video',
+          detach: 'Hou onderskrifte op een plek op die skerm',
+          noVideo: 'Beweeg onderskrifte saam met die video (video nie gevind nie)'
         },
         interactiveTranslation: {
           label: 'Interaktiewe vertaling',

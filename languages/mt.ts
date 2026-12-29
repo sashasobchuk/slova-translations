@@ -467,7 +467,9 @@ export const mt: TranslationSchema = {
       titleCenter: 'Mod: attiv Iċ-Ċentru (ikklikkja  se jkun fuq għal isfel)',
       titlePage: 'Mod: attiv minn fuq sa isfel (ikklikkja  se jkun fiċ- ċentru)',
       center: 'ċentru',
-      page: 'paġna'
+      page: 'paġna',
+      titleScroll: 'Mode: scroll sottotitli kollha (klikkja għal wieħed kurrenti fin-nofs)',
+      titleTopDown: 'Mod: sottotitolu kurrenti jiċċaqlaq minn fuq għal isfel (klikkja biex tiċċaqlaq is-sottotitli kollha)'
     },
     sectionsView: 'Ħarsa ta \' taqsimiet ta \' traduzzjoni',
     blurWordTranslationDefault: 'Traduzzjoni kelma blur default',
@@ -1102,6 +1104,28 @@ export const mt: TranslationSchema = {
           off: 'Mingħajr rebħa mill-ġdid',
           word: 'Għall-bidu tal-kelma',
           segment: 'Sa l-bidu tas-segment'
+        },
+        originalCaption: {
+          label: 'It-traduzzjoni fuq il-kliem (oriġinali)',
+          hint: 'Ara traduzzjoni żgħira fuq il-kliem li qed titgħallem fis-sottotitli oriġinali'
+        },
+        translationCaption: {
+          label: 'It-traduzzjoni fuq il-kliem (linja tradotta)',
+          hint: 'Uri traduzzjoni żgħira fuq il-kliem li qed titgħallem fil-linja tradotta',
+          enableFirst: 'Agħmel din l- għażla l- ewwel:'
+        },
+        sizeMode: {
+          label: 'Mod tad-daqs tas-sottotitolu',
+          hint: 'Għoli fiss b\'lista, jew numru eżatt ta \' sottotitli',
+          height: 'Għoli fiss (iskrowlja s-sottotitli kollha)',
+          center: 'In-numru ta \' sottotitli: wieħed attwali fin-nofs',
+          page: 'Numru ta \' sottotitli: wieħed kurrenti jiċċaqlaq minn fuq għal isfel'
+        },
+        visibleCount: 'In-numru ta \' sottotitli fuq l-iskrin',
+        pinVideo: {
+          attach: 'Iċċaqlaq sottotitli flimkien mal- vidjo',
+          detach: 'Żomm is-sottotitli f\'post wieħed fuq l-iskrin',
+          noVideo: 'Iċċaqlaq is-sottotitli flimkien mal-vidjo (vidjo ma jinstabx)'
         },
         interactiveTranslation: {
           label: 'Traduzzjoni interattiva',

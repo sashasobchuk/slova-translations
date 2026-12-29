@@ -467,7 +467,9 @@ export const hr: TranslationSchema = {
       titleCenter: 'Način: aktivni u sredini (klik — od vrha prema dnu)',
       titlePage: 'Način: aktivni od vrha prema dnu (klik — u sredini)',
       center: 'sredina',
-      page: 'stranica'
+      page: 'stranica',
+      titleScroll: 'Režim: pomaknite sve titlove (kliknite na trenutni u sredini)',
+      titleTopDown: 'Način: trenutni titl se kreće od vrha prema dnu (kliknite da pomaknete sve titlove)'
     },
     sectionsView: 'Prikaz odjeljaka prijevoda',
     blurWordTranslationDefault: 'Zadano zamuti prijevod riječi',
@@ -1102,6 +1104,28 @@ export const hr: TranslationSchema = {
           off: 'bez prevrtanja',
           word: 'Na početak riječi',
           segment: 'Do početka segmenta'
+        },
+        originalCaption: {
+          label: 'Prevod nad riječima (originalni)',
+          hint: 'Pokaži mali prijevod iznad riječi koje učite u originalnim titlovima'
+        },
+        translationCaption: {
+          label: 'Prevod iznad riječi (prevedena linija)',
+          hint: 'Pokaži mali prijevod iznad riječi koje učiš u prevedenoj liniji',
+          enableFirst: 'Prvo uključite ovu opciju:'
+        },
+        sizeMode: {
+          label: 'Režim veličine titlova',
+          hint: 'Fiksna visina s popisom, ili točan broj titlova',
+          height: 'Fiksna visina (pogledajte sve titlove)',
+          center: 'Broj podnaslova: trenutni u sredini',
+          page: 'Broj titlova: trenutni se kreće odozgo prema dolje'
+        },
+        visibleCount: 'Broj podnaslova na ekranu',
+        pinVideo: {
+          attach: 'Pomaknite titlove zajedno s videom',
+          detach: 'Držite titlove na jednom mjestu na ekranu',
+          noVideo: 'Pomaknite titlove zajedno s videom (video nije pronađen)'
         },
         interactiveTranslation: {
           label: 'Interaktivni prijevod',

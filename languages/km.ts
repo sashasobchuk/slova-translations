@@ -467,7 +467,9 @@ export const km: TranslationSchema = {
       titleCenter: 'Mode: active Centered (ចុច  នឹងមានពីលើទៅក្រោម)',
       titlePage: 'របៀប: សកម្ម ពីលើទៅក្រោម (ចុច  នឹងត្រូវដាក់នៅកណ្តាល)',
       center: 'កណ្តាល',
-      page: 'ទំព័រ'
+      page: 'ទំព័រ',
+      titleScroll: 'Mode: scroll all subtitles (click for current one in the middle) (ចុច សម្រាប់ អត្ថបទ បច្ចុប្បន្ន នៅ កណ្តាល)',
+      titleTopDown: 'របៀប: បច្ចុប្បន្ន Subtitle ផ្លាស់ប្តូរពីខាងលើទៅខាងក្រោម (ចុចដើម្បីរើ Subtitles ទាំងអស់)'
     },
     sectionsView: 'ការមើលផ្នែកបកប្រែ',
     blurWordTranslationDefault: 'ការបកប្រែពាក្យដោយ default',
@@ -1102,6 +1104,28 @@ export const km: TranslationSchema = {
           off: 'ដោយគ្មានការត្រលប់',
           word: 'ដល់ដើមនៃពាក្យ',
           segment: 'ដល់ការចាប់ផ្តើមនៃផ្នែក'
+        },
+        originalCaption: {
+          label: 'ការបកប្រែលើពាក្យ (ដើម)',
+          hint: 'បង្ហាញ ការបកប្រែ តូច មួយ នៅលើ ពាក្យ ដែល អ្នក កំពុង តែ រៀន នៅ ក្នុង អក្សរ ក្រោម ដើម'
+        },
+        translationCaption: {
+          label: 'ការបកប្រែលើពាក្យ (ជួរបកប្រែ)',
+          hint: 'បង្ហាញ ការ បក ប្រែ តូច មួយ នៅ លើ ពាក្យ ដែល អ្នក កំពុង តែ រៀន នៅ ក្នុង ខ្សែ ដែល បក ប្រែ',
+          enableFirst: 'បើកជម្រើសនេះជាមុន:'
+        },
+        sizeMode: {
+          label: 'របៀបទំហំ Subtitle',
+          hint: 'កម្ពស់ដែលកំណត់ជាមួយបញ្ជីឬចំនួនលំដាប់នៃអក្សរក្រោម',
+          height: 'កម្ពស់មិនប្រែប្រួល (ចុចលើ Subtitle ទាំងអស់)',
+          center: 'ចំនួន Subtitles: បច្ចុប្បន្នមួយនៅកណ្តាល',
+          page: 'ចំនួន Subtitles: បច្ចុប្បន្នមួយផ្លាស់ប្តូរពីខាងលើទៅខាងក្រោម'
+        },
+        visibleCount: 'ចំនួន Subtitle នៅលើអេក្រង់',
+        pinVideo: {
+          attach: 'ជម្លៀស Subtitles ជាមួយនឹងវីដេអូ',
+          detach: 'រក្សា Subtitles នៅកន្លែងតែមួយនៅលើអេក្រង់',
+          noVideo: 'ផ្ទេរ Subtitles ជាមួយនឹងវីដេអូ (វីដេអូមិនត្រូវបានរកឃើញ)'
         },
         interactiveTranslation: {
           label: 'ការបកប្រែទំនាក់ទំនង',

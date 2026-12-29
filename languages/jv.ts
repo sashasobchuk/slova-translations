@@ -467,7 +467,9 @@ export const jv: TranslationSchema = {
       titleCenter: 'Mode: aktif ing tengah (klik — bakal saka ndhuwur menyangisor)',
       titlePage: 'Mode: aktif saka ndhuwur menyangisor (klik — bakal ing tengah)',
       center: 'tengah',
-      page: 'kaca'
+      page: 'kaca',
+      titleScroll: 'Mode: nggulung kabeh subtitles (klik kanggo siji saiki ing tengah)',
+      titleTopDown: 'Mode: subtitle saiki obah saka ndhuwur menyang ngisor (klik kanggo nggulung kabeh subtitles)'
     },
     sectionsView: 'Tampilan bagean terjemahan',
     blurWordTranslationDefault: 'Blur terjemahan tembung kanthi gawan',
@@ -1109,6 +1111,28 @@ export const jv: TranslationSchema = {
           off: 'Tanpa mbalèni',
           word: 'Kanggo wiwitan tembung',
           segment: 'Kanggo wiwitan segmen'
+        },
+        originalCaption: {
+          label: 'Terjemahan ing ndhuwur tembung (asli)',
+          hint: 'Tampilake terjemahan cilik ing ndhuwur tembung sing lagi sinau ing subtitle asli'
+        },
+        translationCaption: {
+          label: 'Terjemahan ing ndhuwur tembung (baris sing diterjemahake)',
+          hint: 'Tampilake terjemahan cilik ing ndhuwur tembung sing sampeyan sinau ing baris sing diterjemahake',
+          enableFirst: 'Aktifake pilihan iki dhisik:'
+        },
+        sizeMode: {
+          label: 'Mode ukuran subtitle',
+          hint: 'A dhuwur tetep karo dhaptar, utawa nomer pas subtitles',
+          height: 'Dhuwur tetep (gulung kabeh subtitle)',
+          center: 'Jumlah subtitle: siji saiki ing tengah',
+          page: 'Jumlah subtitles: saiki siji gerakane saka ndhuwur mudhun'
+        },
+        visibleCount: 'Jumlah subtitle ing layar',
+        pinVideo: {
+          attach: 'Pindhah subtitles bebarengan karo video',
+          detach: 'Tansah subtitles ing panggonan siji ing layar',
+          noVideo: 'Pindhah subtitles bebarengan karo video (video ora ditemokaké)'
         },
         interactiveTranslation: {
           label: 'Terjemahan interaktif',

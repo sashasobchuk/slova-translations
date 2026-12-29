@@ -467,7 +467,9 @@ export const yue: TranslationSchema = {
       titleCenter: '模式:主動 中心 (點擊會從上到下)',
       titlePage: '模式:可動 從上到下 (點擊""會放在中間)',
       center: '中心',
-      page: '頁面'
+      page: '頁面',
+      titleScroll: '模式: 掃描所有字幕 (點選中間嘅字幕)',
+      titleTopDown: '模式:當前的字幕從上往下移動 (點擊可滑動所有字幕)'
     },
     sectionsView: '檢視翻譯部分',
     blurWordTranslationDefault: '預設為模糊字翻譯',
@@ -1102,6 +1104,28 @@ export const yue: TranslationSchema = {
           off: '唔包括回',
           word: '字嘅開始',
           segment: '到段落嘅開始'
+        },
+        originalCaption: {
+          label: '字上嘅翻譯 (原文)',
+          hint: '展示你在原始字幕上学到的单词上方的小翻译'
+        },
+        translationCaption: {
+          label: '文字上方嘅翻譯 (翻譯嘅行)',
+          hint: '喺你學緊嘅詞語上方顯示一個細嘅翻譯',
+          enableFirst: '請先啟動此選項:'
+        },
+        sizeMode: {
+          label: '字幕大小模式',
+          hint: '一個固定嘅高度,同埋一張清單,或者精確嘅字幕數量',
+          height: '固定的高度 (滚动所有字幕)',
+          center: '字幕数: 中间的字幕',
+          page: '字幕的数量:当前一个从上到下移动'
+        },
+        visibleCount: '屏幕上字幕的數量',
+        pinVideo: {
+          attach: '將字幕同影片一起移動',
+          detach: '請將字幕放在屏幕上嘅一個位置',
+          noVideo: '將字幕同影片一起移動 (未找到影片)'
         },
         interactiveTranslation: {
           label: '互動翻譯',

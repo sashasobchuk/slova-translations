@@ -467,7 +467,9 @@ export const yo: TranslationSchema = {
       titleCenter: 'Aaye: ti o ṣiṣẹ ni middle (tẹ — yoo jẹ lati oke si isalẹ)',
       titlePage: 'Aaye: ti o ṣiṣẹ lati oke si isalẹ (tẹ — yoo jẹ ni middle)',
       center: 'middle',
-      page: 'oju ewe'
+      page: 'oju ewe',
+      titleScroll: 'mode: scroll gbogbo awọn atunkọ (tẹ fun lọwọlọwọ ọkan ni aarin)',
+      titleTopDown: 'Ọ̀nà: Àdàkọ ìsọ̀rí ń lọ láti òkè sí ìsàlẹ̀ (tẹ láti lọ sí gbogbo àwọn ìsọ̀rí)'
     },
     sectionsView: 'Wiwo awọn apakan itumọ',
     blurWordTranslationDefault: 'Fa itumọ ọrọ loju fun aiyipada',
@@ -1109,6 +1111,28 @@ export const yo: TranslationSchema = {
           off: 'Láìsí àtúnyẹ̀wò',
           word: 'Ní ìbẹ̀rẹ̀ ọ̀rọ̀ náà',
           segment: 'Sí ìbẹ̀rẹ̀ ìpínlẹ̀ náà'
+        },
+        originalCaption: {
+          label: 'Ìtumọ̀ tó wà lókè àwọn ọ̀rọ̀ (ìpilẹ̀ṣẹ̀)',
+          hint: 'Ṣafihan itumọ kekere loke awọn ọrọ ti o n kọ ni awọn atunkọ atilẹba'
+        },
+        translationCaption: {
+          label: 'Ìtumọ̀ lórí ọ̀rọ̀ (ìlà tí a túmọ̀)',
+          hint: 'Fi ìtumọ̀ kékeré hàn lókè àwọn ọ̀rọ̀ tó ò ń kọ́ nínú ìlà tí a túmọ̀',
+          enableFirst: 'Ṣiṣẹ aṣayan yii ni akọkọ:'
+        },
+        sizeMode: {
+          label: 'Ọna iwọn atunkọ',
+          hint: 'Iwọn ti o wa titi pẹlu akojọ kan, tabi nọmba gangan ti awọn atunkọ',
+          height: 'Iwọn giga ti o wa titi (tẹ gbogbo awọn atunkọ lọ)',
+          center: 'Nọmba awọn atunkọ: ọkan lọwọlọwọ ni aarin',
+          page: 'Nọmba awọn atunkọ: ọkan lọwọlọwọ n gbe lati oke si isalẹ'
+        },
+        visibleCount: 'Nọmba awọn atunkọ lori iboju',
+        pinVideo: {
+          attach: 'Gbe awọn atunkọ papọ pẹlu fidio',
+          detach: 'Pa awọn atunkọ ni ibi kan loju iboju',
+          noVideo: 'Gbe awọn atunkọ papọ pẹlu fidio (awọn fidio ko ri)'
         },
         interactiveTranslation: {
           label: 'Ìtumọ̀ Oníṣe',

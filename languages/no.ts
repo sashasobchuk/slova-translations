@@ -467,7 +467,9 @@ export const no: TranslationSchema = {
       titleCenter: 'Modus: aktiv i midten (klikk — vil være fra topp til bunn)',
       titlePage: 'Modus: aktiv fra topp til bunn (klikk — vil være i midten)',
       center: 'sentrert',
-      page: 'side'
+      page: 'side',
+      titleScroll: 'Modus: ruller alle undertekster (klikk for nåværende en i midten)',
+      titleTopDown: 'Modus: nåværende undertekst flytter fra topp til bunn (klikk for å bla gjennom alle undertekster)'
     },
     sectionsView: 'Visning av oversettelseseksjoner',
     blurWordTranslationDefault: 'Slør ordoversettelse som standard',
@@ -1108,6 +1110,28 @@ export const no: TranslationSchema = {
           off: 'Uten tilbakekobling',
           word: 'Til begynnelsen av ordet',
           segment: 'Til starten av segmentet'
+        },
+        originalCaption: {
+          label: 'Oversettelse over ord (original)',
+          hint: 'Vis en liten oversettelse over ordene du lærer i de opprinnelige undertekstene'
+        },
+        translationCaption: {
+          label: 'Oversettelse over ord (oversatt linje)',
+          hint: 'Vis en liten oversettelse over ordene du lærer i den oversatte linjen',
+          enableFirst: 'Aktivere dette alternativet først:'
+        },
+        sizeMode: {
+          label: 'Undertekststørrelsesmodus',
+          hint: 'En fast høyde med en liste, eller et nøyaktig antall undertekster',
+          height: 'Fast høyde (scroll alle undertekster)',
+          center: 'Antall undertekster: nåværende en i midten',
+          page: 'Antall undertekster: nåværende flytter fra topp til bunn'
+        },
+        visibleCount: 'Antall undertekster på skjermen',
+        pinVideo: {
+          attach: 'Flytt undertekster sammen med videoen',
+          detach: 'Hold undertekster på ett sted på skjermen',
+          noVideo: 'Flytt undertekster sammen med videoen (video ikke funnet)'
         },
         interactiveTranslation: {
           label: 'Interaktiv oversettelse',

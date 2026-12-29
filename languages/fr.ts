@@ -473,7 +473,9 @@ export const fr: TranslationSchema = {
       titleCenter: 'Mode : actif au centre (cliquez — sera de haut en bas)',
       titlePage: 'Mode : actif de haut en bas (cliquez — sera au centre)',
       center: 'centre',
-      page: 'page'
+      page: 'page',
+      titleScroll: 'Mode: faire défiler tous les sous-titres (cliquez pour le dernier au milieu)',
+      titleTopDown: 'Mode: le sous-titre actuel se déplace de haut en bas (cliquez pour faire défiler tous les sous-titres)'
     },
     sectionsView: 'Affichage des sections de traduction',
     blurWordTranslationDefault: 'Flouter la traduction du mot par défaut',
@@ -1115,6 +1117,28 @@ export const fr: TranslationSchema = {
           off: 'sans remontage',
           word: 'Au début du mot',
           segment: 'Au début du segment'
+        },
+        originalCaption: {
+          label: 'Traduction à l\'extérieur des mots (original)',
+          hint: 'Afficher une petite traduction au-dessus des mots que vous apprenez dans les sous-titres originaux'
+        },
+        translationCaption: {
+          label: 'Traduction au-dessus des mots (ligne traduite)',
+          hint: 'Afficher une petite traduction au-dessus des mots que vous apprenez dans la ligne traduite',
+          enableFirst: 'Activez d\' abord cette option:'
+        },
+        sizeMode: {
+          label: 'Mode de taille des sous-titres',
+          hint: 'Une hauteur fixe avec une liste, ou un nombre exact de sous-titres',
+          height: 'Hauteur fixe (roule tous les sous-titres)',
+          center: 'Nombre de sous-titres: l\'actuel au milieu',
+          page: 'Nombre de sous-titres: celui actuel se déplace de haut en bas'
+        },
+        visibleCount: 'Nombre de sous-titres à l\'écran',
+        pinVideo: {
+          attach: 'Déplacer les sous-titres avec la vidéo',
+          detach: 'Garder les sous-titres au même endroit sur l\'écran',
+          noVideo: 'Déplacer les sous-titres avec la vidéo (vidéo non trouvée)'
         },
         interactiveTranslation: {
           label: 'Traduction interactive',

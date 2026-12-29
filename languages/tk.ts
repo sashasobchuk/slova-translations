@@ -467,7 +467,9 @@ export const tk: TranslationSchema = {
       titleCenter: 'Durum: aktiw Merkezi (klik  ýokardan aşak bolar)',
       titlePage: 'Mode: aktiv Üstden aşak (klik  merkezlener)',
       center: 'merkezi',
-      page: 'sahypa'
+      page: 'sahypa',
+      titleScroll: 'Mode: ähli sözleriň aşagyny çapla (häzirki sözleriň ortasynda kilik et)',
+      titleTopDown: 'Durum: Häzirki sözlem ýokardan aşak gidýär (köp sözlemleri açmak üçin klik et)'
     },
     sectionsView: 'Çalyş bölümlerini görkez',
     blurWordTranslationDefault: 'Sözleri öň bellenen terjime et',
@@ -1102,6 +1104,28 @@ export const tk: TranslationSchema = {
           off: 'yzynda yzynda yzynda',
           word: 'Sözüň başynda',
           segment: 'Segmentiň başyna çenli'
+        },
+        originalCaption: {
+          label: 'Sözleriň üstündäki terjime (aslynda)',
+          hint: 'Başga sözleriň ýokarsynda kiçi terjime görkeziň'
+        },
+        translationCaption: {
+          label: 'Sözleriň üstündäki terjime (terjime edilen hat)',
+          hint: 'Täzeden öwrenilýän sözleriň ýokarsynda kiçi terjime görkeziň',
+          enableFirst: '&amp; quot; % s &amp; quot; faýly aç'
+        },
+        sizeMode: {
+          label: 'Sözbaşy ululyk modi',
+          hint: 'Saýlanan sözlemiň uzynlygy, ýa-da nusgalyk sözleriň takyk sany',
+          height: 'Düzenli beýiklik (bütün alty metinleri çaşyr)',
+          center: 'Sözlemleriň sany: şu wagtky biri ortadadadyr',
+          page: 'Sözlemleriň sany: häzirki sözlem ýokardan aşak gidýär'
+        },
+        visibleCount: 'Ekranda subtitrleriň sany',
+        pinVideo: {
+          attach: 'Sözbaşyny görmäne göçir',
+          detach: 'Subtitleleri bir ýerde ekranda sakla',
+          noVideo: 'Subtitleleri görüm bilen bilelikde göçir (görüm tapylmady)'
         },
         interactiveTranslation: {
           label: 'Interaktiv terjime',

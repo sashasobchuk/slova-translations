@@ -467,7 +467,9 @@ export const ny: TranslationSchema = {
       titleCenter: 'Mode: yogwira Centered (dinani  adzakhala pamwamba mpaka pansi)',
       titlePage: 'Mode: yogwira Top kuti Bottom (dinani  adzakhala pakati)',
       center: 'pakati',
-      page: 'tsamba'
+      page: 'tsamba',
+      titleScroll: 'Mode: mpukutu onse omasulira (dinani panopa mmodzi pakati)',
+      titleTopDown: 'Mode: panopa omasulira chimachititsanso kuchokera pamwamba mpaka pansi (dinani kuti mpukutu onse omasulira)'
     },
     sectionsView: 'Kumasulira zigawo view',
     blurWordTranslationDefault: 'Kusokoneza mawu kumasulira ndi kusakhulupirika',
@@ -1102,6 +1104,28 @@ export const ny: TranslationSchema = {
           off: 'Popanda kumangidwanso',
           word: 'Kumayambiriro kwa mawu',
           segment: 'Kumayambiriro kwa gawo'
+        },
+        originalCaption: {
+          label: 'Kutembenuzidwa pamwamba pa mawu (koyambirira)',
+          hint: 'Onetsani kumasulira kakang\'ono pamwamba pa mawu amene mukuphunzira m\'mawu omasulira oyambirira'
+        },
+        translationCaption: {
+          label: 'Kumasulira pamwamba pa mawu (mzere womasuliridwa)',
+          hint: 'Sonyezani matembenuzidwe aang\'ono pamwamba pa mawu amene mukuphunzira mu mzere wotembenuzidwa',
+          enableFirst: 'Yambitsani chisankho ichi choyamba:'
+        },
+        sizeMode: {
+          label: 'Kukula kwa mawu am\'munsi',
+          hint: 'Kutalika kosasintha ndi mndandanda, kapena chiŵerengero chenicheni cha mawu amtsinde',
+          height: 'Kukhazikika kutalika (kuyenda onse omasulira)',
+          center: 'Chiwerengero cha omasulira: panopa mmodzi pakati',
+          page: 'Chiwerengero cha omasulira: panopa mmodzi chimachoka pamwamba mpaka pansi'
+        },
+        visibleCount: 'Chiwerengero cha mawu omasuliridwa pazenera',
+        pinVideo: {
+          attach: 'Kusuntha omasulira pamodzi ndi kanema',
+          detach: 'Sungani mawu am\'munsi pamalo amodzi pazenera',
+          noVideo: 'Kusamutsa omasulira pamodzi ndi kanema (kanema sanapezeke)'
         },
         interactiveTranslation: {
           label: 'Kutembenuza kophatikizana',

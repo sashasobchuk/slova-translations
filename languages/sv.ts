@@ -467,7 +467,9 @@ export const sv: TranslationSchema = {
       titleCenter: 'Läge: aktivt i mitten (klicka — blir uppifrån och ned)',
       titlePage: 'Läge: aktivt uppifrån och ned (klicka — blir i mitten)',
       center: 'center',
-      page: 'sida'
+      page: 'sida',
+      titleScroll: 'Läge: rulla alla undertexter (klicka för den aktuella i mitten)',
+      titleTopDown: 'Mode: nuvarande undertexter flyttar från topp till botten (klicka för att bläddra alla undertexter)'
     },
     sectionsView: 'Visning av översättningssektioner',
     blurWordTranslationDefault: 'Sudda ut ordöversättning som standard',
@@ -1109,6 +1111,28 @@ export const sv: TranslationSchema = {
           off: 'Utan omrullning',
           word: 'Till början av ordet',
           segment: 'Till segmentets början'
+        },
+        originalCaption: {
+          label: 'Översättning ovanför ord (original)',
+          hint: 'Visa en liten översättning ovanför de ord du lär dig i de ursprungliga undertexterna'
+        },
+        translationCaption: {
+          label: 'Översättning ovanför ord (översatt rad)',
+          hint: 'Visa en liten översättning ovanför de ord du lär dig i den översatta raden',
+          enableFirst: 'Aktivera det här alternativet först:'
+        },
+        sizeMode: {
+          label: 'Undertexters storleksläge',
+          hint: 'En fast höjd med en lista, eller ett exakt antal undertexter',
+          height: 'Fasta höjd (scrolla alla undertexter)',
+          center: 'Antal undertexter: den aktuella i mitten',
+          page: 'Antal undertexter: den nuvarande flyttar från topp till botten'
+        },
+        visibleCount: 'Antal undertexter på skärmen',
+        pinVideo: {
+          attach: 'Flytta undertexter tillsammans med videon',
+          detach: 'Håll undertexterna på en plats på skärmen',
+          noVideo: 'Flytta undertexter tillsammans med videon (video hittades inte)'
         },
         interactiveTranslation: {
           label: 'Interaktiv översättning',

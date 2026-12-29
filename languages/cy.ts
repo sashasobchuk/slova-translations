@@ -467,7 +467,9 @@ export const cy: TranslationSchema = {
       titleCenter: 'Modd: gweithredol Canolbwyntio (cliciwch  bydd i fyny i lawr)',
       titlePage: 'Modd: yn weithredol O\'r Goru i\'r Isod (cliciwch  i ganol)',
       center: 'canolfan',
-      page: 'tudalen'
+      page: 'tudalen',
+      titleScroll: 'Modd: scroll yr holl isdeitlau (cliciwch ar gyfer yr un presennol yn y canol)',
+      titleTopDown: 'Ffordd: symudir is-deitl presennol o\'r uchod i\'r gwaelod (cliciwch i droi\'r holl is-deitlau)'
     },
     sectionsView: 'Edrych ar adrannau cyfieithu',
     blurWordTranslationDefault: 'cyfieithu geiriau Blur gan ddiofyn',
@@ -1102,6 +1104,28 @@ export const cy: TranslationSchema = {
           off: 'Heb ei droi\'n ôl',
           word: 'I ddechrau\'r gair',
           segment: 'I ddechrau\'r segment'
+        },
+        originalCaption: {
+          label: 'Cyfieithiad dros eiriau (gwreiddiol)',
+          hint: 'Dangos cyfieithiad bach uwchben y geiriau rydych yn eu dysgu yn y isdeitlau gwreiddiol'
+        },
+        translationCaption: {
+          label: 'Cyfieithu uwchben geiriau (linell wedi\'i gyfieithu)',
+          hint: 'Dangos cyfieithiad bach uwchben y geiriau rydych yn eu dysgu yn y llinell gyfieithu',
+          enableFirst: 'Caniatewch yr opsiwn hwn yn gyntaf:'
+        },
+        sizeMode: {
+          label: 'Modd maint is-deitl',
+          hint: 'Uchder sefydlog gyda rhestr, neu nifer union o isdeitlau',
+          height: 'Uchder sefydlog (scrollwch yr holl isdeitlau)',
+          center: 'Rhif o isdeitlau: yr un presennol yn y canol',
+          page: 'Rhif o isdeitlau: mae\'r un presennol yn symud o\'r brig i\'r gwaelod'
+        },
+        visibleCount: 'Rhif o isdeitlau ar y sgrin',
+        pinVideo: {
+          attach: 'Symud isdeitlau ynghyd â\'r fideo',
+          detach: 'Cadwch isdeitlau mewn un lle ar y sgrin',
+          noVideo: 'Symud is-deitlau ynghyd â\'r fideo (fideo ddim yn cael ei ddod o hyd)'
         },
         interactiveTranslation: {
           label: 'Cyfieithu rhyngweithiol',

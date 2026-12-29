@@ -472,7 +472,9 @@ export const es: TranslationSchema = {
       titleCenter: 'Modo: activo en el centro (haz clic — será de arriba a abajo)',
       titlePage: 'Modo: activo de arriba a abajo (haz clic — será en el centro)',
       center: 'centro',
-      page: 'página'
+      page: 'página',
+      titleScroll: 'Modo: desplazar todos los subtítulos (hacer clic para el actual en el medio)',
+      titleTopDown: 'Modo: el subtítulo actual se mueve de arriba a abajo (haga clic para desplazarse por todos los subtítulos)'
     },
     sectionsView: 'Vista de secciones de traducción',
     blurWordTranslationDefault: 'Difuminar la traducción de la palabra por defecto',
@@ -1114,6 +1116,28 @@ export const es: TranslationSchema = {
           off: 'Sin rebobinar',
           word: 'Al comienzo de la palabra',
           segment: 'Al comienzo del segmento'
+        },
+        originalCaption: {
+          label: 'Traducción por encima de las palabras (original)',
+          hint: 'Mostrar una pequeña traducción por encima de las palabras que está aprendiendo en los subtítulos originales'
+        },
+        translationCaption: {
+          label: 'Traducción por encima de las palabras (línea traducida)',
+          hint: 'Mostrar una pequeña traducción por encima de las palabras que está aprendiendo en la línea traducida',
+          enableFirst: 'Habilitar esta opción primero:'
+        },
+        sizeMode: {
+          label: 'Modo tamaño de subtítulos',
+          hint: 'Una altura fija con una lista, o un número exacto de subtítulos',
+          height: 'Altura fija (desplácese todos los subtítulos)',
+          center: 'Número de subtítulos: el actual en el medio',
+          page: 'Número de subtítulos: el actual se mueve de arriba a abajo'
+        },
+        visibleCount: 'Número de subtítulos en pantalla',
+        pinVideo: {
+          attach: 'Mueve los subtítulos junto con el video',
+          detach: 'Mantener los subtítulos en un lugar en la pantalla',
+          noVideo: 'Mueve los subtítulos junto con el vídeo (no se encuentra vídeo)'
         },
         interactiveTranslation: {
           label: 'Traducción interactiva',

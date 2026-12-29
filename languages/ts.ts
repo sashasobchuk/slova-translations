@@ -467,7 +467,9 @@ export const ts: TranslationSchema = {
       titleCenter: 'Mode: active Centered (kopa  ku ta va ehenhla ku ya ehansi)',
       titlePage: 'Xiyimo: xa tirha Ku suka ehenhla ku ya ehansi (tlika  yi ta va exikarhi)',
       center: 'xikarhi',
-      page: 'tluka'
+      page: 'tluka',
+      titleScroll: 'Mode: skrolela eka ti-subtitles hinkwato (kopa eka leyi nga kona exikarhi)',
+      titleTopDown: 'Maendlelo: Xitsonga xa sweswi xi suka ehenhla xi ya ehansi (kopa leswaku u skrolela switsonga hinkwaswo)'
     },
     sectionsView: 'Ku vona swiyenge swa vuhundzuluxeri',
     blurWordTranslationDefault: 'Vuhundzuluxeri bya rito leri nga vonakiki hi ku landzeleriwa',
@@ -1102,6 +1104,28 @@ export const ts: TranslationSchema = {
           off: 'Handle ko tlherisela endzhaku',
           word: 'Eku sunguleni ka rito',
           segment: 'Ku ya eku sunguleni ka xiyenge'
+        },
+        originalCaption: {
+          label: 'Vuhundzuluxeri bya le henhla ka marito (yo sungula)',
+          hint: 'Kombisa vuhundzuluxeri lebyintsongo ehenhla ka marito lawa u ma dyondzaka eka swihlokwana swo sungula'
+        },
+        translationCaption: {
+          label: 'Vuhundzuluxeri ehenhla ka marito (ntila lowu hundzuluxeriweke)',
+          hint: 'Kombisa vuhundzuluxeri lebyitsongo ehenhla ka marito lawa u ma dyondzaka eka ntila lowu hundzuluxeriweke',
+          enableFirst: 'Kombisa nhlawulo lowu ku sungula:'
+        },
+        sizeMode: {
+          label: 'Endlelo ra mpimo wa tinhlamuselo ta le hansi',
+          hint: 'Mpimo lowu vekiweke lowu nga ni nxaxamelo, kumbe nhlayo leyi kongomeke ya swihlokwana',
+          height: 'Ku tlakuka loku nga hundzukiki (pfula tinhlamuselo hinkwato)',
+          center: 'Nhlayo ya tinhlamuselo ta le hansi: leyi nga le xikarhi',
+          page: 'Nhlayo ya tinhlamuselo: leyi nga kona sweswi yi suka ehenhla yi ya ehansi'
+        },
+        visibleCount: 'Nhlayo ya tinhlamuselo ta le hansi leti kombisiweke',
+        pinVideo: {
+          attach: 'Hundzuluxa tinhlamuselo ta le hansi eka vhidiyo',
+          detach: 'Hlayisa tinhlamuselo ta le hansi endhawini yin\'we eka xikrini',
+          noVideo: 'Hundzuluxa tinhlamuselo ta le hansi kun\'we ni vhidiyo (vhidiyo a yi kumeki)'
         },
         interactiveTranslation: {
           label: 'Vuhundzuluxeri lebyi pfumelelanaka ni swiyimo',

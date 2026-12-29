@@ -467,7 +467,9 @@ export const fi: TranslationSchema = {
       titleCenter: 'Tila: aktiivinen keskellä (klikkaa — ylhäältä alas)',
       titlePage: 'Tila: aktiivinen ylhäältä alas (klikkaa — keskitetty)',
       center: 'keskellä',
-      page: 'sivu'
+      page: 'sivu',
+      titleScroll: 'Reitti: käännä kaikki tekstitykset (valitse nykyinen keskellä)',
+      titleTopDown: 'Reitti: nykyinen tekstityyppi siirtyy ylhäältä alaspäin (painikkeella kaikki tekstityypit)'
     },
     sectionsView: 'Käännösosioiden näkymä',
     blurWordTranslationDefault: 'Sumenna sanan käännös oletuksena',
@@ -1102,6 +1104,28 @@ export const fi: TranslationSchema = {
           off: 'muut kuin nimikkeen 851 tuotteet',
           word: 'Sanan alkuun',
           segment: 'Segmentin alkuun'
+        },
+        originalCaption: {
+          label: 'Sanan yläpuolella oleva käännös (alkuperäinen)',
+          hint: 'Näytä pieni käännös yläpuolella sanoja olet oppinut alkuperäisessä tekstitykset'
+        },
+        translationCaption: {
+          label: 'Käännös sanojen yläpuolella (käännetty rivi)',
+          hint: 'Osoita pieni käännös oppimiesi sanojen yläpuolella käännetyllä rivillä',
+          enableFirst: 'Käynnistä tämä vaihtoehto ensin:'
+        },
+        sizeMode: {
+          label: 'Tekstityskokotila',
+          hint: 'Kiinteä korkeus listalla tai täsmällinen määrän tekstitykset',
+          height: 'Kiinteä korkeus (rullauta kaikki tekstitykset)',
+          center: 'Allekirjoitusten lukumäärä:',
+          page: 'Tekstitysnumero: nykyinen siirtyy ylhäältä alas'
+        },
+        visibleCount: 'Allekirjoitusten lukumäärä näytöllä',
+        pinVideo: {
+          attach: 'Siirrä tekstitykset videon mukana',
+          detach: 'Pidä tekstitykset samassa paikassa näytöllä',
+          noVideo: 'Siirrä tekstitykset videon kanssa (videota ei löydy)'
         },
         interactiveTranslation: {
           label: 'Interaktiivinen käännös',

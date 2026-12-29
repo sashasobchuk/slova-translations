@@ -467,7 +467,9 @@ export const et: TranslationSchema = {
       titleCenter: 'Režiim: aktiivne keskel (klõpsa — ülalt alla)',
       titlePage: 'Režiim: aktiivne ülalt alla (klõpsa — keskel)',
       center: 'keskel',
-      page: 'lehekülg'
+      page: 'lehekülg',
+      titleScroll: 'Režiim: siruta kõik subtiitrid (kliikige praeguse keskel)',
+      titleTopDown: 'Režiim: praegune pealkiri liigub ülevalt allapoole (kliikige, et vaadata kõiki pealkirju)'
     },
     sectionsView: 'Tõlkejaotiste vaade',
     blurWordTranslationDefault: 'Hägusta sõna tõlge vaikimisi',
@@ -1102,6 +1104,28 @@ export const et: TranslationSchema = {
           off: 'ilma tagasivooluta',
           word: 'Sõna algusele',
           segment: 'Segmenti alguseni'
+        },
+        originalCaption: {
+          label: 'Sõnade ülaltoodud tõlge (originaal)',
+          hint: 'Näita väike tõlge üle sõnu, mida õpid originaal allkirja'
+        },
+        translationCaption: {
+          label: 'Sõnade ülemine tõlge (tõlgitud rida)',
+          hint: 'Näita väike tõlge üle sõnade, mida õpid tõlgitud rea',
+          enableFirst: 'Pane see valik kõigepealt sisse:'
+        },
+        sizeMode: {
+          label: 'Allkirjade suuruse režiim',
+          hint: 'Fikseeritud kõrgus koos nimekirjaga või täpne number subtiitreid',
+          height: 'Fikseeritud kõrgus (liiguta kõik allkirjad)',
+          center: 'Allkirjade arv: praegune keskel',
+          page: 'Allkirjade arv: praegune liigub ülevalt allapoole'
+        },
+        visibleCount: 'Ekraanil olevate subtiitrite arv',
+        pinVideo: {
+          attach: 'Liiguta subtiitreid koos videoga',
+          detach: 'Hoia subtiitrid ühes kohas ekraanil',
+          noVideo: 'Liiguta subtiitrid koos videoga (video ei leidu)'
         },
         interactiveTranslation: {
           label: 'Interaktiivne tõlge',

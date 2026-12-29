@@ -467,7 +467,9 @@ export const ig: TranslationSchema = {
       titleCenter: 'Ọnọdụ: nọ n\'ọrụ n\'etiti (pịa  ga-adị n\'elu ruo ala)',
       titlePage: 'Ọnọdụ: nọ n\'ọrụ site n\'elu ruo na ala (pịa  ga-adị n\'etiti)',
       center: 'etiti',
-      page: 'peeji'
+      page: 'peeji',
+      titleScroll: 'Ọnọdụ: pịgharịa na ndepụta okwu niile (pịa maka nke dị ugbu a n\'etiti)',
+      titleTopDown: 'Ọnọdụ: ndepụta okwu dị ugbu a na-aga site n\'elu ruo na ala (pịa ka ịpịgharịa ndepụta okwu niile)'
     },
     sectionsView: 'Nkọwapụta ngalaba ntụgharị',
     blurWordTranslationDefault: 'Ntughari okwu na ndabara',
@@ -1102,6 +1104,28 @@ export const ig: TranslationSchema = {
           off: 'Enweghị rewinding',
           word: 'Na mmalite nke okwu',
           segment: 'Ruo mmalite nke akụkụ ahụ'
+        },
+        originalCaption: {
+          label: 'Nsụgharị n\'elu okwu (mbụ)',
+          hint: 'Gosi obere nsụgharị n\'elu okwu ị na-amụta na ndepụta okwu mbụ'
+        },
+        translationCaption: {
+          label: 'Nsụgharị n\'elu okwu (ahịrị a sụgharịrị)',
+          hint: 'Gosi obere nsụgharị n\'elu okwu ị na-amụta n\'ahịrị a sụgharịrị',
+          enableFirst: 'Kwado nhọrọ a na mbụ:'
+        },
+        sizeMode: {
+          label: 'Ọnọdụ nha ndepụta okwu',
+          hint: 'A ofu elu na ndepụta, ma ọ bụ kpọmkwem ọnụ ọgụgụ nke ndepụta okwu',
+          height: 'Ntọala dị elu (na-agagharị na ndepụta okwu niile)',
+          center: 'Ọnụ ọgụgụ nke ndepụta okwu: nke dị ugbu a n\'etiti',
+          page: 'Ọnụ ọgụgụ nke ndepụta okwu: nke dị ugbu a na-aga site n\'elu ruo na ala'
+        },
+        visibleCount: 'Ọnụ ọgụgụ nke ndepụta okwu na ihuenyo',
+        pinVideo: {
+          attach: 'Bugharịa ndepụta okwu tinyere vidiyo',
+          detach: 'Debe ndepụta okwu n\'otu ebe na ihuenyo',
+          noVideo: 'Bugharịa ndepụta okwu tinyere vidiyo (vidiyo ahụghị)'
         },
         interactiveTranslation: {
           label: 'Ntụgharị asụsụ mmekọrịta',

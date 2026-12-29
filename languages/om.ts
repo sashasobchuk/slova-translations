@@ -467,7 +467,9 @@ export const om: TranslationSchema = {
       titleCenter: 'Mode: active Centered (click  will be top to bottom)',
       titlePage: 'Mode: active Top to Bottom (click  will be centered)',
       center: 'giddu galeessa',
-      page: 'fuula'
+      page: 'fuula',
+      titleScroll: 'Moode: subtitles hunda cuqaasi (kan amma jiru gidduutti cuqaasi)',
+      titleTopDown: 'Moodeelii: mata dureen amma jiru ol ka\'ee gara gadiitti socho\'a (mata dureewwan hunda sochoosuuf cuqaasi)'
     },
     sectionsView: 'Kutaalee hiikkaa ilaaluu',
     blurWordTranslationDefault: 'Hiikkaa jechoota hin mul\'anne',
@@ -1102,6 +1104,28 @@ export const om: TranslationSchema = {
           off: 'Hin deebisu',
           word: 'Jalqaba jechaa',
           segment: 'Gara jalqaba kutaa kanaa'
+        },
+        originalCaption: {
+          label: 'Hiika jechoota ol ka\'an (orijiinaal)',
+          hint: 'Hiikkaan xiqqaa jechoota ati barataa jirtu olii mata duree jalqabaa keessatti agarsiisi'
+        },
+        translationCaption: {
+          label: 'Hiikkaa jechoota olii (sagalee hiikame)',
+          hint: 'Jechoota ati barachaa jirtu irra hiikkaa xiqqoo agarsiisi',
+          enableFirst: 'Dura filannoo kana hojjachiisi:'
+        },
+        sizeMode: {
+          label: 'Meeshaa guddina qubee',
+          hint: 'Sadarkaa dhaabbataa tarreefama qabu ykn lakkoofsa teessoo teessoo sirrii qabu',
+          height: 'Fixed height (scroll all subtitles)',
+          center: 'Lakkoofsa qubee: isa amma gidduutti jiru',
+          page: 'Lakkoofsa qubee: isa amma jiru irraa gara gadiitti socho\'a'
+        },
+        visibleCount: 'Lakkoofsa subtitles ekraan irra jiru',
+        pinVideo: {
+          attach: 'Subtitles waliin viidiyoo sochoosuu',
+          detach: 'Subtitles bakka tokkotti screen irratti kaa\'uu',
+          noVideo: 'Subtitles waliin viidiyoo (viidiyoo hin argamne) deemsi'
         },
         interactiveTranslation: {
           label: 'Hiikkaa Interactive',

@@ -467,7 +467,9 @@ export const az: TranslationSchema = {
       titleCenter: 'Rejim: aktiv Mərkəzləşdirilmiş (tıklayın  yuxarıdan aşağıya)',
       titlePage: 'Rejim: aktiv Yuxarıdan Aşağıya ( düyməsinə basmaq mərkəzləşdiriləcək)',
       center: 'mərkəz',
-      page: 'səhifə'
+      page: 'səhifə',
+      titleScroll: 'Rejim: bütün altyazıları silin (hazırki altyazı üçün ortada tıklayın)',
+      titleTopDown: 'Rejim: mövcud altyazı yuxarıdan aşağıya hərəkət edir (bütün altyazılara keçmək üçün tıklayın)'
     },
     sectionsView: 'Tərcümə bölmələri görünüşü',
     blurWordTranslationDefault: 'Varsayılan olaraq mat söz tərcüməsi',
@@ -1102,6 +1104,28 @@ export const az: TranslationSchema = {
           off: 'Geri sarılmadan',
           word: 'Sözün başlanğıcına',
           segment: 'Seqmentin başlanğıcına'
+        },
+        originalCaption: {
+          label: 'Sözlərin üstündəki tərcümə (orjinal)',
+          hint: 'Orijinal subtitrlərdə öyrəndiyiniz sözlərin üstündəki kiçik tərcümeyi-halı göstərin'
+        },
+        translationCaption: {
+          label: 'Sözlərin üstündəki tərcümə (tərcümə edilmiş satır)',
+          hint: 'Tərcümə edilmiş sətirdə öyrəndiyiniz sözlərin üstündə kiçik bir tərcümə göstərin',
+          enableFirst: 'Əvvəlcə bu seçimi aktivləşdirin:'
+        },
+        sizeMode: {
+          label: 'Altyazı ölçüsü rejimi',
+          hint: 'Bir siyahı ilə sabit hündürlük, və ya altyazıların dəqiq sayı',
+          height: 'Sabit hündürlük (bütün altyazıları keç)',
+          center: 'Altyazıların sayı: ortada olan',
+          page: 'Altyazıların sayı: hazırkı altyazı yuxarıdan aşağıya hərəkət edir'
+        },
+        visibleCount: 'Ekranda altyazıların sayı',
+        pinVideo: {
+          attach: 'Altyazıları video ilə birlikdə köçürün',
+          detach: 'Altyazıları ekranda bir yerdə saxlayın',
+          noVideo: 'Altyazıları video ilə birlikdə köçürmək (video tapılmadı)'
         },
         interactiveTranslation: {
           label: 'İnteraktiv tərcümə',

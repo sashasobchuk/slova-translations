@@ -467,7 +467,9 @@ export const ast: TranslationSchema = {
       titleCenter: 'Modu: activu centráu (facer clic en  va ser de arriba a baxo)',
       titlePage: 'Modu: activu de riba a baxo (facer clic  va ser centráu)',
       center: 'El centru',
-      page: 'Páxina'
+      page: 'Páxina',
+      titleScroll: 'Modu: desplácase por tolos subtítulos (fae clic nel mediu pa ver el subtítulu actual)',
+      titleTopDown: 'Modu: el subtítulu actual movese d\'arriba a baxo (facer clic pa desplazar a tolos subtítulos)'
     },
     sectionsView: 'Vista de les secciones de traducción',
     blurWordTranslationDefault: 'Traducción de palabres borrosu por defectu',
@@ -1102,6 +1104,28 @@ export const ast: TranslationSchema = {
           off: 'Sin rebobináu',
           word: 'Al empiezu de la palabra',
           segment: 'Al empiezu del segmentu'
+        },
+        originalCaption: {
+          label: 'Traducción por riba de les palabres (original)',
+          hint: 'Pa ver una pequeña traducción por riba de les palabres que s\'aprenden nos subtítulos orixinales'
+        },
+        translationCaption: {
+          label: 'Traducción por riba de les palabres (línea traducida)',
+          hint: 'Paez una pequeña traducción por riba de les palabres que s\'aprenden na llinia traducida',
+          enableFirst: 'Activa esta opción primero:'
+        },
+        sizeMode: {
+          label: 'Modo tamañu de subtítulu',
+          hint: 'Una estensión fixa con una llista, o un númberu exactu de subtítulos',
+          height: 'Alteza fixa (rotar tolos subtítulos)',
+          center: 'Númberu de subtítulos: l\'actual nel centru',
+          page: 'Númberu de subtítulos: l\'actual muévese de riba a baxo'
+        },
+        visibleCount: 'Númberu de subtítulos na pantalla',
+        pinVideo: {
+          attach: 'Mueve subtítulos xuntu col vídeu',
+          detach: 'Tien los subtítulos nun solu llugar na pantalla',
+          noVideo: 'Mueve subtítulos xuntu col vídeu (vídeu non atopáu)'
         },
         interactiveTranslation: {
           label: 'Traducción interactiva',

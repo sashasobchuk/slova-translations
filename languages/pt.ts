@@ -473,7 +473,9 @@ export const pt: TranslationSchema = {
       titleCenter: 'Modo: ativo no centro (clique — será de cima para baixo)',
       titlePage: 'Modo: ativo de cima para baixo (clique — será no centro)',
       center: 'centro',
-      page: 'página'
+      page: 'página',
+      titleScroll: 'Modo: rolar todas as legendas (clique para a atual no meio)',
+      titleTopDown: 'Modo: as legendas atuais são movidas de cima para baixo (clique para rolar todas as legendas)'
     },
     sectionsView: 'Visualização das seções de tradução',
     blurWordTranslationDefault: 'Borrar a tradução da palavra por padrão',
@@ -1114,6 +1116,28 @@ export const pt: TranslationSchema = {
           off: 'Sem rebobinagem',
           word: 'Para o início da palavra',
           segment: 'Até ao início do segmento'
+        },
+        originalCaption: {
+          label: 'Tradução acima das palavras (original)',
+          hint: 'Mostre uma pequena tradução acima das palavras que você está aprendendo nas legendas originais'
+        },
+        translationCaption: {
+          label: 'Tradução acima das palavras (linha traduzida)',
+          hint: 'Mostre uma pequena tradução acima das palavras que você está aprendendo na linha traduzida',
+          enableFirst: 'Ativar esta opção primeiro:'
+        },
+        sizeMode: {
+          label: 'Modo de tamanho de legendas',
+          hint: 'Uma altura fixa com uma lista, ou um número exato de legendas',
+          height: 'Altura fixa (deslocar todas as legendas)',
+          center: 'Número de legendas: atual no meio',
+          page: 'Número de legendas: atual se move de cima para baixo'
+        },
+        visibleCount: 'Número de legendas no ecrã',
+        pinVideo: {
+          attach: 'Mover legendas juntamente com o vídeo',
+          detach: 'Mantenha as legendas em um lugar no ecrã',
+          noVideo: 'Mover legendas juntamente com o vídeo (vídeo não encontrado)'
         },
         interactiveTranslation: {
           label: 'Tradução interativa',

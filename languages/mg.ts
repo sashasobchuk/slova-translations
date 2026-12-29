@@ -467,7 +467,9 @@ export const mg: TranslationSchema = {
       titleCenter: 'Mode: mavitrika afovoany (tsindrio  dia ho ambony ka hatrany ambany)',
       titlePage: 'Fomba: mavitrika avy any ambony ka hatrany ambany (tsindrio  dia ho afovoany)',
       center: 'afovoany',
-      page: 'pejy'
+      page: 'pejy',
+      titleScroll: 'Fomba: mivezivezy amin\'ny dikanteny rehetra (tsindrio eo afovoany ny dikanteny amin\'izao fotoana izao)',
+      titleTopDown: 'Fomba: mihetsika avy any ambony mankany ambany ny dikanteny amin\'izao fotoana izao (tsindrio raha hivezivezy amin\'ny dikanteny rehetra)'
     },
     sectionsView: 'Hijery ny fizarana fandikan-teny',
     blurWordTranslationDefault: 'Fandikan-teny tsy mazava amin\'ny alalan\'ny default',
@@ -1102,6 +1104,28 @@ export const mg: TranslationSchema = {
           off: 'Tsy misy miverina miverina',
           word: 'Ho amin\'ny fiandohan\'ny teny',
           segment: 'Hatramin\'ny fiandohan\'ny fizarana'
+        },
+        originalCaption: {
+          label: 'Fandikan-teny ambonin\'ny teny (amin\'ny tany am-boalohany)',
+          hint: 'Asehoy ny dikanteny kely eo ambonin\'ireo teny ianaranao ao amin\'ny dikanteny tany am-boalohany'
+        },
+        translationCaption: {
+          label: 'Fandikan-teny ambonin\'ny teny (tsipika nadika)',
+          hint: 'Asehoy ny dikanteny kely eo ambonin\'ireo teny ianaranao ao amin\'ny andalana nadika',
+          enableFirst: 'Alefaso aloha ity safidy ity:'
+        },
+        sizeMode: {
+          label: 'Fomba fandokoana dikanteny',
+          hint: 'Ny haavony raikitra miaraka amin\'ny lisitra, na ny isan\'ny dikanteny',
+          height: 'Haavo raikitra (mivezivezy amin\'ny dikanteny rehetra)',
+          center: 'Isan\'ny dikanteny: ny iray amin\'izao fotoana izao eo afovoany',
+          page: 'Isan\'ny dikanteny: mihetsika avy any ambony mankany ambany ny dikanteny amin\'izao fotoana izao'
+        },
+        visibleCount: 'Isan\'ny dikanteny eo amin\'ny efijery',
+        pinVideo: {
+          attach: 'Afindrao ny dikanteny miaraka amin\'ny lahatsary',
+          detach: 'Ataovy eo amin\'ny toerana iray eo amin\'ny efijery ny dikanteny',
+          noVideo: 'Afindrao ny dikanteny miaraka amin\'ny lahatsary (tsy hita ny lahatsary)'
         },
         interactiveTranslation: {
           label: 'Fandikan-teny ifanakalozan-kevitra',

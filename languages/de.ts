@@ -468,7 +468,9 @@ export const de: TranslationSchema = {
       titleCenter: 'Modus: Aktives zentriert (klicken — wird von oben nach unten)',
       titlePage: 'Modus: Aktives von oben nach unten (klicken — wird zentriert)',
       center: 'Zentrum',
-      page: 'Seite'
+      page: 'Seite',
+      titleScroll: 'Modus: scrollen Sie alle Untertitel (klicken Sie für den aktuellen in der Mitte)',
+      titleTopDown: 'Modus: Der aktuelle Untertitel bewegt sich von oben nach unten (klicken Sie, um alle Untertitel zu scrollen)'
     },
     sectionsView: 'Ansicht der Übersetzungsabschnitte',
     blurWordTranslationDefault: 'Wortübersetzung standardmäßig verwischen',
@@ -1112,6 +1114,28 @@ export const de: TranslationSchema = {
           off: 'ohne Rückwicklung',
           word: 'Zu Beginn des Wortes',
           segment: 'Bis zum Beginn des Segments'
+        },
+        originalCaption: {
+          label: 'Übersetzung über Wörter (Original)',
+          hint: 'Zeigen Sie eine kleine Übersetzung über den Wörtern, die Sie lernen in den ursprünglichen Untertiteln'
+        },
+        translationCaption: {
+          label: 'Übersetzung über den Wörtern (übersetzte Zeile)',
+          hint: 'Zeigen Sie eine kleine Übersetzung über den Wörtern, die Sie in der übersetzten Zeile lernen',
+          enableFirst: 'Aktivieren Sie zuerst diese Option:'
+        },
+        sizeMode: {
+          label: 'Untertitelgrößenmodus',
+          hint: 'Eine feste Höhe mit einer Liste oder eine genaue Anzahl von Untertiteln',
+          height: 'Festgelegte Höhe (Scroll alle Untertitel)',
+          center: 'Anzahl der Untertitel: der aktuelle in der Mitte',
+          page: 'Anzahl der Untertitel: Der aktuelle bewegt sich von oben nach unten'
+        },
+        visibleCount: 'Anzahl der Untertitel auf dem Bildschirm',
+        pinVideo: {
+          attach: 'Untertitel zusammen mit dem Video verschieben',
+          detach: 'Halten Sie Untertitel an einem Ort auf dem Bildschirm',
+          noVideo: 'Untertitel zusammen mit dem Video verschieben (Video nicht gefunden)'
         },
         interactiveTranslation: {
           label: 'Interaktive Übersetzung',
