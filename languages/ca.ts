@@ -485,7 +485,9 @@ export const ca: TranslationSchema = {
       titleCenter: 'Mode: actiu Centrat (fes clic — serà de dalt a baix)',
       titlePage: 'Mode: actiu De dalt a baix (fes clic — serà centrat)',
       center: 'centre',
-      page: 'pàgina'
+      page: 'pàgina',
+      titleScroll: 'Modalitat: desplaçar tots els subtítols (clic per a l\'actual al mig)',
+      titleTopDown: 'Mode: el subtítol actual es mou de dalt a baix (fa clic per desplaçar tots els subtítols)'
     },
     sectionsView: 'Vista de les seccions de traducció',
     blurWordTranslationDefault: 'Difumina la traducció de la paraula per defecte',
@@ -1129,6 +1131,28 @@ export const ca: TranslationSchema = {
           off: 'Sense rebobinar',
           word: 'Al principi de la paraula',
           segment: 'Al començament del segment'
+        },
+        originalCaption: {
+          label: 'Traducció per sobre de les paraules (original)',
+          hint: 'Mostrar una petita traducció per sobre de les paraules que estàs aprenent en els subtítols originals'
+        },
+        translationCaption: {
+          label: 'Traducció per sobre de les paraules (línea traduïda)',
+          hint: 'Mostra una petita traducció per sobre de les paraules que estàs aprenent en la línia traduïda',
+          enableFirst: 'Activar aquesta opció primer:'
+        },
+        sizeMode: {
+          label: 'Mode de mida de subtítol',
+          hint: 'Una alçada fixa amb una llista, o un nombre exacte de subtítols',
+          height: 'Alçada fixa (descarrega tots els subtítols)',
+          center: 'Nombre de subtítols: l\'actual al mig',
+          page: 'Nombre de subtítols: l\'actual es mou de dalt a baix'
+        },
+        visibleCount: 'Nombre de subtítols a la pantalla',
+        pinVideo: {
+          attach: 'Movent els subtítols juntament amb el vídeo',
+          detach: 'Mantenir els subtítols en un sol lloc a la pantalla',
+          noVideo: 'Moure els subtítols juntament amb el vídeo (vídeo no es troba)'
         },
         interactiveTranslation: {
           label: 'Traducció interactiva',

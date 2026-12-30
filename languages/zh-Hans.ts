@@ -492,7 +492,9 @@ export const zhHans: TranslationSchema = {
       titleCenter: '模式：居中激活（点击 — 将变为从上到下）',
       titlePage: '模式：从上到下激活（点击 — 将变为居中）',
       center: '居中',
-      page: '页面'
+      page: '页面',
+      titleScroll: '模式: 滚动所有字幕 (点击当前一个在中间)',
+      titleTopDown: '模式:当前字幕从上向下移动 (点击滚动所有字幕)'
     },
     sectionsView: '翻译部分视图',
     blurWordTranslationDefault: '默认模糊显示单词翻译',
@@ -1144,6 +1146,28 @@ export const zhHans: TranslationSchema = {
           off: '没有回卷',
           word: '在这个词的开始',
           segment: '在段落的开始'
+        },
+        originalCaption: {
+          label: '字面上翻译 (原版)',
+          hint: '在原始字幕中显示你正在学习的单词上方的小翻译'
+        },
+        translationCaption: {
+          label: '翻译词的上方 (翻译行)',
+          hint: '在翻译的行中显示你正在学习的单词上方的小翻译',
+          enableFirst: '首先启用此选项:'
+        },
+        sizeMode: {
+          label: '字幕大小模式',
+          hint: '一个固定的高度与列表,或字幕的确切数量',
+          height: '固定高度 (滚动所有字幕)',
+          center: '字幕的数量:当前一个在中间',
+          page: '字幕数量:目前的字幕从上到下移动'
+        },
+        visibleCount: '屏幕上字幕的数量',
+        pinVideo: {
+          attach: '与视频一起移动字幕',
+          detach: '保持字幕在屏幕上的一个位置',
+          noVideo: '与视频一起移动字幕 (没有找到视频)'
         },
         interactiveTranslation: {
           label: '互动翻译',

@@ -485,7 +485,9 @@ export const nn: TranslationSchema = {
       titleCenter: 'Modus: aktiv sentrert (klikk  for å markera frå topp til botn)',
       titlePage: 'Modus: aktiv frå topp til botn (klikk  for å sentrera)',
       center: 'sentrum',
-      page: 'på ein sida'
+      page: 'på ein sida',
+      titleScroll: 'Modifikasjon: rullar alle undertekstar (klikk for den noverande i midten)',
+      titleTopDown: 'Modifikasjon: Den noverande underteksten vert flytta frå toppen til bunnen (klikk for å bla gjennom alle undertekstane)'
     },
     sectionsView: 'Visning av omsetjingar',
     blurWordTranslationDefault: 'Flaug ordoversetting som standard',
@@ -1130,6 +1132,28 @@ export const nn: TranslationSchema = {
           off: 'Utan tilbakekringing',
           word: 'Til byrjinga av ordet',
           segment: 'Til byrjinga av segmentet'
+        },
+        originalCaption: {
+          label: 'Oversettelse over ord (original)',
+          hint: 'Vis ein liten omsetjing ovanfor orda du lærer i dei originale undertekstane'
+        },
+        translationCaption: {
+          label: 'Oversettelse over ord (omsett linje)',
+          hint: 'Vis ein liten omsetjing ovanfor orda du lærer i den omsatte linja',
+          enableFirst: 'Slå til dette alternativet først:'
+        },
+        sizeMode: {
+          label: 'Undertekstststørrelsesmodus',
+          hint: 'Ei fast høgd med ei liste, eller eit eksakt antal undertekstar',
+          height: 'Fest høgd (scrolla alle undertekstar)',
+          center: 'Tal på undertekstar: ein i midten',
+          page: 'Talet på undertekstar: Den noverande flyttar frå toppen til bunnen'
+        },
+        visibleCount: 'Talet på undertekstar på skjermen',
+        pinVideo: {
+          attach: 'Flytta undertekstar saman med videoen',
+          detach: 'Lat undertekstane vere på éin plass på skjermen',
+          noVideo: 'Flytta undertekstar saman med videoen (videoen finst ikkje)'
         },
         interactiveTranslation: {
           label: 'Interaktiv omsetjing',

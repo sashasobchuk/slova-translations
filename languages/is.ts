@@ -485,7 +485,9 @@ export const is: TranslationSchema = {
       titleCenter: 'Aðferð: virk Miðlæg (smelltu á  verður efst til neðst)',
       titlePage: 'Aðferð: virk Efst til neðar (smelltu á  verður miðju)',
       center: 'miðju',
-      page: 'síða'
+      page: 'síða',
+      titleScroll: 'Aðferð: skrolla alla undirtitla (smelltu á núverandi í miðjunni)',
+      titleTopDown: 'Aðferð: núverandi texti færist frá efri til neðri (smelltu til að fletta öllum texta)'
     },
     sectionsView: 'Útsýni þýðingarhluta',
     blurWordTranslationDefault: 'Óljós orð þýðing fyrirvara',
@@ -1130,6 +1132,28 @@ export const is: TranslationSchema = {
           off: 'án endurskoðunar',
           word: 'Til upphafs orđsins',
           segment: 'Til upphafs á kaflanum'
+        },
+        originalCaption: {
+          label: 'Þýðing fyrir ofan orð (upprunalega)',
+          hint: 'Sýndu litla þýðingu ofan orða sem þú ert að læra í upprunalegum texta'
+        },
+        translationCaption: {
+          label: 'Þýðing fyrir ofan orð (þýdd lína)',
+          hint: 'Sýndu litla þýðingu fyrir ofan orðin sem þú ert að læra á þýddri línu',
+          enableFirst: 'Virkjaðu þennan valkost fyrst:'
+        },
+        sizeMode: {
+          label: 'Stærð á texta',
+          hint: 'A föst hæð með lista, eða nákvæmlega fjölda texta',
+          height: 'Staðbundin hæð (snúðu öllum undirtitlum)',
+          center: 'Fjöldi texta: núverandi einn í miðjunni',
+          page: 'Fjöldi texta: núverandi færist frá efri til neðra'
+        },
+        visibleCount: 'Fjöldi texta á skjánum',
+        pinVideo: {
+          attach: 'Flytja texta ásamt myndbandinu',
+          detach: 'Halda titlum á einum stað á skjánum',
+          noVideo: 'Flytja undirtitla ásamt myndbandinu (myndband fannst ekki)'
         },
         interactiveTranslation: {
           label: 'Samvirk þýðing',

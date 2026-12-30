@@ -485,7 +485,9 @@ export const sm: TranslationSchema = {
       titleCenter: 'Faiga: toaaga i le ogatotonu (kiliki  o le a pito i luga i lalo)',
       titlePage: 'Faiga: toaga Mai Luga i Lalo (kiliki  o le a ogatotonu)',
       center: 'totonugalemu',
-      page: 'itulau'
+      page: 'itulau',
+      titleScroll: 'Faiga: faaseʻe uma subtitles (kiliki mo le taimi nei i le ogatotonu)',
+      titleTopDown: 'Faiga: agai nei subtitle mai le pito i luga i le pito i lalo (kiliki e tusi uma subtitles)'
     },
     sectionsView: 'Vaaiga o vaega faaliliuga',
     blurWordTranslationDefault: 'Faaliliu upu Blur e ala i le faaletonu',
@@ -1130,6 +1132,28 @@ export const sm: TranslationSchema = {
           off: 'E aunoa ma le toe gaugau',
           word: 'I le amataga o le upu',
           segment: 'I le amataga o le vaega'
+        },
+        originalCaption: {
+          label: 'Faaliliuga i luga atu o upu (amataga)',
+          hint: 'Faaali atu se faaliliuga laiti i luga o le upu o loo e aoaoina i le ulutala uluai'
+        },
+        translationCaption: {
+          label: 'Faaliliuga i luga atu o upu (laina faaliliuina)',
+          hint: 'Faaali atu se faaliliuga laʻitiiti i luga o upu o loo e aʻoaʻoina i le laina ua faaliliuina',
+          enableFirst: 'Faʻatagaina muamua lenei filifiliga:'
+        },
+        sizeMode: {
+          label: 'Faʻasologa o le tele o faʻamatalaga',
+          hint: 'O se maualuga faatulagaina ma se lisi, po o se aofaiga tonu o ulutala',
+          height: 'Maualuga faatulagaina (scroll uma subtitles)',
+          center: 'Aofai o ulutala: tasi i le taimi nei i le ogatotonu',
+          page: 'Aofai o ulutala: o le taimi nei e siitia mai le pito i luga i le pito i lalo'
+        },
+        visibleCount: 'Aofai o ulutala i luga o le lau',
+        pinVideo: {
+          attach: 'Faʻasolosolo faʻamatalaga faʻatasi ma le vitio',
+          detach: 'Tausia subtitles i se nofoaga e tasi i luga o le lau',
+          noVideo: 'Aveese ulutala faatasi ai ma le vitio (e le o maua le vitio)'
         },
         interactiveTranslation: {
           label: 'Faaliliuga fesootai',

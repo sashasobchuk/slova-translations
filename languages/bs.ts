@@ -485,7 +485,9 @@ export const bs: TranslationSchema = {
       titleCenter: 'Režim: aktivno usredsređeno (kliknite  da bude od vrha do dna)',
       titlePage: 'Režim: aktivno od vrha do dna (kliknite  će biti u sredini)',
       center: 'centar',
-      page: 'stranica'
+      page: 'stranica',
+      titleScroll: 'Režim: pomaknite sve titlove (kliknite na trenutni u sredini)',
+      titleTopDown: 'Režim: trenutni titl se kreće od vrha prema dnu (kliknite da pomerite sve titlove)'
     },
     sectionsView: 'Prikazivanje prevodilačkih sekcija',
     blurWordTranslationDefault: 'Podrazumevano zamagljen prevod reči',
@@ -1130,6 +1132,28 @@ export const bs: TranslationSchema = {
           off: 'bez prevrtanja',
           word: 'Na početak reči',
           segment: 'Do početka segmenta'
+        },
+        originalCaption: {
+          label: 'Prevod iznad reči (originalni)',
+          hint: 'Pokaži mali prevod iznad reči koje učiš u originalnim titlovima'
+        },
+        translationCaption: {
+          label: 'Prevod iznad reči (prevedena linija)',
+          hint: 'Pokaži mali prevod iznad reči koje učiš u prevedenoj liniji',
+          enableFirst: 'Prvo omogućite ovu opciju:'
+        },
+        sizeMode: {
+          label: 'Režim veličine titlova',
+          hint: 'Fiksna visina sa listom, ili tačan broj titlova',
+          height: 'Fiksna visina (prebaci sve titlove)',
+          center: 'Broj titlova: trenutni je u sredini',
+          page: 'Broj titlova: trenutni se kreće od vrha prema dnu'
+        },
+        visibleCount: 'Broj podnaslova na ekranu',
+        pinVideo: {
+          attach: 'Prebaci titlove zajedno sa videom',
+          detach: 'Držite titlove na jednom mestu na ekranu',
+          noVideo: 'Prebaci titlove zajedno sa videom (video nije pronađen)'
         },
         interactiveTranslation: {
           label: 'Interaktivni prevod',

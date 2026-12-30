@@ -485,7 +485,9 @@ export const lv: TranslationSchema = {
       titleCenter: 'Režims: aktivs Centrāls (klikšķiniet uz  no augšas uz leju)',
       titlePage: 'Režims: aktivs no augšas uz leju (klikšķiniet uz  būs centrēts)',
       center: 'Centrs',
-      page: 'lappuse'
+      page: 'lappuse',
+      titleScroll: 'Mods: pārlūkojiet visus subtitrus (klikšķiniet uz pašreizējo vienu vidū)',
+      titleTopDown: 'Režims: pašreizējais teksts pārvietojas no augšas uz leju (klikšķiniet, lai pārvietotu visus tekstus)'
     },
     sectionsView: 'Izskatīt tulkošanas sadaļas',
     blurWordTranslationDefault: 'Neskaidrs vārdu tulkojums pēc izvēles',
@@ -1130,6 +1132,28 @@ export const lv: TranslationSchema = {
           off: 'bez atpakaļsavienojuma',
           word: 'Uz vārda sākumu',
           segment: 'Līdz segmenta sākumam'
+        },
+        originalCaption: {
+          label: 'Vārdu tulkojums (origināls)',
+          hint: 'Parādiet nelielu tulkojumu virs vārdus, jūs esat mācīties oriģinālajos subtitrus'
+        },
+        translationCaption: {
+          label: 'Vārdu tulkojums (tulkotā rindā)',
+          hint: 'Parādiet nelielu tulkojumu virs vārdiem, ko jūs mācāties tulkotā rindā',
+          enableFirst: 'Vispirms aktivizēt šo iespēju:'
+        },
+        sizeMode: {
+          label: 'Subtitru lieluma režīms',
+          hint: 'Pastāvīgs augstums ar sarakstu, vai precīzs skaits teksta',
+          height: 'Pastāvīga augstums (pārvietojiet visus subtitrus)',
+          center: 'Subtitru skaits: pašreizējais ir vidū',
+          page: 'Subtitru skaits: pašreizējais pārvietojas no augšas uz leju'
+        },
+        visibleCount: 'Ekrāna subtitru skaits',
+        pinVideo: {
+          attach: 'Pārvietot subtitrus kopā ar video',
+          detach: 'Subtitrus saglabāt vienā vietā uz ekrāna',
+          noVideo: 'Pārvietojiet subtitrus kopā ar video (video nav atrodams)'
         },
         interactiveTranslation: {
           label: 'Interaktīvs tulkojums',

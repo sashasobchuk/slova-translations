@@ -485,7 +485,9 @@ export const lb: TranslationSchema = {
       titleCenter: 'Modus: aktiv Zentréiert (Klick  gëtt vun uewe bis ënnen)',
       titlePage: 'Modus: aktiv vun uewe bis ënnen (Klick  gëtt zentréiert)',
       center: 'Zentrum',
-      page: 'Säit'
+      page: 'Säit',
+      titleScroll: 'Modus: scroll all Ënnertitelen (klickt fir déi aktuell an der Mëtt)',
+      titleTopDown: 'Modus: aktuell Ënnertitelen beweegt vun uewen op ënnen (klickt fir all Ënnertitelen ze scrollen)'
     },
     sectionsView: 'Iwwersetzung Sektiounen Vue',
     blurWordTranslationDefault: 'Blur Wuert Iwwersetzung als Standard',
@@ -1130,6 +1132,28 @@ export const lb: TranslationSchema = {
           off: 'Ouni Réckwiesselung',
           word: 'Um Ufank vum Wuert',
           segment: 'Bis zum Ufank vum Segment'
+        },
+        originalCaption: {
+          label: 'Iwwersetzung iwwer Wierder (Original)',
+          hint: 'Weist eng kleng Iwwersetzung iwwer d\'Wierder déi Dir léiert an den originelle Ënnertitelen'
+        },
+        translationCaption: {
+          label: 'Iwwersetzung iwwer Wierder (iwwersat Zeil)',
+          hint: 'Weist eng kleng Iwwersetzung iwwer de Wierder déi Dir léiert an der iwwersat Zeil',
+          enableFirst: 'Aktivéiert dës Optioun als éischt:'
+        },
+        sizeMode: {
+          label: 'Ënnertitelgréisstmodus',
+          hint: 'Eng fix Héicht mat enger Lëscht, oder eng exakt Zuel vu Ënnertitelen',
+          height: 'Fixéiert Héicht (Scroll all Ënnertitelen)',
+          center: 'Zuel vun Ënnertitelen: déi aktuell an der Mëtt',
+          page: 'Zuel vun Ënnertitelen: aktuell een beweegt sech vun uewen op ënnen'
+        },
+        visibleCount: 'Zuel vun Ënnertitelen um Bildschierm',
+        pinVideo: {
+          attach: 'Bewegt Ënnertitelen zesumme mam Video',
+          detach: 'Haalt Ënnertitelen op enger Plaz um Bildschierm',
+          noVideo: 'Bewegt Ënnertitelen zesumme mam Video (Video net fonnt)'
         },
         interactiveTranslation: {
           label: 'Interaktiv Iwwersetzung',

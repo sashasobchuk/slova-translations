@@ -485,7 +485,9 @@ export const gl: TranslationSchema = {
       titleCenter: 'Modo: activo centrado (faga clic en  para ir de arriba a abaixo)',
       titlePage: 'Modo: activo de arriba a abaixo (faga clic en  para centrar)',
       center: 'centro',
-      page: 'páxina'
+      page: 'páxina',
+      titleScroll: 'Modo: rolar todos os subtítulos (faga clic para o actual no medio)',
+      titleTopDown: 'Modo: o subtítulo actual móvese de arriba a abaixo (faga clic para desprazarse por todos os subtítulos)'
     },
     sectionsView: 'Vista das seccións de tradución',
     blurWordTranslationDefault: 'Tradución de palabras borrosas por defecto',
@@ -1130,6 +1132,28 @@ export const gl: TranslationSchema = {
           off: 'Sen rebobinado',
           word: 'Ao comezo da palabra',
           segment: 'Ao comezo do segmento'
+        },
+        originalCaption: {
+          label: 'Tradución por encima das palabras (original)',
+          hint: 'Mostrar unha pequena tradución por riba das palabras que está aprendendo nos subtítulos orixinais'
+        },
+        translationCaption: {
+          label: 'Tradución por encima das palabras (línea traducida)',
+          hint: 'Mostrar unha pequena tradución por riba das palabras que está aprendendo na liña traducida',
+          enableFirst: 'Activar esta opción primeiro:'
+        },
+        sizeMode: {
+          label: 'Modo tamaño de subtítulos',
+          hint: 'Unha altura fixa cunha lista, ou un número exacto de subtítulos',
+          height: 'Altura fixa (desprazar todos os subtítulos)',
+          center: 'Número de subtítulos: o actual no medio',
+          page: 'Número de subtítulos: o actual móvese de arriba a abaixo'
+        },
+        visibleCount: 'Número de subtítulos na pantalla',
+        pinVideo: {
+          attach: 'Mover subtítulos xunto co vídeo',
+          detach: 'Manter os subtítulos nun só lugar na pantalla',
+          noVideo: 'Mover subtítulos xunto co vídeo (vídeo non atopada)'
         },
         interactiveTranslation: {
           label: 'Tradución interactiva',

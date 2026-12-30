@@ -485,7 +485,9 @@ export const fo: TranslationSchema = {
       titleCenter: 'Modus: aktivur miðsavnaður (trýst á  fyri at vera uppi og niðri)',
       titlePage: 'Modus: aktivur omanfrá (klikk  verður sentrað)',
       center: 'miðdepil',
-      page: 'síða'
+      page: 'síða',
+      titleScroll: 'Modus: skrolla allar undirtøkur (klikk fyri tí núverandi í miðjuni)',
+      titleTopDown: 'Modus: núverandi undirtekstur flytur seg omanfrá (klikk fyri at skrolla allar undirtekstir)'
     },
     sectionsView: 'Útsýning av pørtum',
     blurWordTranslationDefault: 'Týdningarmikil orð umseting',
@@ -1130,6 +1132,28 @@ export const fo: TranslationSchema = {
           off: 'Uttan at spola aftur',
           word: 'Til byrjanina av orðinum',
           segment: 'Til byrjanina av strekkinum'
+        },
+        originalCaption: {
+          label: 'Umseting omanfyri orðini (original)',
+          hint: 'Vís eina lítla týðing omanfyri orðini, sum tú lærir í upprunaligu undirtekstunum'
+        },
+        translationCaption: {
+          label: 'Umseting omanfyri orð (umsett røð)',
+          hint: 'Vís eina lítla týðing omanfyri orðini, sum tú lærir í týddari røð',
+          enableFirst: 'Ger hetta møguligt fyrst:'
+        },
+        sizeMode: {
+          label: 'Undirskriftastøddarháttur',
+          hint: 'Ein fast hædd við einum lista, ella eitt eksakt tal av undirtekstum',
+          height: 'Fasta hædd (snúgv við øllum undirtøkum)',
+          center: 'Talið av undirtøkum: tann verandi í miðjuni',
+          page: 'Tal av undirtekstum: núverandi flytur seg omanfrá til niðan'
+        },
+        visibleCount: 'Talið av undirtøkum á skerminum',
+        pinVideo: {
+          attach: 'Flyt tekstir saman við videoini',
+          detach: 'Goym undirtøkurnar á einum stað á skerminum',
+          noVideo: 'Flyt undirtøkur saman við video (video er ikki funnið)'
         },
         interactiveTranslation: {
           label: 'Interaktiv týðing',

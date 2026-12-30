@@ -485,7 +485,9 @@ export const hu: TranslationSchema = {
       titleCenter: 'Mód: aktív középen (kattintás — fentről lefelé lesz)',
       titlePage: 'Mód: aktív fentről lefelé (kattintás — középen lesz)',
       center: 'középen',
-      page: 'oldal'
+      page: 'oldal',
+      titleScroll: 'Mód: görgetni az összes feliratot (a középen lévőre kattintva)',
+      titleTopDown: 'Mód: az aktuális felirat mozog a tetejéről az aljára (klikk, hogy tekerje az összes feliratot)'
     },
     sectionsView: 'Fordítási szakaszok nézete',
     blurWordTranslationDefault: 'Szófordítás elmosása alapértelmezetten',
@@ -1130,6 +1132,28 @@ export const hu: TranslationSchema = {
           off: 'Nem visszapörgetve',
           word: 'A szó elejére',
           segment: 'A szakasz elejére'
+        },
+        originalCaption: {
+          label: 'Fordítás a szavak fölött (eredeti)',
+          hint: 'Mutasson egy kis fordítást a szavak felett, amit tanul az eredeti feliratok'
+        },
+        translationCaption: {
+          label: 'Fordítás a szavak felett (fordított sor)',
+          hint: 'Mutasson egy kis fordítást a tanult szavak fölött a lefordított sorban',
+          enableFirst: 'Először engedélyezze ezt az opciót:'
+        },
+        sizeMode: {
+          label: 'Alkotmányméret mód',
+          hint: 'Egy rögzített magasság egy listával, vagy egy pontos számú felirat',
+          height: 'Állandó magasság (forgatni az összes feliratot)',
+          center: 'A feliratok száma: a középső az aktuális',
+          page: 'A feliratok száma: az aktuális felülről lefelé mozog'
+        },
+        visibleCount: 'A képernyőn megjelenő feliratok száma',
+        pinVideo: {
+          attach: 'Mozgassa a feliratokat a videóval együtt',
+          detach: 'Tartsa a feliratokat egy helyen a képernyőn',
+          noVideo: 'A videóval együtt mozgassa a feliratokat (a videó nem található)'
         },
         interactiveTranslation: {
           label: 'Interaktív fordítás',

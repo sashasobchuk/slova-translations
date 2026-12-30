@@ -485,7 +485,9 @@ export const xh: TranslationSchema = {
       titleCenter: 'Imowudi: esebenzayo Ephakathi (cofa  kuya kuba phezulu ukuya ezantsi)',
       titlePage: 'Imowudi: esebenzayo Ukusuka phezulu ukuya ezantsi (cofa  uya kuba phakathi)',
       center: 'iziko',
-      page: 'iphepha'
+      page: 'iphepha',
+      titleScroll: 'Imowudi: skrolela kuzo zonke izihlokwana (cofa kwindawo ekhoyo embindini)',
+      titleTopDown: 'Imowudi: i-subtitle yangoku ihamba ukusuka phezulu ukuya ezantsi (cofa ukuhambisa yonke imibhalo engezantsi)'
     },
     sectionsView: 'Ukujonga amacandelo okuguqulela',
     blurWordTranslationDefault: 'Ukuguqulelwa kwamagama ngokungagqibekanga',
@@ -1130,6 +1132,28 @@ export const xh: TranslationSchema = {
           off: 'Ngaphandle kokuphinda ubeke',
           word: 'Ekuqaleni kwegama',
           segment: 'Ukuya ekuqaleni kwecandelo'
+        },
+        originalCaption: {
+          label: 'Ukuguqulelwa ngaphaya kwamagama (okwasekuqaleni)',
+          hint: 'Bonisa inguqulelo encinci ngaphezulu kwamagama owafundayo kwimibhalo engezantsi yoqobo'
+        },
+        translationCaption: {
+          label: 'Ukuguqulelwa ngaphaya kwamagama (umgca oguqulelweyo)',
+          hint: 'Bonisa inguqulelo encinane ngaphezu kwamagama owafundayo kumgca oguqulelweyo',
+          enableFirst: 'Yenza olu khetho kuqala:'
+        },
+        sizeMode: {
+          label: 'Imowudi yobungakanani bomxholo',
+          hint: 'Ubude obumiselweyo kunye noluhlu, okanye inani elichanekileyo lamagama angaphantsi',
+          height: 'Ukuphakama okungaguqukiyo (scroll all subtitles)',
+          center: 'Inani lemibhalo engezantsi: elangoku liphakathi',
+          page: 'Inani lemixholo engezantsi: lo wangoku uhamba ukusuka phezulu ukuya ezantsi'
+        },
+        visibleCount: 'Inani lemibhalo engezantsi esikrinini',
+        pinVideo: {
+          attach: 'Hambisa imibhalo engezantsi kunye nevidiyo',
+          detach: 'Gcina imibhalo engezantsi kwindawo enye kwiscreen',
+          noVideo: 'Hambisa imibhalo engezantsi kunye nevidiyo (ividiyo ayifumanekanga)'
         },
         interactiveTranslation: {
           label: 'Iinguqulelo ezisebenzisanayo',

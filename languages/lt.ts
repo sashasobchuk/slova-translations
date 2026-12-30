@@ -485,7 +485,9 @@ export const lt: TranslationSchema = {
       titleCenter: 'Režimas: aktyvus per centrą (spustelėkite — bus iš viršaus į apačią)',
       titlePage: 'Režimas: aktyvus iš viršaus į apačią (spustelėkite — bus per centrą)',
       center: 'centras',
-      page: 'puslapis'
+      page: 'puslapis',
+      titleScroll: 'Režimas: perkelti visus subtitrus (spustelėkite dabartinį viduryje)',
+      titleTopDown: 'Režimas: dabartinis subtitras juda iš viršaus į apačią (spustelėkite, kad perkeltumėte visus subtitrus)'
     },
     sectionsView: 'Vertimo skyrių rodymas',
     blurWordTranslationDefault: 'Pagal numatytuosius nustatymus sulieti žodžio vertimą',
@@ -1130,6 +1132,28 @@ export const lt: TranslationSchema = {
           off: 'Nepervyniotas',
           word: 'Į žodžio pradžią',
           segment: 'Iki segmento pradžios'
+        },
+        originalCaption: {
+          label: 'Žodžių vertimas (originalas)',
+          hint: 'Parodykite mažą vertimą virš žodžių, kuriuos mokate originaliuose subtitruose'
+        },
+        translationCaption: {
+          label: 'Vertimas virš žodžių (vertoji eilutė)',
+          hint: 'Parodykite mažą vertimą virš žodžių, kuriuos mokotės, verčiamoje eilutėje',
+          enableFirst: 'Pirmiausia įjungi šią parinktį:'
+        },
+        sizeMode: {
+          label: 'Subtitrų dydžio režimas',
+          hint: 'Nustatytas aukštis su sąrašu, arba tikslią subtitrų skaičių',
+          height: 'Pastovus aukštis (perkelti visus subtitrus)',
+          center: 'Subtitrų skaičius: dabartinis viduryje',
+          page: 'Subtitrų skaičius: dabartinis juda iš viršaus į apačią'
+        },
+        visibleCount: 'Ekrano subtitrų skaičius',
+        pinVideo: {
+          attach: 'Perkelti subtitrus kartu su vaizdo įrašu',
+          detach: 'Laikykite subtitrus vienoje vietoje ekrane',
+          noVideo: 'Perkelti subtitrus kartu su vaizdo įrašu (video nerasta)'
         },
         interactiveTranslation: {
           label: 'Interaktyvus vertimas',

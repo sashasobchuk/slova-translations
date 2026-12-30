@@ -485,7 +485,9 @@ export const zu: TranslationSchema = {
       titleCenter: 'Imodi: esebenzayo Ephakathi (chofoza  kuyoba phezulu kuya phansi)',
       titlePage: 'Imodi: esebenzayo Ukusuka Phezulu Kuya Phansi (chofoza  kuzogxila)',
       center: 'isikhungo',
-      page: 'ikhasi'
+      page: 'ikhasi',
+      titleScroll: 'Imodi: skrolela yonke imibhalo engezansi (chofoza eyodwa yamanje maphakathi)',
+      titleTopDown: 'Imodi: isihlokwana samanje sihamba kusuka phezulu kuya phansi (chofoza ukuze uhambise zonke izihlokwana)'
     },
     sectionsView: 'Ukubuka izigaba zokuhumusha',
     blurWordTranslationDefault: 'Ukuhumusha kwezwi ngokuzenzakalelayo',
@@ -1130,6 +1132,28 @@ export const zu: TranslationSchema = {
           off: 'Ngaphandle kokugoqa emuva',
           word: 'Ekuqaleni kwegama',
           segment: 'Ekuqaleni kwesigaba'
+        },
+        originalCaption: {
+          label: 'Ukuhumusha okungaphezulu kwamagama (okwangempela)',
+          hint: 'Bonisa ukuhumusha okuncane ngaphezu kwamagama owafundayo emibhalweni engezansi yokuqala'
+        },
+        translationCaption: {
+          label: 'Ukuhumusha ngaphezu kwamagama (umugqa ohunyushiwe)',
+          hint: 'Bonisa inguqulo encane ngenhla kwamagama owafundayo emgqeni ohunyushiwe',
+          enableFirst: 'Vumela le nketho kuqala:'
+        },
+        sizeMode: {
+          label: 'Imodi yobukhulu bemibhalo engezansi',
+          hint: 'Ukuphakama okungaguquki nohlu, noma inombolo eqondile yemibhalo engezansi',
+          height: 'Ukuphakama okungaguquki (scroll yonke imibhalo engezansi)',
+          center: 'Inani lemibhalo engezansi: eyodwa yamanje ephakathi',
+          page: 'Inani lemibhalo engezansi: eyodwa yamanje ihamba kusuka phezulu kuye phansi'
+        },
+        visibleCount: 'Inani lemibhalo engezansi esikrinini',
+        pinVideo: {
+          attach: 'Hambisa imibhalo engezansi kanye nevidiyo',
+          detach: 'Gcina imibhalo engezansi endaweni eyodwa esikrinini',
+          noVideo: 'Hambisa imibhalo engezansi kanye nevidiyo (ividiyo ayitholakali)'
         },
         interactiveTranslation: {
           label: 'Ukuhumusha Okubukwayo',

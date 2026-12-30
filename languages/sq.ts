@@ -485,7 +485,9 @@ export const sq: TranslationSchema = {
       titleCenter: 'Modaliteti: aktiv i përqendruar (klikoni  do të jetë nga lart në poshtë)',
       titlePage: 'Modaliteti: aktiv Nga lart në poshtë (klikoni  do të jetë në qendër)',
       center: 'qendra',
-      page: 'faqja'
+      page: 'faqja',
+      titleScroll: 'Mode: rrotulloni të gjitha titrat (kliko për një aktual në mes)',
+      titleTopDown: 'Modaliteti: titulli aktual lëviz nga lart në poshtë (kliko për të lëvizur të gjitha titrat)'
     },
     sectionsView: 'Shikimi i seksioneve të përkthimit',
     blurWordTranslationDefault: 'Përkthimi i fjalës i paqartë',
@@ -1130,6 +1132,28 @@ export const sq: TranslationSchema = {
           off: 'Pa mbështjellë',
           word: 'Në fillim të fjalës',
           segment: 'Në fillim të segmentit'
+        },
+        originalCaption: {
+          label: 'Përkthimi mbi fjalët (origjinal)',
+          hint: 'Tregoni një përkthim të vogël mbi fjalët që jeni duke mësuar në titra origjinale'
+        },
+        translationCaption: {
+          label: 'Përkthimi mbi fjalët (rreshti i përkthyer)',
+          hint: 'Tregoni një përkthim të vogël mbi fjalët që po mësoni në rreshtin e përkthyer',
+          enableFirst: 'Mundësoje këtë opsion më parë:'
+        },
+        sizeMode: {
+          label: 'Mënyra e madhësisë së titrave',
+          hint: 'Një lartësi fikse me një listë, ose një numër të saktë të titrave',
+          height: 'Lartësia fikse (rulloni të gjitha titrat)',
+          center: 'Numri i titrave: i tanishëm në mes',
+          page: 'Numri i titrave: i tanishëm lëviz nga lart poshtë'
+        },
+        visibleCount: 'Numri i titrave në ekran',
+        pinVideo: {
+          attach: 'Lëvizni titra bashkë me videon',
+          detach: 'Mbani titrat në një vend në ekran',
+          noVideo: 'Lëvizni titra bashkë me videon (video nuk është gjetur)'
         },
         interactiveTranslation: {
           label: 'Përkthimi Interaktiv',

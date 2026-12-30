@@ -485,7 +485,9 @@ export const eu: TranslationSchema = {
       titleCenter: 'Modua: aktiboa Zentratuta (klikatu  goitik behera izango da)',
       titlePage: 'Modua: aktiboa Goitik behera (klikatu  erdian jarriko da)',
       center: 'Erdigunea',
-      page: 'Orrialdea'
+      page: 'Orrialdea',
+      titleScroll: 'Modua: azpititulu guztiak biratu (egungo bat klikatu erdian)',
+      titleTopDown: 'Modua: egungo azpitituluak goitik beherantz mugitzen dira (klikatu azpititulu guztiak biratzeko)'
     },
     sectionsView: 'Itzulpen atalak ikustea',
     blurWordTranslationDefault: 'Teklatuaren arabera, hitzen itzulpena lausotzea',
@@ -1130,6 +1132,28 @@ export const eu: TranslationSchema = {
           off: 'Atzera bota gabe',
           word: 'Hitzaren hasieran',
           segment: 'Segmentuaren hasierara'
+        },
+        originalCaption: {
+          label: 'Hitzen gaineko itzulpena (jatorrizkoa)',
+          hint: 'Azpititulua agertzen da ikasten ari zaren hitzen gainean'
+        },
+        translationCaption: {
+          label: 'Hitzen gaineko itzulpena (lerro itzulia)',
+          hint: 'Erakutsi itzulpen txiki bat ikasteko ari zaren hitzen gainean, itzulpen lerroan',
+          enableFirst: 'Lehenengo, aukera hori onartu.'
+        },
+        sizeMode: {
+          label: 'Azpitituluen tamainaren modua',
+          hint: 'Altuera finkoa zerrenda batekin, edo azpititulu kopuru zehatza',
+          height: 'Altuera finkoa (azpititulu guztiak biratu)',
+          center: 'Azpititulu kopurua:',
+          page: 'Azpidatzien kopurua: goitik behera aldatzen da'
+        },
+        visibleCount: 'Pantailako azpidatzien kopurua',
+        pinVideo: {
+          attach: 'Mugitu azpitituluak bideoarekin batera',
+          detach: 'Gorde azpitituluak leku berean pantailan',
+          noVideo: 'Mugitu azpitituluak bideoarekin batera (bideo ez da aurkitu)'
         },
         interactiveTranslation: {
           label: 'Itzulpen interaktiboa',

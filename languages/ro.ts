@@ -486,7 +486,9 @@ export const ro: TranslationSchema = {
       titleCenter: 'Mod: activ în centru (fă clic — va fi de sus în jos)',
       titlePage: 'Mod: activ de sus în jos (fă clic — va fi în centru)',
       center: 'centru',
-      page: 'pagină'
+      page: 'pagină',
+      titleScroll: 'Mod: derula toate subtitrările (faceți clic pentru cea curentă în mijloc)',
+      titleTopDown: 'Mod: subtitrarea curentă se deplasează de sus în jos (faceți clic pentru a derula toate subtitrările)'
     },
     sectionsView: 'Vizualizare secțiuni de traducere',
     blurWordTranslationDefault: 'Estompează traducerea cuvântului implicit',
@@ -1138,6 +1140,28 @@ export const ro: TranslationSchema = {
           off: 'Fără răsucire',
           word: 'La începutul cuvântului',
           segment: 'La începutul segmentului'
+        },
+        originalCaption: {
+          label: 'Traducerea cu cuvinte în sus (original)',
+          hint: 'Arată o mică traducere deasupra cuvintelor pe care le înveţi în subtitrările originale'
+        },
+        translationCaption: {
+          label: 'Traducerea de deasupra cuvintelor (liniile traduse)',
+          hint: 'Arată o mică traducere deasupra cuvintelor pe care le înveţi în rândul tradus',
+          enableFirst: 'Activaţi această opţiune mai întâi:'
+        },
+        sizeMode: {
+          label: 'Modul de mărime a subtitrilor',
+          hint: 'O înălțime fixă cu o listă, sau un număr exact de subtitrări',
+          height: 'Înălţime fixă (descrie toate subtitrările)',
+          center: 'Numărul de subtitrări: cea actuală din mijloc',
+          page: 'Numărul de subtitrări: cea curentă se deplasează de sus în jos'
+        },
+        visibleCount: 'Numărul de subtitrări pe ecran',
+        pinVideo: {
+          attach: 'Mută subtitrările împreună cu videoclipul',
+          detach: 'Păstrați subtitrări într-un singur loc pe ecran',
+          noVideo: 'Mută subtitrările împreună cu videoclipul (video nu a fost găsit)'
         },
         interactiveTranslation: {
           label: 'Traducere interactivă',

@@ -493,7 +493,9 @@ export const nl: TranslationSchema = {
       titleCenter: 'Modus: actief in het midden (klik — wordt van boven naar beneden)',
       titlePage: 'Modus: actief van boven naar beneden (klik — wordt in het midden)',
       center: 'midden',
-      page: 'pagina'
+      page: 'pagina',
+      titleScroll: 'Modus: scroll alle ondertitels (klik voor de huidige in het midden)',
+      titleTopDown: 'Modus: de huidige ondertitel verschuift van boven naar beneden (klik om alle ondertitels te scrollen)'
     },
     sectionsView: 'Weergave van vertaalsecties',
     blurWordTranslationDefault: 'Vertaling van woord standaard vervagen',
@@ -1148,6 +1150,28 @@ export const nl: TranslationSchema = {
           off: 'zonder terugspoelen',
           word: 'Aan het begin van het woord',
           segment: 'Tot het begin van het segment'
+        },
+        originalCaption: {
+          label: 'Vertaling boven woorden (oorspronkelijk)',
+          hint: 'Toon een kleine vertaling boven de woorden die u leert in de originele ondertitels'
+        },
+        translationCaption: {
+          label: 'Vertaling boven woorden (vertaalde regel)',
+          hint: 'Toon een kleine vertaling boven de woorden die je leert in de vertaalde regel',
+          enableFirst: 'Zet deze optie eerst in:'
+        },
+        sizeMode: {
+          label: 'Modus voor ondertitelgrootte',
+          hint: 'Een vaste hoogte met een lijst, of een exact aantal ondertitels',
+          height: 'Vaste hoogte (scroll alle ondertitels)',
+          center: 'Aantal ondertitelingen: de huidige in het midden',
+          page: 'Aantal ondertitelingen: de huidige ondertiteling gaat van boven naar beneden'
+        },
+        visibleCount: 'Aantal ondertitels op het scherm',
+        pinVideo: {
+          attach: 'Verplaats ondertitels samen met de video',
+          detach: 'Houd ondertitels op één plaats op het scherm',
+          noVideo: 'Verplaats ondertitels samen met de video (video niet gevonden)'
         },
         interactiveTranslation: {
           label: 'Interactieve vertaling',

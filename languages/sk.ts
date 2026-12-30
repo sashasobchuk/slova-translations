@@ -485,7 +485,9 @@ export const sk: TranslationSchema = {
       titleCenter: 'Režim: aktívny v strede (kliknutie — bude zhora nadol)',
       titlePage: 'Režim: aktívny zhora nadol (kliknutie — bude v strede)',
       center: 'stred',
-      page: 'strana'
+      page: 'strana',
+      titleScroll: 'Režim: posúvať všetky titulky (kliknite na aktuálny v strede)',
+      titleTopDown: 'Režim: aktuálny titulok sa posúva zhora nadol (kliknutím prehliadnite všetky titulky)'
     },
     sectionsView: 'Zobrazenie sekcií prekladu',
     blurWordTranslationDefault: 'Predvolene rozmazať preklad slova',
@@ -1160,7 +1162,29 @@ export const sk: TranslationSchema = {
           furigana: 'Pšenice',
           pinyin: 'Pinyin',
           hint: 'Čítanie v malom písme nad slovami titulku'
-        }
+        },
+        originalCaption: {
+        label: 'Preklad nad slovami (originál)',
+        hint: 'Zobraziť malý preklad nad slovami, ktoré sa učíte v pôvodných titulkov'
+      },
+        translationCaption: {
+        label: 'Preklad nad slovami (preložený riadok)',
+        hint: 'Zobraziť malý preklad nad slovami, ktoré sa učíte v prekladanom riadku',
+        enableFirst: 'Najprv zapnite túto možnosť:'
+      },
+        sizeMode: {
+        label: 'Režim veľkosti titulkov',
+        hint: 'Pevná výška s zoznamom alebo presný počet titulkov',
+        height: 'Pevná výška (posúvať všetky titulky)',
+        center: 'Počet titulkov: súčasný v strede',
+        page: 'Počet titulkov: aktuálny sa posúva zhora nadol'
+      },
+        visibleCount: 'Počet titulkov na obrazovke',
+        pinVideo: {
+        attach: 'Presun titulkov spolu s videom',
+        detach: 'Udržujte titulky na jednom mieste na obrazovke',
+        noVideo: 'Presun titulkov spolu s videom (video nie je nájdené)'
+      }
       },
       llmApi: {
         services: 'Služby (online)',

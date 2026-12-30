@@ -485,7 +485,9 @@ export const gd: TranslationSchema = {
       titleCenter: 'Modh: gnìomhach Meadhan (cliog  bidh e gu mullach gu bonn)',
       titlePage: 'Modh: gnìomhach Àrd gu Ìosal (cliog  bidh e meadhanaichte)',
       center: 'meadhan',
-      page: 'duilleag'
+      page: 'duilleag',
+      titleScroll: 'Modh: scrollaich a h-uile fo-thiotal (cliog airson an tè gnàthach sa mheadhan)',
+      titleTopDown: 'Modh: bidh fo-thiotal gnàthach a \' gluasad bho mhullach gu bonn (cliog gus a h-uile fo-thiotal a shruthlachadh)'
     },
     sectionsView: 'Sealladh earrannan eadar-theangachaidh',
     blurWordTranslationDefault: 'Eadar-theangachadh briathar blur le default',
@@ -1130,6 +1132,28 @@ export const gd: TranslationSchema = {
           off: 'Gun ath-chraoladh',
           word: 'Gu toiseach an fhacail',
           segment: 'Gu toiseach an earrann'
+        },
+        originalCaption: {
+          label: 'Eadar-theangachadh os cionn fhaclan (an tùsail)',
+          hint: 'Seall eadar-theangachadh beag os cionn na faclan a tha thu ag ionnsachadh anns na fo-thiotalan tùsail'
+        },
+        translationCaption: {
+          label: 'Eadar-theangachadh os cionn fhaclan (loidhne eadar-theangaichte)',
+          hint: 'Seall eadar-theangachadh beag os cionn na faclan a tha thu ag ionnsachadh anns an loidhne eadar-theangaichte',
+          enableFirst: 'Dèan comas air an roghainn seo an toiseach:'
+        },
+        sizeMode: {
+          label: 'Modh meud fo-thiotalan',
+          hint: 'Àirde stèidhichte le liosta, no àireamh cheart de fho-thiotalan',
+          height: 'Àirde stèidhichte (scrollaich a h-uile fo-thiotalan)',
+          center: 'Àireamh fo-thiotalan: an tè gnàthach sa mheadhan',
+          page: 'Àireamh fo-thiotalan: tha an tè gnàthach a \' gluasad bho mhullach gu bonn'
+        },
+        visibleCount: 'Àireamh fo-thiotalan air an sgrion',
+        pinVideo: {
+          attach: 'Gluais fo-thiotalan còmhla ris a \' bhidio',
+          detach: 'Cùm fo-thiotalan ann an aon àite air an sgrion',
+          noVideo: 'Gluais fo-thiotalan còmhla ris a \' bhideo (bhidio gun lorg)'
         },
         interactiveTranslation: {
           label: 'Eadar-theangachadh eadar-ghnìomhach',

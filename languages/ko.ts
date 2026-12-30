@@ -486,7 +486,9 @@ export const ko: TranslationSchema = {
       titleCenter: '모드: 중앙 활성화 (클릭 — 위에서 아래로)',
       titlePage: '모드: 위에서 아래로 활성화 (클릭 — 중앙으로)',
       center: '중앙',
-      page: '페이지'
+      page: '페이지',
+      titleScroll: '모드: 모든 자막을 스크롤 (중간에 현재 하나를 클릭)',
+      titleTopDown: '모드: 현재 자막은 위에서 아래로 이동 (모든 자막을 스크롤하기 위해 클릭)'
     },
     sectionsView: '번역 섹션 보기',
     blurWordTranslationDefault: '기본적으로 단어 번역 흐리게 하기',
@@ -1126,6 +1128,28 @@ export const ko: TranslationSchema = {
           off: '회전 없이',
           word: '단어의 시작으로',
           segment: '세그먼트의 시작으로'
+        },
+        originalCaption: {
+          label: '단어 위에 번역 (원본)',
+          hint: '당신이 원래 자막에서 배우고있는 단어 위에 작은 번역을 표시'
+        },
+        translationCaption: {
+          label: '단어 위의 번역 (번역 라인)',
+          hint: '번역 된 줄 에서 배우고 있는 단어 위 에 작은 번역 을 표시 하십시오',
+          enableFirst: '이 옵션을 먼저 활성화하세요:'
+        },
+        sizeMode: {
+          label: '자막 크기 모드',
+          hint: '목록, 또는 자막의 정확한 수와 함께 고정 된 높이',
+          height: '고정 높이 (모든 자막을 스크롤)',
+          center: '자막 수: 현재 중간에 하나',
+          page: '자막의 수: 현재 하나는 위에서 아래로 이동'
+        },
+        visibleCount: '화면에 있는 자막의 수',
+        pinVideo: {
+          attach: '영상과 함께 자막을 이동',
+          detach: '자막을 화면에 한 곳에 유지',
+          noVideo: '비디오와 함께 자막을 이동 (비디오는 발견되지 않았습니다)'
         },
         interactiveTranslation: {
           label: '인터랙티브 번역',

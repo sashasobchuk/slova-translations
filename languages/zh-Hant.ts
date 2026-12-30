@@ -494,7 +494,9 @@ export const zhHant: TranslationSchema = {
       titleCenter: '模式：居中啟用（點擊 — 將變為從上到下）',
       titlePage: '模式：從上到下啟用（點擊 — 將變為居中）',
       center: '居中',
-      page: '頁面'
+      page: '頁面',
+      titleScroll: '模式: 掃描所有字幕 (按一下現在的字幕在中間)',
+      titleTopDown: '模式:當前的字幕從上往下移動 (點擊以滑動所有字幕)'
     },
     sectionsView: '翻譯部分檢視',
     blurWordTranslationDefault: '預設模糊顯示單詞翻譯',
@@ -1146,6 +1148,28 @@ export const zhHant: TranslationSchema = {
           off: '沒有回',
           word: '在這個詞的開始',
           segment: '這段路段的開始'
+        },
+        originalCaption: {
+          label: '字面上的翻譯 (原版)',
+          hint: '在原始字幕中顯示你正在學習的文字上方的小翻譯'
+        },
+        translationCaption: {
+          label: '字面上的翻譯 (翻譯的行)',
+          hint: '顯示你正在學習的字詞上方的小翻譯',
+          enableFirst: '請先啟動這個選項:'
+        },
+        sizeMode: {
+          label: '字幕大小模式',
+          hint: '或是精確的字幕數量',
+          height: '固定高度 (移動所有字幕)',
+          center: '字幕數量:目前的字幕在中間',
+          page: '字幕數量:目前的字幕從上往下移動'
+        },
+        visibleCount: '在畫面上的字幕數量',
+        pinVideo: {
+          attach: '移動字幕與影片一起',
+          detach: '保持字幕在畫面上的一個位置',
+          noVideo: '移動字幕與影片一起 (沒有找到影片)'
         },
         interactiveTranslation: {
           label: '互動翻譯',

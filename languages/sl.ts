@@ -485,7 +485,9 @@ export const sl: TranslationSchema = {
       titleCenter: 'Način: aktivno na sredini (klik — od zgoraj navzdol)',
       titlePage: 'Način: aktivno od zgoraj navzdol (klik — na sredini)',
       center: 'sredina',
-      page: 'stran'
+      page: 'stran',
+      titleScroll: 'Način: pomaknite vse podnapise (kliknite za trenutni v sredini)',
+      titleTopDown: 'Način: trenutni podnapis premakne od zgoraj navzdol (kliknite, da pomaknete vse podnapise)'
     },
     sectionsView: 'Prikaz razdelkov prevoda',
     blurWordTranslationDefault: 'Privzeto zamegli prevod besede',
@@ -1130,6 +1132,28 @@ export const sl: TranslationSchema = {
           off: 'brez predelave',
           word: 'Do začetka besede',
           segment: 'Do začetka segmenta'
+        },
+        originalCaption: {
+          label: 'Prevod nad besedami (originalni)',
+          hint: 'Pokaži majhen prevod nad besedami, ki jih učite v izvirnih podnapisih'
+        },
+        translationCaption: {
+          label: 'Prevod nad besedami (prevedena vrstica)',
+          hint: 'Pokaži majhen prevod nad besedami, ki se jih učiš v prevedeni vrstici',
+          enableFirst: 'Najprej omogočite to možnost:'
+        },
+        sizeMode: {
+          label: 'Način velikosti podnapisa',
+          hint: 'Stalna višina s seznamom ali natančno število podnapisov',
+          height: 'Fiksna višina (premaknite vse podnapise)',
+          center: 'Število podnapisov: trenutni v sredini',
+          page: 'Število podnapisov: trenutni premakne od zgoraj navzdol'
+        },
+        visibleCount: 'Število podnapisov na zaslonu',
+        pinVideo: {
+          attach: 'Premaknite podnapise skupaj z videom',
+          detach: 'Podnapisi na enem mestu na zaslonu',
+          noVideo: 'Premaknite podnapise skupaj z videom (video ni na voljo)'
         },
         interactiveTranslation: {
           label: 'Interaktivni prevod',

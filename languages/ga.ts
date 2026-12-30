@@ -485,7 +485,9 @@ export const ga: TranslationSchema = {
       titleCenter: 'Modh: gníomhach I lár (cliceáil  beidh sé thuas go bun)',
       titlePage: 'Modh: gníomhach Ó Shé go hÍ (cliceáil  beidh sé i lár)',
       center: 'lár',
-      page: 'leathanach'
+      page: 'leathanach',
+      titleScroll: 'Modh: scrollaigh na fo-theangacha go léir (cliceáil ar an gceann reatha sa lár)',
+      titleTopDown: 'Modh: bogann fo-theideal reatha ó bharr go bun (cliceáil chun na fo-theideal go léir a scrollach)'
     },
     sectionsView: 'Taispeántas rannáin aistriúcháin',
     blurWordTranslationDefault: 'Aistriú focal blur de réir réamhshocraithe',
@@ -1130,6 +1132,28 @@ export const ga: TranslationSchema = {
           off: 'Gan aisghabháil',
           word: 'Go dtí tús an fhocail',
           segment: 'Go dtí tús na codanna'
+        },
+        originalCaption: {
+          label: 'Aistriúchán os cionn focail (orgánach)',
+          hint: 'Taispeáin aistriúchán beag os cionn na fo-theangacha atá á fhoghlaim agat sna fo-theangacha bunaidh'
+        },
+        translationCaption: {
+          label: 'Aistriúchán os cionn focail (líne aistrithe)',
+          hint: 'Taispeáin aistriúchán beag os cionn na bhfocal atá á fhoghlaim agat sa líne aistrithe',
+          enableFirst: 'Ceadaigh an rogha seo ar dtús:'
+        },
+        sizeMode: {
+          label: 'Modh méid fo-theanga',
+          hint: 'Ardacht seasta le liosta, nó líon cruinn fo-theangacha',
+          height: 'Ardú seasta (crollaigh gach fo-theideal)',
+          center: 'Líon na bhfo-theideal: ceann reatha sa lár',
+          page: 'Líon na bhfo-theangacha: bogann an ceann reatha ó bharr go bun'
+        },
+        visibleCount: 'Líon na bhfo-theangacha ar an scáileán',
+        pinVideo: {
+          attach: 'Aistrithe fo-theangacha in éineacht leis an físeán',
+          detach: 'Coinnigh fo-theangacha in aon áit amháin ar an scáileán',
+          noVideo: 'Ag gluaiseacht fo-theangacha in éineacht leis an bhfíseán (níl físeán le fáil)'
         },
         interactiveTranslation: {
           label: 'Aistriúchán idirghníomhach',

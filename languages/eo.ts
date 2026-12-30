@@ -485,7 +485,9 @@ export const eo: TranslationSchema = {
       titleCenter: 'Reĝimo: aktiva Centrita (klaku  estos supre malsupren)',
       titlePage: 'Reĝimo: aktiva Supre malsupren (klaku  estos centrita)',
       center: 'centro',
-      page: 'paĝo'
+      page: 'paĝo',
+      titleScroll: 'Reĝimo: paŝu tra ĉiuj subtekstoj (klaku por la nuna en la mezo)',
+      titleTopDown: 'Reĝimo: aktuala subteksto moviĝas de supre malsupren (klaku por rulumi ĉiujn subtekstojn)'
     },
     sectionsView: 'Vido de tradukaj sekcioj',
     blurWordTranslationDefault: 'La defaŭlta traduko de la vorto estas malklara',
@@ -1130,6 +1132,28 @@ export const eo: TranslationSchema = {
           off: 'Sen rekruliĝo',
           word: 'Al la komenco de la vorto',
           segment: 'Al la komenco de la segmento'
+        },
+        originalCaption: {
+          label: 'Traduko super vortoj (originalo)',
+          hint: 'Montru malgrandan tradukon super la vortoj vi lernas en la originala subtekstoj'
+        },
+        translationCaption: {
+          label: 'Traduko super vortoj (tradukita linio)',
+          hint: 'Montru malgrandan tradukon super la vortoj, kiujn vi lernas en la tradukita linio',
+          enableFirst: 'Antaŭenigu ĉi tiun opcion:'
+        },
+        sizeMode: {
+          label: 'Modulo de grandeco de subteksto',
+          hint: 'fiksa alteco kun listo, aŭ preciza nombro da subtekstoj',
+          height: 'Fiksa alteco (ruligas ĉiujn subtekstojn)',
+          center: 'Nombro de subtekstoj: aktuala en la mezo',
+          page: 'Nombro de subtekstoj: aktuala unu moviĝas de supre malsupren'
+        },
+        visibleCount: 'Nombro de subtekstoj en ekrano',
+        pinVideo: {
+          attach: 'Movu la subtekstojn kune kun la video',
+          detach: 'Konservu subtekstojn en unu loko sur la ekrano',
+          noVideo: 'Movu subtekstojn kune kun la video (video ne trovita)'
         },
         interactiveTranslation: {
           label: 'Interaga tradukado',

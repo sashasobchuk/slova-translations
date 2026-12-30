@@ -486,7 +486,9 @@ export const pnb: TranslationSchema = {
       titleCenter: 'موڈ: مرکز وچ فعال (کلک کرو — اوپر توں تھلے ہووے گا)',
       titlePage: 'موڈ: اوپر توں تھلے فعال (کلک کرو — مرکز وچ ہووے گا)',
       center: 'مرکز',
-      page: 'صفحہ'
+      page: 'صفحہ',
+      titleScroll: 'Mode: scroll all subtitles (click for current one in the middle)',
+      titleTopDown: 'Mode: current subtitle moves from top to bottom (click to scroll all subtitles)'
     },
     sectionsView: 'ترجمہ سیکشنز دا نظارہ',
     blurWordTranslationDefault: 'ڈیفالٹ لفظ ترجمہ دھندلاؤ',
@@ -1170,6 +1172,28 @@ export const pnb: TranslationSchema = {
           furigana: 'فوریگانا',
           pinyin: 'پن یِن',
           hint: 'سب ٹائٹل دے لفظاں اتے نکے اکھراں وچ پڑھت'
+        },
+        originalCaption: {
+          label: 'Translation above words (original)',
+          hint: 'Show a small translation above the words you are learning in the original subtitles',
+        },
+        translationCaption: {
+          label: 'Translation above words (translated line)',
+          hint: 'Show a small translation above the words you are learning in the translated line',
+          enableFirst: 'Enable this option first:',
+        },
+        sizeMode: {
+          label: 'Subtitle size mode',
+          hint: 'A fixed height with a list, or an exact number of subtitles',
+          height: 'Fixed height (scroll all subtitles)',
+          center: 'Number of subtitles: current one in the middle',
+          page: 'Number of subtitles: current one moves from top to bottom',
+        },
+        visibleCount: 'Number of subtitles on screen',
+        pinVideo: {
+          attach: 'Move subtitles together with the video',
+          detach: 'Keep subtitles in one place on the screen',
+          noVideo: 'Move subtitles together with the video (video not found)',
         }
       },
       llmApi: {

@@ -490,7 +490,9 @@ export const vi: TranslationSchema = {
       titleCenter: 'Chế độ: kích hoạt ở giữa (nhấp — sẽ chuyển từ trên xuống dưới)',
       titlePage: 'Chế độ: kích hoạt từ trên xuống dưới (nhấp — sẽ chuyển vào giữa)',
       center: 'trung tâm',
-      page: 'trang'
+      page: 'trang',
+      titleScroll: 'Chế độ: cuộn tất cả các phụ đề (nhấp vào một hiện tại ở giữa)',
+      titleTopDown: 'Chế độ: phụ đề hiện tại di chuyển từ trên xuống dưới (bấm để cuộn tất cả các phụ đề)'
     },
     sectionsView: 'Chế độ xem các phần dịch',
     blurWordTranslationDefault: 'Làm mờ bản dịch từ theo mặc định',
@@ -1144,6 +1146,28 @@ export const vi: TranslationSchema = {
           off: 'Không cuộn lại',
           word: 'Để bắt đầu từ',
           segment: 'Cho đến khi bắt đầu đoạn'
+        },
+        originalCaption: {
+          label: 'Bản dịch trên các từ (bản gốc)',
+          hint: 'Hiển thị một bản dịch nhỏ trên các từ bạn đang học trong phụ đề gốc'
+        },
+        translationCaption: {
+          label: 'Bản dịch trên các từ (dòng được dịch)',
+          hint: 'Hiển thị một bản dịch nhỏ trên các từ bạn đang học trong dòng dịch',
+          enableFirst: 'Chọn tùy chọn này trước:'
+        },
+        sizeMode: {
+          label: 'Chế độ kích thước phụ đề',
+          hint: 'Một chiều cao cố định với một danh sách, hoặc một số chính xác của phụ đề',
+          height: 'Độ cao cố định (scroll tất cả phụ đề)',
+          center: 'Số lượng phụ đề: hiện tại ở giữa',
+          page: 'Số lượng phụ đề: hiện tại di chuyển từ trên xuống dưới'
+        },
+        visibleCount: 'Số lượng phụ đề trên màn hình',
+        pinVideo: {
+          attach: 'Di chuyển phụ đề cùng với video',
+          detach: 'Giữ phụ đề ở một nơi trên màn hình',
+          noVideo: 'Di chuyển phụ đề cùng với video (video không được tìm thấy)'
         },
         interactiveTranslation: {
           label: 'Dịch tương tác',

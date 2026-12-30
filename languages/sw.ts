@@ -489,7 +489,9 @@ export const sw: TranslationSchema = {
       titleCenter: 'Njia: amilifu katikati (bofya — itakuwa kutoka juu kwenda chini)',
       titlePage: 'Njia: amilifu kutoka juu kwenda chini (bofya — itakuwa katikati)',
       center: 'katikati',
-      page: 'ukurasa'
+      page: 'ukurasa',
+      titleScroll: 'Hali: scroll vichwa vidogo wote (bonyeza moja ya sasa katika katikati)',
+      titleTopDown: 'Hali: sasa subtitle hatua kutoka juu hadi chini (bonyeza ili scroll subtitles wote)'
     },
     sectionsView: 'Mtazamo wa sehemu za tafsiri',
     blurWordTranslationDefault: 'Ficha tafsiri ya neno chaguomsingi',
@@ -1143,6 +1145,28 @@ export const sw: TranslationSchema = {
           off: 'Bila rewinding',
           word: 'Kwa mwanzo wa neno',
           segment: 'Hadi mwanzo wa sehemu'
+        },
+        originalCaption: {
+          label: 'Tafsiri ya juu ya maneno (awali)',
+          hint: 'Onyesha tafsiri ndogo juu ya maneno wewe ni kujifunza katika manukuu ya awali'
+        },
+        translationCaption: {
+          label: 'Tafsiri ya juu ya maneno (tafsiri line)',
+          hint: 'Onyesha tafsiri ndogo juu ya maneno unayojifunza katika mstari uliotafsiriwa',
+          enableFirst: 'Kuwezesha chaguo hili kwanza:'
+        },
+        sizeMode: {
+          label: 'Kiwango cha ukubwa wa kichwa kidogo',
+          hint: 'urefu fasta na orodha, au idadi halisi ya vichwa vidogo',
+          height: 'Fixed urefu (scroll vichwa vidogo wote)',
+          center: 'Idadi ya subtitles: sasa moja katika katikati',
+          page: 'Idadi ya subtitles: sasa moja hatua kutoka juu hadi chini'
+        },
+        visibleCount: 'Idadi ya subtitles juu ya screen',
+        pinVideo: {
+          attach: 'Kuhamisha vichwa vidogo pamoja na video',
+          detach: 'Weka vichwa vidogo katika sehemu moja kwenye screen',
+          noVideo: 'Kuhamisha vichwa vidogo pamoja na video (video haipatikani)'
         },
         interactiveTranslation: {
           label: 'Tafsiri ya maingiliano',

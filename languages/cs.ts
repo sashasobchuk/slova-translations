@@ -485,7 +485,9 @@ export const cs: TranslationSchema = {
       titleCenter: 'Režim: aktivní Uprostřed (klikněte — bude shora dolů)',
       titlePage: 'Režim: aktivní Shora dolů (klikněte — bude uprostřed)',
       center: 'střed',
-      page: 'stránka'
+      page: 'stránka',
+      titleScroll: 'Režim: posouvat všechny titulky (klikněte na současný uprostřed)',
+      titleTopDown: 'Režim: aktuální titulky se pohybují shora dolů (klikněte na procházení všech titulků)'
     },
     sectionsView: 'Zobrazení překladových sekcí',
     blurWordTranslationDefault: 'Rozmazat překlad slova ve výchozím nastavení',
@@ -1138,6 +1140,28 @@ export const cs: TranslationSchema = {
           off: 'Bez přetáčení',
           word: 'Na začátek slova',
           segment: 'Do začátku segmentu'
+        },
+        originalCaption: {
+          label: 'Překlad nad slovy (original)',
+          hint: 'Ukažte malý překlad nad slovy, které se učíte v původních titulcích'
+        },
+        translationCaption: {
+          label: 'Překlad nad slovy (překládaný řádek)',
+          hint: 'Ukažte malý překlad nad slovy, které se učíte v přeloženém řádku',
+          enableFirst: 'Nejprve zapněte tuto možnost:'
+        },
+        sizeMode: {
+          label: 'Režim velikosti titulku',
+          hint: 'Pevná výška s seznamem, nebo přesný počet titulků',
+          height: 'Pevná výška (posouvat všechny titulky)',
+          center: 'Počet titulků: současný uprostřed',
+          page: 'Počet titulků: současný se posouvá shora dolů'
+        },
+        visibleCount: 'Počet titulků na obrazovce',
+        pinVideo: {
+          attach: 'Přemístit titulky spolu s videem',
+          detach: 'Udržujte titulky na jednom místě na obrazovce',
+          noVideo: 'Přesunout titulky spolu s videem (video není nalezeno)'
         },
         interactiveTranslation: {
           label: 'Interaktivní překlad',

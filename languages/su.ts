@@ -485,7 +485,9 @@ export const su: TranslationSchema = {
       titleCenter: 'Mode: aktif Centered (klik  bakal luhur ka handap)',
       titlePage: 'Mode: aktif Ti luhur ka handap (klik  bakal dipuseurkeun)',
       center: 'puseur',
-      page: 'kaca'
+      page: 'kaca',
+      titleScroll: 'Mode: ngagulung sadaya subtitles (klik pikeun hiji ayeuna di tengah)',
+      titleTopDown: 'Mode: subtitle ayeuna mindahkeun ti luhur ka handap (klik pikeun ngagulung sadaya subtitles)'
     },
     sectionsView: 'Témbongkeun bagian panarjamahan',
     blurWordTranslationDefault: 'Blur panarjamahan kecap sacara standar',
@@ -1130,6 +1132,28 @@ export const su: TranslationSchema = {
           off: 'Tanpa ngagulung deui',
           word: 'Pikeun awal kecap',
           segment: 'Pikeun mimiti bagéan'
+        },
+        originalCaption: {
+          label: 'Tarjamahan di luhur kecap (asli)',
+          hint: 'Témbongkeun tarjamahan leutik di luhur kecap nu keur diajar dina terjemahan aslina'
+        },
+        translationCaption: {
+          label: 'Tarjamahan di luhur kecap (baris ditarjamahkeun)',
+          hint: 'Témbongkeun tarjamahan leutik di luhur kecap nu keur diajar dina baris nu ditarjamahkeun',
+          enableFirst: 'Aktipkeun pilihan ieu heula:'
+        },
+        sizeMode: {
+          label: 'Modeu Ukuran Subtitle',
+          hint: 'A jangkungna tetep jeung daptar, atawa jumlah pasti subjudul',
+          height: 'Jangkungna tetep (scroll sadaya subjudul)',
+          center: 'Jumlah subjudul: hiji ayeuna di tengah',
+          page: 'Jumlah subjudul: nu ayeuna pindah ti luhur ka handap'
+        },
+        visibleCount: 'Jumlah subjudul dina layar',
+        pinVideo: {
+          attach: 'Mindahkeun subtitle babarengan jeung video',
+          detach: 'Tetep terjemahan di hiji tempat dina layar',
+          noVideo: 'Pindahkeun subtitle babarengan jeung video (video teu kapanggih)'
         },
         interactiveTranslation: {
           label: 'Tarjamahan interaktif',

@@ -485,7 +485,9 @@ export const so: TranslationSchema = {
       titleCenter: 'Habka: firfircoon ee dhexdhexaadka ah (guji  waxay noqon doontaa kor ilaa hoos)',
       titlePage: 'Habka: firfircoon kor ilaa hoos (guji  waa la dhexdhexaadin doonaa)',
       center: 'dhexdhexaad',
-      page: 'bogga'
+      page: 'bogga',
+      titleScroll: 'Qaabka: ku wareeji dhammaan qoraalada hoosaadka ah (guji midka hadda ku jira bartamaha)',
+      titleTopDown: 'Habka: Subtitle-ka hadda jira wuxuu u dhaqaaqayaa kor ilaa hoos (riix si aad ugu dhaqaaqdo dhammaan subtitles-ka)'
     },
     sectionsView: 'Muuqaalka qaybaha turjumaadda',
     blurWordTranslationDefault: 'Turjumaadda ereyga ee aan tooska ahayn',
@@ -1130,6 +1132,28 @@ export const so: TranslationSchema = {
           off: 'aan dib loo soo celin',
           word: 'Bilawga ereyga',
           segment: 'Ilaa bilowga qeybta'
+        },
+        originalCaption: {
+          label: 'Turjumaadda ka sarreysa ereyada (asalka)',
+          hint: 'Muuji tarjumaada yar ka korreysa ereyada aad baraneyso ee qoraalka asalka ah'
+        },
+        translationCaption: {
+          label: 'Tixraaca ka sarreeya ereyada (xariiqda la turjumay)',
+          hint: 'Muuji turjumaad yar ka korreysa ereyada aad baraneyso khadka la turjumay',
+          enableFirst: 'Marka hore badal xulashadan:'
+        },
+        sizeMode: {
+          label: 'Qaabka cabbirka qoraalka',
+          hint: 'dherer go\'an oo leh liis, ama tirada saxda ah ee subtitles',
+          height: 'Dhererka go\'an (guji dhammaan qoraalka hoose)',
+          center: 'Tirada subtitles: midka hadda dhexda ku jira',
+          page: 'Tirada subtitles: midka hadda jira wuxuu u dhaqaaqayaa kor ilaa hoos'
+        },
+        visibleCount: 'Tirada subtitles ee shaashadda',
+        pinVideo: {
+          attach: 'Ku wareeji subtitles-ka fiidiyowga',
+          detach: 'Cinwaanada ku hay hal meel shaashadda',
+          noVideo: 'Ku wareeji subtitles-ka fiidiyowga (fiidiyowga lama helin)'
         },
         interactiveTranslation: {
           label: 'Turjumaad isdhexgal ah',

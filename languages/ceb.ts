@@ -485,7 +485,9 @@ export const ceb: TranslationSchema = {
       titleCenter: 'Mode: active Centered (click  mahimong sa ibabaw ngadto sa ubos)',
       titlePage: 'Mode: active Top to Bottom (click  mao ang centered)',
       center: 'sentro',
-      page: 'panid'
+      page: 'panid',
+      titleScroll: 'Mode: pag-scroll sa tanan nga mga subtitles (klik alang sa karon nga usa sa tunga-tunga)',
+      titleTopDown: 'Mode: karon subtitle mobalhin gikan sa ibabaw ngadto sa ubos (klik sa pag-scroll sa tanan nga mga subtitles)'
     },
     sectionsView: 'Pagtan-aw sa mga seksyon sa paghubad',
     blurWordTranslationDefault: 'Blur pulong hubad pinaagi sa default',
@@ -1130,6 +1132,28 @@ export const ceb: TranslationSchema = {
           off: 'Walay pag-rewind',
           word: 'Sa sinugdanan sa pulong',
           segment: 'Ngadto sa sinugdanan sa bahin'
+        },
+        originalCaption: {
+          label: 'Paghubad sa ibabaw sa mga pulong (orihinal)',
+          hint: 'Ipakita ang usa ka gamay nga hubad sa ibabaw sa mga pulong nga imong pagkat-on sa orihinal nga subtitles'
+        },
+        translationCaption: {
+          label: 'Paghubad sa ibabaw sa mga pulong (gihubad nga linya)',
+          hint: 'Ipakita ang gamayng hubad sa ibabaw sa mga pulong nga imong nakat-onan diha sa gihubad nga linya',
+          enableFirst: 'I-enable kini nga kapilian una:'
+        },
+        sizeMode: {
+          label: 'Subtitle gidak-on mode',
+          hint: 'Usa ka piho nga gitas-on uban sa usa ka listahan, o usa ka eksaktong gidaghanon sa mga subtitles',
+          height: 'Fixed gitas-on (scroll sa tanan nga mga subtitles)',
+          center: 'Numero sa mga subtitle: karon usa sa taliwala',
+          page: 'Numero sa mga subtitles: karon nga usa molihok gikan sa ibabaw ngadto sa ubos'
+        },
+        visibleCount: 'Numero sa mga subtitle sa screen',
+        pinVideo: {
+          attach: 'Pagbalhin sa mga subtitle uban sa video',
+          detach: 'Hupti ang mga subtitle sa usa ka dapit sa screen',
+          noVideo: 'Pagbalhin sa mga subtitles uban sa video (video wala makita)'
         },
         interactiveTranslation: {
           label: 'Interaktibong hubad',

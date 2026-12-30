@@ -486,7 +486,9 @@ export const it: TranslationSchema = {
       titleCenter: 'Modalità: attivo al centro (fai clic — sarà dall\'alto verso il basso)',
       titlePage: 'Modalità: attivo dall\'alto verso il basso (fai clic — sarà al centro)',
       center: 'centro',
-      page: 'pagina'
+      page: 'pagina',
+      titleScroll: 'Modalità: scorrere tutti i sottotitoli (clicca per l\'attuale nel mezzo)',
+      titleTopDown: 'Modalità: sottotitolo corrente si sposta dall\'alto verso il basso (clicca per scorrere tutti i sottotitoli)'
     },
     sectionsView: 'Visualizzazione sezioni di traduzione',
     blurWordTranslationDefault: 'Sfoca la traduzione della parola per impostazione predefinita',
@@ -1140,6 +1142,28 @@ export const it: TranslationSchema = {
           off: 'senza riavvolgimento',
           word: 'All\' inizio della parola',
           segment: 'All\'inizio del segmento'
+        },
+        originalCaption: {
+          label: 'Traduzione sopra parole (originale)',
+          hint: 'Mostra una piccola traduzione sopra le parole che stai imparando nei sottotitoli originali'
+        },
+        translationCaption: {
+          label: 'Traduzione sopra le parole (linea tradotta)',
+          hint: 'Mostra una piccola traduzione sopra le parole che stai imparando nella riga tradotta',
+          enableFirst: 'Abilita prima questa opzione:'
+        },
+        sizeMode: {
+          label: 'Modalità dimensione dei sottotitoli',
+          hint: 'Un\'altezza fissa con un elenco, o un numero esatto di sottotitoli',
+          height: 'Altezza fissa (scrolla tutti i sottotitoli)',
+          center: 'Numero di sottotitoli: attuale in mezzo',
+          page: 'Numero di sottotitoli: l\'attuale si sposta dall\'alto verso il basso'
+        },
+        visibleCount: 'Numero di sottotitoli sullo schermo',
+        pinVideo: {
+          attach: 'Spostare i sottotitoli insieme al video',
+          detach: 'Mantenere i sottotitoli in un unico posto sullo schermo',
+          noVideo: 'Spostare i sottotitoli insieme al video (video non trovato)'
         },
         interactiveTranslation: {
           label: 'Traduzione interattiva',

@@ -485,7 +485,9 @@ export const uz: TranslationSchema = {
       titleCenter: 'Rejmi: faol markazlashtirilgan (oʻngdan pastga  tugmasini bosing)',
       titlePage: 'Rejmi: faol Yuqoridan pastga (oʻrtada  tugmasini bosing)',
       center: 'markaz',
-      page: 'sahifa'
+      page: 'sahifa',
+      titleScroll: 'Rejmi: barcha subtitrlarni koʻrish (oʻrtada hozirgi subtitr uchun bosing)',
+      titleTopDown: 'Rejim: joriy subtitr yuqoridan pastga oʻtadi (barcha subtitrlarni koʻchirish uchun bosing)'
     },
     sectionsView: 'Tarjima boʻlimlari koʻrinishi',
     blurWordTranslationDefault: 'Andoza soʻz tarjimasini koʻrsatish',
@@ -1130,6 +1132,28 @@ export const uz: TranslationSchema = {
           off: 'Qayta tiklanmagan',
           word: 'Soʻzning boshiga',
           segment: 'Segmentning boshigacha'
+        },
+        originalCaption: {
+          label: 'Soʻzlarning yuqoridagi tarjimasi (asl nusxa)',
+          hint: 'Asl subtitrlarda oʻrganayotgan soʻzlar ustida kichik tarjimani koʻrsatish'
+        },
+        translationCaption: {
+          label: 'Soʻzlarning yuqoridagi tarjimasi (tarjima qilingan satr)',
+          hint: 'Tarjima qilingan satrda oʻrganayotgan soʻzlar ustida kichik tarjimani koʻrsating',
+          enableFirst: 'Avval ushbu moslamani yoqing:'
+        },
+        sizeMode: {
+          label: 'Subtitr oʻlchami rejimi',
+          hint: 'Qat\'iy balandlikdagi ro\'yxat yoki subtitrlarning aniq soni',
+          height: 'Oʻrnatilgan balandlik (hamma subtitrlarni koʻchirish)',
+          center: 'Subtitrlar soni: oʻrtadagi hozirgi',
+          page: 'Subtitrlar soni: hozirgi subtitr yuqoridan pastga koʻchiriladi'
+        },
+        visibleCount: 'Ekranda subtitrlar soni',
+        pinVideo: {
+          attach: 'Subtitrlarni video bilan birga koʻchirish',
+          detach: 'Subtitrlarni ekranda bir joyda saqlang',
+          noVideo: 'Subtitrlarni video bilan birga koʻchirish (video topilmadi)'
         },
         interactiveTranslation: {
           label: 'Interaktiv tarjima',

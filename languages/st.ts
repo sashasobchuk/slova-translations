@@ -485,7 +485,9 @@ export const st: TranslationSchema = {
       titleCenter: 'Mode: active Centered (tobetsa  e tla ba holimo ho ea tlase)',
       titlePage: 'Mokhoa: o sebetsang Ho tloha holimo ho ea tlase (tobetsa  e tla ba bohareng)',
       center: 'bohareng',
-      page: 'leqephe'
+      page: 'leqephe',
+      titleScroll: 'Mokhoa: phetla li-subtitle tsohle (tobetsa ea hajoale bohareng)',
+      titleTopDown: 'Mokhoa: mongolo oa hona joale o tloha holimo ho ea tlase (tobetsa ho phetla mongolo oohle)'
     },
     sectionsView: 'Ho shebella likarolo tsa phetolelo',
     blurWordTranslationDefault: 'Phetolelo ea lentsoe e sa hlakang ka boiketsetso',
@@ -1130,6 +1132,28 @@ export const st: TranslationSchema = {
           off: 'Ntle le ho khutlisa',
           word: 'Qalong ea lentsoe',
           segment: 'Ho ea qalong ea karolo'
+        },
+        originalCaption: {
+          label: 'Phetolelo e ka holimo ho mantsoe (ea pele)',
+          hint: 'Bontša phetolelo e nyenyane ka holim\'a mantsoe ao u ithutang \'ona lihloohong tsa pele'
+        },
+        translationCaption: {
+          label: 'Phetolelo e ka holimo ho mantsoe (moleng o fetoletsoeng)',
+          hint: 'Bontša phetolelo e nyenyane ka holim\'a mantsoe ao u ithutang \'ona moleng o fetoletsoeng',
+          enableFirst: 'Khetha khetho ena pele:'
+        },
+        sizeMode: {
+          label: 'Mokhoa oa boholo ba mongolo',
+          hint: 'Bophahamo bo sa fetoheng bo nang le lethathamo, kapa palo e tobileng ea lihloohoana',
+          height: 'Bophahamo bo sa fetoheng (scroll all subtitles)',
+          center: 'Palo ea li-subtitle: ea hona joale e bohareng',
+          page: 'Palo ea lihloohoana: ea hona joale e tloha holimo ho ea tlaase'
+        },
+        visibleCount: 'Palo ea li-subtitle skrineng',
+        pinVideo: {
+          attach: 'Tsamaisa li-subtitles hammoho le video',
+          detach: 'Boloka li-subtitle sebakeng se le seng skrineng',
+          noVideo: 'Tsamaisa li-subtitles hammoho le video (video ha e fumanoe)'
         },
         interactiveTranslation: {
           label: 'Phetolelo e kopanetsoeng',

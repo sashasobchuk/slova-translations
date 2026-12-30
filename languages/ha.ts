@@ -486,7 +486,9 @@ export const ha: TranslationSchema = {
       titleCenter: 'Yanayi: mai aiki a tsakiya (danna — zai zama daga sama zuwa kasa)',
       titlePage: 'Yanayi: mai aiki daga sama zuwa kasa (danna — zai zama a tsakiya)',
       center: 'tsakiya',
-      page: 'shafi'
+      page: 'shafi',
+      titleScroll: 'Yanayi: gungura duk subtitles (danna ga halin yanzu daya a tsakiyar)',
+      titleTopDown: 'Yanayin: yanzu subtitle motsa daga sama zuwa kasa (danna don gungurawa duk subtitles)'
     },
     sectionsView: 'Duban sassan fassara',
     blurWordTranslationDefault: 'Gina fassarar kalma ta atomatik',
@@ -1139,6 +1141,28 @@ export const ha: TranslationSchema = {
           off: 'Ba tare da sake juyawa ba',
           word: 'Zuwa farkon kalmar',
           segment: 'Zuwa farkon ɓangaren'
+        },
+        originalCaption: {
+          label: 'Fassarar sama da kalmomi (asalin)',
+          hint: 'Nuna karamin fassara sama da kalmomin da kake koyo a cikin ainihin subtitles'
+        },
+        translationCaption: {
+          label: 'Fassarar sama da kalmomi (layi da aka fassara)',
+          hint: 'Nuna karamin fassarar sama da kalmomin da kake koyo a cikin layin da aka fassara',
+          enableFirst: 'Enable wannan zaɓi na farko:'
+        },
+        sizeMode: {
+          label: 'Yanayin girman subtitle',
+          hint: 'A gyarawa tsawo tare da jerin, ko wani ainihin yawan subtitles',
+          height: 'Tsayayyen tsawo (juya duk subtitles)',
+          center: 'Yawan subtitles: halin yanzu daya a tsakiyar',
+          page: 'Yawan subtitles: halin yanzu daya motsa daga sama zuwa kasa'
+        },
+        visibleCount: 'Yawan subtitles a kan allon',
+        pinVideo: {
+          attach: 'Matsar subtitles tare da bidiyo',
+          detach: 'Ci gaba subtitles a wuri guda a kan allon',
+          noVideo: 'Matsar subtitles tare da bidiyo (bidiyo ba a samu)'
         },
         interactiveTranslation: {
           label: 'Fassarar hulɗa',

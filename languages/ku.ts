@@ -486,7 +486,9 @@ export const ku: TranslationSchema = {
       titleCenter: 'Rewş: di navendê de çalak (bikirtîne — dê ji jor ber bi jêr ve bibe)',
       titlePage: 'Rewş: ji jor ber bi jêr ve çalak (bikirtîne — dê di navendê de bibe)',
       center: 'navend',
-      page: 'rûpel'
+      page: 'rûpel',
+      titleScroll: 'Mode: scroll hemû subtitles (click ji bo yek niha li navîn)',
+      titleTopDown: 'Mode: subtitle niha ji jor ber bi jêr diçe (click to scroll hemû subtitles)'
     },
     sectionsView: 'Dîtina beşên wergerê',
     blurWordTranslationDefault: 'Wergera peyvê bi xwerû reş bike',
@@ -1127,6 +1129,28 @@ export const ku: TranslationSchema = {
           off: 'Bê rewind',
           word: 'Ji bo destpêka peyvê',
           segment: 'Ji bo destpêka beşa'
+        },
+        originalCaption: {
+          label: 'Wergera li ser peyvan (orijînal)',
+          hint: 'Show a veguhastina biçûk li jor peyvên ku tu di xwendina di subtitles original'
+        },
+        translationCaption: {
+          label: 'Wergera li ser peyvan (xeta wergerandî)',
+          hint: 'Di rêza wergerandî de wergerek biçûk li jor peyvên ku hûn hîn dibin nîşan bidin',
+          enableFirst: 'Berî her tiştî vê vebijêrkê çalak bike:'
+        },
+        sizeMode: {
+          label: 'Modeya Mezinahiya Subtitle',
+          hint: 'A height sabît bi lîsteya, an jî hejmareke tam ji subtitles',
+          height: 'Bilindbûna Fixed (her subtitles scroll)',
+          center: 'Hejmara subtitles: yek niha li navîn',
+          page: 'Hejmara subtitles: yek niha diçe ji jor heta bin'
+        },
+        visibleCount: 'Hejmara subtitles li ser ekranê',
+        pinVideo: {
+          attach: 'Move subtitles bi hev re bi video',
+          detach: 'Keep subtitles li yek cihê li ser screen',
+          noVideo: 'Move subtitles bi hev re bi video (video nehatiye dîtin)'
         },
         interactiveTranslation: {
           label: 'Wergera Interaktîf',

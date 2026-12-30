@@ -493,7 +493,9 @@ export const fil: TranslationSchema = {
       titleCenter: 'Mode: aktibo sa Gitna (i-click — magiging mula taas pababa)',
       titlePage: 'Mode: aktibo Mula Taas Pababa (i-click — magiging sa gitna)',
       center: 'gitna',
-      page: 'pahina'
+      page: 'pahina',
+      titleScroll: 'Mode: i-scroll ang lahat ng mga subtitle (click para sa kasalukuyang isa sa gitna)',
+      titleTopDown: 'Mode: kasalukuyang subtitle lumilipat mula sa itaas hanggang sa ibaba (click upang mag-scroll ang lahat ng mga subtitle)'
     },
     sectionsView: 'Tingnan ng mga seksyon ng pagsasalin',
     blurWordTranslationDefault: 'I-blur ang pagsasalin ng salita bilang default',
@@ -1148,6 +1150,28 @@ export const fil: TranslationSchema = {
           off: 'Walang pag-rewind',
           word: 'Sa simula ng salita',
           segment: 'Sa simula ng segment'
+        },
+        originalCaption: {
+          label: 'Pagsasalin sa itaas ng mga salita (orihinal)',
+          hint: 'Ipakita ang isang maliit na pagsasalin sa itaas ng mga salita na iyong natutunan sa orihinal na subtitles'
+        },
+        translationCaption: {
+          label: 'Pagsasalin sa itaas ng mga salita (na isinalin na linya)',
+          hint: 'Ipakita ang isang maliit na pagsasalin sa itaas ng mga salita na iyong natutunan sa isinalin na linya',
+          enableFirst: 'I-enable muna ang pagpipiliang ito:'
+        },
+        sizeMode: {
+          label: 'Mode ng laki ng subtitle',
+          hint: 'Isang nakapirming taas na may isang listahan, o isang eksaktong bilang ng mga subtitle',
+          height: 'Fixed taas (scroll ang lahat ng mga subtitle)',
+          center: 'Bilang ng mga subtitle: kasalukuyang isa sa gitna',
+          page: 'Bilang ng mga subtitle: kasalukuyang isa ay gumagalaw mula sa itaas hanggang sa ibaba'
+        },
+        visibleCount: 'Bilang ng mga subtitle sa screen',
+        pinVideo: {
+          attach: 'Ilipat ang mga subtitle kasama ang video',
+          detach: 'Panatilihin ang mga subtitle sa isang lugar sa screen',
+          noVideo: 'Ilipat ang mga subtitle kasama ang video (video ay hindi natagpuan)'
         },
         interactiveTranslation: {
           label: 'Interaktif na pagsasalin',
