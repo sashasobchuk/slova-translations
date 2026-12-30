@@ -3,588 +3,588 @@
   "files": {
     "uk": {
       "path": "uk.ts",
-      "md5": "701c3e8e046d2a179579316b479645e8",
-      "size": 283251
+      "md5": "34f61a121e1118bdfc5ed6c1443181fb",
+      "size": 369508
     },
     "af": {
       "path": "languages/af.ts",
-      "md5": "beab6ec4f5ede82e640c4912edb1122b",
-      "size": 205809
+      "md5": "e61f7fa771da6cd257f170a9c7002164",
+      "size": 269087
     },
     "am": {
       "path": "languages/am.ts",
-      "md5": "140e2b71226d60e90d0f1f382cfd0982",
-      "size": 282530
+      "md5": "331d95e5847b4b0545e575266d3aaa01",
+      "size": 369975
     },
     "ar": {
       "path": "languages/ar.ts",
-      "md5": "8f92490b6d8e22c47bd3fe4fd826c60a",
-      "size": 259631
+      "md5": "8d02777448b9fbefdadd2598853c7816",
+      "size": 339070
     },
     "as": {
       "path": "languages/as.ts",
-      "md5": "81c92125eff89ec8585a36587ef3866f",
-      "size": 379796
+      "md5": "43a6c0b903096325fb1eef75aabae8bd",
+      "size": 490307
     },
     "ast": {
       "path": "languages/ast.ts",
-      "md5": "98324865d7c613743b09fe8209e0bbab",
-      "size": 220080
+      "md5": "dffc3f05b61c507471078fbf365786cb",
+      "size": 286511
     },
     "az": {
       "path": "languages/az.ts",
-      "md5": "54af79f6a929789c608a032b3af6eb2a",
-      "size": 217363
+      "md5": "a7a97ce12d0995c9144eb61928dcd909",
+      "size": 284362
     },
     "ba": {
       "path": "languages/ba.ts",
-      "md5": "4ec08a1b0a92407809eea477d0b479a1",
-      "size": 292139
+      "md5": "b6227b64ca31c49b566aa473189da111",
+      "size": 380297
     },
     "be": {
       "path": "languages/be.ts",
-      "md5": "06086772ece6a1a1b5e6bbaabcaa8d61",
-      "size": 295628
+      "md5": "86647a3ec316a4f7b367072b28a3490e",
+      "size": 384115
     },
     "bg": {
       "path": "languages/bg.ts",
-      "md5": "da83b0855691c8ca20104cd98ffa6b39",
-      "size": 302276
+      "md5": "811f3e567013267acbee2e77767bc494",
+      "size": 390249
     },
     "bn": {
       "path": "languages/bn.ts",
-      "md5": "0e38f94e1f3392c127357cc372cae97d",
-      "size": 356313
+      "md5": "0a393c16475f98a459415ac73aaca9d5",
+      "size": 460240
     },
     "bs": {
       "path": "languages/bs.ts",
-      "md5": "928c1a28648a5ac1b43f198efe8ea9de",
-      "size": 201022
+      "md5": "3c55ceaa8785de66386320df1251443d",
+      "size": 261970
     },
     "ca": {
       "path": "languages/ca.ts",
-      "md5": "36b9dcfaf33708e9e0ded75c33f19b05",
-      "size": 220518
+      "md5": "4f9670eeba8a1ce1462a9bc6207c0b30",
+      "size": 286851
     },
     "ceb": {
       "path": "languages/ceb.ts",
-      "md5": "f9fa0e5b4d492519b9fae71998ff16f6",
-      "size": 224584
+      "md5": "66f0fa5c106806b67031162e7f5584c8",
+      "size": 296970
     },
     "ckb": {
       "path": "languages/ckb.ts",
-      "md5": "5467aa1b1e93b2b0a950f4a163452460",
-      "size": 294745
+      "md5": "2171846f7c5fe4e3a72a2784c9de10ad",
+      "size": 382228
     },
     "cs": {
       "path": "languages/cs.ts",
-      "md5": "18efeef87ab95fd03eaad0927a3e238f",
-      "size": 205964
+      "md5": "9fed8290e5d01dd6970123fc3f8bd25a",
+      "size": 269171
     },
     "cy": {
       "path": "languages/cy.ts",
-      "md5": "e42d61f2e50f7dada918631ed1e63c00",
-      "size": 212341
+      "md5": "1c1be2e3d23c959a5edae707c6f7eb7f",
+      "size": 278924
     },
     "da": {
       "path": "languages/da.ts",
-      "md5": "cea22043bb7457139ee8be2cc435a454",
-      "size": 204400
+      "md5": "c774f3bea339da54cd942d7cc6eebc5c",
+      "size": 266687
     },
     "de": {
       "path": "languages/de.ts",
-      "md5": "22092e40c096d842e937261cb85bd133",
-      "size": 219132
+      "md5": "97ffc27b8f19da29b083a3461c95b8f4",
+      "size": 286418
     },
     "el": {
       "path": "languages/el.ts",
-      "md5": "7c6bb4a7234b319fda10b910f8f56d04",
-      "size": 323425
+      "md5": "079f9d2d7493e187750ad4172fcff990",
+      "size": 420897
     },
     "en": {
       "path": "languages/en.ts",
-      "md5": "7b4b06719e874eadcc690d85eb249fa0",
-      "size": 201032
+      "md5": "07fa040852a821c1c17cf667411b7110",
+      "size": 263690
     },
     "eo": {
       "path": "languages/eo.ts",
-      "md5": "c41c15fcd3eef845c7f2b14a3a4d6c75",
-      "size": 205059
+      "md5": "ded7465252648f72e09bbcc2141311a4",
+      "size": 268445
     },
     "es": {
       "path": "languages/es.ts",
-      "md5": "6e04ae86b5de952808f385eaecde734e",
-      "size": 218279
+      "md5": "6389931b706734f0fe6f3edf62a046da",
+      "size": 283550
     },
     "et": {
       "path": "languages/et.ts",
-      "md5": "deb170c7b6ff50fdc012a9b6a41b9a56",
-      "size": 200590
+      "md5": "d91c83dc9f93e61243f3c34c155cad30",
+      "size": 262122
     },
     "eu": {
       "path": "languages/eu.ts",
-      "md5": "2e8b7294e320920ec7d047d8fec31928",
-      "size": 209526
+      "md5": "e7e3d2c41eae37903681e760465e8795",
+      "size": 272605
     },
     "fa": {
       "path": "languages/fa.ts",
-      "md5": "657cad524f6dc13ee30f14a7226d5b03",
-      "size": 271071
+      "md5": "85372752bbc0bca191c4b8a843dd2c2f",
+      "size": 355426
     },
     "fi": {
       "path": "languages/fi.ts",
-      "md5": "fd900dd080346bb57c75ad294971acc2",
-      "size": 209834
+      "md5": "4e01306bfa5d5aeea1ffdbe635656d05",
+      "size": 273526
     },
     "fil": {
       "path": "languages/fil.ts",
-      "md5": "7800c3f6e79f953c6c3ccf33ee7baec3",
-      "size": 204996
+      "md5": "2954709c3317fc25545cac63d9fe6742",
+      "size": 276372
     },
     "fo": {
       "path": "languages/fo.ts",
-      "md5": "21dd7978f3f1d14697279984b7b45b46",
-      "size": 212223
+      "md5": "4fcb3ffe4bffc8e46a567aff3a61f2e7",
+      "size": 277591
     },
     "fr": {
       "path": "languages/fr.ts",
-      "md5": "271e1a75f1bdb48590631cf3bb481042",
-      "size": 219977
+      "md5": "1489dcd5f22da083cd07ccc1233e218c",
+      "size": 287724
     },
     "ga": {
       "path": "languages/ga.ts",
-      "md5": "20905b3e4afd52669989ede443bfbeba",
-      "size": 225136
+      "md5": "666980d472e6a8171af83fe90b416a5d",
+      "size": 295119
     },
     "gd": {
       "path": "languages/gd.ts",
-      "md5": "174c2d685c7a6abce88096e6eafd8513",
-      "size": 236823
+      "md5": "2d8843b74719eb235b30791a3023ee3c",
+      "size": 309715
     },
     "gl": {
       "path": "languages/gl.ts",
-      "md5": "1de619db19c13b771878be955d56aa13",
-      "size": 214857
+      "md5": "b23108e92ca1faed31780d383e9d90ad",
+      "size": 279846
     },
     "gu": {
       "path": "languages/gu.ts",
-      "md5": "bc97d1a149bcaf5830e4ce16b28cf9df",
-      "size": 361578
+      "md5": "6fc82ac4d5b41a2441d7900896ddaf7e",
+      "size": 473809
     },
     "ha": {
       "path": "languages/ha.ts",
-      "md5": "008c3f8b59fce5bef341055b86b7a80f",
-      "size": 204327
+      "md5": "3c509c29e2c63a5102f21bbb012614de",
+      "size": 269131
     },
     "he": {
       "path": "languages/he.ts",
-      "md5": "acb377063e799c5dc77a2c736a3cf80b",
-      "size": 238127
+      "md5": "e17067463500da53af297940cba730af",
+      "size": 313117
     },
     "hi": {
       "path": "languages/hi.ts",
-      "md5": "bf21468d16bebc9f3aa312ec7d1e6108",
-      "size": 357218
+      "md5": "5301873efc58062d2d2fa632995da98d",
+      "size": 466049
     },
     "hr": {
       "path": "languages/hr.ts",
-      "md5": "ad4b762530e3bdec7ff0b04e9e9243e7",
-      "size": 205477
+      "md5": "b54835dbe88a88e46253148661471877",
+      "size": 267542
     },
     "ht": {
       "path": "languages/ht.ts",
-      "md5": "bf45bb6d5a43f0983f3498440243cd67",
-      "size": 196680
+      "md5": "8356cde0a92303714a772ee1c265bf50",
+      "size": 257255
     },
     "hu": {
       "path": "languages/hu.ts",
-      "md5": "87a20cc39fac8bdb18c95458681fd5a3",
-      "size": 221034
+      "md5": "fccbd3bca3257a019f2fd9139768ae57",
+      "size": 286935
     },
     "hy": {
       "path": "languages/hy.ts",
-      "md5": "0e4d5d7a9c2d400eb864b811c8cf1622",
-      "size": 307579
+      "md5": "a47eccf3569dc922bdd888dc92a03956",
+      "size": 401103
     },
     "id": {
       "path": "languages/id.ts",
-      "md5": "e3d19bd33926e567c2c76ec35266d855",
-      "size": 204536
+      "md5": "71c51a912373efbf773534cd6b1de8c7",
+      "size": 267195
     },
     "ig": {
       "path": "languages/ig.ts",
-      "md5": "1ca851cc706cff14b3ac090b9e912d5b",
-      "size": 227266
+      "md5": "c3059797a9bf879ddb0ebe00e9ccde71",
+      "size": 299202
     },
     "is": {
       "path": "languages/is.ts",
-      "md5": "8220e515164cd04ecb50c056eb66adeb",
-      "size": 209853
+      "md5": "90c219f93c31fe0942fcfc925129ea34",
+      "size": 274641
     },
     "it": {
       "path": "languages/it.ts",
-      "md5": "6874eff080e41aa16ad350f3be0dd438",
-      "size": 207852
+      "md5": "1c156abbaef0fbf5349386714f784dc4",
+      "size": 273323
     },
     "ja": {
       "path": "languages/ja.ts",
-      "md5": "4aee2379ec384887f55a82902c1217d8",
-      "size": 230626
+      "md5": "2c142b7e30539b64ea3f764a2553dc6d",
+      "size": 299489
     },
     "jv": {
       "path": "languages/jv.ts",
-      "md5": "25de63496cec0c304f2cf0bd1bb59859",
-      "size": 199671
+      "md5": "3cb6a3729b1bb41af6637994ef7d3a5f",
+      "size": 264229
     },
     "ka": {
       "path": "languages/ka.ts",
-      "md5": "ea6c7fd09ce62ac12601df23708b9e46",
-      "size": 391861
+      "md5": "1a5409abc3dc98289c7981d16ea0b9f0",
+      "size": 509262
     },
     "kk": {
       "path": "languages/kk.ts",
-      "md5": "479e24e7aac2fb6fd4ed79931cccf471",
-      "size": 293615
+      "md5": "5861ce7147464e5e45a3493e6c5c8d33",
+      "size": 383872
     },
     "km": {
       "path": "languages/km.ts",
-      "md5": "5a6921fbfd85bdc5a1280fa760ea838c",
-      "size": 376695
+      "md5": "b6d95eb9ac6b423b546316c4182104d9",
+      "size": 494646
     },
     "kn": {
       "path": "languages/kn.ts",
-      "md5": "b8b4069f554fb825b3d6999cb30d96f8",
-      "size": 412702
+      "md5": "41ead69e10e4ef24508d0613d4cf5356",
+      "size": 537812
     },
     "ko": {
       "path": "languages/ko.ts",
-      "md5": "fa929807e01d9335ff431af4fd3ad63b",
-      "size": 220327
+      "md5": "a52dcabc2daa18c4bffd2576c48e2499",
+      "size": 285083
     },
     "ks": {
       "path": "languages/ks.ts",
-      "md5": "6e1093753c78272f5a74e82e92bb4374",
-      "size": 293613
+      "md5": "0f8d1c03b52cea2bf49736564e16b121",
+      "size": 382625
     },
     "ku": {
       "path": "languages/ku.ts",
-      "md5": "3b5f9c6a272ca7bcfa97b0b30c29db5a",
-      "size": 212267
+      "md5": "fab7fb1624a57b16621f72e3cf950379",
+      "size": 278191
     },
     "ky": {
       "path": "languages/ky.ts",
-      "md5": "fb36500cf6cd684b180582f67ff8be20",
-      "size": 301673
+      "md5": "181efb3d9a684a394efedf67f589df1b",
+      "size": 392475
     },
     "lb": {
       "path": "languages/lb.ts",
-      "md5": "15440e7a4da3e060fd44c589b2195eb1",
-      "size": 214270
+      "md5": "27557ed2dc7579921c17776c12a16bb3",
+      "size": 280865
     },
     "lo": {
       "path": "languages/lo.ts",
-      "md5": "3c3993dbabb70aa7090972f4882a7a53",
-      "size": 364238
+      "md5": "a88993f3e12e747f6a81c36854b850de",
+      "size": 477942
     },
     "lt": {
       "path": "languages/lt.ts",
-      "md5": "9b8b14644784e7b7dd98f6118db8a5d0",
-      "size": 214552
+      "md5": "0bf144c5e8d953b8c3bf76e0ec8bf36a",
+      "size": 280124
     },
     "lv": {
       "path": "languages/lv.ts",
-      "md5": "1fb3cfa1a4d0ab40588a79a521293549",
-      "size": 211213
+      "md5": "d29db576c4be7ff90d27caab772d8393",
+      "size": 275965
     },
     "mg": {
       "path": "languages/mg.ts",
-      "md5": "f81926cb7db863018c393b2c867dddc1",
-      "size": 233326
+      "md5": "7d4aa2edc2cf5deb2724a687ead3eae2",
+      "size": 304630
     },
     "mi": {
       "path": "languages/mi.ts",
-      "md5": "7fb63907712873d0a39ff0180c1f766e",
-      "size": 227119
+      "md5": "9289cc6a260793dadf1f8ff45b1cb1c7",
+      "size": 297100
     },
     "mk": {
       "path": "languages/mk.ts",
-      "md5": "3aafe5baa3d04a9924c9c7fe6dd64c5f",
-      "size": 307554
+      "md5": "d5f0a56e58e78e69f27b22f0cbedd901",
+      "size": 398562
     },
     "ml": {
       "path": "languages/ml.ts",
-      "md5": "5aa77c5843332360177351c3f48b6f68",
-      "size": 445118
+      "md5": "fa39099143e0f5d1c61bfcf12e57f957",
+      "size": 578077
     },
     "mn": {
       "path": "languages/mn.ts",
-      "md5": "ac4f4320de8d663dd8f16e4ede44f9b1",
-      "size": 296410
+      "md5": "1fee98c6ef41f8421ded1a984dc923d3",
+      "size": 384532
     },
     "mr": {
       "path": "languages/mr.ts",
-      "md5": "ea5970863736f1a5bc087a02568849b0",
-      "size": 356496
+      "md5": "cd7aa646ec0d48e4e6189908036c12d7",
+      "size": 471151
     },
     "ms": {
       "path": "languages/ms.ts",
-      "md5": "7fc014a478a74cf4769aaf144af2ecee",
-      "size": 210835
+      "md5": "055f1ff02771154d8deb6b4d664d5999",
+      "size": 278254
     },
     "mt": {
       "path": "languages/mt.ts",
-      "md5": "cb3940e8d989a3db0a67fb8efc98f0f7",
-      "size": 218399
+      "md5": "824407b9b3fa741245501078d2e7cbc1",
+      "size": 284882
     },
     "my": {
       "path": "languages/my.ts",
-      "md5": "934136689ac1f2f721ebe049f500bd07",
-      "size": 433471
+      "md5": "b0a2e11c25e2c23d3733ae814e7ff136",
+      "size": 558223
     },
     "ne": {
       "path": "languages/ne.ts",
-      "md5": "38389ce943d075f58eea4768356244b1",
-      "size": 383806
+      "md5": "88786743374c3b2712cb65a419206607",
+      "size": 502601
     },
     "nl": {
       "path": "languages/nl.ts",
-      "md5": "423580f552afc2b7ca4bba3607d382d4",
-      "size": 201988
+      "md5": "7d09e92e29292055f1a3b7062bee3a1e",
+      "size": 266684
     },
     "nn": {
       "path": "languages/nn.ts",
-      "md5": "0a1cb5f78a1f56ab23353d6dd14bb328",
-      "size": 202260
+      "md5": "56c2bc0b2c5b84015458bdbef90f3d21",
+      "size": 264155
     },
     "no": {
       "path": "languages/no.ts",
-      "md5": "d0a25f1a0c396b125e330f9124473149",
-      "size": 202875
+      "md5": "0159700d8eae1065b5ab451207ef56ee",
+      "size": 264544
     },
     "ny": {
       "path": "languages/ny.ts",
-      "md5": "99b7ab69f66855abc3908163a0b8012e",
-      "size": 217167
+      "md5": "4c963063ef6b2ebca85c47e9079b1627",
+      "size": 285660
     },
     "om": {
       "path": "languages/om.ts",
-      "md5": "e4119dbd04bfa14abc7d1cc54b94b6ed",
-      "size": 219962
+      "md5": "aa120754510ae6d32f9c477c26343f92",
+      "size": 289178
     },
     "or": {
       "path": "languages/or.ts",
-      "md5": "34b448b3fbd51a60877e6115ead302a6",
-      "size": 394085
+      "md5": "faef2eac4bb1c4d582fc2fc203873f55",
+      "size": 506799
     },
     "pa": {
       "path": "languages/pa.ts",
-      "md5": "ae90631ce556271fbba6da51d7ee3c33",
-      "size": 365082
+      "md5": "0a893590fb027d8362af252fd8ab7358",
+      "size": 480536
     },
     "pl": {
       "path": "languages/pl.ts",
-      "md5": "6a95b95fd9910d3ff427b2a24d748a8a",
-      "size": 211166
+      "md5": "da233428a84cd6dcc5086f38747a113d",
+      "size": 276886
     },
     "pnb": {
       "path": "languages/pnb.ts",
-      "md5": "270dd08636ec469909d30c5e72ebec7a",
-      "size": 263758
+      "md5": "e0825f2641a7bd50520426a32212de0a",
+      "size": 325248
     },
     "ps": {
       "path": "languages/ps.ts",
-      "md5": "82666db37e90637f19afd9e7ea0a1a55",
-      "size": 277035
+      "md5": "a2ff56ad367a5eacfca1c56d2a2cf15d",
+      "size": 361600
     },
     "pt": {
       "path": "languages/pt.ts",
-      "md5": "5bfe17d26810c2e87f7dc60fc6fc93c7",
-      "size": 214980
+      "md5": "6edd895b223c50b90d66545cf8866417",
+      "size": 280383
     },
     "ro": {
       "path": "languages/ro.ts",
-      "md5": "7c7dd14f17f311f553b44fef38d658e8",
-      "size": 216454
+      "md5": "cb57f745bdd6f10d39dcc3d174b34ee7",
+      "size": 285557
     },
     "ru": {
       "path": "languages/ru.ts",
-      "md5": "7829a113771e0cb784b3d576366dc53d",
-      "size": 283489
+      "md5": "5bc5a56f1265a8166d2ca3305c14949c",
+      "size": 372499
     },
     "rw": {
       "path": "languages/rw.ts",
-      "md5": "abb44307fe6858abf3ec8b964abfbfcc",
-      "size": 221157
+      "md5": "c87825f4a34a121c3d98a859dd4f4b50",
+      "size": 288734
     },
     "sa": {
       "path": "languages/sa.ts",
-      "md5": "b95bf8f5a67fa742c17dd4dd8ec03be6",
-      "size": 386819
+      "md5": "918aaa149d02844118914608961c74da",
+      "size": 492319
     },
     "sd": {
       "path": "languages/sd.ts",
-      "md5": "e1b6a886b6640e50ee25445c4549133d",
-      "size": 269985
+      "md5": "a11aacfb37102e107562cb6df7ca7e19",
+      "size": 353333
     },
     "si": {
       "path": "languages/si.ts",
-      "md5": "0f8450fb9a19b318a29bf5b643fac600",
-      "size": 370341
+      "md5": "6950f18be0fe71c8a421f59ff05e78da",
+      "size": 480489
     },
     "sk": {
       "path": "languages/sk.ts",
-      "md5": "72dcc697110bdf1d8d7905ac1fae07e7",
-      "size": 209747
+      "md5": "bee7668f0ecde2e436d74ed574fcef5a",
+      "size": 273007
     },
     "sl": {
       "path": "languages/sl.ts",
-      "md5": "44e732b078ef355267acb4db36660f01",
-      "size": 203157
+      "md5": "44a7d0e53f98205f20e402499d98413b",
+      "size": 264309
     },
     "sm": {
       "path": "languages/sm.ts",
-      "md5": "145b67e51660285d0786fdb54ba39022",
-      "size": 221349
+      "md5": "72d665bb318ee8623880e60142d528ed",
+      "size": 288791
     },
     "sn": {
       "path": "languages/sn.ts",
-      "md5": "af963c5d088d30e021b157a8ad364640",
-      "size": 214103
+      "md5": "0f76a4887603a6da41457be7363e84b6",
+      "size": 280100
     },
     "so": {
       "path": "languages/so.ts",
-      "md5": "55d9fc3c878ea87de3d45723dd84534a",
-      "size": 221525
+      "md5": "05cb45d85c16b0a4d8b4416d14478f24",
+      "size": 289374
     },
     "sq": {
       "path": "languages/sq.ts",
-      "md5": "c2781c9bb41559578643457109ab8b85",
-      "size": 216309
+      "md5": "7efea6804e4139252c0941f0b6db5eab",
+      "size": 283428
     },
     "sr": {
       "path": "languages/sr.ts",
-      "md5": "15b71ebf1baf68b1656baa185839f4d1",
-      "size": 201869
+      "md5": "6265363e3e6a41c07c3fe98e50711bda",
+      "size": 263459
     },
     "st": {
       "path": "languages/st.ts",
-      "md5": "29036fcbd945770c2ef304c8f235012d",
-      "size": 219714
+      "md5": "80c90836a8b3b40f4ec26808313f7e45",
+      "size": 289675
     },
     "su": {
       "path": "languages/su.ts",
-      "md5": "e9415afbd19f4a6c73964e0753668744",
-      "size": 204316
+      "md5": "2d0bf541eedbb8a3218e18358e344f9e",
+      "size": 268856
     },
     "sv": {
       "path": "languages/sv.ts",
-      "md5": "ba44729ee194c4513f883a78ef6e56e4",
-      "size": 199794
+      "md5": "1da6dd8a580c44ee0666d619a2c91460",
+      "size": 262851
     },
     "sw": {
       "path": "languages/sw.ts",
-      "md5": "b7da43e714270aa652efefa965ed5a52",
-      "size": 206654
+      "md5": "0f49f5b932f8dac53f24fc5f842ec7ce",
+      "size": 270603
     },
     "ta": {
       "path": "languages/ta.ts",
-      "md5": "4cdf750bcc8018c7fd7653b7dcffe2f8",
-      "size": 446191
+      "md5": "3fbaf9c17055392a7066a2ce68ba9a1f",
+      "size": 587017
     },
     "te": {
       "path": "languages/te.ts",
-      "md5": "41908e1ad6e22cad418ad64ab484367a",
-      "size": 388893
+      "md5": "e9c8235b493abad8e9847fd0e6a9d015",
+      "size": 509503
     },
     "tg": {
       "path": "languages/tg.ts",
-      "md5": "34cc43769735cf36ac2b96b1da043350",
-      "size": 311564
+      "md5": "2b5dde18cdd5ad27d08420c954d889f3",
+      "size": 406336
     },
     "th": {
       "path": "languages/th.ts",
-      "md5": "72243562ceb2195b28117b4169b7f538",
-      "size": 352859
+      "md5": "127dfa9bfda022adcbb23154a306aa52",
+      "size": 462030
     },
     "ti": {
       "path": "languages/ti.ts",
-      "md5": "6ef4a8fb9fef1ccf07eadc40a09a6cba",
-      "size": 288340
+      "md5": "3a881a4c21a205091891397b4a618eae",
+      "size": 375171
     },
     "tk": {
       "path": "languages/tk.ts",
-      "md5": "61dcd108d9a0718f581dbd244d773084",
-      "size": 206635
+      "md5": "442eebc5d7ef8d7a6b40067efdd10878",
+      "size": 271251
     },
     "tr": {
       "path": "languages/tr.ts",
-      "md5": "f21d3a4b93da6db291227ba64bb7a2c0",
-      "size": 210066
+      "md5": "17e0d53c01c8ce21a3fd369efc3b25b0",
+      "size": 273334
     },
     "ts": {
       "path": "languages/ts.ts",
-      "md5": "d6096e940fe88ccb3215e6ea6fec389b",
-      "size": 232166
+      "md5": "c9327908f9b9cb3689ca4a98c3748164",
+      "size": 304581
     },
     "tt": {
       "path": "languages/tt.ts",
-      "md5": "12d78908a1fc7f0e4c968ab392c6ea39",
-      "size": 291931
+      "md5": "73e3d9731f9c0d4b4f7c76d2e657c894",
+      "size": 379579
     },
     "ug": {
       "path": "languages/ug.ts",
-      "md5": "b71c76a0cdf1590e364f414557f4667d",
-      "size": 306555
+      "md5": "c9e807c56b623759a3d3378dedd76b04",
+      "size": 399530
     },
     "ur": {
       "path": "languages/ur.ts",
-      "md5": "489c945794c91d15f0578a0f4aec445a",
-      "size": 281411
+      "md5": "23f3cb14c4e174468716f98eb85fc5d2",
+      "size": 368576
     },
     "uz": {
       "path": "languages/uz.ts",
-      "md5": "bbb5d2f736c5dee67630e53dcc70a275",
-      "size": 215936
+      "md5": "a1f66b7036050805a7fe5ae057285b30",
+      "size": 282215
     },
     "vi": {
       "path": "languages/vi.ts",
-      "md5": "62a581d032c3f851cb2efde0befcd636",
-      "size": 234314
+      "md5": "b17845aadec2ce71eb8dc9076552ac07",
+      "size": 304502
     },
     "xh": {
       "path": "languages/xh.ts",
-      "md5": "9377dfec1651f4a0c4bd749e1231446a",
-      "size": 217596
+      "md5": "bdaf32f55af6625fbac40cbda1465fa4",
+      "size": 284248
     },
     "yi": {
       "path": "languages/yi.ts",
-      "md5": "a65ca782d63995b51b3ed3c6fc8a10a0",
-      "size": 312147
+      "md5": "f18fff7b6abf101f03937f69bd3a2087",
+      "size": 406887
     },
     "yo": {
       "path": "languages/yo.ts",
-      "md5": "04311756ef8d0038f7b190cd19d1f41a",
-      "size": 247963
+      "md5": "ac9a8db9ab25d222cb0ab132d43ca14f",
+      "size": 327025
     },
     "yue": {
       "path": "languages/yue.ts",
-      "md5": "fd01ee6248cb8c77aced8c9a4466c4c0",
-      "size": 185107
+      "md5": "a4789ebc0286fae8ac25901a6fb2dac0",
+      "size": 241333
     },
     "zh-Hans": {
       "path": "languages/zh-Hans.ts",
-      "md5": "e8538bc7f8d914e8554e86e6a96f1145",
-      "size": 190864
+      "md5": "e116af496bef3f2a068514c2203bfb8a",
+      "size": 248553
     },
     "zh-Hant": {
       "path": "languages/zh-Hant.ts",
-      "md5": "3b2c956d1aedae881fbffc35953f0ba9",
-      "size": 191635
+      "md5": "7b4453a3b1059afc995d1f51297c5e2d",
+      "size": 249797
     },
     "zu": {
       "path": "languages/zu.ts",
-      "md5": "0767e47af687528e02deed2d389d4ca4",
-      "size": 217032
+      "md5": "40bf53416e97c3b851de04d44a7fd3ec",
+      "size": 284319
     }
   }
 }
