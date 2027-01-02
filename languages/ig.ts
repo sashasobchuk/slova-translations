@@ -1121,6 +1121,16 @@ export const ig: TranslationSchema = {
           label: 'Zochie ahịrị ndị e bepụrụ',
           hint: 'A na-ezobe ahịrị nke na-agafe n\'elu ma ọ bụ ala nke ndepụta ahụ ruo mgbe ọ dabara kpamkpam',
         },
+        swipeDeadZone: {
+          label: 'Mouse ngagharị mgbe swipe, px',
+          hint: 'Vidiyo anaghị akwụsịtụ mgbe ị swipechara ya. Ọ dịghị nsụgharị na-egosi ruo mgbe ị na-akpali òké n\'ihu karịa nke a.'
+        },
+        evenCenterActive: {
+          label: 'Ọnọdụ ndepụta okwu na-arụ ọrụ mgbe ọnụọgụ nke ahịrị bụ ọbụna',
+          hint: 'Họrọ n\'okpuru etiti iji hụ ahịrị ndị gara aga. Nke a na-enye gị oge iji gụọ nsụgharị ha.',
+          lower: 'N\'okpuru etiti',
+          upper: 'N\'elu etiti'
+        },
         autoScrollResume: {
           label: 'Auto-scroll malitegharịa, s',
           hint: 'Ole sekọnd na-enweghị ịpịgharịa ndepụta ahụ tupu akpaaka-ịpịgharịa na-agbanyeghachi. 0  agbanyela ya ọzọ',

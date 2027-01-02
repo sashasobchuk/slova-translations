@@ -1121,6 +1121,16 @@ export const ts: TranslationSchema = {
           label: 'Ku tumbeta tilayini leti tsemiweke',
           hint: 'Nxaxamelo lowu wu nga le henhla kumbe ehansi ka nxaxamelo wu ta tumbetiwa ku kondza wu ringana hi ku helela',
         },
+        swipeDeadZone: {
+          label: 'Ku famba ka mbeva endzhaku ko swipe, px',
+          hint: 'Vhidiyo a yi yimi endzhaku ka loko u yi khome hi voko. Ku hava vuhundzuluxeri lebyi nga ta humelela ku kondza loko u fambisa xikomba-nkarhi ekule ku tlula leswi.'
+        },
+        evenCenterActive: {
+          label: 'Xiyimo xa xitsalwana lexi tirhisiwaka loko nhlayo ya tilayini yi ringana',
+          hint: 'Tlilika laha ku nga le xikarhi leswaku u vona tilayini leti nga hundza. Leswi swi ku nyika nkarhi wo hlaya vuhundzuluxeri bya vona.',
+          lower: 'Ehansi exikarhi',
+          upper: 'Ehenhla exikarhi'
+        },
         autoScrollResume: {
           label: 'Rhekhodo ya vutomi, s',
           hint: 'Xana i tisekondi tingani leti u nga ti fambisangiki eka nxaxamelo ku nga si pfuriwa xiyimiso xo famba-famba? 0  u nga yi pfuli nakambe',

@@ -1129,6 +1129,16 @@ export const cs: TranslationSchema = {
           label: 'Skrýt oříznuté řádky',
           hint: 'Řádek, který částečně přesahuje horní či dolní okraj seznamu, se nezobrazí, dokud se nevejde celý',
         },
+        swipeDeadZone: {
+          label: 'Pohyb myši po stisknutí, px',
+          hint: 'Video se po stisknutí nezastaví. Žádný překlad se neobjeví, dokud nebudete pohybovat myší dále.'
+        },
+        evenCenterActive: {
+          label: 'Pozice aktivního titulku, když je počet řádků párný',
+          hint: 'Vyberte spodní střed, abyste viděli více předchozích řádků. To vám dává čas si přečíst jejich překlad.',
+          lower: 'Pod středem',
+          upper: 'Nad středem'
+        },
         autoScrollResume: {
           label: 'Obnovení automatického posunu, s',
           hint: 'Kolik sekund bez posouvání seznamu, než se automatický posun znovu zapne. 0 — nezapínat',

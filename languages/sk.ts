@@ -1119,6 +1119,16 @@ export const sk: TranslationSchema = {
           label: 'Skryť orezané riadky',
           hint: 'Riadok, ktorý čiastočne presahuje cez horný alebo dolný okraj zoznamu, je skrytý, kým sa nezmestí celý',
         },
+        swipeDeadZone: {
+          label: 'Pohyb myši po stlačení, px',
+          hint: 'Video sa po stlačení nezastaví. Žiadny preklad sa nezobrazí, kým nebudete pohybovať myšou ďalej.'
+        },
+        evenCenterActive: {
+          label: 'Pozícia aktívnych titulkov, keď je počet riadkov párny',
+          hint: 'Vyberte nižšie v strede, aby ste videli viac predchádzajúcich riadkov. To vám dáva čas prečítať si ich preklad.',
+          lower: 'Pod stredom',
+          upper: 'Nad stredom'
+        },
         autoScrollResume: {
           label: 'Obnovenie automatického posúvania, s',
           hint: 'Koľko sekúnd bez posúvania zoznamu potrvá, kým sa automatické posúvanie znova zapne. 0 — znova ho nezapínať',

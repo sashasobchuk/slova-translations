@@ -1129,6 +1129,16 @@ export const ro: TranslationSchema = {
           label: 'Ascunde rândurile tăiate',
           hint: 'Un rând care depășește parțial partea de sus sau de jos a listei nu este afișat până nu încape complet',
         },
+        swipeDeadZone: {
+          label: 'Mișcarea mouse-ului după deplasare, px',
+          hint: 'Videoclipul nu se opreşte după o mişcare. Nu apare nici o traducere până când mutați mouse-ul mai departe de acest lucru.'
+        },
+        evenCenterActive: {
+          label: 'Poziția de subtitrare activă atunci când numărul de linii este par',
+          hint: 'Alege sub centru pentru a vedea mai multe linii anterioare. Asta îţi dă timp să citeşti traducerea lor.',
+          lower: 'Sub centru',
+          upper: 'deasupra centrului'
+        },
         autoScrollResume: {
           label: 'Reluarea derulării automate, s',
           hint: 'Câte secunde fără derularea listei până când derularea automată se reactivează. 0 — nu o reactiva',

@@ -1121,6 +1121,16 @@ export const et: TranslationSchema = {
           label: 'Peida poolikud read',
           hint: 'Rida, mis ulatub osaliselt loendi üla- või alaosast välja, peidetakse, kuni see mahub täielikult',
         },
+        swipeDeadZone: {
+          label: 'Hiire liikumine pärast sirutamist, px',
+          hint: 'Video ei jää pausi peale vajutamist. Mingeid tõlkeid ei ilmne enne, kui liigutate hiirt kaugemale.'
+        },
+        evenCenterActive: {
+          label: 'Aktiivne subtiitrite asukoht, kui ridade arv on paariline',
+          hint: 'Valige keskelt alla, et näha rohkem varasemaid rida. See annab sulle aega nende tõlke lugemiseks.',
+          lower: 'Keskelt allapoole',
+          upper: 'Keskelt üleval'
+        },
         autoScrollResume: {
           label: 'Automaatkerimise taastamine, s',
           hint: 'Mitu sekundit ilma loendit kerimata kulub automaatkerimise taastumiseni. 0 — ära lülita tagasi sisse',

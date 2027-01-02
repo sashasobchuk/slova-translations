@@ -1121,6 +1121,16 @@ export const lt: TranslationSchema = {
           label: 'Slėpti nukirptas eilutes',
           hint: 'Eilutė, iš dalies išeinanti už sąrašo viršaus ar apačios, slepiama, kol telpa visa',
         },
+        swipeDeadZone: {
+          label: 'Pelės judėjimas po nusileidimo, px',
+          hint: 'Vaizdo įrašas nesustoja po paspaudimo. Nėra vertimo pasirodo, kol nukreipti pelę toliau nei tai.'
+        },
+        evenCenterActive: {
+          label: 'Aktyvi subtitrų padėtis, kai eilutės skaičius yra tolygus',
+          hint: 'Pasirinkite žemiau centro, kad pamatytumėte daugiau ankstesnių eilučių. Tai suteikia jums laiko perskaityti jų vertimą.',
+          lower: 'Žemiau nuo centro',
+          upper: 'Virš centro'
+        },
         autoScrollResume: {
           label: 'Automatinio slinkimo atnaujinimas, s',
           hint: 'Kiek sekundžių neslenkant sąrašo vėl įjungiamas automatinis slinkimas. 0 — neįjungti atgal',

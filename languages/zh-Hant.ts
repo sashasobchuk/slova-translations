@@ -1137,6 +1137,16 @@ export const zhHant: TranslationSchema = {
           label: '隱藏被截斷的行',
           hint: '部分超出清單頂部或底部的行，在完全放得下之前不會顯示',
         },
+        swipeDeadZone: {
+          label: '滑鼠在滑動後的移動,',
+          hint: '影片不會在滑動後暫停播放. 沒有任何翻譯會出現,'
+        },
+        evenCenterActive: {
+          label: '當行數為偶數時, 積極的字幕位置',
+          hint: '選擇下方的中心, 這讓你有時間閱讀他們的翻譯.',
+          lower: '在中心下方',
+          upper: '在中心上方'
+        },
         autoScrollResume: {
           label: '自動捲動恢復（秒）',
           hint: '清單多少秒未捲動後重新開啟自動捲動。0 表示不重新開啟',

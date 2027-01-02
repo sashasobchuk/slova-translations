@@ -1121,6 +1121,16 @@ export const ny: TranslationSchema = {
           label: 'Bisani mizere yodulidwa',
           hint: 'Mzere umene umapitirira pamwamba kapena pansi pa mndandanda umabisika mpaka utakwanira kwathunthu',
         },
+        swipeDeadZone: {
+          label: 'Kusuntha kwa mbewa pambuyo poyendetsa, px',
+          hint: 'Vidiyoyi siima pambuyo poigwedeza. Palibe matembenuzidwe amene amaoneka mpaka mutasuntha mbewa kupita patali kuposa apa.'
+        },
+        evenCenterActive: {
+          label: 'Ntchito omasulira malo pamene chiwerengero cha mizere ndi ngakhale',
+          hint: 'Sankhani m\'munsimu pakati kuti muone mizere yambiri yam\'mbuyo. Zimenezi zimakupatsani nthaŵi yoŵerenga matembenuzidwe awo.',
+          lower: 'Pansi pakati',
+          upper: 'Pamwamba pakati'
+        },
         autoScrollResume: {
           label: 'Kuyambiranso kwa Auto-scroll, s',
           hint: 'Kodi ndi masekondi angati osatembenuza mndandanda asanabwezeretse auto-scroll. 0  musayambitsenso',

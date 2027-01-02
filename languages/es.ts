@@ -1135,6 +1135,16 @@ export const es: TranslationSchema = {
           label: 'Ocultar filas recortadas',
           hint: 'Una fila que sobresale en parte por arriba o por abajo de la lista no se muestra hasta que cabe por completo',
         },
+        swipeDeadZone: {
+          label: 'Movimiento del ratón después del deslizamiento, px',
+          hint: 'El video no se detiene después de un deslizamiento. No aparece ninguna traducción hasta que muevas el ratón más allá de esto.'
+        },
+        evenCenterActive: {
+          label: 'Posición del subtítulo activo cuando el número de líneas es par',
+          hint: 'Elige debajo del centro para ver más líneas anteriores. Esto te da tiempo para leer su traducción.',
+          lower: 'Debajo del centro',
+          upper: 'Por encima del centro'
+        },
         autoScrollResume: {
           label: 'Reanudar desplazamiento automático, s',
           hint: 'Cuántos segundos sin desplazar la lista antes de reactivar el desplazamiento automático. 0: no reactivar',

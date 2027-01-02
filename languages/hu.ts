@@ -1121,6 +1121,16 @@ export const hu: TranslationSchema = {
           label: 'Csonka sorok elrejtése',
           hint: 'A részben a lista tetején vagy alján túlnyúló sor rejtve marad, amíg teljesen be nem fér',
         },
+        swipeDeadZone: {
+          label: 'Az egér mozgása az áthúzás után, px',
+          hint: 'A videó nem szünetelt meg egy csúsztatás után. Nem jelenik meg a fordítás, amíg tovább nem mozgatja az egeret.'
+        },
+        evenCenterActive: {
+          label: 'Az aktív felirat pozíciója, ha a sorok száma páros',
+          hint: 'Válassza a középső alá, hogy több korábbi soron lássa. Így van időd elolvasni a fordításukat.',
+          lower: 'Középpont alatt',
+          upper: 'Középpont fölött'
+        },
         autoScrollResume: {
           label: 'Automatikus görgetés folytatása, mp',
           hint: 'Hány másodperc görgetés nélküli idő után kapcsol vissza az automatikus görgetés. 0 — ne kapcsoljon vissza',

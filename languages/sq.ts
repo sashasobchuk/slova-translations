@@ -1121,6 +1121,16 @@ export const sq: TranslationSchema = {
           label: 'Fshih rreshta të prera',
           hint: 'Një rresht që pjesërisht shkon përtej majës ose fundit të listës fshihet derisa të përshtatet plotësisht',
         },
+        swipeDeadZone: {
+          label: 'Lëvizja e miut pas lëvizjes, px',
+          hint: 'Videoja nuk ndalet pas një lëvizjeje. Asnjë përkthim nuk shfaqet derisa ju të lëvizni miun më larg se kjo.'
+        },
+        evenCenterActive: {
+          label: 'Pozita e titullit aktiv kur numri i rreshtave është i barabartë',
+          hint: 'Zgjidh poshtë qendrës për të parë më shumë rreshta të mëparshme. Kjo të jep kohë të lexosh përkthimin e tyre.',
+          lower: 'Më poshtë qendrës',
+          upper: 'Mbi qendrën'
+        },
         autoScrollResume: {
           label: 'CV me rrotullim automatik, s',
           hint: 'Sa sekonda pa rrëshqitur listën para se rrëshqimi automatik të aktivizohet përsëri. 0  mos e ndez përsëri',

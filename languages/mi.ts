@@ -1121,6 +1121,16 @@ export const mi: TranslationSchema = {
           label: 'E huna ana i ngā rārangi kua tapahia',
           hint: 'Ko te rarangi e neke atu ana i te tihi, i te raro rānei o te rārangi, ka huna kia tino rite ra ano',
         },
+        swipeDeadZone: {
+          label: 'Te nekehanga kiore i muri i te kopikopiko, px',
+          hint: 'Kāore te ataata e whakamutu i muri i te kopikopiko. Kāore he whakamāoritanga e puta noa neke koe i te kiore tawhiti atu i tenei.'
+        },
+        evenCenterActive: {
+          label: 'Te tūnga hauraro kaha ina he ōrite te maha o ngā rārangi',
+          hint: 'Tīpakohia i raro i te pokapū ki te kite i ētahi atu rārangi o mua. Mā tēnei ka whai wā koe ki te pānui i tā rātau whakamāoritanga.',
+          lower: 'Kei raro i te pokapū',
+          upper: 'Ki runga ake i te pokapū'
+        },
         autoScrollResume: {
           label: 'Auto-whakatere anō, s',
           hint: 'Kia pehea te maha hēkona i waho o te panuku i te rārangi i mua i te panuku aunoa tahuri hoki i runga i. 0  kaua e whakahohe i a ia',

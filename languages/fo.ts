@@ -1121,6 +1121,16 @@ export const fo: TranslationSchema = {
           label: 'Goym fráklipptar røður',
           hint: 'Ein røð, sum partvíst fer út um ovast ella niðast á listanum, verður goymd, til hon passar heilt',
         },
+        swipeDeadZone: {
+          label: 'Rørsla við músini eftir at hava strikað, px',
+          hint: 'Videoið steðgar ikki upp eftir at tú hevur sveipað. Ongin týðing sæst fyrr enn tú flytir músina longur enn hetta.'
+        },
+        evenCenterActive: {
+          label: 'Aktiv undirtekststøða, tá ið talið av linjum er javnt',
+          hint: 'Vel niðanfyri miðjuna fyri at síggja fleiri fyrri røður. Hetta gevur tær tíð til at lesa umsetingina.',
+          lower: 'Niðanfyri miðjuna',
+          upper: 'Yvir miðjuna'
+        },
         autoScrollResume: {
           label: 'Auto-scroll CV, s',
           hint: 'Hvussu nógv sekund uttan at skrolla á listanum, áðrenn sjálvvirkandi skrúlla verður tendrað aftur. 0  ikki tendra tað aftur',

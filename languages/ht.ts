@@ -1121,6 +1121,16 @@ export const ht: TranslationSchema = {
           label: 'Kache ranje koupe',
           hint: 'Yon liy ki pasyèlman ale pi lwen pase tèt la oswa anba nan lis la se kache jiskaske li anfòm konplètman',
         },
+        swipeDeadZone: {
+          label: 'Mouvman sourit apre swipe, px',
+          hint: 'Videyo a pa sispann apre yon swipe. Pa gen tradiksyon parèt jiskaske ou deplase sourit la pi lwen pase sa.'
+        },
+        evenCenterActive: {
+          label: 'Pozisyon sous-titre aktif lè kantite liy se menm',
+          hint: 'Chwazi anba sant pou wè plis liy anvan yo. Sa ba w tan pou w li tradiksyon yo.',
+          lower: 'Anba sant',
+          upper: 'Pi wo pase sant la'
+        },
         autoScrollResume: {
           label: 'Auto-roulo rezime, s',
           hint: 'Konbyen segonn san yo pa scrolling lis la anvan otomatik scrolling vire tounen sou. 0  pa vire l\' tounen sou',

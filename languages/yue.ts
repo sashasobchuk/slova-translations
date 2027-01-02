@@ -1121,6 +1121,16 @@ export const yue: TranslationSchema = {
           label: '隱藏剪切嘅行',
           hint: '一個部分超過上或下列表的行會被隱藏,直到它完全適合',
         },
+        swipeDeadZone: {
+          label: '滑鼠移動之後,px',
+          hint: '掃描完之後,視頻唔會停 除非你將滑鼠移到更遠的地方,否則就冇翻譯出現了.'
+        },
+        evenCenterActive: {
+          label: '當行數為偶數時,主動字幕位置',
+          hint: '點選中間嗰行,睇下之前嘅行 咁樣你就可以有更多時間閱讀佢哋翻譯嘅文章.',
+          lower: '中間以下',
+          upper: '喺中間'
+        },
         autoScrollResume: {
           label: '自动滚动简历,s',
           hint: '幾秒之後 自動覽器會重新啟動 0 唔好再開',

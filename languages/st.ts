@@ -1121,6 +1121,16 @@ export const st: TranslationSchema = {
           label: 'Pata mela e khaotsoeng',
           hint: 'Mohala o fetang holimo kapa tlase lenaneng o patiloe ho fihlela o lekana ka ho feletseng',
         },
+        swipeDeadZone: {
+          label: 'Tsamaiso ea toeba ka mor\'a ho sesa, px',
+          hint: 'Video ha e khefutse ka mor\'a hore u e sutumetse. Ha ho phetolelo e hlahang ho fihlela u tsamaisa toeba ho feta mona.'
+        },
+        evenCenterActive: {
+          label: 'Boemo ba mongolo o sebetsang ha palo ea mela e lekana',
+          hint: 'Khetha ka tlaase bohareng ho bona mela e meng e fetileng. Sena se u fa nako ea ho bala phetolelo ea bona.',
+          lower: 'Ka tlaase bohareng',
+          upper: 'Ka holimo bohareng'
+        },
         autoScrollResume: {
           label: 'Auto-scroll resume, s',
           hint: 'Ke metsotsoana e mekae ntle le ho phetla lenane pele ho phetla ka boiketsetso ho qala hape. 0  u se ke ua e bulela hape',

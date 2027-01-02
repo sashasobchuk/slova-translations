@@ -1121,6 +1121,16 @@ export const nn: TranslationSchema = {
           label: 'Skjul avklippte radar',
           hint: 'Ei rekkje som delvis går utover toppen eller bunnen av lista, vert løgd til den passar heilt',
         },
+        swipeDeadZone: {
+          label: 'Mouse-rørsla etter sveip, px',
+          hint: 'Videoen stoppar ikkje når du sveipar. Ingen oversettingar kjem til før du har flytta musen lenger enn dette.'
+        },
+        evenCenterActive: {
+          label: 'Aktiv undertekstposisjon når det er eit partal',
+          hint: 'Velg nedanfor i midten for å sjå meir tidlegare linjer. Dette gjev deg tid til å lesa omsetjinga deira.',
+          lower: 'Nedanfor midten',
+          upper: 'Over sentrum'
+        },
         autoScrollResume: {
           label: 'Auto-scroll oppgåve, s',
           hint: 'Kor mange sekunder utan rulling i lista før rullinga automatisk settar på seg igjen. 0  ikkje slå på han igjen',

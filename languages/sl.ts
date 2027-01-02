@@ -1121,6 +1121,16 @@ export const sl: TranslationSchema = {
           label: 'Skrij prirezane vrstice',
           hint: 'Vrstica, ki delno sega čez zgornji ali spodnji rob seznama, je skrita, dokler se ne prilega v celoti',
         },
+        swipeDeadZone: {
+          label: 'gibanje miške po potezanju, px',
+          hint: 'Video se ne ustavi po pomikanju. Noben prevod se ne prikaže, dokler ne premaknete miške dlje od tega.'
+        },
+        evenCenterActive: {
+          label: 'Položaj aktivnega podnapisa, ko je število vrstic parno',
+          hint: 'Če želite videti več prejšnjih vrstic, kliknite pod sredino. To vam daje čas, da preberete njihov prevod.',
+          lower: 'Pod sredino',
+          upper: 'Nad središčem'
+        },
         autoScrollResume: {
           label: 'Nadaljevanje samodejnega drsenja, s',
           hint: 'Po koliko sekundah brez drsenja po seznamu se samodejno drsenje znova vklopi. 0 — ne vklopi znova',

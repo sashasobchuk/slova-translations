@@ -1121,6 +1121,16 @@ export const az: TranslationSchema = {
           label: 'Kəsilmiş satırları gizlədir',
           hint: 'Bir hissəsi siyahının yuxarı və ya altından kənara gedən bir satır tamamilə uyğun olana qədər gizlədilir',
         },
+        swipeDeadZone: {
+          label: 'Siçanın sürüşmədən sonra hərəkəti, px',
+          hint: 'Video bir sürüşmədən sonra dayanmır. Siz siçanı bundan daha uzağa hərəkət qədər heç bir tərcümə görünür.'
+        },
+        evenCenterActive: {
+          label: 'Satırların sayı cüt olduqda aktiv altyazı mövqeyi',
+          hint: 'Daha əvvəlki sətirləri görmək üçün aşağı mərkəzi seçin. Bu, onların tərcümələrini oxumağa vaxt verir.',
+          lower: 'Mərkəzdən aşağı',
+          upper: 'Mərkəzdən yuxarı'
+        },
         autoScrollResume: {
           label: 'Avtomatik sürüşmə CV, s',
           hint: 'Avtomatik sürüşmə yenidən işə salınana qədər siyahıda sürüşmədən neçə saniyə. 0  onu yenidən açmayın',

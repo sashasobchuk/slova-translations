@@ -1121,6 +1121,16 @@ export const da: TranslationSchema = {
           label: 'Skjul afskårne rækker',
           hint: 'En række, der delvist går ud over toppen eller bunden af listen, skjules, indtil den passer helt',
         },
+        swipeDeadZone: {
+          label: 'Mousebevægelse efter svejsning, px',
+          hint: 'Videoen stopper ikke efter et svejs. Ingen oversættelse vises, indtil du flytter musen længere end dette.'
+        },
+        evenCenterActive: {
+          label: 'Aktiv undertekst position, når antallet af linjer er lige',
+          hint: 'Vælg under center for at se flere tidligere linjer. Det giver dig tid til at læse deres oversættelse.',
+          lower: 'Under midten',
+          upper: 'Over midten'
+        },
         autoScrollResume: {
           label: 'Genoptagelse af autorul, s',
           hint: 'Hvor mange sekunder uden rulning i listen før autorul slås til igen. 0 — slå ikke til igen',

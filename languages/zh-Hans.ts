@@ -1135,6 +1135,16 @@ export const zhHans: TranslationSchema = {
           label: '隐藏被截断的行',
           hint: '部分超出列表顶部或底部的行，在完全放得下之前不会显示',
         },
+        swipeDeadZone: {
+          label: '在滑动后的鼠标移动, px',
+          hint: '视频在滑动后不会暂停. 没有翻译显示,直到你移动鼠标比这更远.'
+        },
+        evenCenterActive: {
+          label: '当行数为偶数时,主动字幕位置',
+          hint: '选择中间下方, 查看更多之前的行. 这让你有时间阅读他们的翻译.',
+          lower: '中间下方',
+          upper: '在中心上方'
+        },
         autoScrollResume: {
           label: '自动滚动恢复（秒）',
           hint: '列表多少秒未滚动后重新开启自动滚动。0 表示不重新开启',

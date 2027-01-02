@@ -1121,6 +1121,16 @@ export const so: TranslationSchema = {
           label: 'Qari taxanaha la jarjaray',
           hint: 'Safka qeyb ahaan ka baxsan liiska sare ama hoose waa la qarinayaa ilaa uu si buuxda ugu habboon yahay',
         },
+        swipeDeadZone: {
+          label: 'Dhaqdhaqaaqa jiirka ka dib marka la jiido, px',
+          hint: 'Fiidiyowgu ma joojinayo daabacaadda kadib. Turjumaad ma muuqato ilaa aad ka guurto jiirka si ka fog tan.'
+        },
+        evenCenterActive: {
+          label: 'Booska subtitle-ka firfircoon marka tirada khadadka ay tahay xitaa',
+          hint: 'Dooro qeybta hoose si aad u aragto khadadka hore. Tani waxay ku siinaysaa wakhti aad ku aqriso turjumaadooda.',
+          lower: 'Bartamaha ka hooseeya',
+          upper: 'Badhtamaha sare'
+        },
         autoScrollResume: {
           label: 'Warbixinta shaqada oo si toos ah loo wareejinayo',
           hint: 'Imisa ilbiriqsi oo aan liiska ku wareejin ka hor inta aan liiska si toos ah loo wareejin? 0  dib ha u shidin',

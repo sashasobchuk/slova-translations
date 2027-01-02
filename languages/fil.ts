@@ -1139,6 +1139,16 @@ export const fil: TranslationSchema = {
           label: 'Itago ang mga naputol na hanay',
           hint: 'Ang hanay na bahagyang lumalampas sa itaas o ibaba ng listahan ay hindi ipinapakita hangga\'t hindi ito kasya nang buo',
         },
+        swipeDeadZone: {
+          label: 'Paggalaw ng mouse pagkatapos mag-swipe, px',
+          hint: 'Ang video ay hindi humihinto pagkatapos ng pag-swipe. Walang pagsasalin ay lilitaw hanggang sa ilipat mo ang mouse mas malayo kaysa sa ito.'
+        },
+        evenCenterActive: {
+          label: 'Aktibong posisyon subtitle kapag ang bilang ng mga linya ay kahit na',
+          hint: 'Piliin sa ibaba sa gitna upang makita ang higit pang mga naunang linya. Ito\'y nagbibigay sa iyo ng panahon upang basahin ang kanilang salin.',
+          lower: 'Sa ibaba sa gitna',
+          upper: 'Sa itaas sa gitna'
+        },
         autoScrollResume: {
           label: 'Pagbabalik ng auto-scroll, s',
           hint: 'Ilang segundo na walang pag-scroll sa listahan bago bumalik ang auto-scroll. 0 — huwag ibalik',

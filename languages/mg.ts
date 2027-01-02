@@ -1121,6 +1121,16 @@ export const mg: TranslationSchema = {
           label: 'Afeno ny laharana voafafa',
           hint: 'Hafenina ny laharana iray izay mihoatra ny tampony na ny farany ambany amin\'ny lisitra mandra-pahatongany tanteraka',
         },
+        swipeDeadZone: {
+          label: 'Fihetsiketsehan\'ny totozy aorian\'ny fikosehana, px',
+          hint: 'Tsy miato ny lahatsary aorian\'ny fikosehana. Tsy misy dikanteny miseho raha tsy afindranao lavitra noho izao ny totozy.'
+        },
+        evenCenterActive: {
+          label: 'Toeran\'ny dikanteny mavitrika rehefa mitovy ny isan\'ny andalana',
+          hint: 'Mifidiana eo ambany afovoany raha te-hahita ireo andalana teo aloha kokoa. Afaka mamaky ny fandikan-tenin\'izy ireo ianao amin\'izay.',
+          lower: 'Ambany afovoany',
+          upper: 'Ambony afovoany'
+        },
         autoScrollResume: {
           label: 'Fitohizan\'ny asa mandeha ho azy, s',
           hint: 'Firy segondra raha tsy mivezivezy ny lisitra alohan\'ny hiverenan\'ny mivezivezy mandeha ho azy. 0  aza mamerina azy io',

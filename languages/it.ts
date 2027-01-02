@@ -1131,6 +1131,16 @@ export const it: TranslationSchema = {
           label: 'Nascondi le righe tagliate',
           hint: 'Una riga che esce in parte dalla parte alta o bassa dell’elenco non viene mostrata finché non entra completamente',
         },
+        swipeDeadZone: {
+          label: 'Movimento del mouse dopo lo swipe, px',
+          hint: 'Il video non si ferma dopo un passaggio. Nessuna traduzione viene visualizzata fino a quando si sposta il mouse più lontano di questo.'
+        },
+        evenCenterActive: {
+          label: 'Posizione dei sottotitoli attivi quando il numero di righe è pari',
+          hint: 'Scegli sotto al centro per vedere altre righe precedenti. Questo vi dà il tempo di leggere la loro traduzione.',
+          lower: 'Al di sotto del centro',
+          upper: 'Sopra il centro'
+        },
         autoScrollResume: {
           label: 'Ripresa dello scorrimento automatico, s',
           hint: 'Quanti secondi senza scorrere l’elenco prima che lo scorrimento automatico si riattivi. 0 — non riattivare',

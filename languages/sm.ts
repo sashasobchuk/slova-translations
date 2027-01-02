@@ -1121,6 +1121,16 @@ export const sm: TranslationSchema = {
           label: 'Faalilolilo laina tipiina',
           hint: 'O se laina o se vaega e alu i tua atu o le pito i luga po o le pito i lalo o le lisi o loo natia seia oo ina fetaui atoatoa',
         },
+        swipeDeadZone: {
+          label: 'Faʻagaioiga o le isumu pe a uma le swipe, px',
+          hint: 'E lē mālōlō le vitiō pe a uma ona swipe. E leai se faaliliuga e aliali mai seia oo ina e siitia le isumu mamao atu nai lo lenei.'
+        },
+        evenCenterActive: {
+          label: 'Tulaga faaliliu toaaga pe afai o le aofai o laina e oo lava',
+          hint: 'Filifili i le pito i lalo o le ogatotonu e matamata ai i isi laina muamua. E maua ai le taimi e faitau ai la latou faaliliuga.',
+          lower: 'Lalo o le ogatotonu',
+          upper: 'Luga i le ogatotonu'
+        },
         autoScrollResume: {
           label: 'Auto-scroll toe amata, s',
           hint: 'Le a le tele o sekone e aunoa ma scrolling le lisi i luma o taavale-scroll liliu i tua i luga. 0  aua neʻi toe amataina',

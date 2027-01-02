@@ -1120,6 +1120,16 @@ export const ca: TranslationSchema = {
           label: 'Amaga les files tallades',
           hint: 'Una fila que sobresurt parcialment per dalt o per baix de la llista s\'amaga fins que hi cap del tot',
         },
+        swipeDeadZone: {
+          label: 'Moviment del ratolí després de lliscar, px',
+          hint: 'El vídeo no es posa en pausa després d\'un swipe. No apareix cap traducció fins que es mou el ratolí més enllà d\'això.'
+        },
+        evenCenterActive: {
+          label: 'Posició dels subtítols actius quan el nombre de línies és parell',
+          hint: 'Seleccioneu sota el centre per veure més línies anteriors. Això et dóna temps per llegir la seva traducció.',
+          lower: 'A sota del centre',
+          upper: 'Sobre el centre'
+        },
         autoScrollResume: {
           label: 'Represa del desplaçament automàtic, s',
           hint: 'Quants segons sense desplaçar la llista abans que es torni a activar el desplaçament automàtic. 0 — no el tornis a activar',

@@ -1121,6 +1121,16 @@ export const rw: TranslationSchema = {
           label: 'Guhisha imirongo yaciwe',
           hint: 'Umurongo urenze igice cyo hejuru cyangwa cyo hasi cyurutonde urahishwa kugeza uhwanye rwose',
         },
+        swipeDeadZone: {
+          label: 'Imikorere y\'imbeba nyuma yo guhanagura, px',
+          hint: 'Video ntabwo ihagarara nyuma yo guhanagura. Nta buhinduzi bugaragara kugeza igihe wimuriye imbeba kure y\'iyi.'
+        },
+        evenCenterActive: {
+          label: 'Uburyo bwa subtitle ikora iyo umubare w\'imirongo ari umwe',
+          hint: 'Hitamo hasi hagati kugira ngo urebe imirongo myinshi yabanjirije iyi. Ibyo bituma ubona igihe cyo gusoma Bibiliya bahinduye.',
+          lower: 'Ahagana hagati',
+          upper: 'Hejuru yo hagati'
+        },
         autoScrollResume: {
           label: 'Imyitozo yo guhinduranya mu buryo bwikora, s',
           hint: 'Ni amasegonda angahe udasesenguye urutonde mbere yuko auto-scroll isubiraho. 0  ntuzongere kuwushyiraho',

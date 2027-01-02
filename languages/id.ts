@@ -1121,6 +1121,16 @@ export const id: TranslationSchema = {
           label: 'Sembunyikan baris terpotong',
           hint: 'Baris yang sebagian melewati bagian atas atau bawah daftar disembunyikan hingga muat sepenuhnya',
         },
+        swipeDeadZone: {
+          label: 'Gerakan mouse setelah geser, px',
+          hint: 'Video tidak berhenti setelah menggesek. Tidak ada terjemahan muncul sampai Anda memindahkan mouse lebih jauh dari ini.'
+        },
+        evenCenterActive: {
+          label: 'Posisi subtitle aktif ketika jumlah baris genap',
+          hint: 'Pilih di bawah tengah untuk melihat lebih banyak baris sebelumnya. Ini memberi Anda waktu untuk membaca terjemahan mereka.',
+          lower: 'Di bawah tengah',
+          upper: 'Di atas tengah'
+        },
         autoScrollResume: {
           label: 'Lanjutkan gulir otomatis, d',
           hint: 'Berapa detik tanpa menggulir daftar sebelum gulir otomatis aktif kembali. 0 — jangan aktifkan kembali',

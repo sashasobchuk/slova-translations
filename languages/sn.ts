@@ -1121,6 +1121,16 @@ export const sn: TranslationSchema = {
           label: 'Hide clipped rows',
           hint: 'Mutsara unopfuura chikamu chepamusoro kana pasi pechinyorwa unovanzwa kusvikira wakwana zvakakwana',
         },
+        swipeDeadZone: {
+          label: 'Kufamba kwemouse mushure mekutsvaira, px',
+          hint: 'Vhidhiyo yacho haimbomira pashure pokutsvaira. Hapana shanduro inoratidzwa kutozosvikira waendesa mbeva kure kupfuura apa.'
+        },
+        evenCenterActive: {
+          label: 'Active Subtitle chinzvimbo kana nhamba mitsetse iri kunyange',
+          hint: 'Sarudza pazasi pakati kuti uone mitsetse yapfuura. Izvi zvinokupa nguva yokuverenga shanduro yavo.',
+          lower: 'Pasi nepakati',
+          upper: 'Kumusoro pakati'
+        },
         autoScrollResume: {
           label: 'Auto-scroll resume, s',
           hint: 'Masekondi mangani pasina kupururudza runyorwa pamberi otomatiki kupururudza anovhura zvakare. 0  usatendeudza zvakare',

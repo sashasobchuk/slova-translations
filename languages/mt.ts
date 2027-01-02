@@ -1121,6 +1121,16 @@ export const mt: TranslationSchema = {
           label: 'Naskrivi r-ringieli maqtugħin',
           hint: 'Raġel li parzjalment imur lil hinn mill-quċċata jew l-qiegħ tal-lista huwa moħbi sakemm jaqbel kompletament',
         },
+        swipeDeadZone: {
+          label: 'Il-moviment tal-maws wara l-iswipe, px',
+          hint: 'Il- vidjow ma jieqafx wara li tinqaleb. L-ebda traduzzjoni tidher sakemm inti timxi l-maws aktar minn dan.'
+        },
+        evenCenterActive: {
+          label: 'Pożizzjoni sottotitolu attiv meta n-numru ta \' linji huwa saħansitra',
+          hint: 'Agħżel taħt iċ-ċentru biex tara aktar linji preċedenti. Dan jagħtik ħin biex taqra t- traduzzjoni tagħhom.',
+          lower: 'Taħt iċ-ċentru',
+          upper: 'Fuq iċ-ċentru'
+        },
         autoScrollResume: {
           label: 'Resume awtomatikament imdawwar, s',
           hint: 'Kemm sekondi mingħajr ma taqleb il-lista qabel ma l-awto-qlib jerġa\' jinxtegħel. 0  ma jdawwarx lura',

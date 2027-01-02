@@ -1121,6 +1121,16 @@ export const zu: TranslationSchema = {
           label: 'Fihla imigqa enqunyiwe',
           hint: 'Umugqa owedlula ingxenye engenhla noma engezansi yohlu uyafihlwa kuze kube yilapho ulingana ngokuphelele',
         },
+        swipeDeadZone: {
+          label: 'Ukuhamba kwegundane ngemuva kokushaya, px',
+          hint: 'Ividiyo ayibeki ikhefu ngemva kokuthinta. Akukho ukuhumusha okuvelayo kuze kube yilapho uhambisa igundane kude kunalokhu.'
+        },
+        evenCenterActive: {
+          label: 'Isikhundla semibhalo engezansi esebenzayo lapho inani lemigqa liyi-even',
+          hint: 'Khetha ngezansi maphakathi ukuze ubone eminye imigqa yangaphambilini. Lokhu kukunika isikhathi sokufunda inguqulo yabo.',
+          lower: 'Ngaphansi kwesikhungo',
+          upper: 'Phezulu maphakathi'
+        },
         autoScrollResume: {
           label: 'I-auto-scroll kabusha, s',
           hint: 'Bangaki imizuzwana ngaphandle kokupheqa uhlu ngaphambi kokuthi i-auto-scroll iqale kabusha. 0  ungayibuyiseli emuva',

@@ -1130,6 +1130,16 @@ export const sv: TranslationSchema = {
           label: 'Dölj avklippta rader',
           hint: 'En rad som delvis går utanför listans topp eller botten visas inte förrän den ryms helt',
         },
+        swipeDeadZone: {
+          label: 'Musrörelse efter svepning, px',
+          hint: 'Videon pausar inte efter ett svep. Ingen översättning visas förrän du flyttar musen längre än så här.'
+        },
+        evenCenterActive: {
+          label: 'Aktiv undertextsposition när antalet rader är jämna',
+          hint: 'Välj under mitten för att se fler tidigare rader. Detta ger dig tid att läsa deras översättning.',
+          lower: 'Under mitten',
+          upper: 'Över mitten'
+        },
         autoScrollResume: {
           label: 'Återupptagning av autoscroll, s',
           hint: 'Hur många sekunder utan scrollning i listan innan autoscroll slås på igen. 0 — slå inte på igen',

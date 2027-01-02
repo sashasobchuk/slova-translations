@@ -1136,6 +1136,16 @@ export const fr: TranslationSchema = {
           label: 'Masquer les lignes tronquées',
           hint: 'Une ligne qui dépasse en partie du haut ou du bas de la liste n’est pas affichée tant qu’elle ne tient pas entièrement',
         },
+        swipeDeadZone: {
+          label: 'Mouvement de la souris après glissement, px',
+          hint: 'La vidéo ne s\'arrête pas après un balayage. Aucune traduction n\'apparaît jusqu\'à ce que vous déplaciez la souris plus loin que cela.'
+        },
+        evenCenterActive: {
+          label: 'Position des sous-titres actifs lorsque le nombre de lignes est pair',
+          hint: 'Choisissez ci-dessous au centre pour voir plus de lignes précédentes. Vous aurez ainsi le temps de lire leur traduction.',
+          lower: 'Sous le centre',
+          upper: 'Au-dessus du centre'
+        },
         autoScrollResume: {
           label: 'Reprise du défilement auto, s',
           hint: 'Nombre de secondes sans faire défiler la liste avant que le défilement auto se réactive. 0 — ne pas réactiver',

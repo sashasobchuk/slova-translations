@@ -1121,6 +1121,16 @@ export const ms: TranslationSchema = {
           label: 'Sembunyikan baris terpotong',
           hint: 'Baris yang sebahagiannya melepasi bahagian atas atau bawah senarai disembunyikan sehingga ia muat sepenuhnya',
         },
+        swipeDeadZone: {
+          label: 'Pergerakan tetikus selepas sapu, px',
+          hint: 'Video tidak berhenti selepas menggesek. Tiada terjemahan muncul sehingga anda menggerakkan tetikus lebih jauh daripada ini.'
+        },
+        evenCenterActive: {
+          label: 'Kedudukan sarikata aktif apabila bilangan baris adalah genap',
+          hint: 'Pilih di bawah pusat untuk melihat lebih banyak baris sebelumnya. Ini memberi anda masa untuk membaca terjemahan mereka.',
+          lower: 'Di bawah pusat',
+          upper: 'Di atas tengah'
+        },
         autoScrollResume: {
           label: 'Sambung semula tatal auto, s',
           hint: 'Berapa saat tanpa menatal senarai sebelum tatal auto dihidupkan semula. 0 — jangan hidupkan semula',

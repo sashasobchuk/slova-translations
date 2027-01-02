@@ -1129,6 +1129,16 @@ export const no: TranslationSchema = {
           label: 'Skjul avkuttede linjer',
           hint: 'En linje som delvis går utenfor toppen eller bunnen av listen, vises ikke før den passer helt',
         },
+        swipeDeadZone: {
+          label: 'Mousebevegelse etter sveip, px',
+          hint: 'Videoen stopper ikke etter et sveip. Ingen oversettelse vises før du flytter musen lenger enn dette.'
+        },
+        evenCenterActive: {
+          label: 'Aktiv undertekst posisjon når antall linjer er jevnt',
+          hint: 'Velg under sentrum for å se flere tidligere linjer. Dette gir deg tid til å lese deres oversettelse.',
+          lower: 'Under sentrum',
+          upper: 'Over sentrum'
+        },
         autoScrollResume: {
           label: 'Gjenopptak av autoscroll, s',
           hint: 'Hvor mange sekunder uten rulling i listen før autoscroll slås på igjen. 0 — ikke slå på igjen',

@@ -1121,6 +1121,16 @@ export const gd: TranslationSchema = {
           label: 'Còmhdach sreathan air an gearradh',
           hint: 'Tha sreath a tha gu ìre a \'dol nas fhaide na mullach no bonn an liosta falaichte gus am bi e a\' coinneachadh gu tur',
         },
+        swipeDeadZone: {
+          label: 'Gluasad luchag às deidh slaodadh, px',
+          hint: 'Chan eil am bhidio a \'stad às deidh swipe. Chan eil eadar-theangachadh a \'nochdadh gus an gluais thu an luchag nas fhaide na seo.'
+        },
+        evenCenterActive: {
+          label: 'Suidheachadh fo-thiotal gnìomhach nuair a tha an àireamh de loidhnichean eadhon',
+          hint: 'Tagh gu h-ìosal am meadhan gus barrachd loidhnichean roimhe fhaicinn. Tha seo a\' toirt ùine dhut an eadar-theangachadh aca a leughadh.',
+          lower: 'Gu h-ìosal na meadhan',
+          upper: 'Os cionn meadhan'
+        },
         autoScrollResume: {
           label: 'Ath-sgrìobhadh fèin-ghluasadach, s',
           hint: 'Cia mheud diogan gun a bhith a\' scrollachadh an liosta mus tèid an scrollachadh fèin-ghluasadach air ais. 0  na cuir air ais air',

@@ -1135,6 +1135,16 @@ export const vi: TranslationSchema = {
           label: 'Ẩn các dòng bị cắt',
           hint: 'Dòng bị tràn một phần ra khỏi đầu hoặc cuối danh sách sẽ không hiển thị cho đến khi vừa hoàn toàn',
         },
+        swipeDeadZone: {
+          label: 'Chuyển động chuột sau khi vuốt, px',
+          hint: 'Video không dừng lại sau khi vuốt. Không có bản dịch xuất hiện cho đến khi bạn di chuyển chuột xa hơn thế này.'
+        },
+        evenCenterActive: {
+          label: 'Vị trí phụ đề hoạt động khi số dòng là chẵn',
+          hint: 'Chọn bên dưới trung tâm để xem thêm các dòng trước đó. Điều này cho bạn thời gian để đọc bản dịch của họ.',
+          lower: 'Bên dưới trung tâm',
+          upper: 'Trên trung tâm'
+        },
         autoScrollResume: {
           label: 'Tự cuộn tiếp tục sau, giây',
           hint: 'Sau bao nhiêu giây không cuộn danh sách thì tự cuộn bật lại. 0 — không bật lại',

@@ -1121,6 +1121,16 @@ export const is: TranslationSchema = {
           label: 'Fylgja klipptar raðir',
           hint: 'Röð sem er að hluta lengri en efst eða neðst á listanum er falin þar til hún passar alveg',
         },
+        swipeDeadZone: {
+          label: 'Hreyfing músar eftir sveiflu, px',
+          hint: 'Myndbandið stöðvast ekki eftir sveiflu. Engin þýðing birtist fyrr en þú færir músina lengra en þetta.'
+        },
+        evenCenterActive: {
+          label: 'Virk texta stöðu þegar fjöldi lína er jafnvel',
+          hint: 'Veldu neðan miðju til að sjá fleiri fyrri línur. Þannig hefurðu tíma til að lesa þýðingu þeirra.',
+          lower: 'Undir miðju',
+          upper: 'Yfir miðju'
+        },
         autoScrollResume: {
           label: 'Sjálfvirkt rjúfa ferilskrá, s',
           hint: 'Hve margar sekúndur án þess að fletta yfir listann áður en sjálfvirkt fletta verður aftur á. 0  Ekki kveikja á henni aftur',

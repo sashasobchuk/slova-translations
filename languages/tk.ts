@@ -1121,6 +1121,16 @@ export const tk: TranslationSchema = {
           label: 'Kesilen hatlary gizle',
           hint: 'Saýlanan hatlary nusgala',
         },
+        swipeDeadZone: {
+          label: 'Saýlawdan soň syçanyň hereketleri, px',
+          hint: 'Bu wideo sykyldyryşdan soň saklanmaýar. Eger siz sykyly bu ýerden uzaklaşdyrmasaňyz terjime görkezilmez.'
+        },
+        evenCenterActive: {
+          label: 'Hat sanlary çyzgynda aktiv subtitle ýerleşdir',
+          hint: 'Öňki hatlary görmek üçin merkezi aşak saýlaň. Bu size olaryň terjimesini okamaga wagt berer.',
+          lower: 'Ortadan aşak',
+          upper: 'Merkezi ýokarda'
+        },
         autoScrollResume: {
           label: 'Otomatik çaşyrylýan CV, s',
           hint: 'Otomatik gaýd etmeden öň näçe sekunt öňürti listi gaýd etmän. 0  yzyny açma',

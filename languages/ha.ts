@@ -1130,6 +1130,16 @@ export const ha: TranslationSchema = {
           label: 'Ɓoye layukan da aka yanke',
           hint: 'Layin da ke wuce saman ko ƙasan jerin a wani ɓangare ba ya bayyana har sai ya shiga gaba ɗaya',
         },
+        swipeDeadZone: {
+          label: 'Motsi na linzamin kwamfuta bayan shafawa, px',
+          hint: 'Bidiyo ba ta tsayawa ba bayan an shafa. Babu fassara ya bayyana har ka motsa linzamin kwamfuta da nisa fiye da wannan.'
+        },
+        evenCenterActive: {
+          label: 'Active subtitle matsayi a lokacin da yawan Lines ne ma',
+          hint: 'Zaɓi ƙasa da tsakiya don ganin ƙarin layukan da suka gabata. Wannan yana ba ka lokaci ka karanta fassararsu.',
+          lower: 'Ƙasa da tsakiya',
+          upper: 'Sama da tsakiya'
+        },
         autoScrollResume: {
           label: 'Komawar gungurawa ta atomatik, s',
           hint: 'Daƙiƙa nawa ba tare da gungurawa jerin ba kafin gungurawa ta atomatik ta sake kunnawa. 0 — kada a sake kunnawa',

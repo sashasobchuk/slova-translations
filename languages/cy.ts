@@ -1121,6 +1121,16 @@ export const cy: TranslationSchema = {
           label: 'Cuddwch olwynion wedi\'u clipio',
           hint: 'Mae llinell sy\'n rhannol yn mynd y tu hwnt i\'r uchaf neu waelod y rhestr yn cael ei guddio nes ei fod yn ffitio\'n gyfan gwbl',
         },
+        swipeDeadZone: {
+          label: 'Symud y llygoden ar ôl swipe, px',
+          hint: 'Nid yw\'r fideo\'n stopio ar ôl swipe. Nid oes unrhyw gyfieithiad yn ymddangos nes i chi symud y llygoden ymhellach na hyn.'
+        },
+        evenCenterActive: {
+          label: 'Cyflwr isdeitl gweithredol pan fydd y nifer o linellau yn hyd yn oed',
+          hint: 'Dewiswch isod ganol i weld mwy o linellau blaenorol. Mae hyn yn rhoi amser i chi ddarllen eu cyfieithiad.',
+          lower: 'O dan y canol',
+          upper: 'Uwch ganol'
+        },
         autoScrollResume: {
           label: 'Cyfnod Byw\'n Awtomaidd, s',
           hint: 'Faint o eiliadau heb droi\'r rhestr cyn i\'r droi awtomatig droi\'n ôl ymlaen. 0  peidiwch â\'i droi ar ôl',

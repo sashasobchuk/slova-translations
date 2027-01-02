@@ -1121,6 +1121,16 @@ export const su: TranslationSchema = {
           label: 'Nyumputkeun jajar anu dipotong',
           hint: 'Baris nu sawaréh ngaleuwihan luhureun atawa handap daptar disumputkeun nepi ka cocog lengkep',
         },
+        swipeDeadZone: {
+          label: 'Gerak mouse sanggeus swipe, px',
+          hint: 'Vidéo teu eureun-eureun sanggeus diusap. Taya panarjamahan nembongan nepi ka anjeun mindahkeun mouse salajengna ti ieu.'
+        },
+        evenCenterActive: {
+          label: 'Posisi subtitle aktip lamun jumlah garis téh malah',
+          hint: 'Pilih handap tengah pikeun nempo leuwih garis saméméhna. Ieu méré waktu pikeun maca tarjamahan maranéhanana.',
+          lower: 'Dihandap puseur',
+          upper: 'Di luhur tengah'
+        },
         autoScrollResume: {
           label: 'Otomatis ngagulung neruskeun, s',
           hint: 'Sabaraha detik tanpa ngagulung daptar saméméh otomatis ngagulung ngahurungkeun deui. 0  ulah ngahurungkeun deui',

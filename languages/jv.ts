@@ -1130,6 +1130,16 @@ export const jv: TranslationSchema = {
           label: 'Delikake larik sing kepotong',
           hint: 'Larik sing sebagian metu saka ndhuwur utawa ngisor dhaftar ora katon nganti muat kabeh',
         },
+        swipeDeadZone: {
+          label: 'Gerakan mouse sawise geser, px',
+          hint: 'Video ora ngaso sawise geser. Ora ana terjemahan katon nganti sampeyan mindhah mouse luwih saka iki.'
+        },
+        evenCenterActive: {
+          label: 'Posisi subtitle aktif nalika nomer baris iku malah',
+          hint: 'Pilih ing ngisor tengah kanggo ndeleng luwih akeh baris sadurunge. Iki menehi sampeyan wektu kanggo maca terjemahan sing.',
+          lower: 'Ing ngisor tengah',
+          upper: 'Ndhuwur tengah'
+        },
         autoScrollResume: {
           label: 'Bali maneh gulung otomatis, detik',
           hint: 'Pira detik tanpa nggulung dhaftar sadurunge gulung otomatis urip maneh. 0 — aja diuripake',

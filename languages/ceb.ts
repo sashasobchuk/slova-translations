@@ -1121,6 +1121,16 @@ export const ceb: TranslationSchema = {
           label: 'Itago ang giputol nga mga han-ay',
           hint: 'Usa ka laray nga sa bahin molapas sa ibabaw o sa ubos sa listahan natago hangtud nga kini mohaum sa bug-os',
         },
+        swipeDeadZone: {
+          label: 'Paglihok sa mouse human sa pag-swipe, px',
+          hint: 'Ang video dili mohunong human sa pag-swipe. Walay translation makita hangtud nga imong ibalhin ang mouse sa layo pa kay niini.'
+        },
+        evenCenterActive: {
+          label: 'Aktibo nga posisyon sa subtitle kon ang gidaghanon sa mga linya mao ang bisan',
+          hint: 'Pilia ang ubos sa sentro aron makita ang mas unang mga linya. Kini maghatag kanimo ug panahon sa pagbasa sa ilang hubad.',
+          lower: 'Sa ubos sa sentro',
+          upper: 'Sa ibabaw sa sentro'
+        },
         autoScrollResume: {
           label: 'Auto-scroll nga resume, s',
           hint: 'Pila ka segundo nga wala sa pag-scroll sa listahan sa wala pa auto-scroll mobalik sa. 0  ayaw pag-abli kini pag-usab',

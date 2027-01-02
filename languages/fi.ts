@@ -1121,6 +1121,16 @@ export const fi: TranslationSchema = {
           label: 'Piilota osittain näkyvät rivit',
           hint: 'Rivi, joka menee osittain listan ylä- tai alareunan yli, piilotetaan, kunnes se mahtuu kokonaan'
         },
+        swipeDeadZone: {
+          label: 'Hiiren liike pyyhkimisen jälkeen, px',
+          hint: 'Video ei pysähdy pyyhkimisen jälkeen. Käännöstä ei näy, ennen kuin siirrät hiirtä kauemmas kuin tämä.'
+        },
+        evenCenterActive: {
+          label: 'Aktiivinen tekstityspaikka, kun rivien lukumäärä on tasainen',
+          hint: 'Valitse alla keskellä nähdäksesi aiemmat rivit. Näin sinulla on aikaa lukea heidän käännöksensä.',
+          lower: 'Keskeyden alapuolella',
+          upper: 'Keskustan yläpuolella'
+        },
         autoScrollResume: {
           label: 'Automaattivierityksen palautus, s',
           hint: 'Kuinka monta sekuntia ilman listan vierittämistä, ennen kuin automaattivieritys kytkeytyy takaisin päälle. 0 — ei kytketä takaisin',

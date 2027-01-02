@@ -1121,6 +1121,16 @@ export const uz: TranslationSchema = {
           label: 'Kesilgan satrlarni bekitish',
           hint: 'Roʻyxatning yuqori yoki pastki qismidan tashqariga chiqadigan satr toʻliq oʻtmaguncha yashiriladi',
         },
+        swipeDeadZone: {
+          label: 'Sichqonchaning siljitishdan keyingi harakati, px',
+          hint: 'Videoni siljitgandan so\'ng to\'xtatilmaydi. Sichqonchani bundan uzoqroq ko\'tarmaguningizcha hech qanday tarjima ko\'rinmaydi.'
+        },
+        evenCenterActive: {
+          label: 'Satrlar soni juft boʻlganda aktiv subtitr oʻrni',
+          hint: 'Oldingi satrlarni ko\'rish uchun pastdagi markazni tanlang. Bu sizga ularning tarjimasini o\'qishga vaqt beradi.',
+          lower: 'Oʻrtadan past',
+          upper: 'Yuqori markazda'
+        },
         autoScrollResume: {
           label: 'Avto-scroll rezyume, s',
           hint: 'Ro\'yxatni o\'zgartirmasdan necha soniya o\'tgach, avtomatik o\'zgartirish qayta ishga tushadi. 0  uni qayta yoqmang',

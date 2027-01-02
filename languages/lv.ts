@@ -1121,6 +1121,16 @@ export const lv: TranslationSchema = {
           label: 'Noņemtas rindas paslēpt',
           hint: 'Rinda, kas daļēji pārsniedz saraksta augšējo vai apakšējo daļu, tiek paslēpta, līdz tā pilnībā atbilst',
         },
+        swipeDeadZone: {
+          label: 'Stikla kustība pēc svīpēšanas, px',
+          hint: 'Video nav pārtraukts pēc svīpēšanas. Neviens tulkojums parādās, kamēr jūs pārvietojat pelēku tālāk par šo.'
+        },
+        evenCenterActive: {
+          label: 'Aktīvā teksta pozīcija, kad rindas skaits ir vienāds',
+          hint: 'Lai redzētu vairāk iepriekšējo līniju, izvēlieties zemāk par centru. Tas jums dod laiku lasīt viņu tulkojumu.',
+          lower: 'Zemāk no centra',
+          upper: 'Augšpusē'
+        },
         autoScrollResume: {
           label: 'Automātiski pārlūkojams CV, s',
           hint: 'Cik sekundes, nešķērsojot sarakstu, pirms atsāk automātiskā skrellēšana. 0  neizslēdzat to atpakaļ',

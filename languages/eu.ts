@@ -1121,6 +1121,16 @@ export const eu: TranslationSchema = {
           label: 'Gorde lerro moztuak',
           hint: 'Zerrendaren goiko edo beheko aldean dagoen lerroa ezkutatu egiten da, osorik sartzen den arte',
         },
+        swipeDeadZone: {
+          label: 'Sagutzaren mugimendua, igurtzi ostean, px',
+          hint: 'Bideoa ez da gelditzen joan eta joan egiten den bitartean. Itzulpenik ez dago harik eta sagua hemendik mugitzen duzun arte.'
+        },
+        evenCenterActive: {
+          label: 'Azpititulu aktiboa lerro kopurua parea denean',
+          hint: 'Lehenagoko lerroak ikusteko, sakatu erdialdean. Horrela denbora izango duzu itzultzailea irakurtzeko.',
+          lower: 'Erdiko aldea',
+          upper: 'Erdiko aldea'
+        },
         autoScrollResume: {
           label: 'Auto-gurutzaketa aurrerapena, s',
           hint: 'Zerrendan zenbat segundo jarraitu eta gero aktibatzen da? Ez piztu berriz',

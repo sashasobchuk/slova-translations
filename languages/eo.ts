@@ -1121,6 +1121,16 @@ export const eo: TranslationSchema = {
           label: 'Kaŝu fortranĉitajn vicojn',
           hint: 'Vico kiu parte preterpasas la pinton aŭ la fundon de la listo estas kaŝita ĝis ĝi tute taŭgas',
         },
+        swipeDeadZone: {
+          label: 'Muso-movo post svingo, px',
+          hint: 'La video ne paŭzas post unu klako. Neniu traduko estos montrata se vi ne movas la muson pli malproksimen.'
+        },
+        evenCenterActive: {
+          label: 'Aktiva subteksto pozicio kiam la nombro de linioj estas eĉ',
+          hint: 'Elektu sub la centro por vidi pli da antaŭaj linioj. Tio donas al vi tempon por legi ilian tradukon.',
+          lower: 'Sub la centro',
+          upper: 'Super la centro'
+        },
         autoScrollResume: {
           label: 'Aŭtomata ruliĝanta rezumo, s',
           hint: 'Kiom da sekundoj sen rulumi la liston antaŭ ol la aŭtomata rulumo rekomenciĝas.  Ne ŝaltu ĝin denove',

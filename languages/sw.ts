@@ -1134,6 +1134,16 @@ export const sw: TranslationSchema = {
           label: 'Ficha mistari iliyokatwa',
           hint: 'Mstari unaotoka kwa sehemu juu au chini ya orodha hauonyeshwi hadi utoshe wote',
         },
+        swipeDeadZone: {
+          label: 'Mouse harakati baada ya swipe, px',
+          hint: 'Video haina pause baada ya swipe. Hakuna tafsiri inaonekana mpaka hoja mouse mbali zaidi ya hii.'
+        },
+        evenCenterActive: {
+          label: 'Active subtitle nafasi wakati idadi ya mistari ni hata',
+          hint: 'Chagua chini katikati kuona mistari zaidi ya awali. Hilo hukupa wakati wa kusoma tafsiri yao.',
+          lower: 'Chini ya katikati',
+          upper: 'Juu katikati'
+        },
         autoScrollResume: {
           label: 'Kurudi kwa kuteremsha kiotomatiki, s',
           hint: 'Sekunde ngapi bila kuteremsha orodha kabla ya kuteremsha kiotomatiki kuwashwa tena. 0 — usiwashe tena',

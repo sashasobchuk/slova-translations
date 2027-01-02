@@ -1132,6 +1132,16 @@ export const en: TranslationSchema = {
           label: 'Hide clipped rows',
           hint: 'A row that partly goes beyond the top or bottom of the list is hidden until it fits completely',
         },
+        swipeDeadZone: {
+          label: 'Mouse movement after swipe, px',
+          hint: 'The video does not pause after a swipe. No translation appears until you move the mouse farther than this.',
+        },
+        evenCenterActive: {
+          label: 'Active subtitle position when the number of lines is even',
+          hint: 'Choose below center to see more previous lines. This gives you time to read their translation.',
+          lower: 'Below center',
+          upper: 'Above center',
+        },
         autoScrollResume: {
           label: 'Auto-scroll resume, s',
           hint: 'How many seconds without scrolling the list before auto-scroll turns back on. 0 — don\'t turn it back on',

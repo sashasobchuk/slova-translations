@@ -1121,6 +1121,16 @@ export const hr: TranslationSchema = {
           label: 'Sakrij odrezane retke',
           hint: 'Redak koji djelomično prelazi vrh ili dno popisa skriven je dok potpuno ne stane',
         },
+        swipeDeadZone: {
+          label: 'Promet miša nakon povlačenja, px',
+          hint: 'Video se ne zaustavlja nakon kretanja. Ne pojavljuje se prijevod dok ne pomaknete miša dalje od ovoga.'
+        },
+        evenCenterActive: {
+          label: 'Aktivna podnaslovna pozicija kada je broj redova parni',
+          hint: 'Izaberite ispod centra da vidite više prethodnih redova. To vam daje vremena da pročitate njihov prijevod.',
+          lower: 'Ispod centra',
+          upper: 'Gornji centar'
+        },
         autoScrollResume: {
           label: 'Nastavak automatskog pomicanja, s',
           hint: 'Koliko sekundi bez pomicanja popisa prije nego što se automatsko pomicanje ponovno uključi. 0 — nemoj ponovno uključivati',

@@ -1121,6 +1121,16 @@ export const ga: TranslationSchema = {
           label: 'Rudaí gearrtha a cheilt',
           hint: 'Tá líne a théann go páirteach thar barr nó bun an liosta i bhfolach go dtí go bhfuil sé oiriúnach go hiomlán',
         },
+        swipeDeadZone: {
+          label: 'Gluaiseacht an luch tar éis swipe, px',
+          hint: 'Ní stopann an físeán tar éis swipe. Ní thaispeántar aon aistriúchán go dtí go bogann tú an luch níos faide ná seo.'
+        },
+        evenCenterActive: {
+          label: 'Suíomh fo-theideal gníomhach nuair a bhíonn líon na línte cothrom',
+          hint: 'Roghnaigh thíos lár chun níos mó línte roimhe seo a fheiceáil. Tugann sé seo am duit a n-aistriúchán a léamh.',
+          lower: 'Faoi lár',
+          upper: 'Os cionn lár'
+        },
         autoScrollResume: {
           label: 'Cur síos uathoibríoch-scrolla, s',
           hint: 'Cé mhéad soicind gan an liosta a scrolladh sula ndéantar an scroláil uathoibríoch a chasadh ar ais. 0  Ná cas ar ais air',

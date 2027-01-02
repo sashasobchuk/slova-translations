@@ -1139,6 +1139,16 @@ export const tr: TranslationSchema = {
           label: 'Kesilen satırları gizle',
           hint: 'Listenin üstünden veya altından kısmen taşan satır, tamamen sığana kadar gösterilmez',
         },
+        swipeDeadZone: {
+          label: 'Fare hareketi, px',
+          hint: 'Video bir sürüklemeden sonra durmuyor. Fareyi buradan daha uzağa hareket ettirene kadar hiçbir çeviri görünmez.'
+        },
+        evenCenterActive: {
+          label: 'Satır sayısı çift olduğunda aktif altyazı konumu',
+          hint: 'Daha önceki satırları görmek için merkezin altını seçin. Bu size çevirilerini okumak için zaman verir.',
+          lower: 'Ortadan aşağı',
+          upper: 'Ortadan yukarı'
+        },
         autoScrollResume: {
           label: 'Otomatik kaydırmanın dönüşü, sn',
           hint: 'Liste kaydırılmadan kaç saniye sonra otomatik kaydırma yeniden açılır. 0 — açma',

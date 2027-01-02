@@ -1121,6 +1121,16 @@ export const om: TranslationSchema = {
           label: 'Sadarkaa dhabamsiifame dhoksuu',
           hint: 'Sadarkaan hamma tokko ol ykn gadi ta\'e hanga guutuu ta\'utti ni dhoksama',
         },
+        swipeDeadZone: {
+          label: 'Sochiin soorataa erga socho\'ee booda, px',
+          hint: 'Viidiyoon sun erga tuqeen booda hin dhaabatu. Hiikkaan kamiyyuu hanga siiqqee kana caalaa sochoosutti hin mul\'atu.'
+        },
+        evenCenterActive: {
+          label: 'Lakkoofsi qubeewwan yoo walqixa ta\'e teessoo teessoo active subtitle',
+          hint: 'Sadarkaa duraa ilaaluuf giddu galeessa gadii filadhu. Kunimmoo hiikasaanii dubbisuuf yeroo sii kenna.',
+          lower: 'Giddugalaa gadii',
+          upper: 'Giddugalaa olitti'
+        },
         autoScrollResume: {
           label: 'Auto-scroll resume, s',
           hint: 'Dabalataan, daqiiqaa meeqa osoo tarree sana hin socho\'in dura socho\'iinsa of-keessatti deebi\'uutu irra jira. 0  deebitee hin kaastu',

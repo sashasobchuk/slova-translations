@@ -1138,6 +1138,16 @@ export const pl: TranslationSchema = {
           label: 'Ukryj przycięte wiersze',
           hint: 'Wiersz częściowo wychodzący poza górę lub dół listy nie jest pokazywany, dopóki nie zmieści się w całości',
         },
+        swipeDeadZone: {
+          label: 'Ruch myszy po przeciągnięciu, px',
+          hint: 'Wideo nie zatrzymuje się po przeciągnięciu. Żadne tłumaczenie nie pojawi się, dopóki nie przeniesiesz myszki dalej niż to.'
+        },
+        evenCenterActive: {
+          label: 'Aktywna pozycja napisu, gdy liczba linii jest równa',
+          hint: 'Wybierz poniżej środka, aby zobaczyć więcej poprzednich linii. To daje ci czas na przeczytanie ich tłumaczenia.',
+          lower: 'Poniżej środka',
+          upper: 'Powyżej środka'
+        },
         autoScrollResume: {
           label: 'Wznowienie autoprzewijania, s',
           hint: 'Po ilu sekundach bez przewijania listy autoprzewijanie włącza się ponownie. 0 — nie włączaj',

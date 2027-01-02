@@ -1121,6 +1121,16 @@ export const lb: TranslationSchema = {
           label: 'Verstoppt ausgeschnidden Zeilen',
           hint: 'Eng Zeil, déi deelweis iwwer den ieweschten oder ënneschten Deel vun der Lëscht geet, gëtt verstoppt bis se komplett passt',
         },
+        swipeDeadZone: {
+          label: 'Mouse Bewegung nom Swipe, px',
+          hint: 'De Video stoppt net no engem Swipe. Keng Iwwersetzung erschéngt bis Dir d\'Maus méi wäit wéi dëst beweegt.'
+        },
+        evenCenterActive: {
+          label: 'Aktiv Ënnertitel Positioun wann d\'Zuel vun de Linnen och ass',
+          hint: 'Wielt ënnert der Mëtt fir méi fréier Zeilen ze gesinn. Dat gëtt Iech Zäit, hir Iwwersetzung ze liesen.',
+          lower: 'Ënnert der Mëtt',
+          upper: 'Uewen am Zentrum'
+        },
         autoScrollResume: {
           label: 'Auto-Scroll CV, s',
           hint: 'Wéi vill Sekonnen ouni d\'Lëscht ze scrollen ier d\'Auto-Scroll erëm aktivéiert gëtt. 0  ännert et net erëm un',

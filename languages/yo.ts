@@ -1130,6 +1130,16 @@ export const yo: TranslationSchema = {
           label: 'Fi àwọn ìlà tí a gé pamọ́',
           hint: 'Ìlà tí ó jáde ní apá kan lókè tàbí nísàlẹ̀ àtòkọ kì í hàn títí yóò fi wọ inú rẹ̀ pátá',
         },
+        swipeDeadZone: {
+          label: 'Igbesẹ eku lẹhin fifọ, px',
+          hint: 'Fídíò náà kì í dáwọ́ dúró lẹ́yìn tí o bá fọwọ́ gbá a. Kò sí ìtumọ̀ tí ó farahàn àyàfi tí o bá gbé eku rẹ síwájú ju èyí lọ.'
+        },
+        evenCenterActive: {
+          label: 'Ipo atunkọ ti nṣiṣe lọwọ nigbati nọmba awọn ila jẹ paapaa',
+          hint: 'Yan ìsàlẹ̀ àárín láti rí àwọn ìlà tó ṣáájú. Èyí á jẹ́ kó o ráyè ka Bíbélì tí wọ́n túmọ̀.',
+          lower: 'Ní ìsàlẹ̀ àárín',
+          upper: 'Lórí àárín'
+        },
         autoScrollResume: {
           label: 'Ìpadàbọ̀ yíyí aládàáṣe, ìṣ',
           hint: 'Iye ìṣẹ́jú-àáyá tí a kò fi yí àtòkọ kí yíyí aládàáṣe tó tún tàn. 0 — má ṣe tún tàn án',

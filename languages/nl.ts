@@ -1139,6 +1139,16 @@ export const nl: TranslationSchema = {
           label: 'Afgesneden regels verbergen',
           hint: 'Een regel die deels boven of onder de lijst uitsteekt, wordt pas getoond als hij volledig past',
         },
+        swipeDeadZone: {
+          label: 'Beweging van de muis na het vegen, px',
+          hint: 'De video pauzeert niet na een swipe. Er verschijnt geen vertaling totdat je de muis verder dan dit beweegt.'
+        },
+        evenCenterActive: {
+          label: 'Actieve ondertitelingspositie als het aantal regels even is',
+          hint: 'Kies onder het midden om meer eerdere regels te zien. Dit geeft u tijd om hun vertaling te lezen.',
+          lower: 'Onder het midden',
+          upper: 'Boven het midden'
+        },
         autoScrollResume: {
           label: 'Autoscroll hervatten, s',
           hint: 'Na hoeveel seconden zonder scrollen in de lijst autoscroll weer aangaat. 0 — niet weer aanzetten',

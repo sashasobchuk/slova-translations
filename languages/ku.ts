@@ -1118,6 +1118,16 @@ export const ku: TranslationSchema = {
           label: 'Rêzên birî veşêre',
           hint: 'Rêzek ku bi qismî ji jor an jêrê lîsteyê derdikeve heta bi temamî nehêle nayê nîşandan',
         },
+        swipeDeadZone: {
+          label: 'Tevgera mouse piştî swipe, px',
+          hint: 'The video piştî swipe ne sekinîne. No wergerandinê de xuya heta ku tu mouse dûr ji vê biçe.'
+        },
+        evenCenterActive: {
+          label: 'cîhê Subtitle çalak dema ku hejmara xetên e jî',
+          hint: 'Ji bo dîtina xetên berê li bin navendê hilbijêrin. Ev wext dide we ku wergera wan bixwînin.',
+          lower: 'Li jêr navenda',
+          upper: 'Li ser navendê'
+        },
         autoScrollResume: {
           label: 'Vegera gerandina otomatîk, çirk',
           hint: 'Piştî çend çirkeyên bê gerandina lîsteyê gerandina otomatîk dîsa vedibe. 0 — venekin',

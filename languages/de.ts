@@ -1134,6 +1134,16 @@ export const de: TranslationSchema = {
           label: 'Angeschnittene Zeilen ausblenden',
           hint: 'Eine Zeile, die teilweise über den oberen oder unteren Listenrand hinausragt, wird erst angezeigt, wenn sie ganz hineinpasst',
         },
+        swipeDeadZone: {
+          label: 'Bewegung der Maus nach dem Streichen, px',
+          hint: 'Das Video pausiert nicht nach einem Wisch. Es wird keine Übersetzung angezeigt, bis Sie die Maus weiter als hier bewegen.'
+        },
+        evenCenterActive: {
+          label: 'Aktive Untertitelposition, wenn die Anzahl der Zeilen gerade ist',
+          hint: 'Wählen Sie unterhalb der Mitte, um weitere vorherige Zeilen zu sehen. Das gibt dir Zeit, ihre Übersetzung zu lesen.',
+          lower: 'Unterhalb der Mitte',
+          upper: 'Oberhalb der Mitte'
+        },
         autoScrollResume: {
           label: 'Autoscroll-Wiederaufnahme, s',
           hint: 'Wie viele Sekunden ohne Scrollen der Liste, bis Autoscroll wieder aktiviert wird. 0 — nicht wieder aktivieren',

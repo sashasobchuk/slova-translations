@@ -1121,6 +1121,16 @@ export const gl: TranslationSchema = {
           label: 'Esconder filas recortadas',
           hint: 'Unha fila que en parte vai máis aló da parte superior ou inferior da lista está oculta ata que se encaixa completamente',
         },
+        swipeDeadZone: {
+          label: 'Movemento do rato despois do deslizamento, px',
+          hint: 'O vídeo non pausa despois dun deslizamento. Non aparece ningunha tradución ata que mover o rato máis lonxe que isto.'
+        },
+        evenCenterActive: {
+          label: 'Posición de subtítulos activos cando o número de liñas é par',
+          hint: 'Escolla debaixo do centro para ver máis liñas anteriores. Isto dáche tempo para ler a súa tradución.',
+          lower: 'Abaixo do centro',
+          upper: 'Por riba do centro'
+        },
         autoScrollResume: {
           label: 'Currículo de desprazamento automático',
           hint: 'Cantos segundos sen desprazar a lista antes de que o desprazamento automático volva activarse. 0  non volva a encender',

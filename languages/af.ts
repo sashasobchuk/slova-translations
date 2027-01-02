@@ -1121,6 +1121,16 @@ export const af: TranslationSchema = {
           label: 'Verberg gesnyde rye',
           hint: '\'N ry wat gedeeltelik gaan buite die top of onderkant van die lys is weggesteek totdat dit pas heeltemal',
         },
+        swipeDeadZone: {
+          label: 'Muisbeweging na veeg, px',
+          hint: 'Die video hou nie stil na \'n veeg nie. Geen vertaling verskyn totdat jy die muis verder as dit beweeg.'
+        },
+        evenCenterActive: {
+          label: 'Aktiewe onderskrif posisie wanneer die aantal reëls is selfs',
+          hint: 'Kies onder middel om meer vorige reëls te sien. Dit gee jou tyd om hulle vertaling te lees.',
+          lower: 'Onder middel',
+          upper: 'Bo die middel'
+        },
         autoScrollResume: {
           label: 'Outo-scroll hervat, s',
           hint: 'Hoeveel sekondes sonder om die lys te blaai voordat outomatiese blaai weer aan is. 0  nie draai dit terug op',

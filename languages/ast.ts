@@ -1121,6 +1121,16 @@ export const ast: TranslationSchema = {
           label: 'Esconde filas recortadas',
           hint: 'Una fila que va parcialmente más allá de la parte cimera o cimera de la llista ta esconsa hasta que encaxa dafechu',
         },
+        swipeDeadZone: {
+          label: 'Movimientu del ratón dempués del deslizamientu, px',
+          hint: 'El video nun se detenga dempués d\'un deslizamientu. La traducción nun s\'amuesa hasta que mueves el ratón más allá d\'esto.'
+        },
+        evenCenterActive: {
+          label: 'La posición del subtítulu cuando\'l númberu de lletres ye par',
+          hint: 'Escueya debaxo del centru pa ver más llinies anteriores. Esto da-y tiempu pa lleer la so traducción.',
+          lower: 'Debaxo del centru',
+          upper: 'Por riba del centru'
+        },
         autoScrollResume: {
           label: 'Resumen de desplazamientu automáticu, s',
           hint: 'Cuántos segundos ensin desplazar la llista antes de que\'l desplazamientu automáticu vuelva activase. 0  nun lo vuelva a encender',

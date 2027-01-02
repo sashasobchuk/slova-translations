@@ -1121,6 +1121,16 @@ export const xh: TranslationSchema = {
           label: 'Fihla imigca enqanyuliweyo',
           hint: 'Umqolo ongaphezulu okanye ongaphantsi kuluhlu uyafihlwa de ulingane ngokupheleleyo',
         },
+        swipeDeadZone: {
+          label: 'Intshukumo yemouse emva kokutshixa, px',
+          hint: 'Ividiyo ayibeki thuba emva kokutshixa. Akukho nguqulelo ibonakalayo de ube uhambisa imouse kude kunoku.'
+        },
+        evenCenterActive: {
+          label: 'Isikhundla somxholo osebenzayo xa inani lemigca lilinganayo',
+          hint: 'Khetha ezantsi embindini ukuze ubone eminye imigca yangaphambili. Oku kukunika ixesha lokufunda inguqulelo yabo.',
+          lower: 'Ngaphantsi kumbindi',
+          upper: 'Ngaphezulu embindini'
+        },
         autoScrollResume: {
           label: 'I-auto-scroll resume, s',
           hint: 'Imizuzwana emingaphi ngaphandle kokukrola uluhlu phambi kokuba i-auto-scroll ivule kwakhona. 0  musa ukuyivula kwakhona',
